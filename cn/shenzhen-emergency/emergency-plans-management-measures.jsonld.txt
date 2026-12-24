@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-emergency:emergency-plans-management-measures",
+  "name": "深圳市突发事件应急预案管理办法（深应急规〔2023〕4号）",
+  "description": "深圳市应急管理局发布的《深圳市突发事件应急预案管理办法》（深应急规〔2023〕4号）。办法所称应急预案，是指本市范围内市、区人民政府及其部门、基层组织、机关、企业、事业单位和社会组织等为依法、迅速、科学、有序应对突发事件，最大程度减少突发事件及其造成的损害而预先制定的方案。",
+  "source": "https://yjgl.sz.gov.cn/zwgk/xxgkml/zcfgjjd/zcfg/content/post_10875869.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://yjgl.sz.gov.cn/zwgk/xxgkml/zcfgjjd/zcfg/content/post_10875869.html",
+  "documentTitle": "深圳市突发事件应急预案管理办法",
+  "documentTitleEn": "Measures of Shenzhen Municipality for the Management of Emergency Response Plans for Public Emergencies",
+  "documentIssuers": [
+    "深圳市应急管理局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市应急管理局（《深圳市突发事件应急预案管理办法》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "事业单位和社会组织等为依法",
+      "anchor": "事业单位和社会组织等为依法"
+    },
+    {
+      "fact": "最大程度减少突发事件及其造成的损害而预先制定的方案",
+      "anchor": "最大程度减少突发事件及其造成的损害而预先制定的方案"
+    }
+  ],
+  "notes": [
+    "源页来源：深圳市应急管理局；信息提供日期 2023-10-12；文号 深应急规〔2023〕4号。",
+    "办法正文含总则、分类和内容、预案编制等章；本件 description 为源页要点的忠实转写，未逐条摘录全文。"
+  ],
+  "isBasedOn": "https://yjgl.sz.gov.cn/zwgk/xxgkml/zcfgjjd/zcfg/content/post_10875869.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://yjgl.sz.gov.cn/zwgk/xxgkml/zcfgjjd/zcfg/content/post_10875869.html",
+      "name": "深圳市突发事件应急预案管理办法"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/emergency-plans-management-measures.jsonld",
+      "name": "深圳市突发事件应急预案管理办法（深应急规〔2023〕4号）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

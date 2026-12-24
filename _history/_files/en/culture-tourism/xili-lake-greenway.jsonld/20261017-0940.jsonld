@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "identifier": "place:en:culture-tourism:xili-lake-greenway",
+  "inLanguage": "en",
+  "name": "Xili Lake Greenway (Blueway)",
+  "description": "The Xili Lake Greenway (Blueway) opened fully on 22 February 2025.Its main line is about 16.2 km long, gently encircling Xili Lake with the lake as its heart, forming the \"one ring, nine scenes\" spatial pattern and combining diverse landscapes of \"mountain, water, forest, field and village\".",
+  "address": "Xili Lake Ring Greenway (Blue Way), Xili Subdistrict, Nanshan District",
+  "openingHours": "Daily 6:00-22:00",
+  "source": "https://www.szns.gov.cn/mlns/stns/lc/ldbd/content/post_12599272.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/lc/ldbd/content/post_12599272.html",
+  "documentTitle": "Xili Lake Greenway (Blueway)",
+  "documentTitleEn": "Xili Lake Greenway (Blueway)",
+  "alternateName": "环西丽湖绿道（碧道）",
+  "documentIssuers": [
+    "Innovation Nanshan",
+    "Daka Shenzhen Bay",
+    "Shekou News"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. Transport: Xilihu Station exit B beside the Shenzhen Safari Park; or navigate to the \"Baimang Tuoyin\" station. Tickets: free, no reservation needed. Note: shared bikes are not allowed on weekends and public holidays."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Innovation Nanshan; Daka Shenzhen Bay; Shekou News (\"Xili Lake Greenway (Blueway)\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/lc/ldbd/content/post_12599272.html",
+  "datePublishedBasis": "not-stated"
+}

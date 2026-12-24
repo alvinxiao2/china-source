@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-tech:rnd-fund-management",
+  "name": "Measures for the Administration of Shenzhen Science and Technology R&D Funds",
+  "description": "The Measures for the Administration of Shenzhen Science and Technology R&D Funds carry document number Shen Ke Chuang Gui [2024] No. 4,signed 2024-12-01 and effective 2025-01-01. The Shenzhen Science and Technology R&D Funds refer to funds arranged within municipal special fiscal funds and included in the budget of the municipal S&T authority,dedicated to basic research,technology R&D.",
+  "text": [
+    "Article 2 The Shenzhen Science and Technology R&D Funds refer to funds arranged within municipal special fiscal funds and included in the budget of the municipal S&T authority, dedicated to basic research, technology R&D, commercialisation of results and other activities that enhance scientific and technological innovation capacity, around the work arrangements of the municipal Party committee and government and focusing on the development needs of strategic emerging industries and future industries.",
+    "Article 8 Support under the R&D Funds mainly includes: (1) ex-ante grants; (2) post-hoc subsidies; (3) award subsidies; and (4) other support methods prescribed by Shenzhen policies.",
+    "Article 10 Direct costs are costs directly related to and incurred in the course of project research, including equipment costs, business costs and human resources costs.",
+    "Article 11 Indirect costs are related costs incurred by the undertaking unit in organising and implementing the project that cannot be charged as direct costs, including utilities, management costs and performance payments. Indirect costs are subject to an overall cap of no more than 30% of direct costs after deducting equipment costs, raised to no more than 60% for purely theoretical basic research projects such as mathematics."
+  ],
+  "source": "https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12826921.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12826921.html",
+  "documentTitle": "Notice of the Shenzhen Science and Technology Innovation Bureau and the Shenzhen Finance Bureau on Issuing the Measures for the Administration of Shenzhen Science and Technology R&D Funds",
+  "documentTitleEn": "Notice of the Shenzhen Science and Technology Innovation Bureau and the Shenzhen Finance Bureau on Issuing the Measures for the Administration of Shenzhen Science and Technology R&D Funds",
+  "documentIssuers": [
+    "深圳市科技创新局",
+    "深圳市财政局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市科技创新局; 深圳市财政局 (Notice of the Shenzhen Science and Technology Innovation Bureau and the Shenzhen Finance Bureau on Issuing the Measures for the Administration of Shenzhen Science and Technology R&D Funds)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "签发日期 2024-12-01",
+      "anchor": "签发日期 2024-12-01"
+    },
+    {
+      "fact": "实施日期 2025-01-01",
+      "anchor": "实施日期 2025-01-01"
+    },
+    {
+      "fact": "办法所称深圳市科技研发资金",
+      "anchor": "办法所称深圳市科技研发资金"
+    },
+    {
+      "fact": "成果产业化以及其他提升科技创新能力等活动的资金",
+      "anchor": "成果产业化以及其他提升科技创新能力等活动的资金"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Single authoritative position: special column for regulatory documents (https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12826921.html, published 2024-12-20).",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12826921.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12826921.html",
+      "name": "Notice of the Shenzhen Science and Technology Innovation Bureau and the Shenzhen Finance Bureau on Issuing the Measures for the Administration of Shenzhen Science and Technology R&D Funds"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-tech/rnd-fund-management.jsonld",
+      "name": "Measures for the Administration of Shenzhen Science and Technology R&D Funds"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

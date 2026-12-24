@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:taiyuan-profile:administrative-divisions",
+  "name": "太原文旅工作布局",
+  "alternateName": "Taiyuan Culture and Tourism Work Layout",
+  "description": "太原文旅系统锁定六大攻坚方向，坚持文化事业提质、重点景区扩容、新型业态培育、国际门户建设、市场综合治理、城市品牌营销六大板块同步推进。围绕优秀文化、A级景区、产业融合、交通集散、市场监管、宣传推广等六大板块出台一揽子配套行动方案，全部量化任务、明确时限、压实责任。（数字口径：6）",
+  "text": [
+    "坚持文化事业提质、重点景区扩容、新型业态培育、国际门户建设、市场综合治理、城市品牌营销六大板块同步推进。",
+    "围绕优秀文化、 A 级景区、产业融合、交通集散、市场监管、宣传推广等六大板块出台一揽子配套行动方案，全部量化任务、明确时限、压实责任。"
+  ],
+  "datePublished": "2026-08-07",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.taiyuan.gov.cn/szfxwbxwfbh/20260807/30323503.html",
+  "sourceEn": "https://www.taiyuan.gov.cn/szfxwbxwfbh/20260807/30323503.html",
+  "isBasedOn": "https://www.taiyuan.gov.cn/szfxwbxwfbh/20260807/30323503.html",
+  "documentTitle": "建设国内外重要文化旅游目的地、国际知名旅游热点门户城市！太原文旅奋力书写“十五五”发展新篇章",
+  "documentTitleEn": "Building an Important Domestic and International Cultural Tourism Destination and an Internationally Renowned Tourism Portal City: Taiyuan Culture and Tourism Writes a New Chapter in the 15th Five-Year Plan",
+  "documentIssuers": [
+    "太原市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：太原市人民政府（《建设国内外重要文化旅游目的地、国际知名旅游热点门户城市！太原文旅奋力书写“十五五”发展新篇章》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.taiyuan.gov.cn/szfxwbxwfbh/20260807/30323503.html",
+      "name": "建设国内外重要文化旅游目的地、国际知名旅游热点门户城市！太原文旅奋力书写“十五五”发展新篇章"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/taiyuan-profile/administrative-divisions.jsonld",
+      "name": "太原文旅工作布局"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

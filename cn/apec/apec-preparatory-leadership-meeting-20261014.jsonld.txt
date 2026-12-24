@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "inLanguage": "zh-Hans",
+  "identifier": "event:cn:apec:apec-preparatory-leadership-meeting-20261014",
+  "name": "2026年APEC会议深圳市筹备工作领导小组（扩大）会议（决战决胜阶段部署）",
+  "alternateName": "Shenzhen APEC 2026 Preparatory Leading Group (Enlarged) Meeting — Final-Sprint Deployment",
+  "description": "2026年10月14日，2026年APEC会议深圳市筹备工作领导小组（扩大）会议召开。市委书记靳磊讲话，市委副书记、市长李运主持，市人大常委会主任戴运龙、市政协主席林洁出席。会议指出，距 APEC 会议周只剩一个月，已到最紧要的关头，要求全市各级各部门全力以赴做好决战决胜阶段各项工作，确保办出一场专业规范、成果丰硕、安全圆满、人民满意的高水平盛会。会议部署内外宾接待、医疗卫生、食品安全、交通出行、电力通讯、志愿服务、全流程实战演练、城市环境提升，以及交通保障、治安防控、安全生产、防灾减灾救灾等任务，并强调完善指挥体系、清单式管理、责任到人到岗。会议以电视电话会议形式开至各区、大鹏新区、深汕特别合作区。",
+  "startDate": "2026-10-14",
+  "endDate": "2026-10-14",
+  "location": {
+    "@type": "Place",
+    "name": "深圳市（电视电话会议形式开至各区、大鹏新区、深汕特别合作区）"
+  },
+  "organizer": {
+    "@type": "Organization",
+    "name": "中共深圳市委、深圳市人民政府"
+  },
+  "text": [
+    "会议时间：2026年10月14日；来源页信息提供日期 2026-10-15。",
+    "出席：市委书记靳磊讲话，市委副书记、市长李运主持，市人大常委会主任戴运龙、市政协主席林洁出席。",
+    "形势判断：距 APEC 会议周只剩一个月，已到最紧要的关头。",
+    "服务保障：内外宾接待、医疗卫生、食品安全、交通出行、电力通讯、志愿服务；全流程、全要素、全场景加强实战演练。",
+    "城市环境：以“绣花功夫”加强城市治理，推进绿化美化净化，提升国际化服务水平。",
+    "基层与安全：交通保障、治安防控、平安稳定、安全生产、防灾减灾救灾；完善指挥体系、清单式管理、责任到人到岗。",
+    "会议形式：电视电话会议，开至各区、大鹏新区、深汕特别合作区。"
+  ],
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/sldzc/szfld/ly/jqhd/content/post_13022891.html",
+  "datePublished": "2026-10-15",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2026-11-17",
+  "reviewIntervalDays": 30,
+  "documentTitle": "2026年APEC会议深圳市筹备工作领导小组（扩大）会议召开 全力以赴做好决战决胜阶段各项工作 坚决完成好会议服务保障重大任务",
+  "documentTitleEn": "Shenzhen APEC 2026 Preparatory Leading Group (Enlarged) Meeting: Full Effort in the Final Sprint to Deliver Meeting Service and Support",
+  "documentIssuers": [
+    "深圳特区报（深圳政府在线转载）"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳特区报（深圳政府在线转载）（《2026年APEC会议深圳市筹备工作领导小组（扩大）会议召开 全力以赴做好决战决胜阶段各项工作 坚决完成好会议服务保障重大任务》，https://www.sz.gov.cn/cn/xxgk/zfxxgj/sldzc/szfld/ly/jqhd/content/post_13022891.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.sz.gov.cn/cn/xxgk/zfxxgj/sldzc/szfld/ly/jqhd/content/post_13022891.html"
+  ],
+  "evidence": [
+    {
+      "fact": "会议于2026-10-14召开",
+      "anchor": "10月14日，2026年APEC会议深圳市筹备工作领导小组（扩大）会议召开"
+    },
+    {
+      "fact": "距会议周只剩一个月、已到最紧要关头",
+      "anchor": "现在距离APEC会议周只剩一个月时间，已经到了最紧要的关头。"
+    },
+    {
+      "fact": "服务保障六项与实战演练要求",
+      "anchor": "坚持精雕细琢、精细打磨抓好办会细节，周密细致做好内外宾接待安排，全面做好医疗卫生、食品安全、交通出行、电力通讯、志愿服务等工作。"
+    },
+    {
+      "fact": "会议以电视电话会议形式开至各区、大鹏新区、深汕特别合作区",
+      "anchor": "会议以电视电话会议形式开至各区、大鹏新区、深汕特别合作区。"
+    }
+  ],
+  "notes": [
+    "本件收录 2026-10-14 深圳市筹备工作领导小组（扩大）会议对决战决胜阶段的部署。",
+    "来源页信息提供日期为 2026-10-15 12:07，原文标题与正文均为官方通稿表述。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "подготовка АТЭС 2026 Шэньчжэнь руководящая группа",
+    "reunión del grupo dirigente APEC 2026 Shenzhen",
+    "اجتماع المجموعة القيادية لأبيك 2026 شنتشن",
+    "Shenzhen APEC 2026 preparatory leading group meeting"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/sldzc/szfld/ly/jqhd/content/post_13022891.html",
+      "name": "2026年APEC会议深圳市筹备工作领导小组（扩大）会议召开 全力以赴做好决战决胜阶段各项工作 坚决完成好会议服务保障重大任务"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/apec-preparatory-leadership-meeting-20261014.jsonld",
+      "name": "2026年APEC会议深圳市筹备工作领导小组（扩大）会议（决战决胜阶段部署）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

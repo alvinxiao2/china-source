@@ -1,0 +1,113 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:cuizhu",
+  "name": "深圳市罗湖区翠竹街道办事处",
+  "alternateName": "Cuizhu Subdistrict Office, Luohu District, Shenzhen",
+  "description": "翠竹街道成立于1984年1月，位于深圳市罗湖区东北部，东起东晓路和爱国路，南至爱国路与文锦路交界处，西至文锦路，北至布心路，总面积3.45平方公里；下辖翠竹、木头龙、翠平、愉天、翠宁、水贝、新村、翠达、翠岭、民新10个社区，以及水贝、新村2个股份合作公司。辖区人口约20万人，其中常住人口约14.1万人；",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市罗湖区翠竹街道办事处",
+    "telephone": "0755-25690181",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市罗湖区翠竹路2028号翠竹大厦1至6楼及19楼",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "成立时间",
+      "value": "1984 年 1 月"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "总面积",
+      "value": "3.45 平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖社区",
+      "value": "翠竹、木头龙、翠平、愉天、翠宁、水贝、新村、翠达、翠岭、民新 10 个社区"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "辖区人口",
+      "value": "约 20 万人（常住约 14.1 万人）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "业务咨询",
+      "value": "0755-25690181"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "行政办公",
+      "value": "0755-25690123"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "投诉咨询",
+      "value": "0755-25690047；邮箱 lh_czb@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "工作时间",
+      "value": "周一至周五 9:00-12:00、14:00-18:00（节假日除外）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公交指引",
+      "value": "翠竹大厦站：2、62、63、83、203、376、977、M329、M559 路"
+    }
+  ],
+  "url": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12616712.html",
+  "source": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12616712.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12616712.html",
+  "documentTitle": "罗湖区翠竹街道办事处",
+  "documentTitleEn": "Cuizhu Subdistrict Office, Luohu District",
+  "documentIssuers": [
+    "深圳市罗湖区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市罗湖区人民政府办公室（《罗湖区翠竹街道办事处》 https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12616712.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "机构简介、地址、联系方式、工作时间、公交指引均取自官方「政府机构 > 街道办事处」页，逐字转写。"
+  ],
+  "isBasedOn": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12616712.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12616712.html",
+      "name": "罗湖区翠竹街道办事处"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-street/cuizhu.jsonld",
+      "name": "深圳市罗湖区翠竹街道办事处"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

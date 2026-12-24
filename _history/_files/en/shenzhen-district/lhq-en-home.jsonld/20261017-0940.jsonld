@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:lhq-en-home",
+  "name": "Longhua District (English City Portal)",
+  "alternateName": "龙华区政府英文门户",
+  "description": "The English-language version of the Longhua District Government portal,organized into Home,Government,Services,Business,About Longhua,Explore Longhua and Contact Us. Services include International Blocks in Longhua (Minzhi and Guanlan Subdistricts were selected in the first batch of international blocks in Shenzhen),Administrative Service Halls,Longhua International Cooperation Center,Police Stations,and Entry & Exit,Marriage,Visa,Immigration Inspection,Passport,Transportation,Hospitals,Schools and Pets. Business is Smart Longhua;Explore Longhua covers Shopping,Dining,Scenic Spots,Cultural Facilities,Parks & Greenways.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "People's Government of Longhua District, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Sections",
+      "value": "Home, Government, Services, Business, About Longhua, Explore Longhua, Contact Us"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Services",
+      "value": "International Blocks in Longhua, Administrative Service Halls, Longhua International Cooperation Center, Police Stations, Entry & Exit, Marriage, Visa, Immigration Inspection, Passport, Transportation, Hospitals, Schools, Pets"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "International blocks",
+      "value": "Minzhi and Guanlan Subdistricts (first batch in Shenzhen)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Trial operation",
+      "value": "upgraded English website since April 22, 2021"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Technical support hotline",
+      "value": "0755-23332038"
+    }
+  ],
+  "source": "https://www.szlhq.gov.cn/english/home",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlhq.gov.cn/",
+  "documentTitle": "Longhua Government Online",
+  "documentTitleEn": "Longhua Government Online",
+  "documentIssuers": [
+    "General Office of the People's Government of Longhua District, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the People's Government of Longhua District, Shenzhen (\"Longhua Government Online\" https://www.szlhq.gov.cn/english/home)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "Section and service names are transcribed verbatim from the source; the page carries no published/updated date."
+  ],
+  "isBasedOn": "https://www.szlhq.gov.cn/english/home",
+  "datePublishedBasis": "not-stated"
+}

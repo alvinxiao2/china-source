@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:xiongan-profile:xiongan-book-garden",
+  "name": "Xiongan Book Garden",
+  "alternateName": "雄安书苑",
+  "description": "The \"Xiongan Book Garden\" section of the official Xiongan website,a round-up of book publishing and reading news,including Gu Gong scholar Zhu Yong's new book \"From Hometown to the Forbidden City\" (2025-04-17),\"Determined to Overtake:China's Plan for Intelligent Connected Vehicles\" (2025-03-25),\"100 Questions on Studying the Outline for Building an Education Power (2024-2035)\" (2025-03-13),\"China in Qinshan\" (2024-12-25).；Palace Museum Scholar Zhu Yong's New Work 'From Hometown to the Palace Museum' Is Published：2025-04-17；'Aiming to Overtake: China's Solution for Intelligent Connected Vehicles' Launched in Beijing：2025-03-25；'100 Questions on the Outline for Building a Strong Education Nation (2024-2035)' Published and Distributed：2025-03-13；Telling Red Stories: 'Century Pioneers' and 'Young People Talk about Red Relics' Published：2025-02-08；Biography of a 'National Heavy Weapon': the Long-Form Reportage 'China in Mount Qin' Published：2024-12-25；Little Feet Walk Xiongan：2024-12-03；'Innovation-Driven Entrepreneurship Book Series' Launch Event Held：2024-11-28；'A Brief History of the New China Economy (1949-2024)' Published and Distributed：2024-10-31；'Design Research Theory' Book Series: Inspiring Multiple Creative Powers in Design Practice：2024-10-10；Book Launch for 'Keywords for the Protection and Inheritance of Beijing's Central Axis (Chinese-English)' Held in Beijing：2024-08-13；'Book Series on the History of the CPC National Congresses (Volume 1)' Published and Distributed：2024-04-18；Cultural Xijiu: 'Understanding Xijiu Here' Published：2024-02-08",
+  "numberOfItems": 0,
+  "hasPart": [],
+  "source": "https://www.xiongan.gov.cn/info/xasy.htm",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.xiongan.gov.cn/info/xasy.htm",
+  "documentTitle": "雄安书苑",
+  "documentTitleEn": "Xiongan Book Garden",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"雄安书苑\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "Data taken from the \"Xiongan Book Garden\" section page of the official Xiongan website (https://www.xiongan.gov.cn/info/xasy.htm); entry names and dates are transcribed verbatim."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area, Hebei"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Books covered",
+      "value": "\"From Hometown to the Forbidden City\", \"Determined to Overtake\", \"100 Questions on Building an Education Power\", \"China in Qinshan\", \"A Brief Economic History of New China (1949-2024)\", \"Keywords for Beijing's Central Axis\""
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/info/xasy.htm",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/info/xasy.htm",
+      "name": "雄安书苑"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/xiongan-book-garden.jsonld",
+      "name": "Xiongan Book Garden"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

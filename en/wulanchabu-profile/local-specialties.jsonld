@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:local-specialties",
+  "name": "Local Specialties",
+  "alternateName": "地方特产",
+  "description": "The Local Specialties section page of Ulanqab, listing local specialties in list form. The page's first screen lists 9 items, and pagination on the source page shows 33 in total. The first screen lists glass dumplings, Zhuozi Mountain smoked chicken, Xinghe graphite, Chahar Right Middle Banner carrots, Manhan Mountain delicacies, Siziwang Banner sheep, potatoes, buckwheat and Liangcheng vegetables and melons.",
+  "text": [
+    "Glass Dumplings",
+    "Zhuozi Mountain Smoked Chicken",
+    "Xinghe Graphite",
+    "Chahar Right Middle Banner Carrots",
+    "Manhan Mountain Delicacies",
+    "Siziwang Banner Sheep",
+    "Potatoes",
+    "Buckwheat",
+    "Liangcheng Vegetables and Melons"
+  ],
+  "source": "https://www.wulanchabu.gov.cn/dftc/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.wulanchabu.gov.cn/dftc/index.html",
+  "documentTitle": "地方特产",
+  "documentTitleEn": "Local Specialties",
+  "documentIssuers": [
+    "Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: Ulanqab Municipal People's Government (\"地方特产\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; the official original prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "This page is a list page; 9 items are statically rendered on the first screen, and the source page shows totalcount=33 via pagination.",
+    "Page title taken from the section name because the page's <meta name=\"ArticleTitle\"> is absent (the site-wide <title> is a template value, \"乌兰察布市人民政府\")."
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/dftc/index.html",
+  "datePublishedBasis": "not-stated",
+  "evidence": [
+    {
+      "fact": "Nine local specialties are listed on the first screen: glass dumplings, Zhuozi smoked chicken, Xinghe graphite, Chayouzhongqi carrots, Manhanshan mountain delicacies, Siziwangqi sheep, potatoes, buckwheat, and Liangcheng vegetables and fruits",
+      "anchor": "玻璃饺子 卓资山熏鸡 兴和石墨 察右中旗红萝卜 蛮汉山山珍 四子王旗羊 马铃薯 荞麦 凉城蔬菜瓜果"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/dftc/index.html",
+      "name": "地方特产"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/local-specialties.jsonld",
+      "name": "Local Specialties"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

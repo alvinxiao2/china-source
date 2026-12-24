@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:wulanchabu-profile:banner-county-districts",
+  "name": "各旗县市区介绍",
+  "alternateName": "Introduction to Banners, Counties and Districts",
+  "description": "乌兰察布市行政区划：辖11个旗县市区，即集宁区、丰镇市、四子王旗、察哈尔右翼前旗、察哈尔右翼中旗、察哈尔右翼后旗、卓资县、商都县、兴和县、化德县、凉城县。本栏目提供各旗县市区的官方介绍入口。",
+  "numberOfItems": 9,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "集宁区"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "丰镇市"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "四子王旗"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "察哈尔右翼前旗"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "察哈尔右翼中旗"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "察哈尔右翼后旗"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "卓资县"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "商都县"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "兴和县"
+    }
+  ],
+  "source": "https://www.wulanchabu.gov.cn/qxmp/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.wulanchabu.gov.cn/qxmp/index.html",
+  "documentTitle": "各旗县市区介绍",
+  "documentTitleEn": "Introduction to Banners, Counties and Districts",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《各旗县市区介绍》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "数据取自乌兰察布市人民政府门户「各旗县市区介绍」（https://www.wulanchabu.gov.cn/qxmp/index.html）与「走进乌兰察布」总览页；区划名称逐字转写。",
+    "源页分页 totalcount=11，静态首屏渲染 9 项；化德县、凉城县 2 项见「走进乌兰察布」总览页。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "乌兰察布市"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "市辖区",
+      "value": "集宁区"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "县级市",
+      "value": "丰镇市"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "旗",
+      "value": "四子王旗、察哈尔右翼前旗、察哈尔右翼中旗、察哈尔右翼后旗"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "县",
+      "value": "卓资县、商都县、兴和县、化德县、凉城县"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "合计",
+      "value": "11 个旗县市区"
+    }
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/qxmp/index.html",
+  "datePublishedBasis": "not-stated"
+}

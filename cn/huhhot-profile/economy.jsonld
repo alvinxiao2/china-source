@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:huhhot-profile:economy",
+  "name": "呼和浩特经济概况",
+  "alternateName": "Hohhot Economy",
+  "description": "据呼和浩特市统计局《呼和浩特市2024年国民经济和社会发展统计公报》，全年地区生产总值完成4107.08亿元，按不变价计算，比上年增长6.1%；其中第一产业增加值173.34亿元、第二产业1284.25亿元、第三产业2649.49亿元。",
+  "text": [
+    "初步核算，全年地区生产总值完成4107.08亿元，按不变价计算，比上年增长6.1%。",
+    "其中，第一产业增加值173.34亿元，增长5.1%；第二产业增加值1284.25亿元，增长5.2%；第三产业增加值2649.49亿元，增长6.6%。"
+  ],
+  "datePublished": "2025-04-03",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://tjj.huhhot.gov.cn/wzwh/zxfb/202504/t20250403_1874273.html",
+  "sourceEn": "http://tjj.huhhot.gov.cn/wzwh/zxfb/202504/t20250403_1874273.html",
+  "isBasedOn": "http://tjj.huhhot.gov.cn/wzwh/zxfb/202504/t20250403_1874273.html",
+  "documentTitle": "呼和浩特市2024年国民经济和社会发展统计公报",
+  "documentTitleEn": "Hohhot 2024 Statistical Communique on National Economic and Social Development",
+  "documentIssuers": [
+    "呼和浩特市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：呼和浩特市统计局（《呼和浩特市2024年国民经济和社会发展统计公报》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://tjj.huhhot.gov.cn/wzwh/zxfb/202504/t20250403_1874273.html",
+      "name": "呼和浩特市2024年国民经济和社会发展统计公报"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/huhhot-profile/economy.jsonld",
+      "name": "呼和浩特经济概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

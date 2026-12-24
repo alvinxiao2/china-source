@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenyang-profile:geography-transport",
+  "name": "沈阳地理与城市交通",
+  "alternateName": "Shenyang Geography and Urban Transport",
+  "description": "沈阳市政府门户首页报道城市生态与道路建设。青年公园尽显初冬灵秀之美，长青桥整修一新，沈阳持续开展湿地保护修复，沈阳北二环快速路提质改造工程落地完工。门户还发布11月25日天气预报，并报道沈阳老旧营运货车报废补贴换新规。",
+  "text": [
+    "青年公园尽显初冬灵秀之美 长青桥整修一新 沈阳持续开展湿地保护修复 沈阳北二环快速路提质改造工程落地完工",
+    "11月25日天气预报：周三沈城迎来阶段式回暖 沈阳老旧营运货车报废补贴换新规：预约、入围、补贴层层把关"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.shenyang.gov.cn/",
+  "sourceEn": "https://www.shenyang.gov.cn/",
+  "isBasedOn": "https://www.shenyang.gov.cn/",
+  "documentTitle": "沈阳市人民政府网 首页",
+  "documentTitleEn": "Shenyang Municipal People's Government Portal Home",
+  "documentIssuers": [
+    "沈阳市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：沈阳市人民政府（《沈阳市人民政府网 首页》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.shenyang.gov.cn/",
+      "name": "沈阳市人民政府网 首页"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenyang-profile/geography-transport.jsonld",
+      "name": "沈阳地理与城市交通"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

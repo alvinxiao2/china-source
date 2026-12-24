@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:lanzhou-profile:economy",
+  "name": "Lanzhou Economy",
+  "alternateName": "兰州经济概况",
+  "description": "The Lanzhou government work report reviews that the city built a '3+2' modern industrial system: the petrochemical industry's output value exceeded 100 billion yuan, revenues of nonferrous metallurgy, new materials, biomedicine and data information industries all exceeded 50 billion yuan, and the gross output value of industries above designated size reached 300 billion yuan. Total social logistics reached 1.17 trillion yuan, up 5.2% annually; Lanzhou beef noodle shops across China exceeded 70,000, with the whole industry chain generating 80 billion yuan in revenue.",
+  "text": [
+    "The city built a '3+2' modern industrial system suited to local conditions: the petrochemical industry's output value surpassed 100 billion yuan, the revenues of nonferrous metallurgy and new materials industries and of biomedicine and data information industries all exceeded 50 billion yuan, and the gross output value of industries above designated size stepped onto the 300 billion yuan plateau, ranking first in the province in its contribution.",
+    "Total social logistics grew by 5.2% annually to reach 1.17 trillion yuan; Lanzhou beef noodle shops nationwide exceeded 70,000, and the whole industry chain achieved operating revenue of 80 billion yuan."
+  ],
+  "datePublished": "2026-01-30",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://tzcjj.lanzhou.gov.cn/art/2026/1/30/art_264_1677058.html",
+  "sourceEn": "https://tzcjj.lanzhou.gov.cn/art/2026/1/30/art_264_1677058.html",
+  "isBasedOn": "https://tzcjj.lanzhou.gov.cn/art/2026/1/30/art_264_1677058.html",
+  "documentTitle": "兰州市人民政府工作报告（2025）",
+  "documentTitleEn": "Lanzhou Government Work Report (2025)",
+  "documentIssuers": [
+    "兰州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：兰州市人民政府（《兰州市人民政府工作报告（2025）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tzcjj.lanzhou.gov.cn/art/2026/1/30/art_264_1677058.html",
+      "name": "兰州市人民政府工作报告（2025）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lanzhou-profile/economy.jsonld",
+      "name": "Lanzhou Economy"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

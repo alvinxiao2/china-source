@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:wulanchabu-industry:investment-policy-hub",
+  "name": "招商政策",
+  "alternateName": "Investment Policies",
+  "description": "乌兰察布市招商引资相关政策文件：按发布日期倒序，含《乌兰察布市推进服务业扩能提质工作方案》（2026-07-10）、《乌兰察布市实施稳岗扩容提质工程的若干措施》（2026-06-13）、《2026年乌兰察布市国民经济和社会发展计划》（2026-03-11）、《乌兰察布市制造业数字化转型试点项目实施方案》（2026-01-19）。",
+  "numberOfItems": 15,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "乌兰察布市人民政府办公室关于印发乌兰察布市推进服务业扩能提质工作方案的通知",
+      "description": "2026-07-10"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市实施稳岗扩容提质工程的若干措施》的通知",
+      "description": "2026-06-13"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "乌兰察布市人民政府关于印发2026年乌兰察布市国民经济和社会发展计划的通知",
+      "description": "2026-03-11"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市制造业数字化转型试点项目实施方案》的通知",
+      "description": "2026-01-19"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "乌兰察布市人民政府关于印发《乌兰察布市网络预约出租汽车经营服务管理实施细则》的通知",
+      "description": "2025-11-14"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "乌兰察布市人民政府办公室关于印发乌兰察布市现代流通战略支点城市建设方案的通知",
+      "description": "2024-05-02"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市关于推动物流高质量发展的实施意见（修订版）》的通知",
+      "description": "2024-04-16"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "乌兰察布市人民政府关于印发乌兰察布市落实《关于促进文旅深度融合推动旅游业高质量发展的意见和打造“旅游四地”实施方案（2023—2025）》的任务清单的通知",
+      "description": "2024-04-10"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "乌兰察布市人民政府办公室关于印发建设国家加工贸易梯度转移重点承接地实施方案的通知",
+      "description": "2024-04-02"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "乌兰察布市人民政府办公室关于印发“原味乌兰察布”农畜产品区域公用品牌建设方案的通知",
+      "description": "2024-02-23"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "乌兰察布市人民政府办公室关于印发乌兰察布市促进大数据服务外包产业发展优惠政策（修订版）的通知",
+      "description": "2023-07-14"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "乌兰察布市人民政府办公室关于印发新建云算力中心项目落地指导意见的通知",
+      "description": "2023-07-13"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市文旅体康养基地建设实施方案》的通知",
+      "description": "2023-06-08"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "乌兰察布市市场监督管理局关于印发《便捷市场准入助力招商引资十二条措施》的通知",
+      "description": "2023-04-12"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "乌兰察布市人民政府办公室关于印发《全国一体化算力网络国家枢纽节点内蒙古枢纽集宁片区发展规划（2023—2025）》的通知",
+      "description": "2023-04-09"
+    }
+  ],
+  "source": "https://www.wulanchabu.gov.cn/zszn/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zszn/index.html",
+  "documentTitle": "招商政策",
+  "documentTitleEn": "Investment Policies",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《招商政策》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "数据取自乌兰察布市人民政府门户「招商政策」栏目页（https://www.wulanchabu.gov.cn/zszn/index.html），文件题名与日期逐字转写。",
+    "本件列源页表格全部 15 条。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "乌兰察布市"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "条目数",
+      "value": "15 条"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "最新文件",
+      "value": "《乌兰察布市推进服务业扩能提质工作方案》2026-07-10"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "算力规划",
+      "value": "《全国一体化算力网络国家枢纽节点内蒙古枢纽集宁片区发展规划（2023—2025）》2023-04-09"
+    }
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/zszn/index.html",
+  "datePublishedBasis": "not-stated"
+}

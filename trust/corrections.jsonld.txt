@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "identifier": "trust:corrections",
+  "url": "https://alvinxiao2.github.io/china-source/trust/corrections.jsonld",
+  "name": "纠错 · Corrections",
+  "alternateName": "China Source Corrections",
+  "inLanguage": "zh-Hans",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isPartOf": {
+    "@type": "WebSite",
+    "url": "https://alvinxiao2.github.io/china-source/",
+    "name": "乾元 · 中国信源"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/",
+    "email": "contact@qianyuan.ltd"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "datePublished": "2026-10-10",
+  "dateChecked": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "description": "中国信源的纠错渠道、处理时限，以及已修正错误的公开记录。来信请注明条目 ID 或 URL 与原文出处。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Source reference",
+      "value": "Self-produced China Source trust page (no external source)"
+    }
+  ],
+  "mainEntity": {
+    "@type": "ContactPage",
+    "name": "纠错受理 / Report a correction",
+    "about": "中国信源纠错渠道与处理时限",
+    "significantLink": "mailto:contact@qianyuan.ltd",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "corrections",
+      "email": "contact@qianyuan.ltd",
+      "url": "https://alvinxiao2.github.io/china-source/trust/corrections.jsonld",
+      "availableLanguage": [
+        "zh-Hans",
+        "en"
+      ]
+    },
+    "additionalProperty": [
+      {
+        "@type": "PropertyValue",
+        "name": "howToReport",
+        "value": "来信 contact@qianyuan.ltd，注明条目 ID / URL 与原文出处（官方页面链接或附件），便于对照核验。"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "ackSla",
+        "value": "受理确认：收到后 3 个工作日内。"
+      },
+      {
+        "@type": "PropertyValue",
+        "name": "resolutionSla",
+        "value": "核验与更正：一般在收到后 5 个工作日内完成对照核验；需向发布机关确认的，时限顺延并回执说明。"
+      }
+    ]
+  },
+  "hasPart": {
+    "@type": "ItemList",
+    "name": "已修正错误公开记录 / Public correction record",
+    "numberOfItems": 0,
+    "itemListElement": [],
+    "description": "当前暂无公开更正记录。每条记录的字段为：date（更正日期）、entityId（条目 ID）、reason（变更原因）、source（原文出处）。"
+  },
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/trust/corrections.jsonld",
+      "name": "纠错 · Corrections"
+    }
+  ],
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "attribution": "引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL."
+}

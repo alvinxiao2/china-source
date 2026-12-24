@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:urumqi-tourism:getting-there",
+  "name": "乌鲁木齐交通到达",
+  "alternateName": "Urumqi Getting There",
+  "description": "据乌鲁木齐市统计局2025年统计公报，全年完成航空旅客吞吐量2917.93万人次，增长5.1%，货邮吞吐量33.14万吨，增长40.6%；公路客运量795.07万人次，下降28.8%，货运量11960.44万吨，增长5.0%，公路运输总周转量155.34亿吨公里，增长8.4%。",
+  "text": [
+    "全年完成航空旅客吞吐量2917.93万人次，比上年增长5.1%；货邮吞吐量33.14万吨，增长40.6%。",
+    "全年完成公路客运量795.07万人次，比上年下降28.8%；货运量11960.44万吨，增长5.0%；完成公路运输总周转量155.34亿吨公里，增长8.4%。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.wlmq.gov.cn/wlmqs/c119359/202604/6070ed21632343cca95db20395862469.shtml",
+  "sourceEn": "https://www.wlmq.gov.cn/wlmqs/c119359/202604/6070ed21632343cca95db20395862469.shtml",
+  "isBasedOn": "https://www.wlmq.gov.cn/wlmqs/c119359/202604/6070ed21632343cca95db20395862469.shtml",
+  "documentTitle": "乌鲁木齐市2025年国民经济和社会发展统计公报（交通）",
+  "documentTitleEn": "Urumqi 2025 Statistical Communique (Transport section)",
+  "documentIssuers": [
+    "乌鲁木齐市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌鲁木齐市统计局（《乌鲁木齐市2025年国民经济和社会发展统计公报（交通）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wlmq.gov.cn/wlmqs/c119359/202604/6070ed21632343cca95db20395862469.shtml",
+      "name": "乌鲁木齐市2025年国民经济和社会发展统计公报（交通）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/urumqi-tourism/getting-there.jsonld",
+      "name": "乌鲁木齐交通到达"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:chongqing-profile:administrative-divisions",
+  "name": "Chongqing District and County Updates",
+  "alternateName": "重庆区县动态",
+  "description": "The Chongqing portal home page gathers updates from several districts and counties. During the 15th Five-Year Plan period, the Liangjiang New Area plans to build over 50 \"15-minute high-quality living service circles\"; Shapingba District has achieved 100% full coverage of smart fire monitoring for high-rise buildings; Qijiang District is comprehensively advancing maintenance and renovation of 31 mountain ponds. Municipal public institutions plan to recruit 166 staff in the fourth quarter of 2026, and district and county institutions plan to recruit 673 in the same period.",
+  "text": [
+    "[Liangjiang New Area] During the 15th Five-Year Plan period, over 50 \"15-minute high-quality living service circles\" are planned; [Yuzhong District] build a safety defence line for people's livelihood rights with credit; [Shapingba District] achieve 100% full coverage of smart fire monitoring for high-rise buildings; [Qijiang District] comprehensively advance maintenance of 31 mountain ponds.",
+    "166 positions! Chongqing municipal public institutions' fourth-quarter 2026 open recruitment announcement; 673 positions! Chongqing district and county public institutions' fourth-quarter 2026 open recruitment announcement."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.cq.gov.cn/",
+  "sourceEn": "https://www.cq.gov.cn/",
+  "isBasedOn": "https://www.cq.gov.cn/",
+  "documentTitle": "重庆市人民政府网 首页",
+  "documentTitleEn": "Chongqing Municipal Government Portal Home",
+  "documentIssuers": [
+    "重庆市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：重庆市人民政府（《重庆市人民政府网 首页》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cq.gov.cn/",
+      "name": "重庆市人民政府网 首页"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/chongqing-profile/administrative-divisions.jsonld",
+      "name": "Chongqing District and County Updates"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

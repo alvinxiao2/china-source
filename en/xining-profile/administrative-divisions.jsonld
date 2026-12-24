@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xining-profile:administrative-divisions",
+  "name": "Xining — Administrative Divisions",
+  "alternateName": "西宁行政区划",
+  "description": "Xining administers the Datong Hui and Tu Autonomous County, Huangyuan County and the districts of Chengdong, Chengzhong, Chengxi, Chengbei and Huangzhong, together with the four industrial parks of the Xining (National) Economic and Technological Development Zone. The city covers 7,606.89 square km, with an urban area of 476.5 square km and a planned built-up area of 118 square km.",
+  "text": [
+    "Xining administers the Datong Hui and Tu Autonomous County, Huangyuan County and the districts of Chengdong, Chengzhong, Chengxi, Chengbei and Huangzhong, together with the four industrial parks of the Xining (National) Economic and Technological Development Zone; the total area is 7,606.89 square km, the urban area 476.5 square km and the planned built-up area 118 square km."
+  ],
+  "datePublished": "2023-08-14",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "translationType": "machine",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.xining.gov.cn/zjxn/xngk/ly/wzjy/202102/t20210201_72938.html",
+  "sourceEn": "https://www.xining.gov.cn/zjxn/xngk/ly/wzjy/202102/t20210201_72938.html",
+  "isBasedOn": "https://www.xining.gov.cn/zjxn/xngk/ly/wzjy/202102/t20210201_72938.html",
+  "documentTitle": "位置境域_西宁市人民政府",
+  "documentTitleEn": "Xining Administrative Divisions — Municipal Government Portal",
+  "documentIssuers": [
+    "西宁市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西宁市人民政府（《位置境域_西宁市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "English text is a machine translation of the official Chinese page; the Chinese original prevails."
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xining.gov.cn/zjxn/xngk/ly/wzjy/202102/t20210201_72938.html",
+      "name": "位置境域_西宁市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xining-profile/administrative-divisions.jsonld",
+      "name": "Xining — Administrative Divisions"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

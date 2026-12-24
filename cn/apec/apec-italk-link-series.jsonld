@@ -1,0 +1,196 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:apec:apec-italk-link-series",
+  "name": "APEC 国际交流人文系列（iTALK / APEC Link）索引",
+  "alternateName": "APEC People-to-People Series (iTALK / APEC Link) Index",
+  "description": "福田 APEC 专区“Videos”栏目发布的 APEC 国际交流人文短视频系列索引：“APEC iTALK”系列（①–⑭）与“APEC Link”系列（①②③④⑤⑦），内容涵盖国际人士访谈、城市结对与文化交流。",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "APEC iTALK ① 国际仲裁员/律师谈 APEC“中国年”机遇（2026-03-25）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "APEC iTALK ② 深圳与新加坡（2026-03-31）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "APEC iTALK ③ “深圳令我惊喜，艺术与 APEC 同等重要”（2026-04-03）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "APEC iTALK ④ 深圳与奥克兰：绿色城市，共同愿景（2026-04-10）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "APEC iTALK ⑤ 以文化沟通人心（2026-05-11）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "APEC iTALK ⑥ 深圳：稳定的东道主（2026-05-13）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "APEC iTALK ⑦ 中俄：共促可持续增长（2026-05-14）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "APEC iTALK ⑧ 迈向亚太自贸区（2026-05-18）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "APEC iTALK ⑨ 没有城市比深圳更适合举办 APEC（2026-05-19）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "APEC iTALK ⑩ 聚焦比亚迪（2026-05-21）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "APEC iTALK ⑪ 拉美记者：向深圳学习（2026-05-25）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "APEC iTALK ⑫ 中马合作（2026-06-02）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "APEC iTALK ⑬ 人工智能连接中国与智利（2026-06-03）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "APEC iTALK ⑭ 根脉、创新与深圳—泰国伙伴关系（2026-08-04）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "APEC Link ① 深圳与温哥华（2026-06-10）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "APEC Link ② 深圳与洛杉矶（2026-06-11）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "APEC Link ③ 深圳与墨西哥（2026-06-23）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "APEC Link ④ 克赖斯特彻奇市长与深圳的绿色之约（2026-06-25）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "APEC Link ⑤ 中俄学生同上一堂建筑课（2026-07-03）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "APEC Link ⑦ 无国界的绿色（2026-08-19）"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/en/apec/videos/content/post_12766604.html",
+  "sourceEn": "https://www.szft.gov.cn/en/apec/videos/content/post_12766604.html",
+  "datePublished": "2026-03-25",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "reviewByDate": "2027-01-14",
+  "documentTitle": "APEC iTALK ①: Intl. arbitrators, lawyer on opportunities in APEC 'China Year'",
+  "documentTitleEn": "APEC iTALK ①: Intl. arbitrators, lawyer on opportunities in APEC 'China Year'",
+  "documentIssuers": [
+    "深圳市福田区人民政府 · APEC 专区（原文署名 Shenzhen Daily）"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市福田区人民政府 · APEC 专区（原文署名 Shenzhen Daily）（《APEC iTALK ①: Intl. arbitrators, lawyer on opportunities in APEC 'China Year'》，https://www.szft.gov.cn/en/apec/videos/content/post_12766604.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12766604.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12766653.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12758382.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12758354.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12774549.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12780285.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12780319.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12797970.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12797990.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12798661.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12806363.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12817604.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12817618.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12924565.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12836342.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12836425.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12862895.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12862922.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12875717.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12963390.html"
+  ],
+  "evidence": [
+    {
+      "fact": "iTALK ①（2026-03-25）",
+      "anchor": "APEC iTALK ①: Intl. arbitrators, lawyer on opportunities in APEC 'China Year'"
+    },
+    {
+      "fact": "APEC Link ⑦“无国界的绿色”（2026-08-19）",
+      "anchor": "APEC Link ⑦: Borderless green"
+    }
+  ],
+  "notes": [
+    "本件为福田 APEC 专区“Videos”栏目的系列索引，非全量名录（iTALK 与 Link 均持续更新）。",
+    "来源页（iTALK ①）发布日期 2026-03-25。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "АТЭС iTALK",
+    "APEC iTALK serie",
+    "أبيك حوار",
+    "APEC iTALK Link series"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szft.gov.cn/en/apec/videos/content/post_12766604.html",
+      "name": "APEC iTALK ①: Intl. arbitrators, lawyer on opportunities in APEC 'China Year'"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/apec-italk-link-series.jsonld",
+      "name": "APEC 国际交流人文系列（iTALK / APEC Link）索引"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

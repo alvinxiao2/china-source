@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:xiongan-profile:folk-customs",
+  "name": "Folk Customs",
+  "alternateName": "民俗",
+  "description": "Folk customs and intangible cultural heritage of Xiongan New Area:on 10 June 2025 the Management Committee of Xiongan New Area released the first batch of district-level representative intangible cultural heritage items;the Baiyangdian area keeps folk customs such as Dragon Boat Festival races (Anxin County held the first Baiyangdian dragon boat race in June 2025).",
+  "numberOfItems": 12,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "The First Batch of Xiongan New Area-Level Intangible Cultural Heritage Representative Items Has Come",
+      "description": "2025-06-13"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "From a Millennium-Old Site to a Future 'Landmark': Cultural Living Water Nourishes the City of the Future",
+      "description": "2025-06-11"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Anxin County of Xiongan New Area Holds the First Baiyangdian Dragon Boat Race",
+      "description": "2025-06-04"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Zongzi Aroma Fills the Xiongdong Area to Welcome the Dragon Boat Festival, Delivering Warmth and Care",
+      "description": "2025-06-01"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "The Dragon Boat Festival 'Top Trend' Takes You on a Hebei 'Zongzi' Campaign",
+      "description": "2025-05-31"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Dancing for a Millennium! Intangible Cultural Heritage Shadow Puppetry Lets You Enjoy the Dragon Boat Festival",
+      "description": "2025-05-31"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Online China Festival · Dragon Boat Festival — Today Is the Dragon Boat Festival, Wishing You Peace and Health!",
+      "description": "2025-05-31"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "The Second Xiongan National Fitness Competition Dragon Boat Challenge Is About to Start",
+      "description": "2025-05-23"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "'May 19 China Tourism Day' New Xiongan Experience",
+      "description": "2025-05-20"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Keeping the Cultural Roots in the Hehuadian Area",
+      "description": "2025-05-07"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Cultural Figures Discuss the Contemporary Resonance of the Hehuadian School",
+      "description": "2025-04-28"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "The Hehuadian School Literature Museum Opens, Adding Another Cultural Name Card to Xiongan New Area",
+      "description": "2025-04-28"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/info/minsu.htm",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.xiongan.gov.cn/info/minsu.htm",
+  "documentTitle": "民俗",
+  "documentTitleEn": "Folk Customs",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"民俗\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "Data taken from the \"Folk Customs\" section page of the official Xiongan website (https://www.xiongan.gov.cn/info/minsu.htm); entry names and dates are transcribed verbatim.",
+    "The intangible heritage list itself is published as image attachments; its item names cannot be transcribed from the text layer, so they are not available."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area, Hebei"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Intangible heritage list",
+      "value": "First batch of district-level representative items, published 10 June 2025"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Folk activities",
+      "value": "Baiyangdian dragon boat races, Dragon Boat Festival customs, shadow-puppet performances"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Cultural venue",
+      "value": "Hehuadian School Literature Museum, opened 26 April 2025"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/info/minsu.htm",
+  "datePublishedBasis": "not-stated"
+}

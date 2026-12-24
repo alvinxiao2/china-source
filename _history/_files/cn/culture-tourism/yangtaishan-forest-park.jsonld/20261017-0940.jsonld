@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:yangtaishan-forest-park",
+  "name": "阳台山森林公园",
+  "description": "阳台山曾用名“羊台山”，2020年6月经深圳市政府批准恢复为“阳台山”。阳台山森林公园位于深圳市西北部，总面积28.57平方公里，位于宝安区、龙华区和南山区的交会处，被誉为“城中氧吧”。大阳台海拔587.1米，有“深圳西部第一峰”之称；小阳台海拔460.7米，两山之间山脊步道相连。公园内有中小型水库5座，山泉溪流20余条；",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "原文出处",
+      "value": "阳台山森林公园（https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12595493.html）"
+    }
+  ],
+  "address": "位于南山区、宝安区和龙华区交会处",
+  "openingHours": "登山道6:00-18:00；广场6:00-22:00；龙华环城绿道（阳台山段）开放时间详见深i绿道",
+  "telephone": "0755-27522408",
+  "source": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12595493.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12595493.html",
+  "documentTitle": "阳台山森林公园",
+  "documentTitleEn": "Yangtaishan Forest Park",
+  "documentIssuers": [
+    "深圳市城市管理和综合执法局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市城市管理和综合执法局（《阳台山森林公园》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12595493.html",
+  "datePublishedBasis": "not-stated"
+}

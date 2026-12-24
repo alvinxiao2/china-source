@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:chongqing-profile:city-profile-intro",
+  "name": "重庆市情概况",
+  "alternateName": "Chongqing Overview",
+  "description": "重庆市政府门户“走进重庆”栏目介绍全市经济运行与历史文化。前三季度，全市生产供给平稳增长，就业物价基本稳定，高质量发展稳步推进，经济运行总体平稳、稳中有进。页面展示审图号为渝S(2025)140号的地图，标注主城都市区、渝东北三峡库区、渝东南武陵山区三大区域。重庆拥有悠久历史文化和光荣革命传统，涌现出众多历史名人。",
+  "text": [
+    "生产供给平稳增长，就业物价基本稳定，高质量发展稳步推进，全市经济运行总体平稳、稳中有进，保持了动能向新、结构向优的态势。",
+    "重庆拥有悠久历史文化和光荣革命传统，古往今来涌现出众多功勋卓著、事迹显赫的历史名人。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.cq.gov.cn/zjcq/#bywh",
+  "sourceEn": "https://www.cq.gov.cn/zjcq/#bywh",
+  "isBasedOn": "https://www.cq.gov.cn/zjcq/#bywh",
+  "documentTitle": "走进重庆",
+  "documentTitleEn": "Getting to Know Chongqing",
+  "documentIssuers": [
+    "重庆市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：重庆市人民政府（《走进重庆》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cq.gov.cn/zjcq/#bywh",
+      "name": "走进重庆"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chongqing-profile/city-profile-intro.jsonld",
+      "name": "重庆市情概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,150 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-profile:overview",
+  "name": "Shenzhen City Overview",
+  "alternateName": "深圳城市介绍",
+  "description": "Shenzhen is a coastal city in southern China, on the east bank of the Pearl River Estuary in southern Guangdong Province, adjacent to Hong Kong.To its east are Daya Bay and Dapeng Bay, to its west the Pearl River Estuary and Lingding Bay; the Shenzhen River connects Hong Kong to the south, and to the north lie Dongguan and Huizhou.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Total area",
+      "value": "1,997.47 square kilometres"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Administrative divisions",
+      "value": "Nine administrative districts (Futian, Luohu, Yantian, Nanshan, Bao'an, Longgang, Longhua, Pingshan, Guangming) and Dapeng New Area; the Shenshan Special Cooperation Zone was inaugurated on 16 December 2018"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Permanent resident population",
+      "value": "18.2485 million (end of year)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "City established",
+      "value": "March 1979"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Special Economic Zone established",
+      "value": "August 1980"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "City trees and flower",
+      "value": "City trees: litchi tree and mangrove; city flower: bougainvillea"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2024 GDP",
+      "value": "3,680.187 billion yuan, third among mainland Chinese cities"
+    }
+  ],
+  "numberOfItems": 13,
+  "hasPart": [
+    {
+      "@id": "shenzhen-profile/geography",
+      "name": "Geography of Shenzhen",
+      "description": "Adjacent to Hong Kong, Shenzhen is a coastal city in southern Guangdong Province located on the east bank of the Pearl River Estuary. To the east of the city are Daya Bay and Dapeng Bay, while the Pearl River Estuary and Lingding Bay lie to its west. Shenzhen River connects Hong Kong to the south, and to the north of Shenzhen are the cities of Dongguan and Huizhou. Its longitude lies between 113.43 and 114.38 degrees east, and its latitude lies between 22.24 and 22.52 degrees north. Covering a total area of 1,997.47 square kilometers, its subtropical monsoon climate brings warmth and plenty of precipitation to the city."
+    },
+    {
+      "@id": "shenzhen-profile/climate",
+      "name": "Climate of Shenzhen",
+      "description": "Shenzhen has a subtropical monsoon climate, with a long summer and a short winter, mild weather, abundant sunshine and ample rainfall. The annual average temperature is 23.3℃; the historic extreme maximum temperature is 38.7℃ and the historic extreme minimum is 0.2℃; January has the lowest average temperature (15.7℃) and July the highest (29.0℃); the average annual sunshine duration is 1,853.0 hours; the average annual precipitation is 1,932.9 mm, with 86% of annual rainfall occurring in the flood season (April to September). Spring weather is changeable, often \"warm then cold,\" with prevailing easterly winds; summer lasts more than six months (average summer length 202 days), with prevailing southerly winds, high temperatures and abundant rain; autumn and winter see prevailing northeast monsoons with dry weather and little rain."
+    },
+    {
+      "@id": "shenzhen-profile/administrative-divisions",
+      "name": "Administrative Divisions of Shenzhen",
+      "description": "Shenzhen has nine administrative districts and one new area: Futian District, Luohu District, Yantian District, Nanshan District, Bao'an District, Longgang District, Longhua District, Pingshan District, Guangming District, and Dapeng New Area. On December 16, 2018, the Shenshan Special Cooperation Zone in Shanwei City was officially inaugurated."
+    },
+    {
+      "@id": "shenzhen-profile/population",
+      "name": "Population of Shenzhen",
+      "description": "By the end of 2025, Shenzhen had 18.2485 million permanent residents, an increase of 259,000 over the end of the previous year. Of these, the urban permanent resident population stood at 18.2096 million, accounting for 99.79% of the permanent resident population."
+    },
+    {
+      "@id": "shenzhen-profile/city-tree-flower",
+      "name": "City Trees and City Flower of Shenzhen",
+      "description": "The city trees of Shenzhen are the litchi tree and the mangrove tree; the city flower is the bougainvillea."
+    },
+    {
+      "@id": "shenzhen-profile/city-establishment",
+      "name": "Establishment of Shenzhen and the Special Economic Zone",
+      "description": "Shenzhen was established in March 1979 and, in August of the following year, was designated as China's first special economic zone. Over the past four decades, Shenzhen has transformed from a small backward border town into a modern and international metropolis, creating a miracle in the history of world development."
+    },
+    {
+      "@id": "shenzhen-profile/baoan-county-history",
+      "name": "Bao'an County's \"Five Establishments and Five Abolitions\" and the Establishment of Shenzhen",
+      "description": "The history of Bao'an County can be traced back to the sixth year of Xianhe in the Eastern Jin Dynasty (331 AD), more than 1,600 years ago. On March 5, 1979, the State Council approved the conversion of Bao'an County into Shenzhen City, with the administrative area of Bao'an County as that of Shenzhen City, under the dual leadership of Guangdong Province and Huiyang Prefecture. In October 1981, Bao'an County was re-established, governing the former Bao'an County area outside the Shenzhen Special Economic Zone. In January 1993, Bao'an County was again abolished and divided into the two municipal districts of Bao'an and Longgang."
+    },
+    {
+      "@id": "shenzhen-profile/place-name-heritage-list",
+      "name": "Shenzhen Place-Name Protection List (First Batch)",
+      "description": "The Shenzhen Municipal Planning and Natural Resources Bureau published the Shenzhen Place-Name Protection List (First Batch) for public comment. A total of 112 place names are proposed for inclusion, assessed under the Regulations on the Administration of Place Names (2022) for long history, rich cultural connotations, and revolutionary or reform-and-opening-up characteristics, and formed through online voting, solicitation of opinions and expert review. They comprise 63 traditional-cultural and historical place names, 17 red (revolutionary) historical place names, and 32 reform-and-opening-up place names. The 112 place names span 7,000 years."
+    },
+    {
+      "@id": "shenzhen-profile/economic-development-data",
+      "name": "Shenzhen's Development Miracle in Statistics",
+      "description": "Over the 45 years, Shenzhen's gross domestic product (GDP) rose from 270 million yuan in 1980 to 3,680.187 billion yuan in 2024, an average annual growth of 18.8% at constant prices, ranking third among mainland Chinese cities. Over the same period, the gross output value of industrial enterprises above designated size rose from 84 million yuan in 1980 to 5,406.445 billion yuan in 2024, an average annual growth of 26.4% on a comparable basis; the industrial added value on a full-caliber basis was 1,240.913 billion yuan in 2024 — both indicators rank first among mainland cities."
+    },
+    {
+      "@id": "shenzhen-profile/reform-pilot-achievements",
+      "name": "Shenzhen's Comprehensive Reform Pilot: 48 Experiences Promoted Nationwide",
+      "description": "In recent years, the National Development and Reform Commission (NDRC) has promoted to the whole country, in three batches, 48 experiences and measures formed by Shenzhen's comprehensive reform pilot. Strengthening business-environment reform, Shenzhen iterates annual work plans for optimizing the business environment in line with market-oriented, law-based and internationalized approaches and World Bank assessment standards, introducing measures such as \"virtual parks,\" \"soaring loans\" and \"park loans.\" At present, Shenzhen has 4.487 million business entities, 586 listed companies at home and abroad, and more than 25,000 national high-tech enterprises."
+    },
+    {
+      "@id": "shenzhen-profile/city-positioning",
+      "name": "Shenzhen's City Positioning and Phased Goals",
+      "description": "In August 2019, the CPC Central Committee and the State Council issued the Guidelines on Supporting Shenzhen in Building a Pilot Demonstration Area of Socialism with Chinese Characteristics, and the city was once again presented with a new major opportunity and a powerful mission. In accordance with the requirements of building \"a model city of high-quality development,\" \"a model city under the rule of law,\" \"a model city of urban civilization,\" \"a beacon for people's wellbeing\" and \"a vanguard of sustainable development,\" Shenzhen is striving to continue to create new and greater miracles. Shenzhen is committed to building a globally influential economic hub by continuously accelerating the construction of an advanced manufacturing center, a technology innovation center, a consumption center, a logistics center and a financial center with global influence. By 2025, Shenzhen will be among the top global cities in terms of economic strength and quality of development ... and will become a modern, international and innovative city. By 2035, Shenzhen's high-quality development will be a national model, and it will lead the world in comprehensive economic competitiveness, becoming an exemplary city for building a modern socialist country. By the middle of this century, Shenzhen will stand out as one of the world's advanced cities and become a global benchmark city with outstanding competitiveness, innovation and influence."
+    },
+    {
+      "@id": "shenzhen-profile/immigrant-culture",
+      "name": "Shenzhen's Immigrant Culture",
+      "description": "Shenzhen's immigrant culture dates back to ancient times. Longgang is known as the \"capital of Hakka in the Pearl River Delta,\" first recorded in the 1783 (48th year of Qianlong) Guishan County Gazetteer, which says a divine dragon soared from Wutong Mountain and landed at \"Longgang Xu.\" Place names such as Niuhu, Sanzhoutian, Duimianhan, Gushu, Hubei, Jia'an, Lanshuibao, Bantianyun, Xihutang, Hehu Xinju, Dawan Shiju and Longtian Shiju are full of rustic flavor, carry the deep affection of villagers for founding their villages without forgetting their ancestral homes, and are a \"living fossil\" for folklore studies."
+    },
+    {
+      "@id": "culture-tourism/global-tourism-destination-city",
+      "name": "Shenzhen Accelerates Building a World-Class City for Sightseeing, Leisure and Vacation",
+      "description": "Released by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports on 2025-12-25. In 2024 Shenzhen received 2.4167 million inbound foreign tourists, up 87.5% year on year; in the first three quarters of 2025 it received 2.2020 million inbound foreign tourists, maintaining 65.5% high growth, with tourism revenue of USD 1.903 billion. In 2025 Shenzhen added 50 thematic premium tourism routes; opened major culture-and-tourism projects such as Qianhai Snow World, Shenzhen Bay Culture Plaza and the Happy Harbour Happy Theatre; launched Shenzhen-Hong Kong and Shenzhen-Macau sea routes under \"Bay Sea Tour\"; developed the Shenzhong Link West Artificial Island culture-and-tourism project; had 18 resource points selected for the provincial industrial-tourism cultivation resource pool, ranking first in the province; and had 10 projects selected in the third batch of Guangdong culture-and-tourism new-format venues. It newly introduced 10 international high-end branded hotels, achieved full coverage of overseas bank card acceptance and \"buy-now-refund\" departure tax refunds, and launched the \"free half-day inbound tour\" and the AI City Travel Card; it is expected to receive 37 million inbound tourists for the year, with foreign tourists up over 40% and international tourism revenue of USD 9.5 billion, up 30%."
+    }
+  ],
+  "source": "https://www.sz.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.sz.gov.cn/",
+  "documentTitle": "深圳概览（深圳政府在线）",
+  "documentTitleEn": "Shenzhen Basics (Shenzhen Government Online)",
+  "documentIssuers": [
+    "Information Office of the Shenzhen Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Information Office of the Shenzhen Municipal People's Government (\"深圳概览（深圳政府在线）\" https://www.sz.gov.cn/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The city overview entries (geography/climate/administrative divisions/population/city trees and flower/city establishment and the SEZ/Bao'an County history/place-name protection list/economic data/comprehensive reform/city positioning/immigrant culture/world-class tourism destination) are taken from Shenzhen Government Online (https://www.sz.gov.cn/) and other public pages and transcribed verbatim.",
+    "Geomorphology and language have no standalone entity yet."
+  ],
+  "datePublishedBasis": "not-stated",
+  "keywords": [
+    "обзор города Шэньчжэнь",
+    "descripción de Shenzhen",
+    "نبذة عن مدينة شنتشن",
+    "Shenzhen City Overview"
+  ]
+}

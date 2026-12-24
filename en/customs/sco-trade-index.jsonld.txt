@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:customs:sco-trade-index",
+  "name": "Trade Index Website of China and SCO Member States",
+  "description": "The \"Trade Index Website of China and SCO Member States\", sponsored by the General Administration of Customs, offers columns including Home, SCO Introduction, Index Data, Compilation Notes, Analysis Reports and Latest News.The homepage shows \"Trade Development Index 26 April 2021\" and notes that \"Iran formally became an SCO member state from July 2023\".It provides Russian (рус) and English language entrances.",
+  "text": [
+    "Homepage columns: Home | SCO Introduction | Index Data | Compilation Notes | Analysis Reports | Latest News.",
+    "The homepage shows \"Trade Development Index 26 April 2021\" and notes: \"Iran formally became an SCO member state from July 2023\".",
+    "Language entrances: рус (Russian), English. Sponsor: General Administration of Customs of the People's Republic of China."
+  ],
+  "source": "http://sco-tradeindex.customs.gov.cn/",
+  "scheme": "http-only",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "http://sco-tradeindex.customs.gov.cn/",
+  "documentTitle": "Trade Index Website of China and SCO Member States (General Administration of Customs of the PRC)",
+  "documentTitleEn": "Trade Index Website of China and SCO Member States (General Administration of Customs of the PRC)",
+  "documentIssuers": [
+    "中华人民共和国海关总署"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 中华人民共和国海关总署 (Trade Index Website of China and SCO Member States (General Administration of Customs of the PRC))\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "scheme:\"http-only\" — this government site is currently reachable over HTTP only (HTTPS unavailable), so source records the http address.",
+    "Entry-level: the site is a trade index release platform; this item records only the column structure and homepage-visible information; index data and analysis reports were not fetched page by page.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "evidence": [
+    {
+      "fact": "中国对上合组织成员国贸易指数网",
+      "anchor": "中国对上合组织成员国贸易指数网"
+    },
+    {
+      "fact": "注：伊朗自2023年7月起正式成为上合组织成员国",
+      "anchor": "注：伊朗自2023年7月起正式成为上合组织成员国"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://sco-tradeindex.customs.gov.cn/",
+      "name": "Trade Index Website of China and SCO Member States (General Administration of Customs of the PRC)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/customs/sco-trade-index.jsonld",
+      "name": "Trade Index Website of China and SCO Member States"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

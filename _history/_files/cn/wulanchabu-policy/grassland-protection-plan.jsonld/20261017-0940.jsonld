@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-policy:grassland-protection-plan",
+  "name": "乌兰察布市人民政府办公室关于印发乌兰察布市草原保护与建设利用规划（2021-2025年）的通知",
+  "alternateName": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Ulanqab City Grassland Protection, Construction and Utilization Plan (2021-2025)",
+  "description": "乌兰察布市人民政府办公室2023年2月印发，文末落款2023年1月31日，《规划》经市人民政府2023年第1次常务委员会审议通过。规划期为2021—2025年，以草原生态保护和修复为主线；根据国土三调数据，全市草地总面积5106.43万亩，占国土面积的62.51%，力争到2025年全市草原综合植被盖度持续稳定在37%左右。",
+  "text": [
+    "乌兰察布市人民政府办公室关于印发乌兰察布市草原保护与建设利用规划（2021-2025年）的通知（乌兰察布市人民政府办公室 2023年1月31日）",
+    "力争到2025年，退化、沙化、盐渍化草原得到有效治理和修复，草畜平衡基本实现，全市草原综合植被盖度持续稳定在37%左右，草原生态功能和生产功能显著提升。"
+  ],
+  "datePublished": "2023-02-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "planPeriod": {
+    "start": "2021",
+    "end": "2025"
+  },
+  "source": "https://www.wulanchabu.gov.cn/gfxwj/1397651.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/gfxwj/1397651.html",
+  "documentTitle": "乌兰察布市人民政府办公室关于印发乌兰察布市草原保护与建设利用规划（2021-2025年）的通知",
+  "documentTitleEn": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Ulanqab City Grassland Protection, Construction and Utilization Plan (2021-2025)",
+  "documentIssuers": [
+    "乌兰察布市人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府办公室（《乌兰察布市人民政府办公室关于印发乌兰察布市草原保护与建设利用规划（2021-2025年）的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/gfxwj/1397651.html"
+}

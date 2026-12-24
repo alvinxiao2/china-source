@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:nanning-profile:administrative-divisions",
+  "name": "行政区划",
+  "alternateName": "Administrative Divisions",
+  "description": "南宁市文旅发布会披露文化资源家底：全市拥有不可移动文物760余处、历史文化街区6片、历史建筑155处、中国历史文化名村3个、中国传统村落10个、广西历史文化名镇2个、广西历史文化名村6个、广西传统村落31个；《南宁市历史文化街区和历史建筑保护条例》于2026年1月正式施行。",
+  "text": [
+    "截至目前，南宁市拥有不可移动文物760余处、历史文化街区6片、历史建筑155处、中国历史文化名村3个、中国传统村落10个、广西历史文化名镇2个、广西历史文化名村6个、广西传统村落31个……资源家底日益厚实。",
+    "《南宁市历史文化街区和历史建筑保护条例》于2026年1月正式施行，对标国家评定标准，加快编制历史文化名城、历史文化街区等相关保护规划。"
+  ],
+  "datePublished": "2026-11-03",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nanning.gov.cn/jdhy/xwfbh/zflxxwfbh/2026zfyear/t6757879.html",
+  "sourceEn": "https://www.nanning.gov.cn/jdhy/xwfbh/zflxxwfbh/2026zfyear/t6757879.html",
+  "isBasedOn": "https://www.nanning.gov.cn/jdhy/xwfbh/zflxxwfbh/2026zfyear/t6757879.html",
+  "documentTitle": "文化广电和旅游局新闻发布会",
+  "documentTitleEn": "Press Conference of the Culture, Radio, Television and Tourism Bureau",
+  "documentIssuers": [
+    "南宁市文化广电和旅游局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南宁市文化广电和旅游局（《文化广电和旅游局新闻发布会》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nanning.gov.cn/jdhy/xwfbh/zflxxwfbh/2026zfyear/t6757879.html",
+      "name": "文化广电和旅游局新闻发布会"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/nanning-profile/administrative-divisions.jsonld",
+      "name": "行政区划"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

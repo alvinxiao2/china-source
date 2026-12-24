@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "identifier": "place:en:culture-tourism:shenzhen-talent-park",
+  "inLanguage": "en",
+  "name": "Shenzhen Talent Park",
+  "description": "Shenzhen Talent Park is located in the Houhai area of Nanshan District, adjacent to the \"dual core\" of the Guangdong-Hong Kong-Macao Greater Bay Area and the Shenzhen Bay Super Headquarters Base; it is the first municipal park in China themed on \"talent\", covering 770,000 square metres including 300,000 square metres of water, and opened on 1 November 2017.",
+  "address": "No. 3329 Keyuan South Road, Weilan Haian Community, Yuehai Subdistrict, Nanshan District, Shenzhen",
+  "telephone": "0755-86571987",
+  "source": "https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12595660.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12595660.html",
+  "documentTitle": "Shenzhen Talent Park",
+  "documentTitleEn": "Shenzhen Talent Park",
+  "alternateName": "深圳人才公园",
+  "documentIssuers": [
+    "Urban Management and Comprehensive Law Enforcement Bureau of Shenzhen Municipality"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. Transport: 580 m from Dengliang Metro Station exit C, about a 10-minute walk."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Urban Management and Comprehensive Law Enforcement Bureau of Shenzhen Municipality (\"Shenzhen Talent Park\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12595660.html",
+  "datePublishedBasis": "not-stated"
+}

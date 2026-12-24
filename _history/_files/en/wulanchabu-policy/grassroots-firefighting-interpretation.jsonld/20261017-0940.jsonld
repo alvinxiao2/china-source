@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-policy:grassroots-firefighting-interpretation",
+  "name": "Policy Interpretation of the \"Several Measures on Strengthening Community-Level Firefighting Work\"",
+  "alternateName": "《关于加强基层消防工作的若干措施》政策解读",
+  "description": "Published by the General Office of Ulanqab Municipal People's Government in August 2026 as the policy interpretation of the Several Measures on Strengthening Community-Level Firefighting Work.The Measures are formulated in accordance with the Opinions of the General Office of the State Council on Strengthening Community-Level Firefighting Work (Guo Ban Fa [2026] No.",
+  "text": [
+    "Policy Interpretation of the \"Several Measures on Strengthening Community-Level Firefighting Work\" (General Office of Ulanqab Municipal People's Government, August 18, 2026)",
+    "The Measures propose 21 specific measures in four dimensions, which can be summarized as \"tightening one responsibility system, building two forces, optimizing three types of supervision, and improving four safeguards.\""
+  ],
+  "datePublished": "2026-08-18",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/zcjd/2022691.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zcjd/2022691.html",
+  "documentTitle": "《关于加强基层消防工作的若干措施》政策解读",
+  "documentTitleEn": "Policy Interpretation of the \"Several Measures on Strengthening Community-Level Firefighting Work\"",
+  "documentIssuers": [
+    "General Office of Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of Ulanqab Municipal People's Government (\"《关于加强基层消防工作的若干措施》政策解读\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/zcjd/2022691.html"
+}

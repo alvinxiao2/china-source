@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:nanchang-tourism:scenic-representative",
+  "name": "Nanchang Representative Scenic Areas",
+  "alternateName": "南昌代表性景区",
+  "description": "According to the Nanchang municipal government 'Heroic City' page, the Han Dynasty Haihun Principality site is a national key cultural relic protection unit composed of the Zijincheng city site, the Jundunyuan western tomb group and the southern tomb group; it is the largest, best preserved, most complete and richest such Han marquisate capital settlement discovered in China. The Anyi ancient village cluster is 60 kilometres from Nanchang, 35 kilometres from Changbei Airport and 110 kilometres from Mount Lu, formed by the natural villages of Luotian, Shuinan and Jingtang.",
+  "text": [
+    "The Nanchang Han Dynasty Haihun Principality site is a national key cultural relic protection unit, composed of the Zijincheng city site, the Jundunyuan western tomb group and the southern tomb group; it is the typical capital-settlement site of a Han dynasty marquisate discovered in China, with the largest area, best preservation, most complete layout and richest connotations.",
+    "The Anyi ancient village cluster lies at the southern foot of Xishan in Nanchang, in Shibi Town, Anyi County, 60 kilometres from Nanchang, 35 kilometres from Changbei Airport and 110 kilometres from Mount Lu, formed by the natural villages of Luotian, Shuinan and Jingtang."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nc.gov.cn/ncszf/yxcn/2021_yxc.shtml",
+  "sourceEn": "https://www.nc.gov.cn/ncszf/yxcn/2021_yxc.shtml",
+  "isBasedOn": "https://www.nc.gov.cn/ncszf/yxcn/2021_yxc.shtml",
+  "documentTitle": "英雄城",
+  "documentTitleEn": "Heroic City (Nanchang Municipal Government)",
+  "documentIssuers": [
+    "南昌市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南昌市人民政府（《英雄城》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nc.gov.cn/ncszf/yxcn/2021_yxc.shtml",
+      "name": "英雄城"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanchang-tourism/scenic-representative.jsonld",
+      "name": "Nanchang Representative Scenic Areas"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

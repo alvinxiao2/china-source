@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:gov-work-report-2026",
+  "name": "2026 Government Work Report",
+  "alternateName": "2026年政府工作报告",
+  "description": "The 2026 Government Work Report of Ulanqab City,delivered by Mayor Liu Haiquan on January 21,2026 at the Sixth Session of the Fifth Ulanqab Municipal People's Congress. The report reviews the work of 2025 and the 14th Five-Year Plan period and sets out the next steps:in 2025 the gross regional product reached 126.03 billion yuan,up 4.8%.",
+  "text": [
+    "GOVERNMENT WORK REPORT",
+    "— Delivered on January 21, 2026 at the Fifth Ulanqab Municipal People's Congress",
+    "Sixth Session",
+    "by Mayor Liu Haiquan",
+    "Fellow Deputies:",
+    "On behalf of the Municipal People's Government, I now report our work to the Congress for your deliberation, and I also invite members of the Municipal CPPCC Committee and other attendees to offer opinions.",
+    "Review of Work in 2025 and during the 14th Five-Year Plan Period",
+    "The just-concluded 2025 was a very extraordinary year in Ulanqab's development history. Facing a complex external environment and arduous tasks of reform, development and stability, we took Xi Jinping Thought on Socialism with Chinese Characteristics for a New Era as our guide, thoroughly implemented the spirit of the 20th CPC National Congress and its successive plenary sessions and of the Central Economic Work Conference, deeply studied, understood and practiced the spirit of General Secretary Xi Jinping's series of important speeches and instructions on Inner Mongolia, and fully implemented the decisions and arrangements of the CPC Central Committee and the State Council and the requirements of the Party Committee and Government of the autonomous region. Under the strong leadership of the Municipal Party Committee, with forging a strong sense of community for the Chinese nation as the main line, we strengthened confidence, worked earnestly, pooled our strength and strove hard, unswervingly promoted high-quality development, and fairly well completed all targets and tasks."
+  ],
+  "datePublished": "2026-01-21",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/bj/1926813.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/bj/1926813.html",
+  "documentTitle": "2026年政府工作报告",
+  "documentTitleEn": "2026 Government Work Report",
+  "documentIssuers": [
+    "Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: Ulanqab Municipal People's Government (\"2026年政府工作报告\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; the official original prevails.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "The text field is an excerpt of the report's body; see the source for the full text."
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/bj/1926813.html"
+}

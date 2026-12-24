@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:customs:customs-clearance-guides",
+  "name": "List of Key Shenzhen Customs Service Guides (Express Operators / Warehousing Enterprises / Processing Trade Jurisdiction Adjustment / Enterprise Administration and Inspection)",
+  "description": "Several service guides published under Shenzhen Customs' \"Service Guide\" sub-columns. The \"Articles Clearance\" column has only one entry measured (Guide for the Registration and Deregistration of Inward/Outward Express Operators);\"Port Supervision\" contains the Guide for the Registration of Warehousing Enterprises for Customs-Supervised Goods;.",
+  "numberOfItems": 5,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shenzhen Customs Guide for Handling the Adjustment of the Competent Customs for Processing Trade Business",
+      "description": "Published 2026-08-31 14:20, source: Shenzhen Customs; body is an image, text not retrieved. URL: http://shenzhen.customs.gov.cn/shenzhen_customs/2026-09/09/article_2026090916450679231.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guide for the Registration and Deregistration of Inward/Outward Express Operators",
+      "description": "Listed under the \"Articles Clearance\" column (which has only this one entry measured). Column URL: http://shenzhen.customs.gov.cn/shenzhen_customs/zwfw/511720/3797164/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Guide for the Registration of Warehousing Enterprises for Customs-Supervised Goods",
+      "description": "Listed under the \"Port Supervision\" column. Column URL: http://shenzhen.customs.gov.cn/shenzhen_customs/zwfw/511720/kajg24/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "\"Voluntary Disclosure Online Declaration\" Service Guide",
+      "description": "Enterprise Administration and Inspection column, dated 2023-09-12. Column URL: http://shenzhen.customs.gov.cn/shenzhen_customs/zwfw/511720/511727/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Enterprise Credit Status Certificate Service Guide",
+      "description": "Enterprise Administration and Inspection column, dated 2023-09-12. Column URL: http://shenzhen.customs.gov.cn/shenzhen_customs/zwfw/511720/511727/index.html"
+    }
+  ],
+  "source": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-09/09/article_2026090916450679231.html",
+  "datePublished": "2026-09-09",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished source",
+      "value": "Stated on the source page: 2026-09-09 (http://shenzhen.customs.gov.cn/shenzhen_customs/2026-09/09/article_2026090916450679231.html)"
+    }
+  ],
+  "sourceEn": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-09/09/article_2026090916450679231.html",
+  "documentTitle": "Shenzhen Customs Guide for Handling the Adjustment of the Competent Customs for Processing Trade Business (and Service Guide Columns)",
+  "documentTitleEn": "Shenzhen Customs Guide for Handling the Adjustment of the Competent Customs for Processing Trade Business (and Service Guide Columns)",
+  "documentIssuers": [
+    "中华人民共和国深圳海关"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 中华人民共和国深圳海关 (Shenzhen Customs Guide for Handling the Adjustment of the Competent Customs for Processing Trade Business (and Service Guide Columns))\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "This government site is currently available over HTTP only (HTTPS unavailable), so the source is recorded as the http address.",
+    "Degraded to entry-level: the body of the Processing Trade Jurisdiction Adjustment Guide is a single image on the source page (no extractable text); the express operator and warehousing enterprise guides are only listed by column pages and their bodies were not fetched separately.",
+    "The Enterprise Administration and Inspection column page is **not a JS shell** (measured: it lists two guides — Voluntary Disclosure Online Declaration and Enterprise Credit Status Certificate, both 2023-09-12); the dedicated AEO Advanced Certification page remains unfindable (see the AEO item).",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "verificationStatus": "unverified",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-09/09/article_2026090916450679231.html",
+      "name": "Shenzhen Customs Guide for Handling the Adjustment of the Competent Customs for Processing Trade Business (and Service Guide Columns)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/customs/customs-clearance-guides.jsonld",
+      "name": "List of Key Shenzhen Customs Service Guides (Express Operators / Warehousing Enterprises / Processing Trade Jurisdiction Adjustment / Enterprise Administration and Inspection)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

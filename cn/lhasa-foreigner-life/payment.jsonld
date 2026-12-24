@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:lhasa-foreigner-life:payment",
+  "name": "拉萨入境支付便利化",
+  "alternateName": "Inbound Payment Convenience in Lhasa",
+  "description": "当前，入境支付的\"丝滑\"场景在拉萨已经成为常态，\"外卡内绑\"和\"外包内用\"的覆盖增强了入境游客在拉萨消费的便利度与体验感。中国人民银行西藏自治区分行数据显示，截至今年3月末，西藏1392户重点商户完成了外卡受理设备改造，重点商户境外银行卡受理覆盖率达100%。在拉萨贡嘎国际机场的\"即买即退\"集中退付点，海关验核效率大幅提升，平均耗时仅10分钟。近日，在西藏自治区拉萨市城关区八廓街的手工地毯摊位前，新加坡游客莎拉掏出Visa卡轻触POS机，货款到账提示音随即响起。",
+  "text": [
+    "当前，入境支付的“丝滑”场景在拉萨已经成为常态。“外卡内绑”和“外包内用”的覆盖，增强了入境游客在拉萨消费的便利度与体验感。",
+    "中国人民银行西藏自治区分行数据显示，截至今年3月末，西藏1392户重点商户完成了外卡受理设备改造，重点商户境外银行卡受理覆盖率达100%。",
+    "在拉萨贡嘎国际机场的“即买即退”集中退付点，海关验核效率大幅提升，平均耗时仅10分钟。",
+    "近日，在西藏自治区拉萨市城关区八廓街的手工地毯摊位前，新加坡游客莎拉掏出Visa卡轻触POS机，货款到账提示音随即响起。"
+  ],
+  "datePublished": "2025-07-02",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/xz/202507/t20250702_960934.html",
+  "sourceEn": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/xz/202507/t20250702_960934.html",
+  "isBasedOn": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/xz/202507/t20250702_960934.html",
+  "documentTitle": "中华人民共和国文化和旅游部",
+  "documentTitleEn": "Ministry of Culture and Tourism of the People's Republic of China",
+  "documentIssuers": [
+    "文化和旅游部"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：文化和旅游部（《中华人民共和国文化和旅游部》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/xz/202507/t20250702_960934.html",
+      "name": "中华人民共和国文化和旅游部"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lhasa-foreigner-life/payment.jsonld",
+      "name": "拉萨入境支付便利化"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "verificationStatus": "unverified"
+}

@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:culture-tourism:foreigner-guide-shenzhen",
+  "name": "《外籍人士服务手册》Foreigner's Guide to Shenzhen",
+  "description": "深圳市人民政府外事办公室发布的《外籍人士服务手册》（Foreigner's Guide to Shenzhen），面向来深外籍人士提供在深工作与生活的官方服务指引：安居乐业部分涵盖抵深落地、实用APP、支付方式、交通、住房、日常用品、教育、医疗、紧急电话；",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "原文出处",
+      "value": "外籍人士服务手册 Foreigner's Guide to Shenzhen（https://fao.sz.gov.cn/ztzl/gjhcsjs/content/post_1173727.html）"
+    }
+  ],
+  "numberOfItems": 4,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "一、活力深圳（Dynamic Shenzhen）：简介。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "二、安居乐业（Ease Your Work and Life）——在深圳生活：抵达深圳、实用APP、支付方式、交通、住房、日常用品、教育、医疗、紧急电话。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "三、畅玩（Out for Fun）——探索深圳：旅行指南、自然风光、城市地标、文化热点、体育场馆、国际活动、购物天堂、离境退税、美食、城市观光巴士线路。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "四、本地信息（Local Information）：i深圳APP（多语种版）、EyeShenzhen多语种门户、深圳政府在线、Shenzhen Daily、深圳频道、深圳外事、深圳国际化街区。"
+    }
+  ],
+  "hasPart": [
+    {
+      "@type": "DigitalDocument",
+      "name": "深圳外籍人士服务手册（英语）.pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98048/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "深圳外籍人士服务手册（法语）.pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98049/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "深圳外籍人士服务手册（葡语）.pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98050/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "深圳外籍人士服务手册（阿语）.pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98052/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "深圳外籍人士服务手册（韩语）.pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98047/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "深圳外籍人士服务手册（西语）.pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98053/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "深圳外籍人士服务手册（德语）.pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98051/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "深圳外籍人士服务手册（俄语）.pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98045/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "深圳外籍人士服务手册（日语）.pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98046/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    }
+  ],
+  "source": "https://fao.sz.gov.cn/ztzl/gjhcsjs/content/post_1173727.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://fao.sz.gov.cn/ztzl/gjhcsjs/content/post_1173727.html",
+  "documentTitle": "外籍人士服务手册 Foreigner's Guide to Shenzhen",
+  "documentTitleEn": "Foreigner's Guide to Shenzhen",
+  "documentIssuers": [
+    "深圳市人民政府外事办公室"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府外事办公室（《外籍人士服务手册 Foreigner's Guide to Shenzhen》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://fao.sz.gov.cn/ztzl/gjhcsjs/content/post_1173727.html",
+  "datePublishedBasis": "not-stated"
+}

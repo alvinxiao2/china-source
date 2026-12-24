@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-tech:ethics-governance",
+  "name": "Shenzhen Implementation Plan on Strengthening Science and Technology Ethics Governance (based on the policy interpretation)",
+  "description": "To improve the institutional mechanisms for science and technology ethics governance in Shenzhen and raise its capacity, and to accelerate the building of a multi-party, collaborative ethics governance responsibility system, the General Office of the Shenzhen Municipal People's Government issued the Implementation Plan of Shenzhen Municipality on Strengthening the Governance of Science and Technology Ethics (Shen Fu Ban Han [2024] No. 72). The Plan follows the governance requirements of \"ethics first, law-based and rule-based, agile governance, rooted in national conditions, open cooperation\", sets out departmental responsibilities, incorporates S&T ethics into annual work plans and manages it on a regular basis, and deploys four tasks: improving the ethics governance system, strengthening ethics review and supervision, carrying out ethics publicity and education, and promoting ethics research and exchange. Responsibilities: matters involving municipal science and technology programme projects and AI-related research activities are led by the Shenzhen Science and Technology Innovation Bureau; matters involving the education system are led by the Municipal Education Bureau; matters involving AI-related industries are led by the Municipal Bureau of Industry and Information Technology; and matters involving life sciences and medical research involving humans in medical and health institutions are led by the Municipal Health Commission. The municipal S&T authority leads the building of a regional S&T ethics platform to conduct ethics review for units that cannot set up their own ethics (review) committees, and explores the establishment of a Shenzhen-Hong Kong-Macao regional collaborative review mechanism; schools with the necessary conditions are encouraged to carry out S&T ethics education.",
+  "industry": [
+    "AI",
+    "biotech"
+  ],
+  "text": [
+    "To improve the institutional mechanisms for science and technology ethics governance in Shenzhen, raise its capacity, and accelerate the building of a multi-party, collaborative ethics governance responsibility system, the General Office of the Municipal Government issued the Implementation Plan of Shenzhen Municipality on Strengthening the Governance of Science and Technology Ethics (hereinafter the Implementation Plan), which is interpreted as follows.",
+    "The Implementation Plan follows the governance requirements of \"ethics first, law-based and rule-based, agile governance, rooted in national conditions, open cooperation\", sets out departmental responsibilities, incorporates S&T ethics into annual work plans and manages it on a regular basis.",
+    "Matters involving municipal science and technology programme projects and AI-related research activities are led by the Shenzhen Science and Technology Innovation Bureau; matters involving the education system are led by the Municipal Education Bureau; matters involving AI-related industries are led by the Municipal Bureau of Industry and Information Technology; and matters involving life sciences and medical research involving humans in medical and health institutions are led by the Municipal Health Commission.",
+    "Scientific and technological innovation entities shall, according to their actual circumstances, establish their own S&T ethics (review) committees; where the research involves sensitive content in key fields such as life sciences, medicine and artificial intelligence, an S&T ethics (review) committee shall be established and registered on the national S&T ethics management information registration platform as required.",
+    "Before carrying out scientific and technological activities, an S&T ethics risk assessment or review shall be conducted; activities involving humans or laboratory animals shall be reviewed and approved by the entity's S&T ethics (review) committee as required, and research involving activities on the List of Scientific and Technological Activities Requiring Ethics Review Re-check shall be re-checked on the municipal regional S&T ethics platform.",
+    "Institutions with the necessary conditions are supported in exploring the establishment of a Shenzhen-Hong Kong-Macao regional collaborative ethics review mechanism.",
+    "S&T ethics education shall be an important part of undergraduate and postgraduate education in relevant disciplines, and higher education institutions are encouraged to offer compulsory (optional) S&T ethics courses. ... Schools at the primary and secondary levels with the necessary conditions are encouraged to carry out S&T ethics education."
+  ],
+  "source": "https://stic.sz.gov.cn/xxgk/zcfg/zcjd/content/post_11969421.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://stic.sz.gov.cn/xxgk/zcfg/zcjd/content/post_11969421.html",
+  "documentTitle": "Policy Interpretation of the Implementation Plan of Shenzhen Municipality on Strengthening the Governance of Science and Technology Ethics",
+  "documentTitleEn": "Policy Interpretation of the Implementation Plan of Shenzhen Municipality on Strengthening the Governance of Science and Technology Ethics",
+  "documentIssuers": [
+    "深圳市人民政府办公厅",
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市人民政府办公厅; 深圳市科技创新局 (Policy Interpretation of the Implementation Plan of Shenzhen Municipality on Strengthening the Governance of Science and Technology Ethics)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Downgrade note: the full text of the original Implementation Plan of Shenzhen Municipality on Strengthening the Governance of Science and Technology Ethics (Shen Fu Ban Han [2024] No. 72, issued by the General Office of the Municipal Government) was not found on .gov.cn official sites; the full original text is not included on this site. This item follows the policy interpretation of the Shenzhen Science and Technology Innovation Bureau (source page published 2025-01-20).",
+    "Related (S&T ethics supervision of municipal science and technology programme projects): Notice of the Shenzhen Science and Technology Innovation Bureau on Strengthening the Supervision of Science and Technology Ethics for Municipal Science and Technology Programme Projects (https://stic.sz.gov.cn/xxgk/tzgg/content/post_12180045.html, 2025-05-16). Key points: for sensitive fields, experts shall be organised to conduct an ethics risk assessment when preparing project guidelines; for projects involving S&T ethics review, the project leader and the undertaking unit shall sign an S&T ethics commitment before project approval; an initial review approval from the ethics (review) committee must be provided at application, failing which the Bureau will not approve the project; activities on the list-managed catalogue must be submitted for re-check at the time of public notice prior to approval, and may only proceed after approval; undertaking units shall register on the national S&T ethics management information registration platform within 30 days of obtaining ethics review approval; units without an ethics (review) committee shall entrust, in writing, a competent institution to conduct review, register within 30 days of establishment, and file within 3 months of establishment for committees concerning life sciences and medical research involving humans; follow-up review intervals shall generally not exceed 12 months, and 6 months for list-managed activities; any violation of S&T ethics requirements in applying for municipal science and technology programme projects, science and technology awards and honorary titles triggers a \"one-vote veto\" by the Bureau.",
+    "Related (regional platform): the Shenzhen Regional Science and Technology Ethics Service Platform was officially launched (https://stic.sz.gov.cn/xxgk/gzyw/content/post_12697183.html, 2026-03-23). In December 2025 the Construction Plan for the Shenzhen Regional Science and Technology Ethics Service Platform was issued, establishing the platform on the Shenzhen PKU-HKUST Medical Center, focusing on key fields such as medicine, life sciences and artificial intelligence with four core functions: ethics review, risk monitoring and early warning, education and publicity, and research and consulting services.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/xxgk/zcfg/zcjd/content/post_11969421.html",
+  "datePublishedBasis": "not-stated"
+}

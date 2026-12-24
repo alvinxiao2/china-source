@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:lg-education",
+  "name": "深圳市龙岗区教育局",
+  "alternateName": "Education Bureau of Longgang District, Shenzhen",
+  "description": "深圳市龙岗区教育局是龙岗区政府工作部门，为正处级，与中共深圳市龙岗区委教育工作委员会合署办公，主管全区学前教育、基础教育、职业教育与成人教育、民办教育与社会力量办学，并承担教育督导、学校安全、校外教育培训监管等职责。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市龙岗区教育局"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "机构性质",
+      "value": "龙岗区政府工作部门，正处级，与中共深圳市龙岗区委教育工作委员会合署办公"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "内设机构",
+      "value": "办公室（工委办公室）、纪检审计科、基础教育与德育科、高等与职业成人教育科、社会力量办学管理科（审批服务科）、学前教育科、安全管理科、校外教育培训监管科"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "直属机构",
+      "value": "区教育财务审计中心、区智慧教育中心、区学校规划建设中心、区教育考试中心、党群事务中心"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "工作动态示例",
+      "value": "新增近 2 万公办学位；港中大（深圳）启动人工智能理学硕士招生；「龙高样本」亮相华为全联接大会 2026；龙岗区民办学校 2025 年度检查公告"
+    }
+  ],
+  "url": "https://www.lg.gov.cn/bmzz/jyj/",
+  "source": "https://www.lg.gov.cn/bmzz/jyj/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.lg.gov.cn/bmzz/jyj/",
+  "documentTitle": "龙岗区教育局-机构概况",
+  "documentTitleEn": "Education Bureau of Longgang District - Institutional Profile",
+  "documentIssuers": [
+    "深圳市龙岗区教育局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市龙岗区教育局（《龙岗区教育局-机构概况》 https://www.lg.gov.cn/bmzz/jyj/）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "机构性质、内设机构、直属机构取自龙岗区教育局「机构概况」页，逐字转写。",
+    "工作动态示例取自同站工作动态与通知公告栏。"
+  ],
+  "isBasedOn": "https://www.lg.gov.cn/bmzz/jyj/",
+  "datePublishedBasis": "not-stated"
+}

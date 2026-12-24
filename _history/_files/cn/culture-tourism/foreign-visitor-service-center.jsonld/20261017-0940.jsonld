@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:culture-tourism:foreign-visitor-service-center",
+  "name": "境外来宾一站式综合服务中心（深圳机场 / 深圳湾口岸）",
+  "description": "深圳宝安国际机场与深圳湾口岸设立外籍人员一站式综合服务中心（简称“综合服务中心”），由市委外办牵头，中国人民银行深圳市分行联合深圳市文化广电旅游体育局、市交通运输局、市通信管理局、深圳边检、市口岸办、深圳机场（集团）等建设。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "原文出处",
+      "value": "外籍人士来深畅享便捷支付（https://wtl.sz.gov.cn/xxgk/qt/gzdt/content/post_12114283.html）"
+    }
+  ],
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "机场网点：深圳宝安国际机场综合服务中心落地于机场 T3 航站楼国际航班到达出口东侧，运营时间为 7×24 小时。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "口岸网点：深圳湾口岸综合服务中心落地于口岸旅检大楼入境厅外侧连廊处，运营时间与口岸通关时间保持一致（6:00-24:00）。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "支付板块服务：提供支付服务咨询、移动支付 APP 协助下载，以及外卡取现、外币兑换、零钱包兑换引导等多元支付服务。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "文旅板块服务：文旅咨询导览、路线规划、方案制定、票务代订、开展城市文旅宣传等文旅服务。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "通讯/交通/移民事务板块服务：手机 SIM 卡销售、通讯业务咨询；深圳通等交通卡销售、充值及退卡、交通出行咨询；出入境业务咨询、停居留政策解读、移民辅导、涉外法律宣讲等。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "深圳宝安国际机场一站式综合服务中心（T3 航站楼）"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "深圳湾口岸一站式综合服务中心"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "境外来宾综合服务中心五大板块柜台"
+    }
+  ],
+  "totalTime": "机场网点 7×24 小时；深圳湾口岸网点 6:00-24:00（与口岸通关时间一致）",
+  "estimatedCost": "官方原文未列明，建议以当地办理机构实时信息为准",
+  "source": "https://wtl.sz.gov.cn/xxgk/qt/gzdt/content/post_12114283.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://wtl.sz.gov.cn/xxgk/qt/gzdt/content/post_12114283.html",
+  "documentTitle": "外籍人士来深畅享便捷支付",
+  "documentTitleEn": "Foreign Visitors Enjoy Convenient Payment in Shenzhen",
+  "documentIssuers": [
+    "深圳市文化广电旅游体育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市文化广电旅游体育局（《外籍人士来深畅享便捷支付》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://wtl.sz.gov.cn/xxgk/qt/gzdt/content/post_12114283.html",
+  "datePublishedBasis": "not-stated"
+}

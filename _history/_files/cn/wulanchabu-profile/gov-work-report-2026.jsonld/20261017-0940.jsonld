@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-profile:gov-work-report-2026",
+  "name": "2026年政府工作报告",
+  "alternateName": "2026 Government Work Report",
+  "description": "2026年乌兰察布市政府工作报告，由市长刘海泉于2026年1月21日在乌兰察布市第五届人民代表大会第六次会议上作报告。报告回顾2025年和「十四五」时期工作并提出下一步工作安排：2025年地区生产总值完成1260.3亿元、增长4.8%，「十四五」期间地区生产总值年均增长5.8%。",
+  "text": [
+    "政 府 工 作 报 告",
+    "——2026年1月21日在乌兰察布市第五届",
+    "人民代表大会第六次会议上",
+    "市长 刘海泉",
+    "各位代表：",
+    "现在，我代表市人民政府向大会报告工作，请予审议，并请市政协委员和其他列席人员提出意见。",
+    "2025年和“十四五”时期工作回顾",
+    "刚刚过去的2025年，是乌兰察布发展历程中很不平凡的一年，面对错综复杂的外部环境和艰巨繁重的改革发展稳定任务，我们坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻落实党的二十大和二十届历次全会以及中央经济工作会议精神，深学细悟笃行习近平总书记对内蒙古系列重要讲话重要指示精神，全面贯彻落实党中央、国务院决策部署和自治区党委、政府部署要求，在市委的坚强领导下，以铸牢中华民族共同体意识为主线，坚定信心、真抓实干，凝心聚力、奋勇拼搏，坚定不移推动高质量发展，较好完成了各项目标任务。"
+  ],
+  "datePublished": "2026-01-21",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/bj/1926813.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/bj/1926813.html",
+  "documentTitle": "2026年政府工作报告",
+  "documentTitleEn": "2026 Government Work Report",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《2026年政府工作报告》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "text 字段为报告正文节选，完整正文见 source 原文。"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/bj/1926813.html"
+}

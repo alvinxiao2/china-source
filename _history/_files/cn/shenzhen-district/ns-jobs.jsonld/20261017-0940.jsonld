@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:ns-jobs",
+  "name": "深圳市南山区就业服务",
+  "alternateName": "Employment Services of Nanshan District, Shenzhen",
+  "description": "深圳市南山区就业服务涵盖就业服务、创业服务与人才引进三类。就业服务事项：灵活就业社会保险补贴、就业见习补贴申领、创业带动就业补贴、失业登记、职业资格、民办职业培训机构设立备案。创业服务事项：一次性创业资助申领、创业租金补贴申领、自主创业人员身份核实、创业培训补贴。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市南山区公共就业服务中心",
+    "telephone": "0755-26665890"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "就业服务事项",
+      "value": "灵活就业社会保险补贴、就业见习补贴申领、创业带动就业补贴、失业登记、职业资格、民办职业培训机构设立备案"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "创业服务事项",
+      "value": "一次性创业资助申领、创业租金补贴申领、自主创业人员身份核实、创业培训补贴"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "人才引进事项",
+      "value": "在职人才引进、应届毕业生接收、留学回国人员引进、新引进人才租房和生活补贴"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公共就业服务咨询",
+      "value": "0755-26665890、0755-26662293"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "人才引进咨询",
+      "value": "0755-26660524"
+    }
+  ],
+  "source": "https://www.szns.gov.cn/bsfw/ztfw/jyzt/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szns.gov.cn/bsfw/ztfw/jyzt/index.html",
+  "documentTitle": "就业服务",
+  "documentTitleEn": "Employment Services of Nanshan District",
+  "documentIssuers": [
+    "深圳市南山区人民政府办公室",
+    "深圳市南山区政务服务和数据管理局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市南山区人民政府办公室、深圳市南山区政务服务和数据管理局（《就业服务》 https://www.szns.gov.cn/bsfw/ztfw/jyzt/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "就业服务、创业服务、人才引进事项名称与咨询电话取自南山区政府「主题服务 > 就业服务」页，逐字转写。",
+    "街道级公共就业服务咨询电话未在现行源页列示，未收录。"
+  ],
+  "isBasedOn": "https://www.szns.gov.cn/bsfw/ztfw/jyzt/index.html",
+  "datePublishedBasis": "not-stated"
+}

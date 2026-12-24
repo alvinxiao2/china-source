@@ -1,0 +1,546 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:jiangxi-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Jiangxi (Partial List)",
+  "description": "Massacres committed by the Japanese invading army in Jiangxi as listed in two articles on the War of Resistance memorial website: \"日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(1)\" and \"日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(4)\". Recorded case by case under the articles' subheadings: 23 items, each with date, place, death toll and the original account. Both articles are reposted surveys and their cases are illustrative, not a complete count for the province.",
+  "numberOfItems": 23,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Hukou County Air Raid Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Hukou County Air Raid Massacre",
+        "startDate": "1938年6月26日-1938年6月29日",
+        "location": {
+          "@type": "Place",
+          "name": "Hukou County Town and the riverside area"
+        },
+        "description": "From about 11 a.m. on 26 June 1938, dozens of Japanese aircraft bombed Hukou county town for an hour, reducing the riverside houses to ruins and killing and wounding 50 to 60 civilians; over the next 2 days villages at Sanli, Maying, Fengcun, Wenqiao and Liuxiang and the Sanli Street, Maying Bridge and Xiaqin village areas were bombed as well. On 29 June the town was bombed again and more than 80 people were killed inside the Tema Hill cave.",
+        "casualtiesEn": "炸死炸伤老百姓五六十人；6月29日铁马山洞内80余人被炸死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Zhouxi Village \"30 June\" Massacre, Hukou",
+      "item": {
+        "@type": "Event",
+        "name": "Zhouxi Village \"30 June\" Massacre, Hukou",
+        "startDate": "1938年6月30日",
+        "location": {
+          "@type": "Place",
+          "name": "Zhouxi Village, Tangshan, Hukou County"
+        },
+        "description": "On 30 June 1938 more than 1000 Japanese troops entered Tangshan in Hukou from Pengze and camped on the hills around Zhouxi village, shooting at any Chinese civilians seen near the camp; that day more than 10 villagers, including Zhou Xingwu, Zhou Sijiao and Li Xi'e, were killed.",
+        "casualtiesEn": "当天击杀村民10余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Wang Village Massacre, Pengze County",
+      "item": {
+        "@type": "Event",
+        "name": "Wang Village Massacre, Pengze County",
+        "startDate": "1938年7月1日-1938年7月2日",
+        "location": {
+          "@type": "Place",
+          "name": "Wang Village, Pengze County"
+        },
+        "description": "On the afternoon of 1 July 1938 the Japanese Takahashi regiment reached Wang village in Pengze and encountered the schoolteacher Wang Guozhen, who was leading the village's old people, women and children into the hills; more than 20 villagers were killed on the spot. Wang Guozhen denounced the atrocities and demanded that the weak be spared; he was taken to the regimental HQ and flogged for an hour until his skin came away and his left thigh was broken, and the next evening, having refused to serve the Japanese, he was slashed across the face by Colonel Takahashi and bayoneted by the soldiers until his chest and abdomen were pierced through and his skull shattered.",
+        "casualtiesEn": "20余村民当场被杀；教师汪国镇被刺死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Zhouxi Village \"20 July\" Massacre, Hukou",
+      "item": {
+        "@type": "Event",
+        "name": "Zhouxi Village \"20 July\" Massacre, Hukou",
+        "startDate": "1938年7月20日",
+        "location": {
+          "@type": "Place",
+          "name": "Zhouxi Village, Hukou County"
+        },
+        "description": "At dawn on 20 July 1938 the Japanese surrounding Zhouxi village searched it and seized more than 100 villagers together with refugees from Pengze; leaving 18 young men as porters, they locked the rest in a large house and killed them with machine guns and bayonets, then set the village alight, burning every house of its 73 households. The 18 porters were forced to dig a pit, beside which 16 of them were bayoneted; only Zhou Yugui and Zhou Yuchi escaped.",
+        "casualtiesEn": "被抓百姓百余人遭机枪扫射、刺刀捅杀；18名挑夫中16人被刺死；73户房舍全被烧光"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Zhoujiawu Massacre, Hukou",
+      "item": {
+        "@type": "Event",
+        "name": "Zhoujiawu Massacre, Hukou",
+        "startDate": "1938年7月24日",
+        "location": {
+          "@type": "Place",
+          "name": "Zhoujiawu Village, Sanli Township, Hukou County"
+        },
+        "description": "On 24 July 1938 Japanese troops from Sanli township near Shizhong Hill raided Zhoujiawu, burning houses and killing people. All 34 households' homes were burned; more than 70 villagers, including Zhou Wenli, Zhou Zaizi and Zhou Mazi, were driven into a field at the village entrance and machine-gunned to death by 3 machine guns.",
+        "casualtiesEn": "70余人全部屠杀，34户房舍全被烧光"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Tangshan Village Massacre, Hukou",
+      "item": {
+        "@type": "Event",
+        "name": "Tangshan Village Massacre, Hukou",
+        "startDate": "1938年7月31日",
+        "location": {
+          "@type": "Place",
+          "name": "Tangshan Village, Hukou County"
+        },
+        "description": "On 31 July 1938 a Japanese unit from Yangjiashan in Hukou surrounded Tangshan village and shot Zhou Cishou and Zhou Huanian as they fled. Searching house to house, the troops beat 9 villagers, including Zhou Yusheng, Zhou Yongxuan, Nie Damao and Zhou Bin, to death outside, drowned 5 more, including Zhou Xiqing and Zhou Daosheng and his wife Shi, in the village pond, and burned 26 houses.",
+        "casualtiesEn": "村民周赐寿、周华年逃命时被击杀；9人被打死；5人被推入水塘淹死；26栋房屋被烧毁"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Sunbaicang Village Massacre, Hukou",
+      "item": {
+        "@type": "Event",
+        "name": "Sunbaicang Village Massacre, Hukou",
+        "startDate": "1938年8月2日",
+        "location": {
+          "@type": "Place",
+          "name": "Sunbaicang Village, Hukou County"
+        },
+        "description": "On 2 August 1938 a Japanese unit from Sanli township burst into Sunbaicang village, locked the 29 people who had not fled into a large house and machine-gunned them. 28 people, including Sun Rurong, Sun Qinglong, Sun Ruyi, Sun Yinsheng and Sun Daoshun, were killed; Ju'e, a woman of about 30, was wounded, feigned death and crawled 2 kilometres from the pile of bodies that night to safety.",
+        "casualtiesEn": "29人被关押，28人中弹身亡"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Zou Tengdian Family Massacre, Xingzi County",
+      "item": {
+        "@type": "Event",
+        "name": "Zou Tengdian Family Massacre, Xingzi County",
+        "startDate": "1938年8月10日",
+        "location": {
+          "@type": "Place",
+          "name": "Xingzi County"
+        },
+        "description": "On 10 August 1938 Zou Tengdian, a village head, guided Chinese troops and then fought his way home. That night the Japanese entered his house, killed 6 of his family and tortured him to reveal the whereabouts of the Chinese army; he refused to talk and cursed them until he was killed.",
+        "casualtiesEn": "邹腾电眷属6人被杀，邹腾电本人遇害"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Minshan Massacre, Jiujiang",
+      "item": {
+        "@type": "Event",
+        "name": "Minshan Massacre, Jiujiang",
+        "startDate": "1938年9月9日",
+        "location": {
+          "@type": "Place",
+          "name": "Minshan, Jiujiang"
+        },
+        "description": "In September 1938 Fan Qiong, who worked with a refugee relief station, was arrested at Ruichang by the Fukushima battalion of the Matsuura division and shot at the foot of Minshan on 9 September. 4 others were shot with him; Fan Qiong and 1 co-worker survived because the bullets missed vital organs, while the other 3 were killed.",
+        "casualtiesEn": "3人均遇难"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Li Yanming Family Massacre, Sanhongtan, Wuning County",
+      "item": {
+        "@type": "Event",
+        "name": "Li Yanming Family Massacre, Sanhongtan, Wuning County",
+        "startDate": "1938年11月",
+        "location": {
+          "@type": "Place",
+          "name": "Sanhongtan, Wuning County"
+        },
+        "description": "In November 1938 a Japanese squad on a mopping-up sweep at Sanhongtan gang-raped Li Yanming's wife and killed her with a rifle cleaning rod and bayonet. Li Yanming fought back with a brick and was bayoneted, his belly cut open and his heart fed to the dogs; his mother was stripped, bound on the ground and savaged to death by dogs; his 2 sons, both under 10, were thrown into the pond at the door and drowned. The family of 5 was wiped out in moments.",
+        "casualtiesEn": "李燕明一家5口全被杀死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Killings in the Huimin Temple Military Zone, Ruoxi, Wuning County",
+      "item": {
+        "@type": "Event",
+        "name": "Killings in the Huimin Temple Military Zone, Ruoxi, Wuning County",
+        "startDate": "1939年1月",
+        "location": {
+          "@type": "Place",
+          "name": "Huimin Temple military zone, Ruoxi, Wuning County"
+        },
+        "description": "The Japanese set up a Huimin Temple military zone at Ruoxi in Wuning, closed to Chinese, with a \"dog-biting execution ground\" where prisoners were stripped, tied to stakes and savaged by dogs. In January 1939, after killing more than 30 innocent people at Huimin Temple, the troops moved on to Yangzhou, where Yang Zijian's elder brother was bitten to death; at Guantian they raped She Yanbing's wife and daughter and forced father and son to commit incest. When the family resisted, all 6 were locked in a house and burned, and the 8-year-old son who escaped the flames was chased down and bitten to death by dogs.",
+        "casualtiesEn": "杀害无辜百姓30余名；佘延炳全家6口被烧死，8岁儿子被狼狗咬死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Air Raid Massacre at the Boyang County Seat",
+      "item": {
+        "@type": "Event",
+        "name": "Air Raid Massacre at the Boyang County Seat",
+        "startDate": "1941年3月2日",
+        "location": {
+          "@type": "Place",
+          "name": "Poyang Town, Boyang County, Shangrao, Jiangxi"
+        },
+        "description": "In this air raid more than 30 passers-by were killed or wounded and more than 150 houses were destroyed.",
+        "casualtiesEn": "路上行人死伤达30多人",
+        "isBasedOn": "https://m.krzzjn.com/show-671-141224.html",
+        "documentTitle": "日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(4)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Duchang County Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Duchang County Massacre",
+        "startDate": "1941年6月2日",
+        "location": {
+          "@type": "Place",
+          "name": "Duchang County seat, Jiujiang, Jiangxi"
+        },
+        "description": "After entering the city Japanese troops looted, raped and killed on a large scale, killing more than 10 civilians.",
+        "casualtiesEn": "杀死和平居民10余人",
+        "isBasedOn": "https://m.krzzjn.com/show-671-141224.html",
+        "documentTitle": "日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(4)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Meizhuang Massacre, Jinxian County",
+      "item": {
+        "@type": "Event",
+        "name": "Meizhuang Massacre, Jinxian County",
+        "startDate": "1941年6月8日",
+        "location": {
+          "@type": "Place",
+          "name": "Meizhuang, Jinxian County, Nanchang, Jiangxi"
+        },
+        "description": "On 8 June 1941 two Japanese fighters and one bomber raided Jinxian and 3 bombs fell on Meizhuang. It was the 14th day of the fifth lunar month and market day in Meizhuang; 12 civilians and peasants who had come to market were killed on the spot and many were wounded.",
+        "casualtiesEn": "当场炸死平民和上街农民12人",
+        "isBasedOn": "https://m.krzzjn.com/show-671-141224.html",
+        "documentTitle": "日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(4)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "\"September 9\" Air Raid Massacre at Shimen Street, Boyang County",
+      "item": {
+        "@type": "Event",
+        "name": "\"September 9\" Air Raid Massacre at Shimen Street, Boyang County",
+        "startDate": "1941年9月9日中午",
+        "location": {
+          "@type": "Place",
+          "name": "Shimen Street, Boyang County, Shangrao, Jiangxi"
+        },
+        "description": "At noon on 9 September 1941, 4 Japanese aircraft came in from the southwest, strafing from Liubatang and then dropping bombs. After finding civilians sheltering inside Baihutang, the 4 aircraft dropped more than 40 bombs there in succession, killing 36 people on the spot and wounding nearly a hundred.",
+        "casualtiesEn": "当场炸死36人，炸伤近百人",
+        "isBasedOn": "https://m.krzzjn.com/show-671-141224.html",
+        "documentTitle": "日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(4)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Japanese Bombing of Ganzhou",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Bombing of Ganzhou",
+        "startDate": "1942年1月15日",
+        "location": {
+          "@type": "Place",
+          "name": "Ganzhou city proper, Jiangxi"
+        },
+        "description": "In this frenzied bombing more than 200 civilians were killed and more than 300 maimed; a large air-raid shelter collapsed, and of the more than 60 people dug out fewer than 10 survived. More than 1000 houses were destroyed and public and private property losses were beyond reckoning.",
+        "casualtiesEn": "炸死群众200余人，伤残300余人",
+        "isBasedOn": "https://m.krzzjn.com/show-671-141224.html",
+        "documentTitle": "日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(4)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "\"May 10\" Air Raid Massacre at Shimen Street, Boyang County",
+      "item": {
+        "@type": "Event",
+        "name": "\"May 10\" Air Raid Massacre at Shimen Street, Boyang County",
+        "startDate": "1942年5月10日上午10时左右",
+        "location": {
+          "@type": "Place",
+          "name": "Shimen Street, Boyang County, Shangrao, Jiangxi"
+        },
+        "description": "At about 10 a.m. on 10 May 1942, 3 Japanese aircraft entered the air above Shimen Street from the southwest and dropped 22 bombs in succession; the three-storey air-raid warning tower, Dangkou Park, Dongmenkou, Laowutan and more than 40 houses were destroyed, and 15 people died.",
+        "casualtiesEn": "15人丧生",
+        "isBasedOn": "https://m.krzzjn.com/show-671-141224.html",
+        "documentTitle": "日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(4)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Beitian Village Massacre, Jinxian County",
+      "item": {
+        "@type": "Event",
+        "name": "Beitian Village Massacre, Jinxian County",
+        "startDate": "1942年农历五月五日晨",
+        "location": {
+          "@type": "Place",
+          "name": "Beitian Village, Jinxian County, Nanchang, Jiangxi"
+        },
+        "description": "In the 3 burnings and killings of Beitian Village, Japanese troops killed more than 20 villagers and burned down more than 100 houses in the whole village.",
+        "casualtiesEn": "杀死村民20余人",
+        "isBasedOn": "https://m.krzzjn.com/show-671-141224.html",
+        "documentTitle": "日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(4)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Minhe Town Massacre, Jinxian County",
+      "item": {
+        "@type": "Event",
+        "name": "Minhe Town Massacre, Jinxian County",
+        "startDate": "1942年6月2日下午",
+        "location": {
+          "@type": "Place",
+          "name": "Minhe Town, Jinxian County, Nanchang, Jiangxi"
+        },
+        "description": "On 3 June the Japanese battalion commander Yoshino led troops who bound more than 100 civilians sheltering in the county's Catholic church, took them outside the East Gate and drowned them all under the town's east bridge. All 8 members of Yang Wanchun's family perished. Near the county seat Japanese troops seized 21 peasants at Jiazhou Wangjia Village; except for 3 who escaped by jumping into the water, the other 18 were buried alive at Laohugang outside the North Gate. They also set fires, burning more than 200 houses.",
+        "casualtiesEn": "平民100余人绑赴东门外,全部推入镇东桥下活活淹死",
+        "isBasedOn": "https://m.krzzjn.com/show-671-141224.html",
+        "documentTitle": "日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(4)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Ruihong Town Massacre, Yugan County",
+      "item": {
+        "@type": "Event",
+        "name": "Ruihong Town Massacre, Yugan County",
+        "startDate": "1942年5月-6月15日",
+        "location": {
+          "@type": "Place",
+          "name": "Ruihong Town, Yugan County, Shangrao, Jiangxi"
+        },
+        "description": "On 15 June, Japanese warships supported by aircraft attacked Ruihong Town and fought Chinese defenders at Cangqian Village; Japanese aircraft dropped many bombs in the bamboo grove at Huameiyuan Village, killing or wounding dozens of innocent villagers and Chinese defenders. At 4 p.m. Japanese forces took Ruihong Town; warships moved upriver and machine-gunned fleeing civilians, killing more than 10 people on the river at Mazigeng and Ruihong alone, and burning the houses of more than 80 households in Cangqian and Wujia villages.",
+        "casualtiesEn": "炸死炸伤无辜村民和中国守军数十人，杀死10多人",
+        "isBasedOn": "https://m.krzzjn.com/show-671-141224.html",
+        "documentTitle": "日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(4)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "Caojia Village Massacre, Jinxian County",
+      "item": {
+        "@type": "Event",
+        "name": "Caojia Village Massacre, Jinxian County",
+        "startDate": "1942年6月17日",
+        "location": {
+          "@type": "Place",
+          "name": "Caojia Village, Jinxian County, Nanchang, Jiangxi"
+        },
+        "description": "On 17 June 1942 Japanese troops raided Caojia Village in Jinxian County, set up machine guns on the hill to seal the village entrance, and then killed, burned and looted everything. More than 80 innocent peasants of the whole village were killed, more than 100 houses were burned down and all property was looted.",
+        "casualtiesEn": "全村80多位无辜农民遇害",
+        "isBasedOn": "https://m.krzzjn.com/show-671-141224.html",
+        "documentTitle": "日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(4)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "Yugan Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Yugan Massacre",
+        "startDate": "1942年6月22日",
+        "location": {
+          "@type": "Place",
+          "name": "Yugan County seat, Shangrao, Jiangxi"
+        },
+        "description": "Yugan County lies on Poyang Lake, with many lakes, branching creeks and criss-crossing waterways. After taking Ruihong Town, Japanese forces occupied the Yugan county seat on 22 June 1942. They carried out a policy of killing all, burning all and looting all, burning 3997 dwellings and 2663 shops and killing 388 innocent civilians.",
+        "casualtiesEn": "戮杀致死的无辜百姓有388人",
+        "isBasedOn": "https://m.krzzjn.com/show-671-141224.html",
+        "documentTitle": "日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(4)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "Air Raid Massacre at Yingtan Town",
+      "item": {
+        "@type": "Event",
+        "name": "Air Raid Massacre at Yingtan Town",
+        "startDate": "1941年5月至1942年6月",
+        "location": {
+          "@type": "Place",
+          "name": "Yingtan Town, Yingtan, Jiangxi"
+        },
+        "description": "During the frequent air raids more than 1,000 houses in Yingtan were destroyed and more than ten thousand people lost their lives, with three raids causing especially heavy losses.",
+        "casualtiesEn": "一万多人丧生",
+        "isBasedOn": "https://m.krzzjn.com/show-671-141224.html",
+        "documentTitle": "日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(4)"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-671-140860.html",
+  "datePublished": "2024-06-26",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-14",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-671-140860.html",
+  "documentTitle": "日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(1)",
+  "documentTitleEn": "Record of Japanese Atrocities: Japanese Atrocities in Jiangxi Province, January 1938 - August 1942 (Part 1)",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-14",
+  "notes": [
+    "This is Part 1 of the Jiangxi section of the General Record of Japanese Atrocities in China; a single page is used, with no cross-source stitching.",
+    "The heading of the Zhouxi-area section on Wulin village is garbled in this page (\"????\"); its text records more than 50 villagers killed and 76 households' houses burned, but the village name cannot be read, so no entry is created.",
+    "Zhouxi village appears in two sections on this page (\"30 June\" and \"20 July\"), two massacres on different dates, and is entered twice accordingly.",
+    "The Wang village entry covers the killing of villagers on 1 July and of Wang Guozhen the following evening, hence the date range 1-2 July.",
+    "The Hukou air-raid section narrates the consecutive raids of 26-29 June 1938; it is entered as one row dated 26-29 June, with no separate aggregate entry.",
+    "Items 12-23 are taken from \"日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(4)\" (https://m.krzzjn.com/show-671-141224.html, 2024-07-04), a different part of the same series; each such item states its article in isBasedOn."
+  ],
+  "evidence": [
+    {
+      "anchor": "6月26日上午11时，日机数十架次窜扰湖口县，配合攻占马挡要塞战斗。日机在县城狂轰滥炸达一小时之久，县城沿江一带房屋均在轰炸中变为废墟，炸死炸伤老百姓五六十人。"
+    },
+    {
+      "anchor": "6月29日，日机又一次轰炸县城，铁马山洞内80余人被炸死。"
+    },
+    {
+      "anchor": "当天击杀无辜村民周兴武、周四姣、李细娥等10余人。"
+    },
+    {
+      "anchor": "行至半途，与日军高桥联队遭遇，20余村民当场被杀。"
+    },
+    {
+      "anchor": "日兵蜂拥而前，用刺刀刺汪，汪胸腹全穿，头颅尽碎。"
+    },
+    {
+      "anchor": "鬼子兵抓来全村百姓和彭泽县逃难来的难民百余人，除留下18名青壮年作挑夫外，其余全部关进一栋大屋内。"
+    },
+    {
+      "anchor": "土坑挖好后，日军在坑边用刺刀捅死16个挑夫"
+    },
+    {
+      "anchor": "周玺村73户村民的房舍全被烧光"
+    },
+    {
+      "anchor": "周家坞村34户村民的房舍全被烧光，村民周文力、周崽子、周麻子、周凤员、周志瑞、周喜龙、周大华、周细华、周火念、周元凤、周火协等70余人被押往村口田里，日军架起三挺机枪扫射，将70余人全部屠杀。"
+    },
+    {
+      "anchor": "1938年7月31日，驻扎在湖口杨家山的一股日本兵包围棠山村，村民周赐寿、周华年赶紧向村外逃命，被日军击杀。"
+    },
+    {
+      "anchor": "周玉盛、周勇轩、聂大毛、周斌等9人被拖到屋外打死，周喜情、周道盛及妻子时氏等5人被推入水塘内活活淹死。全村26栋房屋被日军烧毁。"
+    },
+    {
+      "anchor": "把该村尚未逃难的29人关进一栋大屋内，架起机枪扫射。孙汝荣、孙庆龙、孙汝义、孙银生、孙道顺等28人中弹身亡。"
+    },
+    {
+      "anchor": "入夜，日军闯进邹家，屠杀邹眷属6人后，用酷刑逼问中国军队去向，邹腾电坚不吐实情并大骂不绝被日军杀害。"
+    },
+    {
+      "anchor": "9月9日解赴岷山下枪决，同时被敌军枪杀者还有其他4人。范琼与1名工友未被击中要害免于一死，其余3人均遇难。"
+    },
+    {
+      "anchor": "李燕明一家5口顷刻之间全被侵略者杀死。"
+    },
+    {
+      "anchor": "1939年1月，日军在惠民寺杀害了30余名无辜百姓后"
+    },
+    {
+      "anchor": "结果全家6口被日军关在屋内烧死"
+    },
+    {
+      "anchor": "佘的8岁的儿子冒火逃出，亦被狼狗追上咬死。"
+    },
+    {
+      "anchor": "这次空袭，路上行人死伤达30多人，炸毁房屋150余栋。"
+    },
+    {
+      "anchor": "日军进城后，大肆抢掠淫杀，杀死和平居民10余人。"
+    },
+    {
+      "anchor": "1941年6月8日,日军战斗机两架、轰炸机一架进犯进贤，3颗炸弹落在梅庄爆炸。这天是农历五月十四日，正值梅庄当街，当场炸死平民和上街农民12人，炸伤多人。"
+    },
+    {
+      "anchor": "1941年9月9日中午，4架日机自西南向北而来，从刘坝塘开始俯冲扫射，接着扔炸弹。白虎塘内侧藏有许多防空袭的百姓,日机发现目标后,4架日机连续在此集中投下40余炸弹，当场炸死36人，炸伤近百人。"
+    },
+    {
+      "anchor": "这次疯狂轰炸，炸死群众200余人，伤残300余人，炸塌一个大防空洞，挖出的60余人只有不到10人生还。炸毁房屋1000余栋，公私财物损失不计其数。"
+    },
+    {
+      "anchor": "1942年5月10日上午10时左右，3架日机自西南方向侵入石门街上空，连续投下炸弹22枚，三层楼高的空袭报警台、“荡寇公园”、东门口、老屋坦等及民房40余栋遭炸毁，15人丧生。"
+    },
+    {
+      "anchor": "日军对北田村的3次烧杀，杀死村民20余人，烧光全村100多幢房屋。"
+    },
+    {
+      "anchor": "6月3日,日军大队长吉野傲田率日军将躲在县城天主教堂的平民100余人绑赴东门外,全部推入镇东桥下活活淹死。杨万春一家8口,全部蒙难。在县城附近,日军到夹洲王家村抓住农民21人，除3人跳水脱逃外，其余18人均被活埋在北门老虎岗。鬼子还纵火，烧毁房屋200多栋。"
+    },
+    {
+      "anchor": "6月15日，日军舰艇在飞机的配合支援下，发动了对瑞洪镇的攻击，在仓前村与中国守军激战，日机在画眉园村的竹林中投下大量炸弹，炸死炸伤无辜村民和中国守军数十人。下午4时，日军攻占瑞洪镇，大批军舰溯河而上，用机枪扫射逃难的百姓，仅在马嘴埂和瑞洪的河面上就杀死10多人，并烧毁仓前、吴家两村80多户人家的房舍。"
+    },
+    {
+      "anchor": "1942年6月17日，日军窜扰进贤县曹家村。鬼子先在山上架起机枪封锁村口，进村后杀光、烧光、抢光。全村80多位无辜农民遇害，100多栋房屋烧毁殆尽，财物被抢劫一空。"
+    },
+    {
+      "anchor": "余干县濒临鄱阳湖,境内湖泊众多、港汊交错、河渠纵横。日军攻占瑞洪镇后,1942年6月22日攻占余干县城。侵占县城的日军推行“杀光、烧光、抢光”的“三光”政策，烧毁民房3997栋、店房2663栋，戮杀致死的无辜百姓有388人。"
+    },
+    {
+      "anchor": "一万多人丧生"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Record of Japanese Atrocities: Japanese Atrocities in Jiangxi Province, January 1938 - August 1942 (Part 1)\" (2024-06-26)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-671-140860.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-671-140860.html",
+      "name": "日寇暴行录：1938年1月-1942年8月日军在江西省的暴行(1)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/jiangxi-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Jiangxi (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

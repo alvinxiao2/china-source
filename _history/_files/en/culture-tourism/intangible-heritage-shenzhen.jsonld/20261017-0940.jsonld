@@ -1,0 +1,237 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:culture-tourism:intangible-heritage-shenzhen",
+  "inLanguage": "en",
+  "name": "List of Intangible Cultural Heritage Items in Shenzhen",
+  "description": "Page 1 of the intangible cultural heritage list published by the Shenzhen Municipal Bureau of Culture,Radio,Television,Tourism and Sports (dated 2026-07-06),listing 20 items with their name,level,category and protection area;levels cover national,provincial and municipal,and categories include folk literature,traditional music and traditional dance,such as Lantern Dance (Shatoujiao Fish Lantern Dance),Qilin Dance (Dachuangkeng Qilin Dance) and Lion Dance (Songgang Seven-Star Lion Dance).",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Legend of Wangyan Tower",
+      "item": {
+        "@type": "Place",
+        "name": "Legend of Wangyan Tower",
+        "description": "Level: Provincial-level | Category: Folk Literature | Protection area: Bao'an District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Story of Fairy Chen",
+      "item": {
+        "@type": "Place",
+        "name": "Story of Fairy Chen",
+        "description": "Level: Municipal-level | Category: Folk Literature | Protection area: Guangming District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Legend of Yingren Rock",
+      "item": {
+        "@type": "Place",
+        "name": "Legend of Yingren Rock",
+        "description": "Level: Provincial-level | Category: Folk Literature | Protection area: Bao'an District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Guanlan Hakka Folk Song",
+      "item": {
+        "@type": "Place",
+        "name": "Guanlan Hakka Folk Song",
+        "description": "Level: Municipal-level | Category: Traditional Music | Protection area: Longhua District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Hakka Folk Song (Shiyan Hakka Folk Song)",
+      "item": {
+        "@type": "Place",
+        "name": "Hakka Folk Song (Shiyan Hakka Folk Song)",
+        "description": "Level: Provincial-level | Category: Traditional Music | Protection area: Bao'an District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Dapeng Folk Song",
+      "item": {
+        "@type": "Place",
+        "name": "Dapeng Folk Song",
+        "description": "Level: Provincial-level | Category: Traditional Music | Protection area: Dapeng New District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Longgang Jie Song",
+      "item": {
+        "@type": "Place",
+        "name": "Longgang Jie Song",
+        "description": "Level: Municipal-level | Category: Traditional Music | Protection area: Longgang District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Yantian Folk Song",
+      "item": {
+        "@type": "Place",
+        "name": "Yantian Folk Song",
+        "description": "Level: Municipal-level | Category: Traditional Music | Protection area: Yantian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Dongshan Fisherman's Song",
+      "item": {
+        "@type": "Place",
+        "name": "Dongshan Fisherman's Song",
+        "description": "Level: Municipal-level | Category: Traditional Music | Protection area: Dapeng New District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Guqin Art (Lingnan School, Shenzhen)",
+      "item": {
+        "@type": "Place",
+        "name": "Guqin Art (Lingnan School, Shenzhen)",
+        "description": "Level: Municipal-level | Category: Traditional Music | Protection area: Nanshan District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Guqin Art (Yushan School, Shenzhen)",
+      "item": {
+        "@type": "Place",
+        "name": "Guqin Art (Yushan School, Shenzhen)",
+        "description": "Level: Municipal-level | Category: Traditional Music | Protection area: Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Lantern Dance (Shatoujiao Fish Lantern Dance)",
+      "item": {
+        "@type": "Place",
+        "name": "Lantern Dance (Shatoujiao Fish Lantern Dance)",
+        "description": "Level: National-level | Category: Traditional Dance | Protection area: Yantian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Qilin Dance (Dachuankeng Qilin Dance)",
+      "item": {
+        "@type": "Place",
+        "name": "Qilin Dance (Dachuankeng Qilin Dance)",
+        "description": "Level: National-level | Category: Traditional Dance | Protection area: Longhua District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Qilin Dance (Bantian Yongshengtang Qilin Dance)",
+      "item": {
+        "@type": "Place",
+        "name": "Qilin Dance (Bantian Yongshengtang Qilin Dance)",
+        "description": "Level: National-level | Category: Traditional Dance | Protection area: Longgang District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Lion Dance (Songgang Seven-Star Lion Dance)",
+      "item": {
+        "@type": "Place",
+        "name": "Lion Dance (Songgang Seven-Star Lion Dance)",
+        "description": "Level: National-level | Category: Traditional Dance | Protection area: Bao'an District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Dragon Dance (Longgang Dragon Dance)",
+      "item": {
+        "@type": "Place",
+        "name": "Dragon Dance (Longgang Dragon Dance)",
+        "description": "Level: Provincial-level | Category: Traditional Dance | Protection area: Longgang District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Lion Dance (Fuyong Awakening Lion)",
+      "item": {
+        "@type": "Place",
+        "name": "Lion Dance (Fuyong Awakening Lion)",
+        "description": "Level: Provincial-level | Category: Traditional Dance | Protection area: Bao'an District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Longcheng Qilin Dance",
+      "item": {
+        "@type": "Place",
+        "name": "Longcheng Qilin Dance",
+        "description": "Level: Provincial-level | Category: Traditional Dance | Protection area: Longgang District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Liwei Qilin Dance",
+      "item": {
+        "@type": "Place",
+        "name": "Liwei Qilin Dance",
+        "description": "Level: Provincial-level | Category: Traditional Dance | Protection area: Luohu District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Guanlan Qilin Dance",
+      "item": {
+        "@type": "Place",
+        "name": "Guanlan Qilin Dance",
+        "description": "Level: Provincial-level | Category: Traditional Dance | Protection area: Longhua District"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/whl/whycb/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/whl/whycb/index.html",
+  "documentTitle": "非物质文化遗产一览表",
+  "documentTitleEn": "List of Intangible Cultural Heritage Items in Shenzhen",
+  "alternateName": "非物质文化遗产一览表",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. The official directory page (2026-07-06) is a paged table; this record covers the 20 entries on page 1, and the table contains no project addresses (only level/category/protection area). Please refer to the official page for the complete list."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"非物质文化遗产一览表\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/whl/whycb/index.html",
+  "datePublishedBasis": "not-stated"
+}

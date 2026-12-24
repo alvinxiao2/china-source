@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "en",
+  "identifier": "howto:en:shenzhen-tech:key-industry-rnd-plan",
+  "name": "2026 Application Guidelines for Shenzhen Key Industry R&D Programme Projects",
+  "description": "The 2026 Application Guidelines for Key Industry R&D Programme Projects have been issued.The online filing and acceptance period is 31 August 2026 to 9 October 2026, 18:00.Applicants must apply independently; in principle, the project leader's account is used to log in to the Shenzhen Science and Technology Business Management System (https://sticapply.sz.gov.cn) and file online.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Online filing and acceptance period: 31 August 2026 to 9 October 2026, 18:00."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Applicants must apply independently; in principle, the project leader's account is used to log in to the Shenzhen Science and Technology Business Management System (https://sticapply.sz.gov.cn) and file online."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "File the application form online, upload scanned copies of application materials as required (copies must bear the applicant's official seal), click \"print signature and seal page\" after submission, sign and seal within the acceptance period (the signature and seal page requires the lead unit's official seal and the signatures of all project team members and the finance officer) and upload the scan to submit."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "No paper application materials need to be submitted to the government service centre counter; after the project is approved for funding, the applicant submits paper materials and presents the originals as required."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Shenzhen Science and Technology Business Management System (https://sticapply.sz.gov.cn)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Scanned application materials"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Signature and seal page"
+    }
+  ],
+  "totalTime": "Not specified in the official source; refer to the processing authority for current information",
+  "estimatedCost": "Not specified in the official source; refer to the processing authority for current information",
+  "source": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_12959480.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_12959480.html",
+  "documentTitle": "Notice of the Shenzhen Science and Technology Innovation Bureau on Issuing the 2026 Application Guidelines for Key Industry R&D Programme Projects",
+  "documentTitleEn": "Notice of the Shenzhen Science and Technology Innovation Bureau on Issuing the 2026 Application Guidelines for Key Industry R&D Programme Projects",
+  "documentIssuers": [
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市科技创新局 (Notice of the Shenzhen Science and Technology Innovation Bureau on Issuing the 2026 Application Guidelines for Key Industry R&D Programme Projects)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Main guideline source: https://stic.sz.gov.cn/xxgk/tzgg/content/post_12959480.html (2026-08-28).",
+    "Merged related notices: notice postponing publication (https://stic.sz.gov.cn/xxgk/tzgg/content/post_12911613.html, 2026-07-27, guidelines planned for August); application guidelines for the \"industrialisation of major national science and technology projects undertaken\" special project (https://stic.sz.gov.cn/xxgk/tzgg/content/post_12304791.html, 2025-07-31, acceptance 1 August to 1 September 2025, 18:00).",
+    "Attachments listed on the source page: 1. guidelines; 2. formal review points; 3. notes on filling in assessment indicators (project expected objectives); 4. 2026 key industry R&D programme subject guidelines (all PDF).",
+    "The source page lists no totalTime / estimatedCost.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_12959480.html",
+  "datePublishedBasis": "not-stated"
+}

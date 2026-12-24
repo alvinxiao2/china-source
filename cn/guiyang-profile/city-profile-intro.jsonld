@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:guiyang-profile:city-profile-intro",
+  "name": "贵阳市情概况",
+  "alternateName": "Guiyang Overview",
+  "description": "贵阳市政府门户“贵阳简介”页载：贵阳因位于境内贵山之南而得名，简称“筑”，是贵州省省会及全省政治、经济、文化、教育、科学技术、交通中心，也是中国西南地区重要的交通通信枢纽、工业基地及商贸旅游服务中心。全市总面积8043.45平方公里，辖9个乡、18个民族乡、45个镇，2025年末常住人口666.89万人。",
+  "text": [
+    "贵阳，因位于境内贵山之南而得名。简称“筑”，也称“金筑”。贵州省省会，是贵州省的政治、经济、文化、教育、科学技术、交通中心，也是中国西南地区重要的交通通信枢纽、工业基地及商贸旅游服务中心。",
+    "全市总面积8043.45平方公里，9个乡，18个民族乡，45个镇，714个社区居委会，912个村民委员会，627个社区服务机构，74个街道办事处。"
+  ],
+  "datePublished": "2026-05-12",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://guiyang.gov.cn/jcgy_5903964/gyjj/202605/t20260512_90163605.html",
+  "sourceEn": "https://guiyang.gov.cn/jcgy_5903964/gyjj/202605/t20260512_90163605.html",
+  "isBasedOn": "https://guiyang.gov.cn/jcgy_5903964/gyjj/202605/t20260512_90163605.html",
+  "documentTitle": "贵阳简介",
+  "documentTitleEn": "Guiyang Introduction (Guiyang Municipal Government)",
+  "documentIssuers": [
+    "贵阳市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：贵阳市人民政府（《贵阳简介》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://guiyang.gov.cn/jcgy_5903964/gyjj/202605/t20260512_90163605.html",
+      "name": "贵阳简介"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/guiyang-profile/city-profile-intro.jsonld",
+      "name": "贵阳市情概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

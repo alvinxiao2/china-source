@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:dpq-home",
+  "name": "深圳市大鹏新区",
+  "alternateName": "Dapeng New District, Shenzhen",
+  "description": "大鹏新区成立于2011年12月30日，位于深圳东南部，三面环海，东临大亚湾，与惠州接壤，西抱大鹏湾，遥望香港新界，是粤港澳大湾区的重要节点。辖区陆域面积约295平方公里，约占深圳市七分之一；海域规划面积约1380平方公里，约占深圳市三分之二；海岸线长125公里，约占深圳市二分之一。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市大鹏新区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "成立时间",
+      "value": "2011 年 12 月 30 日"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "陆域面积",
+      "value": "约 295 平方公里（约占深圳市七分之一）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "海域规划面积",
+      "value": "约 1380 平方公里（约占深圳市三分之二）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "海岸线长",
+      "value": "125 公里（约占深圳市二分之一）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖",
+      "value": "葵涌、大鹏、南澳 3 个办事处"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "社区数",
+      "value": "25 个"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "常住人口",
+      "value": "约 17 万人"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2025年地区生产总值",
+      "value": "487.39 亿元（同比增长 4.3%）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "三次产业比例",
+      "value": "0.2 : 64.2 : 35.6"
+    }
+  ],
+  "url": "https://www.dpxq.gov.cn/",
+  "source": "https://www.dpxq.gov.cn/zjdp/dpgl/content/post_12828393.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.dpxq.gov.cn/zjdp/dpgl/content/post_12828393.html",
+  "documentTitle": "大鹏概况",
+  "documentTitleEn": "Overview of Dapeng",
+  "documentIssuers": [
+    "深圳市大鹏新区综合办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市大鹏新区综合办公室（《大鹏概况》 https://www.dpxq.gov.cn/zjdp/dpgl/content/post_12828393.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "区情数据（成立时间/区位/陆域与海域面积/海岸线/办事处与社区/人口/经济）取自官方「走进大鹏 > 大鹏概况」页，逐字转写。"
+  ],
+  "datePublishedBasis": "not-stated"
+}

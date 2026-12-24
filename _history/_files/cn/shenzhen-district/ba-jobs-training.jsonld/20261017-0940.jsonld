@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:ba-jobs-training",
+  "name": "宝安区培训就业",
+  "alternateName": "Bao'an Training and Employment Services",
+  "description": "宝安区政府门户网站「政务服务 > 培训就业」栏目集中提供辖区人事人才与就业创业服务，含人事考试、职称评审、职业技能、创业就业、就业资讯、通知公告等子栏目。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市宝安区人力资源局"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "栏目",
+      "value": "人事考试、职称评审、职业技能、创业就业、就业资讯、通知公告"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "服务入口",
+      "value": "人力资源诚信信息、经许可机构、行政执法结果、劳动权益、劳动人事仲裁、劳动监察、职业技能（培训活动、政府补贴培训）、就业创业（办事指南、人才引进）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "查询服务",
+      "value": "人才引进办理状态查询"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "相关链接",
+      "value": "宝安区人力资源局"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "就业资讯示例",
+      "value": "百日千万招聘专项行动专场招聘；宝安携 20 家重点企业赴深大精准引才；宝安秋季引才系列活动；2026 国际人才城市体验与文化交流活动"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "门户咨询热线",
+      "value": "0755-12345（政务服务）、0755-29998100（信访举报）、0755-29998309（行政复议）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "门户机构地址",
+      "value": "深圳市宝安区创业一路1号"
+    }
+  ],
+  "url": "https://www.baoan.gov.cn/zxbs/jyfw/index.html",
+  "source": "https://www.baoan.gov.cn/zxbs/jyfw/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.baoan.gov.cn/zxbs/jyfw/index.html",
+  "documentTitle": "培训就业-宝安区人民政府门户网站",
+  "documentTitleEn": "Training and Employment - Bao'an District People's Government Portal",
+  "documentIssuers": [
+    "深圳市宝安区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市宝安区人民政府办公室（《培训就业-宝安区人民政府门户网站》 https://www.baoan.gov.cn/zxbs/jyfw/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "栏目、服务入口、查询服务、相关链接与就业资讯示例取自宝安区政府门户网站「政务服务 > 培训就业」栏目页，逐字转写。",
+    "咨询热线与机构地址取自同页页脚。"
+  ],
+  "isBasedOn": "https://www.baoan.gov.cn/zxbs/jyfw/index.html",
+  "datePublishedBasis": "not-stated"
+}

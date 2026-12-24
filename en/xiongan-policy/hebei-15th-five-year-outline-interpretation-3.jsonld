@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-policy:hebei-15th-five-year-outline-interpretation-3",
+  "name": "Deepening the Coordinated Development of the Beijing-Tianjin-Hebei Region and Activating the Driving Force of High-Quality Development — Interpretation of the Hebei \"15th Five-Year Plan\" Outline (Part 3)",
+  "alternateName": "深入推进京津冀协同发展，激活高质量发展动力源——解读河北“十五五”规划《纲要》之三",
+  "description": "Published by Hebei Daily on May 1, 2026, as the third interpretation of the Hebei \"15th Five-Year Plan\" Outline.Focusing on deepening the coordinated development of the Beijing-Tianjin-Hebei region, the interpretation proposes firmly grasping the \"bull's nose\" of relieving Beijing of non-capital functions and expanding the coordination in depth and breadth.",
+  "text": [
+    "Deepening the Coordinated Development of the Beijing-Tianjin-Hebei Region and Activating the Driving Force of High-Quality Development — Interpretation of the Hebei \"15th Five-Year Plan\" Outline (Part 3) (Hebei Daily, 2026-05-01)",
+    "During the \"14th Five-Year Plan\" period, the GDP of the Beijing-Tianjin-Hebei region rose from 8.96 trillion yuan in 2020 to nearly 12 trillion yuan in 2025, crossing three trillion-yuan thresholds in five years."
+  ],
+  "datePublished": "2026-05-01",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "planPeriod": {
+    "start": "2021",
+    "end": "2025"
+  },
+  "source": "https://www.xiongan.gov.cn/20260501/cee06ab6e1314a03a5625877ecae1472/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260501/cee06ab6e1314a03a5625877ecae1472/c.html",
+  "documentTitle": "深入推进京津冀协同发展，激活高质量发展动力源——解读河北“十五五”规划《纲要》之三",
+  "documentTitleEn": "Deepening the Coordinated Development of the Beijing-Tianjin-Hebei Region and Activating the Driving Force of High-Quality Development — Interpretation of the Hebei \"15th Five-Year Plan\" Outline (Part 3)",
+  "documentIssuers": [
+    "Hebei Daily"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Hebei Daily (\"深入推进京津冀协同发展，激活高质量发展动力源——解读河北“十五五”规划《纲要》之三\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "深入推进京津冀协同发展",
+      "anchor": "深入推进京津冀协同发展"
+    },
+    {
+      "fact": "解读河北“十五五”规划《纲要》之三",
+      "anchor": "解读河北“十五五”规划《纲要》之三"
+    },
+    {
+      "fact": "推动京津冀协同发展向深度广度拓展",
+      "anchor": "推动京津冀协同发展向深度广度拓展"
+    },
+    {
+      "fact": "5年连跨3个万亿元台阶",
+      "anchor": "5年连跨3个万亿元台阶"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260501/cee06ab6e1314a03a5625877ecae1472/c.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/20260501/cee06ab6e1314a03a5625877ecae1472/c.html",
+      "name": "深入推进京津冀协同发展，激活高质量发展动力源——解读河北“十五五”规划《纲要》之三"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/hebei-15th-five-year-outline-interpretation-3.jsonld",
+      "name": "Deepening the Coordinated Development of the Beijing-Tianjin-Hebei Region and Activating the Driving Force of High-Quality Development — Interpretation of the Hebei \"15th Five-Year Plan\" Outline (Part 3)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

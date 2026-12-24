@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:customs:apec-shenzhen-customs",
+  "name": "Shenzhen Customs Explains APEC (Customs Clearance Volume / APEC and China Volume) and Statistics on Imports and Exports with APEC Economies",
+  "description": "Shenzhen Customs' \"Policy Interpretation\" published the APEC \"Explains\" series: Customs Clearance Volume \"Shenzhen Customs Explains APEC (Customs Clearance Volume)\" (published 2026-05-13 09:57) and China Volume \"Shenzhen Customs Explains APEC (APEC and China Volume)\" (published 2026-06-11 09:57), both with single-image bodies (no extractable text).",
+  "text": [
+    "\"Shenzhen Customs Explains APEC (Customs Clearance Volume)\", source: Shenzhen Customs, published 2026-05-13 09:57; body is an image, text not retrieved.",
+    "\"Shenzhen Customs Explains APEC (APEC and China Volume)\", source: Shenzhen Customs, published 2026-06-11 09:57; body is an image, text not retrieved.",
+    "\"Shenzhen's Imports and Exports with Other APEC Economies in the First 8 Months of 2026\", source: Shenzhen Customs, published 2026-09-29 18:34; body is a docx attachment (\"Shenzhen's Imports and Exports with Other APEC Economies in the First 8 Months of 2026.docx\"); web text not expanded.",
+    "Recorded faithfully: no dedicated APEC column was found on the Shenzhen Customs site (no independent landing page for \"APEC dedicated channel / green channel / pre-arrival machine inspection / contactless clearance\"); APEC information appears only as articles under \"Policy Interpretation\" and \"News\"."
+  ],
+  "source": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324299309.html",
+  "scheme": "http-only",
+  "datePublished": "2026-06-11",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished source",
+      "value": "Stated on the source page: 2026-06-11 (http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324299309.html)"
+    }
+  ],
+  "sourceEn": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324299309.html",
+  "documentTitle": "Shenzhen Customs Explains APEC (Customs Clearance Volume / APEC and China Volume) (Shenzhen Customs of the PRC)",
+  "documentTitleEn": "Shenzhen Customs Explains APEC (Customs Clearance Volume / APEC and China Volume) (Shenzhen Customs of the PRC)",
+  "documentIssuers": [
+    "中华人民共和国深圳海关"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 中华人民共和国深圳海关 (Shenzhen Customs Explains APEC (Customs Clearance Volume / APEC and China Volume) (Shenzhen Customs of the PRC))\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "scheme:\"http-only\" — this government site is currently reachable over HTTP only (HTTPS unavailable), so source records the http address.",
+    "Article sources: Customs Clearance Volume http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324299309.html; China Volume http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324262288.html; imports and exports with APEC economies http://shenzhen.customs.gov.cn/shenzhen_customs/2026-09/29/article_2026092918344912374.html (body is a docx attachment).",
+    "Recorded faithfully: there is **no dedicated APEC column** on the site (not found); handled at article level, without fabricating a column URL.",
+    "The bodies are images/docx attachments; the content was not transcribed entry by entry.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "verificationStatus": "unverified",
+  "isRelatedTo": [
+    {
+      "@id": "itemlist:cn:transport:port-crossing"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324299309.html",
+      "name": "Shenzhen Customs Explains APEC (Customs Clearance Volume / APEC and China Volume) (Shenzhen Customs of the PRC)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/customs/apec-shenzhen-customs.jsonld",
+      "name": "Shenzhen Customs Explains APEC (Customs Clearance Volume / APEC and China Volume) and Statistics on Imports and Exports with APEC Economies"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

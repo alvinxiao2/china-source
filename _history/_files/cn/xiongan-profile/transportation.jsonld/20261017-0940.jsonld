@@ -1,0 +1,158 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:xiongan-profile:transportation",
+  "name": "交通（大美雄安）",
+  "alternateName": "Transportation (Beautiful Xiongan)",
+  "description": "雄安新区交通建设动态：2026年9月28日京港高铁雄安至商丘段正式开通运营；2026年8月雄安新区至商丘高速铁路河北段进入运行试验阶段，雄忻高铁正线铺轨全部完成，石雄铁路完成首次桥梁转体施工、滹沱河特大桥连续梁合龙；京雄快线2026年9月12日开启全线贯通试运行；",
+  "numberOfItems": 18,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "京港高铁雄安至商丘段正式开通运营",
+      "description": "2026-09-28"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "关于融智路部分路段实施全幅断交施工的通告",
+      "description": "2026-09-22"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "京雄快线开启全线贯通试运行",
+      "description": "2026-09-12"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "京雄高速二期项目加速推进",
+      "description": "2026-09-07"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "石雄铁路完成首次桥梁转体施工",
+      "description": "2026-08-21"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "石雄铁路滹沱河特大桥连续梁合龙",
+      "description": "2026-08-18"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "雄忻高铁正线铺轨全部完成",
+      "description": "2026-08-14"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "雄安新区至商丘高速铁路河北段开始按图行车试验",
+      "description": "2026-08-08"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "雄安新区至商丘高速铁路河北段进入运行试验阶段",
+      "description": "2026-08-02"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "中国国际航空股份有限公司雄安营业部揭牌成立",
+      "description": "2026-07-31"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "京港高铁雄商段开通在即！",
+      "description": "2026-07-21"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "关于端阳路部分路段实施全幅断交施工的通告",
+      "description": "2026-07-21"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "雄安新区明朗北街全线贯通",
+      "description": "2026-07-19"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "京雄快线让“双城记”变“同城圈”",
+      "description": "2026-07-15"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "关于海岳大街部分路段实施全幅断交施工的通告",
+      "description": "2026-07-11"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "雄安航站楼：央企总部楼下换乘，值机托运半小时进京",
+      "description": "2026-07-05"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "保定至雄安新区便民快巴正式开通",
+      "description": "2026-07-03"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "《河北雄安新区轨道快线运营安全条例》施行",
+      "description": "2026-07-02"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/dmxa/jt.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.xiongan.gov.cn/dmxa/jt.html",
+  "documentTitle": "交通",
+  "documentTitleEn": "Transportation",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《交通》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "数据取自中国雄安官网「大美雄安—交通」栏目页（https://www.xiongan.gov.cn/dmxa/jt.html），条目名与日期逐字转写。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "河北雄安新区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "京港高铁雄商段",
+      "value": "2026年9月28日正式开通运营"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "京雄快线",
+      "value": "2026年9月12日开启全线贯通试运行"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "雄忻高铁",
+      "value": "2026年8月14日正线铺轨全部完成"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "石雄铁路",
+      "value": "2026年8月21日完成首次桥梁转体施工"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "条例施行",
+      "value": "《河北雄安新区轨道快线运营安全条例》2026年7月2日施行"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/dmxa/jt.html",
+  "datePublishedBasis": "not-stated"
+}

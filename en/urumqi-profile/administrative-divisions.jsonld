@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:urumqi-profile:administrative-divisions",
+  "name": "Urumqi Administrative Divisions",
+  "alternateName": "乌鲁木齐行政区划",
+  "description": "The Urumqi government portal states that the city governs 7 districts and 1 county, with 3 national-level development zones and 1 comprehensive bonded zone. In November 2023 the China (Xinjiang) Pilot Free Trade Zone was approved by the State Council, covering 179.66 square kilometres; the Urumqi area accounts for 134.6 square kilometres, including 30.8 square kilometres of the 12th Division of the Xinjiang Production and Construction Corps and 2.41 square kilometres of the Urumqi comprehensive bonded zone.",
+  "text": [
+    "It governs 7 districts and 1 county (Midong, Tianshan, Saybag, Xinshi, Shuimogou, Toutunhe and Dabanqiao districts, and Urumqi County), with 3 national-level development zones (Urumqi Economic and Technological Development Zone, Urumqi High-tech Industrial Development Zone and Urumqi Ganquanbao Economic and Technological Development Zone) and 1 comprehensive bonded zone.",
+    "In November 2023, the China (Xinjiang) Pilot Free Trade Zone was approved by the State Council as the first pilot free trade zone in China's northwestern border region, covering 179.66 square kilometres; the Urumqi area is 134.6 square kilometres, including 30.8 square kilometres of the XPCC 12th Division and 2.41 square kilometres of the Urumqi comprehensive bonded zone."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.wlmq.gov.cn/wlmqs/c119048/sq.shtml",
+  "sourceEn": "https://www.wlmq.gov.cn/wlmqs/c119048/sq.shtml",
+  "isBasedOn": "https://www.wlmq.gov.cn/wlmqs/c119048/sq.shtml",
+  "documentTitle": "市情（行政区划）",
+  "documentTitleEn": "City Overview (Administrative Divisions)",
+  "documentIssuers": [
+    "乌鲁木齐市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌鲁木齐市人民政府（《市情（行政区划）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wlmq.gov.cn/wlmqs/c119048/sq.shtml",
+      "name": "市情（行政区划）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/urumqi-profile/administrative-divisions.jsonld",
+      "name": "Urumqi Administrative Divisions"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

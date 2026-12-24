@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:fuzhou-tourism:culture-heritage",
+  "name": "Fuzhou Cultural Heritage",
+  "alternateName": "福州文化遗产",
+  "description": "A New Year cultural and tourism report of the Fuzhou Culture and Tourism Bureau states that the Three Lanes and Seven Alleys block presents instrumental ensembles, guochao flash mobs and other Min-capital performances, while the Shangxiahang block launches a themed interactive parade. The event invites inheritors of intangible heritage such as Shoushan stone carving, cork painting and Fuzhou bodiless lacquerware decorating to give hands-on courses, showcasing the charm of Min-capital intangible heritage.",
+  "text": [
+    "The Three Lanes and Seven Alleys block presents instrumental ensembles, guochao flash mobs and other distinctive Min-capital performances, fully displaying local cultural depth; the Shangxiahang block blends old Fuzhou commercial-port culture with New Year atmosphere and launches the themed interactive parade '100-year Prosperity of Shangxiahang'.",
+    "Inheritors of intangible-heritage projects such as Shoushan stone carving, cork painting and Fuzhou bodiless lacquerware decorating are invited to conduct hands-on experience courses."
+  ],
+  "datePublished": "2025-12-30",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://wlj.fuzhou.gov.cn/zwgk/ztzl/fzlyzn/ggfw/202512/t20251230_5264416.htm",
+  "sourceEn": "https://wlj.fuzhou.gov.cn/zwgk/ztzl/fzlyzn/ggfw/202512/t20251230_5264416.htm",
+  "isBasedOn": "https://wlj.fuzhou.gov.cn/zwgk/ztzl/fzlyzn/ggfw/202512/t20251230_5264416.htm",
+  "documentTitle": "好运新年 福游榕城！福州元旦假期文旅盛宴等你来嗨",
+  "documentTitleEn": "Happy New Year, Tour Fuzhou! Cultural and Tourism Feast for New Year's Day",
+  "documentIssuers": [
+    "福州市文化和旅游局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：福州市文化和旅游局（《好运新年 福游榕城！福州元旦假期文旅盛宴等你来嗨》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wlj.fuzhou.gov.cn/zwgk/ztzl/fzlyzn/ggfw/202512/t20251230_5264416.htm",
+      "name": "好运新年 福游榕城！福州元旦假期文旅盛宴等你来嗨"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/fuzhou-tourism/culture-heritage.jsonld",
+      "name": "Fuzhou Cultural Heritage"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

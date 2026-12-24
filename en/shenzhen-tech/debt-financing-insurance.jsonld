@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-tech:debt-financing-insurance",
+  "name": "Measures for the Administration of Debt Financing and Science and Technology Insurance Subsidies for Shenzhen Science and Technology Enterprises",
+  "description": "The Measures for the Administration of Debt Financing and Science and Technology Insurance Subsidies for Shenzhen Science and Technology Enterprises consist of seven chapters and 19 articles; document number Shen Ke Chuang Gui [2026] No.2; signed 2026-07-27; effective 2026-08-08; valid for 5 years.The subsidised debt financing and S&T insurance projects include technology loans, technology innovation bonds and S&T insurance.",
+  "text": [
+    "Article 3 The debt financing and science and technology insurance projects subsidised under these Measures include technology loans, technology innovation bonds, science and technology insurance and other projects.",
+    "(1) Technology loan projects: where an enterprise obtains a bank loan for scientific and technological innovation activities and meets the project approval conditions, the loan interest, guarantee insurance and guarantee fees paid are subsidised.",
+    "(2) Technology innovation bond projects: where an enterprise issues technology innovation bonds in accordance with national policies and meets the project approval conditions, the interest and guarantee fees paid are subsidised.",
+    "(3) Science and technology insurance projects: where an enterprise purchases insurance products included in the S&T insurance catalogue and meets the project approval conditions, the insurance premiums paid are subsidised; the insurance catalogue is jointly formulated and dynamically updated by the Bureau together with the Shenzhen Financial Regulatory Bureau.",
+    "(1) Technology loan projects: 1. Loan interest: subsidised at no more than 50% of the lower of the interest actually paid and the interest calculated at the contemporaneous loan prime rate (LPR). A single enterprise may receive no more than RMB 1 million of this type of subsidy each year. 2. Loan guarantee insurance fees: subsidised at no more than 50% of the fees actually paid; loan guarantee fees: subsidised at no more than 50% of the lower of the guarantee fees actually paid and 1% of the guaranteed amount. The total annual subsidy for loan guarantee insurance fees and loan guarantee fees for a single enterprise shall not exceed RMB 200,000.",
+    "(2) Technology innovation bond projects: 1. Bond interest: subsidised at no more than 10% of the interest actually paid. A single enterprise may receive no more than RMB 1 million of this type of subsidy each year. 2. Bond guarantee fees: subsidised at no more than 50% of the lower of the guarantee fees actually paid and 1% of the guaranteed amount. A single enterprise may receive no more than RMB 200,000 of this type of subsidy each year.",
+    "(3) Science and technology insurance projects: subsidised at no more than 50% of the insurance premiums actually paid. The total annual subsidy for a single enterprise shall not exceed RMB 1 million.",
+    "Article 19 These Measures take effect on 8 August 2026 and are valid for 5 years."
+  ],
+  "source": "https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12911560.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12911560.html",
+  "documentTitle": "Notice of the Shenzhen Science and Technology Innovation Bureau on Issuing the Measures for the Administration of Debt Financing and Science and Technology Insurance Subsidies for Shenzhen Science and Technology Enterprises",
+  "documentTitleEn": "Notice of the Shenzhen Science and Technology Innovation Bureau on Issuing the Measures for the Administration of Debt Financing and Science and Technology Insurance Subsidies for Shenzhen Science and Technology Enterprises",
+  "documentIssuers": [
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市科技创新局 (Notice of the Shenzhen Science and Technology Innovation Bureau on Issuing the Measures for the Administration of Debt Financing and Science and Technology Insurance Subsidies for Shenzhen Science and Technology Enterprises)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "三类资助范围：科技类贷款、科技创新债券、科技保险",
+      "anchor": "本办法予以资助的债务融资和科技保险项目包括科技类贷款、科技创新债券和科技保险等项目，具体如下："
+    },
+    {
+      "fact": "贷款保证保险费与担保费各按实际支付 50% 资助",
+      "anchor": "贷款保证保险费用：保证保险费用按照不超过实际支付费用的50%予以资助；贷款担保费用：担保费用按照不超过实际支付担保费用、担保额1%两者低值的50%予以资助。"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Three mirrors merged into one: this item takes the formal regulatory-document position (https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12911560.html, 2026-07-27); the same text also appears at https://stic.sz.gov.cn/xxgk/zcfg/content/post_12956421.html and https://stic.sz.gov.cn/xxgk/zcfg/szkjcxzcfg/content/post_12956420.html.",
+    "Policy interpretation: https://stic.sz.gov.cn/xxgk/zcfg/zcjd/content/post_12956430.html (2026-07-27). It states the Measures consist of seven chapters and 19 articles (general provisions, management responsibilities, approval conditions, subsidy standards, organisation and implementation, supervision and management, supplementary provisions); highlights are simplified implementation processes (\"no-application, direct benefit\"), stronger support (new subsidies for technology innovation bonds and S&T insurance premiums), and the integration of the four chains (capital, innovation, industry and talent).",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12911560.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12911560.html",
+      "name": "Notice of the Shenzhen Science and Technology Innovation Bureau on Issuing the Measures for the Administration of Debt Financing and Science and Technology Insurance Subsidies for Shenzhen Science and Technology Enterprises"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-tech/debt-financing-insurance.jsonld",
+      "name": "Measures for the Administration of Debt Financing and Science and Technology Insurance Subsidies for Shenzhen Science and Technology Enterprises"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

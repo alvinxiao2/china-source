@@ -1,0 +1,136 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:lhq-home",
+  "name": "深圳市龙华区",
+  "alternateName": "Longhua District, Shenzhen",
+  "description": "龙华区位于深圳中轴，2011年12月30日在原宝安区龙华镇、观澜镇基础上设立龙华新区，2017年1月7日正式挂牌成立行政区。全区总面积175.6平方公里，下辖观湖、民治、龙华、大浪、福城、观澜6个街道、69个社区工作站和113个居委会，常住人口240万。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市龙华区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "成立沿革",
+      "value": "2011 年 12 月 30 日设龙华新区（在原宝安区龙华镇、观澜镇基础上）；2017 年 1 月 7 日挂牌成立行政区"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "总面积",
+      "value": "175.6 平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖街道",
+      "value": "观湖、民治、龙华、大浪、福城、观澜 6 个街道"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "社区工作站",
+      "value": "69 个"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "居委会",
+      "value": "113 个"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "常住人口",
+      "value": "240 万"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2025 年地区生产总值",
+      "value": "3311 亿元，增长 6.1%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "规模以上工业总产值",
+      "value": "7241 亿元（全市排名第四）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "社会消费品零售总额",
+      "value": "超 1400 亿元"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "一般公共预算收入",
+      "value": "176.9 亿元，增长 7.4%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "数字经济核心产业总产出",
+      "value": "超 6100 亿元，增加值占地区生产总值比重达 35%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "规上工业企业",
+      "value": "2008 家"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "国家高新技术企业",
+      "value": "4140 家"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "上市公司",
+      "value": "42 家"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "网站标识码",
+      "value": "4403920006"
+    }
+  ],
+  "url": "https://www.szlhq.gov.cn/",
+  "source": "https://www.szlhq.gov.cn/zjlh/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szlhq.gov.cn/zjlh/index.html",
+  "documentTitle": "数智龙华-龙华政府在线",
+  "documentTitleEn": "Digital Longhua - Longhua Government Online",
+  "documentIssuers": [
+    "深圳市龙华区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市龙华区人民政府办公室（《数智龙华-龙华政府在线》 https://www.szlhq.gov.cn/zjlh/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "区情数据（成立沿革、面积、街道/社区、人口、2025 年经济数据）取自龙华区政府门户「数智龙华」区情概况页（https://www.szlhq.gov.cn/zjlh/index.html），逐字转写。",
+    "页脚标注主办为深圳市龙华区人民政府办公室，网站标识码 4403920006。"
+  ],
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szlhq.gov.cn/zjlh/index.html",
+      "name": "数智龙华-龙华政府在线"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/lhq-home.jsonld",
+      "name": "深圳市龙华区"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

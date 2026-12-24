@@ -1,0 +1,210 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-tech:incubators-list",
+  "name": "List of Shenzhen Incubation Carriers (Technology Enterprise Incubators and Maker Spaces)",
+  "description": "The Shenzhen Science and Technology Innovation Bureau's \"Technology Services > Innovation Carriers > List of Incubation Carriers\" publishes the city-wide directory of technology enterprise incubators and maker spaces.The page has two tables, \"Incubators\" and \"Maker Spaces\", with columns serial number / carrier name / operating entity / level (national-level, provincial-level, municipal-level).",
+  "numberOfItems": 25,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Incubator · Shenzhen Silicon Valley University Town Business Incubator",
+      "description": "Operator: Shenzhen Silicon Valley University Town Business Incubator Management Co., Ltd.; Level: National-level; Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Incubator · Shenzhen Overseas Students (Longgang) Business Park",
+      "description": "Operator: Shenzhen Longgang District Chengtou Technology Services Co., Ltd.; Level: National-level; Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Incubator · Shenzhen Futian District High-Tech Business Centre",
+      "description": "Operator: Shenzhen Futian District High-Tech Business Centre; Level: National-level; Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Incubator · Shenzhen Jialitai Business Incubator Management Co., Ltd.",
+      "description": "Operator: Shenzhen Jialitai Business Incubator Management Co., Ltd.; Level: Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Incubator · Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences",
+      "description": "Operator: Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences; Level: Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Incubator · China (Shenzhen) City of Design Technology Business Incubator",
+      "description": "Operator: Shenzhen Lingshi Cultural Industry Investment Co., Ltd.; Level: Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Incubator · National IC Design Shenzhen Industrialisation Base",
+      "description": "Operator: Shenzhen IC Design Industrialisation Base Management Centre; Level: Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Incubator · Shenzhen Overseas Students Business Park",
+      "description": "Operator: Shenzhen Overseas Students Business Park Co., Ltd.; Level: National-level; Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Incubator · Shenzhen Academy of Aerospace Technology",
+      "description": "Operator: Shenzhen Academy of Aerospace Technology; Level: Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Incubator · China Science and Technology Development Institute",
+      "description": "Operator: China Science and Technology Development Institute Co., Ltd.; Level: National-level; Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Incubator · Virtual University Park Business Incubator",
+      "description": "Operator: Shenzhen Virtual University Park Management Service Centre; Level: National-level; Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Incubator · Shenzhen-Hong Kong Industry-University-Research Base",
+      "description": "Operator: Shenzhen-Hong Kong Industry-University-Research Base; Level: National-level; Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Incubator · Nanshan Digital Culture Industry Base",
+      "description": "Operator: Nanshan District Science and Technology Business Service Centre; Level: National-level; Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Incubator · Shekou Torch Business Park",
+      "description": "Operator: Shenzhen Beike Business Co., Ltd.; Level: National-level; Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Incubator · Shenzhen Tsinghua Research Institute",
+      "description": "Operator: Shenzhen Tsinghua Research Institute; Level: Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Co-working Space · Dagongfang Maker Base",
+      "description": "Operator: Shenzhen Dadian Innovation Supply Chain Co., Ltd.; Level: National-level; Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Co-working Space · Shenzhen International Bio-Valley · Marine Bio-Industry Park Maker Space",
+      "description": "Operator: Shenzhen Dapeng New District Investment Holding Co., Ltd.; Level: Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Co-working Space · Huaqiangbei International Maker Centre",
+      "description": "Operator: Shenzhen Huaqiangbei International Maker Centre Co., Ltd.; Level: National-level; Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Co-working Space · SEG Maker Centre",
+      "description": "Operator: Shenzhen SEG Entrepreneurship Hub Co., Ltd.; Level: National-level; Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Co-working Space · Higgs Global Intelligent Manufacturing Centre",
+      "description": "Operator: Shenzhen Higgs Zhongchuang Technology Co., Ltd.; Level: National-level; Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "Co-working Space · Huiyingxiao Co-working Space",
+      "description": "Operator: Shenzhen Zhongyanghui Technology Co., Ltd.; Level: National-level; Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "Co-working Space · Xinghe Maker World",
+      "description": "Operator: Shenzhen Xinghe Industrial Investment and Operation Co., Ltd.; Level: Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "Co-working Space · Yunzhi Coffee Maker Base",
+      "description": "Operator: Fu Tai Hua Industry (Shenzhen) Co., Ltd.; Level: National-level; Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "Co-working Space · \"Bee Colony\" IoT Maker Space",
+      "description": "Operator: Shenzhen Bee Colony IoT Industry Service Co., Ltd.; Level: National-level; Municipal-level"
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "Co-working Space · 3D Printing Maker Space",
+      "description": "Operator: Shenzhen Guanghua Weiye Co., Ltd.; Level: National-level; Municipal-level"
+    }
+  ],
+  "source": "http://stic.sz.gov.cn/kjfw/cxzt/kjqyfhqmd",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "http://stic.sz.gov.cn/kjfw/cxzt/kjqyfhqmd",
+  "documentTitle": "List of Incubation Carriers (Shenzhen Science and Technology Innovation Bureau)",
+  "documentTitleEn": "List of Incubation Carriers (Shenzhen Science and Technology Innovation Bureau)",
+  "documentIssuers": [
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市科技创新局 (List of Incubation Carriers (Shenzhen Science and Technology Innovation Bureau))\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "scheme:\"http-only\" — the https endpoint (https://stic.sz.gov.cn/kjfw/cxzt/kjqyfhqmd) returns a 301 redirect to http; following the redirect over http returns 200 (tested 2026-10-08). The source is therefore recorded as the http address.",
+    "Full-table counts and level distribution (counted row by row on the source page): 169 incubators (Municipal-level 118; National-level & Municipal-level 43; National-level 4; Provincial-level & Municipal-level 3; Provincial-level 1); 327 maker spaces (Municipal-level 191; National-level & Municipal-level 89; National-level 21; Provincial-level 13; Provincial-level & Municipal-level 10; Nationally specialised 2; Nationally & provincially specialised 1).",
+    "This item's itemListElement includes the first 15 incubators and first 10 maker spaces as examples (verbatim from the source table); the complete list is on the source page.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "http://stic.sz.gov.cn/kjfw/cxzt/kjqyfhqmd",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://stic.sz.gov.cn/kjfw/cxzt/kjqyfhqmd",
+      "name": "List of Incubation Carriers (Shenzhen Science and Technology Innovation Bureau)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-tech/incubators-list.jsonld",
+      "name": "List of Shenzhen Incubation Carriers (Technology Enterprise Incubators and Maker Spaces)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

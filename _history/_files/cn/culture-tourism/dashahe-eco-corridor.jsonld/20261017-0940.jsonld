@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:dashahe-eco-corridor",
+  "name": "大沙河生态长廊",
+  "description": "大沙河生态长廊从大沙河长岭陂水库至深圳湾入海口，全长约13.7千米，总面积约97.26万平方米，集城市景观、生态保护、水上文化和防洪安全于一体，是粤港澳大湾区最长的滨水慢行系统。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "原文出处",
+      "value": "大沙河生态长廊（https://www.szns.gov.cn/mlns/stns/qh/hpgy/content/post_12597897.html）"
+    }
+  ],
+  "address": "深圳市南山区（大沙河沿线，自长岭陂水库至深圳湾入海口）",
+  "source": "https://www.szns.gov.cn/mlns/stns/qh/hpgy/content/post_12597897.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/qh/hpgy/content/post_12597897.html",
+  "documentTitle": "大沙河生态长廊",
+  "documentTitleEn": "Dashahe Ecological Corridor",
+  "documentIssuers": [
+    "南山年鉴",
+    "南山区水务局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南山年鉴、南山区水务局（《大沙河生态长廊》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/qh/hpgy/content/post_12597897.html",
+  "datePublishedBasis": "not-stated"
+}

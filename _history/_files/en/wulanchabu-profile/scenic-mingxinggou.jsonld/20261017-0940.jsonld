@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:scenic-mingxinggou",
+  "name": "Mingxinggou Tourist Resort",
+  "alternateName": "明星沟旅游度假区",
+  "description": "The Mingxinggou Tourist Resort is located in Dayushu Township in the southwest of Zhuozi County; it adjoins the Linhu Gusai Eco-Tourism Area to the northwest and the Erlongshitai Forest Park to the south.It has a planned total area of 17 square kilometres and total investment of 560 million yuan.",
+  "text": [
+    "The Mingxinggou Tourist Resort is located in the southwest of Zhuozi County, in Dayushu Township; it adjoins the Linhu Gusai Eco-Tourism Area to the northwest and the Erlongshitai Forest Park to the south.",
+    "The Mingxinggou Tourist Resort has a planned total area of 17 square kilometres and total investment of 560 million yuan."
+  ],
+  "datePublished": "2025-09-08",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/jqjd/1909951.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/jqjd/1909951.html",
+  "documentTitle": "明星沟旅游度假区",
+  "documentTitleEn": "Mingxinggou Tourist Resort",
+  "documentIssuers": [
+    "Zhuozi County Government Website"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Zhuozi County Government Website (\"明星沟旅游度假区\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/jqjd/1909951.html"
+}

@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "inLanguage": "en",
+  "identifier": "newsarticle:en:wulanchabu-events:2026-10-16-ulanqab-inspection",
+  "name": "Xi Jinping Inspects Ulanqab, Inner Mongolia",
+  "alternateName": "习近平在内蒙古乌兰察布考察",
+  "description": "On October 16, 2026, Xi Jinping, General Secretary of the CPC Central Committee, President of the People's Republic of China and Chairman of the Central Military Commission, inspected Ulanqab City in the Inner Mongolia Autonomous Region. He stressed that green development is an intrinsic part of high-quality development, that high-quality development must be coordinated with high-level protection, that the integrated protection and systematic management of mountains, rivers, forests, farmlands, lakes, grasslands and deserts must be upheld, and that carbon reduction, pollution reduction, green expansion and growth must be advanced in a coordinated way, unswervingly following a path of ecological priority and green development.",
+  "text": [
+    "Xi Jinping visited the Huangqi Lake Nature Reserve, where he was briefed on Inner Mongolia's efforts to strengthen ecological and environmental protection and on local progress in the comprehensive environmental management of Huangqi Lake and the restoration of its ecosystem. He stressed that the key to wetland protection lies in preserving the original ecology, that nature must be respected, followed and protected, that the Wetland Protection Law must be fully implemented and the red line for ecological protection strictly observed. For degraded wetland ecosystems, natural restoration should be the main approach, supplemented by artificial intervention, and restoration should be carried out in a scientific and reasonable manner.",
+    "Xi Jinping then went to the Chahar High-Tech Development Zone, where at the exhibition hall he learned about Inner Mongolia's progress in advancing the construction of a hub node of the \"East Data, West Computing\" project and in developing the green computing power industry. He pointed out that implementing the \"East Data, West Computing\" project and building a nationally integrated computing power network is an important arrangement of the CPC Central Committee, and that scientific planning, factor support and security safeguards must be strengthened to ensure that completed projects operate efficiently.",
+    "He stressed that the computing power network is one of the \"six networks\" planned and built by the state, and that the computing power industry is at a stage of accelerated development with broad prospects. He expressed the hope that everyone would earnestly implement the requirements of efficiency, greenness and safety, pay attention to the \"coordination of computing and electricity\" and the \"coordination of computing and water\", and do a good job in the construction and operation of computing center projects."
+  ],
+  "keywords": [
+    "Ulanqab",
+    "East Data West Computing",
+    "green computing power",
+    "Chahar High-Tech Development Zone",
+    "Huangqi Lake",
+    "ecological protection"
+  ],
+  "about": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/chahar-hitech-zone.jsonld"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/east-data-west-computing-hub.jsonld"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/06-wulanchabu-computing.jsonld"
+    }
+  ],
+  "datePublished": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "dateChecked": "2026-10-16",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "source": "http://china.chinadaily.com.cn/a/202610/16/WS6ad1fc86e4b09a165c78fc3b.html",
+  "sourceEn": "http://china.chinadaily.com.cn/a/202610/16/WS6ad1fc86e4b09a165c78fc3b.html",
+  "isBasedOn": "http://china.chinadaily.com.cn/a/202610/16/WS6ad1fc86e4b09a165c78fc3b.html",
+  "documentTitle": "习近平在内蒙古乌兰察布考察",
+  "documentTitleEn": "Xi Jinping Inspects Ulanqab, Inner Mongolia",
+  "documentIssuers": [
+    "新华社"
+  ],
+  "retrievedAt": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xinhua News Agency (dispatch dated 2026-10-16), forwarded by CCTV News (source text in Chinese; this is a non-official translation)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-16\nUnofficial compilation; refer to the original official text.",
+  "evidence": [
+    {
+      "fact": "Green development is an intrinsic part of high-quality development (inspection key message)",
+      "anchor": "Green development is an intrinsic part of high-quality development; high-quality development must be coordinated with high-level protection; carbon reduction, pollution reduction, green expansion and growth must be advanced in a coordinated way, unswervingly following a path of ecological priority and green development.",
+      "note": "自译（原报道为中文稿，无官方英文版）"
+    },
+    {
+      "fact": "Huangqi Lake wetland protection requirement",
+      "anchor": "The key to wetland protection lies in preserving the original ecology; nature must be respected, followed and protected; the Wetland Protection Law must be fully implemented and the red line for ecological protection strictly observed.",
+      "note": "自译（原报道为中文稿，无官方英文版）"
+    },
+    {
+      "fact": "Chahar High-Tech Development Zone — “East Data, West Computing” hub node",
+      "anchor": "Implementing the “East Data, West Computing” project and building a nationally integrated computing power network is an important arrangement of the CPC Central Committee; scientific planning, factor support and security safeguards must be strengthened to ensure that completed projects operate efficiently.",
+      "note": "自译（原报道为中文稿，无官方英文版）"
+    },
+    {
+      "fact": "The computing power network is one of the state-planned “six networks”",
+      "anchor": "The computing power network is one of the “six networks” planned and built by the state, and the computing power industry is at a stage of accelerated development with broad prospects.",
+      "note": "自译（原报道为中文稿，无官方英文版）"
+    }
+  ],
+  "notes": [
+    "自译（原报道为中文稿，无官方英文版）",
+    "本件为事件层首批条目，仅摘录官方报道要点，不含评论。"
+  ]
+}

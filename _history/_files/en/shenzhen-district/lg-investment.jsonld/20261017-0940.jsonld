@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:lg-investment",
+  "name": "Longgang District — Investment Promotion",
+  "alternateName": "Longgang investment and entrepreneurship (investment promotion)",
+  "description": "The \"Investment and Entrepreneurship\" section of the Longgang District Government portal publishes Longgang's investment and business-promotion information,with sections for Fund Support,Statistical Analysis,Industrial Orientation,Service Agencies,Investment Advantages,Preferential Policies and Investment Projects. Sample policy items include the \"2026 Shenzhen Work Plan for Optimising the Internationalised Business Environment\",the \"Several Measures of Longgang District on Supporting the High-Quality Development Led by the Artificial Intelligence Industry\".",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "General Office of the Longgang District People's Government, Shenzhen",
+    "telephone": "0755-12345"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Sections",
+      "value": "Fund Support, Statistical Analysis, Industrial Orientation, Service Agencies, Investment Advantages, Preferential Policies, Investment Projects"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sample policies",
+      "value": "\"2026 Shenzhen Work Plan for Optimising the Internationalised Business Environment\"; \"Several Measures of Longgang District on Supporting the High-Quality Development Led by the Artificial Intelligence Industry\"; \"Measures for the Recognition and Administration of Shenzhen Livestreaming E-Commerce Bases (Parks)\"; \"Measures for the Administration of Special Funds for the High-Quality Development of Shenzhen Commerce\""
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sample investment updates",
+      "value": "Over 3.6 million square meters of global warehousing: the cross-border logistics unicorn from Longgang; JD Retail's East Guangdong regional headquarters; Shangying Group's Greater Bay Area IP headquarters; 2023 Longgang Global Investment Conference"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Industrial carriers",
+      "value": "Universiade AI Town Industrial Park, Galaxy WORLD Park, Universiade Software Town, Yunli Intelligent Park, Bantian Xuegang Science and Technology City"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Consultation hotline",
+      "value": "0755-12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sponsored by",
+      "value": "General Office of the Longgang District People's Government, Shenzhen"
+    }
+  ],
+  "url": "https://www.lg.gov.cn/tzcy/index.html",
+  "source": "https://www.lg.gov.cn/tzcy/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.lg.gov.cn/tzcy/index.html",
+  "documentTitle": "投资创业-龙岗政府在线",
+  "documentTitleEn": "Investment and Entrepreneurship - Longgang Government Online",
+  "documentIssuers": [
+    "General Office of the Longgang District People's Government, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Longgang District People's Government, Shenzhen (\"Investment and Entrepreneurship - Longgang Government Online\" https://www.lg.gov.cn/tzcy/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The sections, sample policies, sample investment updates and industrial carriers are rendered verbatim from the \"Investment and Entrepreneurship\" section homepage of the Longgang District Government portal.",
+    "The hotline and sponsor are taken from the footer of the same page."
+  ],
+  "isBasedOn": "https://www.lg.gov.cn/tzcy/index.html",
+  "datePublishedBasis": "not-stated"
+}

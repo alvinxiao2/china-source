@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "inLanguage": "zh-Hans",
+  "identifier": "policy:cn:wulanchabu-industry:east-data-west-computing-hub",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "source": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202112/t20211229_1310524.html",
+  "sourceEn": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202112/t20211229_1310524.html",
+  "documentTitle": "关于同意内蒙古自治区启动建设全国一体化算力网络国家枢纽节点的复函（发改高技〔2021〕1843号）",
+  "documentTitleEn": "Reply on Agreeing to Launch the Inner Mongolia National Integrated Computing-Network Hub Node",
+  "documentIssuers": [
+    "国家发展改革委",
+    "中央网信办",
+    "工业和信息化部",
+    "国家能源局"
+  ],
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "retrievedAt": "2026-10-10",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "dateModified": "2026-10-10",
+  "datePublished": "2021-12-20",
+  "@type": "CreativeWork",
+  "name": "国家发改委等部门关于同意内蒙古自治区启动建设全国一体化算力网络国家枢纽节点的复函",
+  "description": "2021-12-20，国家发展改革委、中央网信办、工业和信息化部、国家能源局复函同意内蒙古启动建设全国一体化算力网络国家枢纽节点（发改高技〔2021〕1843号）。内蒙古枢纽规划设立和林格尔数据中心集群，起步区边界为和林格尔新区和集宁大数据产业园——乌兰察布集宁大数据产业园即为其起步区之一。",
+  "text": [
+    "一、同意在内蒙古自治区启动建设全国一体化算力网络国家枢纽节点（以下简称“内蒙古枢纽”）。",
+    "三、内蒙古枢纽规划设立和林格尔数据中心集群，起步区边界为和林格尔新区和集宁大数据产业园。充分发挥集群与京津冀毗邻的区位优势，为京津冀高实时性算力需求提供支援，为长三角等区域提供非实时算力保障。",
+    "五、……数据中心电能利用效率控制在1.2以下，可再生能源使用率显著提升……"
+  ],
+  "documentVersion": "发改高技〔2021〕1843号",
+  "attribution": "数据来源：国家发展改革委、中央网信办、工业和信息化部、国家能源局（发改高技〔2021〕1843号）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "集宁大数据产业园为起步区边界之一",
+      "anchor": "内蒙古枢纽规划设立和林格尔数据中心集群，起步区边界为和林格尔新区和集宁大数据产业园。"
+    },
+    {
+      "fact": "PUE 控制在 1.2 以下",
+      "anchor": "数据中心电能利用效率控制在1.2以下，可再生能源使用率显著提升。"
+    }
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "乌兰察布市（集宁大数据产业园）"
+  },
+  "notes": [
+    "本件说明乌兰察布与“东数西算”的制度关系：集宁大数据产业园为内蒙古枢纽和林格尔数据中心集群起步区之一。"
+  ],
+  "isBasedOn": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202112/t20211229_1310524.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202112/t20211229_1310524.html",
+      "name": "关于同意内蒙古自治区启动建设全国一体化算力网络国家枢纽节点的复函（发改高技〔2021〕1843号）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/east-data-west-computing-hub.jsonld",
+      "name": "国家发改委等部门关于同意内蒙古自治区启动建设全国一体化算力网络国家枢纽节点的复函"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

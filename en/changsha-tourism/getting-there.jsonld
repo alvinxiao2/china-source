@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:changsha-tourism:getting-there",
+  "name": "Getting There",
+  "alternateName": "交通抵达",
+  "description": "The Changsha statistics calendar shows that from January to May the city completed local general public budget revenue of 56.874 billion yuan, up 2.7% year on year, and general public budget expenditure of 65.332 billion yuan, down 3.6%; total retail sales of consumer goods in the same period were 229.821 billion yuan, up 1.2%. The local portal discloses no arrival guidance, so this entry presents fiscal and market data without inference about transport.",
+  "text": [
+    "From January to May, the city completed local general public budget revenue of 56.874 billion yuan, up 2.7% year on year, and general public budget expenditure of 65.332 billion yuan, down 3.6%.",
+    "From January to May, the city's total retail sales of consumer goods were 229.821 billion yuan, up 1.2% year on year."
+  ],
+  "datePublished": "2026-06-26",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.changsha.gov.cn/bmrl/bmrlcsjj/202607/t20260710_12486337.html",
+  "sourceEn": "https://www.changsha.gov.cn/bmrl/bmrlcsjj/202607/t20260710_12486337.html",
+  "isBasedOn": "https://www.changsha.gov.cn/bmrl/bmrlcsjj/202607/t20260710_12486337.html",
+  "documentTitle": "便民日历·长沙经济运行情况",
+  "documentTitleEn": "Convenience Calendar · Changsha Economic Performance",
+  "documentIssuers": [
+    "长沙市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：长沙市统计局（《便民日历·长沙经济运行情况》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.changsha.gov.cn/bmrl/bmrlcsjj/202607/t20260710_12486337.html",
+      "name": "便民日历·长沙经济运行情况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changsha-tourism/getting-there.jsonld",
+      "name": "Getting There"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

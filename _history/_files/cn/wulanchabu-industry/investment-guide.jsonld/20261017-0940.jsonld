@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-industry:investment-guide",
+  "name": "《乌兰察布投资指南》",
+  "alternateName": "Ulanqab Investment Guide",
+  "description": "乌兰察布市投资促进局2026年9月8日发布的投资指南导语页。正文指出2026年是“十五五”开局之年，乌兰察布市锚定发展目标、抢抓战略机遇，聚力发展新能源、绿色合金、绿色算力、新材料等特色优势产业；为精准服务投资者，全面展现乌兰察布投资环境、产业方向、要素成本，诚邀客商投资兴业。",
+  "text": [
+    "导语：春潮涌动，商机汇聚。2026年是“十五五”开局之年，乌兰察布市锚定发展目标、抢抓战略机遇，聚力发展新能源、绿色合金、绿色算力、新材料等特色优势产业，高质量发展态势持续向上向好。",
+    "为精准服务广大投资者，全面展现乌兰察布投资环境、产业方向、要素成本，诚邀八方客商汇聚乌兰察布，投资兴业、共创辉煌！"
+  ],
+  "datePublished": "2026-09-08",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/cyyq/1936229.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/cyyq/1936229.html",
+  "documentTitle": "《乌兰察布投资指南》",
+  "documentTitleEn": "Ulanqab Investment Guide",
+  "documentIssuers": [
+    "市投资促进局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：市投资促进局（《《乌兰察布投资指南》》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "本页正文为导语页，完整《乌兰察布投资指南》以附件形式提供下载；本件不含附件内容。"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/cyyq/1936229.html"
+}

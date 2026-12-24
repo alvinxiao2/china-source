@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-education:higher-education-overview",
+  "name": "深圳高等教育总览",
+  "alternateName": "Overview (Why choose higher education in Shenzhen)",
+  "description": "源页以「深圳速度」开篇：深圳经济特区建立后，以「三天一层楼」建成国贸大厦的速度闻名，深圳大学的筹建、设立与招生也为「深圳速度」添上注脚；此后「深圳速度」在深圳教育领域持续上演。",
+  "numberOfItems": 12,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "总述：把「深圳速度」用到教育领域",
+      "description": "深圳以「三天一层楼」建成国贸大厦的速度被称为「深圳速度」；深圳大学的筹建、设立与招生同样为「深圳速度」增添传奇。一所接一所，深圳教育领域不断上演「深圳速度」。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "数据总览（截至 2022 年 10 月）",
+      "description": "全市各级各类学校与幼儿园共 2,766 所，在校生 256.2 万人，教职工 25.2 万人（含专任教师 16.6 万人），较 2012 年分别增长 49.03%、68.73%、91.76%；基础教育规模居全国一线城市第二。分类：幼儿园 1,896 所、在园幼儿 60 万；义务教育学校 713 所、在校生 152.6 万；普通高中 105 所、在校生 17 万；中等职业学校 26 所、在校生 8.6 万；全日制高校 14 所、在校生 14.5 万。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "师资素质提升与特殊教育",
+      "description": "小学教师本科及以上学历占比由 2012 年的 71.3% 升至 94.5%；幼儿园教师专科及以上学历占比由 2012 年的 65% 升至 95.5%；全市 34.6% 的高中教师拥有硕士及以上学历，居全国最高。特殊教育规模持续扩大，特殊教育学校由 1 所增至 8 所，达标综合性特殊教育学校由 1 所增至 3 所；2020 年适龄残疾儿童少年义务教育入学（安置）率达 96.75%，超过国家不低于 95% 的标准。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "学位保障",
+      "description": "「十三五」期间（2016–2020）基础教育学位增加 40 万个、增长近 30%；2021 年新增基础教育学位 13.1 万个，创历史新高。深圳市委、市政府实施大规模学校建设计划：2022–2025 年将新增基础教育学位 77.7 万个，其中普通公办高中学位 9.3 万、义务教育学位 58.5 万、幼儿园学位 9.9 万。随迁子女在深接受九年义务教育人数达 83.85 万，占全市义务教育学位总数的 54.9%。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "学前教育（截至 2022 年 10 月）",
+      "description": "全市幼儿园 1,896 所，其中公办 865 所、普惠性民办 720 所；在园幼儿 59.76 万人，其中公办在园 30.78 万人、占全市 51.5%；普惠性幼儿园（含公办与普惠性民办）在园幼儿 51.96 万人、占 86.95%；专任幼儿教师 4.24 万人。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "中小学教育（截至 2022 年 10 月）",
+      "description": "全市中小学 829 所，含小学 343 所、初中 370 所、普通高中 105 所、特殊教育与专门学校 11 所；在校生 169.87 万人，含小学 113.3 万、初中 39.36 万、普通高中 16.95 万、特殊教育与专门学校 2,537 人；专任教师 11.04 万人，含小学 63,600 人、初中 31,500 人、普通高中 14,300 人、特殊教育 854 人。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "高等教育：院校名单（截至 2022 年 10 月）",
+      "description": "全市高校 15 所，含 6 所市属高校：深圳大学、南方科技大学、深圳技术大学、深圳职业技术学院、深圳信息职业技术学院、深圳开放大学（非全日制）。国内合作办学高校 5 所：哈尔滨工业大学（深圳）、中山大学深圳校区、清华大学深圳国际研究生院、北京大学深圳研究生院、暨南大学深圳旅游学院；以及香港中文大学（深圳）。与境外高校合作举办的高校按源页表述为 3 所，源页实际列出 2 所：深圳北理莫斯科大学、天津大学佐治亚理工深圳学院（源页此处数字与所列为 3 对 2，照源页转录）。广东新安职业技术学院为深圳唯一民办高校。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "高等教育：十年新增与「十四五」筹设",
+      "description": "过去十年，深圳设立 8 所普通高校：南方科技大学、香港中文大学（深圳）、深圳北理莫斯科大学、中山大学深圳校区、哈尔滨工业大学（深圳）、深圳技术大学、清华大学深圳国际研究生院、天津大学佐治亚理工深圳学院。「十四五」期间（2021–2025）将筹备设立深圳海洋大学、深圳创新创意设计学院、中国科学院深圳理工大学、深圳音乐学院；香港大学（深圳）亦将于此期间联合设立。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "高等教育：学生、师资与排名学科",
+      "description": "截至 2022 年 10 月，全市高校全日制在校生 14.52 万人，含研究生 28,702 人、本科生 56,943 人、专科生 59,536 人；专任教师 8,426 人。2022 年 2 月，南方科技大学入选教育部「双一流」建设高校名单。2021 年 7 月，7 所本地高校入选广东省第三轮高水平大学建设计划：深圳大学、南方科技大学、香港中文大学（深圳）、深圳北理莫斯科大学、哈尔滨工业大学（深圳）、清华大学深圳国际研究生院、北京大学深圳研究生院；深圳技术大学入选「特色高校提升计划」。在《泰晤士高等教育》（THE）2022 世界大学排名中，南方科技大学、深圳大学分别位列中国大陆高校第 9、第 17 位。本地高校 44 个专业入选国家级一流本科专业建设点，40 个学科入选广东省高等教育重点学科，25 个学科进入 ESI 全球前 1%。全市高校专任教师中约 70% 拥有博士学位，比例居全国前列。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "深圳虚拟大学园",
+      "description": "1999 年成立，是中国首个推动高校、产业伙伴与研究机构协同的创新示范基地，整合境内外高校资源，由深圳市政府与多所高校共同主办（「一园多校」模式）。集聚 68 所境内外知名高校，含 11 所 QS 世界大学排名前 100 的高校、全部 C9 联盟成员高校及 30 所「985 工程」高校；占地 28.4 万平方米、总建筑面积 50 万平方米；17 家成员机构在园内建立产业化基地；有 19 家以高校为主导的孵化机构、3 家国家级技术转移示范机构、15 家市级技术转移机构、2 个国家级科技企业孵化器、6 个国家级众创空间；累计孵化科技企业 1,709 家、上市企业 39 家；累计培训 44.5 万人次，含攻读博士学位 2,533 人、硕士学位 55,497 人、完成本科学业 77,479 人；设 4 个博士后科研工作站、370 名博士后；拥有 13 家广东省新型研发机构、78 个市级以上重点实验室等创新平台，承担国家级项目 1,851 项、省市级项目 3,338 项，获专利 2,952 项、发表论文 8,619 篇。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "职业教育（截至 2022 年 10 月）",
+      "description": "全市职业学校 29 所、在校生 14.56 万人；其中高等职业学校 3 所、全日制在校生 5.95 万人，中等职业学校 15 所、在校生 4.02 万人，技工学校 11 所、在校生 4.59 万人。2019 年 12 月，深圳职业技术学院、深圳信息职业技术学院入选中国特色高水平高职学校和专业建设计划。2020 年 12 月，教育部与广东省政府联合发文支持深圳建设国家职业教育高地。2021 年 7 月，深圳职业教育经验向全国推广。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "基础教育师资（截至 2022 年 10 月）",
+      "description": "全市中小学（含中等职业学校）与幼儿园专任教师 155,658 人。其中普通高中（含中等职业学校）17,230 人，初中 31,526 人，小学 63,640 人，幼儿园 42,408 人，特殊教育与专门学校 854 人。"
+    }
+  ],
+  "source": "https://www.eyeshenzhen.com/content/2023-05/18/content_30233158.htm",
+  "datePublished": "2023-05-18",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished 来源",
+      "value": "来源页原文标注：2023-05-18（https://www.eyeshenzhen.com/content/2023-05/18/content_30233158.htm）"
+    }
+  ],
+  "sourceEn": "https://www.eyeshenzhen.com/content/2023-05/18/content_30233158.htm",
+  "sourceType": "official",
+  "documentTitle": "深圳高等教育总览",
+  "documentTitleEn": "Overview",
+  "documentIssuers": [
+    "Shenzhen Municipal Talent Affairs Bureau",
+    "EYESHENZHEN（eyeshenzhen.com 英文门户）"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Shenzhen Municipal Talent Affairs Bureau、EYESHENZHEN（eyeshenzhen.com 英文门户）（《Overview》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "本件为综述索引，具体内容以各实体为准。",
+    "来源说明：eyeshenzhen.com 英文门户「Education（教育）」栏目文章，页面 h1 为「Overview」（源页另附「Why choose higher education in Shenzhen」字样），页面署名/来源方为 Shenzhen Municipal Talent Affairs Bureau。",
+    "源页发布时间：2023-05-18 16:10:48（照源页逐字）。",
+    "数据口径：源页所有数字均为「截至 2022 年 10 月」或源页明示之时点，照源页转录；源页统计数字在全文中以万/万人等中文量纲与英文原值混排，本件以中文量纲转述并保留竖排关键原值。",
+    "源页「高等教育」段称与境外高校合作举办的高校为 3 所，但实际只列出 2 所（Shenzhen MSU-BIT University；Georgia Tech Shenzhen Institute, Tianjin University），源页数量与所列为 3 对 2，本件照源页转录、不补不删。",
+    "源页「高等教育」段院校数表述存在「15 所」与「14 所」两处（数据总览段写 14 所、高等教育段写 15 所），照源页两处原样转录，未做统一。",
+    "sourceType = official-portal 理由：eyeshenzhen.com 系深圳市委宣传部指导、深圳日报运营的官方英文门户，非 .gov.cn，比照 apec2026.cn 例外制收录。"
+  ],
+  "isBasedOn": "https://www.eyeshenzhen.com/content/2023-05/18/content_30233158.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.eyeshenzhen.com/content/2023-05/18/content_30233158.htm",
+      "name": "深圳高等教育总览"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-education/higher-education-overview.jsonld",
+      "name": "深圳高等教育总览"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "inLanguage": "zh-Hans",
+  "identifier": "event:cn:apec:business-leaders-summit",
+  "name": "2026年APEC工商领导人峰会（时间/主题/主办）",
+  "alternateName": "2026 APEC CEO Summit (Date / Theme / Organizer)",
+  "description": "2026年亚太经合组织（APEC）工商领导人峰会将于2026年11月17日至18日在深圳举办，由中国贸促会主办。本届峰会以“共促繁荣，共赢未来”为主题，将邀请APEC经济体政商界代表约1000人，围绕亚太自贸区建设、互联互通、人工智能、可持续发展等议题开展交流讨论，为促进亚太经济增长建言献策。",
+  "startDate": "2026-11-17",
+  "endDate": "2026-11-18",
+  "location": {
+    "@type": "Place",
+    "name": "深圳"
+  },
+  "organizer": {
+    "@type": "Organization",
+    "name": "中国国际贸易促进委员会"
+  },
+  "source": "https://www.apecceosummit2026.cn/apec2026/category/slug/about_apec_ceo_summit_2026_zh/articles",
+  "datePublished": "2026-09-10",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official-portal",
+  "dateChecked": "2026-10-16",
+  "reviewByDate": "2027-01-14",
+  "sourceEn": "https://www.apecceosummit2026.cn/apec2026/category/slug/about_apec_ceo_summit_2026_zh/articles",
+  "datePublishedBasis": "page",
+  "documentTitle": "2026年APEC工商领导人峰会简介",
+  "documentTitleEn": "About the APEC CEO Summit 2026",
+  "documentIssuers": [
+    "中国国际贸易促进委员会（2026年APEC工商领导人峰会官方网站）"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国国际贸易促进委员会（2026年APEC工商领导人峰会官方网站）（《2026年APEC工商领导人峰会简介》，https://www.apecceosummit2026.cn/apec2026/category/slug/about_apec_ceo_summit_2026_zh/articles）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.apecceosummit2026.cn/apec2026/category/slug/about_apec_ceo_summit_2026_zh/articles"
+  ],
+  "evidence": [
+    {
+      "fact": "峰会时间 2026-11-17 至 11-18、地点深圳、主办方中国贸促会",
+      "anchor": "2026年11月17日至18日，中国贸促会将在深圳举办2026年APEC工商领导人峰会（以下简称工商峰会）。"
+    },
+    {
+      "fact": "主题“共促繁荣，共赢未来”与会议规模约1000人",
+      "anchor": "本届工商峰会以“共促繁荣，共赢未来”为主题，将邀请APEC经济体政商界代表，围绕亚太自贸区建设、互联互通、人工智能、数字经济、粤港澳大湾区建设、可持续发展等议题开展交流讨论，为促进亚太经济增长建言献策。会议规模约1000人。"
+    }
+  ],
+  "notes": [
+    "本件收录已发布的峰会基本信息（时间、地点、主题、主办）；详细日程与议程尚未公布。",
+    "来源为2026年APEC工商领导人峰会官方网站（主办方中国贸促会）《2026年APEC工商领导人峰会简介》，发布日期2026-09-10。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "саммит АТЭС деловых лидеров 2026",
+    "cumbre de líderes empresariales APEC 2026",
+    "قمة قادة الأعمال أبيك 2026",
+    "2026 APEC CEO Summit Shenzhen"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.apecceosummit2026.cn/apec2026/category/slug/about_apec_ceo_summit_2026_zh/articles",
+      "name": "2026年APEC工商领导人峰会简介"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/business-leaders-summit.jsonld",
+      "name": "2026年APEC工商领导人峰会（时间/主题/主办）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

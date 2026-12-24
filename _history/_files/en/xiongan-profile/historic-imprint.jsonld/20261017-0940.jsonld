@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:xiongan-profile:historic-imprint",
+  "name": "Historical Imprint",
+  "alternateName": "历史印记",
+  "description": "Historical imprint of Xiongan New Area:covering the archaeological excavation and restoration of a Tang-dynasty dragon head at the Guzhou City site,the first batch of district-level intangible cultural heritage items,\"from a millennium-old site to a future landmark\",and the early-summer scenery of Baiyangdian,the \"Pearl of North China\";in May 2025 Xiongan appeared at the Shenzhen ICIF.",
+  "numberOfItems": 12,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Revealing the True Face of the Dragon Head through Archaeological Science — the Excavation and Restoration of a Tang-Dynasty Dragon Head at the Guzhou City Site in Xiongan",
+      "description": "2025-06-30"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Beautiful Xiongan — the Startup Area in Bright Lights",
+      "description": "2025-06-18"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "The First Batch of Xiongan New Area-Level Intangible Cultural Heritage Representative Items Has Come",
+      "description": "2025-06-13"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "From a Millennium-Old Site to a Future 'Landmark'",
+      "description": "2025-06-11"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Xiongan AI Science and Technology Building Awarded the 'Integrated Innovation Center'",
+      "description": "2025-06-10"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Anxin County of Xiongan New Area Holds the First Baiyangdian Dragon Boat Race",
+      "description": "2025-06-04"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Focus on the Startup Area — Key Projects Lead Future Development",
+      "description": "2025-05-30"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Xiongan under Construction — the Flowers of Xiongan Have Bloomed!",
+      "description": "2025-05-27"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Xiongan New Area Makes a Shining Appearance at the Shenzhen ICIF",
+      "description": "2025-05-24"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "The Second Xiongan New Area National Fitness Competition Dragon Boat Challenge Is About to Start",
+      "description": "2025-05-23"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Chinese Aesthetics in the 'City of the Future'",
+      "description": "2025-05-22"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Early-Summer Scenery of Baiyangdian, the 'Pearl of North China'",
+      "description": "2025-05-20"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/info/lsyj02.htm",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.xiongan.gov.cn/info/lsyj02.htm",
+  "documentTitle": "历史印记",
+  "documentTitleEn": "Historical Imprint",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"历史印记\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "Data taken from the \"Historical Imprint\" section page of the official Xiongan website (https://www.xiongan.gov.cn/info/lsyj02.htm); entry names and dates are transcribed verbatim."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area, Hebei"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Historical archaeology",
+      "value": "Excavation and restoration of a Tang-dynasty dragon head, Guzhou City site"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Cultural heritage",
+      "value": "First batch of district-level representative intangible cultural heritage items"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Related event",
+      "value": "Xiongan at the Shenzhen ICIF, May 2025"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/info/lsyj02.htm",
+  "datePublishedBasis": "not-stated"
+}

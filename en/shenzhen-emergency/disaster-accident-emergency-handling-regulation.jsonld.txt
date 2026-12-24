@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-emergency:disaster-accident-emergency-handling-regulation",
+  "name": "Regulation of the Shenzhen Special Economic Zone on Emergency Handling of Disasters and Accidents",
+  "description": "The full text of the \"Regulation of the Shenzhen Special Economic Zone on Emergency Handling of Disasters and Accidents\" (adopted at the 34th session of the Standing Committee of the 7th Shenzhen Municipal People's Congress on 27 December 2024). A \"disaster or accident\" under the Regulation means a natural disaster or an accident disaster as defined by the Emergency Response Law of the People's Republic of China, i.e. one that occurs suddenly, causes or may cause serious social harm, and requires emergency handling measures. The Regulation comprises six chapters: General Provisions, Emergency Handling Procedures, Emergency Handling Measures, Emergency Handling Safeguards, Legal Liability and Supplementary Provisions. It is dedicated legislation focusing on the whole process of disaster and accident emergency handling, and sets out a handling system of Party leadership, government responsibility, departmental coordination, social collaboration and technological support, together with a tiered response mechanism, as the special local regulation of the Shenzhen Special Economic Zone for handling disasters and accidents.",
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zcfg/content/post_12067134.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zcfg/content/post_12067134.html",
+  "documentTitle": "深圳经济特区灾害事故应急处置条例",
+  "documentTitleEn": "Regulation of the Shenzhen Special Economic Zone on Emergency Handling of Disasters and Accidents",
+  "documentIssuers": [
+    "Standing Committee of the Shenzhen Municipal People's Congress"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Standing Committee of the Shenzhen Municipal People's Congress (\"Regulation of the Shenzhen Special Economic Zone on Emergency Handling of Disasters and Accidents\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "条例所称灾害事故",
+      "anchor": "条例所称灾害事故，是指《中华人民共和国突发事件应对法》规定的突然发生，造成或者可能造成严重社会危害，需要采取应急处置措施予以应对的自然灾害和事故灾难"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The source page states \"Source: Shenzhen Meteorological Bureau\", provided on 2025-03-12; the adopting body is the 34th session of the Standing Committee of the 7th Shenzhen Municipal People's Congress (2024-12-27).",
+    "The Regulation took effect on 1 March 2025 (see disaster-accident-regulation-interpretation in the same batch).",
+    "The Regulation has six chapters in total; the description faithfully renders the key points of the source page and does not excerpt the full text article by article."
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zcfg/content/post_12067134.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zcfg/content/post_12067134.html",
+      "name": "深圳经济特区灾害事故应急处置条例"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-emergency/disaster-accident-emergency-handling-regulation.jsonld",
+      "name": "Regulation of the Shenzhen Special Economic Zone on Emergency Handling of Disasters and Accidents"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

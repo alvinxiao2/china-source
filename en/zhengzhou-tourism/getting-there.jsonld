@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:zhengzhou-tourism:getting-there",
+  "name": "Getting There",
+  "alternateName": "交通抵达",
+  "description": "The page sponsored by the Zhengzhou Municipal People's Government Office lists its address as No. 233 Zhongyuan Road, Zhengzhou, postal code 450007; the core industry platform is located in the Ersha Cultural and Creative Park in the fashion core area, covering 6,300 square metres. Residents and visitors can plan routes based on the office address and park location disclosed by the portal. The local portal discloses no airport or rail hub connection details, so this entry only lists the address and location as stated.",
+  "text": [
+    "Print this page | Close window | Contact us | Solemn statement | Site map | Sponsor: Zhengzhou Municipal People's Government Office | Address: No. 233 Zhongyuan Road, Zhengzhou | Postal code: 450007 | Website identifier: 4101000002 | Yu ICP No. 05012610-1 | Yu Public Security No. 41010202002520.",
+    "Located in the Ersha Cultural and Creative Park in Zhengzhou's fashion core area and covering 6,300 square metres, it is the core platform for implementing the three-year action plan and building the Capital of Cultivated Diamonds; the promotion centre will complete entry signings with more than 20 leading industry-chain brands at this conference."
+  ],
+  "datePublished": "2026-11-13",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+  "sourceEn": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+  "isBasedOn": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+  "documentTitle": "《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会",
+  "documentTitleEn": "Press Conference on the Zhengzhou Action Plan for High-Quality Development of the Cultivated Diamond Industry (2026-2028)",
+  "documentIssuers": [
+    "郑州市人民政府办公室"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：郑州市人民政府办公室（《《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+      "name": "《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/zhengzhou-tourism/getting-there.jsonld",
+      "name": "Getting There"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

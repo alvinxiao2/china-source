@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:haikou-tourism:scenic-representative",
+  "name": "Haikou — Representative Scenic Spots",
+  "alternateName": "海口代表性景区",
+  "description": "Haikou's scenic area list (September 2026) includes 4A-level sites such as the Leiqiong Haikou Volcanic Cluster Global Geopark, the Hainan Tropical Wildlife Park and Botanical Garden, Holiday Beach, Haikou Mission Hills Resort, the Hainan Provincial Museum, the Haikou Qilou Historic and Cultural Block and the Haikou Dongzhaigang Mangrove Tourist Area, plus 3A-level sites including the Wugong Shrine, Xiuying Fort and the Haikou Tropical Agricultural Science and Technology Expo Park.",
+  "text": [
+    "1 Leiqiong Haikou Volcanic Cluster Global Geopark, 4A, Shishan Town, Xiuying District, 08:00-18:00, 0898-65468900, rated 2006",
+    "2 Hainan Tropical Wildlife Park and Botanical Garden, 4A, 688 Qiongdong Road, Dongshan Town, Xiuying District, 09:30-17:30, 0898-65569366, rated 2006",
+    "3 Holiday Beach Tourist Area, 4A, Binhai Avenue, all day, 0898-68719988, rated 2009",
+    "4 Haikou Mission Hills Resort, 4A, 1 Mission Hills Avenue, Longqiao Town, Longhua District, 09:00-22:00, 0898-68683888, rated 2014",
+    "5 Hainan Provincial Museum, 4A, 76 Guoxing Avenue, 09:00-17:00, closed Mondays, 0898-65238891, rated 2019",
+    "6 Hainan Changying Fantasy Park, 4A, 100 Yehai Avenue, Xiuying District, Wednesday to Sunday 11:00-18:00, closed Monday and Tuesday for maintenance, 0898-66118100, rated 2020",
+    "7 Haikou Qilou Historic and Cultural Block, 4A, 5-1 Changdi Road, Longhua District, 09:00-21:00, 0898-36313288, rated 2024",
+    "8 Hairui Culture Park, 4A, Ruxian Street, Haiken Subdistrict, Longhua District; park open 24 hours, cemetery 09:00-18:00, exhibition hall 09:00-22:00, free entry, exhibition hall closed Mondays, 0898-68966823, rated 2025",
+    "9 Haikou Dongzhaigang Mangrove Tourist Area, 4A, Honglin Road, Yanfeng Town, Meilan District, 09:00-19:00, 0898-65743011, rated 2025",
+    "10 Wugong Shrine, 3A, 169 Haifu Road, 08:00-23:00, 0898-65855653, rated 2006",
+    "11 Xiuying Fort, 3A, 3 Shimao South Road, Longhua District, 08:00-18:00 with last tickets at 17:30, closed Thursdays, 0898-68953018, rated 2021",
+    "12 Haikou Tropical Agricultural Science and Technology Expo Park, 3A, 4 Cangyi Road, Longhua District, 09:00-17:00, 0898-66890282, rated 2021",
+    "13 Guilin Yang National Tropical Agriculture Park, 2A, 50 metres east of Xingyang Avenue, Meilan District, 09:00-17:30, 0898-65629999, rated 2026",
+    "14 Qiujun Culture Park, 2A, 103 Qiuhai Avenue, Xiuying District, 07:30-18:30, closed Mondays, 0898-66822247 / 0898-66822244, rated 2021"
+  ],
+  "datePublished": "2026-09-09",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "translationType": "machine",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://lwj.haikou.gov.cn/zyk/202205/t909215.shtml",
+  "sourceEn": "https://lwj.haikou.gov.cn/zyk/202205/t909215.shtml",
+  "isBasedOn": "https://lwj.haikou.gov.cn/zyk/202205/t909215.shtml",
+  "documentTitle": "海口市旅游景区名录（2026年9月）",
+  "documentTitleEn": "Haikou Representative Scenic Spots — Municipal Government Portal",
+  "documentIssuers": [
+    "海口市旅游和文化广电体育局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：海口市旅游和文化广电体育局（《海口市旅游景区名录（2026年9月）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "English text is a machine translation of the official Chinese page; the Chinese original prevails."
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://lwj.haikou.gov.cn/zyk/202205/t909215.shtml",
+      "name": "海口市旅游景区名录（2026年9月）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/haikou-tourism/scenic-representative.jsonld",
+      "name": "Haikou — Representative Scenic Spots"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

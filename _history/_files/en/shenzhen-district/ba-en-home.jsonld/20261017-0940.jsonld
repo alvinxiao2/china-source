@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:ba-en-home",
+  "name": "Bao'an District (English City Portal)",
+  "alternateName": "English portal of the Bao'an District People's Government",
+  "description": "The English-language homepage of the official portal of the Bao'an District People's Government in Shenzhen,serving as an entry point for foreign residents and visitors to learn about the district and its services. The page states that Bao'an lies in the northwest of Shenzhen.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Bao'an District, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "English portal navigation",
+      "value": "Home / Bao'an Government / News / Business / Life / Services / Travel / Contact Us"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Location",
+      "value": "Northwest Shenzhen, at the intersection of the Guangzhou-Shenzhen-Hong Kong-Macao Science and Technology Innovation Corridor and the Pearl River Delta industrial belt"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Shenzhen World Block total area",
+      "value": "22.8 square kilometers"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Shenzhen World Block permanent population",
+      "value": "152,000"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Shenzhen World Block location",
+      "value": "Northwest Bao'an District, spanning Fuhai and Shajing subdistricts"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Major transport infrastructure",
+      "value": "Shenzhen Bao'an International Airport, Dachan Bay, National Highway 107, Bao'an Boulevard"
+    }
+  ],
+  "url": "https://www.baoan.gov.cn/en/index.html",
+  "source": "https://www.baoan.gov.cn/en/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.baoan.gov.cn/en/index.html",
+  "documentTitle": "Welcome to Bao'an Shenzhen",
+  "documentTitleEn": "Welcome to Bao'an Shenzhen",
+  "documentIssuers": [
+    "General Office of the Bao'an District People's Government, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Bao'an District People's Government, Shenzhen (\"Welcome to Bao'an Shenzhen\" https://www.baoan.gov.cn/en/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Navigation and district intro text are rendered verbatim from the English homepage of the Bao'an District Government portal (Welcome to Bao'an Shenzhen).",
+    "The Shenzhen World Block area/population and the Bao'an Center International Block wording are rendered verbatim from the source page."
+  ],
+  "isBasedOn": "https://www.baoan.gov.cn/en/index.html",
+  "datePublishedBasis": "not-stated"
+}

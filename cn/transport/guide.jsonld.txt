@@ -1,0 +1,232 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:transport:guide",
+  "name": "深圳交通指南",
+  "alternateName": "Shenzhen Transportation Guide",
+  "description": "深圳交通指南，汇集地铁、公交、巡游出租汽车、网约车、火车、飞机、租车、小型汽车临时驾驶许可、口岸通关、深圳通卡与交通违法处理等信息。中国共有 55 个城市开通地铁，外国乘客可购单次乘车卡或持护照办理一卡通，部分移动支付 App 支持乘车码扫码过闸。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市交通运输局"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "开通地铁城市",
+      "value": "全国 55 个城市"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "火车购票渠道",
+      "value": "中国铁路 12306 英文版网站、12306 App、车站售票窗口或自助售票机"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "小型汽车临时驾驶许可期限",
+      "value": "短期停留 3 个月；停居留超过 3 个月可延长至不超过 1 年"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "深圳通普通卡押金",
+      "value": "20 元（首次充值最低 50 元，卡内储值额最高不超过 1000 元）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "口岸通关数据来源",
+      "value": "深圳市人民政府口岸办公室“口岸通关服务”栏目（2026-09-15 发布）"
+    }
+  ],
+  "numberOfItems": 13,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/metro.jsonld",
+      "identifier": "creativework:cn:transport:metro",
+      "name": "乘坐地铁",
+      "sourceType": "official",
+      "entityPath": "transport/metro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/bus.jsonld",
+      "identifier": "creativework:cn:transport:bus",
+      "name": "乘坐公交",
+      "sourceType": "official",
+      "entityPath": "transport/bus"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/taxi.jsonld",
+      "identifier": "creativework:cn:transport:taxi",
+      "name": "乘坐巡游出租汽车",
+      "sourceType": "official",
+      "entityPath": "transport/taxi"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/ride-hailing.jsonld",
+      "identifier": "creativework:cn:transport:ride-hailing",
+      "name": "预约网约车",
+      "sourceType": "official",
+      "entityPath": "transport/ride-hailing"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/train-ticket.jsonld",
+      "identifier": "creativework:cn:transport:train-ticket",
+      "name": "乘坐火车：购票、改签与退票",
+      "sourceType": "official",
+      "entityPath": "transport/train-ticket"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/flight-ticket.jsonld",
+      "identifier": "creativework:cn:transport:flight-ticket",
+      "name": "乘坐飞机：购票、改签与退票",
+      "sourceType": "official",
+      "entityPath": "transport/flight-ticket"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/car-rental.jsonld",
+      "identifier": "creativework:cn:transport:car-rental",
+      "name": "租车",
+      "sourceType": "official",
+      "entityPath": "transport/car-rental"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/temporary-driving-permit.jsonld",
+      "identifier": "creativework:cn:transport:temporary-driving-permit",
+      "name": "申领小型汽车临时驾驶许可",
+      "sourceType": "official",
+      "entityPath": "transport/temporary-driving-permit"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/port-crossing.jsonld",
+      "identifier": "creativework:cn:transport:port-crossing",
+      "name": "深圳口岸通关",
+      "sourceType": "official",
+      "entityPath": "transport/port-crossing"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/shenzhen-tong.jsonld",
+      "identifier": "creativework:cn:transport:shenzhen-tong",
+      "name": "办理与使用深圳通卡",
+      "sourceType": "official",
+      "entityPath": "transport/shenzhen-tong"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/traffic-violation.jsonld",
+      "identifier": "creativework:cn:transport:traffic-violation",
+      "name": "处理交通违法（深圳）",
+      "sourceType": "official",
+      "entityPath": "transport/traffic-violation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/customs/passenger-clearance-guide.jsonld",
+      "identifier": "creativework:cn:customs:passenger-clearance-guide",
+      "name": "进出境旅客通关与行李物品监管指南（海关总署英文站）",
+      "sourceType": "official",
+      "entityPath": "customs/passenger-clearance-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/payment/foreign-card-binding.jsonld",
+      "identifier": "creativework:cn:payment:foreign-card-binding",
+      "name": "境外银行卡绑定移动支付",
+      "sourceType": "official",
+      "entityPath": "payment/foreign-card-binding"
+    }
+  ],
+  "source": "https://jtys.sz.gov.cn/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://jtys.sz.gov.cn/",
+  "documentTitle": "深圳市交通运输局",
+  "documentTitleEn": "Shenzhen Municipal Transport Bureau",
+  "documentIssuers": [
+    "深圳市交通运输局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市交通运输局（《深圳市交通运输局》 https://jtys.sz.gov.cn/）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "交通相关条目（地铁/公交/出租车/网约车/火车/飞机/租车/临时驾驶许可/口岸通关/深圳通/交通违法/海关/支付）取自深圳市交通运输局、口岸办、海关总署等公开页，逐字转写。"
+  ],
+  "datePublishedBasis": "not-stated",
+  "keywords": [
+    "транспорт Шэньчжэня",
+    "transporte de Shenzhen",
+    "النقل في شنتشن",
+    "Shenzhen Transportation Guide"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "howto:cn:transport:bus"
+    },
+    {
+      "@id": "howto:cn:transport:car-rental"
+    },
+    {
+      "@id": "howto:cn:transport:flight-ticket"
+    },
+    {
+      "@id": "howto:cn:transport:metro"
+    },
+    {
+      "@id": "itemlist:cn:transport:port-crossing"
+    },
+    {
+      "@id": "howto:cn:transport:ride-hailing"
+    },
+    {
+      "@id": "howto:cn:transport:shenzhen-tong"
+    },
+    {
+      "@id": "howto:cn:transport:taxi"
+    },
+    {
+      "@id": "howto:cn:transport:temporary-driving-permit"
+    },
+    {
+      "@id": "howto:cn:transport:traffic-violation"
+    },
+    {
+      "@id": "howto:cn:transport:train-ticket"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://jtys.sz.gov.cn/",
+      "name": "深圳市交通运输局"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/guide.jsonld",
+      "name": "深圳交通指南"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

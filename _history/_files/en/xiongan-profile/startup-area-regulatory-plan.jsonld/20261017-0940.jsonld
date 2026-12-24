@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-profile:startup-area-regulatory-plan",
+  "name": "Regulatory Detailed Plan for the Startup Area of Hebei Xiongan New Area",
+  "alternateName": "河北雄安新区启动区控制性详细规划",
+  "description": "As the area to be built first in Xiongan New Area, the startup area bears the tasks of landing the first batch of projects transferred from Beijing's non-capital functions, gathering high-end innovation factors, leading high-quality development and presenting the embryonic form of the new area.",
+  "datePublished": "2020-01-15",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/2020-01/15/c_1210440126.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2020-01/15/c_1210440126.htm",
+  "documentTitle": "河北雄安新区启动区控制性详细规划",
+  "documentTitleEn": "Regulatory Detailed Plan for the Startup Area of Hebei Xiongan New Area",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"河北雄安新区启动区控制性详细规划\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/2020-01/15/c_1210440126.htm"
+}

@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shanghai-tourism:culture-heritage",
+  "name": "上海文化遗产",
+  "alternateName": "Shanghai Cultural Heritage",
+  "description": "浦东非遗体验馆坐落于锦绣文化公园，是上海新晋“社区景点”。350余平方米的场馆集中展示浦东新区93项各级非遗项目，船模制作、浦东派琵琶、上海绒绣、灶花、蝶翅画等本土特色非遗技艺悉数亮相。馆内不仅陈列实物展品，还设置趣味答题及互动体验装置，让市民游客近距离领略浦东非遗的独特魅力，非遗传承人常态化驻场授课。",
+  "text": [
+    "350余平方米的场馆内，集中展示浦东新区93项各级非遗项目，船模制作、浦东派琵琶、上海绒绣、灶花、蝶翅画等本土特色非遗技艺悉数亮相。",
+    "馆内不仅陈列丰富的实物展品，还设置趣味答题及互动体验装置，让市民游客近距离领略浦东非遗的独特魅力。"
+  ],
+  "datePublished": "2026-11-25",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.shanghai.gov.cn/nw4411/20261125/bc7079f956904d5eb112f87cf5219b2f.html",
+  "sourceEn": "https://www.shanghai.gov.cn/nw4411/20261125/bc7079f956904d5eb112f87cf5219b2f.html",
+  "isBasedOn": "https://www.shanghai.gov.cn/nw4411/20261125/bc7079f956904d5eb112f87cf5219b2f.html",
+  "documentTitle": "上海持续打造高品质小微文旅空间 全面融入居民“15分钟生活圈” 身在“社区景点” 读懂城市烟火",
+  "documentTitleEn": "Shanghai Builds High-Quality Small-Scale Cultural and Tourism Spaces Fully Integrated into Residents' 15-Minute Life Circle",
+  "documentIssuers": [
+    "上海市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：上海市人民政府（《上海持续打造高品质小微文旅空间 全面融入居民“15分钟生活圈” 身在“社区景点” 读懂城市烟火》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.shanghai.gov.cn/nw4411/20261125/bc7079f956904d5eb112f87cf5219b2f.html",
+      "name": "上海持续打造高品质小微文旅空间 全面融入居民“15分钟生活圈” 身在“社区景点” 读懂城市烟火"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shanghai-tourism/culture-heritage.jsonld",
+      "name": "上海文化遗产"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

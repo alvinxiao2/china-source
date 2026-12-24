@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:xiongan-profile:transportation",
+  "name": "交通（大美雄安）",
+  "alternateName": "Transportation (Beautiful Xiongan)",
+  "description": "雄安新区交通建设动态：2026年9月28日京港高铁雄安至商丘段正式开通运营；2026年8月雄安新区至商丘高速铁路河北段进入运行试验阶段，雄忻高铁正线铺轨全部完成，石雄铁路完成首次桥梁转体施工、滹沱河特大桥连续梁合龙；京雄快线2026年9月12日开启全线贯通试运行；京港高铁雄安至商丘段正式开通运营：2026-09-28；关于融智路部分路段实施全幅断交施工的通告：2026-09-22；京雄快线开启全线贯通试运行：2026-09-12；京雄高速二期项目加速推进：2026-09-07；石雄铁路完成首次桥梁转体施工：2026-08-21；石雄铁路滹沱河特大桥连续梁合龙：2026-08-18；雄忻高铁正线铺轨全部完成：2026-08-14；雄安新区至商丘高速铁路河北段开始按图行车试验：2026-08-08；雄安新区至商丘高速铁路河北段进入运行试验阶段：2026-08-02；中国国际航空股份有限公司雄安营业部揭牌成立：2026-07-31；京港高铁雄商段开通在即！：2026-07-21；关于端阳路部分路段实施全幅断交施工的通告：2026-07-21；雄安新区明朗北街全线贯通：2026-07-19；京雄快线让“双城记”变“同城圈”：2026-07-15；关于海岳大街部分路段实施全幅断交施工的通告：2026-07-11；雄安航站楼：央企总部楼下换乘，值机托运半小时进京：2026-07-05；保定至雄安新区便民快巴正式开通：2026-07-03；《河北雄安新区轨道快线运营安全条例》施行：2026-07-02",
+  "numberOfItems": 0,
+  "hasPart": [],
+  "source": "https://www.xiongan.gov.cn/dmxa/jt.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.xiongan.gov.cn/dmxa/jt.html",
+  "documentTitle": "交通",
+  "documentTitleEn": "Transportation",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《交通》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "数据取自中国雄安官网「大美雄安—交通」栏目页（https://www.xiongan.gov.cn/dmxa/jt.html），条目名与日期逐字转写。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "河北雄安新区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "京港高铁雄商段",
+      "value": "2026年9月28日正式开通运营"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "京雄快线",
+      "value": "2026年9月12日开启全线贯通试运行"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "雄忻高铁",
+      "value": "2026年8月14日正线铺轨全部完成"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "石雄铁路",
+      "value": "2026年8月21日完成首次桥梁转体施工"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "条例施行",
+      "value": "《河北雄安新区轨道快线运营安全条例》2026年7月2日施行"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/dmxa/jt.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/dmxa/jt.html",
+      "name": "交通"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/transportation.jsonld",
+      "name": "交通（大美雄安）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

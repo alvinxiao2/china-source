@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shijiazhuang-profile:economy",
+  "name": "石家庄经济产业",
+  "alternateName": "Shijiazhuang Economy and Industries",
+  "description": "石家庄市政府门户发布现代食品产业调研报道，提出要持续优化营商环境，强化服务意识，做好各类要素保障，主动对接企业需求，落实落细惠企政策，千方百计为企业纾困解难。同时强调企业要坚持安全与质量并重，传承与创新并举，深化产学研合作，持续提升标准化、智能化水平。",
+  "text": [
+    "要持续优化营商环境，强化服务意识，做好各类要素保障，主动对接企业需求，落实落细惠企政策，千方百计为企业纾困解难，护航现代食品产业提质增效。",
+    "企业要坚持安全与质量并重，传承与创新并举，加大技术研发力度，深化产学研合作，持续提升标准化、智能化水平，不断提高产品“含金量”和品牌知名度。"
+  ],
+  "datePublished": "2026-11-24",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202611/24/e9dc0ac4-076b-4ee8-bb3c-6c174a6e83d7.html",
+  "sourceEn": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202611/24/e9dc0ac4-076b-4ee8-bb3c-6c174a6e83d7.html",
+  "isBasedOn": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202611/24/e9dc0ac4-076b-4ee8-bb3c-6c174a6e83d7.html",
+  "documentTitle": "市政协领导调研现代食品产业发展情况",
+  "documentTitleEn": "Shijiazhuang Leaders Inspect Modern Food Industry Development",
+  "documentIssuers": [
+    "石家庄市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：石家庄市人民政府（《市政协领导调研现代食品产业发展情况》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202611/24/e9dc0ac4-076b-4ee8-bb3c-6c174a6e83d7.html",
+      "name": "市政协领导调研现代食品产业发展情况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shijiazhuang-profile/economy.jsonld",
+      "name": "石家庄经济产业"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

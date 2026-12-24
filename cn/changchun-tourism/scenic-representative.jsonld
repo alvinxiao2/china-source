@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:changchun-tourism:scenic-representative",
+  "name": "长春代表景区",
+  "alternateName": "Changchun Representative Scenic Areas",
+  "description": "长春市文化广播电视和旅游局2026年10月报道：国庆假期长春市各大景区全面开花、人气爆棚，以缤纷活动点燃金秋十月。伪满皇宫博物院、长春市动植物公园单日客流量接连创下新高，这有山、肆季南河等热门打卡地游人如织，全国各地游客奔赴北国春城感受长春秋日魅力。",
+  "text": [
+    "国庆假期，长春市各大景区全面开花、人气爆棚，以缤纷活动点燃金秋十月。",
+    "伪满皇宫博物院、长春市动植物公园单日客流量接连创下新高，这有山、肆季南河等热门打卡地游人如织……全国各地游客奔赴北国春城，沉浸式感受长春秋日魅力。"
+  ],
+  "datePublished": "2026-10-04",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://wglj.changchun.gov.cn/sy_44789/wlsj/202610/t20261004_3516748.html",
+  "sourceEn": "http://wglj.changchun.gov.cn/sy_44789/wlsj/202610/t20261004_3516748.html",
+  "isBasedOn": "http://wglj.changchun.gov.cn/sy_44789/wlsj/202610/t20261004_3516748.html",
+  "documentTitle": "金秋赴长，热度飙升！长春各大景区人气拉满",
+  "documentTitleEn": "Autumn Travel to Changchun: Major Scenic Areas Buzzing",
+  "documentIssuers": [
+    "长春市文化广播电视和旅游局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：长春市文化广播电视和旅游局（《金秋赴长，热度飙升！长春各大景区人气拉满》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://wglj.changchun.gov.cn/sy_44789/wlsj/202610/t20261004_3516748.html",
+      "name": "金秋赴长，热度飙升！长春各大景区人气拉满"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/changchun-tourism/scenic-representative.jsonld",
+      "name": "长春代表景区"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

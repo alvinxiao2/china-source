@@ -1,0 +1,327 @@
+{
+  "@context": "https://schema.org",
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "sourceLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:scene:05-xiongan-overview",
+  "name": "雄安概况",
+  "documentTitle": "雄安概况",
+  "alternateName": "Xiongan Overview",
+  "description": "雄安新区位于河北腹地，由雄县、容城、安新三县及周边区域组成，2017 年设立，定位为北京非首都功能疏解集中承载地，以《雄安新区规划纲要》与总体规划为纲，实行组团式控规、起步区与启动区先行的开发时序，白洋淀生态与地热资源为底色。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "河北雄安新区"
+  },
+  "aggregationNote": "本页为场景聚合层草案：只引用既有实体（hasPart / @id 指向实体 URL），不重写实体内容；实体原文以官方来源为准。",
+  "sourceTypeDefinition": {
+    "official": "政府/官方机构（.gov.cn 及党宣指导的官方门户）发布",
+    "corporate": "企业自行发布（引用时须写「该企业称……」）",
+    "thirdParty": "第三方非官方来源（默认不收）"
+  },
+  "sourceTypeSummary": {
+    "official": 32,
+    "corporate": 0,
+    "thirdParty": 0
+  },
+  "numberOfItems": 32,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/agriculture-industry-adjustment-plan.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:agriculture-industry-adjustment-plan",
+      "name": "河北雄安新区农业产业结构调整专项规划（2021-2025年）",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/agriculture-industry-adjustment-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/anxin-cluster-regulatory-plan.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:anxin-cluster-regulatory-plan",
+      "name": "河北雄安新区安新组团控制性详细规划",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/anxin-cluster-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/central-soe-relocation.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:central-soe-relocation",
+      "name": "央企疏解（雄安）",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/central-soe-relocation"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/cultural-heritage.jsonld",
+      "identifier": "collectionpage:cn:xiongan-profile:cultural-heritage",
+      "name": "文化传承",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/cultural-heritage"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/damei-xiongan.jsonld",
+      "identifier": "collectionpage:cn:xiongan-profile:damei-xiongan",
+      "name": "大美雄安",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/damei-xiongan"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/folk-customs.jsonld",
+      "identifier": "collectionpage:cn:xiongan-profile:folk-customs",
+      "name": "民俗",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/folk-customs"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/food.jsonld",
+      "identifier": "collectionpage:cn:xiongan-profile:food",
+      "name": "美食",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/food"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/geothermal-geological-survey-plan.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:geothermal-geological-survey-plan",
+      "name": "《雄安新区地热资源保护与开发利用规划（2019-2025年）》《雄安新区地质勘查规划（2019-2025年）》印发实施",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/geothermal-geological-survey-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/global-governance-forum.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:global-governance-forum",
+      "name": "2026全球治理论坛（雄安）",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/global-governance-forum"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/historic-imprint.jsonld",
+      "identifier": "collectionpage:cn:xiongan-profile:historic-imprint",
+      "name": "历史印记",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/historic-imprint"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/initial-area-fifth-cluster-north-regulatory-plan.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:initial-area-fifth-cluster-north-regulatory-plan",
+      "name": "河北雄安新区起步区第五组团北片（启动区外）控制性详细规划",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/initial-area-fifth-cluster-north-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/initial-area-first-cluster-north-regulatory-plan.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:initial-area-first-cluster-north-regulatory-plan",
+      "name": "河北雄安新区起步区第一组团北片控制性详细规划",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/initial-area-first-cluster-north-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/initial-area-regulatory-plan.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:initial-area-regulatory-plan",
+      "name": "河北雄安新区起步区控制性规划",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/initial-area-regulatory-plan"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/institutional-functions.jsonld",
+      "identifier": "itemlist:cn:xiongan-profile:institutional-functions",
+      "name": "河北雄安新区机构职能",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/institutional-functions"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/leadership-info.jsonld",
+      "identifier": "itemlist:cn:xiongan-profile:leadership-info",
+      "name": "雄安新区领导",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/leadership-info"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/master-plan-approval.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:master-plan-approval",
+      "name": "国务院关于河北雄安新区总体规划（2018—2035年）的批复",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/master-plan-approval"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/millennium-plan.jsonld",
+      "identifier": "collectionpage:cn:xiongan-profile:millennium-plan",
+      "name": "千年大计（雄安专题总览）",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/millennium-plan"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/millennium-xiongan.jsonld",
+      "identifier": "collectionpage:cn:xiongan-profile:millennium-xiongan",
+      "name": "千年雄安",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/millennium-xiongan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/planning-outline-approval.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:planning-outline-approval",
+      "name": "中共中央 国务院关于对《河北雄安新区规划纲要》的批复",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/planning-outline-approval"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/planning-outline.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:planning-outline",
+      "name": "河北雄安新区规划纲要",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/planning-outline"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/rongcheng-cluster-regulatory-plan.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:rongcheng-cluster-regulatory-plan",
+      "name": "河北雄安新区容城组团控制性详细规划",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/rongcheng-cluster-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/rongdong-area-regulatory-plan.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:rongdong-area-regulatory-plan",
+      "name": "河北雄安新区容东片区控制性详细规划",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/rongdong-area-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/rongxi-area-regulatory-plan.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:rongxi-area-regulatory-plan",
+      "name": "河北雄安新区容西片区控制性详细规划",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/rongxi-area-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/startup-area-regulatory-plan.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:startup-area-regulatory-plan",
+      "name": "河北雄安新区启动区控制性详细规划",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/startup-area-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/three-counties-history.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:three-counties-history",
+      "name": "雄安新区所辖三县历史沿革",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/three-counties-history"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/tourism.jsonld",
+      "identifier": "collectionpage:cn:xiongan-profile:tourism",
+      "name": "旅游",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/tourism"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/transportation.jsonld",
+      "identifier": "collectionpage:cn:xiongan-profile:transportation",
+      "name": "交通（大美雄安）",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/transportation"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/xiongan-book-garden.jsonld",
+      "identifier": "collectionpage:cn:xiongan-profile:xiongan-book-garden",
+      "name": "雄安书苑",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/xiongan-book-garden"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/xiongan-station-hub-regulatory-plan.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:xiongan-station-hub-regulatory-plan",
+      "name": "河北雄安新区雄安站枢纽片区控制性详细规划",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/xiongan-station-hub-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/xiongdong-area-regulatory-plan.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:xiongdong-area-regulatory-plan",
+      "name": "河北雄安新区雄东片区控制性详细规划",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/xiongdong-area-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/xiongxian-cluster-regulatory-plan.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:xiongxian-cluster-regulatory-plan",
+      "name": "河北雄安新区雄县组团控制性详细规划",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/xiongxian-cluster-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/zhaili-cluster-regulatory-plan.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:zhaili-cluster-regulatory-plan",
+      "name": "河北雄安新区寨里组团控制性详细规划",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/zhaili-cluster-regulatory-plan"
+    }
+  ],
+  "hasPartOf": {
+    "@type": "AdministrativeArea",
+    "name": "河北雄安新区"
+  },
+  "isBasedOn": "https://alvinxiao2.github.io/china-source/cn/",
+  "source": "https://www.xiongan.gov.cn/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "attribution": "数据来源：各实体条目的官方来源（见各实体 @id 页面的 source 字段）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n本页为聚合草案，非官方发布，以官方原文为准。\n\n本项目自产内容（结构化、整理、翻译）依 CC BY 4.0 授权；所引官方原文与摘录不纳入本授权，版权归原发布方。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "本聚合层为 T16 草案，不落生产、不生成 HTML。",
+    "引用实体 32 条；sourceType 均来自实体 source 域名判定。"
+  ],
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/",
+      "name": "雄安概况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/05-xiongan-overview.jsonld",
+      "name": "雄安概况"
+    }
+  ],
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

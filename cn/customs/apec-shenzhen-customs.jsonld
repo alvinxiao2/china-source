@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:customs:apec-shenzhen-customs",
+  "name": "APEC 深圳海关话你知（通关篇 / 中国篇）与对 APEC 经济体进出口统计",
+  "description": "深圳海关“政策解读”发布 APEC 系列“话你知”：通关篇《APEC 深圳海关话你知（APEC通关篇）》（发布 2026-05-13 09:57）、中国篇《APEC深圳海关话你知（APEC与中国篇）》（发布 2026-06-11 09:57），两篇正文均为单张图片（可提取文本为空）。另“统计分析”发布《2026年前8个月深圳市对APEC其他经济体进出口情况》（发布 2026-09-29 18:34），正文以 docx 附件形式提供。",
+  "text": [
+    "《APEC 深圳海关话你知（APEC通关篇）》，文章来源：深圳海关，发布时间 2026-05-13 09:57；正文为图片，文本未取到。",
+    "《APEC深圳海关话你知（APEC与中国篇）》，文章来源：深圳海关，发布时间 2026-06-11 09:57；正文为图片，文本未取到。",
+    "《2026年前8个月深圳市对APEC其他经济体进出口情况》，文章来源：深圳海关，发布时间 2026-09-29 18:34；正文为 docx 附件「2026年前8个月深圳市对APEC其他经济体进出口情况.docx」，网页文本未展开。",
+    "如实记：深圳海关站内未检出 APEC 专项专栏（无「APEC 专用通道 / 绿色通道 / 先期机检 / 无感通关」独立落地页）；APEC 信息仅以文章形式散见于“政策解读”与“新闻动态”。"
+  ],
+  "source": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324299309.html",
+  "datePublished": "2026-06-11",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished 来源",
+      "value": "来源页原文标注：2026-06-11（http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324299309.html）"
+    }
+  ],
+  "sourceEn": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324299309.html",
+  "documentTitle": "APEC 深圳海关话你知（APEC通关篇 / APEC与中国篇）（中华人民共和国深圳海关）",
+  "documentTitleEn": "Shenzhen Customs Explains APEC (Customs Clearance Volume / APEC and China Volume) (Shenzhen Customs of the PRC)",
+  "documentIssuers": [
+    "中华人民共和国深圳海关"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中华人民共和国深圳海关（《APEC 深圳海关话你知（APEC通关篇 / APEC与中国篇）（中华人民共和国深圳海关）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "该政府站点当前仅支持 HTTP 访问（HTTPS 不可用），source 按 http 地址记录。",
+    "篇目来源：通关篇 http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324299309.html；中国篇 http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324262288.html；对 APEC 经济体进出口 http://shenzhen.customs.gov.cn/shenzhen_customs/2026-09/29/article_2026092918344912374.html （正文为 docx 附件）。",
+    "如实记：站内**无 APEC 专项专栏**（查不到）；按文章级处理，不编造专栏 URL。",
+    "正文为图片/docx 附件，未逐条录入内容。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "таможня Шэньчжэня и АТЭС",
+    "aduanas de Shenzhen y APEC",
+    "جمارك شنتشن وأبيك",
+    "别名：Shenzhen Customs on APEC（待核）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324299309.html",
+      "name": "APEC 深圳海关话你知（APEC通关篇 / APEC与中国篇）（中华人民共和国深圳海关）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/customs/apec-shenzhen-customs.jsonld",
+      "name": "APEC 深圳海关话你知（通关篇 / 中国篇）与对 APEC 经济体进出口统计"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

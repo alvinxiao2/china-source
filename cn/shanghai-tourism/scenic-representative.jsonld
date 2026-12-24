@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shanghai-tourism:scenic-representative",
+  "name": "上海代表性景区景点",
+  "alternateName": "Shanghai Representative Scenic Spots",
+  "description": "彭浦小镇摄影陈列馆是上海代表性“社区景点”之一。1982年，28位乡村青年带着一台海鸥相机成立农民摄影小组，用镜头记录乡土、定格生活，留下大量鲜活作品。昔日摄影小组已成长为多元化摄影社群矩阵，包括240余人的大众摄影协会、30余人的专业摄影队、面向残障群体的阳光摄影队以及专为青少年打造的“咔嚓”少年摄影队等。",
+  "text": [
+    "当年，28位乡村青年带着一台海鸥相机，开启用镜头记录乡土、定格生活的探索，留下了大量鲜活的摄影作品。",
+    "如今，昔日摄影小组已成长为多元化的摄影社群矩阵，包括青年摄影队、240余人的大众摄影协会、30余人的专业摄影队、面向残障群体的阳光摄影队、专为青少年打造的“咔嚓”少年摄影队等。"
+  ],
+  "datePublished": "2026-11-25",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.shanghai.gov.cn/nw4411/20261125/bc7079f956904d5eb112f87cf5219b2f.html",
+  "sourceEn": "https://www.shanghai.gov.cn/nw4411/20261125/bc7079f956904d5eb112f87cf5219b2f.html",
+  "isBasedOn": "https://www.shanghai.gov.cn/nw4411/20261125/bc7079f956904d5eb112f87cf5219b2f.html",
+  "documentTitle": "上海持续打造高品质小微文旅空间 全面融入居民“15分钟生活圈” 身在“社区景点” 读懂城市烟火",
+  "documentTitleEn": "Shanghai Builds High-Quality Small-Scale Cultural and Tourism Spaces Fully Integrated into Residents' 15-Minute Life Circle",
+  "documentIssuers": [
+    "上海市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：上海市人民政府（《上海持续打造高品质小微文旅空间 全面融入居民“15分钟生活圈” 身在“社区景点” 读懂城市烟火》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.shanghai.gov.cn/nw4411/20261125/bc7079f956904d5eb112f87cf5219b2f.html",
+      "name": "上海持续打造高品质小微文旅空间 全面融入居民“15分钟生活圈” 身在“社区景点” 读懂城市烟火"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shanghai-tourism/scenic-representative.jsonld",
+      "name": "上海代表性景区景点"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

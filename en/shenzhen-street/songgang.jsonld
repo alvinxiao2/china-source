@@ -1,0 +1,112 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-street:songgang",
+  "name": "Songgang Subdistrict Office, Bao'an District, Shenzhen",
+  "alternateName": "深圳市宝安区松岗街道办事处",
+  "description": "Songgang Sub-district lies on the east bank of the Pearl River estuary, bordering Gongming to the east, Shajing and Xinqiao to the south, Chang'an Town to the northwest and Yanluo to the northeast.It sits at the geographic centre of the Guangzhou–Shenzhen–Hong Kong–Macao science and technology innovation corridor and of the Guangzhou–Shenzhen \"twin-city\" linkage, in the western urban centre of Shenzhen.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Songgang Subdistrict Office, Bao'an District, Shenzhen",
+    "telephone": "0755-27088000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 428 Guangshen Highway, Songgang Sub-district, Bao'an District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Area",
+      "value": "27.66 km²"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Communities",
+      "value": "13: Dongfang, Tantou, Hongxing, Songgang, Lougang, Xitou, Shapu, Shapuwei, Jiangbian, Langxia, Bitou, Songtao, Huaguoshan"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Joint-stock cooperative companies",
+      "value": "41"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Transport",
+      "value": "1 national trunk road (G107); 2 expressways (Guangshen, Outer Ring); 3 metro lines (Lines 11 & 6 open, Line 12 Phase 2 under construction)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Intangible heritage",
+      "value": "Seven-Star Lion Dance (national), dragon-boat racing (provincial), Cantonese pastry making (municipal), wooden farm-tool making (district)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "No. 428 Guangshen Highway, Songgang Sub-district, Bao'an District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Telephone",
+      "value": "0755-27088000 (government service hall); 0755-29693108 (administrative enforcement)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Government email",
+      "value": "sgjd@baoan.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "9:00–12:00 and 14:00–18:00 on statutory working days"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "深圳市宝安区松岗街道办事处机构概况",
+  "documentTitleEn": "Institutional overview of Songgang Sub-district Office, Bao'an District, Shenzhen",
+  "documentIssuers": [
+    "深圳市宝安区松岗街道办事处"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: 深圳市宝安区松岗街道办事处 (深圳市宝安区松岗街道办事处机构概况, https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Boundaries, area, communities, transport, intangible heritage, office address, contact details and office hours are taken verbatim from the official \"Institutional Functions > Institutional Overview\" page."
+  ],
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+      "name": "深圳市宝安区松岗街道办事处机构概况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-street/songgang.jsonld",
+      "name": "Songgang Subdistrict Office, Bao'an District, Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shijiazhuang-tourism:getting-there",
+  "name": "石家庄城市运行与出行提示",
+  "alternateName": "Shijiazhuang City Operations and Travel Tips",
+  "description": "石家庄市政府门户发布城市运行与出行相关提示。市道桥设施管护中心采用“机扫+人工”作业模式加大落叶清扫力度；石家庄市解除重污染天气红色预警Ⅰ级应急响应，此前市生态环境保护委员会办公室曾发布重污染天气红色预警并启动Ⅰ级应急响应。",
+  "text": [
+    "采用“机扫+人工”作业模式——市道桥设施管护中心加大落叶清扫力度 11-24 石家庄市市场监管系统行政执法综合能力提升（第四期）培训班圆满结业 11-24",
+    "石家庄市解除重污染天气红色预警Ⅰ级应急响应 11-09 2026 石家庄市生态环境保护委员会办公室发布重污染天气红色预警启动Ⅰ级应急响应"
+  ],
+  "datePublished": "2026-09-19",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.sjz.gov.cn/",
+  "sourceEn": "https://www.sjz.gov.cn/",
+  "isBasedOn": "https://www.sjz.gov.cn/",
+  "documentTitle": "石家庄市人民政府网 首页 通知公告",
+  "documentTitleEn": "Shijiazhuang Municipal Government Portal Home — Notices",
+  "documentIssuers": [
+    "石家庄市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：石家庄市人民政府（《石家庄市人民政府网 首页 通知公告》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sjz.gov.cn/",
+      "name": "石家庄市人民政府网 首页 通知公告"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shijiazhuang-tourism/getting-there.jsonld",
+      "name": "石家庄城市运行与出行提示"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

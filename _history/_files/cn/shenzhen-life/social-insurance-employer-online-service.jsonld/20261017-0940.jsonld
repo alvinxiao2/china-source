@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-life:social-insurance-employer-online-service",
+  "name": "深圳市社会保险基金管理局 单位网上服务（网上办事入口）",
+  "alternateName": "Shenzhen Social Insurance Fund Administration — Online Service for Employers",
+  "description": "深圳市社会保险基金管理局“单位网上服务”是参保单位在线办理社会保险业务的登录入口（广东政务服务网）。已参保单位可凭单位编号、密码登录，办理包含职工参保登记等业务；",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市社会保险基金管理局",
+    "telephone": "0755-12333"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "热线电话",
+      "value": "0755-12333"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "主办单位",
+      "value": "广东省人民政府办公厅（承办：数字广东网络建设有限公司）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "版权所有",
+      "value": "深圳市人力资源和社会保障局"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "新参保单位开户方式",
+      "value": "通过市监局“开办一窗通”商事注册同时开立社保账户"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "重置密码短信接收号码",
+      "value": "系统预留的法定代表人/个体工商户经营者手机号码"
+    }
+  ],
+  "numberOfItems": 5,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "登录与业务办理（单位）",
+      "description": "已参保单位凭单位编号、密码登录，办理包含职工参保登记等业务；页面提供“企业社会保险登记”“机关事业社会保险登记”入口。"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "找回单位编号与重置密码",
+      "description": "提供“找回单位编号”入口；“重置密码（重发初始密码）”办理成功后，系统以短信形式将新密码发送至系统预留的法定代表人/个体工商户经营者手机号码。"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "新参保单位开户",
+      "description": "新参保单位通过市监局“开办一窗通”商事注册时同时开立社保账户，单位编号和密码发送至法定代表人/个体工商户经营者手机号码，收到短信后凭其登录办理职工参保登记等业务。"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "登录方式",
+      "description": "提供“省政务服务网认证入口”“直接登录”“市政网厅统一认证入口登录”三种方式。"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "咨询服务",
+      "description": "热线电话 0755-12333。"
+    }
+  ],
+  "source": "https://sipub.sz.gov.cn/hsoms/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://sipub.sz.gov.cn/hsoms/",
+  "documentTitle": "单位网上服务",
+  "documentTitleEn": "Online Service for Employers",
+  "documentIssuers": [
+    "深圳市人力资源和社会保障局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人力资源和社会保障局（《单位网上服务》 https://sipub.sz.gov.cn/hsoms/）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "登录办理说明、入口名称与热线电话均取自深圳市社会保险基金管理局《单位网上服务》登录页（https://sipub.sz.gov.cn/hsoms/），逐字转写；页面为 GBK 编码，按响应头声明字符集解码。",
+    "源页为登录入口页，未标注发布/更新日期。"
+  ],
+  "isBasedOn": "https://sipub.sz.gov.cn/hsoms/",
+  "datePublishedBasis": "not-stated"
+}

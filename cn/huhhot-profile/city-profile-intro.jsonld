@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:huhhot-profile:city-profile-intro",
+  "name": "呼和浩特市情概况",
+  "alternateName": "Hohhot — City Profile",
+  "description": "呼和浩特市是内蒙古自治区首府，也是全区政治、经济、文化、科教和金融中心，被誉为“中国乳都”，拥有全国民族团结进步示范市、国家生态文明城市、国家森林城市、中国优秀旅游城市、国家历史文化名城等称号。城市有两千多年的文字记载和建城历史，战国时期建云中郡、北魏时期建盛乐城，1928年为绥远省省会（时称归绥），1954年恢复原名呼和浩特。全市总面积1.72万平方公里，建成区面积272平方公里，现辖4区、4县、1旗和1个国家级经济技术开发区及和林格尔新区；2025年地区生产总值4278.3亿元、增长5.2%，财政收入268.6亿元、增长5.3%。",
+  "text": [
+    "呼和浩特市内蒙古自治区首府，全区政治、经济、文化、科教和金融中心，被誉为“中国乳都”，荣膺全国民族团结进步示范市、国家生态文明城市、国家森林城市、中国优秀旅游城市、国家历史文化名城、全国十大幸福城市、全国双拥模范城市、中国康养旅游城市等称号。",
+    "呼和浩特历史悠久，文化底蕴深厚，有着两千多年的文字记载和建城历史。",
+    "大窑文化遗址是我国发现年代最早、规模最大的古代石器制造场，战国时期建云中郡，北魏时期建盛乐城，辽金元时期建丰州城，明代建归化城（库库和屯），清代建绥远城。",
+    "1928年为绥远省省会，时称归绥，1949年和平解放，1954年恢复原名呼和浩特。",
+    "全市总面积1.72万平方公里，其中建成区面积272平方公里。",
+    "现辖4区、4县、1旗和1个国家级经济技术开发区及和林格尔新区。",
+    "2025年财政收入为268.6亿、增长5.3%，地区生产总值4278.3亿元、增长5.2%，规模以上工业增加值增长6.7%，固定资产投资增长2.9%，全体居民人均可支配收入51189元、增长4.0%，城镇常住居民人均可支配收入61624元、增长3.5%，农村常住居民人均可支配收入28295元、增长5.2%。",
+    "首府北靠大青山、南临黄河湾两大生态屏障，境内大青山长45公里、黄河长102.5公里。"
+  ],
+  "datePublished": "2021-06-02",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://www.huhhot.gov.cn/2022_zjqc/qcgk/csgk/",
+  "sourceEn": "http://www.huhhot.gov.cn/2022_zjqc/qcgk/csgk/",
+  "isBasedOn": "http://www.huhhot.gov.cn/2022_zjqc/qcgk/csgk/",
+  "documentTitle": "城市概况_呼和浩特市人民政府",
+  "documentTitleEn": "Hohhot City Profile — Municipal Government Portal",
+  "documentIssuers": [
+    "呼和浩特市人民政府办公室"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：呼和浩特市人民政府办公室（《城市概况_呼和浩特市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面标注发布日期：2021-06-02。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://www.huhhot.gov.cn/2022_zjqc/qcgk/csgk/",
+      "name": "城市概况_呼和浩特市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/huhhot-profile/city-profile-intro.jsonld",
+      "name": "呼和浩特市情概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

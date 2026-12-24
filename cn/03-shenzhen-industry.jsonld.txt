@@ -1,0 +1,228 @@
+{
+  "@context": "https://schema.org",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "sourceLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:scene:03-shenzhen-industry",
+  "name": "深圳产业",
+  "documentTitle": "深圳产业",
+  "alternateName": "Shenzhen Industry",
+  "description": "深圳以「20+8」战略性新兴产业集群与未来产业为产业骨架，配套先进制造业园区空间布局、专项资金与扶持计划、优质中小企业梯度培育（创新型/专精特新/单项冠军）与孵化器管理等政策工具，工业运行数据与统计发布提供年度读数。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市"
+  },
+  "aggregationNote": "本页为场景聚合层草案：只引用既有实体（hasPart / @id 指向实体 URL），不重写实体内容；实体原文以官方来源为准。",
+  "sourceTypeDefinition": {
+    "official": "政府/官方机构（.gov.cn 及党宣指导的官方门户）发布",
+    "corporate": "企业自行发布（引用时须写「该企业称……」）",
+    "thirdParty": "第三方非官方来源（默认不收）"
+  },
+  "sourceTypeSummary": {
+    "official": 19,
+    "corporate": 0,
+    "thirdParty": 0
+  },
+  "numberOfItems": 19,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/20-plus-8-clusters-policy.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:20-plus-8-clusters-policy",
+      "name": "《深圳市人民政府关于发展壮大战略性新兴产业集群和培育发展未来产业的意见》（深府〔2022〕1号）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/20-plus-8-clusters-policy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/20-plus-8-policy-report.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:20-plus-8-policy-report",
+      "name": "深圳“20+8”产业政策坚定企业发展信心决心",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/20-plus-8-policy-report"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/advanced-manufacturing-parks-plan.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:advanced-manufacturing-parks-plan",
+      "name": "《深圳市20大先进制造业园区空间布局规划》",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/advanced-manufacturing-parks-plan"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/commercial-registration-service.jsonld",
+      "identifier": "howto:cn:shenzhen-industry:commercial-registration-service",
+      "name": "深圳市企业变更（备案）一窗通",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/commercial-registration-service"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/enterprise-inclusion-statistics-guide.jsonld",
+      "identifier": "howto:cn:shenzhen-industry:enterprise-inclusion-statistics-guide",
+      "name": "2025年企业入库纳统指南（深圳市统计局）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/enterprise-inclusion-statistics-guide"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/gxj-normative-documents-list.jsonld",
+      "identifier": "itemlist:cn:shenzhen-industry:gxj-normative-documents-list",
+      "name": "深圳市工业和信息化局规范性文件目录",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/gxj-normative-documents-list"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/high-end-equipment-fund-interpretation.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:high-end-equipment-fund-interpretation",
+      "name": "图解：《深圳市工业和信息化局高端装备产业发展扶持计划操作规程》政策解读",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/high-end-equipment-fund-interpretation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/industrial-development-fund-interpretation.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:industrial-development-fund-interpretation",
+      "name": "《深圳市工业和信息化产业发展专项资金管理办法》政策解读",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/industrial-development-fund-interpretation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/industrial-operation-bulletin-2026-08.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:industrial-operation-bulletin-2026-08",
+      "name": "2026年1-8月深圳工业运行简况",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/industrial-operation-bulletin-2026-08"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/industrial-statistics-publications.jsonld",
+      "identifier": "itemlist:cn:shenzhen-industry:industrial-statistics-publications",
+      "name": "深圳市工业和信息化局数据发布（数说工业）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/industrial-statistics-publications"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/innovative-sme-application-guide.jsonld",
+      "identifier": "howto:cn:shenzhen-industry:innovative-sme-application-guide",
+      "name": "深圳市创新型中小企业申报指南（2022年）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/innovative-sme-application-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/manufacturing-single-champion-measures.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:manufacturing-single-champion-measures",
+      "name": "《深圳市工业和信息化局市级制造业单项冠军企业遴选管理办法》",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/manufacturing-single-champion-measures"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/shenzhen-industry-authorities.jsonld",
+      "identifier": "itemlist:cn:shenzhen-industry:shenzhen-industry-authorities",
+      "name": "深圳市工业和信息化局机构与产业服务机构（产业口径）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/shenzhen-industry-authorities"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/shenzhen-industry-conference-hall.jsonld",
+      "identifier": "place:cn:shenzhen-industry:shenzhen-industry-conference-hall",
+      "name": "深圳市产业会客厅",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/shenzhen-industry-conference-hall"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/specialized-sme-grading-rules-interpretation.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:specialized-sme-grading-rules-interpretation",
+      "name": "《深圳市工业和信息化局优质中小企业梯度培育管理实施细则》(2025年修订版）政策解读",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/specialized-sme-grading-rules-interpretation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/specialized-sme-grading-rules.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:specialized-sme-grading-rules",
+      "name": "《深圳市工业和信息化局优质中小企业梯度培育管理实施细则》（2025年修订版）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/specialized-sme-grading-rules"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/specialized-sme-selection-interpretation.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:specialized-sme-selection-interpretation",
+      "name": "图解：《深圳市工业和信息化局专精特新中小企业遴选办法》政策解读",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/specialized-sme-selection-interpretation"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/strategic-emerging-industry-fund-guide.jsonld",
+      "identifier": "howto:cn:shenzhen-industry:strategic-emerging-industry-fund-guide",
+      "name": "深圳市2025年第一批战略性新兴产业专项资金项目申报指南（市发改委）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/strategic-emerging-industry-fund-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/tech-incubator-measures-interpretation.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:tech-incubator-measures-interpretation",
+      "name": "《深圳市工业和信息化局科技型企业孵化器管理办法》政策解读",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/tech-incubator-measures-interpretation"
+    }
+  ],
+  "hasPartOf": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市"
+  },
+  "isBasedOn": "https://alvinxiao2.github.io/china-source/cn/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "attribution": "数据来源：各实体条目的官方来源（见各实体 @id 页面的 source 字段）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n本页为聚合草案，非官方发布，以官方原文为准。\n\n本项目自产内容（结构化、整理、翻译）依 CC BY 4.0 授权；所引官方原文与摘录不纳入本授权，版权归原发布方。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "本聚合层为 T16 草案，不落生产、不生成 HTML。",
+    "引用实体 19 条；sourceType 均来自实体 source 域名判定。"
+  ],
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "keywords": [
+    "промышленность Шэньчжэня",
+    "industria de Shenzhen",
+    "صناعة شنتشن",
+    "Shenzhen Industry"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "creativework:cn:shenzhen-industry:20-plus-8-clusters-policy"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/03-shenzhen-industry.jsonld",
+      "name": "深圳产业"
+    }
+  ],
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

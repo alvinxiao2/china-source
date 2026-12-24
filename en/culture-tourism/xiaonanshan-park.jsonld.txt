@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "identifier": "place:en:culture-tourism:xiaonanshan-park",
+  "inLanguage": "en",
+  "name": "Xiaonanshan Park",
+  "description": "Xiaonanshan has long been regarded by many as the best treasure spot for watching the sunset.Even those who rarely hike can easily reach the top and take in the beautiful views.It is recommended to arrive at the summit 30 minutes before sunset to watch the entire sunset unfold.",
+  "address": "Nanshan District, Shenzhen (Xiaonanshan Park)",
+  "openingHours": "06:30-21:30",
+  "source": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12590867.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12590867.html",
+  "documentTitle": "Xiaonanshan Park",
+  "documentTitleEn": "Xiaonanshan Park",
+  "alternateName": "小南山公园",
+  "documentIssuers": [
+    "Nanshan District Converged Media Center",
+    "ShenzhenLOOK"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. Transport: Metro Line 2, Chiwan Station exit B, transfer to bus B945 to Nanshan Gongsi stop, then walk 1.1 km."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Nanshan District Converged Media Center; ShenzhenLOOK (\"Xiaonanshan Park\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12590867.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12590867.html",
+      "name": "Xiaonanshan Park"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/xiaonanshan-park.jsonld",
+      "name": "Xiaonanshan Park"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

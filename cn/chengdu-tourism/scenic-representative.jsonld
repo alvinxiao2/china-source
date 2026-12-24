@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:chengdu-tourism:scenic-representative",
+  "name": "代表性景区",
+  "alternateName": "Representative Scenic Areas",
+  "description": "9月8日，四川省旅游景区发展大会在达州市宣汉县召开，现场四川15家新晋国家4A级旅游景区获得授牌。截至目前，全省已成功创建A级旅游景区726家，其中5A级景区13家、4A级景区284家，A级景区数量位居全国前列。此次授牌的景区有成都市崇州市天府国际慢城景区、成都市武侯区天府芙蓉园景区，以及泸州市江阳区董允坝伞乡景区、凉山州西昌市茅坡樱红旅游景区等共15家。",
+  "text": [
+    "9月8日，四川省旅游景区发展大会在达州市宣汉县召开，现场四川15家新晋国家4A级旅游景区获得授牌。",
+    "截至目前，全省已成功创建A级旅游景区726家，其中5A级景区13家，4A级景区284家，A级景区数量位居全国前列。",
+    "此次授牌景区有：成都市崇州市天府国际慢城景区、成都市武侯区天府芙蓉园景区、泸州市江阳区董允坝伞乡景区、泸州市叙永县中国沈酒庄景区、绵阳市梓潼县两弹城旅游景区、广元市旺苍县米仓山大峡谷旅游景区、南充市仪陇县德园景区、达州市渠县文峰山文化旅游景区、雅安市名山区牛碾坪景区、雅安市名山区月亮湖景区、甘孜州甘孜县格萨尔王城景区、甘孜州德格县印经院景区、甘孜州石渠县松格嘛尼石经城旅游景区、凉山州会东县老君峰旅游景区、凉山州西昌市茅坡樱红旅游景区。"
+  ],
+  "datePublished": "2020-09-09",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.mct.gov.cn/whzx/qgwhxxlb/sc/202009/t20200909_874980.htm",
+  "sourceEn": "https://www.mct.gov.cn/whzx/qgwhxxlb/sc/202009/t20200909_874980.htm",
+  "isBasedOn": "https://www.mct.gov.cn/whzx/qgwhxxlb/sc/202009/t20200909_874980.htm",
+  "documentTitle": "四川新增15家国家4A级旅游景区",
+  "documentTitleEn": "Sichuan Adds 15 National 4A-level Tourist Attractions (四川新增15家国家4A级旅游景区)",
+  "documentIssuers": [
+    "中华人民共和国文化和旅游部"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中华人民共和国文化和旅游部（《四川新增15家国家4A级旅游景区》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.mct.gov.cn/whzx/qgwhxxlb/sc/202009/t20200909_874980.htm",
+      "name": "四川新增15家国家4A级旅游景区"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chengdu-tourism/scenic-representative.jsonld",
+      "name": "代表性景区"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

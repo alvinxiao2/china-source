@@ -1,0 +1,160 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:ningxia-massacres-list",
+  "name": "Massacres Caused by Japanese Bombing in Ningxia (Partial List)",
+  "description": "Massacres caused by Japanese bombing in Ningxia listed in the article \"Japanese Bombing of Ningxia: Wartime Telegrams Called It “Extremely Ferocious”\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 5 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Ningxia.",
+  "numberOfItems": 5,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "First Japanese Air Raid on Yinchuan",
+      "item": {
+        "@type": "Event",
+        "name": "First Japanese Air Raid on Yinchuan",
+        "startDate": "1937年11月5日",
+        "location": {
+          "@type": "Place",
+          "name": "Yinchuan, Ningxia Province (present-day Yinchuan City, Ningxia)"
+        },
+        "description": "On 5 November 1937 Japanese aircraft bombed Yinchuan, the capital of Ningxia, for the first time, flying east to west along the northern part of the city (present-day Wenhua Street) and dropping five or six bombs on and around the drill ground in front of the teaching regiment of Ma Hongkui's forces. One Ningxia middle-school student and one teaching-regiment squad leader were killed, and some civilians were wounded by bomb fragments.",
+        "casualtiesEn": "炸死2人（宁中学生、教导团班长各1人），群众有人被弹片击伤；投弹五六枚"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Japanese Air Raid on Dengkou",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raid on Dengkou",
+        "startDate": "1938年12月23日",
+        "location": {
+          "@type": "Place",
+          "name": "Dengkou County, Ningxia Province (present-day Dengkou County, Inner Mongolia Autonomous Region)"
+        },
+        "description": "At midday on 23 December 1938 two Japanese aircraft reached Dengkou, circled for more than 20 minutes and dropped 11 bombs, of which 9 exploded and 2 failed to detonate. Four or five civilian dwellings were destroyed, 3 soldiers of the 2nd Company, 4th Regiment, Dengkou garrison brigade were wounded, 2 of them fatally, and the aircraft also strafed the area with machine-gun fire.",
+        "casualtiesEn": "炸伤驻军士兵3名，其中重伤2人殒命；炸毁民所四五间；投弹11枚（9枚爆炸）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Japanese Air Raid on Yinchuan (6 March 1939)",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raid on Yinchuan (6 March 1939)",
+        "startDate": "1939年3月6日",
+        "location": {
+          "@type": "Place",
+          "name": "Yinchuan, Ningxia Province (present-day Yinchuan City, Ningxia)"
+        },
+        "description": "At 2:50 p.m. on 6 March 1939, 12 enemy aircraft entered the airspace over Yinchuan from the northeast and dropped more than 70 bombs on the busy streets of the southeast parts of the city, leaving more than 300 soldiers and civilians killed or wounded and destroying six or seven hundred rooms; the scene was described as extremely tragic.",
+        "casualtiesEn": "死伤军民300余人，毁屋六七百间，投弹70余枚"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Japanese Air Raid on Yinchuan (15 September 1939)",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raid on Yinchuan (15 September 1939)",
+        "startDate": "1939年9月15日",
+        "location": {
+          "@type": "Place",
+          "name": "Yinchuan, Ningxia Province (present-day Yinchuan City, Ningxia)"
+        },
+        "description": "At 10 a.m. on 15 September 1939, 30 enemy aircraft entered Ningxia's airspace from the Otog Banner and bombed Ligangbao, Tongjibao, Huangquqiao, Yangjiadahu and other places along their route after crossing the river at Shizuishan; at 10:40 they reached the provincial capital and dropped 115 heavy bombs, killing more than 20 civilians, wounding more than 30 and destroying 696 rooms.",
+        "casualtiesEn": "死平民20余人，伤平民30余人，毁房696间，投弹115枚"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Japanese Air Raid on Yinchuan (15 November 1939)",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raid on Yinchuan (15 November 1939)",
+        "startDate": "1939年11月15日",
+        "location": {
+          "@type": "Place",
+          "name": "Yinchuan, Ningxia Province (present-day Yinchuan City, Ningxia)"
+        },
+        "description": "On 15 November 1939, 3 enemy aircraft came from the direction of Taole and returned at 7:30 a.m., dropping more than 10 bombs on North and South Avenue, injuring 20 people and destroying more than 10 rooms. Another telegram from the same period records: at 6 a.m. on the 15th, 3 enemy aircraft flew to Ningxia, dropped 5 bombs and killed 3 people.",
+        "casualtiesEn": "伤人民20个，毁屋10余间；同日另一电文记投弹5枚、死3人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-931-57036.html",
+  "datePublished": "2017-09-14",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-931-57036.html",
+  "documentTitle": "侵华日军曾轰炸宁夏 当年电文称“极为凶暴”",
+  "documentTitleEn": "Japanese Bombing of Ningxia: Wartime Telegrams Called It “Extremely Ferocious”",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "Five entries, corresponding to the 1st, 3rd, 4th, 5th and 6th bombings listed in the source, each with explicit casualty figures.",
+    "The 2nd raid (Zhongwei, 20 February 1938) is excluded because the source only says it caused no major loss and gives no casualty figure; the 30 January 1939 Guyuan raid is likewise excluded as the source only calls it “cruel”.",
+    "For the 6th raid (15 November 1939) two telegrams disagree — one records 20 injured, the other 3 killed — and both figures are retained as written.",
+    "The source states that at least 6 raids are documented given incomplete archives; this list covers only the 5 with casualty figures, not a complete provincial tally."
+  ],
+  "evidence": [
+    {
+      "anchor": "一名宁中学生和一名教导团班长被炸死，群众有的被弹片击伤。"
+    },
+    {
+      "anchor": "炸毁民所四五间，炸伤驻磴口警备旅四团二连士兵3名，内伤重2人殒命"
+    },
+    {
+      "anchor": "在东南两城繁华街市，投弹70余枚，死伤军民300余人，毁屋六七百间，情形极惨"
+    },
+    {
+      "anchor": "投重量炸弹115枚，死平民20余人，伤平民30余人，毁房696间"
+    },
+    {
+      "anchor": "南北大街投弹十余枚，伤人民20个，毁屋10余间"
+    },
+    {
+      "anchor": "15日晨6时，敌机3架飞宁夏，投弹5枚，死3人。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Japanese Bombing of Ningxia: Wartime Telegrams Called It “Extremely Ferocious”\" (2017-09-14)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-931-57036.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-931-57036.html",
+      "name": "侵华日军曾轰炸宁夏 当年电文称“极为凶暴”"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/ningxia-massacres-list.jsonld",
+      "name": "Massacres Caused by Japanese Bombing in Ningxia (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

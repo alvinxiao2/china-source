@@ -1,0 +1,187 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:culture-tourism:culture-centers-shenzhen",
+  "inLanguage": "en",
+  "name": "List of Culture Centres in Shenzhen",
+  "description": "The culture-centre directory published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports, 15 entries in total, listing the Shenzhen Culture Centre and the culture centres of each district (including the themed halls of the Futian Culture and Sports Centre) with their name and address.",
+  "numberOfItems": 15,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shenzhen Culture Centre",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Culture Centre",
+        "address": "No. 95, Yannan Rd., Futian District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Futian Culture and Sports Center · Piano-Themed Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Futian Culture and Sports Center · Piano-Themed Hall",
+        "address": "No. 2, Dongyi St., Jingtian North Rd., Futian District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Futian Culture and Sports Center · Music, Calligraphy and Painting-Themed Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Futian Culture and Sports Center · Music, Calligraphy and Painting-Themed Hall",
+        "address": "No. 2, Dongyi St., Jingtian North Rd., Futian District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Futian Culture and Sports Center · Dance-Themed Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Futian Culture and Sports Center · Dance-Themed Hall",
+        "address": "Yuanling 5th St., Yuanling Middle Rd., Futian District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Futian Culture and Sports Center · Dream Works",
+      "item": {
+        "@type": "Place",
+        "name": "Futian Culture and Sports Center · Dream Works",
+        "address": "No. 8, Jingtian South Rd., Futian District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Futian Culture and Sports Center · Intangible Cultural Heritage-Themed Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Futian Culture and Sports Center · Intangible Cultural Heritage-Themed Hall",
+        "address": "No. 103, Fuhua Rd., Futian District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Futian Culture and Sports Center · Drama-Themed Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Futian Culture and Sports Center · Drama-Themed Hall",
+        "address": "No. 3006, Fuqiang Rd., Futian District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Luohu District Culture Centre",
+      "item": {
+        "@type": "Place",
+        "name": "Luohu District Culture Centre",
+        "address": "District Culture Center, No. 2009, Taibai Rd., Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Yantian District Culture Centre",
+      "item": {
+        "@type": "Place",
+        "name": "Yantian District Culture Centre",
+        "address": "No. 2086, Shenyan Rd., Yantian District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Nanshan District Culture Centre",
+      "item": {
+        "@type": "Place",
+        "name": "Nanshan District Culture Centre",
+        "address": "Northeast corner of the intersection of Yiyuan Rd. and Zhengfeng Rd., Nanshan District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Bao'an District Culture Centre",
+      "item": {
+        "@type": "Place",
+        "name": "Bao'an District Culture Centre",
+        "address": "No. 74, Xin'an 2nd Rd., Bao'an District, Shenzhen (under upgrading and renovation); 1st Floor, Building F, Yuanheyuan, No. 2260, Baoyuan Rd. (current temporary venue)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Longgang District Culture Centre",
+      "item": {
+        "@type": "Place",
+        "name": "Longgang District Culture Centre",
+        "address": "Zone B, Longgang District Culture Center, Longcheng Subdistrict, Longgang District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Longhua District Culture Centre",
+      "item": {
+        "@type": "Place",
+        "name": "Longhua District Culture Centre",
+        "address": "No. 1377, Meilong Blvd. (Cultural Arts Center), Longhua Subdistrict, Longhua District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Pingshan District Culture Centre",
+      "item": {
+        "@type": "Place",
+        "name": "Pingshan District Culture Centre",
+        "address": "Pingshan District Culture Center, Chuangjing Rd., Longtian Subdistrict Office, Pingshan District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Guangming District Culture Centre",
+      "item": {
+        "@type": "Place",
+        "name": "Guangming District Culture Centre",
+        "address": "No. 9, Zhenming Rd., Gongming Subdistrict, Guangming District, Shenzhen"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/whl/whgylb/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/whl/whgylb/index.html",
+  "documentTitle": "文化馆一览表",
+  "documentTitleEn": "List of Culture Centres in Shenzhen",
+  "alternateName": "文化馆一览表",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. The official directory page lists 15 culture centres; fields are kept verbatim."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"文化馆一览表\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/whl/whgylb/index.html",
+  "datePublishedBasis": "not-stated"
+}

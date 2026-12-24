@@ -1,0 +1,257 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:culture-tourism:a-level-scenic-spots",
+  "inLanguage": "en",
+  "name": "List of A-Level Tourist Attractions in Shenzhen",
+  "description": "The list of A-level tourist attractions in Shenzhen published by the Shenzhen Municipal Bureau of Culture,Radio,Television,Tourism and Sports (dated 2026-01-04),20 entries in total,covering OCT Tourism Resort (including Window of the World,Splendid China Folk Village,Happy Valley and OCT Harbour),Mission Hills Tourism and Leisure Resort,OCT East,Evergreen Resort,Shenzhen Safari Park,Xianhu Botanical Garden,Seaside Pastoral (Haitian Tianyuan),Guanlan Shanshuitianyuan Tourism and Culture Park,Shuidishan Tourism Resort.",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Window of the World",
+      "item": {
+        "@type": "Place",
+        "name": "Window of the World",
+        "address": "No. 9037, Shennan Blvd., Nanshan District, Shenzhen",
+        "description": "OCT Tourism Resort (group) | Rating: 5A | Year of rating: 2007 | Note: Social investment construction"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Splendid China Folk Village",
+      "item": {
+        "@type": "Place",
+        "name": "Splendid China Folk Village",
+        "address": "No. 9012, Shennan Blvd., Nanshan District, Shenzhen",
+        "description": "Part of the OCT Tourism Resort group"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Happy Valley",
+      "item": {
+        "@type": "Place",
+        "name": "Happy Valley",
+        "address": "No. 18, Qiaocheng West St., Nanshan District, Shenzhen",
+        "description": "Part of the OCT Tourism Resort group"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "OCT Harbour",
+      "item": {
+        "@type": "Place",
+        "name": "OCT Harbour",
+        "address": "No. 2008, Binhai Blvd., Shahe Subdistrict, Nanshan District, Shenzhen",
+        "description": "Part of the OCT Tourism Resort group"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Mission Hills Tourism and Leisure Resort",
+      "item": {
+        "@type": "Place",
+        "name": "Mission Hills Tourism and Leisure Resort",
+        "address": "No. 1, Guanlan Golf Blvd., Longhua District, Shenzhen",
+        "description": "Rating: 5A | Year of rating: 2011 | Note: Social investment construction"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "OCT East",
+      "item": {
+        "@type": "Place",
+        "name": "OCT East",
+        "address": "OCT East Tourist Resort, Dameisha, Yantian District, Shenzhen",
+        "description": "Rating: 4A | Year of rating: 2014 | Note: Social investment construction"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Evergreen Resort",
+      "item": {
+        "@type": "Place",
+        "name": "Evergreen Resort",
+        "address": "No. 1, Qingqing Rd., Yueliangwan, Nanshan District, Shenzhen",
+        "description": "Rating: 4A | Year of rating: 2011 | Note: Social investment construction"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Shenzhen Safari Park",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Safari Park",
+        "address": "East side of Xilihu Rd., Nanshan District, Shenzhen",
+        "description": "Rating: 4A | Year of rating: 2011 | Note: Social investment construction"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Fairy Lake Botanical Garden",
+      "item": {
+        "@type": "Place",
+        "name": "Fairy Lake Botanical Garden",
+        "address": "No. 160, Xianhu Rd., Liantang, Luohu District, Shenzhen",
+        "description": "Rating: 4A | Year of rating: 2007 | Note: Government investment construction"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Haishang Tianyuan Tourist Area",
+      "item": {
+        "@type": "Place",
+        "name": "Haishang Tianyuan Tourist Area",
+        "address": "Minzhu Blvd., Shajing Subdistrict, Bao'an District, Shenzhen",
+        "description": "Rating: 4A | Year of rating: 2009 | Note: Social investment construction"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Guangming Farm Grand View Garden",
+      "item": {
+        "@type": "Place",
+        "name": "Guangming Farm Grand View Garden",
+        "address": "Guangming Sports Park Rd., Guangming District, Shenzhen",
+        "description": "Rating: 4A | Year of rating: 2017 | Note: Social investment construction"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Guanlan Shanshui Tianyuan Tourism and Culture Park",
+      "item": {
+        "@type": "Place",
+        "name": "Guanlan Shanshui Tianyuan Tourism and Culture Park",
+        "address": "Huanguan South Rd., Junzibu, Guanlan Subdistrict, Longhua District, Shenzhen",
+        "description": "Rating: 4A | Year of rating: 2009 | Note: Social investment construction"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Shuideshan Tourist Resort",
+      "item": {
+        "@type": "Place",
+        "name": "Shuideshan Tourist Resort",
+        "address": "Mingre Village, Chishi Town, Shenshan Special Cooperation Zone, Shenzhen",
+        "description": "Rating: 4A | Year of rating: 2018 | Note: Social investment construction"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Shenzhen OH Bay Tourist Area",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen OH Bay Tourist Area",
+        "address": "Intersection of Haitian Rd. and Baohua Rd., Xin'an Subdistrict, Bao'an District, Shenzhen",
+        "description": "Rating: 4A | Year of rating: 2024 | Note: Social investment construction"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Diwang Sightseeing · Shenzhen-Hong Kong Window",
+      "item": {
+        "@type": "Place",
+        "name": "Diwang Sightseeing · Shenzhen-Hong Kong Window",
+        "address": "Diwang Building, No. 5002, Shennan East Rd., Luohu District, Shenzhen",
+        "description": "Rating: 3A | Year of rating: 2011 | Note: Social investment construction"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Huaqiangbei Pedestrian Street Scenic Area",
+      "item": {
+        "@type": "Place",
+        "name": "Huaqiangbei Pedestrian Street Scenic Area",
+        "address": "Huaqiangbei Pedestrian Street, Futian District, Shenzhen",
+        "description": "Rating: 3A | Year of rating: 2019 | Note: Open-type scenic area"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Guangming Rosewood Culture Town",
+      "item": {
+        "@type": "Place",
+        "name": "Guangming Rosewood Culture Town",
+        "address": "No. 2, Minsheng Blvd., Shangcun Community, Gongming Subdistrict, Guangming District, Shenzhen",
+        "description": "Rating: 3A | Year of rating: 2020 | Note: Social investment construction"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Rose Coast Culture and Tourism Resort",
+      "item": {
+        "@type": "Place",
+        "name": "Rose Coast Culture and Tourism Resort",
+        "address": "Rose Coast Culture and Tourism Resort, Dapeng New District, Shenzhen",
+        "description": "Rating: 3A | Year of rating: 2019 | Note: Social investment construction"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Gankeng Ancient Town Culture and Tourism Area",
+      "item": {
+        "@type": "Place",
+        "name": "Gankeng Ancient Town Culture and Tourism Area",
+        "address": "No. 18, Ganli Rd., Gankeng Community, Jihua Subdistrict, Longgang District, Shenzhen",
+        "description": "Rating: 3A | Year of rating: 2022 | Note: Social investment construction"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Dongshan Luzui Tourist Area",
+      "item": {
+        "@type": "Place",
+        "name": "Dongshan Luzui Tourist Area",
+        "address": "Xindong Rd., Dongshan Community, Nan'ao Subdistrict, Dapeng New District, Shenzhen",
+        "description": "Rating: 3A | Year of rating: 2024 | Note: Social investment construction"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/index.html",
+  "documentTitle": "A级旅游景区一览表",
+  "documentTitleEn": "List of A-Level Tourist Attractions in Shenzhen",
+  "alternateName": "深圳市 A 级旅游景区一览表",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. The official directory page (Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports, 2026-01-04) lists 20 A-level tourist attractions in a table; entry 1 \"华侨城旅游度假区\" uses a merged cell covering the 4 attractions 世界之窗, 锦绣中华民俗文化村, 欢乐谷 and 欢乐海岸, so this record renders them as 4 rows and notes their parent resort. This is the 20-entry first page; please refer to the official page for the complete paged list."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"A级旅游景区一览表\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/index.html",
+  "datePublishedBasis": "not-stated"
+}

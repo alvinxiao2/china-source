@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:guangzhou-tourism:getting-there",
+  "name": "Getting There",
+  "alternateName": "交通抵达",
+  "description": "Guangzhou government news on centralized land supply shows all 10 parcels in the district's eastern advanced manufacturing cluster, 7 of them in the Panyu Shiziyang Intelligent Manufacturing Innovation Park covering about 453 mu; Parcel 939-20 south of Yayun Avenue covers 25 mu, and another 6 parcels in the Diyong area focus on several subsectors. The portal discloses no airport or station connection guidance, so this entry presents parcel locations and logistics support as stated.",
+  "text": [
+    "All 10 parcels are located in the district's eastern advanced manufacturing cluster, precisely matching sectors such as synthetic materials, intelligent equipment, ships and marine engineering equipment, and modern logistics.",
+    "Parcel 939-20 south of Yayun Avenue covers 25 mu and is planned for synthetic material manufacturing, requiring integrated ownership and full self-holding of industrial buildings during the land term; 6 parcels in the Diyong area focus on subsectors including industrial and service robot manufacturing, general parts and electronic components, medical instruments and smart consumer devices, instruments and meters, and mould manufacturing."
+  ],
+  "datePublished": "2026-11-25",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11119990.html",
+  "sourceEn": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11119990.html",
+  "isBasedOn": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11119990.html",
+  "documentTitle": "广州政务新闻动态",
+  "documentTitleEn": "Guangzhou Government News Update",
+  "documentIssuers": [
+    "广州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：广州市人民政府（《广州政务新闻动态》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11119990.html",
+      "name": "广州政务新闻动态"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/guangzhou-tourism/getting-there.jsonld",
+      "name": "Getting There"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

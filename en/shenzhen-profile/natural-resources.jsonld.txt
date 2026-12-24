@@ -1,0 +1,162 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-profile:natural-resources",
+  "name": "Shenzhen Natural Resources",
+  "description": "Shenzhen's natural resource and ecological baseline, covering mangrove area and species, built-up area green coverage, number of parks, park green space per capita, greenway length, protected areas and the Dapeng coastline.",
+  "alternateName": "深圳自然资源",
+  "source": "https://pnr.sz.gov.cn/xxgk/ztzl/rdzt/hsl/szsdbh/content/post_10906282.html",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "datePublished": "2023-09-08",
+  "datePublishedBasis": "page",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2027-01-16",
+  "verificationStatus": "machine-checked",
+  "sourceEn": "https://pnr.sz.gov.cn/xxgk/ztzl/rdzt/hsl/szsdbh/content/post_10906282.html",
+  "translationType": "machine",
+  "documentTitle": "红树林（深圳市规划和自然资源局）",
+  "documentTitleEn": "Mangroves (Shenzhen Planning and Natural Resources Bureau)",
+  "documentIssuers": [
+    "深圳市规划和自然资源局"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source (中国信源)",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市规划和自然资源局 (Mangroves (Shenzhen Planning and Natural Resources Bureau))\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-10-18\nNot an official publication; the official text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Mangrove figures are as of December 2021 and exclude the Shenzhen-Shanwei Special Cooperation Zone, which has a further 7.9 hectares.",
+    "Park, greenery and greenway figures come from 2025 statistics of the Shenzhen Urban Management and Comprehensive Law Enforcement Bureau; greenway length includes the Shenzhen-Shanwei Special Cooperation Zone.",
+    "Protected area figures come from a public page on Shenzhen Government Online."
+  ],
+  "evidence": [
+    {
+      "fact": "296.18 hectares of mangroves",
+      "anchor": "截至2021年12月，深圳市（不含深汕特别合作区）红树林共296.18公顷"
+    },
+    {
+      "fact": "16 families and 24 species of mangrove plants",
+      "anchor": "深圳市红树植物共16科24种"
+    },
+    {
+      "fact": "Built-up area green coverage 45.72%",
+      "anchor": "45.72"
+    },
+    {
+      "fact": "1,350 parks",
+      "anchor": "1350"
+    },
+    {
+      "fact": "4,018.90 kilometres of greenways",
+      "anchor": "4018.90"
+    }
+  ],
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Mangroves",
+      "item": {
+        "@type": "Thing",
+        "name": "Mangroves",
+        "description": "As of December 2021, Shenzhen (excluding the Shenzhen-Shanwei Special Cooperation Zone) had 296.18 hectares of mangroves; the Shenzhen-Shanwei Special Cooperation Zone has a further 7.9 hectares. Main locations include the Futian Mangrove Reserve, Shenzhen River estuary, OCT Wetland Park, Shenzhen Bay Park, Qianhai Bay, Xiwan, Ocean New City and north of the airport, Sea World, Maozhou River estuary, Baguang, Xinda River and Dongchong."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Mangrove species",
+      "item": {
+        "@type": "Thing",
+        "name": "Mangrove species",
+        "description": "Shenzhen has 16 families and 24 species of mangrove plants: 7 families and 13 species of true mangroves, and 9 families and 11 species of semi-mangroves. Representative species include Kandelia obovata, Sonneratia apetala, Aegiceras corniculatum, Heritiera littoralis and Hibiscus tiliaceus."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Built-up area green coverage",
+      "item": {
+        "@type": "Thing",
+        "name": "Built-up area green coverage",
+        "description": "45.72% (2025)."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Number of parks",
+      "item": {
+        "@type": "Thing",
+        "name": "Number of parks",
+        "description": "1,350 (2025)."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Park green space per capita",
+      "item": {
+        "@type": "Thing",
+        "name": "Park green space per capita",
+        "description": "14.80 square metres per person (2025)."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Greenway length",
+      "item": {
+        "@type": "Thing",
+        "name": "Greenway length",
+        "description": "4,018.90 kilometres (2025, including the Shenzhen-Shanwei Special Cooperation Zone)."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Nature reserves and protected areas",
+      "item": {
+        "@type": "Thing",
+        "name": "Nature reserves and protected areas",
+        "description": "27 sites covering about 81,000 hectares, or 25.79% of Shenzhen's territory, including nature reserves, scenic areas, geological parks, wetland parks and forest parks."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Dapeng New District coastline",
+      "item": {
+        "@type": "Thing",
+        "name": "Dapeng New District coastline",
+        "description": "133 kilometres within Dapeng New District."
+      }
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://pnr.sz.gov.cn/xxgk/ztzl/rdzt/hsl/szsdbh/content/post_10906282.html",
+      "name": "红树林（深圳市规划和自然资源局）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-profile/natural-resources.jsonld",
+      "name": "Shenzhen Natural Resources"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xining-profile:geography-transport",
+  "name": "Xining Natural Geography",
+  "alternateName": "西宁自然地理",
+  "description": "Xining lies in eastern Qinghai Province, in the northeast of the Qinghai-Tibet Plateau, at the confluence of the Huangshui River and three of its tributaries. The urban area stands at 2,261 m above sea level and runs in an east-west belt, higher in the southwest and lower in the northeast, surrounded by mountains with the Huangshui flowing through the city.",
+  "text": [
+    "Xining lies in eastern Qinghai Province, in the northeast of the Qinghai-Tibet Plateau, at the confluence of the Huangshui River and three of its tributaries.",
+    "The urban area stands at 2,261 m above sea level and runs in an east-west belt, higher in the southwest and lower in the northeast.",
+    "The city is surrounded by mountains, with the Huangshui River flowing through it.",
+    "Note: the official page carries natural geography only; no transport content was published in this entry."
+  ],
+  "datePublished": "2023-08-14",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "translationType": "machine",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.xining.gov.cn/zjxn/xngk/ly/wzjy/202102/t20210201_72938.html",
+  "sourceEn": "https://www.xining.gov.cn/zjxn/xngk/ly/wzjy/202102/t20210201_72938.html",
+  "isBasedOn": "https://www.xining.gov.cn/zjxn/xngk/ly/wzjy/202102/t20210201_72938.html",
+  "documentTitle": "位置境域_西宁市人民政府",
+  "documentTitleEn": "Xining Geography and Transport — Municipal Government Portal",
+  "documentIssuers": [
+    "西宁市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西宁市人民政府（《位置境域_西宁市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "English text is a machine translation of the official Chinese page; the Chinese original prevails."
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xining.gov.cn/zjxn/xngk/ly/wzjy/202102/t20210201_72938.html",
+      "name": "位置境域_西宁市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xining-profile/geography-transport.jsonld",
+      "name": "Xining — Natural Geography"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

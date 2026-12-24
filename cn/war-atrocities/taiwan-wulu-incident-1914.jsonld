@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:taiwan-wulu-incident-1914",
+  "name": "雾鹿事件",
+  "description": "1914年1月，台东厅警务课长井野边幸如率领由日本警察与卑南族人伕队组成的搜索队进入新武吕溪上游雾鹿社，以谈和、馈赠为名召集布农族人集会。源文载，井野边课长训示之际，人伕队忽然袭击家屋内集合的群众，当场有21名布农族人遭到杀害；随后搜索队撤退时在新武吕溪遭雾鹿社族人反击。",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "雾鹿事件",
+      "item": {
+        "@type": "Event",
+        "name": "雾鹿事件",
+        "startDate": "1914年1月",
+        "location": {
+          "@type": "Place",
+          "name": "中国台湾地区台东厅新武吕溪上游雾鹿社（今台东县海端乡）"
+        },
+        "description": "1914年1月，台东厅警务课长井野边幸如率领由日本警察与卑南族人伕队组成的搜索队进入新武吕溪上游雾鹿社，以谈和、馈赠为名召集布农族人集会。源文载，井野边课长训示之际，人伕队忽然袭击家屋内集合的群众，当场有21名布农族人遭到杀害；随后搜索队撤退时在新武吕溪遭雾鹿社族人反击。",
+        "casualties": "当场有21名布农族人遭到杀害"
+      }
+    }
+  ],
+  "source": "https://aborgpedia.alcd.center/detail?id=11814",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-22",
+  "reviewByDate": "2027-06-20",
+  "documentTitle": "霧鹿事件",
+  "documentTitleEn": "Wulu Incident",
+  "documentIssuers": [
+    "國立政治大學（臺灣原住民族事典，教育部版權所有）"
+  ],
+  "retrievedAt": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "notes": [
+    "本件采用源文引述瀨野尾寧《蕃界稗史殉職秘話》的21人数字；源文另有“到場者幾乎都遭殺害”的概括说法，不另造数字。"
+  ],
+  "evidence": [
+    {
+      "anchor": "1914年（大正3年）1月，以新武呂溪上游布農族重要大社「霧鹿社」（Bulbul）為核心，受邀前來談和、接受饋贈的布農族人遭日警搜查隊屠殺"
+    },
+    {
+      "anchor": "隔天召集數十名周邊地區族人集會，井野邊課長訓示之際，人伕隊忽然襲擊家屋內集合的群眾，當場有21名布農族人遭到殺害。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：國立政治大學（臺灣原住民族事典，教育部版權所有）《霧鹿事件》（https://aborgpedia.alcd.center/detail?id=11814）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-12-22\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://aborgpedia.alcd.center/detail?id=11814",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://aborgpedia.alcd.center/detail?id=11814",
+      "name": "霧鹿事件"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-wulu-incident-1914.jsonld",
+      "name": "雾鹿事件"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

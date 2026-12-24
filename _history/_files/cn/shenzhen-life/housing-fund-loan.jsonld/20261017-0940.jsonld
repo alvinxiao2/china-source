@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:shenzhen-life:housing-fund-loan",
+  "name": "住房公积金贷款（深圳市住房公积金贷款指引）",
+  "alternateName": "Housing Provident Fund Loan",
+  "description": "深圳市住房和建设局“专题—住房公积金贷款”栏目页。符合相关条件的深圳住房公积金缴存人购买深圳市商品住房、保障性住房，可以申请住房公积金贷款，或申请将深圳市商业性住房按揭贷款转住房公积金贷款（商转公贷款）。含贷款流程、贷款利率、最高可贷额度、受理时间与贷款申请进度查询。",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "确认申请条件：住房公积金缴存情况、信用状况良好、其它条件、商转公额外条件。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "准备申请材料：按“普通住房公积金贷款”或“商转公贷款”分别准备材料。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "提交贷款申请：到现场签订贷款申请表、相关授权书或贷款合同。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "贷款审批和合同面签：贷款审批通过后，按贷款银行通知办理借款合同面签并办妥抵押登记手续。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "贷款银行放款：贷款银行在落实放款条件后放款。"
+    }
+  ],
+  "supply": [
+    {
+      "@type": "HowToSupply",
+      "name": "普通住房公积金贷款：身份证件、卖方身份证、婚姻证明、购房合同、首付款证明、户口簿（按情形提交）。"
+    },
+    {
+      "@type": "HowToSupply",
+      "name": "商转公贷款：身份证件、不动产权证书、婚姻证明、购房合同、原贷款借款合同及抵押合同、原贷款还款明细和还款计划、户口簿。"
+    }
+  ],
+  "totalTime": "官方原文未列明，建议以官方平台实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以官方平台实时信息为准",
+  "source": "https://zjj.sz.gov.cn/xxgk/ztzl/gjjdk/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://zjj.sz.gov.cn/xxgk/ztzl/gjjdk/",
+  "documentTitle": "住房公积金贷款",
+  "documentTitleEn": "Housing Provident Fund Loan",
+  "documentIssuers": [
+    "深圳市住房和建设局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市住房和建设局（《住房公积金贷款》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页为深圳市住房和建设局“专题—住房公积金贷款”栏目页；页面未标注发布/更新日期。",
+    "贷款流程五个步骤、利率、额度与受理时间照源页逐字转写。",
+    "住房公积金可贷额度为申请人和参与额度计算的共同申请人住房公积金账户余额之和的16倍，同时不高于规定的最高可贷额度（逐字）。"
+  ],
+  "isBasedOn": "https://zjj.sz.gov.cn/xxgk/ztzl/gjjdk/",
+  "datePublishedBasis": "not-stated"
+}

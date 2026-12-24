@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:changsha-profile:overview",
+  "name": "Changsha — Profile & Tourism Overview",
+  "description": "Structured overview of Changsha: city profile, administrative divisions, economy, geography and transport, cultural heritage, scenic spots, festivals, and arrival information.",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.changsha.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changsha-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:en:changsha-profile:administrative-divisions",
+      "name": "Administrative Divisions",
+      "sourceType": "official",
+      "entityPath": "changsha-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changsha-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:en:changsha-profile:city-profile-intro",
+      "name": "City Overview",
+      "sourceType": "official",
+      "entityPath": "changsha-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changsha-profile/economy.jsonld",
+      "identifier": "creativework:en:changsha-profile:economy",
+      "name": "Economy",
+      "sourceType": "official",
+      "entityPath": "changsha-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changsha-profile/geography-transport.jsonld",
+      "identifier": "creativework:en:changsha-profile:geography-transport",
+      "name": "Geography and Transport",
+      "sourceType": "official",
+      "entityPath": "changsha-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changsha-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:en:changsha-tourism:culture-heritage",
+      "name": "Culture and Heritage",
+      "sourceType": "official",
+      "entityPath": "changsha-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changsha-tourism/festivals-events.jsonld",
+      "identifier": "creativework:en:changsha-tourism:festivals-events",
+      "name": "Festivals and Events",
+      "sourceType": "official",
+      "entityPath": "changsha-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changsha-tourism/getting-there.jsonld",
+      "identifier": "creativework:en:changsha-tourism:getting-there",
+      "name": "Getting There",
+      "sourceType": "official",
+      "entityPath": "changsha-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changsha-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:en:changsha-tourism:scenic-representative",
+      "name": "Representative Scenic Areas",
+      "sourceType": "official",
+      "entityPath": "changsha-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

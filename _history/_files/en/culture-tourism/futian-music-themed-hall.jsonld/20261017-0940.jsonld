@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "identifier": "place:en:culture-tourism:futian-music-themed-hall",
+  "inLanguage": "en",
+  "name": "Futian Culture and Sports Center · Music-Themed Hall",
+  "description": "The Futian Culture and Sports Center · Music-Themed Hall has innovated a \"dual-team + platform\" cooperation model,completing its transformation from a single music venue into an all-age art space:the first floor offers picture-book reading,music livestreaming,smart pianos,smart fitness and a public-benefit water bar;the second floor has a maker space and a drone-football area;the third floor houses calligraphy,dance,choir rehearsal,elocution and aesthetics spaces;.",
+  "address": "No. 2, Jingtian East 1st St., Futian District",
+  "source": "https://www.szft.gov.cn/bmxx/qwtzx/gzdt/content/post_12741710.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szft.gov.cn/bmxx/qwtzx/gzdt/content/post_12741710.html",
+  "documentTitle": "Shenzhen Futian Music-Themed Hall Reopens After Upgrade: the \"One Hall, One Policy\" Reform Enters a New Stage of Targeted Public-Benefit Services",
+  "documentTitleEn": "Shenzhen Futian Music-Themed Hall Reopens After Upgrade: the \"One Hall, One Policy\" Reform Enters a New Stage of Targeted Public-Benefit Services",
+  "alternateName": "深圳福田音乐主题馆升级启用 “一馆一策”改革开启精准惠民服务新阶段",
+  "documentIssuers": [
+    "Shenzhen Futian District Public Culture and Sports Development Center"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. Enquiry phone: 25318321 (see the venue directory on the page \"Spring Festival Opening Hours of Futian District Cultural Venues\")."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Futian District Public Culture and Sports Development Center (\"Shenzhen Futian Music-Themed Hall Reopens After Upgrade: the \"One Hall, One Policy\" Reform Enters a New Stage of Targeted Public-Benefit Services\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://www.szft.gov.cn/bmxx/qwtzx/gzdt/content/post_12741710.html",
+  "datePublishedBasis": "not-stated"
+}

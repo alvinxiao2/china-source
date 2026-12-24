@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-profile:master-plan-approval",
+  "name": "Reply of the State Council on the Master Plan for Hebei Xiongan New Area (2018-2035)",
+  "alternateName": "国务院关于河北雄安新区总体规划（2018—2035年）的批复",
+  "description": "Document No. Guohan [2018] 159. The reply agrees in principle to the Master Plan for Hebei Xiongan New Area (2018-2035),and requires that Xiongan New Area's strategic positioning be firmly grasped,that Xiongan New Area and the Beijing Municipal Administrative Center form a new pair of wings for Beijing.",
+  "text": [
+    "Reply of the State Council on the Master Plan for Hebei Xiongan New Area (2018-2035) (Document No. Guohan [2018] 159)",
+    "In accordance with the phased construction goals, the development and construction of Xiongan New Area shall be advanced in an orderly manner, building it into a green, eco-friendly and livable new urban area, an innovation-driven development leading area, a coordinated development demonstration area and a pioneer area of opening-up."
+  ],
+  "datePublished": "2019-01-02",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "planPeriod": {
+    "start": "2018",
+    "end": "2035"
+  },
+  "source": "https://www.xiongan.gov.cn/2019-01/02/c_1210028787.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2019-01/02/c_1210028787.htm",
+  "documentTitle": "国务院关于河北雄安新区总体规划（2018—2035年）的批复",
+  "documentTitleEn": "Reply of the State Council on the Master Plan for Hebei Xiongan New Area (2018-2035)",
+  "documentIssuers": [
+    "State Council"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: State Council (\"国务院关于河北雄安新区总体规划（2018—2035年）的批复\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/2019-01/02/c_1210028787.htm"
+}

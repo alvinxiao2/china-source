@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:xinhu",
+  "name": "深圳市光明区新湖街道办事处",
+  "alternateName": "Xinhu Subdistrict Office, Guangming District, Shenzhen",
+  "description": "新湖街道位于深圳市光明区东北部，东部与龙华区、东莞市黄江镇相邻，西部接公明街道，南部与光明街道相连，北部与东莞市黄江镇接壤；街道总面积40.64平方公里，是光明区面积最大的街道，下辖新羌、楼村、圳美、荔湖、科韵、云谷6个社区，总居住人口16.56万人，常住人口14.2万人，户籍人口2.87万人。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市光明区新湖街道办事处",
+    "telephone": "0755-88215741"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "辖区面积",
+      "value": "40.64 平方公里（光明区面积最大的街道）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖社区",
+      "value": "新羌、楼村、圳美、荔湖、科韵、云谷 6 个社区"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "总居住人口",
+      "value": "16.56 万人（常住 14.2 万人，户籍 2.87 万人）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "成立",
+      "value": "2016 年 8 月成立新湖办事处；2018 年 9 月 19 日改设新湖街道办事处"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公驻地",
+      "value": "2020 年 10 月 8 日由圳美社区旧围1号迁至圳园路268号"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "社区沿革",
+      "value": "2023 年 11 月 9 日设立荔湖、科韵、云谷社区，由 3 个社区居民委员会调整为 6 个"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系电话",
+      "value": "0755-88215741"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "深圳市光明区新湖街道办事处概况",
+  "documentTitleEn": "Overview of Xinhu Sub-district Office, Guangming District, Shenzhen",
+  "documentIssuers": [
+    "深圳市光明区新湖街道办事处"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市光明区新湖街道办事处（《深圳市光明区新湖街道办事处概况》 https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "区位边界、面积、下辖社区、人口、沿革与办公驻地迁移，取自官方「光明区新湖街道办事处概况」页，逐字转写；该页未列办公地址（仅列驻地迁移记录），故不加 address。"
+  ],
+  "datePublishedBasis": "not-stated"
+}

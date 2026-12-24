@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "en",
+  "identifier": "place:en:shenzhen-industry:shenzhen-industry-conference-hall",
+  "name": "Shenzhen Industry Conference Hall",
+  "description": "Hosted by the Shenzhen Municipal Bureau of Industry and Information Technology and organized by the Shenzhen Industrial Exhibition Hall, with Yishenzhen and Shen-i-Qi as publishing platforms, it deepens and refines enterprise-assistance and matchmaking services and actively supports the municipal party committee and government's industrial layout.",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Host",
+      "value": "Shenzhen Municipal Bureau of Industry and Information Technology"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Organizer",
+      "value": "Shenzhen Industrial Exhibition Hall"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Publishing platforms",
+      "value": "Yishenzhen, Shen-i-Qi"
+    }
+  ],
+  "source": "https://gxj.sz.gov.cn/ztfw/ztzl/szscyhkt/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://gxj.sz.gov.cn/ztfw/ztzl/szscyhkt/index.html",
+  "documentTitle": "深圳市产业会客厅 - 深圳市工业和信息化局网站",
+  "documentTitleEn": "Shenzhen Industry Conference Hall - Website of the Shenzhen Municipal Bureau of Industry and Information Technology",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Industry and Information Technology"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Industry and Information Technology (\"Shenzhen Industry Conference Hall - Website of the Shenzhen Municipal Bureau of Industry and Information Technology\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The source page is the \"Shenzhen Industry Conference Hall - About Us\" column page.",
+    "This item is a venue-type entry for an enterprise-assistance matchmaking platform (an industrial public service carrier); specific activities are subject to the source page's live \"Related information\"."
+  ],
+  "isBasedOn": "https://gxj.sz.gov.cn/ztfw/ztzl/szscyhkt/index.html",
+  "datePublishedBasis": "not-stated"
+}

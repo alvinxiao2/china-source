@@ -1,0 +1,1095 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:war-atrocities:jiangsu-massacres-list",
+  "inLanguage": "en",
+  "name": "Massacres Committed by the Japanese Invading Army in Jiangsu (Partial Statistics)",
+  "description": "A list compiled from the Xinhua Daily / Jiaohuidian report \"Blood Debt Beyond Counting, Iron Evidence Firm as a Mountain: Atrocities Committed by the Japanese Invading Army in Jiangsu (Partial Statistics)\", grouped by 13 prefecture-level cities - Nanjing, Wuxi, Xuzhou, Changzhou, Suzhou, Nantong, Lianyungang, Huai'an, Yancheng, Yangzhou, Zhenjiang, Taizhou and Suqian - with 68 entries recording date, name and casualties. The report itself labels the list \"partial statistics\"; the Jiangsu Provincial Party History Work Office's figures are: apart from the Nanjing Massacre, 14 massacres with 800 or more casualties and 45 with around 100 casualties, with nearly 66 ten-thousand direct casualties and more than 322 ten-thousand indirect casualties province-wide.",
+  "numberOfItems": 68,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Lishui Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Lishui Massacre",
+        "startDate": "29 November 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Nanjing"
+        },
+        "description": "29 November 1937: Lishui Massacre in Nanjing; over 1500 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Massacre Around Mengjiachang",
+      "item": {
+        "@type": "Event",
+        "name": "Massacre Around Mengjiachang",
+        "startDate": "9 December 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Nanjing"
+        },
+        "description": "9 December 1937: Massacre Around Mengjiachang in Nanjing; casualties impossible to count."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Nanjing Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Nanjing Massacre",
+        "startDate": "December 1937 to January 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Nanjing"
+        },
+        "description": "December 1937 to January 1938: Nanjing Massacre in Nanjing; more than 300000 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Lulang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Lulang Massacre",
+        "startDate": "January-February 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Nanjing"
+        },
+        "description": "January-February 1938: Lulang Massacre in Nanjing; over 130 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Nine Bombings of Zhuzhen",
+      "item": {
+        "@type": "Event",
+        "name": "Nine Bombings of Zhuzhen",
+        "startDate": "May-August 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Nanjing"
+        },
+        "description": "May-August 1938: Nine Bombings of Zhuzhen in Nanjing; over 2000 dead and wounded."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Bombing of Wuxi",
+      "item": {
+        "@type": "Event",
+        "name": "Bombing of Wuxi",
+        "startDate": "August-November 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Wuxi"
+        },
+        "description": "August-November 1937: Bombing of Wuxi in Wuxi; hundreds dead and wounded."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Gushan Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Gushan Massacre",
+        "startDate": "November 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Wuxi"
+        },
+        "description": "November 1937: Gushan Massacre in Wuxi; 125 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Xuxiang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Xuxiang Massacre",
+        "startDate": "24 November 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Wuxi"
+        },
+        "description": "24 November 1937: Xuxiang Massacre in Wuxi; 222 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Sitou Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Sitou Massacre",
+        "startDate": "25-27 November 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Wuxi"
+        },
+        "description": "25-27 November 1937: Sitou Massacre in Wuxi; over a hundred dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Arson Across Wuxi's Urban and Rural Areas",
+      "item": {
+        "@type": "Event",
+        "name": "Arson Across Wuxi's Urban and Rural Areas",
+        "startDate": "November-December 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Wuxi"
+        },
+        "description": "November-December 1937: Arson Across Wuxi's Urban and Rural Areas in Wuxi; more than 14150 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Caobaocun Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Caobaocun Massacre",
+        "startDate": "3-4 December 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Wuxi"
+        },
+        "description": "3-4 December 1937: Caobaocun Massacre in Wuxi; 70 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Lujiacun Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Lujiacun Massacre",
+        "startDate": "5 December 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Wuxi"
+        },
+        "description": "5 December 1937: Lujiacun Massacre in Wuxi; over 100 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Mashan Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Mashan Massacre",
+        "startDate": "12-13 March 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Wuxi"
+        },
+        "description": "12-13 March 1938: Mashan Massacre in Wuxi; more than 1500 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Hanwang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Hanwang Massacre",
+        "startDate": "20 May 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Xuzhou"
+        },
+        "description": "20 May 1938: Hanwang Massacre in Xuzhou; over 2000 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Yanwo Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Yanwo Massacre",
+        "startDate": "20 May 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Xuzhou"
+        },
+        "description": "20 May 1938: Yanwo Massacre in Xuzhou; nearly a thousand dead. In the Teng family compound alone, 670 people were killed."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Changzhou Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Changzhou Massacre",
+        "startDate": "October 1937 to 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Changzhou"
+        },
+        "description": "October 1937 to 1938: Changzhou Massacre in Changzhou; more than 4000 bodies buried. The untreated dead could not be counted."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Benniu Massacre in Wujin",
+      "item": {
+        "@type": "Event",
+        "name": "Benniu Massacre in Wujin",
+        "startDate": "30 November 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Changzhou"
+        },
+        "description": "30 November 1937: Benniu Massacre in Wujin in Changzhou; 401 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Zhengluqiao Massacre in Wujin",
+      "item": {
+        "@type": "Event",
+        "name": "Zhengluqiao Massacre in Wujin",
+        "startDate": "26 December 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Changzhou"
+        },
+        "description": "26 December 1937: Zhengluqiao Massacre in Wujin in Changzhou; 123 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Qishierjiacun Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Qishierjiacun Massacre",
+        "startDate": "August-November 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Suzhou"
+        },
+        "description": "August-November 1937: Qishierjiacun Massacre in Suzhou; 78 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Suzhou Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Suzhou Massacre",
+        "startDate": "August-November 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Suzhou"
+        },
+        "description": "August-November 1937: Suzhou Massacre in Suzhou; at least 9550 dead and wounded."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "Changshu Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Changshu Massacre",
+        "startDate": "August-November 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Suzhou"
+        },
+        "description": "August-November 1937: Changshu Massacre in Suzhou; 8331 dead and wounded."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "Tianzhuang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Tianzhuang Massacre",
+        "startDate": "20 November 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Suzhou"
+        },
+        "description": "20 November 1937: Tianzhuang Massacre in Suzhou; over 100 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "Mayuanzhuang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Mayuanzhuang Massacre",
+        "startDate": "26 January 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Suzhou"
+        },
+        "description": "26 January 1938: Mayuanzhuang Massacre in Suzhou; 108 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "Lushen Shezhou Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Lushen Shezhou Massacre",
+        "startDate": "February-March 1942",
+        "location": {
+          "@type": "Place",
+          "name": "Suzhou"
+        },
+        "description": "February-March 1942: Lushen Shezhou Massacre in Suzhou; no fewer than 1700 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "Air Raid on Nantong Christian Hospital",
+      "item": {
+        "@type": "Event",
+        "name": "Air Raid on Nantong Christian Hospital",
+        "startDate": "17 August 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Nantong"
+        },
+        "description": "17 August 1937: Air Raid on Nantong Christian Hospital in Nantong; 19 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "name": "Chuanmao'er River Beach Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Chuanmao'er River Beach Massacre",
+        "startDate": "8 May 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Nantong"
+        },
+        "description": "8 May 1938: Chuanmao'er River Beach Massacre in Nantong; 108 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "name": "Broad Bean Blood Case",
+      "item": {
+        "@type": "Event",
+        "name": "Broad Bean Blood Case",
+        "startDate": "June 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Nantong"
+        },
+        "description": "June 1938: Broad Bean Blood Case in Nantong; 25 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "name": "Shizongdian Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Shizongdian Massacre",
+        "startDate": "24-26 July 1943",
+        "location": {
+          "@type": "Place",
+          "name": "Nantong"
+        },
+        "description": "24-26 July 1943: Shizongdian Massacre in Nantong; 53 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "name": "Shiwen'gang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Shiwen'gang Massacre",
+        "startDate": "13 August 1942",
+        "location": {
+          "@type": "Place",
+          "name": "Lianyungang"
+        },
+        "description": "13 August 1942: Shiwen'gang Massacre in Lianyungang; over 100 arrested, 13 killed."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "name": "Xuyi Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Xuyi Massacre",
+        "startDate": "2-14 January 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Huai'an"
+        },
+        "description": "2-14 January 1938: Xuyi Massacre in Huai'an; more than 2000 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "name": "Huaicheng Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Huaicheng Massacre",
+        "startDate": "23-24 May 1938 and 15 June 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Huai'an"
+        },
+        "description": "23-24 May 1938 and 15 June 1938: Huaicheng Massacre in Huai'an; over 320 dead and wounded."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "name": "Huangtuqiao Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Huangtuqiao Massacre",
+        "startDate": "22 February 1940",
+        "location": {
+          "@type": "Place",
+          "name": "Huai'an"
+        },
+        "description": "22 February 1940: Huangtuqiao Massacre in Huai'an; over 570 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "name": "Zhaozhuang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Zhaozhuang Massacre",
+        "startDate": "16 September 1940",
+        "location": {
+          "@type": "Place",
+          "name": "Huai'an"
+        },
+        "description": "16 September 1940: Zhaozhuang Massacre in Huai'an; more than 200 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "name": "Yanxi Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Yanxi Massacre",
+        "startDate": "1 March 1943",
+        "location": {
+          "@type": "Place",
+          "name": "Huai'an"
+        },
+        "description": "1 March 1943: Yanxi Massacre in Huai'an; 361 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "name": "Ten Bombings of Piaocheng",
+      "item": {
+        "@type": "Event",
+        "name": "Ten Bombings of Piaocheng",
+        "startDate": "August 1938 to July 1941",
+        "location": {
+          "@type": "Place",
+          "name": "Yancheng"
+        },
+        "description": "August 1938 to July 1941: Ten Bombings of Piaocheng in Yancheng; casualties in the thousands."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "name": "Funing Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Funing Massacre",
+        "startDate": "March 1938 to April 1943",
+        "location": {
+          "@type": "Place",
+          "name": "Yancheng"
+        },
+        "description": "March 1938 to April 1943: Funing Massacre in Yancheng; 29 bombing raids; casualties impossible to count."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "name": "Biancang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Biancang Massacre",
+        "startDate": "30 March to 6 June 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Yancheng"
+        },
+        "description": "30 March to 6 June 1938: Biancang Massacre in Yancheng; 70 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "name": "Dingxi Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Dingxi Massacre",
+        "startDate": "18-19 April 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Yancheng"
+        },
+        "description": "18-19 April 1938: Dingxi Massacre in Yancheng; at least 64 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 39,
+      "name": "Liuzhuang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Liuzhuang Massacre",
+        "startDate": "25 April 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Yancheng"
+        },
+        "description": "25 April 1938: Liuzhuang Massacre in Yancheng; casualties impossible to count."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 40,
+      "name": "Jianhu Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Jianhu Massacre",
+        "startDate": "April-September 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Yancheng"
+        },
+        "description": "April-September 1938: Jianhu Massacre in Yancheng; casualties impossible to count. 123 bodies were found."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 41,
+      "name": "Baiju Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Baiju Massacre",
+        "startDate": "April-May 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Yancheng"
+        },
+        "description": "April-May 1938: Baiju Massacre in Yancheng; over 50 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
+      "name": "Xiaohongqiao Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Xiaohongqiao Massacre",
+        "startDate": "7 May 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Yancheng"
+        },
+        "description": "7 May 1938: Xiaohongqiao Massacre in Yancheng; nearly 100 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 43,
+      "name": "Menglong Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Menglong Massacre",
+        "startDate": "29 May 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Yancheng"
+        },
+        "description": "29 May 1938: Menglong Massacre in Yancheng; more than 200 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 44,
+      "name": "Liutao Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Liutao Massacre",
+        "startDate": "26 March 1939",
+        "location": {
+          "@type": "Place",
+          "name": "Yancheng"
+        },
+        "description": "26 March 1939: Liutao Massacre in Yancheng; 108 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 45,
+      "name": "Dagang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Dagang Massacre",
+        "startDate": "18 April 1941",
+        "location": {
+          "@type": "Place",
+          "name": "Yancheng"
+        },
+        "description": "18 April 1941: Dagang Massacre in Yancheng; over 200 dead and wounded."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 46,
+      "name": "Beiqinzhuang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Beiqinzhuang Massacre",
+        "startDate": "24 July 1941",
+        "location": {
+          "@type": "Place",
+          "name": "Yancheng"
+        },
+        "description": "24 July 1941: Beiqinzhuang Massacre in Yancheng; 38 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 47,
+      "name": "Yangzhou Massacre and Tianning Temple Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Yangzhou Massacre and Tianning Temple Massacre",
+        "startDate": "14-17 December 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Yangzhou"
+        },
+        "description": "14-17 December 1937: Yangzhou Massacre and Tianning Temple Massacre in Yangzhou; casualties impossible to count."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 48,
+      "name": "Wanfuqiao Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Wanfuqiao Massacre",
+        "startDate": "14-17 December 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Yangzhou"
+        },
+        "description": "14-17 December 1937: Wanfuqiao Massacre in Yangzhou; over 400 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 49,
+      "name": "Burning of Xiannü Temple",
+      "item": {
+        "@type": "Event",
+        "name": "Burning of Xiannü Temple",
+        "startDate": "14-17 December 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Yangzhou"
+        },
+        "description": "14-17 December 1937: Burning of Xiannü Temple in Yangzhou; more than 400 bodies buried."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 50,
+      "name": "Gaoyou Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Gaoyou Massacre",
+        "startDate": "October-November 1939",
+        "location": {
+          "@type": "Place",
+          "name": "Yangzhou"
+        },
+        "description": "October-November 1939: Gaoyou Massacre in Yangzhou; over 1200 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 51,
+      "name": "\"Guafuwei\" Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "\"Guafuwei\" Massacre",
+        "startDate": "1 May 1940",
+        "location": {
+          "@type": "Place",
+          "name": "Yangzhou"
+        },
+        "description": "1 May 1940: \"Guafuwei\" Massacre in Yangzhou; 32 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 52,
+      "name": "Weijiacun Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Weijiacun Massacre",
+        "startDate": "3 December 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Zhenjiang"
+        },
+        "description": "3 December 1937: Weijiacun Massacre in Zhenjiang; 120 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 53,
+      "name": "Zhenjiang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Zhenjiang Massacre",
+        "startDate": "8 December 1937 to the end of the month",
+        "location": {
+          "@type": "Place",
+          "name": "Zhenjiang"
+        },
+        "description": "8 December 1937 to the end of the month: Zhenjiang Massacre in Zhenjiang; more than ten thousand dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 54,
+      "name": "Machang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Machang Massacre",
+        "startDate": "April 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Zhenjiang"
+        },
+        "description": "April 1938: Machang Massacre in Zhenjiang; over 300 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 55,
+      "name": "Yanling Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Yanling Massacre",
+        "startDate": "4 August 1938 and 7 June 1939",
+        "location": {
+          "@type": "Place",
+          "name": "Zhenjiang"
+        },
+        "description": "4 August 1938 and 7 June 1939: Yanling Massacre in Zhenjiang; over a hundred dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 56,
+      "name": "Jinyuexuan Massacre in Fangxian Town",
+      "item": {
+        "@type": "Event",
+        "name": "Jinyuexuan Massacre in Fangxian Town",
+        "startDate": "24 June 1940",
+        "location": {
+          "@type": "Place",
+          "name": "Zhenjiang"
+        },
+        "description": "24 June 1940: Jinyuexuan Massacre in Fangxian Town in Zhenjiang; 112 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 57,
+      "name": "Jingjiang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Jingjiang Massacre",
+        "startDate": "September 1937 to May 1943",
+        "location": {
+          "@type": "Place",
+          "name": "Taizhou"
+        },
+        "description": "September 1937 to May 1943: Jingjiang Massacre in Taizhou; casualties impossible to count."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 58,
+      "name": "Taizhou Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Taizhou Massacre",
+        "startDate": "November 1937 to August 1945",
+        "location": {
+          "@type": "Place",
+          "name": "Taizhou"
+        },
+        "description": "November 1937 to August 1945: Taizhou Massacre in Taizhou; 41 bombing raids; 485 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 59,
+      "name": "Xinghua Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Xinghua Massacre",
+        "startDate": "18-20 February 1941 and 13 September 1943",
+        "location": {
+          "@type": "Place",
+          "name": "Taizhou"
+        },
+        "description": "18-20 February 1941 and 13 September 1943: Xinghua Massacre in Taizhou; more than 600 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 60,
+      "name": "Yujiushe Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Yujiushe Massacre",
+        "startDate": "January 1942",
+        "location": {
+          "@type": "Place",
+          "name": "Taizhou"
+        },
+        "description": "January 1942: Yujiushe Massacre in Taizhou; over 200 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 61,
+      "name": "Bombing of Sucheng",
+      "item": {
+        "@type": "Event",
+        "name": "Bombing of Sucheng",
+        "startDate": "19 May 1938 and 27 February 1939",
+        "location": {
+          "@type": "Place",
+          "name": "Suqian"
+        },
+        "description": "19 May 1938 and 27 February 1939: Bombing of Sucheng in Suqian; over 50 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 62,
+      "name": "Bombing of Zhangwei",
+      "item": {
+        "@type": "Event",
+        "name": "Bombing of Zhangwei",
+        "startDate": "19 May 1938 and 27 February 1939",
+        "location": {
+          "@type": "Place",
+          "name": "Suqian"
+        },
+        "description": "19 May 1938 and 27 February 1939: Bombing of Zhangwei in Suqian; 7 dead and wounded."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 63,
+      "name": "Sucheng Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Sucheng Massacre",
+        "startDate": "November-December 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Suqian"
+        },
+        "description": "November-December 1938: Sucheng Massacre in Suqian; more than 4000 bodies recovered."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 64,
+      "name": "Burning of Sucheng",
+      "item": {
+        "@type": "Event",
+        "name": "Burning of Sucheng",
+        "startDate": "26 November, 2-4 December 1938 and 22 January 1939",
+        "location": {
+          "@type": "Place",
+          "name": "Suqian"
+        },
+        "description": "26 November, 2-4 December 1938 and 22 January 1939: Burning of Sucheng in Suqian; casualties impossible to count."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 65,
+      "name": "Burning of Yanghe",
+      "item": {
+        "@type": "Event",
+        "name": "Burning of Yanghe",
+        "startDate": "26 November, 2-4 December 1938 and 22 January 1939",
+        "location": {
+          "@type": "Place",
+          "name": "Suqian"
+        },
+        "description": "26 November, 2-4 December 1938 and 22 January 1939: Burning of Yanghe in Suqian; over a hundred dead and wounded."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 66,
+      "name": "Burning of Zhuowei",
+      "item": {
+        "@type": "Event",
+        "name": "Burning of Zhuowei",
+        "startDate": "26 November, 2-4 December 1938 and 22 January 1939",
+        "location": {
+          "@type": "Place",
+          "name": "Suqian"
+        },
+        "description": "26 November, 2-4 December 1938 and 22 January 1939: Burning of Zhuowei in Suqian; more than 20 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 67,
+      "name": "Liuwei Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Liuwei Massacre",
+        "startDate": "25 February 1939",
+        "location": {
+          "@type": "Place",
+          "name": "Suqian"
+        },
+        "description": "25 February 1939: Liuwei Massacre in Suqian; over 70 dead."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 68,
+      "name": "Shuanggou Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Shuanggou Massacre",
+        "startDate": "16 September 1940",
+        "location": {
+          "@type": "Place",
+          "name": "Suqian"
+        },
+        "description": "16 September 1940: Shuanggou Massacre in Suqian; over 550 dead."
+      }
+    }
+  ],
+  "source": "https://jsnews.jschina.com.cn/jsyw/202512/t20251213_s693cb1cbe4b0819db6b36ce3.shtml",
+  "datePublished": "2025-12-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official-portal",
+  "dateChecked": "2026-11-05",
+  "reviewByDate": "2027-05-04",
+  "sourceEn": "https://jsnews.jschina.com.cn/jsyw/202512/t20251213_s693cb1cbe4b0819db6b36ce3.shtml",
+  "documentTitle": "血债累累 铁证如山——侵华日军在江苏犯下滔天罪行（部分统计）",
+  "documentTitleEn": "Blood Debt Beyond Counting, Iron Evidence Firm as a Mountain: Atrocities Committed by the Japanese Invading Army in Jiangsu (Partial Statistics)",
+  "alternateName": "侵华日军在江苏制造的惨案名录（部分统计）",
+  "documentIssuers": [
+    "Xinhua Daily / Jiaohuidian",
+    "China Jiangsu Network"
+  ],
+  "retrievedAt": "2026-11-05",
+  "dateModified": "2026-11-05",
+  "translationType": "human",
+  "notes": [
+    "No official English version; this record is a self-translation (the source has no official English text). Entries follow the order of the original report without merging, conversion or normalisation; the report itself labels the list \"partial statistics\", and it is not a complete census of atrocities in Jiangsu. Items sharing one date in the original table (for example Hanwang and Yanwo in Xuzhou, the three Yangzhou items, and several Suqian items) are listed separately here and distinguished by name.",
+    "The report also gives province-wide figures: apart from the Nanjing Massacre, 14 massacres with 800 or more casualties and 45 with around 100 casualties, with nearly 66 ten-thousand direct casualties and more than 322 ten-thousand indirect casualties. Those figures use a different counting basis from the number of entries here and should not be used to infer a total."
+  ],
+  "evidence": [
+    {
+      "anchor": "血债累累 铁证如山"
+    },
+    {
+      "anchor": "侵华日军在江苏犯下滔天罪行(部分统计)"
+    },
+    {
+      "anchor": "伤亡在800人以上的惨案达14起，伤亡100人左右的有45起"
+    },
+    {
+      "anchor": "全省直接人口伤亡近66万，间接人口伤亡更是超过322万"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xinhua Daily / Jiaohuidian and China Jiangsu Network, \"Blood Debt Beyond Counting, Iron Evidence Firm as a Mountain: Atrocities Committed by the Japanese Invading Army in Jiangsu (Partial Statistics)\" (2025-12-13)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-11-05\nUnofficial compilation; refer to the original source.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://jsnews.jschina.com.cn/jsyw/202512/t20251213_s693cb1cbe4b0819db6b36ce3.shtml",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://jsnews.jschina.com.cn/jsyw/202512/t20251213_s693cb1cbe4b0819db6b36ce3.shtml",
+      "name": "血债累累 铁证如山——侵华日军在江苏犯下滔天罪行（部分统计）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/jiangsu-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Jiangsu (Partial Statistics)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:taiwan-tuosiyu-incident-1921",
+  "name": "托西佑社事件",
+  "description": "1921年5月24日至6月18日，日本军警针对八通关道路开拓工程期间不时袭击筑路工程队的托西佑社发动“膺惩”。6月16日托西佑社族人被要求到大分驻在所报到；源文载，包括头目Dahu Biung在内计23人被收押；18日凌晨，军警执行集体处决，该社有23人遭杀害。",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "托西佑社事件",
+      "item": {
+        "@type": "Event",
+        "name": "托西佑社事件",
+        "startDate": "1921年5月24日-6月18日",
+        "location": {
+          "@type": "Place",
+          "name": "中国台湾地区花莲港厅玉里支厅大分地区托西佑社（今花莲县卓溪乡）"
+        },
+        "description": "1921年5月24日至6月18日，日本军警针对八通关道路开拓工程期间不时袭击筑路工程队的托西佑社发动“膺惩”。6月16日托西佑社族人被要求到大分驻在所报到；源文载，包括头目Dahu Biung在内计23人被收押；18日凌晨，军警执行集体处决，该社有23人遭杀害。",
+        "casualties": "23人遭杀害"
+      }
+    }
+  ],
+  "source": "https://aborgpedia.alcd.center/detail?id=11820",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-22",
+  "reviewByDate": "2027-06-20",
+  "documentTitle": "托西佑社事件",
+  "documentTitleEn": "Tuosiyu Community Incident",
+  "documentIssuers": [
+    "國立政治大學（臺灣原住民族事典，教育部版權所有）"
+  ],
+  "retrievedAt": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "notes": [
+    "本件照源文所引《理蕃志稿 第5編》叙述，不把日方所称“意图破坏看守所逃亡”当作事实认定；死亡数字取源文“该社有23人遭杀害”。"
+  ],
+  "evidence": [
+    {
+      "anchor": "為發生於1921（大正10年）5月24日至6月18日間的〈ターフン社凶蕃膺懲〉"
+    },
+    {
+      "anchor": "該社有23人遭殺害"
+    },
+    {
+      "anchor": "包括頭目Dahu Biung在內計23人被收押"
+    },
+    {
+      "anchor": "18日凌晨，依日本官方檔案觀點宣稱收押族人意圖破壞看守所逃亡，而軍警執行集體處決。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：國立政治大學（臺灣原住民族事典，教育部版權所有）《托西佑社事件》（https://aborgpedia.alcd.center/detail?id=11820）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-12-22\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://aborgpedia.alcd.center/detail?id=11820",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://aborgpedia.alcd.center/detail?id=11820",
+      "name": "托西佑社事件"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-tuosiyu-incident-1921.jsonld",
+      "name": "托西佑社事件"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

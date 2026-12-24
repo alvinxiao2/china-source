@@ -1,0 +1,176 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:guangxi-massacres-list",
+  "name": "侵华日军在广西制造的惨案名录（部分）",
+  "description": "抗日战争纪念网《日寇暴行：1939年7月—1945年7月日军在广西壮族自治区的暴行（2）》一文所列日军在广西制造的惨案，按该文小标题逐案收录，共 6 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是广西全省的完整统计。",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "桂林市大吉岩惨案",
+      "item": {
+        "@type": "Event",
+        "name": "桂林市大吉岩惨案",
+        "startDate": "1944年11月6日",
+        "location": {
+          "@type": "Place",
+          "name": "广西省桂林市雁山镇五塘村大吉岩"
+        },
+        "description": "1944年10月30日国民党军队从雁山撤退，当天五塘村组织老幼妇孺300多人躲入大吉岩，另有其他村数十人入岩。11月6日上午9时驻雁山镇日军松井部队搜山找到洞口，撞破木门入洞，因洞内黑暗不敢深入，将村民存放在洞口的箱笼衣物、烟叶堆拢淋煤油点火焚烧，浓烟灌入洞内。此次共被熏死206人，其中垌上村168人，邻村及外地难民48人。",
+        "casualties": "熏死206人（垌上村168人，邻村及外地难民48人）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "河池县大杨村惨案",
+      "item": {
+        "@type": "Event",
+        "name": "河池县大杨村惨案",
+        "startDate": "1944年11月",
+        "location": {
+          "@type": "Place",
+          "name": "广西省河池县大杨村"
+        },
+        "description": "1944年11月日军攻入河池县城。陷城之前，日军用火炮向大杨村轰击，有几户为中国军队租用存放手榴弹的民房被击中引起爆炸，全村50余间房屋尽成焦土，村民杨云青等及难民百余人被炸死。11月28日至12月14日日军又两次到该村掳掠，拉走耕牛50余头，烧毁民房共百余间，附近怀竹、拉敢、拉进、坡岭几村同时遭难。",
+        "casualties": "村民及难民百余人被炸死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "阳朔县岩塘村硝岩惨案",
+      "item": {
+        "@type": "Event",
+        "name": "阳朔县岩塘村硝岩惨案",
+        "startDate": "1944年11月4日",
+        "location": {
+          "@type": "Place",
+          "name": "广西省阳朔县岩塘村硝岩"
+        },
+        "description": "1944年11月4日黄昏，十多个日军上山搜索找到硝岩，岩内躲有岩塘村群众100多人。日军在岩内发现村民藏的大堆粮食、衣物、棉被，即放火烧，并把村民带进洞做菜的20斤辣椒干丢进火里，用风车把浓烟打进洞内。躲在无后洞岔洞里跑不掉的27人被熏死，全是岩塘村人。",
+        "casualties": "熏死27人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "桂林市燕岩惨案",
+      "item": {
+        "@type": "Event",
+        "name": "桂林市燕岩惨案",
+        "startDate": "1944年11月11日",
+        "location": {
+          "@type": "Place",
+          "name": "广西省桂林市郊马埠江村燕岩"
+        },
+        "description": "1944年11月7日、9日日军两次搜山未破燕岩。11日中午日军第三次来到燕岩，将农民置放在外层洞的物资堆积纵火，时值初冬北风大作，浓烟直灌内洞，火至18日才自行熄灭。洞中一共被熏死111人，其中马埠江村94人，全家死绝的有9户，邻村被熏死17人，整个村庄只剩下寥寥数人。",
+        "casualties": "熏死111人（马埠江村94人，邻村17人）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "永福县朝阳中村花岩惨案",
+      "item": {
+        "@type": "Event",
+        "name": "永福县朝阳中村花岩惨案",
+        "startDate": "1944年11月21日",
+        "location": {
+          "@type": "Place",
+          "name": "广西省永福县朝阳中村花岩"
+        },
+        "description": "1944年11月中旬永福县陷落。11月21日寿城附近及外地难民80余人避难于花岩，日军下乡掠夺路过岩前，听到小孩哭声即包围岩洞并向内开枪。难民退往里层，日军占据前岩，将煤油、食油浇在难民堆放的粮食、布匹等物资上放火，浓烟灌满洞内。火灭后日军在尸体中发现8名奄奄一息的年轻妇女，集体轮奸，其中5人被轮奸致死。总计共有32人惨死，莫四一家8口全部遇难，粮食损失在3万斤以上。",
+        "casualties": "32人惨死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "融安县鸡仔岩、生鼻岩惨案",
+      "item": {
+        "@type": "Event",
+        "name": "融安县鸡仔岩、生鼻岩惨案",
+        "startDate": "1944年11月24日-1944年11月25日",
+        "location": {
+          "@type": "Place",
+          "name": "广西省融安县鸡仔岩、牛鼻岩"
+        },
+        "description": "1944年11月19日日军入侵融安县。11月24日日军搜捕时发现鸡仔岩、牛鼻岩上有人，围攻两岩：矮牛鼻岩岩门不牢被攻破，岩内群众男的被毒打、女的被强奸，一名吴姓女青年被奸污后跳岩自尽。次日日军围攻鸡仔岩，岩门坚固无法攻破，遂用稻草、辣椒、树叶堆在岩口大火焚烧，用风车鼓风熏岩，除4人冒死乘烟雾逃脱外，其余24名群众全部被浓烟活活熏死在岩洞里。",
+        "casualties": "24名群众被熏死"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-677-138274.html",
+  "datePublished": "2023-11-25",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-677-138274.html",
+  "documentTitle": "日寇暴行：1939年7月—1945年7月日军在广西壮族自治区的暴行（2）",
+  "documentTitleEn": "Japanese Atrocities in Guangxi, July 1939 - July 1945 (Part 2)",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本件取自《侵华日军暴行总录》广西部分第（2）篇，按该篇小标题逐案收录 6 条，不是广西全省惨案的完整统计；同系列第（1）（3）篇的篇目不在本件内。",
+    "本篇开头一段为上一篇“钟山县黄竹岩惨案”的续文，段内未给出时间，故不单独立条。",
+    "数字与表述照源文串写，未换算、未合计；“河池县惨案”一节仅“大杨村被炸死百余人”一项给出明确死难数，其余（梅洞、洞口村、友洞村、公华村、天桥洞、鲤龙关、五号隧洞等）只述情节不给总数，不单独立条，合记为 1 条大杨村条目。",
+    "小标题作“生鼻岩”，正文作“牛鼻岩”，两处均照录。"
+  ],
+  "evidence": [
+    {
+      "anchor": "这次大吉岩里一共被熏死206人，其中垌上村168人，邻村及外地难民48人"
+    },
+    {
+      "anchor": "村民杨云青等及难民百余人被炸死"
+    },
+    {
+      "anchor": "被熏死27人，全是岩塘村人"
+    },
+    {
+      "anchor": "洞中一共被熏死111人，其中马埠江村94人，全家死绝的有9户"
+    },
+    {
+      "anchor": "总计共有32人惨死"
+    },
+    {
+      "anchor": "其余24名群众全部被浓烟活活熏死在岩洞里"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《日寇暴行：1939年7月—1945年7月日军在广西壮族自治区的暴行（2）》（2023-11-25）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-677-138274.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-677-138274.html",
+      "name": "日寇暴行：1939年7月—1945年7月日军在广西壮族自治区的暴行（2）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/guangxi-massacres-list.jsonld",
+      "name": "侵华日军在广西制造的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,113 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:apec:apec2026-session-calendar",
+  "name": "APEC 2026 Shenzhen Session Calendar and Official Information Portal",
+  "alternateName": "APEC 2026 深圳会期日程与官方信息入口",
+  "description": "The 33rd APEC Economic Leaders' Meeting will be held in Shenzhen on November 18-19, 2026. This is the APEC \"China Year\", under the theme \"Building an Asia-Pacific Community to Prosper Together\". Shenzhen is the third Chinese city to host the APEC meeting, after Shanghai in 2001 and Beijing in 2014. The official bilingual website for APEC China 2026 is www.apec2026.cn.",
+  "about": {
+    "@type": "Event",
+    "name": "33rd APEC Economic Leaders' Meeting (APEC 2026 Shenzhen)",
+    "startDate": "2026-11-18",
+    "endDate": "2026-11-19",
+    "location": {
+      "@type": "Place",
+      "name": "Shenzhen"
+    }
+  },
+  "numberOfItems": 7,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "APEC 2026 notional calendar (published 2026-03-10)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "APEC Informal Senior Officials' Meeting (ISOM) Shenzhen 2025-12-11 to 2025-12-12"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "APEC Finance and Central Bank Deputies' Meeting Shanghai 2026-02-04 to 2026-02-05"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "First Senior Officials' Meeting (SOM1) Guangzhou 2026-02 (official bilingual website www.apec2026.cn launched 2026-02-11)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Second Senior Officials' Meeting (SOM2) Shanghai 2026-05-18 to 2026-05-19"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Third APEC Senior Officials' Meeting (SOM3) Dalian 2026-08-28"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "APEC Economic Leaders' Meeting (AELM) Shenzhen 2026-11-18 to 2026-11-19"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/en/apec/hb/content/post_12750390.html",
+  "sourceEn": "https://www.szft.gov.cn/en/apec/hb/content/post_12750390.html",
+  "datePublished": "2026-03-10",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "documentTitle": "Asia-Pacific Economic Cooperation 2026 notional calendar",
+  "documentTitleEn": "Asia-Pacific Economic Cooperation 2026 notional calendar",
+  "documentIssuers": [
+    "The People's Government of Futian District - APEC section (bylined Shenzhen Daily)"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：The People's Government of Futian District - APEC section (bylined Shenzhen Daily)（《Asia-Pacific Economic Cooperation 2026 notional calendar》，https://www.szft.gov.cn/en/apec/hb/content/post_12750390.html）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。",
+  "isBasedOn": [
+    "https://www.szft.gov.cn/en/apec/hb/content/post_12750390.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12931909.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12806294.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12775842.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12748278.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12748232.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12747770.html",
+    "https://www.lg.gov.cn/gkmlpt/content/12/12556/post_12556958.html"
+  ],
+  "evidence": [
+    {
+      "fact": "领导人非正式会议 2026-11-18 至 11-19 在深圳",
+      "anchor": "As the 100-day countdown begins for the 33rd APEC Economic Leaders’ Meeting, scheduled for Nov. 18-19 in Shenzhen."
+    },
+    {
+      "fact": "深圳为中国第三个东道城市（2001 上海 / 2014 北京）",
+      "anchor": "It is the third Chinese city to host the meeting, following Shanghai in 2001 and Beijing in 2014."
+    },
+    {
+      "fact": "官方双语网站 www.apec2026.cn",
+      "anchor": "The website, www.apec2026.cn, went live as the first plenary session of the 2026 Asia-Pacific Economic Cooperation (APEC) Senior Officials’ Meeting was held in Guangzhou."
+    }
+  ],
+  "notes": [
+    "This entry is an aggregate index (ItemList) of the APEC 2026 session calendar and official information entry point, with the Economic Leaders' Meeting (Event) in about.",
+    "The source page (Futian APEC section, English) was published on 2026-03-10."
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "календарь АТЭС 2026 Шэньчжэнь",
+    "calendario APEC 2026 Shenzhen",
+    "تقويم أبيك 2026 شنتشن",
+    "APEC 2026 Shenzhen session calendar"
+  ]
+}

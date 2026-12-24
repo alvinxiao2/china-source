@@ -1,0 +1,273 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:shaanxi-massacres-list",
+  "name": "Massacres Caused by Japanese Bombing in Shaanxi (Partial List)",
+  "description": "Massacres caused by Japanese bombing in Shaanxi listed in the article \"Record of Japanese Atrocities: Japanese Atrocities in Shaanxi Province, November 1937 - July 1945 (Part 1)\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 11 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Shaanxi Province.",
+  "numberOfItems": 11,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Japanese Air Raids on Xi'an",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raids on Xi'an",
+        "startDate": "1939年5月24日",
+        "location": {
+          "@type": "Place",
+          "name": "Qiaozikou, inside the West Gate, Xi'an, Shaanxi"
+        },
+        "description": "From 12 October 1938 Japanese aircraft repeatedly bombed Xi'an. On 24 May 1939 residents sheltered in the large air-raid shelter at Qiaozikou inside the West Gate; three bombs fell on its entrance and collapsed it, suffocating more than 1000 residents, the worst single disaster in wartime Xi'an. On 11 October the same year 12 aircraft bombed the Dahua Cotton Mill with more than 30 bombs, killing 12 workers and wounding 4.",
+        "casualtiesEn": "1000余名居民闷死洞内"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Japanese Air Raid on Lintong County",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raid on Lintong County",
+        "startDate": "1940年7月3日",
+        "location": {
+          "@type": "Place",
+          "name": "Lintong County seat, Shaanxi"
+        },
+        "description": "At 9 a.m. on 3 July 1940, Japanese aircraft returning from bombing Xi'an bombed Lintong County seat, killing 5 people.",
+        "casualtiesEn": "炸死5人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Japanese Air Raid on Gaoling County",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raid on Gaoling County",
+        "startDate": "1939年10月13日",
+        "location": {
+          "@type": "Place",
+          "name": "Gaoling County seat, Shaanxi"
+        },
+        "description": "On 13 October 1939 Japanese aircraft bombed Gaoling County seat; the Zhonghe grain shop on North Street was destroyed, 28 people were killed, 4 seriously and 23 slightly wounded. Residents moved away and country people dared not enter the town.",
+        "casualtiesEn": "死亡28人，重伤4人，轻伤23人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Japanese Air Raids on Baoji County",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raids on Baoji County",
+        "startDate": "1939年7月",
+        "location": {
+          "@type": "Place",
+          "name": "Baoji County seat, Shaanxi"
+        },
+        "description": "In July 1939, 36 Japanese aircraft bombed Baoji County seat on two successive days: on the first they hit the station and the Beiya area, setting the Jiangchengbao oil and powder depots alight and killing or wounding more than 600; on the second they bombed the river beach south of town, killing all of about 300 recruits of a Chinese army unit in an empty courtyard. The source states the two days' casualties reached about 2000.",
+        "casualtiesEn": "死伤共达2000人左右"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Japanese Air Raid on Fengxiang County",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raid on Fengxiang County",
+        "startDate": "1941年8月22日",
+        "location": {
+          "@type": "Place",
+          "name": "Fengxiang County seat, Shaanxi"
+        },
+        "description": "On the morning of 22 August 1941, seven Japanese bombers flew in from the northern hills over Fengxiang County seat and dropped three heavy bombs on cadets of the 15th General Battalion, 7th Branch of the Central Military Academy, who were practising concealment; one bomb fell between two walls and killed 21 officers and cadets (variant accounts give 20, 30 or 37 killed, or 40-50 or 60-70 killed and wounded).",
+        "casualtiesEn": "炸死21名军校官兵"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Japanese Air Raids on Weinan County",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raids on Weinan County",
+        "startDate": "1938年4月某日",
+        "location": {
+          "@type": "Place",
+          "name": "Old Market, Weinan County seat, Shaanxi"
+        },
+        "description": "At dawn on a day in April 1938 Japanese aircraft bombed the old market of Weinan County seat with four bombs, killing 8 people, wounding 3 (another account gives 12 killed and wounded in all) and destroying 13 houses. In October and December the same year further raids killed and wounded more than 10 people.",
+        "casualtiesEn": "炸死8人，伤3人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Bombing of Hua County",
+      "item": {
+        "@type": "Event",
+        "name": "Bombing of Hua County",
+        "startDate": "1939年10月13日",
+        "location": {
+          "@type": "Place",
+          "name": "Hua County seat, Shaanxi"
+        },
+        "description": "On 13 October 1939 nine Japanese aircraft bombed Hua County seat with more than 20 bombs, killing more than 50 people, wounding more than 40 and collapsing the east gate tower and two shops; on 9 March the same year five aircraft had dropped six or seven bombs, wounding 2 and destroying 8 houses.",
+        "casualtiesEn": "炸死50余人，伤40余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Japanese Bombing and Shelling of Tongguan County",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Bombing and Shelling of Tongguan County",
+        "startDate": "1938年2月28日",
+        "location": {
+          "@type": "Place",
+          "name": "Tongguan County railway station and West Gate road, Shaanxi"
+        },
+        "description": "Throughout the war Japanese forces across the Yellow River repeatedly raided and shelled Tongguan, firing 17600 artillery rounds alone. According to the former Tongguan county government's report to the relief administration, 358 soldiers and civilians were killed by air attack and shelling in the county seat alone. At about 10 a.m. on 28 February 1938, 12 aircraft bombed the station and the West Gate road, igniting petrol awaiting shipment, destroying 12 warehouses and killing 12 railway workers and carters and 5 mules and horses.",
+        "casualtiesEn": "炸死铁路工人和车夫12人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Japanese Air Raid on Chengcheng County",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raid on Chengcheng County",
+        "startDate": "1941年5月6日",
+        "location": {
+          "@type": "Place",
+          "name": "Chengcheng County seat, Shaanxi"
+        },
+        "description": "At 8 a.m. on 6 May 1941 Japanese aircraft appeared over Chengcheng County seat, dropping dozens of bombs on Duanzheng Street, the street before the county office, the north gate, Beiheng Street, the South Street primary school and the road outside the south wall, and strafing for about half an hour; 14 peaceful residents were killed, several wounded, and 20-30 houses and cave dwellings and 5 shops destroyed.",
+        "casualtiesEn": "炸死和平居民14人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Japanese Air Raids on Pucheng County",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raids on Pucheng County",
+        "startDate": "1939年10月16日",
+        "location": {
+          "@type": "Place",
+          "name": "Pucheng County seat, Shaanxi"
+        },
+        "description": "On 16 October 1939 Japanese aircraft bombed Pucheng for the first time: 17 planes (another account says 15) from Yuncheng dropped more than 200 bombs, killing 41 civilians, wounding 37 and destroying more than 300 houses, the heaviest raid the county suffered. On 9 December (another account says 19 December) eight aircraft bombed the town again with 44 bombs, killing 8 and destroying 158 houses.",
+        "casualtiesEn": "炸死和平居民41人，炸伤37人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Japanese Air Raids on Yan'an",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raids on Yan'an",
+        "startDate": "1938年11月20日-21日",
+        "location": {
+          "@type": "Place",
+          "name": "Yan'an, Shaanxi"
+        },
+        "description": "Between 1938 and 1941 Japanese aircraft raided Yan'an 17 times. The first raid, on 20-21 November 1938, used more than 30 sorties over two days, dropped 150 bombs (another account says 159), killed and wounded 152 people and destroyed 309 rooms (another account says 380). On 8 September 1939, 43 sorties dropped more than 200 bombs, killing and wounding 58 soldiers and civilians; on 15 October, 71 sorties dropped 225 bombs, killing 10 and wounding 13.",
+        "casualtiesEn": "炸死炸伤152人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-682-130603.html",
+  "datePublished": "2023-03-21",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-682-130603.html",
+  "documentTitle": "日寇暴行录：1937 年 11 月—— 1945 年 7 月日军在陕西省的暴行（上）",
+  "documentTitleEn": "Record of Japanese Atrocities: Japanese Atrocities in Shaanxi Province, November 1937 - July 1945 (Part 1)",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "This list uses a single source, \"Record of Japanese Atrocities in Shaanxi Province, November 1937 - July 1945 (Part 1)\", with 11 entries following its county-level subheadings; no other article was spliced in.",
+    "Most source sections are titled 'Japanese air raids on X County' and record several dated raids; each entry here takes the raid with the clearest death toll and records the other raids in the description rather than as separate entries.",
+    "Where the source gives variant accounts (sorties, casualties), the main narrative figure is used and the variants are kept in parentheses; figures are never merged or summed.",
+    "The source sections on Pingmin County, Heyang County and Yulin County give no death toll and are therefore not separate entries.",
+    "Figures are transcribed exactly as in the source (e.g. 17600 rounds, 358 people), without conversion or summing; the source is OCR text and damaged characters are not quoted.",
+    "The source is a repost by the War of Resistance Memorial website of 'A General Record of Japanese Atrocities in China'; it is a media source (sourceType=media), not an official archive."
+  ],
+  "evidence": [
+    {
+      "anchor": "致使1000余名居民活活闷死在洞内"
+    },
+    {
+      "anchor": "日机轰炸西安返回时轰炸临潼县城，炸死五人"
+    },
+    {
+      "anchor": "北街中和粟店被炸毁，死亡28人，重伤4人，轻伤23人"
+    },
+    {
+      "anchor": "据统计，两天死伤共达2000人左右"
+    },
+    {
+      "anchor": "炸死21名军校官兵"
+    },
+    {
+      "anchor": "炸死八人，伤三人(另说死伤合计12人)"
+    },
+    {
+      "anchor": "炸死50余人，伤40余人"
+    },
+    {
+      "anchor": "炸死铁路工人和车夫12人、骡马五匹"
+    },
+    {
+      "anchor": "共炸死和平居民14人"
+    },
+    {
+      "anchor": "炸死和平居民41人，炸伤37人，炸毁房屋300多间"
+    },
+    {
+      "anchor": "炸死炸伤152人，炸毁房屋309间(另说380间)"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Record of Japanese Atrocities: Japanese Atrocities in Shaanxi Province, November 1937 - July 1945 (Part 1)\" (2023-03-21)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-682-130603.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-682-130603.html",
+      "name": "日寇暴行录：1937 年 11 月—— 1945 年 7 月日军在陕西省的暴行（上）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/shaanxi-massacres-list.jsonld",
+      "name": "Massacres Caused by Japanese Bombing in Shaanxi (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

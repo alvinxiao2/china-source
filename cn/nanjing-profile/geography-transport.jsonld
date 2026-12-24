@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:nanjing-profile:geography-transport",
+  "name": "南京地理交通",
+  "alternateName": "Nanjing Geography and Transport",
+  "description": "据南京市政府“自然状况”页，南京地貌属宁镇扬山地，低山、丘陵、岗地约占全市总面积的60.8%，平原、洼地及河流湖泊约占39.2%。南京地处长江下游，长江自西南向东北斜贯市境，长约93千米，东距入海口300多千米；秦淮河自南向北奔流而来，是南京的母亲河；全市水域面积占全市总面积11.4%。",
+  "text": [
+    "地貌属宁镇扬山地，低山、丘陵、岗地约占全市总面积的60.8%，平原、洼地及河流湖泊约占39.2%。",
+    "南京地处长江下游，长江自西南向东北斜贯市境，长约93千米，东距入海口300多千米。秦淮河自南向北奔流而来，是南京的母亲河；玄武湖、莫愁湖是镶嵌在主城区的两颗明珠。全市水域面积占全市总面积11.4%。"
+  ],
+  "datePublished": "2026-09-30",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nanjing.gov.cn/zjnj/zrzk/202609/t20260930_5920367.html",
+  "sourceEn": "https://www.nanjing.gov.cn/zjnj/zrzk/202609/t20260930_5920367.html",
+  "isBasedOn": "https://www.nanjing.gov.cn/zjnj/zrzk/202609/t20260930_5920367.html",
+  "documentTitle": "自然状况",
+  "documentTitleEn": "Natural Conditions (Nanjing Municipal Government)",
+  "documentIssuers": [
+    "南京市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南京市人民政府（《自然状况》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nanjing.gov.cn/zjnj/zrzk/202609/t20260930_5920367.html",
+      "name": "自然状况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/nanjing-profile/geography-transport.jsonld",
+      "name": "南京地理交通"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

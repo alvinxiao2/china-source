@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:yutang",
+  "name": "深圳市光明区玉塘街道办事处",
+  "alternateName": "Yutang Subdistrict Office, Guangming District, Shenzhen",
+  "description": "玉塘街道下辖田寮、玉律、长圳、红星、玉塘5个社区，面积约21.5平方公里，辖区拥有全市唯一天然矿温泉——玉律温泉，是明代“新安八景”之一。截至目前，辖区常住人口约26万人，共有工矿商贸企业2075家，包含迈瑞医疗、飞荣达、普联、艾维普思、海翔铭等一批知名企业，其中规模以上工业企业480家，约占全区26%；",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市光明区玉塘街道办事处",
+    "telephone": "0755-23405184"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "面积",
+      "value": "约 21.5 平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖社区",
+      "value": "田寮、玉律、长圳、红星、玉塘 5 个社区"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "常住人口",
+      "value": "约 26 万人"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "企业",
+      "value": "工矿商贸企业 2075 家（规模以上工业企业 480 家，约占全区 26%）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "地热资源",
+      "value": "玉律温泉（全市唯一天然矿温泉，明代“新安八景”之一）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2022 年经济",
+      "value": "规模以上工业总产值 1103.50 亿元；规模以上工业增加值 296.17 亿元；固定资产投资 85.72 亿元；社会消费品零售总额 39.12 亿元；GDP 380.9 亿元（连续四年全区第一）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系电话",
+      "value": "0755-23405184"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "深圳市光明区玉塘街道办事处概况",
+  "documentTitleEn": "Overview of Yutang Sub-district Office, Guangming District, Shenzhen",
+  "documentIssuers": [
+    "深圳市光明区玉塘街道办事处"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市光明区玉塘街道办事处（《深圳市光明区玉塘街道办事处概况》 https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "面积、下辖社区、人口、企业构成、经济指标与地热资源，取自官方「深圳市光明区玉塘街道办事处概况」页，逐字转写；该页未列办公地址，故不收录。"
+  ],
+  "datePublishedBasis": "not-stated"
+}

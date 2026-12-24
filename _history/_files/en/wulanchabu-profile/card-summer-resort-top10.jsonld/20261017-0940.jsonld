@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:card-summer-resort-top10",
+  "name": "Top 10 Summer Resort Cities",
+  "alternateName": "避暑旅游十强城市",
+  "description": "On June 21, 2019, the \"2019 China (Changchun) Summer Tourism Industry Summit\", hosted by the Public Meteorological Service Center of the China Meteorological Administration, the China Tourism Academy and the Changchun Municipal People's Government, was held in Changchun, Jilin Province, under the theme \"Summer Tourism: Cultural Leisure and Urban Night Tours\".",
+  "text": [
+    "The summit was themed \"Summer Tourism: Cultural Leisure and Urban Night Tours\" and attracted experts and scholars from across the country to discuss the prospects of the summer tourism industry.",
+    "Demand for summer tourism is large, its industrial chain long and its driving effect strong; it has now risen to a national strategy."
+  ],
+  "datePublished": "2023-05-02",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/csmp/17169.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/17169.html",
+  "documentTitle": "避暑旅游十强城市",
+  "documentTitleEn": "Top 10 Summer Resort Cities",
+  "documentIssuers": [
+    "China Weather Web"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: China Weather Web (\"避暑旅游十强城市\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/17169.html"
+}

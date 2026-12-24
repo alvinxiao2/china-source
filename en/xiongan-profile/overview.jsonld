@@ -1,0 +1,264 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "identifier": "collectionpage:en:xiongan-profile:overview",
+  "name": "Xiongan New Area City Overview",
+  "documentTitle": "雄安新区概览（中国雄安官网）",
+  "documentTitleEn": "Xiongan New Area Overview (China Xiongan Official Website)",
+  "alternateName": "雄安新区城市介绍",
+  "description": "Overview of Xiongan New Area (Hebei Xiongan New Area):it lies in central Hebei,in the hinterland of Beijing,Tianjin and Baoding,105 km from both Beijing and Tianjin;on 1 April 2017 the CPC Central Committee and the State Council decided to establish Hebei Xiongan New Area;its planned scope covers the administrative areas of Xiongxian.",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/damei-xiongan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:damei-xiongan",
+      "name": "Beautiful Xiongan",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/damei-xiongan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/institutional-functions.jsonld",
+      "identifier": "creativework:en:xiongan-profile:institutional-functions",
+      "name": "Institutional Functions of Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/institutional-functions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/three-counties-history.jsonld",
+      "identifier": "creativework:en:xiongan-profile:three-counties-history",
+      "name": "Historical Evolution of the Three Counties under Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/three-counties-history"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/historic-imprint.jsonld",
+      "identifier": "creativework:en:xiongan-profile:historic-imprint",
+      "name": "Historical Imprint",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/historic-imprint"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/planning-outline.jsonld",
+      "identifier": "creativework:en:xiongan-profile:planning-outline",
+      "name": "Outline of the Hebei Xiongan New Area Plan",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/planning-outline"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/planning-outline-approval.jsonld",
+      "identifier": "creativework:en:xiongan-profile:planning-outline-approval",
+      "name": "Reply of the CPC Central Committee and the State Council on the Outline of the Hebei Xiongan New Area Plan",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/planning-outline-approval"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/master-plan-approval.jsonld",
+      "identifier": "creativework:en:xiongan-profile:master-plan-approval",
+      "name": "Reply of the State Council on the Master Plan for Hebei Xiongan New Area (2018-2035)",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/master-plan-approval"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/millennium-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:millennium-plan",
+      "name": "Millennium Plan (Xiongan Special Topic Overview)",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/millennium-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/cultural-heritage.jsonld",
+      "identifier": "creativework:en:xiongan-profile:cultural-heritage",
+      "name": "Cultural Heritage",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/cultural-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/tourism.jsonld",
+      "identifier": "creativework:en:xiongan-profile:tourism",
+      "name": "Tourism",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/tourism"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/transportation.jsonld",
+      "identifier": "creativework:en:xiongan-profile:transportation",
+      "name": "Transportation (Beautiful Xiongan)",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/transportation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/folk-customs.jsonld",
+      "identifier": "creativework:en:xiongan-profile:folk-customs",
+      "name": "Folk Customs",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/folk-customs"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/food.jsonld",
+      "identifier": "creativework:en:xiongan-profile:food",
+      "name": "Food",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/food"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/policy-documents-portal.jsonld",
+      "identifier": "creativework:en:xiongan-policy:policy-documents-portal",
+      "name": "Policy Documents",
+      "sourceType": "official",
+      "entityPath": "xiongan-policy/policy-documents-portal"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/private-investment-expansion-plan.jsonld",
+      "identifier": "creativework:en:xiongan-policy:private-investment-expansion-plan",
+      "name": "Implementation Plan on Further Broadening the Fields of Private Investment",
+      "sourceType": "official",
+      "entityPath": "xiongan-policy/private-investment-expansion-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/private-investment-funding-support-plan.jsonld",
+      "identifier": "creativework:en:xiongan-policy:private-investment-funding-support-plan",
+      "name": "Implementation Plan on Further Strengthening Funding and Factor Support for Private Investment",
+      "sourceType": "official",
+      "entityPath": "xiongan-policy/private-investment-funding-support-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/private-investment-policy-environment-plan.jsonld",
+      "identifier": "creativework:en:xiongan-policy:private-investment-policy-environment-plan",
+      "name": "Implementation Plan on Further Improving the Policy Environment for Private Investment",
+      "sourceType": "official",
+      "entityPath": "xiongan-policy/private-investment-policy-environment-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/construction-permit-interim-measures.jsonld",
+      "identifier": "creativework:en:xiongan-policy:construction-permit-interim-measures",
+      "name": "Notice of the Construction and Transport Management Bureau of Hebei Xiongan New Area on Issuing the Interim Measures for the Administration of Construction Permits for Construction Projects in Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-policy/construction-permit-interim-measures"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/rail-transit-safety-regulation.jsonld",
+      "identifier": "creativework:en:xiongan-policy:rail-transit-safety-regulation",
+      "name": "Regulation on the Safe Operation of the Rail Express Line of Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-policy/rail-transit-safety-regulation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/agriculture-industry-adjustment-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:agriculture-industry-adjustment-plan",
+      "name": "Special Plan for the Adjustment of the Agricultural Industry Structure of Hebei Xiongan New Area (2021-2025)",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/agriculture-industry-adjustment-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/startup-area-regulatory-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:startup-area-regulatory-plan",
+      "name": "Regulatory Detailed Plan for the Startup Area of Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/startup-area-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/initial-area-regulatory-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:initial-area-regulatory-plan",
+      "name": "Regulatory Plan for the Initial Development Area of Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/initial-area-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/geothermal-geological-survey-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:geothermal-geological-survey-plan",
+      "name": "The Plan for the Protection and Development of Geothermal Resources (2019-2025) and the Geological Survey Plan (2019-2025) of Xiongan New Area Are Issued for Implementation",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/geothermal-geological-survey-plan"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "dateModified": "2026-10-17",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "This item is an aggregation layer; the specific content of each referenced entity prevails."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area, Hebei"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Establishment",
+      "value": "1 April 2017"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Planned area",
+      "value": "1,770 sq km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Location",
+      "value": "hinterland of Beijing, Tianjin and Baoding; 105 km from both Beijing and Tianjin"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Planned scope",
+      "value": "Xiongxian, Rongcheng and Anxin counties (incl. Baiyangdian) plus part of Renqiu City and Gaoyang County"
+    }
+  ],
+  "retrievedAt": "2026-10-10",
+  "inLanguage": "en",
+  "attribution": "Source: China Source\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "sourceEn": "https://www.xiongan.gov.cn/",
+  "datePublishedBasis": "not-stated",
+  "numberOfItems": 23,
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/",
+      "name": "雄安新区概览（中国雄安官网）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/overview.jsonld",
+      "name": "Xiongan New Area City Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

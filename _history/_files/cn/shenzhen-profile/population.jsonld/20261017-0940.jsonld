@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:shenzhen-profile:population",
+  "name": "深圳人口概况",
+  "description": "全市年末常住人口1824.85万人，比上年末增加25.90万人。其中，城镇常住人口1820.96万人，占常住人口的比重为99.79%。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "年末常住人口",
+      "value": "1824.85万人"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "比上年末增加",
+      "value": "25.90万人"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "城镇常住人口",
+      "value": "1820.96万人"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "城镇常住人口占比",
+      "value": "99.79%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "平均年龄",
+      "value": "32.5岁（第七次全国人口普查）"
+    }
+  ],
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tjsj/tjgb/content/post_12805133.html",
+  "datePublished": "未标注",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "dataYear": 2025,
+  "sourceLanguage": "zh-Hans",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tjsj/tjgb/content/post_12805133.html",
+  "documentTitle": "深圳市2025年国民经济和社会发展统计公报",
+  "documentTitleEn": "Statistical Communiqué of Shenzhen on the 2025 National Economic and Social Development",
+  "documentIssuers": [
+    "深圳市统计局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市统计局（《深圳市2025年国民经济和社会发展统计公报》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "「平均年龄 32.5 岁」取自第七次全国人口普查；深圳市统计局《深圳市2025年国民经济和社会发展统计公报》正文未列平均年龄（另见 https://www.sz.gov.cn/en_szgov/aboutsz/profile/content/post_12542766.html POPULATION 节）。",
+    "「2025年末常住人口1824.85万人」为本公报原文逐字（公报落款 2026年5月25日）。"
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tjsj/tjgb/content/post_12805133.html",
+  "datePublishedBasis": "not-stated",
+  "keywords": [
+    "население Шэньчжэня",
+    "población de Shenzhen",
+    "عدد سكان شنتشن",
+    "Population of Shenzhen"
+  ]
+}

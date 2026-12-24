@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:beijing-foreigner-life:payment",
+  "name": "外籍来华人士移动支付便利化举措",
+  "alternateName": "Mobile Payment Convenience Measures for Foreigners in China",
+  "description": "外籍来华人士开通数字人民币钱包仅需3个步骤：下载安装数字人民币App、使用境外手机号注册、点击开通钱包，绑定VISA、万事达等外卡后可“随用随充”。我国移动支付普及率达86%。中国人民银行从3个方面推出措施，将外籍来华人员移动支付单笔交易限额由1000美元提高到5000美元，年累计交易限额由1万美元提高到5万美元。今年1月至2月，超过90万的入境人员使用移动支付，实现交易2000多万笔，金额达30多亿元。",
+  "text": [
+    "外籍来华人士开通数字人民币钱包仅需要3个步骤，即下载安装数字人民币App、使用境外手机号进行注册以及点击开通数字人民币钱包，在绑定VISA、万事达等外卡后可实现“随用随充”。",
+    "目前，我国移动支付普及率达到86%，如何让外国朋友更好地体验移动支付的便利？",
+    "中国人民银行还从3个方面推出针对性措施：指导支付宝、财付通优化业务流程，提高境外银行卡绑卡效率；在切实保护个人信息安全的同时，简化身份验证安排；指导主要支付机构将外籍来华人员使用移动支付的单笔交易限额由1000美元提高到5000美元，年累计交易限额由1万美元提高到5万美元。",
+    "中国人民银行相关统计显示，今年1月至2月，超过90万的入境人员使用移动支付，实现交易2000多万笔，金额达30多亿元。"
+  ],
+  "datePublished": "2024-04-29",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://jrj.beijing.gov.cn/jrgzdt/202404/t20240429_3645629.html",
+  "sourceEn": "https://jrj.beijing.gov.cn/jrgzdt/202404/t20240429_3645629.html",
+  "isBasedOn": "https://jrj.beijing.gov.cn/jrgzdt/202404/t20240429_3645629.html",
+  "documentTitle": "举措密集落地，“老外”花钱不见外",
+  "documentTitleEn": "Measures Rolled Out Intensively; Foreigners Spend with Ease (举措密集落地，“老外”花钱不见外)",
+  "documentIssuers": [
+    "中共北京市委金融委员会办公室",
+    "北京市地方金融管理局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中共北京市委金融委员会办公室（《举措密集落地，“老外”花钱不见外》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面为中共北京市委金融委员会办公室转载新华社报道，含北京本地银行网点开通数字人民币钱包案例。单笔限额1000→5000美元、年限额1万→5万美元；90万人＝900,000人；2000多万笔＝20,000,000余笔；30多亿元＝3,000,000,000余元；86%＝86%。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://jrj.beijing.gov.cn/jrgzdt/202404/t20240429_3645629.html",
+      "name": "举措密集落地，“老外”花钱不见外"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/beijing-foreigner-life/payment.jsonld",
+      "name": "外籍来华人士移动支付便利化举措"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "verificationStatus": "unverified"
+}

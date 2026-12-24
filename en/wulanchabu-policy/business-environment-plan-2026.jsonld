@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-policy:business-environment-plan-2026",
+  "name": "Notice of the General Office of the CPC Ulanqab Municipal Committee and the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan for Optimizing the Business Environment of Ulanqab City in 2026",
+  "alternateName": "乌兰察布市委办公室  市人民政府办公室关于印发《乌兰察布市2026年优化营商环境实施方案》的通知",
+  "description": "Issued by the General Office of the CPC Ulanqab Municipal Committee and the General Office of Ulanqab Municipal People's Government in April 2026,Document No. Shi Fa [2026] No. 3 (dated March 27,2026). It is formulated to thoroughly implement the autonomous region party committee's \"1571\" work deployment and the region's \"Business Environment Quality Improvement Year\" action requirements.",
+  "text": [
+    "Document No. Shi Fa [2026] No. 3 (General Office of the CPC Ulanqab Municipal Committee, General Office of Ulanqab Municipal People's Government, March 27, 2026)",
+    "To thoroughly implement the autonomous region party committee's \"1571\" work deployment and strictly implement the region's \"Business Environment Quality Improvement Year\" action requirements, directly addressing pain points, bottlenecks and difficulties, fully polishing the \"Wuyou Ban\" brand and accelerating the building of a market-oriented, law-based and internationalized first-class business environment so that enterprises can handle matters smoothly, invest with confidence, operate comfortably and develop with peace of mind in Ulanqab City, this Implementation Plan is formulated in light of the city's actual conditions for all 2026 work on optimizing the business environment."
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Document No.",
+      "value": "Shi Fa [2026] No. 3"
+    }
+  ],
+  "datePublished": "2026-04-03",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/szf/1951855.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/szf/1951855.html",
+  "documentTitle": "乌兰察布市委办公室  市人民政府办公室关于印发《乌兰察布市2026年优化营商环境实施方案》的通知",
+  "documentTitleEn": "Notice of the General Office of the CPC Ulanqab Municipal Committee and the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan for Optimizing the Business Environment of Ulanqab City in 2026",
+  "documentIssuers": [
+    "General Office of the CPC Ulanqab Municipal Committee and General Office of Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the CPC Ulanqab Municipal Committee and General Office of Ulanqab Municipal People's Government (\"乌兰察布市委办公室  市人民政府办公室关于印发《乌兰察布市2026年优化营商环境实施方案》的通知\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "全面擦亮“乌优办”品牌",
+      "anchor": "全面擦亮“乌优办”品牌"
+    }
+  ],
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/szf/1951855.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/szf/1951855.html",
+      "name": "乌兰察布市委办公室  市人民政府办公室关于印发《乌兰察布市2026年优化营商环境实施方案》的通知"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-policy/business-environment-plan-2026.jsonld",
+      "name": "Notice of the General Office of the CPC Ulanqab Municipal Committee and the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan for Optimizing the Business Environment of Ulanqab City in 2026"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-profile:city-establishment",
+  "name": "深圳建市与经济特区成立",
+  "description": "深圳于1979年3月建市，1980年8月深圳经济特区成立。40多年来，深圳从落后的边陲小镇发展成为一座现代化国际化大都市，创造了世界发展史上的奇迹。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "原文出处",
+      "value": "定位（深圳概览）（https://www.sz.gov.cn/cn/zjsz/gl/content/post_12318789.html）"
+    }
+  ],
+  "text": [
+    "深圳于1979年3月建市，1980年8月深圳经济特区成立。40多年来，深圳从落后的边陲小镇发展成为一座现代化国际化大都市，创造了世界发展史上的奇迹。"
+  ],
+  "datePublished": "2025-08-08",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "source": "https://www.sz.gov.cn/cn/zjsz/gl/content/post_12318789.html",
+  "sourceEn": "https://www.sz.gov.cn/cn/zjsz/gl/content/post_12318789.html",
+  "documentTitle": "定位（深圳概览）",
+  "documentTitleEn": "Mission (Shenzhen Basics)",
+  "documentIssuers": [
+    "深圳市人民政府新闻办公室"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府新闻办公室（《定位（深圳概览）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。"
+}

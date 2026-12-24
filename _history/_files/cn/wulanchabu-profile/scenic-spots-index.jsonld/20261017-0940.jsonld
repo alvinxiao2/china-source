@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:wulanchabu-profile:scenic-spots-index",
+  "name": "名胜古迹",
+  "alternateName": "Scenic Spots and Historic Sites",
+  "description": "乌兰察布市名胜古迹：含元代集宁路古城遗址、大坝沟遗址（仰韶中晚期）、丰镇薛刚山、新石器时期老虎山与园子沟遗址、老虎山文化遗址、马家大院、三圣殿、古长城遗址等，源页分页共19项（静态首屏9项）。",
+  "numberOfItems": 9,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "元代集宁路古城遗址"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "大坝沟遗址（仰韶中晚期）"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "丰镇薛刚山"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "乌兰察布的“千年古墓睡美人”"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "马家大院"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "三圣殿"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "新石器时期老虎山、园子沟遗址"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "老虎山文化遗址"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "古长城遗址"
+    }
+  ],
+  "source": "https://www.wulanchabu.gov.cn/msgj/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.wulanchabu.gov.cn/msgj/",
+  "documentTitle": "名胜古迹",
+  "documentTitleEn": "Scenic Spots and Historic Sites",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《名胜古迹》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "数据取自乌兰察布市人民政府门户「文化艺术—名胜古迹」栏目页（https://www.wulanchabu.gov.cn/msgj/），条目名逐字转写。",
+    "源页分页 totalcount=19，静态首屏仅渲染 9 项 ⇒ 后 10 项查不到。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "乌兰察布市"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "已列名胜",
+      "value": "元代集宁路古城遗址、大坝沟遗址（仰韶中晚期）、丰镇薛刚山、新石器时期老虎山与园子沟遗址、老虎山文化遗址、马家大院、三圣殿、古长城遗址"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "总数",
+      "value": "19 项（源页分页 totalcount=19）"
+    }
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/msgj/",
+  "datePublishedBasis": "not-stated"
+}

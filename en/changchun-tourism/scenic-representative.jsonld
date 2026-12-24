@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:changchun-tourism:scenic-representative",
+  "name": "Changchun Representative Scenic Areas",
+  "alternateName": "长春代表景区",
+  "description": "In October 2026 the Changchun Culture, Radio, Television and Tourism Bureau reported that during the National Day holiday the city's scenic areas were packed: the Museum of the Imperial Palace of Manchukuo and Changchun Zoo and Botanical Garden repeatedly set new single-day visitor records, while popular spots such as Zheyoushan and Siji South River drew crowds.",
+  "text": [
+    "During the National Day holiday, scenic areas across Changchun blossomed and were packed with visitors, lighting up golden October with colourful events.",
+    "The Museum of the Imperial Palace of Manchukuo and the Changchun Zoo and Botanical Garden repeatedly set new single-day visitor records, while popular destinations such as Zheyoushan and Siji South River were thronged with tourists visiting from across the country to experience the city's autumn charm."
+  ],
+  "datePublished": "2026-10-04",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://wglj.changchun.gov.cn/sy_44789/wlsj/202610/t20261004_3516748.html",
+  "sourceEn": "http://wglj.changchun.gov.cn/sy_44789/wlsj/202610/t20261004_3516748.html",
+  "isBasedOn": "http://wglj.changchun.gov.cn/sy_44789/wlsj/202610/t20261004_3516748.html",
+  "documentTitle": "金秋赴长，热度飙升！长春各大景区人气拉满",
+  "documentTitleEn": "Autumn Travel to Changchun: Major Scenic Areas Buzzing",
+  "documentIssuers": [
+    "长春市文化广播电视和旅游局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：长春市文化广播电视和旅游局（《金秋赴长，热度飙升！长春各大景区人气拉满》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://wglj.changchun.gov.cn/sy_44789/wlsj/202610/t20261004_3516748.html",
+      "name": "金秋赴长，热度飙升！长春各大景区人气拉满"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changchun-tourism/scenic-representative.jsonld",
+      "name": "Changchun Representative Scenic Areas"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

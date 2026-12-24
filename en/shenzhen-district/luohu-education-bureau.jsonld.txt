@@ -1,0 +1,240 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:luohu-education-bureau",
+  "name": "Education Bureau of Luohu District, Shenzhen",
+  "alternateName": "深圳市罗湖区教育局",
+  "description": "The Education Bureau of Luohu District,Shenzhen is the department of the Luohu District Government in charge of education. It formulates the district education development plan,administers pre-school,compulsory,general senior-secondary,vocational,adult and special education across the district,guides the compliant operation of district schools (including kindergartens) and training institutions,and oversees teacher management,school admissions and examinations.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Education Bureau of Luohu District, Shenzhen",
+    "telephone": "0755-22185662",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 1 Beili North Road, Luohu District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "No. 1 Beili North Road, Luohu District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "Monday to Friday 9:00-12:00 and 14:00-18:00 (except public holidays)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Enquiry and complaint channels",
+      "value": "Discipline inspection 0755-22185761; school-place applications 0755-22185706; pre-school education 0755-22185707; private education 0755-22185748; off-campus training institutions 0755-25105940; law-enforcement supervision 0755-12345 / 0755-22185713"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Director e-mailbox",
+      "value": "lh_jyj@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Main functions",
+      "value": "Formulate and implement the district education development plan; administer pre-school, compulsory, general senior-secondary, vocational, adult and special education, guide the compliant operation of district schools (including kindergartens) and training institutions; oversee Party building and discipline inspection in the education system, teacher management, education funding and the organisation of admissions and examinations and education supervision"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Leadership",
+      "value": "Gao Yanyong, Chen Yaqiao, Ma Aihua, Liu Weizhi, Gao Xing, Ma Li, Pan Mingqin"
+    }
+  ],
+  "source": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12637/post_12637305.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12637/post_12637305.html",
+  "documentTitle": "Organisation Overview of the Education Bureau of Luohu District",
+  "documentTitleEn": "Organisation Overview of the Education Bureau of Luohu District",
+  "documentIssuers": [
+    "Education Bureau of Luohu District, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Education Bureau of Luohu District, Shenzhen (\"Organisation Overview of the Education Bureau of Luohu District\", https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12637/post_12637305.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official original text.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Announcement on Approval for the Use of School Bus Permits by Cuihuayuan Kindergarten of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/13/13006/post_13006484.html",
+      "datePublished": "2026-09-30"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Announcement of the Education Bureau of Luohu District on the 2026 Second-Half Teacher Qualification Recognition for Primary and Secondary Schools and Kindergartens",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/13/13007/post_13007220.html",
+      "datePublished": "2026-09-30"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Announcement on Approval for the Termination of Operation of Yishuguang Education and Training Center Co., Ltd. of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/13/13002/post_13002609.html",
+      "datePublished": "2026-09-29"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Announcement on Approval for the Use of School Bus Permits by Xingguang Kindergarten of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12995/post_12995482.html",
+      "datePublished": "2026-09-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Announcement on Approval for the Change of the Sponsor of Shenhong Art Education and Training Center Co., Ltd. of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/13/13001/post_13001091.html",
+      "datePublished": "2026-09-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Announcement on Approval for the Establishment of Yida Pengyou Education and Training Center Co., Ltd. of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/13/13001/post_13001117.html",
+      "datePublished": "2026-09-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Announcement on Approval for the Use of School Bus Permits by Qiaoxiang Experimental School of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12994/post_12994702.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Public Notice of the Education Bureau of Luohu District on the List of Kindergartens Applying to Open Toddler Classes in September 2026",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12992/post_12992482.html",
+      "datePublished": "2026-09-21"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Announcement on Approval for the Establishment of Xunbiao Education and Training Center Co., Ltd. of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12985/post_12985416.html",
+      "datePublished": "2026-09-17"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Announcement on Approval for the Use of School Bus Permits by New Century Meilicheng Kindergarten of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12977/post_12977559.html",
+      "datePublished": "2026-09-11"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Announcement on Approval for the Use of School Bus Permits by Liancheng Kindergarten of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12977/post_12977628.html",
+      "datePublished": "2026-09-11"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Public Notice of the List of Proposed Hires through Open Recruitment in the Education System of Luohu District, Shenzhen (Sixth Batch of 2026)",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12970/post_12970928.html",
+      "datePublished": "2026-09-07"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Announcement on the Cessation of Operation of Five Kindergartens Including Aidebao Kindergarten of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12967/post_12967320.html",
+      "datePublished": "2026-09-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Announcement on Approval for the Termination of Operation of Huiming Kindergarten of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12967/post_12967340.html",
+      "datePublished": "2026-09-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Announcement on Approval for the Termination of Operation of Ousimeng Kindergarten of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12967/post_12967360.html",
+      "datePublished": "2026-09-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Announcement on Approval for the Termination of Operation of Jinxiang Kindergarten of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12967/post_12967377.html",
+      "datePublished": "2026-09-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Announcement on Approval for the Use of School Bus Permits by New Century Meilicheng Kindergarten of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12967/post_12967642.html",
+      "datePublished": "2026-09-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Announcement on Approval for the Establishment of Yinghang Education and Training Center Co., Ltd. of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12969/post_12969614.html",
+      "datePublished": "2026-09-03"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Announcement of the Comprehensive Scores and the List of Candidates Shortlisted for Medical Examination for Public Primary and Secondary School Teacher Posts in Luohu District in the June 2026 Open Recruitment of Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12957/post_12957416.html",
+      "datePublished": "2026-08-28"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Announcement on Approval for the Establishment of Yingguang Education and Training Center Co., Ltd. of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12959/post_12959335.html",
+      "datePublished": "2026-08-28"
+    }
+  ],
+  "notes": [
+    "Organisational name, office address, office hours, enquiry and complaint channels, functions and leadership are taken verbatim from the bureau’s official organisation-overview and leadership pages."
+  ],
+  "url": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12637/post_12637305.html",
+  "isBasedOn": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12637/post_12637305.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szlh.gov.cn/lhqjyj/gkmlpt/content/12/12637/post_12637305.html",
+      "name": "Organisation Overview of the Education Bureau of Luohu District"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/luohu-education-bureau.jsonld",
+      "name": "Education Bureau of Luohu District, Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

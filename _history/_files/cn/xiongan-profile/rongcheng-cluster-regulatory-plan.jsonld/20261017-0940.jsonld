@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-profile:rongcheng-cluster-regulatory-plan",
+  "name": "河北雄安新区容城组团控制性详细规划",
+  "alternateName": "Regulatory Detailed Plan for the Rongcheng Cluster of Hebei Xiongan New Area",
+  "description": "依据《河北雄安新区规划纲要》《河北雄安新区总体规划（2018—2035年）》和《白洋淀生态环境治理和保护规划（2018—2035年）》编制，是指导雄安新区容城组团县城片区建设和管理、开展国土空间开发保护、实施国土空间用途管制和规划许可等的法定依据。源页相关解读题为《传承历史、描绘未来，千年古县的有机更迭之道》。",
+  "datePublished": "2021-07-15",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/2021-07/15/c_1211241119.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2021-07/15/c_1211241119.htm",
+  "documentTitle": "河北雄安新区容城组团控制性详细规划",
+  "documentTitleEn": "Regulatory Detailed Plan for the Rongcheng Cluster of Hebei Xiongan New Area",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《河北雄安新区容城组团控制性详细规划》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/2021-07/15/c_1211241119.htm"
+}

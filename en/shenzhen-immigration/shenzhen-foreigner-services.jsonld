@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-immigration:shenzhen-foreigner-services",
+  "name": "Shenzhen Foreigner Service Entrances (Online Appointment / Passport Loss / Birth Registration / Temporary Residence Registration)",
+  "description": "The four foreigner entrances under Exit-Entry business on the Shenzhen Police Livelihood Policing Platform (msjw.ga.sz.gov.cn). (1) Online Appointment for Visa Application In Shenzhen - the main entrance to the foreigner service hall (visa extension appointment),whose body is JS-rendered and yields only about 71 characters (extremely thin body;not built as a standalone item in this batch,only the entrance is recorded);.",
+  "numberOfItems": 4,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Online Appointment for Visa Application In Shenzhen",
+      "description": "URL: https://msjw.ga.sz.gov.cn/crj/crjmsjw/wsyy/ajax/msjwsxMenu.html?ywpid=000000 (200; body JS-rendered, about 71 characters, extremely thin body, entrance only). Exit-Entry business (Shenzhen hukou) ?ywpid=110000 and (non-Shenzhen hukou) ?ywpid=120000 use the same page shell."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Passport Loss Reporting Guide for Foreigners",
+      "description": "URL: https://msjw.ga.sz.gov.cn/crj/crjmsjw/wgryw/ajax/hzbsXys.html (200; source of this item). Contains application conditions, method, four-step process and required materials."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Application for Registration of New Born Child in China",
+      "description": "URL: https://msjw.ga.sz.gov.cn/crj/crjmsjw/wgryw/ajax/wjxserydj.html (200, 6881 B)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Overseas Personnel Temporary Residence Registration",
+      "description": "The homepage entrance links to a PNG image https://msjw.ga.sz.gov.cn/hzhz/images/440300/jwrylszs/jwrylszspc.png ; no HTML endpoint on the Shenzhen side (recorded faithfully)."
+    }
+  ],
+  "source": "https://msjw.ga.sz.gov.cn/crj/crjmsjw/wgryw/ajax/hzbsXys.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://msjw.ga.sz.gov.cn/crj/crjmsjw/wgryw/ajax/hzbsXys.html",
+  "documentTitle": "外国人在深圳遗失护照申请护照报失指南（深圳市公安局）",
+  "documentTitleEn": "Passport Loss Reporting Guide for Foreigners in Shenzhen (Shenzhen Municipal Public Security Bureau)",
+  "documentIssuers": [
+    "深圳市公安局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市公安局 (外国人在深圳遗失护照申请护照报失指南（深圳市公安局）)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "All .gov.cn endpoints in this direction are served over HTTPS.",
+    "Platform entrance: Shenzhen Police Livelihood Policing Platform https://msjw.ga.sz.gov.cn/ (200, titled \"深圳市公安局\", personal/corporate services separated).",
+    "Passport loss three steps (verbatim): step 1, report to the police station of the place of occurrence and obtain a \"Police Report Receipt\" showing the party's name; step 2, apply to the Exit-Entry Administration Detachment of the Shenzhen PSB for a \"Foreigner Passport Loss Reporting Certificate\" (issued the next day after acceptance); step 3, use the certificate to apply to the embassy/consulate of one's country in China for a new passport; step 4, after obtaining the new passport, apply to the public security exit-entry department for the corresponding category of visa documents.",
+    "Required materials (verbatim key points): the Foreigner Entry/Exit Document Loss Report Form, three two-inch bareheaded colour photos, copies of the lost or stolen passport and visa (if any), and the police station's Police Report Receipt.",
+    "The multi-item pages have extremely thin bodies due to JS rendering; this item is included as an \"entrance list\" and does not produce standalone thin-page entities.",
+    "The page contains a hidden commented-out item \"Overseas Personnel Temporary Residence Registration Form\", disabled as a comment in the source page.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://msjw.ga.sz.gov.cn/crj/crjmsjw/wgryw/ajax/hzbsXys.html",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://msjw.ga.sz.gov.cn/crj/crjmsjw/wgryw/ajax/hzbsXys.html",
+      "name": "外国人在深圳遗失护照申请护照报失指南（深圳市公安局）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/shenzhen-foreigner-services.jsonld",
+      "name": "Shenzhen Foreigner Service Entrances (Online Appointment / Passport Loss / Birth Registration / Temporary Residence Registration)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

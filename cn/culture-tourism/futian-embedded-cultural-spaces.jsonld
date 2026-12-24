@@ -1,0 +1,210 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:culture-tourism:futian-embedded-cultural-spaces",
+  "name": "福田区嵌入式新型公共文体空间名单（2025年新增30个）",
+  "description": "福田区于2025年公布新一轮嵌入式新型公共文体空间名单，新增30个空间；截至2025年6月，福田区累计105家嵌入式文化空间完成认定，共同编织“15分钟文化圈”。入选空间覆盖“图书+亲子教育+沙龙”“电影+社交”“科技+文化”“文体融合”等多种业态。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "原文出处",
+      "value": "2025年新认定的福田区嵌入式文体空间有哪些？（https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12244091.html）"
+    }
+  ],
+  "numberOfItems": 30,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "帆书·樊登书店（深圳中心店）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "立梵艺术馆"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "月岛书店&冒失咖啡&月岛夜饮小酒馆"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "“琴小站”户外24小时智能公益琴房"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "玫瑰书屋"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "别处书吧主题咖啡馆"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "三脚猪喜剧"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "野趣茶集TeaMingle"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "HOU LIVE"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "深圳市福田区时舟民谣酒馆"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "句象书店"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "跳海酒馆"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "图画书博物馆"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "知影社 | 空境艺术空间"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "5A1 Art Space"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "BABART 步步自然艺术馆"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "瑜茶一品艺术博物馆"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Puunana福鹭书吧"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "福田区莲花街道综合文化服务中心"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "威逊文体运动中心"
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "沐恩满溢人文茶馆"
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "PopTennis普动室内网球"
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "聚贤庄射箭馆（车公庙店）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "一陶二木"
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "迈索尔优+瑜伽"
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "name": "捉麋藏咖啡&手作香氛"
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "name": "凯欣园101艺术空间"
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "name": "福田区小事咖啡馆"
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "name": "深圳市棋国象棋博物馆"
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "name": "深铁云峰城市艺术中心"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12244091.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12244091.html",
+  "documentTitle": "2025年新认定的福田区嵌入式文体空间有哪些？",
+  "documentTitleEn": "Which Newly Certified Futian District Embedded Culture-and-Sports Spaces Are There in 2025?",
+  "documentIssuers": [
+    "区公共文化体育发展中心"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：区公共文化体育发展中心（《2025年新认定的福田区嵌入式文体空间有哪些？》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12244091.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12244091.html",
+      "name": "2025年新认定的福田区嵌入式文体空间有哪些？"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/futian-embedded-cultural-spaces.jsonld",
+      "name": "福田区嵌入式新型公共文体空间名单（2025年新增30个）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

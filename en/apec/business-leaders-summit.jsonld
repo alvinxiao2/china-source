@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "inLanguage": "en",
+  "identifier": "event:en:apec:business-leaders-summit",
+  "name": "2026 APEC CEO Summit (Date / Theme / Organizer)",
+  "alternateName": "2026年APEC工商领导人峰会（时间/主题/主办）",
+  "description": "The 2026 APEC CEO Summit will be held in Shenzhen on November 17-18, 2026, hosted by the China Council for the Promotion of International Trade (CCPIT). Under the theme 'Jointly Promoting Prosperity, Sharing a Better Future', it will invite about 1000 political and business representatives from APEC economies to discuss the Free Trade Area of the Asia-Pacific, connectivity, artificial intelligence and sustainable development.",
+  "startDate": "2026-11-17",
+  "endDate": "2026-11-18",
+  "location": {
+    "@type": "Place",
+    "name": "Shenzhen"
+  },
+  "organizer": {
+    "@type": "Organization",
+    "name": "China Council for the Promotion of International Trade (CCPIT)"
+  },
+  "source": "https://www.apecceosummit2026.cn/apec2026/category/slug/about_apec_ceo_summit_2026_zh/articles",
+  "datePublished": "2026-09-10",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official-portal",
+  "dateChecked": "2026-10-16",
+  "reviewByDate": "2027-01-14",
+  "sourceEn": "https://www.apecceosummit2026.cn/apec2026/category/slug/about_apec_ceo_summit_2026_zh/articles",
+  "datePublishedBasis": "page",
+  "documentTitle": "2026年APEC工商领导人峰会简介",
+  "documentTitleEn": "About the APEC CEO Summit 2026",
+  "documentIssuers": [
+    "China Council for the Promotion of International Trade (CCPIT) - APEC CEO Summit 2026 official website"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：China Council for the Promotion of International Trade (CCPIT) - APEC CEO Summit 2026 official website（《2026年APEC工商领导人峰会简介》，https://www.apecceosummit2026.cn/apec2026/category/slug/about_apec_ceo_summit_2026_zh/articles）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.apecceosummit2026.cn/apec2026/category/slug/about_apec_ceo_summit_2026_zh/articles"
+  ],
+  "evidence": [
+    {
+      "fact": "峰会时间 2026-11-17 至 11-18、地点深圳、主办方中国贸促会",
+      "anchor": "2026年11月17日至18日，中国贸促会将在深圳举办2026年APEC工商领导人峰会（以下简称工商峰会）。"
+    },
+    {
+      "fact": "主题“共促繁荣，共赢未来”与会议规模约1000人",
+      "anchor": "本届工商峰会以“共促繁荣，共赢未来”为主题，将邀请APEC经济体政商界代表，围绕亚太自贸区建设、互联互通、人工智能、数字经济、粤港澳大湾区建设、可持续发展等议题开展交流讨论，为促进亚太经济增长建言献策。会议规模约1000人。"
+    }
+  ],
+  "notes": [
+    "This entry records the basic information already released (date, venue, theme, organizer); the detailed agenda has not yet been published.",
+    "The source is the official APEC CEO Summit 2026 website (organizer: CCPIT), page 'About the APEC CEO Summit 2026', dated 2026-09-10."
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "саммит АТЭС деловых лидеров 2026",
+    "cumbre de líderes empresariales APEC 2026",
+    "قمة قادة الأعمال أبيك 2026",
+    "2026 APEC CEO Summit Shenzhen"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.apecceosummit2026.cn/apec2026/category/slug/about_apec_ceo_summit_2026_zh/articles",
+      "name": "2026年APEC工商领导人峰会简介"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/business-leaders-summit.jsonld",
+      "name": "2026 APEC CEO Summit (Date / Theme / Organizer)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

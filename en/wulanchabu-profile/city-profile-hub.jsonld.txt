@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:wulanchabu-profile:city-profile-hub",
+  "name": "City Overview",
+  "alternateName": "市情概况",
+  "description": "Profile of Ulanqab City: it lies in the central part of the Inner Mongolia Autonomous Region, with a total area of 54,500 sq km and a registered population of 2.551 million; at the end of 2025 the permanent resident population was 1.557 million (997,500 urban and 559,500 rural), and it governs 11 banners, counties and urban districts.；Culture and Arts",
+  "numberOfItems": 7,
+  "text": [
+    "Ulanqab City lies in the central part of the Inner Mongolia Autonomous Region, with a total area of 54,500 square kilometers and a registered population of 2.551 million. According to sampling surveys, at the end of 2025 the city had a permanent resident population of 1.557 million, of which 997,500 were urban and 559,500 rural. It governs 11 banners, counties and urban districts, and has won titles such as \"National Civilized City\", \"National Garden City\", \"National Sanitary City\" and \"National Food Safety Demonstration City\", and enjoys reputations such as \"Capital of Chinese Potatoes\", \"Summer Resort Capital of the Chinese Grasslands\", \"Capital of Chinese Oats\" and \"Capital of Chinese Grassland Yogurt\".",
+    "Ulanqab is a treasure land of abundant resources and unlimited green energy. Its proven and remaining reserves of molybdenum and fluorite rank among the top in Inner Mongolia; its graphite has large crystalline flakes and ranks first in the country in quality; and its tourmaline and high-quality basalt reserves rank first in Inner Mongolia. Wind and solar resources are very rich: equivalent annual utilization hours are 3,000–3,600 for wind power and 1,500–1,800 for photovoltaic power; the country's first hydrogen transmission pipeline, the \"Ulanqab–Beijing\" line, is included in national planning; installed new-energy capacity reaches 20.28 million kilowatts. It is known as the \"Three Gorges in the Air, Capital of Wind and Light\".",
+    "Ulanqab is a summer refuge with a sound ecology for leisure and recreation. The air is fresh and refreshing, with an annual average temperature of 4.3°C and an average summer temperature of 18.8°C. The city is rich in tourism resources, with 12 4A-level scenic areas and 9 3A-level scenic areas. Attractions such as Ulan Hada Volcano, Linhu Gusai, Huitengxile Grassland and \"Ulanqab Night\" have become popular check-in spots nationwide, favored by visitors from all over.",
+    "Ulanqab is a hot land of industry led by science and technology and full of vitality. Major breakthroughs have been made in seed industries such as vegetables, potatoes and sheep, and a number of cutting-edge energy storage technologies have set records of \"domestic best\" and \"industry first\". Located in the world-recognized \"golden industrial belt\" of oats, potatoes, beef cattle and milk sources, the regional public brand \"Original-Taste Ulanqab\", of original flavor, aroma and ecology, has been fully established. Traditional industries have transformed and upgraded, making the city China's largest production base for alloy materials, anode materials, PVDF, PVA and French fries. Approved as a national hub node of the integrated national computing power network, it has built two dual-loop large-capacity dedicated optical cables directly to Beijing with an end-to-end latency of 4.2 milliseconds, and has signed and landed 89 data center projects including those of Huawei, Alibaba and Apple; its current computing operation scale is about 172,000 P, with intelligent computing accounting for over 90%, leading the country.",
+    "Ulanqab is an open highland with a superior location and convenient transport. One step west of Beijing is Ulanqab. It is 240 kilometers from Beijing and is the league/city closest to Beijing in the autonomous region; it is also an important node of the China–Mongolia–Russia economic corridor and the Belt and Road, and a non-provincial-capital hub node city of China–Europe freight trains. It has won four \"national-level\" titles: national land-port logistics hub, national demonstration zone for import trade promotion and innovation, national key receiving place for the gradient transfer of processing trade, and national strategic pivot city for modern circulation.",
+    "In 2025 the city's gross regional product reached 126.03 billion yuan, up 4.8% year on year; the added value of industrial enterprises above designated size grew 8.6%; fixed asset investment grew 11%; total retail sales of consumer goods reached 25.2 billion yuan, up 4.3%; general public budget revenue reached 7.7 billion yuan, up 9.7%; and the per capita disposable income of urban and rural residents reached 44,150 yuan and 19,408 yuan respectively, up 5% and 6.6%.",
+    "In the first quarter of 2026 the city's gross regional product reached 28.53 billion yuan, up 4.4% year on year; the added value of industrial enterprises above designated size grew 6.2%; fixed asset investment grew 17.1%; total retail sales of consumer goods reached 6.9 billion yuan, up 3.6%; general public budget revenue reached 2.04 billion yuan, up 5.5%; and the per capita disposable income of urban and rural residents reached 12,368 yuan and 5,069 yuan respectively, up 5.1% and 7.5%."
+  ],
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/history-humanities.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:history-humanities",
+      "name": "History and Humanities",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/history-humanities"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/geography.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:geography",
+      "name": "Physical Geography",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/geography"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/mineral-resources.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:mineral-resources",
+      "name": "Mineral Resources",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/mineral-resources"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/population-ethnicity.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:population-ethnicity",
+      "name": "Population and Ethnicity",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/population-ethnicity"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/economy.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:economy",
+      "name": "Economic Development",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/local-specialties.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:local-specialties",
+      "name": "Local Specialties",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/local-specialties"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/social-undertakings.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:social-undertakings",
+      "name": "Social Undertakings",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/social-undertakings"
+    }
+  ],
+  "source": "https://www.wulanchabu.gov.cn/sqgk/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.wulanchabu.gov.cn/sqgk/index.html",
+  "documentTitle": "市情概况",
+  "documentTitleEn": "City Overview",
+  "documentIssuers": [
+    "Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: Ulanqab Municipal People's Government (\"市情概况\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "Data taken from the \"City Overview\" section page of the Ulanqab government portal (https://www.wulanchabu.gov.cn/sqgk/index.html); the body text is transcribed verbatim into the text field."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Ulanqab City"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Total area",
+      "value": "54,500 sq km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Registered population",
+      "value": "2.551 million"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Permanent population",
+      "value": "1.557 million (end of 2025)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Administrative divisions",
+      "value": "11 banners, counties and urban districts"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Wind and solar resources",
+      "value": "wind equivalent 3,000-3,600 h/yr; installed new energy 20.28 million kW"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Climate",
+      "value": "annual average 4.3°C; average summer 18.8°C"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Scenic areas",
+      "value": "12 at 4A level, 9 at 3A level"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Computing power",
+      "value": "89 data center projects signed; about 172,000 P in operation"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2025 GDP",
+      "value": "126.03 billion yuan, up 4.8%"
+    }
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/sqgk/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/sqgk/index.html",
+      "name": "市情概况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/city-profile-hub.jsonld",
+      "name": "City Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

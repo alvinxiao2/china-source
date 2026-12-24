@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "identifier": "howto:en:transport:train-ticket",
+  "inLanguage": "en",
+  "name": "Taking the Train: Ticket Purchase, Changes, and Refunds",
+  "description": "Foreign travelers can buy, change, and refund China Railway tickets. Valid identity documents such as the Foreign Permanent Resident ID Card are accepted at railway station ticket counters or through the 12306 English website and app. Identity verification is required before purchase; payment may be made with Chinese or foreign bank cards, RMB cash, or mobile payment apps.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Identification documents: foreign travelers can use the following valid identity documents when buying tickets or paying for extended trips at railway station ticket counters, authorized agents, or on trains: Foreign Permanent Resident ID Card; Passport; Exit-Entry Permit for Foreigners; Seafarer's Certificate; visa application acceptance receipt issued by the exit and entry administration of China's public security organs; Passport loss report certificate; and temporary international travel documents. Through the 12306 English website or app, the Foreign Permanent Resident ID Card and passport can be used; at self-service machines, the Foreign Permanent Resident ID Card can be used."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Identity verification: log into the 12306 English website or app and enter name, nationality, document number and other information as prompted, so the system automatically completes identity verification. You can also upload a photo of the passport information page for manual verification; alternatively, present a valid passport at railway station ticket counters for identity verification."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Ticket purchase: purchase tickets via the 12306 English website or app using Chinese or foreign bank cards and mobile payment apps; or buy tickets at railway station ticket counters using Chinese or foreign bank cards, RMB cash, or mobile payment apps; some stations provide self-service machines for ticket purchase."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Ticket changes: change tickets through the 12306 English website or app or at railway station ticket counters; service fees may be incurred depending on the time of change or the new date of travel."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Ticket refunds: cancel tickets via the 12306 English website or app, or at railway station ticket counters; service fees may apply depending on the time of cancellation."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Railway station entry/exit and train boarding: enter and exit railway stations through automatic or manual ticket gates using the original valid identity documents provided at ticket purchase, and cooperate with ticket inspections en route."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "12306 English website"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "12306 app"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Original valid identity documents"
+    }
+  ],
+  "totalTime": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "estimatedCost": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/rencairenshi/zcwj/wzgz/202607/P020260703609640370529.pdf",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "candidateDate": "2026-07-03",
+  "candidateDateNote": "Derived from the source URL; date not found on the source page (unverified)",
+  "sourceEn": "https://www.mohrss.gov.cn/SYrlzyhshbzb/rencairenshi/zcwj/wzgz/202607/P020260703609640370529.pdf",
+  "documentTitle": "A Guide to Working and Living in China for Business Expatriates (2026 Edition)",
+  "documentTitleEn": "A Guide to Working and Living in China for Business Expatriates (2026 Edition)",
+  "documentIssuers": [
+    "Ministry of Commerce",
+    "Ministry of Foreign Affairs",
+    "Ministry of Industry and Information Technology",
+    "Ministry of Human Resources and Social Security",
+    "Ministry of Culture and Tourism",
+    "The People's Bank of China",
+    "State Taxation Administration",
+    "National Financial Regulatory Administration",
+    "National Immigration Administration",
+    "Civil Aviation Administration of China",
+    "State Administration of Foreign Exchange",
+    "China State Railway Group Co., Ltd."
+  ],
+  "documentSection": "Daily Life Services VI. Transportation (i) Train",
+  "documentPage": "04",
+  "documentVersion": "2026 Edition",
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-11",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Ministry of Commerce et al. (A Guide to Working and Living in China for Business Expatriates, 2026 Edition)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "For detailed rules, please visit the 12306 English website or app, or dial China Railway's customer service hotline (12306).",
+    "12306 English website: https://www.12306.cn/en/index.html"
+  ],
+  "datePublishedBasis": "not-stated",
+  "isRelatedTo": [
+    {
+      "@id": "collectionpage:cn:transport:guide"
+    }
+  ]
+}

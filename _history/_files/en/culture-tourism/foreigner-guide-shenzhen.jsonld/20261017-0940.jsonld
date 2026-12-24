@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:culture-tourism:foreigner-guide-shenzhen",
+  "inLanguage": "en",
+  "name": "Foreigner's Guide to Shenzhen",
+  "description": "The Foreigner's Guide to Shenzhen,issued by the Foreign Affairs Office of the Shenzhen Municipal People's Government,is the official service guide for foreign nationals living and working in Shenzhen. Its \"Ease Your Work and Life\" section covers arriving in Shenzhen,useful apps,payment methods,transport,housing,daily necessities,education,medical care and emergency numbers;its \"Out for Fun\" section covers travel,natural splendors,urban landmarks,cultural hotspots,sports venues,international events,shopping.",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Source reference",
+      "value": "Foreigner's Guide to Shenzhen (https://fao.sz.gov.cn/ztzl/gjhcsjs/content/post_1173727.html)"
+    }
+  ],
+  "numberOfItems": 4,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "I. Dynamic Shenzhen: Brief Introduction."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "II. Ease Your Work and Life — Living in Shenzhen: Arriving in Shenzhen, Useful Apps, Payment Methods, Transport, Housing, Daily Necessities, Education, Medical Care, Emergency Numbers."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "III. Out for Fun — Exploring Shenzhen: Travel Guide, Natural Splendors, Urban Landmarks, Cultural Hotspots, Sports Venues, International Events, Shopping Paradise, Tax Refund for Departing Travelers, Culinary Delights, City Sightseeing Bus Routes."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "IV. Local Information: iShenzhen App (multilingual version), EyeShenzhen Multilingual Portal, Shenzhen Government Online, Shenzhen Daily, Shenzhen Channel, Shenzhen Foreign Affairs, Shenzhen's International Blocks."
+    }
+  ],
+  "hasPart": [
+    {
+      "@type": "DigitalDocument",
+      "name": "Foreigner's Guide to Shenzhen (English).pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98048/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "Foreigner's Guide to Shenzhen (French).pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98049/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "Foreigner's Guide to Shenzhen (Portuguese).pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98050/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "Foreigner's Guide to Shenzhen (Arabic).pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98052/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "Foreigner's Guide to Shenzhen (Korean).pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98047/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "Foreigner's Guide to Shenzhen (Spanish).pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98053/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "Foreigner's Guide to Shenzhen (German).pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98051/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "Foreigner's Guide to Shenzhen (Russian).pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98045/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "Foreigner's Guide to Shenzhen (Japanese).pdf",
+      "contentUrl": "https://fao.sz.gov.cn/attachment/0/98/98046/1173727.pdf",
+      "encodingFormat": "application/pdf"
+    }
+  ],
+  "source": "https://fao.sz.gov.cn/ztzl/gjhcsjs/content/post_1173727.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://fao.sz.gov.cn/ztzl/gjhcsjs/content/post_1173727.html",
+  "documentTitle": "Foreigner's Guide to Shenzhen",
+  "documentTitleEn": "Foreigner's Guide to Shenzhen",
+  "alternateName": "外籍人士服务手册",
+  "documentIssuers": [
+    "Foreign Affairs Office of the Shenzhen Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Foreign Affairs Office of the Shenzhen Municipal People's Government (\"Foreigner's Guide to Shenzhen\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://fao.sz.gov.cn/ztzl/gjhcsjs/content/post_1173727.html",
+  "datePublishedBasis": "not-stated"
+}

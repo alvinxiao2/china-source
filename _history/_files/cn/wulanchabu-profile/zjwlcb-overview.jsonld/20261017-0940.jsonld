@@ -1,0 +1,106 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:wulanchabu-profile:zjwlcb-overview",
+  "name": "走进乌兰察布",
+  "alternateName": "Into Ulanqab",
+  "description": "「走进乌兰察布」：乌兰察布市地处内蒙古自治区中部，总面积5.45万平方公里，户籍人口255.1万，2025年末常住人口155.7万人，辖11个旗县市区。栏目下设市情概况、历史人文、自然地理、矿产资源、人口民族、经济发展、地方特产、文化艺术、社会事业，以及城市名片、各旗县市区介绍等入口。",
+  "numberOfItems": 11,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "市情概况"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "历史人文"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "自然地理"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "矿产资源"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "人口民族"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "经济发展"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "地方特产"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "文化艺术"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "社会事业"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "城市名片"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "各旗县市区介绍"
+    }
+  ],
+  "source": "https://www.wulanchabu.gov.cn/zjwlcb/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zjwlcb/index.html",
+  "documentTitle": "走进乌兰察布",
+  "documentTitleEn": "Into Ulanqab",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《走进乌兰察布》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "数据取自乌兰察布市人民政府门户「走进乌兰察布」总览页（https://www.wulanchabu.gov.cn/zjwlcb/index.html），市情数据逐字转写。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "乌兰察布市"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "总面积",
+      "value": "5.45 万平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "户籍人口",
+      "value": "255.1 万"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "常住人口",
+      "value": "155.7 万人（2025年末）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖",
+      "value": "11 个旗县市区"
+    }
+  ],
+  "datePublishedBasis": "not-stated"
+}

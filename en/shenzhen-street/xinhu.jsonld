@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-street:xinhu",
+  "name": "Xinhu Subdistrict Office, Guangming District, Shenzhen",
+  "alternateName": "深圳市光明区新湖街道办事处",
+  "description": "Xinhu Sub-district lies in the northeast of Guangming District, Shenzhen, adjoining Longhua District and Huangjiang Town of Dongguan to the east, Gongming Sub-district to the west, Guangming Sub-district to the south and Huangjiang Town of Dongguan to the north.Covering 40.64 km², it is the largest sub-district in Guangming District.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Xinhu Subdistrict Office, Guangming District, Shenzhen",
+    "telephone": "0755-88215741"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Area",
+      "value": "40.64 km² (largest sub-district in Guangming District)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Communities",
+      "value": "6: Xinqiang, Loucun, Zhenmei, Lihu, Keyun, Yungu"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Total resident population",
+      "value": "165,600 (142,000 permanent; 28,700 registered)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Establishment",
+      "value": "Xinhu office set up August 2016; renamed Xinhu Sub-district Office on 19 September 2018"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Premises",
+      "value": "Moved from No. 1 Jiuwei, Zhenmei Community to No. 268 Zhenyuan Road on 8 October 2020"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Community history",
+      "value": "Lihu, Keyun and Yungu communities established 9 November 2023, expanding from 3 to 6 community residents' committees"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Telephone",
+      "value": "0755-88215741"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "深圳市光明区新湖街道办事处概况",
+  "documentTitleEn": "Overview of Xinhu Sub-district Office, Guangming District, Shenzhen",
+  "documentIssuers": [
+    "深圳市光明区新湖街道办事处"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: 深圳市光明区新湖街道办事处 (深圳市光明区新湖街道办事处概况, https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Boundaries, area, communities, population, history and the relocation of the office premises are taken verbatim from the official \"Overview of Xinhu Sub-district Office, Guangming District\" page; that page does not state a current office address (only the relocation record), so no address is added."
+  ],
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+      "name": "深圳市光明区新湖街道办事处概况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-street/xinhu.jsonld",
+      "name": "Xinhu Subdistrict Office, Guangming District, Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

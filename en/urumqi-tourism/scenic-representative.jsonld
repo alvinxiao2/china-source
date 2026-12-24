@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:urumqi-tourism:scenic-representative",
+  "name": "Urumqi Representative Scenic Areas",
+  "alternateName": "乌鲁木齐代表性景区",
+  "description": "The list of A-level tourist attractions published by the Urumqi Culture, Radio, Television and Tourism Bureau shows that Urumqi Tianshan Grand Canyon is rated 5A and located in Dengcaogou Village, Banfanggou Town, Urumqi County; the Xinjiang International Grand Bazaar is rated 4A and located at No. 510 Jiefang South Road, Tianshan District. The list also includes the Xinjiang Uyghur Autonomous Region Museum and Hongguang Mountain Scenic Area.",
+  "text": [
+    "1. Urumqi Tianshan Grand Canyon, 5A, Urumqi County — Dengcaogou Village, Banfanggou Town, Urumqi County.",
+    "6. Xinjiang International Grand Bazaar, 4A, Tianshan District — No. 510 Jiefang South Road, Tianshan District, tel. 0991-8559036."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.wlmq.gov.cn/wlmqs/c119290/202506/de5794d869d741d997780d3802909a58.shtml",
+  "sourceEn": "https://www.wlmq.gov.cn/wlmqs/c119290/202506/de5794d869d741d997780d3802909a58.shtml",
+  "isBasedOn": "https://www.wlmq.gov.cn/wlmqs/c119290/202506/de5794d869d741d997780d3802909a58.shtml",
+  "documentTitle": "乌鲁木齐市A级旅游景区名录",
+  "documentTitleEn": "List of A-Level Tourist Attractions in Urumqi",
+  "documentIssuers": [
+    "乌鲁木齐市文化广播电视和旅游局（市文物局）"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌鲁木齐市文化广播电视和旅游局（市文物局）（《乌鲁木齐市A级旅游景区名录》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wlmq.gov.cn/wlmqs/c119290/202506/de5794d869d741d997780d3802909a58.shtml",
+      "name": "乌鲁木齐市A级旅游景区名录"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/urumqi-tourism/scenic-representative.jsonld",
+      "name": "Urumqi Representative Scenic Areas"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

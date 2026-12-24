@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:taiwan-tuosiyu-incident-1921",
+  "name": "Tuosiyu Community Incident (1921)",
+  "description": "From 24 May to 18 June 1921, Japanese military and police launched a punitive campaign against the Tuosiyu community, which had repeatedly attacked road-building crews during the Batongguan road project. On 16 June members of the community were ordered to report at Dafen police station; the source states that 23 people, including headman Dahu Biung, were detained. On the early morning of 18 June the military and police carried out a mass execution, and 23 people from the community were killed.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Tuosiyu Community Incident (1921)",
+      "item": {
+        "@type": "Event",
+        "name": "Tuosiyu Community Incident (1921)",
+        "startDate": "1921年5月24日-6月18日",
+        "location": {
+          "@type": "Place",
+          "name": "Tuosiyu community, Dafen area, Yuli Branch Office, Hualien Port Prefecture (present-day Zhuoxi Township, Hualien County), Taiwan, China"
+        },
+        "description": "From 24 May to 18 June 1921, Japanese military and police launched a punitive campaign against the Tuosiyu community, which had repeatedly attacked road-building crews during the Batongguan road project. On 16 June members of the community were ordered to report at Dafen police station; the source states that 23 people, including headman Dahu Biung, were detained. On the early morning of 18 June the military and police carried out a mass execution, and 23 people from the community were killed.",
+        "casualtiesEn": "23 people killed"
+      }
+    }
+  ],
+  "source": "https://aborgpedia.alcd.center/detail?id=11820",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-22",
+  "reviewByDate": "2027-06-20",
+  "documentTitle": "托西佑社事件",
+  "documentTitleEn": "Tuosiyu Community Incident",
+  "documentIssuers": [
+    "National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples)"
+  ],
+  "retrievedAt": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "notes": [
+    "This entry follows the source's account based on the Go-ran-shi-ko (1921); it does not adopt the Japanese claim of an escape attempt as a finding of fact, and uses the source's figure that 23 people were killed."
+  ],
+  "evidence": [
+    {
+      "anchor": "為發生於1921（大正10年）5月24日至6月18日間的〈ターフン社凶蕃膺懲〉"
+    },
+    {
+      "anchor": "該社有23人遭殺害"
+    },
+    {
+      "anchor": "包括頭目Dahu Biung在內計23人被收押"
+    },
+    {
+      "anchor": "18日凌晨，依日本官方檔案觀點宣稱收押族人意圖破壞看守所逃亡，而軍警執行集體處決。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples), \"Tuosiyu Community Incident\" (https://aborgpedia.alcd.center/detail?id=11820)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-12-22\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://aborgpedia.alcd.center/detail?id=11820",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://aborgpedia.alcd.center/detail?id=11820",
+      "name": "托西佑社事件"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-tuosiyu-incident-1921.jsonld",
+      "name": "Tuosiyu Community Incident (1921)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "sourceEn": "https://aborgpedia.alcd.center/detail?id=11820",
+  "translationType": "machine"
+}

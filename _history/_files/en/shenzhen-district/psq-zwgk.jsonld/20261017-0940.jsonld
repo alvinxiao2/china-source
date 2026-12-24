@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:psq-zwgk",
+  "name": "Government Information Disclosure of Pingshan District, Shenzhen",
+  "alternateName": "深圳市坪山区政务公开",
+  "description": "Pingshan District's government information disclosure covers government information disclosure, the 'five disclosures' and disclosure of key areas.Government information disclosure includes leaders, the disclosure catalogue, disclosure guide, basic active-disclosure catalogue, institutional documents, annual reports, disclosure upon application, government work reports, government procurement and executive meetings.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "People's Government of Pingshan District, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Disclosure columns",
+      "value": "Government gazette; Pingshan District standard catalogue of government affairs disclosure items; policy interpretation; 'double random, one open'; open data; data release"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Government information disclosure",
+      "value": "Leaders, disclosure catalogue, disclosure guide, basic active-disclosure catalogue, institutional documents, annual reports, disclosure upon application, government work reports, government procurement, executive meetings"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Five disclosures",
+      "value": "Decision, implementation, administration, service and result disclosure"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Key-area disclosure",
+      "value": "Fiscal funds, environmental protection, affordable housing, public enterprises and institutions, work safety, prices and charges, employment and entrepreneurship, civil affairs, rural revitalisation, food and drug safety, approval reform, major construction projects, audit information, emergency management, public security service information, urban renewal and land development, enterprise assistance, elderly care services, compulsory education"
+    }
+  ],
+  "source": "https://www.szpsq.gov.cn/zwgk/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szpsq.gov.cn/zwgk/index.html",
+  "documentTitle": "政务公开-坪山区人民政府",
+  "documentTitleEn": "Government Information Disclosure - Pingshan District People's Government",
+  "documentIssuers": [
+    "General Office of the CPC Pingshan District Committee (Office of the People's Government of Pingshan District, Shenzhen; Foreign Affairs Office of Pingshan District; Archives Bureau of Pingshan District)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the CPC Pingshan District Committee (Office of the People's Government of Pingshan District, Shenzhen; Foreign Affairs Office of Pingshan District; Archives Bureau of Pingshan District) ('政务公开-坪山区人民政府' https://www.szpsq.gov.cn/zwgk/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Disclosure columns and items are rendered verbatim from the source page."
+  ],
+  "isBasedOn": "https://www.szpsq.gov.cn/zwgk/index.html",
+  "datePublishedBasis": "not-stated"
+}

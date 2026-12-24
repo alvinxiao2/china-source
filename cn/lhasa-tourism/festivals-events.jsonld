@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:lhasa-tourism:festivals-events",
+  "name": "2023年拉萨雪顿节",
+  "alternateName": "2023 Lhasa Shoton Festival",
+  "description": "2023年拉萨雪顿节定于8月16日至8月22日在拉萨举办，主体活动共有7项，包括举办雪顿节开幕式。按照雪顿节传统习俗，哲蚌寺展佛活动将于8月16日8:00-14:00举行，色拉寺展佛活动将于8月16日9:00-15:00举行。2023年拉萨雪顿节招商引资推介会暨项目集中签约活动计划于8月17日上午在圣地天堂洲际大酒店西藏厅举行，主要活动有以下两项。",
+  "text": [
+    "2023 年拉萨雪顿节定于 8 月 16 日至 8 月 22 日在拉萨举办。",
+    "2023 年拉萨雪顿节主体活动共有 7 项。 一是举办雪顿节开幕式。",
+    "七 是举办传统展佛活动。 此项活动 根据 雪顿节传统习俗， 哲蚌寺展佛活动将于 8 月 16 日 8:00-14:00 举行，色拉寺展佛活动将于 8 月 16 日 9:00-15:00 举行。",
+    "2023 年拉萨雪顿节招商引资推介会暨项目集中签约活动计划于 2023 年 8 月 17 日上午在圣地天堂洲际大酒店西藏厅举行，主要活动有以下两项："
+  ],
+  "datePublished": "2023-08-08",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://lasa.gov.cn/lasa/xwfbh/202308/fe6838a96a77406f8fa1930e9872a5dd.shtml",
+  "sourceEn": "https://lasa.gov.cn/lasa/xwfbh/202308/fe6838a96a77406f8fa1930e9872a5dd.shtml",
+  "isBasedOn": "https://lasa.gov.cn/lasa/xwfbh/202308/fe6838a96a77406f8fa1930e9872a5dd.shtml",
+  "documentTitle": "2023年拉萨雪顿节新闻发布会_新闻发布会_拉萨市人民政府",
+  "documentTitleEn": "2023 Lhasa Shoton Festival Press Conference — Press Conference — Lhasa Municipal People's Government",
+  "documentIssuers": [
+    "拉萨市人民政府新闻办公室"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：拉萨市人民政府新闻办公室（《2023年拉萨雪顿节新闻发布会_新闻发布会_拉萨市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "拉萨市政府新闻办雪顿节发布会，含举办日期、7 项主体活动（开幕式、招商引资签约、藏戏展演、赛马大会、藏棋表演赛、研讨会、传统展佛）及时间地点。引文中的空格为页面规范化文本原样，未改动。7项＝7项。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://lasa.gov.cn/lasa/xwfbh/202308/fe6838a96a77406f8fa1930e9872a5dd.shtml",
+      "name": "2023年拉萨雪顿节新闻发布会_新闻发布会_拉萨市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lhasa-tourism/festivals-events.jsonld",
+      "name": "2023年拉萨雪顿节"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

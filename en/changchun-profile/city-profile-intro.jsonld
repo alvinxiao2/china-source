@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:changchun-profile:city-profile-intro",
+  "name": "Changchun Overview",
+  "alternateName": "长春市情概况",
+  "description": "The Changchun municipal government portal states that Changchun lies between 43°05′ and 45°15′ north latitude and 124°02′ and 127°05′ east longitude, in central Northeast China, and is the political, economic and cultural centre of Jilin Province. According to the second national land survey, the city covers 24,744 square kilometres. Per the 2025 Changchun Statistical Communique, year-end 2025 population was 9.105 million.",
+  "text": [
+    "According to the second national land survey, the city covers 24,744 square kilometres.",
+    "It lies in central Northeast China and is the political, economic and cultural centre of Jilin Province."
+  ],
+  "datePublished": "2026-06-20",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://www.changchun.gov.cn/zjzc/ljzc/zrgk/",
+  "sourceEn": "http://www.changchun.gov.cn/zjzc/ljzc/zrgk/",
+  "isBasedOn": "http://www.changchun.gov.cn/zjzc/ljzc/zrgk/",
+  "documentTitle": "长春概貌",
+  "documentTitleEn": "Changchun Overview (Changchun Municipal Government)",
+  "documentIssuers": [
+    "长春市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：长春市人民政府（《长春概貌》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://www.changchun.gov.cn/zjzc/ljzc/zrgk/",
+      "name": "长春概貌"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changchun-profile/city-profile-intro.jsonld",
+      "name": "Changchun Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

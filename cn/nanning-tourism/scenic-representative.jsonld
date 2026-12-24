@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:nanning-tourism:scenic-representative",
+  "name": "代表性景区",
+  "alternateName": "Representative Scenic Areas",
+  "description": "南宁市文旅专题推介信息显示，德保县坐拥10多万亩红枫林，秋冬漫山层林尽染，享有德保枫叶赛九寨的美誉；德保矮马是极具辨识度的文旅IP，叠加吉星岩、矮马王国等优质景区，非遗民俗与特色物产资源丰富，秋冬旅游体验业态多样。2026年德保县文化旅游专题推介活动在南宁市邕州古城三街两巷历史文化街区举行。",
+  "text": [
+    "据悉，德保县坐拥10多万亩红枫林，每到秋冬时节，漫山层林尽染，享有“德保枫叶赛九寨”的美誉",
+    "德保矮马是极具辨识度的文旅IP，叠加吉星岩、矮马王国等优质景区，非遗民俗、特色物产资源丰富，秋冬旅游体验业态多样。"
+  ],
+  "datePublished": "2026-11-23",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nanning.gov.cn/ywzx/xqdt/2026nxqdt/t6771567.html",
+  "sourceEn": "https://www.nanning.gov.cn/ywzx/xqdt/2026nxqdt/t6771567.html",
+  "isBasedOn": "https://www.nanning.gov.cn/ywzx/xqdt/2026nxqdt/t6771567.html",
+  "documentTitle": "文化广电和旅游局新闻发布会",
+  "documentTitleEn": "Press Conference of the Culture, Radio, Television and Tourism Bureau",
+  "documentIssuers": [
+    "南宁市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南宁市人民政府（《文化广电和旅游局新闻发布会》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nanning.gov.cn/ywzx/xqdt/2026nxqdt/t6771567.html",
+      "name": "文化广电和旅游局新闻发布会"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/nanning-tourism/scenic-representative.jsonld",
+      "name": "代表性景区"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

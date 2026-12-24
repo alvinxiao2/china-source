@@ -1,0 +1,229 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-immigration:entry-flow",
+  "name": "Foreigner Entry Flow to Shenzhen",
+  "alternateName": "外国人入境深圳全流程",
+  "description": "The full entry flow for foreigners arriving in Shenzhen,covering visa,residence,port clearance,payment,connectivity,accommodation registration and compliance. On visas:citizens of 55 countries may enjoy the 240-hour visa-free transit;China has signed comprehensive mutual visa-exemption agreements with 29 countries and applies unilateral visa-free entry to 50 countries (transit of no more than 30 days);.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Visa-free transit",
+      "value": "240-hour visa-free transit (citizens of 55 countries)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Visa-free policy",
+      "value": "Comprehensive mutual exemption with 29 countries; unilateral visa-free entry for 50 countries (transit of no more than 30 days)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Residence permit application deadline",
+      "value": "Within 30 days of entry"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Accommodation registration",
+      "value": "At the hotel front desk; stays elsewhere reported to a police station within 24 hours"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Shenzhen ports",
+      "value": "Covering road, rail, water (port/cruise) and air ports"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Emergency and enquiries",
+      "value": "110 / 119 / 120; immigration and exit-entry matters 12367"
+    }
+  ],
+  "numberOfItems": 16,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/visa/240h-transit.jsonld",
+      "identifier": "creativework:en:visa:240h-transit",
+      "name": "240-Hour Visa-Free Transit",
+      "sourceType": "official",
+      "entityPath": "visa/240h-transit"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/visa/visa-extension.jsonld",
+      "identifier": "creativework:en:visa:visa-extension",
+      "name": "Applying for a Visa Extension",
+      "sourceType": "official",
+      "entityPath": "visa/visa-extension"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/visa/visa-free-entry.jsonld",
+      "identifier": "creativework:en:visa:visa-free-entry",
+      "name": "China's Visa-Free Policy for Foreign Travelers (Comprehensive Mutual / Unilateral / Regional)",
+      "sourceType": "official",
+      "entityPath": "visa/visa-free-entry"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/residence/hk-macau-travel-permit.jsonld",
+      "identifier": "creativework:en:residence:hk-macau-travel-permit",
+      "name": "Applying for the Mainland Travel Permit for Hong Kong and Macao Residents (non-Chinese Citizens)",
+      "sourceType": "official",
+      "entityPath": "residence/hk-macau-travel-permit"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/residence/permanent-resident-id.jsonld",
+      "identifier": "creativework:en:residence:permanent-resident-id",
+      "name": "Applying for a Foreign Permanent Resident ID Card",
+      "sourceType": "official",
+      "entityPath": "residence/permanent-resident-id"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/residence/residence-permit.jsonld",
+      "identifier": "creativework:en:residence:residence-permit",
+      "name": "Applying for a Residence Permit",
+      "sourceType": "official",
+      "entityPath": "residence/residence-permit"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/foreigner-visa-residence-guides.jsonld",
+      "identifier": "creativework:en:shenzhen-immigration:foreigner-visa-residence-guides",
+      "name": "Entry, Exit and Stay (Residence) of Foreigners - National Immigration Administration Service Guide List",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/foreigner-visa-residence-guides"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/port-visa-authorities.jsonld",
+      "identifier": "creativework:en:shenzhen-immigration:port-visa-authorities",
+      "name": "Contact Information of Major Port Visa Authorities in China (Including Shenzhen Ports)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/port-visa-authorities"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/stay-permit-guide.jsonld",
+      "identifier": "creativework:en:shenzhen-immigration:stay-permit-guide",
+      "name": "Service Guide on Issuance, Change and Reissuance of Stay Permits for Foreigners",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/stay-permit-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/customs/passenger-clearance-guide.jsonld",
+      "identifier": "creativework:en:customs:passenger-clearance-guide",
+      "name": "Guide to Customs Clearance and Baggage/Articles Control for Inward and Outward Passengers (GACC English Site)",
+      "sourceType": "official",
+      "entityPath": "customs/passenger-clearance-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/port-crossing.jsonld",
+      "identifier": "creativework:en:transport:port-crossing",
+      "name": "Crossing through Shenzhen Ports",
+      "sourceType": "official",
+      "entityPath": "transport/port-crossing"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/foreign-card-binding.jsonld",
+      "identifier": "creativework:en:payment:foreign-card-binding",
+      "name": "Adding an Overseas Bank Card to a Mobile Payment App",
+      "sourceType": "official",
+      "entityPath": "payment/foreign-card-binding"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/stay/accommodation-registration.jsonld",
+      "identifier": "creativework:en:stay:accommodation-registration",
+      "name": "Residence Registration Upon Entry into the Chinese Mainland",
+      "sourceType": "official",
+      "entityPath": "stay/accommodation-registration"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/connectivity/sim-card.jsonld",
+      "identifier": "creativework:en:connectivity:sim-card",
+      "name": "Applying for a SIM Card (Mobile / eSIM)",
+      "sourceType": "official",
+      "entityPath": "connectivity/sim-card"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/connectivity/mobile-data-plan.jsonld",
+      "identifier": "creativework:en:connectivity:mobile-data-plan",
+      "name": "Choosing a Mobile Communication Service Plan",
+      "sourceType": "official",
+      "entityPath": "connectivity/mobile-data-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/compliance/stay-and-work-validity.jsonld",
+      "identifier": "creativework:en:compliance:stay-and-work-validity",
+      "name": "Validity Periods and Compliance Matters for Working and Living in China",
+      "sourceType": "official",
+      "entityPath": "compliance/stay-and-work-validity"
+    }
+  ],
+  "source": "https://ga.sz.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://ga.sz.gov.cn/",
+  "documentTitle": "深圳市公安局",
+  "documentTitleEn": "Shenzhen Municipal Public Security Bureau",
+  "documentIssuers": [
+    "Shenzhen Municipal Public Security Bureau",
+    "National Immigration Administration"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Public Security Bureau; National Immigration Administration (\"深圳市公安局\" https://ga.sz.gov.cn/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The whole entry process entries (visa/residence/port clearance/payment/connectivity/accommodation registration/compliance) are taken from the public pages of the National Immigration Administration, the Shenzhen Municipal Public Security Bureau and the General Administration of Customs and transcribed verbatim."
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "keywords": [
+    "въезд иностранцев в Шэньчжэнь",
+    "entrada de extranjeros a Shenzhen",
+    "دخول الأجانب إلى شنتشن",
+    "别名：Entry Flow for Foreigners Arriving in Shenzhen（英文名待核）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ga.sz.gov.cn/",
+      "name": "深圳市公安局"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/entry-flow.jsonld",
+      "name": "Foreigner Entry Flow to Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

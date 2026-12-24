@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:culture-tourism:nanshan-coastal-cycling-routes",
+  "name": "南山区（蛇口）3条滨海骑行路线",
+  "description": "本条收录南山区（蛇口）3条滨海骑行路线，来源为南山区政府网站“生态南山”栏目推介：一是“山海连城”太子湾段（约2公里，270°环形海景）；二是从荔园路到望海路（新手友好，全程约3公里）；三是山海连城-前海-蛇口段（沿海绿道，骑行难度较低）。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "原文出处",
+      "value": "一键收藏！深圳南山3条滨海骑行路线！（https://www.szns.gov.cn/mlns/stns/kh/hax/content/post_12608556.html）"
+    }
+  ],
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "“山海连城”太子湾段：始于蛇口太子湾片区的太子湾滨海岸线公园，约2公里，270°环形海景，深圳湾跨海大桥和香港群山尽收眼底，沿海骑行可串联海上世界。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "从荔园路到望海路：新手友好路线，全程约3公里；荔园路两侧大树成天然绿荫隧道，途经公园路、公园南路，最后抵达望海路海岸线。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "山海连城-前海-蛇口段：从蛇口的生活腹地出发，融合港城烟火气息、静谧山林风光与现代都市风貌，沿海绿道骑行难度较低，傍晚可观日落。"
+    }
+  ],
+  "source": "https://www.szns.gov.cn/mlns/stns/kh/hax/content/post_12608556.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/kh/hax/content/post_12608556.html",
+  "documentTitle": "一键收藏！深圳南山3条滨海骑行路线！",
+  "documentTitleEn": "Bookmark Now! Three Coastal Cycling Routes in Nanshan, Shenzhen",
+  "documentIssuers": [
+    "打卡深圳湾",
+    "蛇口研究所等"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：打卡深圳湾、蛇口研究所等（《一键收藏！深圳南山3条滨海骑行路线！》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/kh/hax/content/post_12608556.html",
+  "datePublishedBasis": "not-stated"
+}

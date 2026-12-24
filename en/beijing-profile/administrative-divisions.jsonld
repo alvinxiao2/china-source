@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:beijing-profile:administrative-divisions",
+  "name": "Beijing Administrative Divisions",
+  "alternateName": "北京市行政区划",
+  "description": "Administrative divisions of Beijing: Dongcheng District covers 41.84 square kilometres, with a maximum east-west width of 5.2 kilometres and a maximum north-south length of 13.0 kilometres. Xicheng District covers 50.7 square kilometres and has 15 subdistricts and 263 communities. Chaoyang District covers 470.8 square kilometres and has 24 subdistricts, 19 townships, 672 communities, and 117 villages, with a permanent resident population of 3.446 million people (data as of the end of 2023). Fangshan District covers 2,019 square kilometres, with plains, hills, and mountains each accounting for one third, and has 28 townships (subdistricts), 459 administrative villages, and 210 community residents' committees.",
+  "text": [
+    "Dongcheng District lies in the eastern part of Beijing's central urban area, with an area of 41.84 square kilometres. It borders Chaoyang District to the east and north, Fengtai District to the south, and Xicheng District to the west; its widest point east-west is 5.2 kilometres, and its longest point north-south is 13.0 kilometres.",
+    "Xicheng District covers an area of 50.7 square kilometres. It has 15 subdistricts and 263 communities under its jurisdiction.",
+    "Chaoyang District is located in the eastern part of Beijing; it is the largest and most populous district in the central urban area, with a total area of 470.8 square kilometres. It has 24 subdistricts and 19 townships under its jurisdiction, with 672 communities and 117 villages, and a permanent resident population of 3.446 million people (data as of the end of 2023).",
+    "Fangshan District is located in the southwest of Beijing, with a total area of 2,019 square kilometres; plains, hills, and mountains each account for one third. It has 28 townships (subdistricts), 459 administrative villages, and 210 community residents' committees under its jurisdiction."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.beijing.gov.cn/renwen/bjgk/xzqh/",
+  "sourceEn": "https://www.beijing.gov.cn/renwen/bjgk/xzqh/",
+  "isBasedOn": "https://www.beijing.gov.cn/renwen/bjgk/xzqh/",
+  "documentTitle": "行政区划_首都之窗_北京市人民政府门户网站",
+  "documentTitleEn": "Administrative Divisions - Capital Window - Beijing Municipal People's Government Portal",
+  "documentIssuers": [
+    "北京市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：北京市人民政府（《行政区划_首都之窗_北京市人民政府门户网站》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面逐区列出16个区：东城、西城、朝阳、海淀、丰台、石景山、门头沟、房山、通州、顺义、昌平、大兴、怀柔、平谷、密云、延庆。344.6万人＝3,446,000人；2019平方公里＝2,019平方公里。",
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.beijing.gov.cn/renwen/bjgk/xzqh/",
+      "name": "行政区划_首都之窗_北京市人民政府门户网站"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/beijing-profile/administrative-divisions.jsonld",
+      "name": "Beijing Administrative Divisions"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "identifier": "howto:en:transport:temporary-driving-permit",
+  "name": "Applying for a Chinese Provisional Driving Permit for Compact Cars",
+  "description": "Foreign travelers applying for a Chinese Provisional Driving Permit for compact cars must present a passport, an overseas driving license with a Chinese translation, and recent color photos to traffic management service centers. Short-term travelers can obtain a permit valid for three months, extendable up to one year for longer stays.",
+  "inLanguage": "en",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Prepare documents: passport, an overseas driving license with a Chinese translation, recent photos in color (25 × 35 mm, portrait, bareheaded, full-face, white background), and other required documents."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Submit the materials to the traffic management service centers of public security departments to apply for a Chinese Provisional Driving Permit for compact cars."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Short-term travelers to China can apply for a Provisional Driving Permit valid for three months; those planning to stay longer than three months can extend the validity up to one year. The permit can be used for driving in China during its validity without the need to reapply."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Passport"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Overseas driving license with a Chinese translation"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Recent color photo (25 × 35 mm)"
+    }
+  ],
+  "totalTime": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "estimatedCost": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/rencairenshi/zcwj/wzgz/202607/P020260703609640370529.pdf",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "candidateDate": "2026-07-03",
+  "candidateDateNote": "Derived from the source URL; date not found on the source page (unverified)",
+  "documentTitle": "A Guide to Working and Living in China for Business Expatriates (2026 Edition)",
+  "documentIssuers": [
+    "Ministry of Commerce",
+    "Ministry of Foreign Affairs",
+    "Ministry of Industry and Information Technology",
+    "Ministry of Human Resources and Social Security",
+    "Ministry of Culture and Tourism",
+    "The People's Bank of China",
+    "State Taxation Administration",
+    "National Financial Regulatory Administration",
+    "National Immigration Administration",
+    "Civil Aviation Administration of China",
+    "State Administration of Foreign Exchange",
+    "China State Railway Group Co., Ltd."
+  ],
+  "documentSection": "Daily Life Services · VI. Transportation (vi) Car rental services (Chinese Provisional Driving Permit for compact cars)",
+  "documentPage": "06-07",
+  "documentVersion": "2026 Edition",
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-11",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Ministry of Commerce et al. (A Guide to Working and Living in China for Business Expatriates, 2026 Edition)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "China has signed agreements with France, Serbia, Belgium, and the United Arab Emirates on mutual recognition and exchange of driving licenses. Holders of driving licenses from these countries can drive directly in China or obtain a Chinese driving license without taking a test."
+  ],
+  "datePublishedBasis": "not-stated",
+  "evidence": [
+    {
+      "fact": "the reason for the application",
+      "anchor": "the reason for the application;"
+    },
+    {
+      "fact": "Foreigner’s Work Permit",
+      "anchor": "Foreigner’s Work Permit;"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.mohrss.gov.cn/SYrlzyhshbzb/rencairenshi/zcwj/wzgz/202607/P020260703609640370529.pdf",
+      "name": "A Guide to Working and Living in China for Business Expatriates (2026 Edition)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/temporary-driving-permit.jsonld",
+      "name": "Applying for a Chinese Provisional Driving Permit for Compact Cars"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

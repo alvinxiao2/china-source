@@ -1,0 +1,211 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:war-atrocities:shandong-massacres-list",
+  "inLanguage": "en",
+  "name": "Massacres Committed by the Japanese Invading Army in Shandong",
+  "description": "Eight massacres listed in the article 'A Series of Massacres Committed by the Japanese Invaders in Shandong', published by the Shandong Anti-Japanese War Memorial in its 'Atrocities of the Japanese Army' section. Each entry records date, place, name and casualties. Figures follow the source wording verbatim without conversion or normalisation; where the source gives no total, its itemised figures are reproduced.",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Jiyang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Jiyang Massacre",
+        "startDate": "16 October - 21 November 1937",
+        "location": {
+          "@type": "Place",
+          "name": "Jiyang County, Shandong (today Jiyang District, Jinan)"
+        },
+        "description": "16 October - 21 November 1937: Jiyang Massacre in Jiyang County, Shandong (today Jiyang District, Jinan); on 13 November the Japanese troops killed over 2000 people; from 14 to 21 November they killed 402 civilians, seriously wounded 19, raped 102 women and burned over 550 houses."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Laohoushangsi Massacre in Zaozhuang",
+      "item": {
+        "@type": "Event",
+        "name": "Laohoushangsi Massacre in Zaozhuang",
+        "startDate": "14 March 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Laohoushangsi Village, Zhangfan Town, Xuecheng District, Zaozhuang, Shandong (formerly Yi County)"
+        },
+        "description": "14 March 1938: Laohoushangsi Massacre in Zaozhuang in Laohoushangsi Village, Zhangfan Town, Xuecheng District, Zaozhuang, Shandong (formerly Yi County); over 600 people were killed by bombing, over 1000 wounded, and over 50 houses destroyed. About four to five thousand people from surrounding villages had taken refuge there."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Tengxian Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Tengxian Massacre",
+        "startDate": "15-18 March 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Tengxian County, Shandong (today Tengzhou)"
+        },
+        "description": "15-18 March 1938: Tengxian Massacre in Tengxian County, Shandong (today Tengzhou); 2259 civilians were killed, of whom 1536 were identified by name and 723 remained unnamed."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Linyi Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Linyi Massacre",
+        "startDate": "March-April 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Linyi, Shandong"
+        },
+        "description": "March-April 1938: Linyi Massacre in Linyi, Shandong; over 2840 people were killed in Linyi city, and together with killings along the route more than 3000 were killed by the Japanese troops."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Jinxiang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Jinxiang Massacre",
+        "startDate": "11-17 May 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Jinxiang County, Shandong"
+        },
+        "description": "11-17 May 1938: Jinxiang Massacre in Jinxiang County, Shandong; 3347 people were killed in total, and over 670 houses and shops were burned or bombed."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Nanhu Massacre in Rizhao",
+      "item": {
+        "@type": "Event",
+        "name": "Nanhu Massacre in Rizhao",
+        "startDate": "12 May 1938",
+        "location": {
+          "@type": "Place",
+          "name": "Nanhu Village, Rizhao County, Shandong (today Donggang District, Rizhao)"
+        },
+        "description": "12 May 1938: Nanhu Massacre in Rizhao in Nanhu Village, Rizhao County, Shandong (today Donggang District, Rizhao); 468 people died at the market fair, with injuries uncounted; 169 died and 273 were wounded in Nanhu and neighbouring villages. Property loss: 1292 houses, 4923 items of clothing and 147716 jin of grain burned, 79 livestock killed."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Mashishan Massacre in Rushan",
+      "item": {
+        "@type": "Event",
+        "name": "Mashishan Massacre in Rushan",
+        "startDate": "23-24 November 1942",
+        "location": {
+          "@type": "Place",
+          "name": "Mashishan, Yazi Town, Rushan County, Shandong"
+        },
+        "description": "23-24 November 1942: Mashishan Massacre in Rushan in Mashishan, Yazi Town, Rushan County, Shandong; the 21 January 1943 appeal 'To All Jiaodong Compatriots and Soldiers in Mourning for the Mashishan Massacre' records more than five hundred bloodied bodies in the mountain gullies.",
+        "alternateName": "Mashishan Massacre in Rushan (headline date in source: 22-24 November 1938)",
+        "verificationStatus": "unverified"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Zhaoyuan Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Zhaoyuan Massacre",
+        "startDate": "20-23 December 1942",
+        "location": {
+          "@type": "Place",
+          "name": "Songlanzi and Guzhai villages, Zhaoyuan County, Shandong"
+        },
+        "description": "20-23 December 1942: Zhaoyuan Massacre in Songlanzi and Guzhai villages, Zhaoyuan County, Shandong; the Japanese troops killed over 500 people, raped 285 women, seized over 1000 people and burned 422 houses.",
+        "alternateName": "Zhaoyuan Massacre (headline date in source: 20-23 December 1938)",
+        "verificationStatus": "unverified"
+      }
+    }
+  ],
+  "source": "http://www.sdkrzzjng.com/rjbx/ttze/201505/t20150525_12438797.htm",
+  "datePublished": "2015-05-25",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official-portal",
+  "dateChecked": "2026-11-05",
+  "reviewByDate": "2027-05-04",
+  "sourceEn": "http://www.sdkrzzjng.com/rjbx/ttze/201505/t20150525_12438797.htm",
+  "documentTitle": "日本侵略者山东制造一系列的惨案",
+  "documentTitleEn": "A Series of Massacres Committed by the Japanese Invaders in Shandong",
+  "alternateName": "侵华日军在山东制造的惨案名录",
+  "documentIssuers": [
+    "Shandong Anti-Japanese War Memorial"
+  ],
+  "retrievedAt": "2026-11-05",
+  "dateModified": "2026-11-05",
+  "translationType": "human",
+  "notes": [
+    "The source is a body-text page of the Shandong Anti-Japanese War Memorial website (Atrocities section). It is an official memorial publication but not on a .gov.cn domain, and is therefore recorded under the official-portal exception.",
+    "Entries follow the source's own subheadings; the source is a narrative article without a consolidated statistics table. Casualty figures are taken from each section's own summary sentence, keeping the source's hedged wording such as 'over', 'more than' and 'uncounted'.",
+    "For the Mashishan and Zhaoyuan entries the source headline year (1938) conflicts with the year given in its body text (1942). This record takes the body-text year as startDate and keeps the headline date in alternateName; both entries carry verificationStatus unverified."
+  ],
+  "evidence": [
+    {
+      "anchor": "日本侵略者山东制造一系列的惨案"
+    },
+    {
+      "anchor": "老和尚寺惨案造成了600多人被炸死，1000余人被炸伤，50多间房屋被炸毁"
+    },
+    {
+      "anchor": "杀害的百姓有2259人"
+    },
+    {
+      "anchor": "临沂城有2840余人被杀害，加上沿途杀戮，共有3000人以上被日军杀害"
+    },
+    {
+      "anchor": "共有3347人被杀害"
+    },
+    {
+      "anchor": "大集上，死468人"
+    },
+    {
+      "anchor": "五百多具血淋淋的尸体"
+    },
+    {
+      "anchor": "在招远惨案中，日军共杀害500多人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shandong Anti-Japanese War Memorial, \"A Series of Massacres Committed by the Japanese Invaders in Shandong\" (2015-05-25)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-11-05\nUnofficial compilation; refer to the original source.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "http://www.sdkrzzjng.com/rjbx/ttze/201505/t20150525_12438797.htm",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://www.sdkrzzjng.com/rjbx/ttze/201505/t20150525_12438797.htm",
+      "name": "日本侵略者山东制造一系列的惨案"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/shandong-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Shandong"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

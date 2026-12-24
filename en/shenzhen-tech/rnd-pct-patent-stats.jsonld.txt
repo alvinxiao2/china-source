@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-tech:rnd-pct-patent-stats",
+  "name": "Shenzhen R&D Investment, R&D Intensity, PCT and Patent Statistics (the 14th Five-Year Plan Period)",
+  "description": "Key science and technology innovation statistics for Shenzhen during the 14th Five-Year Plan period (verbatim):total social R&D investment grew from RMB 151.08 billion in 2020 to RMB 245.31 billion in 2024,an average annual growth of 12.9%,ranking second among Chinese cities;R&D intensity reached 6.67%,rising to first among Chinese cities;.",
+  "text": [
+    "Total social R&D investment grew from RMB 151.08 billion yuan in 2020 to RMB 245.31 billion yuan in 2024, an average annual growth of 12.9%, ranking second among Chinese cities; R&D intensity reached 6.67%, rising to first among Chinese cities, of which the share of enterprise R&D investment remained above 93% and its total has long ranked first nationwide.",
+    "PCT international patent applications have ranked first among Chinese cities for 22 consecutive years. Full-time-equivalent R&D personnel reached 474,000 person-years, ranking first among Chinese cities.",
+    "The Shenzhen-Hong Kong-Guangzhou innovation cluster rose to first place in the latest Global Innovation Index.",
+    "Mayor Qin Weizhong introduced that Shenzhen's total social R&D investment in 2024 was RMB 245.31 billion yuan, accounting for 48% of Guangdong Province's total and ranking second among Chinese cities; R&D investment as a share of GDP rose to 6.67%, with intensity rising to first among large and medium-sized Chinese cities.",
+    "PCT international patent applications for 22 consecutive years and domestic patent grants for 7 consecutive years rank first nationwide.",
+    "In 2024 Shenzhen's total social R&D investment reached RMB 245.31 billion yuan, 6.67% of GDP, ranking second nationwide. Enterprise R&D investment accounted for as much as 93.5%, forming a diversified investment pattern of \"enterprise-led, government-guided and society-participating\"."
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Total social R&D investment (2020)",
+      "value": "151.08 billion yuan"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Total social R&D investment (2024)",
+      "value": "245.31 billion yuan"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Average annual growth of R&D investment",
+      "value": "12.9%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "R&D intensity (2024)",
+      "value": "6.67%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Enterprise share of R&D investment",
+      "value": "above 93% (elsewhere 93.5%)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "PCT international patent applications",
+      "value": "first among Chinese cities for 22 consecutive years"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Domestic patent grants",
+      "value": "first nationwide for 7 consecutive years"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Full-time-equivalent R&D personnel",
+      "value": "474,000 person-years (first among Chinese cities)"
+    }
+  ],
+  "source": "https://www.sz.gov.cn/cn/xxgk/xwfyr/xwtg/content/post_12557595.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/xwfyr/xwtg/content/post_12557595.html",
+  "documentTitle": "Transcript of the Shenzhen Session Press Conference on 'Guangdong's Achievements in the 14th Five-Year Plan Period'",
+  "documentTitleEn": "Transcript of the Shenzhen Session Press Conference on 'Guangdong's Achievements in the 14th Five-Year Plan Period'",
+  "documentIssuers": [
+    "深圳市人民政府",
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市人民政府; 深圳市科技创新局 (Transcript of the Shenzhen Session Press Conference on 'Guangdong's Achievements in the 14th Five-Year Plan Period')\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "全社会研发投入从2020年的1510.8亿元增长至202",
+      "anchor": "全社会研发投入从2020年的1510.8亿元增长至2024年的2453.1亿元"
+    },
+    {
+      "fact": "总量居全国城市第二位",
+      "anchor": "总量居全国城市第二位"
+    },
+    {
+      "fact": "研发投入强度达6.67%",
+      "anchor": "研发投入强度达6.67%、跃居全国城市首位"
+    },
+    {
+      "fact": "企业研发投入占比保持在93%以上",
+      "anchor": "企业研发投入占比保持在93%以上、总量长期稳居全国第一位"
+    },
+    {
+      "fact": "PCT国际专利申请量连续22年居全国城市第一",
+      "anchor": "PCT国际专利申请量连续22年居全国城市第一"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Three sources merged: primarily the transcript of the Shenzhen session press conference on 'Guangdong's Achievements in the 14th Five-Year Plan Period' (https://www.sz.gov.cn/cn/xxgk/xwfyr/xwtg/content/post_12557595.html, press conference held 18 December 2025 at the Information Office of the Guangdong Provincial People's Government). Annexes: 'Pursuing Every No.1 Toward High-Quality Development' (https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12640489.html, information date 2026-02-10); 'From Applied Innovation to Breakthroughs at the Source: Shenzhen Listed Companies' H1 R&D Investment Tops RMB 100 Billion' (https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12988829.html, information date 2026-09-18).",
+    "Intergovernmental corroboration: Shenzhen Development and Reform Commission forwarding 'Shenzhen's Industrial Resilience and Vitality Seen from Four Consecutive Years of National Double Firsts' (https://fgw.sz.gov.cn/ztzl/qtztzl/szscjmyjjfzzhfwpt/xwzl/content/post_12656460.html, published 2026-02-12), which also states R&D intensity of 6.67% and enterprise R&D investment above 93% of the total.",
+    "Differences retained as in the sources (not merged): the enterprise share of R&D investment is 'above 93%' in the press conference transcript and '93.5%' in the listed-company report; the consecutive-year figure for domestic patent grants is recorded as '7 consecutive years' per Zhang Lin's statement in the transcript.",
+    "The Shenzhen Science and Technology Innovation Bureau's 'Data Release' and 'Data Interpretation' sections contain only technology contract/technology transaction briefs, with no dedicated page for R&D investment or patent statistics; the Municipal Bureau of Statistics (tjj.sz.gov.cn) was not verified in this batch.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/cn/xxgk/xwfyr/xwtg/content/post_12557595.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/cn/xxgk/xwfyr/xwtg/content/post_12557595.html",
+      "name": "Transcript of the Shenzhen Session Press Conference on 'Guangdong's Achievements in the 14th Five-Year Plan Period'"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-tech/rnd-pct-patent-stats.jsonld",
+      "name": "Shenzhen R&D Investment, R&D Intensity, PCT and Patent Statistics (the 14th Five-Year Plan Period)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

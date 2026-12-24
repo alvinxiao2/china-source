@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:changchun-tourism:festivals-events",
+  "name": "长春节庆活动",
+  "alternateName": "Changchun Festivals and Events",
+  "description": "长春市政府2026年9月报道：中秋国庆双节期间，全市把长春大冬会倒计时100天做成全民可参与的文旅活动；“大冬100live”于10月7日在长春国际航空博览城启动，发布赛事火炬、奖牌、推广曲、服装，并举办健康跑、舞蹈季、音乐会等活动。",
+  "text": [
+    "四大系列五十余项活动 燃动青春预热冰雪盛会 中秋国庆双节假期，我市把长春大冬会倒计时100天做成了一场全民可参与的“文旅局儿”。",
+    "10月7日，“大冬100live”将在长春国际航空博览城启动，并正式发布赛事火炬、奖牌、推广曲、服装，国际大学生健康跑、全民舞蹈季、100LIVE音乐会、飞来市集以及无人机、烟花秀等特色活动也将轮番上演。"
+  ],
+  "datePublished": "2026-09-24",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://www.changchun.gov.cn/zw_33994/yw/zwdt_74/shms/202609/t20260924_3514809.html",
+  "sourceEn": "http://www.changchun.gov.cn/zw_33994/yw/zwdt_74/shms/202609/t20260924_3514809.html",
+  "isBasedOn": "http://www.changchun.gov.cn/zw_33994/yw/zwdt_74/shms/202609/t20260924_3514809.html",
+  "documentTitle": "双节来长春 揽秋赏景喜迎大冬会",
+  "documentTitleEn": "Changchun Double Festival: Autumn Sightseeing Ahead of the Winter Universiade",
+  "documentIssuers": [
+    "长春市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：长春市人民政府（《双节来长春 揽秋赏景喜迎大冬会》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://www.changchun.gov.cn/zw_33994/yw/zwdt_74/shms/202609/t20260924_3514809.html",
+      "name": "双节来长春 揽秋赏景喜迎大冬会"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/changchun-tourism/festivals-events.jsonld",
+      "name": "长春节庆活动"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

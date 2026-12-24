@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:chongqing-profile:economy",
+  "name": "Chongqing Economy and Opening Up",
+  "alternateName": "重庆经济与开放",
+  "description": "The Chongqing municipal government portal home page reports several economic and talent policy developments. The Chengdu-Chongqing \"Belt and Road\" International Technology Transfer Centre promotes cross-border flow of innovation resources, adding overseas nodes in three ASEAN countries. Chongqing opens high-level talent evaluation authority to key enterprises, with no restrictions on education, qualifications, professional titles or age. These measures reflect the city's orientation toward cross-border innovation cooperation and reform of talent evaluation.",
+  "text": [
+    "The Chengdu-Chongqing \"Belt and Road\" International Technology Transfer Centre promotes the cross-border flow of innovation resources, adding overseas nodes in three ASEAN countries.",
+    "With no restrictions on education, qualifications, professional titles or age, the city opens high-level talent evaluation authority to key enterprises."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.cq.gov.cn/",
+  "sourceEn": "https://www.cq.gov.cn/",
+  "isBasedOn": "https://www.cq.gov.cn/",
+  "documentTitle": "重庆市人民政府网 首页",
+  "documentTitleEn": "Chongqing Municipal Government Portal Home",
+  "documentIssuers": [
+    "重庆市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：重庆市人民政府（《重庆市人民政府网 首页》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cq.gov.cn/",
+      "name": "重庆市人民政府网 首页"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/chongqing-profile/economy.jsonld",
+      "name": "Chongqing Economy and Opening Up"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

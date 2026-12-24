@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:lg-en-home",
+  "name": "龙岗区（英文城市门户）",
+  "alternateName": "English portal of the Longgang District Government, Shenzhen",
+  "description": "深圳市龙岗区政府门户网站英文版首页，面向外籍人士提供龙岗区情与办事指引入口。栏目为 Home / Govt（Government Departments）/ News（Latest News）/ About Longgang / Investment / Business Environment / Policies / Key Areas / Industries / Travel（Attractions、Shopping、Food、Transportation）/ Culture / Services（Visas、Medical Services、Education、Marriage、Useful Info）。首页新闻示例如：Robotics event sparks youth creativity in Longgang（2026-09-16）；Longgang's night-school programme fuels lifelong learning（09-15）；Shenzhen revamps gateway to ancient Hakka village（10-09）；New park-commercial hub debuts in Shenzhen（10-08，Luogu Valley 于9月29日开业）。页面并称龙岗区三级甲等医院数量居深圳各区之首，共7家三甲医院，其中区属4家。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市龙岗区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "英文门户栏目",
+      "value": "Home / Govt / News / About Longgang / Investment / Business Environment / Policies / Key Areas / Industries / Travel / Culture / Services"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "新闻示例",
+      "value": "Robotics event sparks youth creativity in Longgang（2026-09-16）；Longgang's night-school programme fuels lifelong learning（09-15）；Shenzhen revamps gateway to ancient Hakka village（10-09）；New park-commercial hub debuts in Shenzhen（10-08）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "三甲医院",
+      "value": "7 家，其中区属 4 家（居深圳各区之首）"
+    }
+  ],
+  "url": "https://www.lg.gov.cn/english/index.html",
+  "source": "https://www.lg.gov.cn/english/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.lg.gov.cn/english/index.html",
+  "documentTitle": "Longgang Government Online",
+  "documentTitleEn": "Longgang Government Online",
+  "documentIssuers": [
+    "深圳市龙岗区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市龙岗区人民政府办公室（《Longgang Government Online》 https://www.lg.gov.cn/english/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "栏目、新闻标题与「7 家三甲医院、其中区属 4 家」照源页逐字转写。",
+    "源页为龙岗区政府英文门户首页。"
+  ],
+  "isBasedOn": "https://www.lg.gov.cn/english/index.html",
+  "datePublishedBasis": "not-stated"
+}

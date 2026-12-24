@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:huhhot-profile:city-profile-intro",
+  "name": "Hohhot — City Profile",
+  "alternateName": "呼和浩特市情概况",
+  "description": "Hohhot is the capital of the Inner Mongolia Autonomous Region and its political, economic, cultural, educational and financial centre. Known as China's Dairy Capital, it holds titles including National Model City for Ethnic Unity and Progress, National Ecological Civilisation City, National Forest City, China Excellent Tourism City and National Historical and Cultural City. The city has more than 2,000 years of recorded history: Yunzhong Commandery was set up in the Warring States period, Shengle City in the Northern Wei, Fengzhou City in the Liao-Jin-Yuan period, Guihua City in the Ming and Suiyuan City in the Qing; it became the capital of Suiyuan Province in 1928 and resumed the name Hohhot in 1954. The city covers 17,200 square km, with a built-up area of 272 square km, and administers 4 districts, 4 counties, 1 banner, one national economic and technological development zone and the Horinger New Area. In 2025 gross regional product was 427.83 billion yuan, up 5.2 percent, and fiscal revenue 26.86 billion yuan, up 5.3 percent.",
+  "text": [
+    "Hohhot is the capital of the Inner Mongolia Autonomous Region and the region's political, economic, cultural, educational and financial centre; known as China's Dairy Capital, it holds titles including National Model City for Ethnic Unity and Progress, National Ecological Civilisation City, National Forest City, China Excellent Tourism City, National Historical and Cultural City, one of China's ten happiest cities and a national model city for supporting the army and caring for families.",
+    "Hohhot has a long history and deep culture, with more than 2,000 years of recorded history and city building.",
+    "The Dayao culture site is the earliest and largest ancient stone tool workshop found in China; Yunzhong Commandery was set up in the Warring States period, Shengle City in the Northern Wei, Fengzhou City in the Liao-Jin-Yuan period, Guihua City (Kokegota) in the Ming and Suiyuan City in the Qing.",
+    "It became the capital of Suiyuan Province in 1928, then called Guisui, was peacefully liberated in 1949 and resumed the name Hohhot in 1954.",
+    "The city covers 17,200 square km, of which the built-up area is 272 square km.",
+    "It administers 4 districts, 4 counties, 1 banner, one national economic and technological development zone and the Horinger New Area.",
+    "In 2025 fiscal revenue was 26.86 billion yuan, up 5.3 percent; gross regional product 427.83 billion yuan, up 5.2 percent; industrial value added above designated size up 6.7 percent; fixed asset investment up 2.9 percent; per capita disposable income of all residents 51,189 yuan, up 4.0 percent; urban residents 61,624 yuan, up 3.5 percent; rural residents 28,295 yuan, up 5.2 percent.",
+    "The capital is backed by the Daqing Mountains to the north and faces the Yellow River bend to the south; within its territory the Daqing Mountains run 45 km and the Yellow River 102.5 km."
+  ],
+  "datePublished": "2021-06-02",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "translationType": "machine",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://www.huhhot.gov.cn/2022_zjqc/qcgk/csgk/",
+  "sourceEn": "http://www.huhhot.gov.cn/2022_zjqc/qcgk/csgk/",
+  "isBasedOn": "http://www.huhhot.gov.cn/2022_zjqc/qcgk/csgk/",
+  "documentTitle": "城市概况_呼和浩特市人民政府",
+  "documentTitleEn": "Hohhot City Profile — Municipal Government Portal",
+  "documentIssuers": [
+    "呼和浩特市人民政府办公室"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：呼和浩特市人民政府办公室（《城市概况_呼和浩特市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "English text is a machine translation of the official Chinese page; the Chinese original prevails."
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://www.huhhot.gov.cn/2022_zjqc/qcgk/csgk/",
+      "name": "城市概况_呼和浩特市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/huhhot-profile/city-profile-intro.jsonld",
+      "name": "Hohhot — City Profile"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

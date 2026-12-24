@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-profile:planning-outline",
+  "name": "河北雄安新区规划纲要",
+  "alternateName": "Outline of the Hebei Xiongan New Area Plan",
+  "description": "中共河北省委、河北省人民政府2018年4月发布。纲要共十章，依次为总体要求、构建科学合理空间布局、塑造新时代城市风貌、打造优美自然生态环境、发展高端高新产业、提供优质共享公共服务、构建快捷高效交通网、建设绿色智慧新城、构筑现代化城市安全体系、保障规划有序有效实施。",
+  "text": [
+    "河北雄安新区规划纲要（中共河北省委 河北省人民政府 2018年4月）",
+    "以疏解北京非首都功能为“牛鼻子”推动京津冀协同发展，高起点规划、高标准建设雄安新区。",
+    "目录：前言；第一章 总体要求；第二章 构建科学合理空间布局；第三章 塑造新时代城市风貌；第四章 打造优美自然生态环境；第五章 发展高端高新产业；第六章 提供优质共享公共服务；第七章 构建快捷高效交通网；第八章 建设绿色智慧新城；第九章 构筑现代化城市安全体系；第十章 保障规划有序有效实施；附表：新区规划主要指标；附图。"
+  ],
+  "datePublished": "2018-04-21",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/2018-04/21/c_129855813.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2018-04/21/c_129855813.htm",
+  "documentTitle": "河北雄安新区规划纲要",
+  "documentTitleEn": "Outline of the Hebei Xiongan New Area Plan",
+  "documentIssuers": [
+    "中共河北省委",
+    "河北省人民政府"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中共河北省委、河北省人民政府（《河北雄安新区规划纲要》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页为《河北雄安新区规划纲要》11 页连载的首页；本件并页为一件，未逐页分列。"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/2018-04/21/c_129855813.htm"
+}

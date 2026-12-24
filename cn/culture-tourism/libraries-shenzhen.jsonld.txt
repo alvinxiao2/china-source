@@ -1,0 +1,256 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:culture-tourism:libraries-shenzhen",
+  "name": "深圳市图书馆一览表",
+  "description": "深圳市文化广电旅游体育局公布的图书馆一览表第一页，列出 20 家图书馆的名称与地址，含深圳图书馆（含北馆）、福田区图书馆及福田区各街道/社区图书馆。",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "深圳图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳图书馆",
+        "address": "福田区福中一路2001号；深圳市龙华区腾龙路30号深圳图书馆北馆"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "福田区图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "福田区图书馆",
+        "address": "福田区景田路70号图书馆大厦"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "园岭街道图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "园岭街道图书馆",
+        "address": "福田区园岭西路6号园岭文化站1楼"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "南天社区图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "南天社区图书馆",
+        "address": "福田区百花一路国城花园2栋首层"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "长城社区图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "长城社区图书馆",
+        "address": "福田区百花三路百花公寓5栋1楼"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "上林社区图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "上林社区图书馆",
+        "address": "福田区八卦四路意馨居小区F座1楼"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "鹏盛社区图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "鹏盛社区图书馆",
+        "address": "福田区八卦一路鹏盛年华商业群楼A栋405"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "华林社区图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "华林社区图书馆",
+        "address": "福田区八卦四路安吉尔大厦6楼"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "南园街道图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "南园街道图书馆",
+        "address": "福田区滨河路御景华城20号南园文体中心2楼"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "滨河社区图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "滨河社区图书馆",
+        "address": "福田区滨河路3009号汇港名苑北3栋3A"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "南园街道玉田图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "南园街道玉田图书馆",
+        "address": "福田区东园路152号国企大厦裙楼第1层C1-1009号"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "沙埔头社区图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "沙埔头社区图书馆",
+        "address": "福田区松岭路沙埔头村东村口社区工作站3楼"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "锦龙社区图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "锦龙社区图书馆",
+        "address": "福田区华发南路锦花新居1栋首层"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "滨江社区图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "滨江社区图书馆",
+        "address": "福田区东园路滨河新村29栋101"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "南园街道商圈图书馆（原园西社区图书馆）",
+      "item": {
+        "@type": "Place",
+        "name": "南园街道商圈图书馆（原园西社区图书馆）",
+        "address": "福田区华发南路飞扬时代大厦A座5楼"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "南园社区图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "南园社区图书馆",
+        "address": "福田区松岭路56号南园街道办二楼"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "南华社区图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "南华社区图书馆",
+        "address": "福田区滨河路下步庙南区22栋102-103房（闭馆搬迁中）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "巴登社区图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "巴登社区图书馆",
+        "address": "福田区巴丁街巴登村工贸楼4楼"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "福田街道图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "福田街道图书馆",
+        "address": "福田区福华路19号上武楼2楼(福华社区工作站2楼)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "福山社区图书馆",
+      "item": {
+        "@type": "Place",
+        "name": "福山社区图书馆",
+        "address": "福田区彩田路福华新村福源大厦2栋负1楼"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/whl/tsgylb/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/whl/tsgylb/index.html",
+  "documentTitle": "图书馆一览表",
+  "documentTitleEn": "List of Libraries in Shenzhen",
+  "documentIssuers": [
+    "深圳市文化广电旅游体育局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "官方名录页（深圳市文化广电旅游体育局）为分页表，本件收录第一页 20 条；完整名单以官方页面实时信息为准。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市文化广电旅游体育局（《图书馆一览表》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/whl/tsgylb/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wtl.sz.gov.cn/ggfw/whl/tsgylb/index.html",
+      "name": "图书馆一览表"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/libraries-shenzhen.jsonld",
+      "name": "深圳市图书馆一览表"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

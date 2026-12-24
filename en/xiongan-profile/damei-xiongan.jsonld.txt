@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:xiongan-profile:damei-xiongan",
+  "name": "Beautiful Xiongan",
+  "alternateName": "大美雄安",
+  "description": "Location and administrative scope of Xiongan New Area: it lies in the hinterland of Beijing, Tianjin and Baoding, 105 km from both Beijing and Tianjin, 155 km from Shijiazhuang, 30 km from Baoding and 55 km from Beijing's new airport.；Overview：Xiongan New Area lies in the hinterland of Beijing, Tianjin and Baoding, 105 km from both Beijing and Tianjin, 155 km from Shijiazhuang, 30 km from Baoding and 55 km from Beijing's new airport, with an obvious locational advantage, convenient transport, stable geological conditions, an excellent ecological environment, a strong resource and environmental carrying capacity and ample development space.；Administrative divisions：The planned scope of Xiongan New Area covers the administrative areas of the three counties of Xiongxian, Rongcheng and Anxin (including the Baiyangdian waters), plus Mozhou Town, Gougezhuang Town and Qijianfang Township of Renqiu City and Longhua Township of Gaoyang County, with a planned area of 1,770 square kilometers.",
+  "numberOfItems": 5,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/cultural-heritage.jsonld",
+      "identifier": "creativework:en:xiongan-profile:cultural-heritage",
+      "name": "Cultural heritage",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/cultural-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/transportation.jsonld",
+      "identifier": "creativework:en:xiongan-profile:transportation",
+      "name": "Transportation",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/transportation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/tourism.jsonld",
+      "identifier": "creativework:en:xiongan-profile:tourism",
+      "name": "Tourism",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/tourism"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/food.jsonld",
+      "identifier": "creativework:en:xiongan-profile:food",
+      "name": "Food",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/food"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/three-counties-history.jsonld",
+      "identifier": "creativework:en:xiongan-profile:three-counties-history",
+      "name": "Historical evolution",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/three-counties-history"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/dmxa/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.xiongan.gov.cn/dmxa/index.html",
+  "documentTitle": "大美雄安",
+  "documentTitleEn": "Beautiful Xiongan",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"大美雄安\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "Data taken from the \"Beautiful Xiongan\" section page of the official Xiongan website (https://www.xiongan.gov.cn/dmxa/index.html); location and administrative figures are transcribed verbatim."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area, Hebei"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Distance to Beijing",
+      "value": "105 km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Distance to Tianjin",
+      "value": "105 km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Distance to Shijiazhuang",
+      "value": "155 km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Distance to Baoding",
+      "value": "30 km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Distance to Beijing's new airport",
+      "value": "55 km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Planned area",
+      "value": "1,770 sq km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Planned scope",
+      "value": "Xiongxian, Rongcheng and Anxin counties (incl. Baiyangdian) plus part of Renqiu City and Gaoyang County"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/dmxa/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/dmxa/index.html",
+      "name": "大美雄安"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/damei-xiongan.jsonld",
+      "name": "Beautiful Xiongan"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

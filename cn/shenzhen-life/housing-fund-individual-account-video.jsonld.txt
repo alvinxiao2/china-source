@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-life:housing-fund-individual-account-video",
+  "name": "住房公积金个人账户设立办理指南（视频）",
+  "alternateName": "Guide to Handling Individual Housing Provident Fund Account Setup (Video)",
+  "description": "深圳市住房和建设局“信息公开—视频集锦”栏目发布的《住房公积金个人账户设立办理指南》视频页。文章来源：深圳市住房和建设局；发布时间：2026-06-16 10:28。",
+  "source": "https://zjj.sz.gov.cn/xxgk/video/content/post_12845731.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://zjj.sz.gov.cn/xxgk/video/content/post_12845731.html",
+  "documentTitle": "住房公积金个人账户设立办理指南",
+  "documentTitleEn": "Guide to Handling Individual Housing Provident Fund Account Setup",
+  "documentIssuers": [
+    "深圳市住房和建设局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市住房和建设局（《住房公积金个人账户设立办理指南》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "发布时间：2026-06-16 10:28",
+      "anchor": "发布时间：2026-06-16 10:28"
+    }
+  ],
+  "notes": [
+    "源页正文为视频，页面文字仅含标题、文章来源与发布时间；无文字版办理步骤（查不到）。",
+    "相关文字版办理指南见深圳市住房和建设局“单位如何缴存住房公积金”页（本批 unit-housing-fund-deposit）。"
+  ],
+  "isBasedOn": "https://zjj.sz.gov.cn/xxgk/video/content/post_12845731.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://zjj.sz.gov.cn/xxgk/video/content/post_12845731.html",
+      "name": "住房公积金个人账户设立办理指南"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-life/housing-fund-individual-account-video.jsonld",
+      "name": "住房公积金个人账户设立办理指南（视频）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

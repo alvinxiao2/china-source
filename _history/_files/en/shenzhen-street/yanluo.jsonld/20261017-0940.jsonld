@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-street:yanluo",
+  "name": "Yanluo Subdistrict Office, Bao'an District, Shenzhen",
+  "alternateName": "深圳市宝安区燕罗街道办事处",
+  "description": "Yanluo Sub-district was established in 2016 at the geographic core of the Guangdong–Hong Kong–Macao Greater Bay Area.It is the northwest gateway of Shenzhen, connecting two cities and three districts, with a \"five-horizontal, five-vertical\" urban road network; it is a key corridor from Guangzhou and Dongguan into Shenzhen and an important node on the Guangzhou–Shenzhen science and technology innovation corridor.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Yanluo Subdistrict Office, Bao'an District, Shenzhen",
+    "telephone": "0755-27211160",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 1 Huansheng Avenue, Yanluo Sub-district Office, Bao'an District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Established",
+      "value": "2016"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Area",
+      "value": "36.51 km² (14.32 km² urban construction land)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Communities",
+      "value": "5: Yanchuan, Luotian, Tangxiayong, Shanmen, Hongqiaotou"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Total population",
+      "value": "237,242 (as of January 2026; 21,180 Shenzhen-registered, 216,062 non-registered)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Location",
+      "value": "Geographic core of the Greater Bay Area; northwest gateway of Shenzhen connecting two cities and three districts; important node on the Guangzhou–Shenzhen innovation corridor"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "No. 1 Huansheng Avenue, Yanluo Sub-district Office, Bao'an District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Telephone",
+      "value": "0755-27211160 (government services); 0755-27215545 (discipline inspection); 0755-27803692 (enforcement supervision hotline)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Government email",
+      "value": "yanluo@baoan.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "9:00–12:00 and 14:00–18:00 on statutory working days"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "深圳市宝安区燕罗街道办事处机构概况",
+  "documentTitleEn": "Institutional overview of Yanluo Sub-district Office, Bao'an District, Shenzhen",
+  "documentIssuers": [
+    "深圳市宝安区燕罗街道办事处"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: 深圳市宝安区燕罗街道办事处 (深圳市宝安区燕罗街道办事处机构概况, https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.",
+  "notes": [
+    "Establishment, location, area, communities, population, office address, contact details and office hours are taken verbatim from the official \"Institutional Functions > Institutional Overview\" page."
+  ],
+  "datePublishedBasis": "not-stated"
+}

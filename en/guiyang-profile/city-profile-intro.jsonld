@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:guiyang-profile:city-profile-intro",
+  "name": "Guiyang Overview",
+  "alternateName": "贵阳市情概况",
+  "description": "The Guiyang municipal government portal's 'Guiyang Introduction' page states that Guiyang is named for lying south of Guishan Mountain within its territory and is abbreviated as 'Zhu'. It is the capital of Guizhou Province and the province's political, economic, cultural, educational, scientific, technological and transport centre, as well as an important transport and communications hub, industrial base and trade and tourism service centre in Southwest China. The city covers 8,043.45 square kilometres with 9 townships, 18 ethnic townships and 45 towns; year-end 2025 permanent population was 6.6689 million.",
+  "text": [
+    "Guiyang derives its name from lying south of Guishan Mountain within its territory. It is abbreviated as 'Zhu' and also called 'Jinzhu'. As the capital of Guizhou Province, it is the province's political, economic, cultural, educational, scientific, technological and transport centre, as well as an important transport and communications hub, industrial base and trade and tourism service centre in Southwest China.",
+    "The city covers 8,043.45 square kilometres and has 9 townships, 18 ethnic townships, 45 towns, 714 neighbourhood committees, 912 village committees, 627 community service institutions and 74 subdistrict offices."
+  ],
+  "datePublished": "2026-05-12",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://guiyang.gov.cn/jcgy_5903964/gyjj/202605/t20260512_90163605.html",
+  "sourceEn": "https://guiyang.gov.cn/jcgy_5903964/gyjj/202605/t20260512_90163605.html",
+  "isBasedOn": "https://guiyang.gov.cn/jcgy_5903964/gyjj/202605/t20260512_90163605.html",
+  "documentTitle": "贵阳简介",
+  "documentTitleEn": "Guiyang Introduction (Guiyang Municipal Government)",
+  "documentIssuers": [
+    "贵阳市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：贵阳市人民政府（《贵阳简介》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://guiyang.gov.cn/jcgy_5903964/gyjj/202605/t20260512_90163605.html",
+      "name": "贵阳简介"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/guiyang-profile/city-profile-intro.jsonld",
+      "name": "Guiyang Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

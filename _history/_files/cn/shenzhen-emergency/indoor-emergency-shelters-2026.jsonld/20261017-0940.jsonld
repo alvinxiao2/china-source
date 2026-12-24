@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-emergency:indoor-emergency-shelters-2026",
+  "name": "深圳市室内应急避难场所信息一览表（2026年）",
+  "description": "深圳市应急管理局“应急避难场所”栏目发布的《深圳市室内应急避难场所信息一览表（2026年）》。源页说明：据最新数据统计，截至2026年7月，全市储备室内应急避险场所共921处，其中登记在册的室内应急避难场所共778处，部分场所因施工改造、封闭管理等原因暂不适宜作为避难场所使用。",
+  "source": "https://yjgl.sz.gov.cn/yjgl/yjgl/yjbncs/content/post_12905910.html",
+  "datePublished": "未标注",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "dataYear": 2026,
+  "sourceLanguage": "zh-Hans",
+  "sourceEn": "https://yjgl.sz.gov.cn/yjgl/yjgl/yjbncs/content/post_12905910.html",
+  "documentTitle": "深圳市室内应急避难场所信息一览表（2026年）",
+  "documentTitleEn": "List of Indoor Emergency Shelters in Shenzhen (2026)",
+  "documentIssuers": [
+    "深圳市应急管理局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市应急管理局（《深圳市室内应急避难场所信息一览表（2026年）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页来源：深圳市应急管理局；信息提供日期 2026-07-23。",
+    "详细场所清单见源页附件《深圳市室内应急避难场所信息一览表（2026年）》（.xlsx）。",
+    "description 中数目（921/778/723/198/25.61万人）照源页逐字转写，未增补。"
+  ],
+  "isBasedOn": "https://yjgl.sz.gov.cn/yjgl/yjgl/yjbncs/content/post_12905910.html",
+  "datePublishedBasis": "not-stated"
+}

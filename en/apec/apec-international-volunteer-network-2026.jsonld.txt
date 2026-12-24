@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:apec:apec-international-volunteer-network-2026",
+  "name": "Shenzhen APEC International Volunteer Network: 4.2 Million Registered Volunteers",
+  "alternateName": "深圳 APEC 国际志愿服务网络：420 万注册志愿者与区级规模",
+  "description": "Ahead of the thirty-third APEC Economic Leaders' Meeting, Shenzhen is building an international volunteer service network on the base of more than 4.2 million registered volunteers. Futian's Starlight Plan has recruited nearly 1500 international volunteers from 28 countries and regions speaking 11 languages, forming 50 multilingual teams and training nearly 1200 core volunteers in 17 sessions. Nanshan has recruited over 1700 international volunteers covering 16 languages under a structure of one district team, eight subdistrict teams and specialised groups. Bao'an has a reserve of more than 200 volunteers speaking English, Spanish, French and Korean, who rotate at the airport, and has held over 20 English sessions for more than 1000 participants. Futian upgraded eight U Stations and 20 featured sites for international services and introduced NFC wristbands carrying multilingual information in 9 categories and over 50 items; Bao'an worked with Tencent on an AI foreign-language proofreading mini-program that has collected over thirty thousand sign photos and more than ten thousand improvement suggestions.",
+  "about": {
+    "@type": "Thing",
+    "name": "APEC 2026 Shenzhen international volunteer service"
+  },
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "City-wide",
+      "description": "More than 4.2 million registered volunteers"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Futian District",
+      "description": "Starlight Plan: nearly 1500 international volunteers, 11 languages, 28 countries and regions, 50 teams, 17 training sessions for nearly 1200 people"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Nanshan District",
+      "description": "Over 1700 international volunteers, 16 languages, one district team plus eight subdistrict teams and specialised groups"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Bao'an District",
+      "description": "Over 200 volunteers speaking English, Spanish, French and Korean; airport rotation; 20-plus English sessions for over 1000 participants"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Sites and tools",
+      "description": "Futian upgraded 8 U Stations and 20 featured sites; NFC wristbands with 9 categories and 50-plus multilingual items; Bao'an AI proofreading mini-program with thirty thousand+ photos and ten thousand+ suggestions"
+    }
+  ],
+  "text": [
+    "City-wide: more than 4.2 million registered volunteers.",
+    "Futian: Starlight Plan with nearly 1500 international volunteers across 11 languages and 28 countries and regions, 50 teams and 17 training sessions for nearly 1200 people; 8 U Stations and 20 featured sites upgraded; NFC wristbands with 9 categories and 50-plus multilingual items.",
+    "Nanshan: over 1700 international volunteers speaking 16 languages; one district team, eight subdistrict teams and specialised groups.",
+    "Bao'an: more than 200 volunteers speaking English, Spanish, French and Korean rotating at the airport; 20-plus English sessions for over 1000 participants; an AI foreign-language proofreading mini-program with Tencent collecting thirty thousand+ sign photos and ten thousand+ suggestions.",
+    "Also: a city-wide 'woodpecker' campaign to improve foreign-language public signage."
+  ],
+  "source": "https://www.sznews.com/news/content/mb/2026-10/14/content_32191390.htm",
+  "datePublished": "2026-10-14",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2026-11-17",
+  "reviewIntervalDays": 30,
+  "documentTitle": "Shenzhen Builds an International Volunteer Service Hub Ahead of APEC",
+  "documentTitleEn": "Shenzhen Builds an International Volunteer Service Hub Ahead of APEC",
+  "documentIssuers": [
+    "Shenzhen Special Zone Daily (Shenzhen News Network)"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Shenzhen Special Zone Daily (Shenzhen News Network)（《Shenzhen Builds an International Volunteer Service Hub Ahead of APEC》，https://www.sznews.com/news/content/mb/2026-10/14/content_32191390.htm）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.sznews.com/news/content/mb/2026-10/14/content_32191390.htm"
+  ],
+  "evidence": [
+    {
+      "fact": "全市注册志愿者超420万名",
+      "anchor": "深圳依托超420万名注册志愿者的深厚积淀，以全域之力织就一张覆盖广泛、服务精准、科技赋能的国际志愿服务网络。"
+    },
+    {
+      "fact": "福田“星光计划”招募国际志愿者近1500名、覆盖11个语种、28个国家和地区、50支队伍、17场培训近1200人次",
+      "anchor": "福田区“星光计划”累计招募国际志愿者近1500名，覆盖11个语种、28个国家和地区，组建“福田国际志愿联盟”50支多语种志愿队伍，分层分类开展专题培训与实训17场，覆盖骨干志愿者近1200人次。"
+    },
+    {
+      "fact": "南山招募国际志愿者超1700名、16个语种、1个区级总队+8个街道分队+N个专业队",
+      "anchor": "南山区已招募国际志愿者超1700名，服务涵盖西班牙语、俄语、日语等16个语种，构建起“1个区级总队+8个街道分队+N个专业队”的架构"
+    },
+    {
+      "fact": "宝安储备英西法韩等语种志愿者200余人、机场轮岗、20余期英语角超1000人次",
+      "anchor": "宝安区率先组建多语种队伍，储备英、西、法、韩等语种志愿者200余人，在机场开展轮岗服务，并举办20余期英语角活动，培训常用外语及翻译软件使用，累计超1000人次。"
+    },
+    {
+      "fact": "福田8个U站与20个特色站点国际化升级；NFC智能手环集成9类50余项多语种资讯",
+      "anchor": "福田区完成8个U站国际化升级、20个特色站点国际化升级和功能优化，打造多个“15分钟志愿服务响应圈”，并推出NFC智能手环，集成9类50余项多语种资讯"
+    },
+    {
+      "fact": "宝安联合腾讯开发AI外文纠错小程序，采集3万余张标识照片、形成超万条优化建议",
+      "anchor": "宝安区联合腾讯开发AI外文纠错小程序，获团中央推介，已采集3万余张标识照片、形成超万条优化建议"
+    }
+  ],
+  "notes": [
+    "This entry covers scale and district composition; the sign-up process is in apec-volunteer-participation.",
+    "The 4.2 million figure is the city's registered volunteer base, not the number recruited specifically for APEC."
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "Shenzhen APEC volunteers 4.2 million",
+    "APEC 2026 international volunteers Futian Nanshan Bao'an"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sznews.com/news/content/mb/2026-10/14/content_32191390.htm",
+      "name": "Shenzhen Builds an International Volunteer Service Hub Ahead of APEC"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/apec-international-volunteer-network-2026.jsonld",
+      "name": "Shenzhen APEC International Volunteer Network: 4.2 Million Registered Volunteers"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

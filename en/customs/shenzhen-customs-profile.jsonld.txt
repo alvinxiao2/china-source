@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:customs:shenzhen-customs-profile",
+  "name": "Shenzhen Customs of the People's Republic of China (Institutional Profile)",
+  "description": "Shenzhen Customs is a departmental-level directly subordinate customs office under the direct leadership of the General Administration of Customs (GACC), responsible for the operational management, supervision and monitoring of customs work within designated ports and related areas, and leading its subordinate customs offices.Its jurisdiction covers all customs administration in Shenzhen and Huizhou, Guangdong Province.",
+  "text": [
+    "The predecessor of Shenzhen Customs of the People's Republic of China was the \"Kowloon Customs\", established in Hong Kong in 1887. In October 1949, the government of the People's Republic of China took over Kowloon Customs, moved its headquarters from Hong Kong back to Shenzhen, and in 1950 renamed \"Kowloon Customs\" to \"Kowloon Customs of the People's Republic of China\". On 1 July 1997, with Hong Kong's return to the motherland, \"Kowloon Customs\" was renamed \"Shenzhen Customs\".",
+    "Shenzhen Customs is a departmental-level directly subordinate customs office under the direct leadership of the General Administration of Customs, responsible for the operational management, supervision and monitoring of customs work within designated ports and related areas, and leading its subordinate customs offices. Its jurisdiction covers all customs administration in Shenzhen and Huizhou, Guangdong Province. It currently has 21 internal departments, 32 subordinate customs units, 10 affiliated public institutions and 1 public institution entrusted for management by the GACC, with nearly 8,000 serving staff. Shenzhen's ports handle a large volume of business, with complete sea, land, air, rail and postal supervision categories, and all business scales rank among the top in China.",
+    "The functions of Shenzhen Customs include: supervising goods, transport vehicles and baggage/postal articles entering and leaving through Shenzhen and Huizhou ports in accordance with the law; collecting customs duties and other statutory taxes and fees; combating smuggling; carrying out entry-exit inspection and quarantine; and compiling trade statistics and handling other customs business."
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Predecessor",
+      "value": "Kowloon Customs (established in Hong Kong in 1887)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Renaming history",
+      "value": "renamed \"Kowloon Customs of the PRC\" in 1950; renamed \"Shenzhen Customs\" on 1 July 1997"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Level",
+      "value": "departmental-level directly subordinate customs office (under the direct leadership of the GACC)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Jurisdiction",
+      "value": "Shenzhen and Huizhou, Guangdong Province"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Internal departments",
+      "value": "21"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Subordinate customs units",
+      "value": "32"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Affiliated public institutions",
+      "value": "10 (plus 1 entrusted for management by the GACC)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Serving staff",
+      "value": "nearly 8,000"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "No. 2006 Shennan Avenue, Futian District, Shenzhen; postcode 518026"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Service hotline",
+      "value": "0755-12360"
+    }
+  ],
+  "source": "http://shenzhen.customs.gov.cn/shenzhen_customs/511674/511675/index.html",
+  "scheme": "http-only",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "http://shenzhen.customs.gov.cn/shenzhen_customs/511674/511675/index.html",
+  "documentTitle": "About Shenzhen Customs (Shenzhen Customs of the PRC)",
+  "documentTitleEn": "About Shenzhen Customs (Shenzhen Customs of the PRC)",
+  "documentIssuers": [
+    "中华人民共和国深圳海关"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 中华人民共和国深圳海关 (About Shenzhen Customs (Shenzhen Customs of the PRC))\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "scheme:\"http-only\" — this government site is currently reachable over HTTP only (HTTPS unavailable), so source records the http address.",
+    "Site entrances: Shenzhen Customs homepage http://shenzhen.customs.gov.cn/ (200, titled \"中华人民共和国深圳海关\"); organisation directory http://shenzhen.customs.gov.cn/shenzhen_customs/511674/511675/index.html (this item's source).",
+    "Government information disclosure guide: http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/zfxxgkzn4/index.html .",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://shenzhen.customs.gov.cn/shenzhen_customs/511674/511675/index.html",
+      "name": "About Shenzhen Customs (Shenzhen Customs of the PRC)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/customs/shenzhen-customs-profile.jsonld",
+      "name": "Shenzhen Customs of the People's Republic of China (Institutional Profile)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

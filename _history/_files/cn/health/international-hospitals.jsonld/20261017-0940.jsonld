@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:health:international-hospitals",
+  "name": "深圳国际医院名录与涉外医疗服务",
+  "alternateName": "International hospitals & international medical services in Shenzhen",
+  "description": "聚合两篇报道：①广东省认定首批 25 家国际医疗服务试点医院，深圳 4 家入选；②深圳多家医院开设国际医疗部／中心，面向外籍人士、跨境居民与国际访客。本件收录 10 家提供涉外医疗服务的深圳医院，含科室特色、地址与地铁指引；并附深圳涉外医疗的关键政策与数据。",
+  "numberOfItems": 10,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "深圳市人民医院国际医疗部（Shenzhen People's Hospital International Medical Department）",
+      "description": "整合国内外医疗资源，提供精简高效的门诊、住院与专科检查服务；住院病房设独立卫浴与家居式布置；提供全科与专科诊疗（肝病、消化、呼吸、神经），拥有多语种团队；与多家国际保险公司签订直付协议。地址：罗湖区东门北路1017号（1017 Dongmen North Road, Luohu District）。地铁：3 号线翠竹站（Cuizhu Station）D 出口。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "北京大学深圳医院国际医疗部特诊门诊（Peking University Shenzhen Hospital International & VIP Health Center）",
+      "description": "位于北京大学深圳医院门诊楼六层，提供专科门诊、高端体检、VIP 健康管理、远程多学科服务与多学科会诊中心；设专科诊室与多学科会诊中心，与国内外保险公司合作，挂号、检查与治疗可用商业或国际医疗保险支付；多语种志愿者团队逾 80 人，定期接受语言培训。地址：福田区莲花路1120号（1120 Lianhua Road, Futian District）。地铁：2 号线或 9 号线景田站（Jingtian Station）D 出口。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "香港大学深圳医院国际医疗中心（The University of Hong Kong-Shenzhen Hospital International Medical Center）",
+      "description": "将香港大学的临床专长引入深圳，设心血管疾病、肿瘤、骨科、生殖医学与产前诊断卓越中心；提供国际标准的先进医疗服务与健康评估。地址：福田区海园一路1号（1 Haiyuan First Road, Futian District）。地铁：9 号线深圳湾公园站（Shenzhen Bay Park Station）E 出口。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "深圳市第四人民医院（深圳市萨米医疗中心）（The Fourth People's Hospital of Shenzhen / Shenzhen Samii Medical Center）",
+      "description": "由深圳市卫生健康委员会与国际神经外科联合会（WFNS）终身荣誉主席 Madjid Samii 教授团队共同运营的市属医院；作为公立医院，集医疗、科研、教学、疾病预防、公共卫生与康复于一体；员工含国际医师与专业人员；采用国际管理模式与服务标准，为国内外患者提供高质量医疗。地址：坪山区金牛西路1号（1 Jinniu West Road, Pingshan District）。地铁：16 号线石井站（Shijing Station）B 出口后打车。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "南方医科大学深圳医院国际医学部（Shenzhen Hospital of Southern Medical University International Medicine Division）",
+      "description": "提供单人间与一/两床公寓；医护团队含资深医师、护士与主诊医生，临床经验丰富。地址：宝安区新湖路13号（13 Xinhu Road, Bao'an District）。地铁：1 号线新安站（Xin'an Station）B 出口。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "深圳市前海蛇口自贸区医院国际名医诊疗中心（Shenzhen Qianhai Shekou Free Trade Zone Hospital International Specialists Center）",
+      "description": "位于 1 号楼；拥有经验丰富的专家团队，并与商业保险公司建立结算服务；支持全科向专科转诊及跨境转诊。地址：南山区工业七路36号（36 Gongye 7th Road, Nanshan District）。地铁：12 号线四海站（Sihai Station）A 出口。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "深圳前海泰康医院国际医疗部（Shenzhen Qianhai Taikang Hospital International Medical Center）",
+      "description": "位于 A 座，提供全生命周期一站式健康服务，并与主要国际保险公司直付；服务含个性化体检、诊断、疑难病例多学科会诊（MDT）与国际远程会诊；整合国内顶尖专家与海外远程医疗支持（含与美国西奈山医学中心Cedars-Sinai 的合作）；先进设备含第四代达芬奇手术机器人、Elekta 直线加速器、GE 256 排 CT、GE PET-CT 与飞利浦 DSA。地址：前海梦海大道3099号（3099 Menghai Boulevard, Qianhai）。地铁：5 号线前湾公园站（Qianwan Park Station）A 出口。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "广州中医药大学深圳医院（福田）国际健康服务专区（Guangzhou University of Chinese Medicine Shenzhen Hospital International Health Service Area）",
+      "description": "由资深专家坐诊，设国际 VIP 病房与国际医疗团队，为国际患者制定个体化治疗方案。地址：福田区北环大道6001号（6001 Beihuan Boulevard, Futian District）。地铁：9 号线梅景站（Meijing Station）A2 出口。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "深圳恒生医院国际医疗中心（Shenzhen Hengsheng Hospital International Medical Center）",
+      "description": "位于 1 号住院楼 10 层；提供体检、专科门诊与住院服务；逾 100 名资深多学科专家提供会诊、MDT 与国际远程会诊；提供一对一多语种陪诊，含英语、日语、印尼语等；与多家商业保险公司直付合作。地址：宝安区银田路20号（20 Yintian Road, Bao'an District）。地铁：11 号线碧海湾站（Bihaiwan Station）A 出口。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "深圳新风和睦家医院（Shenzhen New Frontier United Family Hospital）",
+      "description": "提供全生命周期照护，医师来自国内顶级医院并配有资深外籍医生；与和睦家医疗（United Family Healthcare）网络合作；配备先进诊疗设备（3.0T MRI、双源螺旋 CT、Hologic 乳腺机）；与保险及健康管理公司合作实现无缝结算。地址：福田区福强路4012号（4012 Fuqiang Road, Futian District）。地铁：7 号线沙尾站（Shawei Station）C 出口。"
+    }
+  ],
+  "source": "https://www.amazingshenzhen.com.cn/content/2026-04/15/content_32016366.htm",
+  "datePublished": "2026-04-15",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished 来源",
+      "value": "来源页原文标注：2026-04-15（https://www.amazingshenzhen.com.cn/content/2026-04/15/content_32016366.htm）"
+    }
+  ],
+  "sourceEn": "https://www.amazingshenzhen.com.cn/content/2026-04/15/content_32016366.htm",
+  "sourceType": "official",
+  "documentTitle": "GD names 25 international hospitals, 4 in SZ",
+  "documentTitleEn": "GD names 25 international hospitals, 4 in SZ",
+  "documentIssuers": [
+    "Shenzhen Daily（深圳日报）",
+    "Amazing Shenzhen（eyeshenzhen.com 英文门户）"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Shenzhen Daily（深圳日报）、Amazing Shenzhen（eyeshenzhen.com 英文门户）（《GD names 25 international hospitals, 4 in SZ》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "来源说明：Amazing Shenzhen（eyeshenzhen.com 英文门户的内容宿主 amazingshenzhen.com.cn，深圳日报运营），栏目 Work & Life > Hospitals（医院）。",
+    "本件为聚合件；主源为《GD names 25 international hospitals, 4 in SZ》（https://www.amazingshenzhen.com.cn/content/2026-04/15/content_32016366.htm）。",
+    "其余源（逐条）：《International medical services in SZ hospitals》https://www.amazingshenzhen.com.cn/content/2026-01/16/content_31904902.htm。",
+    "源页发布时间：主源 2026-04-15 09:25:00；另一源 2026-01-16 10:10:52（照源页逐字）。",
+    "sourceType = official-portal：eyeshenzhen.com 系深圳市委宣传部指导、深圳日报运营的官方英文门户，非 .gov.cn，比照 apec2026.cn 例外制收录。",
+    "源页为英文，正文未提供中文机构名；本件为中文转述，机构名括注英文原名照录，地址照录英文原文。（其中一源对各家国际医疗部给出了中文名，已照录。）",
+    "广东首批 25 家国际医疗服务试点中深圳入选 4 家（照源页逐字）：Shenzhen People's Hospital in Luohu、Peking University Shenzhen Hospital in Futian、the University of Hong Kong-Shenzhen Hospital (HKU-SZH) in Nanshan、Shenzhen Hospital of Southern Medical University in Bao'an。",
+    "政策与数据（照源页逐字要点）：广东省 3 月 27 日新闻发布会批准首批 25 家、拟每年修订名单；国际医疗服务仅限持国际商业保险或自费的患者，不纳入基本医保，医院自定国际服务定价；核心服务与国际服务资源分开，医生须先完成普通门诊指标再做国际部工作。深圳 2024 年发布三年行动计划、分两阶段试点，25 家医院已开展国际标准试点。2023—2025 年深圳境外患者门急诊量由 78.4 万增至 135.9 万，年均增长 31.7%；住院由 1.5 万增至 2.6 万，年均增长 33.6%。2025 年 3 月再推 26 条措施支持外商独资医院；目前全市有 1 家外资医院、14 家港澳投资诊所；8 家医院上线多语种预约挂号平台、9 家部署国际远程医疗系统、12 家市属医疗机构开通与国际商业保险公司直付、7 家机构允许使用香港长者医疗券、2 家医养结合机构纳入香港院舍照顾服务计划。全省层面，去年外国人来华就医人数增长超 20%，住院需求激增 76%。",
+    "其他源页数据（照源页逐字）：HKU-SZH 多年来已服务逾 100 万港澳居民，中医、骨科与心内科为最受欢迎科室；TikTok 上“#Medical Tourism”话题视频播放超 3 亿次。"
+  ],
+  "isBasedOn": "https://www.amazingshenzhen.com.cn/content/2026-04/15/content_32016366.htm",
+  "keywords": [
+    "международные больницы Шэньчжэня",
+    "hospitales internacionales de Shenzhen",
+    "المستشفيات الدولية في شنتشن",
+    "International hospitals & international medical services in Shenzhen"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "itemlist:cn:health:community-health"
+    }
+  ]
+}

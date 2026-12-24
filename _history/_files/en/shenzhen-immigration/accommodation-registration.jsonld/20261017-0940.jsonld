@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-immigration:accommodation-registration",
+  "name": "Announcement of the National Immigration Administration on Nationwide Promotion of Online Processing of Accommodation Registration for Foreigners Staying Outside Hotels (No. 7 of 2026)",
+  "description": "Announcement No. 7 of 2026 of the National Immigration Administration (published 2026-09-21). Under Article 39 of the Exit and Entry Administration Law of the PRC, where a foreigner stays in a hotel in China, the hotel shall process the accommodation registration in accordance with the relevant provisions on public security administration of the hotel industry and report the foreigner's accommodation registration information to the local public security organ; where a foreigner lives or stays at a dwelling other than a hotel, the foreigner or the person providing accommodation shall, within 24 hours after check-in, process registration with the public security organ of the place of residence. To further enhance the convenience of foreigners living in China, the NIA decided that, from 21 September 2026, online processing of accommodation registration for foreigners staying outside hotels is promoted nationwide. The foreigner or the person providing accommodation may process the registration online via the NIA government service website, the \"Immigration Bureau 12367\" app, the \"Immigration Bureau 12367\" WeChat mini-program or the Alipay mini-program; offline channels remain available; online and on-site registration have the same effect.",
+  "text": [
+    "Nature of the announcement: Announcement No. 7 of 2026 of the National Immigration Administration, published 2026-09-21, source: National Immigration Administration.",
+    "Legal basis (verbatim): \"Pursuant to Article 39 of the Exit and Entry Administration Law of the PRC, where a foreigner stays in a hotel in China, the hotel shall process accommodation registration in accordance with the relevant provisions on public security administration of the hotel industry and report the foreigner's accommodation registration information to the local public security organ; where a foreigner lives or stays at a dwelling other than a hotel, the foreigner or the person providing accommodation shall, within 24 hours after check-in, process registration with the public security organ of the place of residence.\"",
+    "Promotion decision (verbatim): \"To further enhance the convenience of foreigners living in China and to facilitate accommodation registration for foreigners staying outside hotels, and in light of prior pilot experience, the National Immigration Administration has decided that, from 21 September 2026, online processing of accommodation registration for foreigners staying outside hotels shall be promoted nationwide.\"",
+    "Online channels (verbatim): \"The foreigner or the person providing accommodation may process accommodation registration online via the National Immigration Administration government service website, the 'Immigration Bureau 12367' app, the 'Immigration Bureau 12367' WeChat mini-program or the Alipay mini-program. Offline channels for foreigners to process accommodation registration with the public security organ of the place of residence remain available. Online processing and on-site registration have the same effect.\"",
+    "Signature (verbatim): National Immigration Administration, 21 September 2026."
+  ],
+  "source": "https://www.nia.gov.cn/n741440/n741542/c1806111/content.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.nia.gov.cn/n741440/n741542/c1806111/content.html",
+  "documentTitle": "国家移民管理局关于全国推广网上办理外国人旅馆以外住宿登记的公告（2026年第7号）",
+  "documentTitleEn": "Announcement of the National Immigration Administration on Nationwide Promotion of Online Processing of Accommodation Registration for Foreigners Staying Outside Hotels (No. 7 of 2026)",
+  "documentIssuers": [
+    "国家移民管理局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 国家移民管理局 (国家移民管理局关于全国推广网上办理外国人旅馆以外住宿登记的公告（2026年第7号）)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "In this direction all reachable .gov.cn endpoints are reachable over HTTPS (no http-only found), so no scheme field is set.",
+    "English version of the same announcement: https://en.nia.gov.cn/n147413/c237295/content.html (200, No. 7 of 2026). English policy interpretation on online accommodation registration channels: https://en.nia.gov.cn/n147418/n147463/c196956/content.html (200).",
+    "Recorded faithfully: on the Shenzhen side, the homepage link for \"Overseas Personnel Temporary Residence Registration\" points to a PNG image (https://msjw.ga.sz.gov.cn/hzhz/images/440300/jwrylszs/jwrylszspc.png ), so **there is no HTML endpoint for this topic on the Shenzhen side**; this topic is governed by the NIA announcement.",
+    "\"Immigration Bureau 12367\" standalone .gov.cn domains (www.nia12367.gov.cn / 12367.nia.gov.cn) have no DNS records and do not exist — their URLs must not be fabricated.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified"
+}

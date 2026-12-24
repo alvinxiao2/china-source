@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:zijingshequ-library",
+  "name": "紫荆社区图书馆",
+  "description": "紫荆社区图书馆位于福田区莲花街道，是全国首家绘本作家联名共建的社区级公共图书馆，由深耕本地二十余年的老旧社区图书馆改造升级而来，特邀知名原创绘本作家马鹏浩联合共建，2025年9月7日正式启幕。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "原文出处",
+      "value": "马鹏浩×紫荆社区图书馆：全国首家原创绘本作家联名社区公共图书馆开馆啦（https://www.szft.gov.cn/bmxx/qwtj/gzdt/content/post_12972177.html）"
+    }
+  ],
+  "address": "福田区莲花街道（紫荆社区图书馆）",
+  "source": "https://www.szft.gov.cn/bmxx/qwtj/gzdt/content/post_12972177.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szft.gov.cn/bmxx/qwtj/gzdt/content/post_12972177.html",
+  "documentTitle": "马鹏浩×紫荆社区图书馆：全国首家原创绘本作家联名社区公共图书馆开馆啦",
+  "documentTitleEn": "Ma Penghao x Zijing Community Library: China's First Community-Level Public Library Co-Built with a Picture-Book Author Opens",
+  "documentIssuers": [
+    "深圳市福田区文化广电旅游体育局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市福田区文化广电旅游体育局（《马鹏浩×紫荆社区图书馆：全国首家原创绘本作家联名社区公共图书馆开馆啦》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://www.szft.gov.cn/bmxx/qwtj/gzdt/content/post_12972177.html",
+  "datePublishedBasis": "not-stated"
+}

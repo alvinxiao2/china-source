@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenyang-tourism:culture-heritage",
+  "name": "Shenyang Cultural Performances and Public Services",
+  "alternateName": "沈阳文化演出与便民",
+  "description": "The Shenyang government portal home page reports cultural performances and public services. The Shenyang Metropolitan Area has launched 10 major winter tourism theme routes, and the Shenyang Small Theatre Alliance has been established to link venues into a chain and fill the whole city with drama. The portal also provides convenience information such as a guide to obtaining a certificate of no criminal record, the funeral service 96144 mini-program and health tips for the Lesser Snow solar term.",
+  "text": [
+    "The Shenyang Metropolitan Area has launched 10 major winter tourism theme routes; the Shenyang Small Theatre Alliance has been established, linking venues into a chain to fill the whole city with drama; the behind-the-scenes support ledger of Shenyang's autumn vegetable distribution points.",
+    "How to obtain a certificate of no criminal record? Shenyang police recommend this guide; the electronic cremation certificate is available on the Shenyang Funeral 96144 mini-program; health tips for the Lesser Snow solar term: tonify the spleen and kidney, dispel cold and dampness, and nourish yin and moisten dryness."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.shenyang.gov.cn/",
+  "sourceEn": "https://www.shenyang.gov.cn/",
+  "isBasedOn": "https://www.shenyang.gov.cn/",
+  "documentTitle": "沈阳市人民政府网 首页 百姓关注",
+  "documentTitleEn": "Shenyang Municipal Government Portal Home — Public Focus",
+  "documentIssuers": [
+    "沈阳市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：沈阳市人民政府（《沈阳市人民政府网 首页 百姓关注》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.shenyang.gov.cn/",
+      "name": "沈阳市人民政府网 首页 百姓关注"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenyang-tourism/culture-heritage.jsonld",
+      "name": "Shenyang Cultural Performances and Public Services"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

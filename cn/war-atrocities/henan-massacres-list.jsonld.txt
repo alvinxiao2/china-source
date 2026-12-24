@@ -1,0 +1,194 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:henan-massacres-list",
+  "name": "侵华日军在河南制造的惨案名录（部分）",
+  "description": "抗日战争纪念网《侵华日军暴行总实录（二）——河南》一文所列日军在河南制造的惨案，按该文小标题逐案收录，共 7 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是河南全省惨案的完整统计。",
+  "numberOfItems": 7,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "安阳大院街惨案",
+      "item": {
+        "@type": "Event",
+        "name": "安阳大院街惨案",
+        "startDate": "1937年11月4日",
+        "location": {
+          "@type": "Place",
+          "name": "河南省安阳县"
+        },
+        "description": "1937年11月4日黎明，日军进攻安阳城，守军第三十二军从南门撤退。日军进城后把躲在城墙猫耳洞和街巷的群众或当场捅死，或赶到大院街西营坑北沿空地集体屠杀，西营坑堆满尸体、坑水被血染红。日军以搜查中国军人为名见成年男人就杀，最后把约50名成年男子带到一家石灰铺前，一个一个拖进去砍杀。日军在大院街屠戮无辜百姓数以百计，仅石灰铺一处就杀死49人。",
+        "casualties": "屠杀百姓数以百计，其中石灰铺一处杀死49人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "郑州惨案",
+      "item": {
+        "@type": "Event",
+        "name": "郑州惨案",
+        "startDate": "1938年2月14日",
+        "location": {
+          "@type": "Place",
+          "name": "河南省郑州市"
+        },
+        "description": "1938年2月14日元宵节上午10时左右，15架日机从安阳起飞分三批轰炸郑州火车站及附近商业区。大同路西端、一马路一带饭店旅馆林立、人口密集，落弹尤多，华阳春饭店五层高楼全被炸毁，住客和职工除两人幸存外均死于非命；华安饭店、五洲旅馆化为焦土。当日被炸死、炸伤百姓500余人，无头断肢的尸体布满街头，三天才清理完毕。",
+        "casualties": "当日被炸死、炸伤百姓500余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "濮阳曹锁城惨案",
+      "item": {
+        "@type": "Event",
+        "name": "濮阳曹锁城惨案",
+        "startDate": "1938年3月8日-9日",
+        "location": {
+          "@type": "Place",
+          "name": "河南省濮阳县曹锁城村"
+        },
+        "description": "1938年3月8日，日军约2000人扑向濮阳曹锁城等村围剿宋哲元二十九军一个旅，遭抵抗后于次日对村庄报复。曹锁城村当时62户、224人，有118人被杀，占全村人口47.6%，被烧房屋220间。日军还从邻村抓人集中杀害，共杀死无辜村民268人，烧毁民房792间。",
+        "casualties": "杀死无辜村民268人，烧毁民房792间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "滑县陈营惨案",
+      "item": {
+        "@type": "Event",
+        "name": "滑县陈营惨案",
+        "startDate": "1938年4月8日-9日",
+        "location": {
+          "@type": "Place",
+          "name": "河南省滑县陈营村"
+        },
+        "description": "1938年4月7日夜，专员丁树本部进驻滑县陈营，8日黎明日军侦察兵被丁部岗哨炸伤，日军遂发起攻击，丁部撤退。下午日军进村报复，把张秋成一家等搜出杀害，把44名群众驱赶到村东靛池坑内，先枪打、手榴弹炸，再压上大门、推上大车、浇汽油焚烧，除6岁的张保德幸存外全部烧死。日军至9日下午离去，共杀村民126人，12户被杀绝，烧毁房屋724间。",
+        "casualties": "共杀村民126人，12户被杀绝，烧毁房屋724间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "驻马店惨案",
+      "item": {
+        "@type": "Event",
+        "name": "驻马店惨案",
+        "startDate": "1938年5月20日",
+        "location": {
+          "@type": "Place",
+          "name": "河南省驻马店镇"
+        },
+        "description": "1938年5月20日上午11时许，18架日机从蚌埠起飞飞临驻马店，编成6个小分队轮番俯冲扫射投弹4次。长寿街、自由街、洋街、北大街、菜市街等繁华地段中弹，洋街胡永茂金店被炸成大弹坑，家人及伙计近20人无尸可寻，附近居民被炸死100多人。据统计，日机此次空袭共炸死居民1500余人，毁房3000余间；次日18架日机再炸近郊，段庄防空洞被炸塌，100多个村民遇难。",
+        "casualties": "炸死居民1500余人，毁房3000余间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "豫北沙区“四·一二”惨案",
+      "item": {
+        "@type": "Event",
+        "name": "豫北沙区“四·一二”惨案",
+        "startDate": "1941年4月",
+        "location": {
+          "@type": "Place",
+          "name": "河南省内黄、濮阳、滑县交界沙区"
+        },
+        "description": "1941年4月初，日军第三十五师团、独立第一混成旅团等对冀鲁豫交界沙区进行“扫荡”。日军在沙区肆虐3天，被害群众2307人，失踪263人，受伤186人，53户被杀绝；仅甫丈堡、大堤口、余庄、东丈堡、薛村、破车口、袁六村、温邢固8个村，受害者就达737人。全沙区141个村被烧，其中80个村变成焦土，内黄一县被烧房屋2万余间。",
+        "casualties": "被害群众2307人，失踪263人，受伤186人，53户被杀绝"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "郑州黄河桥头惨案",
+      "item": {
+        "@type": "Event",
+        "name": "郑州黄河桥头惨案",
+        "startDate": "1941年10月2日",
+        "location": {
+          "@type": "Place",
+          "name": "河南省郑州市黄河桥南邱山一带"
+        },
+        "description": "1941年10月2日，日军第三十七师团从黄河北经黄河铁桥渡河南犯。邮山头保长王本立强迫10个农民抬着食品到王寨沟口迎接，日军疑食品有毒，用机枪将10人全部杀死。随后日军到各村烧杀，孟河村霍马狗一家4口躲进玉米杆堆被烧死3口，贾七斤家母、妻、姐和4个儿女被逐个刺死。一天时间，日军在黄河桥南、邱山脚下村庄杀人170余口，烧房1200多间，赶走村民1700多人。",
+        "casualties": "一天杀害170余口，烧房1200多间"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45368.html",
+  "datePublished": "2017-02-12",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45368.html",
+  "documentTitle": "侵华日军暴行总实录（二）——河南",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (II): Henan",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本件按源文小标题逐案收录，共 7 条；源文“新乡东关惨案”“信阳北土门惨案”两节未给该案死难总数，“开封王和寨惨案”一节源文残缺，均不单独立条；“郎溪城血案”一节地点在安徽郎溪，不在河南范围，亦不收入。",
+    "数字与表述照源文串写；安阳案源文称“屠戮无辜百姓数以百计”并单列石灰铺一处 49 人，本件两者均保留。",
+    "本件覆盖范围为河南省，且仅限该文所列 7 案；源文为转载综述，属媒体类来源（sourceType=media），非官方档案。"
+  ],
+  "evidence": [
+    {
+      "anchor": "在这里共杀死49人"
+    },
+    {
+      "anchor": "当日被炸死、炸伤百姓500余人"
+    },
+    {
+      "anchor": "共杀死无辜村民268人，烧毁民房792间"
+    },
+    {
+      "anchor": "共杀村民126人，12户被杀绝，烧毁房屋724间"
+    },
+    {
+      "anchor": "共炸死居民1500余人，毁房3000余间"
+    },
+    {
+      "anchor": "被害群众2307人，失踪263人，受伤186人"
+    },
+    {
+      "anchor": "杀人170余口，烧房1200多间"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《侵华日军暴行总实录（二）——河南》（2017-02-12）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45368.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45368.html",
+      "name": "侵华日军暴行总实录（二）——河南"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/henan-massacres-list.jsonld",
+      "name": "侵华日军在河南制造的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

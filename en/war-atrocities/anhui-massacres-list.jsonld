@@ -1,0 +1,217 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:anhui-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Anhui (Partial List)",
+  "description": "Massacres in Anhui listed in the article \"Complete Record of Atrocities of the Japanese Invading Army (III): Anhui\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 8 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Anhui.",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Wuhu Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Wuhu Massacre",
+        "startDate": "1937年12月10日",
+        "location": {
+          "@type": "Place",
+          "name": "Wuhu, Anhui"
+        },
+        "description": "On 9 December 1937 the Japanese Eighteenth Division reached the outskirts of Wuhu and entered the city unopposed on 10 December, burning, killing and looting along the way. More than 60 people hiding in the Han family house in Xiaojia Lane were found and killed, including three women surnamed Sun, Zhai and Zhang who were raped first; the commercial centre along Shili Changjie, Huasheng Street and Jieguanting was burned to rubble. By the incomplete count of Wallace, American-Irish principal of Wuhu Cuiwen Middle School, more than 2500 bodies lay in the city streets alone.",
+        "casualtiesEn": "市内倒卧街巷的尸体有2500多具（不完全统计）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Japanese Air Raids on Hefei",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raids on Hefei",
+        "startDate": "1937年12月-1938年5月",
+        "location": {
+          "@type": "Place",
+          "name": "Hefei County, Anhui"
+        },
+        "description": "From December 1937 Japanese aircraft raided Hefei frequently. On 28 March 1938 five aircraft dropped more than 100 bombs between Bashang Street in the east, Sanxiaokou in the west, Guanyan Lane in the south and Yicang Lane in the north; the area east of Sipailou and Shizi Street burned, more than a thousand houses were destroyed and more than 200 people died. By incomplete count, in the half year from December 1937 to May 1938 Hefei was bombed more than 40 times, more than 300 residents were killed and more than 100 disabled by wounds.",
+        "casualtiesEn": "炸死居民300余人，炸伤致残100余人；1938年3月28日一次死难200余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Hanying Blood Case, Bengbu",
+      "item": {
+        "@type": "Event",
+        "name": "Hanying Blood Case, Bengbu",
+        "startDate": "1938年1月29日-30日",
+        "location": {
+          "@type": "Place",
+          "name": "Hanying Village southeast of Bengbu, Anhui"
+        },
+        "description": "In late January 1938 the Japanese 13th Division reached the Fengyang-Bengbu area. On 29 January troops searching for grain in Hanying found nothing, bayoneted the four elderly villagers who had stayed behind and burned the village. On 30 January, lunar New Year's Eve, some villagers returned to bury the dead and repair their houses; the Japanese suddenly re-entered the village, gathered the returning families and machine-gunned them. More than 50 villagers surnamed Liao, Han, Huang, Wang and Mei were killed, including all 13 members of Liao Duowen's family.",
+        "casualtiesEn": "4位老人被刺死，返村村民50多人被集体屠杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Fengyang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Fengyang Massacre",
+        "startDate": "1938年2月1日-5日",
+        "location": {
+          "@type": "Place",
+          "name": "Fengyang County, Anhui"
+        },
+        "description": "Japanese troops occupied Fengyang town on 1 February 1938, posted a \"pacification\" notice on 2 February luring residents back, then closed the gates on 5 February and massacred hundreds of men, women and children at once, raping and abusing women. More than 2000 soldiers and civilians were killed at Zhoujiawafang and Caojiadian, and more than 3000 civilians were killed at Xiejiadian where guerrillas and refugees were driven to a mountain pass and machine-gunned.",
+        "casualtiesEn": "城内一次杀害数百人；周家瓦房、曹家店屠杀军民2000人以上；卸甲店杀害3000人以上"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Hefei Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Hefei Massacre",
+        "startDate": "1938年5月14日",
+        "location": {
+          "@type": "Place",
+          "name": "Hefei County, Anhui"
+        },
+        "description": "At dawn on 14 May 1938 Japanese troops covered by 12 aircraft entered Hefei through Desheng Gate and Xiaonan Gate and pursued fleeing residents; on the narrow stone bridge outside the north gate refugees were machine-gunned, bodies lay on the bridge and filled the water below, stopping the stream. From the next day the troops searched house to house and took civilians to Miaopu, Weiyadaguan and other sites for mass killing. Within days more than 5000 people were killed, over half the city's population at the time.",
+        "casualtiesEn": "数日之内死于日军刀枪之下的有5000余人，占当年在城人数一半以上"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Niumian Village Massacre, Huaibei",
+      "item": {
+        "@type": "Event",
+        "name": "Niumian Village Massacre, Huaibei",
+        "startDate": "1938年农历四月",
+        "location": {
+          "@type": "Place",
+          "name": "Niumian Village, Su County (now Huaibei), Anhui"
+        },
+        "description": "On the night of the 17th day of the fourth lunar month 1938 more than 3000 Japanese troops carried out a reprisal massacre around Niumian village. On 23 April they seized villagers, made them dig six large pits and then bayoneted them into the pits; they locked others in thatched houses, bayoneted them and set the houses on fire, with only Liu Chengjin surviving of more than 400; more than 100 were buried alive in the poplar woods. In two days 1780 villagers were killed, 11 households wiped out and more than 100 women raped.",
+        "casualtiesEn": "两天杀害老百姓1780人，11户被杀绝"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Anqing Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Anqing Massacre",
+        "startDate": "1938年6月1日",
+        "location": {
+          "@type": "Place",
+          "name": "Anqing County, Anhui"
+        },
+        "description": "On 1 June 1938 the Japanese Wada detachment with naval support took Anqing and killed more than 200 civilians on entering, leaving bodies in the streets. Thirty-six people on a civilian boat at Huangshiji were taken as \"Chinese soldiers\", held overnight and killed by the river the next day. The military police and secret service set up on Wujie Street and Sixiapo seized and killed Chinese soldiers and civilians, one to two thousand in all, including group shootings and beheadings at Weijiazui before the bodies were kicked into the river.",
+        "casualtiesEn": "进城时屠杀200余人；被杀害中国军民达一二千人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Jiuhua Mountain Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Jiuhua Mountain Massacre",
+        "startDate": "1940年4月26日",
+        "location": {
+          "@type": "Place",
+          "name": "Jiuhua Mountain, Qingyang County, Anhui"
+        },
+        "description": "On 26 April 1940 the Japanese Uzawa unit from Guichi attacked Jiuhua Mountain in Qingyang County, bombing Baishou Palace and Shangchantang and burning Dongan Xiayuan, Jiulian Nunnery, Fahua Temple, Fotuoli, Putong Pagoda, Baoji Nunnery and other temples as well as the Hubei guild hall and homes. Residents Wang Leyi, Wang Yihai, Wang Laojiu and Zuo Dajie were shot in Jiuhua Street and a nun at Guangji hermitage was killed. At Nanyangwan in the rear hills more than 20 shops and 30 houses were burned and more than 90 people burned to death; three women from Baojia village were raped, their breasts cut off and then killed.",
+        "casualtiesEn": "南阳湾烧死民众90多人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45369.html",
+  "datePublished": "2017-02-12",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45369.html",
+  "documentTitle": "侵华日军暴行总实录（三）——安徽",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (III): Anhui",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "Entries follow the source's subheadings, 8 in total, all cases with their own subheading.",
+    "Figures and wording follow the source. For Fengyang the source gives three separate figures (hundreds in the town at one time; more than 2,000 at Zhoujiawafang and Caojiadian; more than 3,000 at Xiejiadian); all are retained and not added together.",
+    "The Wuhu and Langxi figures are incomplete contemporary counts or burial counts; they are labelled as the source labels them.",
+    "Scope is Anhui Province and only the 8 cases in this article. The source is a reposted survey (sourceType=media), not an official archive."
+  ],
+  "evidence": [
+    {
+      "anchor": "仅市内倒卧街巷的尸体就有2500多具"
+    },
+    {
+      "anchor": "居民被炸死的达300余人"
+    },
+    {
+      "anchor": "全村被杀的有廖姓、韩姓、黄姓、王姓、梅姓村民50多人"
+    },
+    {
+      "anchor": "屠杀军民2000人以上"
+    },
+    {
+      "anchor": "杀害无辜百姓达3000人以上"
+    },
+    {
+      "anchor": "死于日军刀枪之下的有5000余人"
+    },
+    {
+      "anchor": "日军在牛眠村前后两天杀害老百姓1780人"
+    },
+    {
+      "anchor": "被杀害的中国军民达一二千人之多"
+    },
+    {
+      "anchor": "烧死民众90多人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Complete Record of Atrocities of the Japanese Invading Army (III): Anhui\" (2017-02-12)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45369.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45369.html",
+      "name": "侵华日军暴行总实录（三）——安徽"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/anhui-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Anhui (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

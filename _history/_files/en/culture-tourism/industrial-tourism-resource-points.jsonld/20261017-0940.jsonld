@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "identifier": "creativework:en:culture-tourism:industrial-tourism-resource-points",
+  "inLanguage": "en",
+  "name": "Shenzhen Industrial Tourism Resource Points (39 Provincial Resource Points, 8 Municipal Demonstration Points)",
+  "description": "On 2025-07-11 the Shenzhen Industrial Tourism Resource Points Promotion Conference was successfully held at the Jinpifang Art Block, hosted by the Shenzhen Municipal Bureau of Industry and Information Technology and the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports, to further build the Shenzhen industrial-tourism brand.",
+  "source": "https://gxj.sz.gov.cn/xxgk/xxgkml/qt/gzdt/content/post_12276427.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://gxj.sz.gov.cn/xxgk/xxgkml/qt/gzdt/content/post_12276427.html",
+  "documentTitle": "深圳市工业旅游资源点推介会成功举办",
+  "documentTitleEn": "The Shenzhen Industrial Tourism Resource Points Promotion Conference Was Successfully Held",
+  "alternateName": "深圳市工业旅游资源点（省级 39 家、市级示范点 8 家）",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Industry and Information Technology"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. Work-dynamics page of the Shenzhen Municipal Bureau of Industry and Information Technology (information date 2025-07-14). The text states that Shenzhen has cultivated 39 provincial industrial-tourism resource points and 8 municipal industrial-tourism demonstration points, and names the Shenzhen Industrial Exhibition Hall, the Nanshan Energy Eco-Park, the Longgang Energy Eco-Park, the Shenzhen Science and Technology Museum, the Shenzhen Jewelry Museum and the Jinpifang Art Block, but does not list all 39+8 names, so this record is typed as CreativeWork (no full enumeration); refer to the latest official information for the complete list."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Industry and Information Technology (\"深圳市工业旅游资源点推介会成功举办\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://gxj.sz.gov.cn/xxgk/xxgkml/qt/gzdt/content/post_12276427.html",
+  "datePublishedBasis": "not-stated"
+}

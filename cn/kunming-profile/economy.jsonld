@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:kunming-profile:economy",
+  "name": "昆明经济概况",
+  "alternateName": "Kunming Economy",
+  "description": "据昆明市统计局《昆明市2024年国民经济和社会发展统计公报》，2024年昆明实现地区生产总值8275.22亿元，比上年增长4.0%。其中，第一产业增加值339.70亿元，增长2.8%；第二产业增加值2441.19亿元，增长4.1%；第三产业增加值5494.33亿元，增长4.0%。年末全市常住人口868.7万人，比上年末增加0.7万人。",
+  "text": [
+    "其中，第一产业增加值339.70亿元，增长2.8%；第二产业增加值2441.19亿元，增长4.1%；第三产业增加值5494.33亿元，增长4.0%。",
+    "年末全市常住人口868.7万人，比上年末增加0.7万人。全年出生人口6.85万人，出生率为7.89‰；死亡人口6.61万人，死亡率为7.61‰；自然增长率为0.28‰。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.km.gov.cn/c/2025-07-18/5003243.shtml",
+  "sourceEn": "https://www.km.gov.cn/c/2025-07-18/5003243.shtml",
+  "isBasedOn": "https://www.km.gov.cn/c/2025-07-18/5003243.shtml",
+  "documentTitle": "昆明市2024年国民经济和社会发展统计公报",
+  "documentTitleEn": "Kunming 2024 Statistical Communique on National Economic and Social Development",
+  "documentIssuers": [
+    "昆明市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：昆明市统计局（《昆明市2024年国民经济和社会发展统计公报》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.km.gov.cn/c/2025-07-18/5003243.shtml",
+      "name": "昆明市2024年国民经济和社会发展统计公报"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/kunming-profile/economy.jsonld",
+      "name": "昆明经济概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

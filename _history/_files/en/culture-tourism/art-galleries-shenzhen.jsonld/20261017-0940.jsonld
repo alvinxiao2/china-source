@@ -1,0 +1,237 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:culture-tourism:art-galleries-shenzhen",
+  "inLanguage": "en",
+  "name": "List of Art Galleries in Shenzhen",
+  "description": "Page 1 of the art-gallery directory published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (dated 2025-01-02), listing 20 art galleries/institutions with their name and address, including Shenzhen Art Museum, Guan Shanyue Art Museum, He Xiangning Art Museum, Shenzhen Museum of Contemporary Art and Urban Planning and Dafen Art Museum.",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shenzhen Art Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Art Museum",
+        "address": "Building 1, No. 30, Tenglong Road, Longhua District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Shenzhen Art Museum (Donghu Branch)",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Art Museum (Donghu Branch)",
+        "address": "No. 32, Donghu 1st Street, Aiguo Road, Luohu District (Donghu Branch)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Guan Shanyue Art Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Guan Shanyue Art Museum",
+        "address": "No. 6026, Hongli Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Museum of Contemporary Art and Planning Exhibition",
+      "item": {
+        "@type": "Place",
+        "name": "Museum of Contemporary Art and Planning Exhibition",
+        "address": "No. 184, Fuzhong 1st Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "He Xiangning Art Museum",
+      "item": {
+        "@type": "Place",
+        "name": "He Xiangning Art Museum",
+        "address": "No. 9013, Shennan Boulevard, Nanshan District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Shenzhen Fine Art Institute Art Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Fine Art Institute Art Museum",
+        "address": "No. 36, Jinhu 1st Street, Yinhu Road, Luohu District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Shenzhen University Art Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen University Art Museum",
+        "address": "Art Village, Shenzhen University Campus, Nanshan District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Guanlan Printmaking Art Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Guanlan Printmaking Art Museum",
+        "address": "Yuxin Road, Guanlan Subdistrict, Longhua District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Pingshan Art Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Pingshan Art Museum",
+        "address": "Huide Road, Pingshan Subdistrict, Pingshan District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Dafen Art Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Dafen Art Museum",
+        "address": "Dafen Oil Painting Village, Buji Subdistrict, Longgang District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Luohu Art Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Luohu Art Museum",
+        "address": "Luohu Art Museum, No. 6, Nanji Road, Luohu District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Guangming Culture and Art Center Art Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Guangming Culture and Art Center Art Museum",
+        "address": "Guanguang Road, Guangming District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Futian Art Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Futian Art Museum",
+        "address": "No. 5, Meilin 2nd Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Guanlan Art Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Guanlan Art Museum",
+        "address": "Guangchang Yanhe Road, Bao'an District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Artron Art Center",
+      "item": {
+        "@type": "Place",
+        "name": "Artron Art Center",
+        "address": "Yachang Building, Shenyun Road, Nanshan District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Yizhihui (EACHWAY) Cutting-edge Art Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Yizhihui (EACHWAY) Cutting-edge Art Museum",
+        "address": "Yizhihui Creative Industry Park, Dalang Fashion Town, Longhua District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Jupiter Art Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Jupiter Art Museum",
+        "address": "No. 6, Lanhua Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Xinxin Art Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Xinxin Art Museum",
+        "address": "3/F, Podium Building, ZhongShen Garden, Caitian South, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Taiyangshan Art Center",
+      "item": {
+        "@type": "Place",
+        "name": "Taiyangshan Art Center",
+        "address": "No. 47, Laowei, Dafen Village, Buji, Longgang District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "OCT Contemporary Art Center (Hua Art Museum)",
+      "item": {
+        "@type": "Place",
+        "name": "OCT Contemporary Art Center (Hua Art Museum)",
+        "address": "B10, North District, OCT Creative Culture Park, Nanshan District"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/whl/msgylb/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/whl/msgylb/index.html",
+  "documentTitle": "美术馆一览表",
+  "documentTitleEn": "List of Art Galleries in Shenzhen",
+  "alternateName": "美术馆一览表",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. The official directory page (2025-01-02) is a paged table; this record covers the 20 entries on page 1. Please refer to the official page for the complete list."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"美术馆一览表\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/whl/msgylb/index.html",
+  "datePublishedBasis": "not-stated"
+}

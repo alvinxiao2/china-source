@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:guiyang-profile:economy",
+  "name": "Guiyang Economy",
+  "alternateName": "贵阳经济概况",
+  "description": "Per the 2024 Guiyang Statistical Communique on National Economic and Social Development issued by the Guiyang Statistics Bureau and the Guiyang Survey Team of the National Bureau of Statistics, the city's full-year gross domestic product was 577.741 billion yuan, up 6.0% on the previous year; value added was 21.517 billion yuan in the primary industry, 174.041 billion yuan in the secondary industry and 382.183 billion yuan in the tertiary industry. Year-end permanent population was 6.6025 million.",
+  "text": [
+    "Based on the unified accounting of gross regional product by city and prefecture, the city's full-year gross domestic product was 577.741 billion yuan [2], up 6.0% over the previous year.",
+    "Of this, value added in the primary industry was 21.517 billion yuan, up 4.2%; in the secondary industry 174.041 billion yuan, up 6.6%; and in the tertiary industry 382.183 billion yuan, up 5.8%."
+  ],
+  "datePublished": "2025-04-01",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html",
+  "sourceEn": "https://guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html",
+  "isBasedOn": "https://guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html",
+  "documentTitle": "2024年贵阳市国民经济和社会发展统计公报",
+  "documentTitleEn": "Guiyang 2024 Statistical Communique on National Economic and Social Development",
+  "documentIssuers": [
+    "贵阳市统计局",
+    "国家统计局贵阳调查队"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：贵阳市统计局（《2024年贵阳市国民经济和社会发展统计公报》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html",
+      "name": "2024年贵阳市国民经济和社会发展统计公报"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/guiyang-profile/economy.jsonld",
+      "name": "Guiyang Economy"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

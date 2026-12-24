@@ -1,0 +1,247 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:guangming-culture-radio-television-tourism-sports-bureau",
+  "name": "深圳市光明区文化广电旅游体育局",
+  "description": "深圳市光明区文化广电旅游体育局是深圳市光明区政府主管文化、广电、旅游、体育的工作部门，负责文化、文物、广播电视、旅游和体育的行业管理，协调指导推动文化、旅游、体育产业发展，实施公共文化体育服务体系建设并管理区属公共文化体育场所和设施，承担文物与非物质文化遗产保护。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市光明区文化广电旅游体育局",
+    "telephone": "0755-88215764",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市光明区玉塘街道同仁路科润大厦A座15楼",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "办公地址",
+      "value": "深圳市光明区玉塘街道同仁路科润大厦A座15楼"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公时间",
+      "value": "周一至周五 上午9:00-12:00、下午2:00-6:00（国家法定节假日除外）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系电话",
+      "value": "0755-88215764"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "执法投诉电话",
+      "value": "0755-12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "执法投诉邮箱",
+      "value": "wgltzfk@szgm.gov.cn（仅受理文化执法举报投诉）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "领导班子",
+      "value": "徐位毅（党组书记、局长）、曾碧丹（党组成员、副局长）、朱倩（党组成员、副局长）、朱思岸（党组成员、副局长）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "内设机构",
+      "value": "办公室（法制科）、文化艺术科、文产广电科、旅游管理科、体育科、文体设施科、执法科及光明区公共文化艺术和体育中心"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "主要职责",
+      "value": "负责文化、文物、广播电视、旅游和体育的行业管理；协调指导推动文化、旅游、体育产业发展；实施公共文化体育服务体系建设与管理区属公共文化体育场所设施；负责文物与非物质文化遗产保护；负责文化广播电视旅游体育市场监督管理与行政执法；负责全区文体设施规划及住宿业规划与行业发展"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/index",
+  "source": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/11/11317/post_11317855.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/11/11317/post_11317855.html",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市光明区文化广电旅游体育局（《光明区文化广电旅游体育局机构信息》 https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/11/11317/post_11317855.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "光明区文化广电旅游体育局关于深圳市腾耀荣创网络科技有限公司设立网吧的公示",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12979/post_12979856.html",
+      "datePublished": "2026-09-14"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "光明区文化广电旅游体育局关于深圳市创搜创连网络科技有限公司设立网吧的公示",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12970/post_12970246.html",
+      "datePublished": "2026-09-07"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "深圳市光明区文化广电旅游体育局关于《光明区关于促进体育产业高质量发展的若干措施（征求意见稿）》公众意见采纳情况的公告",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12970/post_12970791.html",
+      "datePublished": "2026-09-07"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "光明区文化公配物业社会化运营项目意向公开",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12965/post_12965932.html",
+      "datePublished": "2026-09-03"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "《博物馆藏品管理办法》政策解读",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12971/post_12971085.html",
+      "datePublished": "2026-08-28"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "深圳市光明区文化广电旅游体育局关于撤回《光明区文化公配物业社会化运营项目意向公开》的公告",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12948/post_12948593.html",
+      "datePublished": "2026-08-24"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "光明区文化广电旅游体育局关于深圳市锋行潮界俱乐部有限公司设立娱乐场所的公示",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12941/post_12941034.html",
+      "datePublished": "2026-08-18"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "光明区文化广电旅游体育局领导",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12949/post_12949026.html",
+      "datePublished": "2026-08-11"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "光明区文化广电旅游体育局关于开展2026年第一批科技内容创作者评价纸质材料提交工作的通知",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12921/post_12921729.html",
+      "datePublished": "2026-08-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "深圳市光明区文化广电旅游体育局关于《光明区关于促进影视产业高质量发展的若干措施（征求意见稿）》公众意见采纳情况的公告",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12916/post_12916358.html",
+      "datePublished": "2026-07-30"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "光明区文化广电旅游体育局关于深圳市星域电玩城有限公司设立娱乐场所的公示",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12912/post_12912902.html",
+      "datePublished": "2026-07-28"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "光明区文化广电旅游体育局关于深圳市云顶会娱乐有限公司设立娱乐场所的公示",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12912/post_12912913.html",
+      "datePublished": "2026-07-28"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "深圳市光明区文化广电旅游体育局关于公开征求《光明区关于促进体育产业高质量发展的若干措施（征求意见稿）》意见的公告",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12909/post_12909565.html",
+      "datePublished": "2026-07-24"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "光明区文化广电旅游体育局关于深圳市明乐电玩城有限公司设立娱乐场所的公示",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12895/post_12895074.html",
+      "datePublished": "2026-07-16"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "光明区文化广电旅游体育局关于部门规范性文件清理情况的公告",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12885/post_12885351.html",
+      "datePublished": "2026-07-09"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "深圳市光明区文化广电旅游体育局关于公开征求《光明区关于促进旅游产业高质量发展的若干措施（征求意见稿）》意见的公告",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12874/post_12874211.html",
+      "datePublished": "2026-07-02"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "光明区文化广电旅游体育局关于2025年地方政府专项债券资金绩效评价结果的公告",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12871/post_12871849.html",
+      "datePublished": "2026-07-01"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "光明区文化广电旅游体育局关于光明区2024-2025年发行的存续期新增债券情况公告",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12869/post_12869085.html",
+      "datePublished": "2026-06-30"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "光明区文化广电旅游体育局关于2025年光明区体育彩票公益金筹集使用情况的公告",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12870/post_12870470.html",
+      "datePublished": "2026-06-30"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "光明区文化广电旅游体育局关于深圳市灵感时空餐饮娱乐管理有限公司设立娱乐场所的公示",
+      "url": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/12/12866/post_12866703.html",
+      "datePublished": "2026-06-29"
+    }
+  ],
+  "notes": [
+    "机构名称、办公地址、办公时间、联系方式、机构职责、内设机构与领导班子取自该局官网机构职责（含机构设置、机构领导）及机构信息页，逐字转写。"
+  ],
+  "alternateName": "Culture, Radio, Television, Tourism and Sports Bureau of Guangming District, Shenzhen",
+  "documentTitle": "光明区文化广电旅游体育局机构信息",
+  "documentTitleEn": "Organisational Information of the Culture, Radio, Television, Tourism and Sports Bureau of Guangming District",
+  "isBasedOn": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/11/11317/post_11317855.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szgm.gov.cn/gmwhgdlyj/gkmlpt/content/11/11317/post_11317855.html",
+      "name": "光明区文化广电旅游体育局机构信息"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/guangming-culture-radio-television-tourism-sports-bureau.jsonld",
+      "name": "深圳市光明区文化广电旅游体育局"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

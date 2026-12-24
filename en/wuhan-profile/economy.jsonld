@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wuhan-profile:economy",
+  "name": "Wuhan — Economy and Industry",
+  "alternateName": "武汉经济与产业",
+  "description": "In 2024 Wuhan's gross regional product was 2,110.623 billion yuan, up 5.2 percent at constant prices, with a three-sector structure of 2.4 : 31.2 : 66.4. Per capita GRP was 153,037 yuan, total retail sales of consumer goods 793.187 billion yuan, total imports and exports 403.35 billion yuan, and per capita disposable income 59,732 yuan.",
+  "text": [
+    "In 2024 Wuhan's gross regional product reached 2,110.623 billion yuan, up 5.2 percent year on year at constant prices.",
+    "Value added was 50.682 billion yuan in the primary sector (up 2.6 percent), 658.445 billion yuan in the secondary sector (up 3.5 percent) and 1,401.496 billion yuan in the tertiary sector (up 6.1 percent).",
+    "The three-sector structure shifted from 2.4 : 34.0 : 63.6 in 2023 to 2.4 : 31.2 : 66.4.",
+    "Per capita GRP calculated on the resident population was 153,037 yuan, up 4.9 percent.",
+    "The city had 2.3625 million market entities, up 14.7 percent.",
+    "Retail sales of consumer goods totalled 793.187 billion yuan, up 5.3 percent; total imports and exports reached 403.35 billion yuan, up 11.8 percent.",
+    "General public budget revenue was 166.731 billion yuan, up 4.1 percent, of which tax revenue was 122.356 billion yuan, down 5.8 percent.",
+    "Per capita disposable income of residents was 59,732 yuan, up 4.6 percent."
+  ],
+  "datePublished": "2025-11-17",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "translationType": "machine",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "sourceEn": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "isBasedOn": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "documentTitle": "武汉市概况 - 武汉市人民政府门户网站",
+  "documentTitleEn": "Wuhan Economy and Industry — Municipal Government Portal",
+  "documentIssuers": [
+    "武汉市人民政府门户网站（来源：武汉年鉴）"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：武汉市人民政府门户网站（来源：武汉年鉴）（《武汉市概况 - 武汉市人民政府门户网站》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "English text is a machine translation of the official Chinese page; the Chinese original prevails."
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+      "name": "武汉市概况 - 武汉市人民政府门户网站"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wuhan-profile/economy.jsonld",
+      "name": "Wuhan — Economy and Industry"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

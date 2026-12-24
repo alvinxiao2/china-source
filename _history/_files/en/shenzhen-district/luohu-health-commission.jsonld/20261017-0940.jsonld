@@ -1,0 +1,225 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:luohu-health-commission",
+  "name": "Health Commission of Luohu District, Shenzhen",
+  "alternateName": "深圳市罗湖区卫生健康局",
+  "description": "The Health Commission of Luohu District,Shenzhen is the department of the Luohu District Government in charge of health. It plans the district’s health-resource allocation,advances the reform of the pharmaceutical and healthcare systems and the comprehensive reform of public hospitals,and is responsible for major-disease prevention and control,health emergency response and the handling of public health incidents.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Health Commission of Luohu District, Shenzhen",
+    "telephone": "0755-88161321",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Floors 23-24, Luohu Administration Centre Building, Wenjin Middle Road, Luohu District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "Floors 23-24, Luohu Administration Centre Building, Wenjin Middle Road, Luohu District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "Monday to Friday 9:00-12:00 and 14:00-18:00 (except public holidays)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Contact",
+      "value": "0755-88161321"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Enquiry and complaint channels",
+      "value": "Enquiry and complaint line 0755-88161322 (during working hours); e-mail lh_wjj@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Law-enforcement complaint channels",
+      "value": "Law-enforcement complaint line 0755-88161322; e-mail lh_wjj@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Principal leader",
+      "value": "Kong Shu (Party Secretary and Director)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Main functions",
+      "value": "Plan district health-resource allocation; advance healthcare-system reform and the comprehensive reform of public hospitals; major-disease prevention and control and health emergency response; elderly health services and integrated medical and elderly care; public health supervision and infectious-disease prevention; regulation of medical institutions and the medical service industry and practice management of health professionals; family-planning management and services and traditional Chinese medicine"
+    }
+  ],
+  "source": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12626/post_12626541.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12626/post_12626541.html",
+  "documentTitle": "Organisation Overview of the Health Commission of Luohu District",
+  "documentTitleEn": "Organisation Overview of the Health Commission of Luohu District",
+  "documentIssuers": [
+    "Health Commission of Luohu District, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Health Commission of Luohu District, Shenzhen (\"Organisation Overview of the Health Commission of Luohu District\", https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12626/post_12626541.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official original text.",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Announcement on the Service of the Prior Notification of Administrative Penalty",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/13/13008/post_13008826.html",
+      "datePublished": "2026-10-08"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Decision to Cancel the Filing Certificate of a Traditional Chinese Medicine Clinic (Shenzhen Wushi Baicaotang TCM Clinic)",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/13/13009/post_13009545.html",
+      "datePublished": "2026-10-08"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Public Notice of the Health Commission of Luohu District on the Public Announcement of the Results of Practising Registration Licences for Medical Institutions, Physicians and Nurses (21-27 September 2026)",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/13/13001/post_13001894.html",
+      "datePublished": "2026-09-29"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Decision to Revoke Clinic Filing (Shenzhen Cao Yulan Dental Clinic)",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/13/13003/post_13003339.html",
+      "datePublished": "2026-09-29"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Decision to Revoke Clinic Filing (Shenzhen Weigang Jiale Dental Clinic)",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/13/13001/post_13001791.html",
+      "datePublished": "2026-09-28"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Decision to Revoke Clinic Filing (Shenzhen Huijia Dental Clinic)",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12997/post_12997376.html",
+      "datePublished": "2026-09-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Decision to Revoke Clinic Filing (Shenzhen Dingding Clinic)",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12995/post_12995409.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Announcement of an Administrative Penalty Hearing",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12995/post_12995417.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Public Notice of the Health Commission of Luohu District on the Public Announcement of the Results of Practising Registration Licences for Medical Institutions, Physicians and Nurses (14-20 September 2026)",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12995/post_12995371.html",
+      "datePublished": "2026-09-21"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Announcement of the Health Commission of Luohu District, Shenzhen, on the Cancellation of the Medical Institution Practising Licence of Shenzhen Qiaoshe Traditional Chinese Medicine Clinic",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12995/post_12995415.html",
+      "datePublished": "2026-09-21"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Public Notice of the Health Commission of Luohu District on the Public Announcement of the Results of Practising Registration Licences for Medical Institutions, Physicians and Nurses (7-13 September 2026)",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12979/post_12979946.html",
+      "datePublished": "2026-09-14"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Reply of the Health Commission of Luohu District on Approving the Cancellation of the Medical Institution Practising Licence of Shenzhen Gelin Meiluo General Clinic",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12984/post_12984383.html",
+      "datePublished": "2026-09-14"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Announcement on the Proposed Cancellation of the Filing Certificate of a Traditional Chinese Medicine Clinic (Shenzhen Wushi Baicaotang TCM Clinic)",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12975/post_12975141.html",
+      "datePublished": "2026-09-10"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Receipt of the Filing for Suspension of Business of Shenzhen Meiyan Medical Aesthetic Clinic",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12969/post_12969954.html",
+      "datePublished": "2026-09-07"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Public Notice of the Health Commission of Luohu District on the Public Announcement of the Results of Practising Registration Licences for Medical Institutions, Physicians and Nurses (31 August - 6 September 2026)",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12970/post_12970151.html",
+      "datePublished": "2026-09-07"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Reply of the Health Commission of Luohu District on Approving the Cancellation of the Medical Institution Practising Licence of Shenzhen Chang'an Clinic",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12968/post_12968351.html",
+      "datePublished": "2026-09-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Public Notice of the Health Commission of Luohu District on the Public Announcement of the Results of Practising Registration Licences for Medical Institutions, Physicians and Nurses (24-30 August 2026)",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12960/post_12960083.html",
+      "datePublished": "2026-08-31"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Reply of the Health Commission of Luohu District on Approving the Cancellation of the Medical Institution Practising Licence of Shenzhen Yili Clinic",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12956/post_12956415.html",
+      "datePublished": "2026-08-26"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Public Notice of the Health Commission of Luohu District on the Public Announcement of the Results of Practising Registration Licences for Medical Institutions, Physicians and Nurses (17-23 August 2026)",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12949/post_12949193.html",
+      "datePublished": "2026-08-24"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Public Notice of the Health Commission of Luohu District, Shenzhen, on the Disbursement of Subsidies to Inclusive Childcare Institutions in Luohu District in 2025",
+      "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12946/post_12946251.html",
+      "datePublished": "2026-08-21"
+    }
+  ],
+  "notes": [
+    "Organisational name, office address, office hours, enquiry and complaint channels, functions and principal leader are taken verbatim from the commission’s official organisation-overview and leadership pages."
+  ],
+  "url": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12626/post_12626541.html",
+  "isBasedOn": "https://www.szlh.gov.cn/lhqwsjkj/gkmlpt/content/12/12626/post_12626541.html",
+  "datePublishedBasis": "not-stated"
+}

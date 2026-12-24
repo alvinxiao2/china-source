@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-policy:earthquake-emergency-plan",
+  "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市地震应急预案》的通知",
+  "alternateName": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Earthquake Emergency Plan of Ulanqab City",
+  "description": "乌兰察布市人民政府办公室2026年6月印发，文末落款2026年5月15日，经市人民政府同意。预案为2026年版，正文含总则（编制目的、编制依据、适用范围、工作原则）、组织指挥体系及职责、地震灾害分级与响应、监测报告、指挥与协调、应急响应措施、恢复重建、地震应急保障等内容，规范全市地震灾害的应对处置工作。",
+  "text": [
+    "乌兰察布市人民政府办公室关于印发《乌兰察布市地震应急预案》的通知（乌兰察布市人民政府办公室 2026年5月15日）",
+    "经市人民政府同意，现将《乌兰察布市地震应急预案》印发给你们，请结合工作实际认真组织实施。"
+  ],
+  "datePublished": "2026-06-03",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/zfwj/1975683.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zfwj/1975683.html",
+  "documentTitle": "乌兰察布市人民政府办公室关于印发《乌兰察布市地震应急预案》的通知",
+  "documentTitleEn": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Earthquake Emergency Plan of Ulanqab City",
+  "documentIssuers": [
+    "乌兰察布市人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府办公室（《乌兰察布市人民政府办公室关于印发《乌兰察布市地震应急预案》的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/zfwj/1975683.html"
+}

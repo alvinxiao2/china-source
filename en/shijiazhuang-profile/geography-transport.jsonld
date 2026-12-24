@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shijiazhuang-profile:geography-transport",
+  "name": "Shijiazhuang Geography and Logistics Transport",
+  "alternateName": "石家庄地理与物流交通",
+  "description": "The Hebei Smart Logistics Industrial Park is a key provincial and municipal project, covering a total area of 800 mu, with a planned floor area of about 600,000 square metres and a total investment of 2.52 billion yuan. The park's warehouses are divided into two functional sections — bulk products and urban distribution — with an annual throughput of 3,000,000 tonnes, extending a full-chain supporting service system to boost high-quality regional economic development.",
+  "text": [
+    "Reporters learned that the Hebei Smart Logistics Industrial Park project is a key provincial and municipal project, covering a total area of 800 mu, with a planned floor area of about 600,000 square metres and a total investment of 2.52 billion yuan.",
+    "The park's warehouses are divided into two functional sections, bulk products and urban distribution, with an annual throughput of 3,000,000 tonnes, and a full-chain supporting service system is being developed."
+  ],
+  "datePublished": "2026-11-24",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202611/24/e9dc0ac4-076b-4ee8-bb3c-6c174a6e83d7.html",
+  "sourceEn": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202611/24/e9dc0ac4-076b-4ee8-bb3c-6c174a6e83d7.html",
+  "isBasedOn": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202611/24/e9dc0ac4-076b-4ee8-bb3c-6c174a6e83d7.html",
+  "documentTitle": "河北省智慧物流产业园项目助力区域经济高质量发展",
+  "documentTitleEn": "Hebei Smart Logistics Industrial Park Project Boosts Regional High-Quality Development",
+  "documentIssuers": [
+    "石家庄市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：石家庄市人民政府（《河北省智慧物流产业园项目助力区域经济高质量发展》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202611/24/e9dc0ac4-076b-4ee8-bb3c-6c174a6e83d7.html",
+      "name": "河北省智慧物流产业园项目助力区域经济高质量发展"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shijiazhuang-profile/geography-transport.jsonld",
+      "name": "Shijiazhuang Geography and Logistics Transport"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

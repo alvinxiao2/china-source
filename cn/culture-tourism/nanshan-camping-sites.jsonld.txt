@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:culture-tourism:nanshan-camping-sites",
+  "name": "南山区免费露营地",
+  "description": "本条收录南山区政府网站“生态南山”栏目推介的免费露营地：大沙河公园、深圳湾公园、前湾公园、前海石公园，均免费开放。",
+  "numberOfItems": 4,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "大沙河公园：6:00-23:00，深圳市南山区北环大道8228号；地铁7号线珠光站D出口步行1.3千米；公交大沙河公园站、松坪山站；自驾可导航至大沙河公园停车场（车位不多）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "深圳湾公园：6:00-23:00，深圳市南山区滨海大道；地铁13号线“深圳湾口岸”站A出口；自驾需提前预约停车位。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "前湾公园：前湾河（前海）；地铁5号线“前湾公园”A出口，再步行约700米。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "前海石公园：野餐时间16:00后；地铁5号/9号线“前湾”站D出口。"
+    }
+  ],
+  "source": "https://www.szns.gov.cn/mlns/stns/lc/yjns/content/post_12598221.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/lc/yjns/content/post_12598221.html",
+  "documentTitle": "露营",
+  "documentTitleEn": "Camping",
+  "documentIssuers": [
+    "创新南山",
+    "深圳前海",
+    "深圳新闻网",
+    "文旅深圳"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "露营注意事项：公园草坪可搭建中小型的家用帐篷（占地面积小于5平方米、高度不超过1.5米，不得使用脚钉固定）；帐篷不能全封闭，要能从外面观察到帐内情况；帐篷内不能有吸烟、烹饪或大声喧哗等不文明行为；吊床对树木的伤害较大，请勿使用。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：创新南山、深圳前海、深圳新闻网、文旅深圳（《露营》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/lc/yjns/content/post_12598221.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szns.gov.cn/mlns/stns/lc/yjns/content/post_12598221.html",
+      "name": "露营"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/nanshan-camping-sites.jsonld",
+      "name": "南山区免费露营地"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

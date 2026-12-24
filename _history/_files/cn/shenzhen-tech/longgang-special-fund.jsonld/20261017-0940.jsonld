@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-tech:longgang-special-fund",
+  "name": "深圳市龙岗区科技创新专项资金实施细则",
+  "description": "《深圳市龙岗区科技创新专项资金实施细则》共六章三十七条：第一章总则（3条）、第二章支持条件和标准（22条）、第三章申请和受理（4条）、第四章审核和公示（2条）、第五章跟踪监管（4条）、第六章附则（2条）。",
+  "text": [
+    "第二条 本实施细则所需资金从区科技创新专项资金中列支，实行总额控制，对龙岗区重点发展的战略性新兴产业和未来产业领域内项目适当加大扶持力度。",
+    "第四条 国家、省、市创新平台扶持项目：经核准符合条件的，按照市级资助金额的30%给予奖励。其中，国家级最高1000万元，省、市级最高300万元。",
+    "第五条 区级重点实验室扶持项目：对新认定的区级重点实验室，给予100万元补助；周期评估结果为优秀、良好的分别给予30万元、20万元补助。",
+    "第十一条 科技企业研发投入扶持项目：对已在税务部门办理了研发费用加计扣除申报，上一年度研发投入300万以上且满足研发投入占营业收入比例要求的国家高新技术企业，给予最高300万元补助。",
+    "第十六条 创新空间扶持项目：对新认定区级卓越类孵化器、区级标准类孵化器的运营单位分别给予20万元、10万元奖励；对上一年度获得部、省、市各级孵化器认定的运营单位，分别给予200万元、100万元、30万元奖励。"
+  ],
+  "source": "https://www.lg.gov.cn/xxgk/zwgk/flfg/bmgfxwj/content/post_12599313.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.lg.gov.cn/xxgk/zwgk/flfg/bmgfxwj/content/post_12599313.html",
+  "documentTitle": "关于印发《深圳市龙岗区科技创新专项资金实施细则》的通知",
+  "documentTitleEn": "Notice on Issuing the Implementation Rules for the Longgang District Special Fund for Science and Technology Innovation",
+  "documentIssuers": [
+    "深圳市龙岗区人民政府"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市龙岗区人民政府（《关于印发《深圳市龙岗区科技创新专项资金实施细则》的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "政策解读：https://www.lg.gov.cn/gkmlpt/content/12/12599/post_12599725.html（2026-01-13，索引号 114403070075514700/2026-00061）。",
+    "修订背景（照源页）：2024年以来，我区科技创新专项扶持政策在实施过程中面临新情况和新问题，同时全国统一大市场加快建设，公平竞争审查制度全面铺开。编制依据含《公平竞争审查条例》《广东省省级财政专项资金管理办法（修订）》《深圳市龙岗区区级财政专项资金管理办法(修订)》《深圳市龙岗区科技创新专项资金管理办法》。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://www.lg.gov.cn/xxgk/zwgk/flfg/bmgfxwj/content/post_12599313.html",
+  "datePublishedBasis": "not-stated"
+}

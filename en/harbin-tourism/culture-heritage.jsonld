@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:harbin-tourism:culture-heritage",
+  "name": "Harbin Cultural Tourism Integration and Data",
+  "alternateName": "哈尔滨文旅融合与数据",
+  "description": "Harbin is promoting the integration of culture, tourism and digital technology. The Modern \"Ice and Snow Cultural Tourism Multimodal Dataset\" was selected for the Ministry of Culture and Tourism's \"Artificial Intelligence plus Cultural Tourism\" pilot. The city has built 15 high-quality industry datasets, accelerating the integration of data elements with the cultural tourism industry.",
+  "text": [
+    "The Modier \"ice and snow cultural tourism multimodal dataset\" was selected for the Ministry of Culture and Tourism's \"artificial intelligence plus cultural tourism\" pilot.",
+    "15 high-quality industry datasets have been built."
+  ],
+  "datePublished": "2026-11-25",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.harbin.gov.cn/haerbin/c104696/202611/c01_1159174.shtml",
+  "sourceEn": "https://www.harbin.gov.cn/haerbin/c104696/202611/c01_1159174.shtml",
+  "isBasedOn": "https://www.harbin.gov.cn/haerbin/c104696/202611/c01_1159174.shtml",
+  "documentTitle": "哈市数字经济核心产业营收同比增21.2%，占全省比重超过70%",
+  "documentTitleEn": "Harbin's Core Digital Economy Industries' Revenue Grows 21.2 Percent Year on Year, Accounting for Over 70 Percent of the Province",
+  "documentIssuers": [
+    "哈尔滨市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：哈尔滨市人民政府（《哈市数字经济核心产业营收同比增21.2%，占全省比重超过70%》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.harbin.gov.cn/haerbin/c104696/202611/c01_1159174.shtml",
+      "name": "哈市数字经济核心产业营收同比增21.2%，占全省比重超过70%"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/harbin-tourism/culture-heritage.jsonld",
+      "name": "Harbin Cultural Tourism Integration and Data"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

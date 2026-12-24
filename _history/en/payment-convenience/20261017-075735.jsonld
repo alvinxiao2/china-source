@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:apec:payment-convenience",
+  "name": "Shenzhen Builds a Diversified Payment Ecosystem (Payment Facilitation for Overseas Visitors)",
+  "description": "Against the backdrop of the APEC China Year,Shenzhen has continued to build a diversified \"card,code,coin and wallet\" payment ecosystem to clear the bottlenecks in the entire consumption chain for overseas persons. The city currently has 41,000 merchants accepting foreign cards and 51,000 POS terminals;the country's first \"tap,view and scan\" digital RMB hard wallet covers nearly 40,000 merchants in Shenzhen;.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Building a diversified payment ecosystem: In the context of the APEC China Year, departments including the Shenzhen Branch of the People's Bank of China, the Shenzhen Branch of the State Administration of Foreign Exchange and the Financial Office of the CPC Shenzhen Municipal Committee guided institutions within their jurisdiction to continuously improve payment convenience for overseas persons, to fully meet the needs of APEC foreign-related services and to supply payment instruments in all categories; platforms such as UnionPay, WeChat Pay and Alipay have all realized the functions of \"binding foreign cards domestically\" and \"foreign wallets used domestically\"; relying on the unified cross-border QR code gateway, WeChat Pay has achieved interconnection with nearly 50 overseas wallet institutions worldwide, and more APEC economy wallets are accelerating their joining."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Acceptance environment and cash services: the city currently has 41,000 merchants accepting foreign cards and 51,000 POS terminals; more than 3,600 ATMs citywide support foreign-card cash withdrawal, and more than 1,600 bank outlets, 40 outlets of licensed exchange institutions and 23 authorized exchange points support foreign currency exchange, with licensed exchange institutions able to provide full-currency exchange services for 21 APEC member economies; the country's first \"tap, view and scan\" digital RMB hard wallet has been launched, enabling recharge through multiple channels such as Hong Kong Octopus and foreign cards, and covering nearly 40,000 merchants in Shenzhen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Consumption scenarios and departure tax refund: 5 overseas visitor payment service centres and a number of convenience financial service points have been built at transport hubs such as airports, ports and high-speed railway stations, integrating \"payment + culture and tourism + communications + transport\" and providing 24-hour comprehensive services, and as of the end of June 2026 the Shenzhen Airport and various port comprehensive service centres had received nearly 40,000 foreign nationals in total; by the end of June 2026 the city's metro gate renovation was completed and put into trial operation, covering all 17 operating lines and 432 stations of the Shenzhen Metro network and supporting international bank cards such as Visa, Mastercard, American Express and JCB issued in more than 200 countries and regions, with metro foreign-card tap transactions exceeding 5,000 in the first week of trial operation; as of the end of June 2026, Shenzhen had 6 departure tax refund ports in total, more than 2,500 departure tax refund stores cumulatively, 15 \"buy and refund immediately\" commercial districts and more than 1,000 \"buy and refund immediately\" stores, with departure tax refund commodity sales exceeding 1 billion yuan. In the first half of 2026, overseas persons' cashless payment transactions in Shenzhen reached 106 million, with a transaction amount of 15.616 billion yuan."
+    }
+  ],
+  "tool": [],
+  "totalTime": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "estimatedCost": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12956139.html",
+  "datePublished": "2026-08-27",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12956139.html",
+  "documentTitle": "Shenzhen Builds a Diversified Payment Ecosystem: One 'Scan' for Dining, Accommodation, Travel, Shopping and Entertainment",
+  "documentTitleEn": "Shenzhen Builds a Diversified Payment Ecosystem: One 'Scan' for Dining, Accommodation, Travel, Shopping and Entertainment",
+  "alternateName": "深圳构建多元支付生态 吃住行游购娱一“扫”通办",
+  "documentIssuers": [
+    "Shenzhen Special Zone Daily"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Special Zone Daily (\"Shenzhen Builds a Diversified Payment Ecosystem: One 'Scan' for Dining, Accommodation, Travel, Shopping and Entertainment\", https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12956139.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "Publication information: source: Shenzhen Special Zone Daily; date of information provision: 2026-08-27 12:12; sponsor: General Office of the Shenzhen Municipal People's Government.",
+    "This entry is a separate item from #1, the \"Work Plan of Shenzhen Municipality for Seizing APEC Opportunities to Accelerate the Building of a First-Class Business Environment\" (temporary-policy), and is not double-counted.",
+    "无官方英文版，本件为自译。No official English version is available; this entry is a self-translation."
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12956139.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "unverified",
+  "isRelatedTo": [
+    {
+      "@id": "creativework:cn:apec:mobile-payment"
+    }
+  ]
+}

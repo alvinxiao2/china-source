@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-profile:card-potato-capital",
+  "name": "中国薯都",
+  "alternateName": "China's Potato Capital",
+  "description": "马铃薯是乌兰察布市的主要农作物之一，种植历史悠久。全市马铃薯种植面积一直稳定在400万亩左右，鲜薯总产450万吨，在全国地区级位居第一，种植面积和产量占内蒙古自治区的近1/2。2009年中国食品工业协会正式命名乌兰察布市为“中国马铃薯之都”；",
+  "text": [
+    "全市马铃薯种植面积一直稳定在400万亩左右，鲜薯总产450万吨，在全国地区级位居第一，马铃薯种植面积和产量占内蒙古自治区的近1/2，约占全国马铃薯年均种植面积和产量的6%。",
+    "2009年中国食品工业协会正式命名乌兰察布市为“中国马铃薯之都”。2008年农业部认证了“乌兰察布马铃薯”地理标志"
+  ],
+  "datePublished": "2025-02-11",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/csmp/25.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/25.html",
+  "documentTitle": "中国薯都",
+  "documentTitleEn": "China's Potato Capital",
+  "documentIssuers": [
+    "信息中心"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：信息中心（《中国薯都》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/25.html"
+}

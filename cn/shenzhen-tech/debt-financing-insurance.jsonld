@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-tech:debt-financing-insurance",
+  "name": "深圳市科技企业债务融资和科技保险资助管理办法",
+  "description": "《深圳市科技企业债务融资和科技保险资助管理办法》共七章19条，文号 深科创规〔2026〕2号，签发日期 2026-07-27，实施日期 2026-08-08，有效期5年。办法予以资助的债务融资和科技保险项目包括科技类贷款、科技创新债券和科技保险等项目：科技类贷款对支付的贷款利息、保证保险和担保等费用予以资助；",
+  "text": [
+    "第三条 本办法予以资助的债务融资和科技保险项目包括科技类贷款、科技创新债券和科技保险等项目。",
+    "（一）科技类贷款项目：企业向银行贷款，资金用于科技创新活动，且符合本办法立项条件的，对其支付的贷款利息、保证保险和担保等费用予以资助。",
+    "（二）科技创新债券项目：企业按照国家政策发行科技创新债券，且符合本办法立项条件的，对其支付的利息和担保等费用予以资助。",
+    "（三）科技保险项目：企业向保险公司购买纳入科技保险目录中保险产品，且符合本办法立项条件的，对其支付的保险费用予以资助；保险目录由市科技创新局会同深圳金融监管局共同制定，动态更新。",
+    "（一）科技类贷款项目 1.贷款利息：按照不超过实际支付利息、同期贷款市场报价利率（LPR）所算利息两者低值的50%予以资助。单个企业每年获得本类资助不超过100万元。2.贷款保证保险费用：保证保险费用按照不超过实际支付费用的50%予以资助；贷款担保费用：担保费用按照不超过实际支付担保费用、担保额1%两者低值的50%予以资助。单个企业每年获得贷款保证保险费用和贷款担保费用资助合计不超过20万元。",
+    "（二）科技创新债券项目 1.债券利息：按照不超过实际支付利息的10%予以资助。单个企业每年获得本类资助不超过100万元。2.债券担保费用：按照不超过实际支付担保费用、担保额1%两者低值的50%予以资助。单个企业每年获得本类资助不超过20万元。",
+    "（三）科技保险项目 按照不超过实际支付保险费用的50%予以资助。单个企业每年获得本类资助合计不超过100万元。",
+    "第十九条 本办法自2026年8月8日起施行，有效期5年。"
+  ],
+  "source": "https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12911560.html",
+  "validFrom": "2026-08-08",
+  "validUntil": "2031-08-07",
+  "validUntil_basis": "第十九条 本办法自2026年8月8日起施行，有效期5年",
+  "sourceLanguage": "zh-Hans",
+  "sourceEn": "https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12911560.html",
+  "documentTitle": "深圳市科技创新局关于印发《深圳市科技企业债务融资和科技保险资助管理办法》的通知",
+  "documentTitleEn": "Notice of the Shenzhen Science and Technology Innovation Bureau on Issuing the Measures for the Administration of Debt Financing and Science and Technology Insurance Subsidies for Shenzhen Science and Technology Enterprises",
+  "documentIssuers": [
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市科技创新局（《深圳市科技创新局关于印发《深圳市科技企业债务融资和科技保险资助管理办法》的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "三类资助范围：科技类贷款、科技创新债券、科技保险",
+      "anchor": "本办法予以资助的债务融资和科技保险项目包括科技类贷款、科技创新债券和科技保险等项目，具体如下："
+    },
+    {
+      "fact": "贷款保证保险费与担保费各按实际支付 50% 资助",
+      "anchor": "贷款保证保险费用：保证保险费用按照不超过实际支付费用的50%予以资助；贷款担保费用：担保费用按照不超过实际支付担保费用、担保额1%两者低值的50%予以资助。"
+    }
+  ],
+  "notes": [
+    "三镜像合并取一：本件取规范性文件正位（https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12911560.html，2026-07-27）；同文另两刊位为 https://stic.sz.gov.cn/xxgk/zcfg/content/post_12956421.html 与 https://stic.sz.gov.cn/xxgk/zcfg/szkjcxzcfg/content/post_12956420.html。",
+    "政策解读：https://stic.sz.gov.cn/xxgk/zcfg/zcjd/content/post_12956430.html（2026-07-27）。解读称《管理办法》共七章19条，分为总则、管理职责、立项条件、资助标准、组织实施、监督管理、附则；政策亮点为简化实施流程（“免申即享”）、强化支持力度（新增科创债和科技保险费用资助）、推动四链融合。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12911560.html",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12911560.html",
+      "name": "深圳市科技创新局关于印发《深圳市科技企业债务融资和科技保险资助管理办法》的通知"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/debt-financing-insurance.jsonld",
+      "name": "深圳市科技企业债务融资和科技保险资助管理办法"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

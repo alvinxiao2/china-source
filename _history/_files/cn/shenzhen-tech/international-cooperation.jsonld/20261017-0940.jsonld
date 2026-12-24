@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:shenzhen-tech:international-cooperation",
+  "name": "国际科技合作：政府间国际科技创新合作专项与深圳—新加坡联合研发资助项目",
+  "description": "深圳国际科技合作通道包含两类：一是国家层面“政府间国际科技创新合作”重点专项（含联合研发项目与人员交流计划项目，由科技部国际合作司发布、深圳市科技创新局转发）；",
+  "industry": [
+    "AI",
+    "biotech",
+    "low-carbon"
+  ],
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "政府间·联合研发项目：科技部国际合作司关于发布国家重点研发计划“政府间国际科技创新合作”重点专项2026年度第二批联合研发项目申报指南的通知；项目网上申报受理时间 2026年5月7日8:00至2026年6月25日16:00；推荐咨询电话（0755）88100104、88101005。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "政府间·人员交流计划项目：科技部国际合作司关于发布国家重点研发计划“政府间国际科技创新合作”重点专项2026年度第二批人员交流计划项目申报指南的通知；项目网上申报受理时间 2026年5月13日9:00至2026年7月1日17:00；推荐咨询电话同上。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "深圳—新加坡（2027年度征集）：提交时间 2026年7月6日至2026年8月10日18:00；深圳申报单位登录深圳市科技业务管理系统（https://sticapply.sz.gov.cn），依次进入“业务申办—科技计划—课题征集—深圳-新加坡联合研发资助项目课题征集模块”在线填报；新加坡合作单位须同步在新加坡企业发展局申报系统按新方要求申报。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "深圳—新加坡（2025年度指南）：网上填报受理时间 2025年10月21日—2025年11月21日（截至18:00）；新加坡合作单位需同时向新加坡企业发展局申报（Business Grants Portal）；项目获得立项资助后申请单位须提交纸质申请材料。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "深圳市科技业务管理系统（https://sticapply.sz.gov.cn）"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "新加坡企业发展局申报系统"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Business Grants Portal"
+    }
+  ],
+  "totalTime": "官方原文未列明，建议以办理机构实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以办理机构实时信息为准",
+  "source": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_12774303.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_12774303.html",
+  "documentTitle": "深圳市科技创新局关于转发国家重点研发计划“政府间国际科技创新合作”等2个重点专项项目申报指南的通知",
+  "documentTitleEn": "Notice of the Shenzhen Science and Technology Innovation Bureau Forwarding the Application Guidelines for Two Key Special Projects including Intergovernmental International Science and Technology Innovation Cooperation under the National Key R&D Programme",
+  "documentIssuers": [
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市科技创新局（《深圳市科技创新局关于转发国家重点研发计划“政府间国际科技创新合作”等2个重点专项项目申报指南的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "渠道一（政府间，本件 source）：https://stic.sz.gov.cn/xxgk/tzgg/content/post_12774303.html（2026-05-11）；转发的两项科技部通知见源页链接（service.most.gov.cn）。",
+    "渠道二（深圳—新加坡）：2027年度备选课题征集 https://stic.sz.gov.cn/xxgk/tzgg/content/post_12880259.html（2026-07-06）——单个项目资助额度最高不超过300万元；每家申报单位限报1个课题，项目实施期2年；2024或2025年度研发费用支出超5亿元的企业不受申报数量限制；课题征集结束后组织课题凝练形成申报指南，以“揭榜挂帅”形式发布；咨询电话 88101795、88101005。新加坡企业发展局联系方式 Ryan_LEE@enterprisesg.gov.sg、Melvin_YEO@enterprisesg.gov.sg。",
+    "渠道二（深圳—新加坡）：2025年度申请指南 https://stic.sz.gov.cn/xxgk/tzgg/content/post_12446631.html（2025-10-21）。",
+    "面向领域（照源页逐字）：战略性新兴产业——新型网络与通信、半导体与集成电路、超高清视频与显示、智能终端、人工智能与应用、软件与信息服务、生物医药与生命健康、高端医疗器械、新能源、高性能与前沿新材料、高端技术装备、精密仪器仪表、智能机器人、智能网联新能源汽车、安全节能环保、低空装备与应用、商业航天与航空、数字内容与创意、优势传统产业升级、海洋先进制造与高端服务；未来产业——生物制造、物理智能、光计算与光载信息、量子科技、第六代移动通信、未来能源、深海矿产、脑科学与脑机工程。",
+    "源页未列 totalTime / estimatedCost。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_12774303.html",
+  "datePublishedBasis": "not-stated"
+}

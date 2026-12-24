@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shijiazhuang-profile:city-profile-intro",
+  "name": "Shijiazhuang Overview",
+  "alternateName": "石家庄市情概况",
+  "description": "On November 24, 2026, the Shijiazhuang municipal government portal reported that the city's modern food industry has been rising rapidly in recent years, with continuously prominent industrial cluster advantages. A research team visited key food enterprises and industrial parks in Zhengding County, Gaocheng District, Luquan District, Luancheng District and the Economic Development Zone to inspect project construction, production and operation, and technological research and development.",
+  "text": [
+    "In recent years, the city's modern food industry has accelerated its rise, and the advantages of industrial clusters have continued to stand out.",
+    "They visited key food enterprises and industrial parks in counties and districts including Zhengding County, Gaocheng District, Luquan District, Luancheng District and the Economic Development Zone, inspected project construction, production and operation, and technological research and development in the field, held discussions with enterprise leaders, learnt about their demands and helped solve practical difficulties."
+  ],
+  "datePublished": "2026-11-24",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202611/24/e9dc0ac4-076b-4ee8-bb3c-6c174a6e83d7.html",
+  "sourceEn": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202611/24/e9dc0ac4-076b-4ee8-bb3c-6c174a6e83d7.html",
+  "isBasedOn": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202611/24/e9dc0ac4-076b-4ee8-bb3c-6c174a6e83d7.html",
+  "documentTitle": "市政协领导调研现代食品产业发展情况",
+  "documentTitleEn": "Shijiazhuang CPC and CPPCC Leaders Inspect Modern Food Industry Development",
+  "documentIssuers": [
+    "石家庄市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：石家庄市人民政府（《市政协领导调研现代食品产业发展情况》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202611/24/e9dc0ac4-076b-4ee8-bb3c-6c174a6e83d7.html",
+      "name": "市政协领导调研现代食品产业发展情况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shijiazhuang-profile/city-profile-intro.jsonld",
+      "name": "Shijiazhuang Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

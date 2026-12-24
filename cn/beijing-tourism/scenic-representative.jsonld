@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:beijing-tourism:scenic-representative",
+  "name": "北京市代表性景区名录",
+  "alternateName": "Representative Scenic Areas in Beijing",
+  "description": "北京市文化和旅游局公布的景区等级与区域对照名录，按序号列出景区名称、A级等级与所在区。前10个景区为5A级，包括天坛公园景区、故宫博物院、恭王府景区、北京奥林匹克公园景区、圆明园遗址公园景区、颐和园景区、北京（通州）大运河文化旅游景区、明十三陵景区、慕田峪长城景区、八达岭长城景区。其后列有4A级景区（如地坛公园景区、孔庙和国子监博物馆景区等）以及2A、3A级景区，序号延续至200。",
+  "text": [
+    "1 天坛公园景区 5A 东城区 详情 2 故宫博物院 5A 东城区 详情 3 恭王府景区 5A 西城区 详情 4 北京奥林匹克公园景区 5A 朝阳区 详情 5 圆明园遗址公园景区 5A 海淀区 详情 6 颐和园景区 5A 海淀区 详情",
+    "7 北京（通州）大运河文化旅游景区 5A 通州区 详情 8 明十三陵景区 5A 昌平区 详情 9 慕田峪长城景区 5A 怀柔区 详情 10 八达岭长城景区 5A 延庆区 详情",
+    "11 北京市东城区地坛公园景区 4A 东城区 详情 12 孔庙和国子监博物馆景区 4A 东城区 详情 13 北京市中山公园景区 4A 东城区 详情 14 明城墙遗址公园 4A 东城区 详情",
+    "197 北京丛海逸园景区 2A 平谷区 详情 198 北京市平谷区湖洞水景区 2A 平谷区 详情 199 北京市密云云岫谷游猎自然风景区 2A 密云区 详情 200 北京天门山旅游风景区 3A 密云区 详情"
+  ],
+  "datePublished": "2025-10-21",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://whlyj.beijing.gov.cn/ggfw/ly/202511/t20251119_4287815.html",
+  "sourceEn": "https://whlyj.beijing.gov.cn/ggfw/ly/202511/t20251119_4287815.html",
+  "isBasedOn": "https://whlyj.beijing.gov.cn/ggfw/ly/202511/t20251119_4287815.html",
+  "documentTitle": "北京市文化和旅游局_旅游_北京旅游网景点链接列表",
+  "documentTitleEn": "Beijing Municipal Culture and Tourism Bureau (北京市文化和旅游局) - Tourism - Beijing Tourism Website Scenic Spot Link List",
+  "documentIssuers": [
+    "北京市文化和旅游局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：北京市文化和旅游局（《北京市文化和旅游局_旅游_北京旅游网景点链接列表》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面为景区等级与区域对照表，前10条为5A，其后为4A/3A/2A/1A；序号1—205。引文按表行逐字截取，含等级与所在区。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://whlyj.beijing.gov.cn/ggfw/ly/202511/t20251119_4287815.html",
+      "name": "北京市文化和旅游局_旅游_北京旅游网景点链接列表"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/beijing-tourism/scenic-representative.jsonld",
+      "name": "北京市代表性景区名录"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

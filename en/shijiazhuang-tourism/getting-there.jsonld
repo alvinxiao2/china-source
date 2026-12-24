@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shijiazhuang-tourism:getting-there",
+  "name": "Shijiazhuang City Operations and Travel Tips",
+  "alternateName": "石家庄城市运行与出行提示",
+  "description": "The Shijiazhuang government portal publishes city operation and travel tips. The municipal road and bridge facilities management centre has adopted a \"machine sweeping plus manual\" mode to intensify fallen-leaf cleaning; Shijiazhuang lifted its Level I emergency response to a red alert for heavy pollution, after the municipal ecological environment protection committee office had issued a red alert and launched a Level I emergency response.",
+  "text": [
+    "Adopting a \"machine sweeping plus manual\" operation mode — the municipal road and bridge facilities management centre intensifies fallen-leaf cleaning, 11-24; the fourth-phase training class for improving administrative law enforcement capabilities of Shijiazhuang's market supervision system concluded successfully, 11-24.",
+    "Shijiazhuang lifted its Level I emergency response to a red alert for heavy pollution, 11-09 2026; the Shijiazhuang Municipal Ecological Environment Protection Committee Office issued a red alert for heavy pollution and launched a Level I emergency response."
+  ],
+  "datePublished": "2026-09-19",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.sjz.gov.cn/",
+  "sourceEn": "https://www.sjz.gov.cn/",
+  "isBasedOn": "https://www.sjz.gov.cn/",
+  "documentTitle": "石家庄市人民政府网 首页 通知公告",
+  "documentTitleEn": "Shijiazhuang Municipal Government Portal Home — Notices",
+  "documentIssuers": [
+    "石家庄市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：石家庄市人民政府（《石家庄市人民政府网 首页 通知公告》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sjz.gov.cn/",
+      "name": "石家庄市人民政府网 首页 通知公告"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shijiazhuang-tourism/getting-there.jsonld",
+      "name": "Shijiazhuang City Operations and Travel Tips"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

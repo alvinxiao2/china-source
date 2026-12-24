@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "identifier": "place:en:culture-tourism:yangtaishan-forest-park",
+  "inLanguage": "en",
+  "name": "Yangtaishan Forest Park",
+  "description": "Formerly named \"Yangtaishan\" — a homophone written with different Chinese characters — its name was restored to the current form with the approval of the Shenzhen Municipal Government in June 2020.Located in the northwest of Shenzhen, the park covers 28.57 square kilometres at the junction of Bao'an, Longhua and Nanshan Districts, and is known as the \"urban oxygen bar\".",
+  "address": "Located at the junction of Nanshan District, Bao'an District and Longhua District",
+  "openingHours": "Hiking trails 6:00-18:00; squares 6:00-22:00; Longhua Ring Greenway (Yangtaishan section) hours see Shen i Greenway",
+  "telephone": "0755-27522408",
+  "source": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12595493.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12595493.html",
+  "documentTitle": "Yangtaishan Forest Park",
+  "documentTitleEn": "Yangtaishan Forest Park",
+  "alternateName": [
+    "阳台山森林公园",
+    "羊台山",
+    "阳台山"
+  ],
+  "documentIssuers": [
+    "Urban Management and Comprehensive Law Enforcement Bureau of Shenzhen Municipality"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Urban Management and Comprehensive Law Enforcement Bureau of Shenzhen Municipality (\"Yangtaishan Forest Park\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12595493.html",
+  "datePublishedBasis": "not-stated"
+}

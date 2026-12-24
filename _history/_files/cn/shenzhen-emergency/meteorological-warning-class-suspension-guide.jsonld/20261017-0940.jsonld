@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-emergency:meteorological-warning-class-suspension-guide",
+  "name": "深圳市气象灾害预警信号停课指引",
+  "description": "深圳市气象局（台）发布的《深圳市气象灾害预警信号停课指引》。指引列举高级别预警信号生效时的停课与防御安排，涉及台风黄色预警信号、台风橙色预警信号、台风红色预警信号、暴雨红色预警信号、强季风红色预警信号五类。",
+  "source": "https://weather.sz.gov.cn/qixiangfuwu/yujingfuwu/tingkezhiyin/content/post_9572122.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://weather.sz.gov.cn/qixiangfuwu/yujingfuwu/tingkezhiyin/content/post_9572122.html",
+  "documentTitle": "深圳市气象灾害预警信号停课指引",
+  "documentTitleEn": "Shenzhen Guide on Class Suspension under Meteorological Disaster Warning Signals",
+  "documentIssuers": [
+    "深圳市气象局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市气象局（《深圳市气象灾害预警信号停课指引》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页来源：深圳市气象局；更新时间 2022-02-14。",
+    "指引逐级列出预警信号含义与防御措施；本件 description 引用其中两种信号的含义并概括停课安排，未增补源页以外的信息。"
+  ],
+  "isBasedOn": "https://weather.sz.gov.cn/qixiangfuwu/yujingfuwu/tingkezhiyin/content/post_9572122.html",
+  "datePublishedBasis": "not-stated"
+}

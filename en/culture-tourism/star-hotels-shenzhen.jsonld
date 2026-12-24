@@ -1,0 +1,277 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:culture-tourism:star-hotels-shenzhen",
+  "inLanguage": "en",
+  "name": "List of Star-Rated Hotels in Shenzhen",
+  "description": "Page 1 of the star-rated hotel directory published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (dated 2026-06-09), listing 20 five-star hotels with their name, star rating and address, including Sunshine Hotel, Shangri-La Hotel Shenzhen, Mission Hills Resort, InterContinental Shenzhen OCT, InterContinental Shenzhen Dameisha Resort, The Ritz-Carlton Shenzhen and JW Marriott Hotel Qianhai.",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Sunshine Hotel",
+      "item": {
+        "@type": "Place",
+        "name": "Sunshine Hotel",
+        "address": "No. 1, Jiabin Road, Luohu District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Shangri-La Hotel, Shenzhen",
+      "item": {
+        "@type": "Place",
+        "name": "Shangri-La Hotel, Shenzhen",
+        "address": "East side of the Railway Station, Jianshe Road, Luohu District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Crowne Plaza Hotel & Suites Landmark Shenzhen",
+      "item": {
+        "@type": "Place",
+        "name": "Crowne Plaza Hotel & Suites Landmark Shenzhen",
+        "address": "No. 3018, Nanhu Road, Luohu District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Mission Hills Resort Hotel",
+      "item": {
+        "@type": "Place",
+        "name": "Mission Hills Resort Hotel",
+        "address": "Beside Golf Boulevard, Guanlan Town, Longhua District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Panglin Hotel",
+      "item": {
+        "@type": "Place",
+        "name": "Panglin Hotel",
+        "address": "No. 2002, Jiabin Road, Luohu District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Venice Hotel",
+      "item": {
+        "@type": "Place",
+        "name": "Venice Hotel",
+        "address": "OCT, No. 9026, Shennan Boulevard, Nanshan District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "InterContinental Shenzhen",
+      "item": {
+        "@type": "Place",
+        "name": "InterContinental Shenzhen",
+        "address": "No. 9009, Shennan Boulevard, OCT, Nanshan District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "InterContinental Shenzhen Dameisha Resort",
+      "item": {
+        "@type": "Place",
+        "name": "InterContinental Shenzhen Dameisha Resort",
+        "address": "No. 9, Yankui Road, Dameisha, Yantian District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Shenzhen Airlines International Hotel",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Airlines International Hotel",
+        "address": "Shenzhen Airlines Building, No. 6035, Shennan Boulevard, Futian District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Crowne Plaza Shenzhen Futian",
+      "item": {
+        "@type": "Place",
+        "name": "Crowne Plaza Shenzhen Futian",
+        "address": "Temeisi Building, No. 168, Mintian Road, Futian District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Baolilai International Hotel",
+      "item": {
+        "@type": "Place",
+        "name": "Baolilai International Hotel",
+        "address": "Fuyong Boulevard, Fuyong Subdistrict, Bao'an District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Oriental Ginza Hotel",
+      "item": {
+        "@type": "Place",
+        "name": "Oriental Ginza Hotel",
+        "address": "Zhuzilin, Shennan Boulevard, Futian District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Sheraton Shenzhen Futian Hotel",
+      "item": {
+        "@type": "Place",
+        "name": "Sheraton Shenzhen Futian Hotel",
+        "address": "Greater China International Trade Plaza, Fuhua Road, Futian District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "The Ritz-Carlton, Shenzhen",
+      "item": {
+        "@type": "Place",
+        "name": "The Ritz-Carlton, Shenzhen",
+        "address": "No. 116, Fuhua 3rd Road, Futian District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Zhonghai Kaili Hotel",
+      "item": {
+        "@type": "Place",
+        "name": "Zhonghai Kaili Hotel",
+        "address": "No. 168, Sports New Town, Dayun Road, Longgang District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Yabang Langyue Hotel",
+      "item": {
+        "@type": "Place",
+        "name": "Yabang Langyue Hotel",
+        "address": "No. 588, Jixiang Middle Road, Central City, Longgang District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Baohengda International Hotel",
+      "item": {
+        "@type": "Place",
+        "name": "Baohengda International Hotel",
+        "address": "No. 35, Bulan Road, Longgang District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Crowne Plaza Shenzhen Longgang",
+      "item": {
+        "@type": "Place",
+        "name": "Crowne Plaza Shenzhen Longgang",
+        "address": "No. 9009, Longxiang Boulevard, Longgang District",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Grand Skylight Hotel Guanlan",
+      "item": {
+        "@type": "Place",
+        "name": "Grand Skylight Hotel Guanlan",
+        "address": "Guanlan Boulevard, Xincheng Community, Guanlan Subdistrict",
+        "description": "Star rating: Five-star"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "JW Marriott Hotel Shenzhen Qianhai",
+      "item": {
+        "@type": "Place",
+        "name": "JW Marriott Hotel Shenzhen Qianhai",
+        "address": "No. 8, Baoxin Road, Bao'an District, Shenzhen",
+        "description": "Star rating: Five-star"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/lyl/xjbgjdylb/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/lyl/xjbgjdylb/index.html",
+  "documentTitle": "星级酒店一览表",
+  "documentTitleEn": "List of Star-Rated Hotels in Shenzhen",
+  "alternateName": "星级酒店一览表",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. The official directory page (2026-06-09) is a paged table; this record covers the 20 entries on page 1. Please refer to the official page for the complete list."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"星级酒店一览表\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/lyl/xjbgjdylb/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wtl.sz.gov.cn/ggfw/lyl/xjbgjdylb/index.html",
+      "name": "星级酒店一览表"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/star-hotels-shenzhen.jsonld",
+      "name": "List of Star-Rated Hotels in Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

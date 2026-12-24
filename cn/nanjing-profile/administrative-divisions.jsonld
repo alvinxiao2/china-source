@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:nanjing-profile:administrative-divisions",
+  "name": "南京行政区划",
+  "alternateName": "Nanjing Administrative Divisions",
+  "description": "据南京市政府“区划人口”页，至2025年年底，全市辖玄武、秦淮、建邺、鼓楼、栖霞、雨花台、江宁、浦口、六合、溧水、高淳11个区，95个街道，6个镇，城市社区935个，农村社区322个。全市户籍总人口747.6万人，常住人口963.85万人，全市有56个民族族别。",
+  "text": [
+    "至2025年年底，全市辖玄武、秦淮、建邺、鼓楼、栖霞、雨花台、江宁、浦口、六合、溧水、高淳11个区，95个街道，6个镇，城市社区935个，农村社区322个。",
+    "全市户籍总人口747.6万人，常住人口963.85万人。全市有56个民族族别，常住少数民族人口13.02万人（含在宁高校少数民族学生4.27万人），少数民族流动人口8.14万人；有享受民族乡待遇的镇1个、民族村3个。"
+  ],
+  "datePublished": "2026-09-29",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nanjing.gov.cn/zjnj/qhrk/202609/t20260929_5919738.html",
+  "sourceEn": "https://www.nanjing.gov.cn/zjnj/qhrk/202609/t20260929_5919738.html",
+  "isBasedOn": "https://www.nanjing.gov.cn/zjnj/qhrk/202609/t20260929_5919738.html",
+  "documentTitle": "区划人口",
+  "documentTitleEn": "Administrative Divisions and Population (Nanjing Municipal Government)",
+  "documentIssuers": [
+    "南京市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南京市人民政府（《区划人口》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nanjing.gov.cn/zjnj/qhrk/202609/t20260929_5919738.html",
+      "name": "区划人口"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/nanjing-profile/administrative-divisions.jsonld",
+      "name": "南京行政区划"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

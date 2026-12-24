@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-policy:grassland-protection-plan",
+  "name": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Ulanqab City Grassland Protection, Construction and Utilization Plan (2021-2025)",
+  "alternateName": "乌兰察布市人民政府办公室关于印发乌兰察布市草原保护与建设利用规划（2021-2025年）的通知",
+  "description": "Issued by the General Office of Ulanqab Municipal People's Government in February 2023 (dated January 31, 2023); the Plan was reviewed and adopted at the 1st standing committee meeting of the Municipal People's Government in 2023.The plan period is 2021-2025 and takes grassland ecological protection and restoration as its main line.",
+  "text": [
+    "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Ulanqab City Grassland Protection, Construction and Utilization Plan (2021-2025) (General Office of Ulanqab Municipal People's Government, January 31, 2023)",
+    "By 2025, degraded, desertified and salinized grassland will be effectively treated and restored, the balance between grass and livestock will be basically achieved, and the city's comprehensive grassland vegetation coverage will remain stable at around 37%."
+  ],
+  "datePublished": "2023-02-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "planPeriod": {
+    "start": "2021",
+    "end": "2025"
+  },
+  "source": "https://www.wulanchabu.gov.cn/gfxwj/1397651.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/gfxwj/1397651.html",
+  "documentTitle": "乌兰察布市人民政府办公室关于印发乌兰察布市草原保护与建设利用规划（2021-2025年）的通知",
+  "documentTitleEn": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Ulanqab City Grassland Protection, Construction and Utilization Plan (2021-2025)",
+  "documentIssuers": [
+    "General Office of Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of Ulanqab Municipal People's Government (\"乌兰察布市人民政府办公室关于印发乌兰察布市草原保护与建设利用规划（2021-2025年）的通知\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/gfxwj/1397651.html"
+}

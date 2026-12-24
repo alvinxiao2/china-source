@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:ft-health",
+  "name": "福田区医疗卫生资源",
+  "alternateName": "Health and Medical Resources of Futian District",
+  "description": "深圳市福田区公开的辖区医疗卫生资源目录，按福田区属公立医院、福田区公共卫生服务机构、福田区生育服务机构、福田辖区疫苗接种点、福田辖区社康中心5类名录发布。据《福田概况》（2026-02-26），福田区有医疗卫生机构超1200家，其中三甲医院9家，病床数约1.5万张；组建3个医疗健康集团，形成“3+10”网格化服务格局；",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市福田区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "公开名录",
+      "value": "福田区属公立医院、福田区公共卫生服务机构、福田区生育服务机构、福田辖区疫苗接种点、福田辖区社康中心（5 类）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "医疗卫生机构",
+      "value": "超 1200 家"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "三甲医院",
+      "value": "9 家"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "病床数",
+      "value": "约 1.5 万张"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "社康机构",
+      "value": "105 家"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "家庭医生重点人群签约覆盖率",
+      "value": "超 97%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "街道公共卫生中心覆盖",
+      "value": "100%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "医疗健康集团",
+      "value": "3 个（“3+10”网格化服务格局）"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/ggfwzy/ylwsjg/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szft.gov.cn/ggfwzy/ylwsjg/index.html",
+  "documentTitle": "医疗卫生资源-福田政府在线",
+  "documentTitleEn": "Health and Medical Resources - Futian Government Online",
+  "documentIssuers": [
+    "深圳市福田区人民政府办公室",
+    "深圳市福田区政务服务和数据管理局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市福田区人民政府办公室、深圳市福田区政务服务和数据管理局（《医疗卫生资源-福田政府在线》 https://www.szft.gov.cn/ggfwzy/ylwsjg/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "名录类别（5 类子栏目）取自「公共服务资源 > 医疗卫生资源」主题页；机构与资源数据取自《福田概况》（2026-02-26），逐字转写；子栏目下具体机构清单以各子页为准。"
+  ],
+  "isBasedOn": "https://www.szft.gov.cn/ggfwzy/ylwsjg/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szft.gov.cn/ggfwzy/ylwsjg/index.html",
+      "name": "医疗卫生资源-福田政府在线"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ft-health.jsonld",
+      "name": "福田区医疗卫生资源"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

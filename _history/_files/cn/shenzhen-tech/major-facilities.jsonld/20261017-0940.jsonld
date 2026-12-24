@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-tech:major-facilities",
+  "name": "深圳重大科技基础设施：国家超级计算深圳中心（二期）与鹏城实验室石壁龙园区",
+  "description": "深圳重大科技基础设施（照源页逐字）：国家超级计算深圳中心（深圳云计算中心）是2009年5月科技部批准建设的全国首批、中南部首家国家超级计算中心；",
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "国家超级计算深圳中心（深圳云计算中心）",
+      "description": "2009年5月科技部批准建设的全国首批、中南部首家国家超级计算中心，是“十一五”期间国家在广东省部署的重大科技创新平台。办公电话 0755-86576015（办公时间：9:00~12:00；14:00-18:00）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "超算中心升级换代（二期）土建安装工程",
+      "description": "国家编码 2020-440309-65-01-010106；建筑面积暂为107368.00平方米；建设内容主要包括计算机用房及配套设施设备建设、科研用房及配套设施设备建设、其他用房及配套设施设备建设；项目选址光明区科学城大科学装置区；计划总投资约16亿元。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "鹏城实验室石壁龙园区一期建设工程",
+      "description": "国家编码 2019-440305-64-01-103281；总建筑面积436560平方米；建设内容主要包括科研用房、科研辅助用房、配套服务用房、架空层及连廊及地下用房；项目选址于深圳市南山区西丽湖国际科教城（西北部）沙河西路与丽康路交叉口西北角；计划总投资445864.56万元。"
+    }
+  ],
+  "source": "https://stic.sz.gov.cn/xxgk/zzjg/xsdw/content/post_12140498.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://stic.sz.gov.cn/xxgk/zzjg/xsdw/content/post_12140498.html",
+  "documentTitle": "国家超级计算深圳中心（深圳云计算中心）（深圳市科技创新局 · 下属单位）",
+  "documentTitleEn": "National Supercomputing Center in Shenzhen (Shenzhen Cloud Computing Center) (Shenzhen Science and Technology Innovation Bureau · Subordinate Unit)",
+  "documentIssuers": [
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市科技创新局（《国家超级计算深圳中心（深圳云计算中心）（深圳市科技创新局 · 下属单位）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "超算中心主体页：https://stic.sz.gov.cn/xxgk/zzjg/xsdw/content/post_12140498.html（2025-04-23）。",
+    "超算二期项目页：https://stic.sz.gov.cn/xxgk/ztzl/zdjsxm/content/post_8356384.html（2020-12-17，来源 深圳市科技创新委员会）。",
+    "鹏城实验室石壁龙园区项目页：https://stic.sz.gov.cn/xxgk/ztzl/zdjsxm/content/post_8365835.html（2020-12-22，来源 深圳市科技创新委员会）。",
+    "鹏城实验室自有官网 pengchenglab.ac.cn（.ac.cn）非 .gov.cn，本批仅标注不收录。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/xxgk/zzjg/xsdw/content/post_12140498.html",
+  "datePublishedBasis": "not-stated"
+}

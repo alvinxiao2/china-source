@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:taiyuan-tourism:getting-there",
+  "name": "Taiyuan — Getting There",
+  "alternateName": "太原到达方式",
+  "description": "Access to Taiyuan relies mainly on aviation, high-speed rail, expressways and urban rail. Taiyuan aviation has begun commercial operation, with international routes expanded to 13 and annual airport passenger throughput reaching 14.78 million. The second runway at Wuxiu Airport is in use. The urban road network has entered the Third Ring era, and Metro Lines 2 and 1 are running, bringing the rail system into the transfer era. On rail, preliminary work continues on the Taiyuan–Suizhou and Datong–Xi'an high-speed lines, together with the Guloufang and Qingyin–Ertuo–Taiyuan links and National Highway 108 and 208 bypasses, building a one-hour transport circle linking four cities.",
+  "text": [
+    "Taiyuan aviation has begun commercial operation, with international routes expanded to 13 and annual airport passenger throughput reaching 14.78 million; cargo and mail throughput grew 50 percent.",
+    "The East Second Ring and Northwest Second Ring opened successively, bringing the urban road network into the Third Ring era.",
+    "Metro Lines 2 and 1 began operation successively, bringing the rail system into the transfer era.",
+    "1,196 km of rural roads and tourism roads were built or upgraded, along with 46 demonstration villages and 168 upgraded villages.",
+    "The second runway at Wuxiu Airport is in official use, reconstruction of the National Highway 108 bypass has started, and planning of the Taiyuan–Suizhou high-speed line is being accelerated.",
+    "Preliminary work on the Taiyuan–Suizhou and Datong–Xi'an high-speed lines is being advanced, together with the Guloufang and Qingyin–Ertuo–Taiyuan links and National Highway 108 and 208 bypasses, to build a one-hour transport circle linking four cities."
+  ],
+  "datePublished": "2026-01-29",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "translationType": "machine",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.taiyuan.gov.cn/zfgzbg/20260129/30280713.html",
+  "sourceEn": "https://www.taiyuan.gov.cn/zfgzbg/20260129/30280713.html",
+  "isBasedOn": "https://www.taiyuan.gov.cn/zfgzbg/20260129/30280713.html",
+  "documentTitle": "太原市人民政府门户网站-2026年政府工作报告",
+  "documentTitleEn": "Taiyuan Getting There — Municipal Government Portal",
+  "documentIssuers": [
+    "太原市人民政府办公室"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：太原市人民政府办公室（《太原市人民政府门户网站-2026年政府工作报告》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "English text is a machine translation of the official Chinese page; the Chinese original prevails."
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.taiyuan.gov.cn/zfgzbg/20260129/30280713.html",
+      "name": "太原市人民政府门户网站-2026年政府工作报告"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/taiyuan-tourism/getting-there.jsonld",
+      "name": "Taiyuan — Getting There"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

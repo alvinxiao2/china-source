@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "en",
+  "identifier": "howto:en:shenzhen-education:non-shenzhen-children-enrollment-materials",
+  "name": "Materials to Be Verified for Compulsory-Education School Place Applications by Children of Persons with Non-Shenzhen Household Registration (Including Hong Kong and Macao Residents)",
+  "description": "Shenzhen Municipal Education Bureau \"Key Services > School Place Application > Primary 1 School Place Application > Preparing Application Materials\". School-age children and adolescents aged 6-15 whose parents both or one of whom hold Shenzhen household registration,or who hold a valid Shenzhen Special Economic Zone Residence Permit,may apply for a compulsory-education school place in Shenzhen;.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "The applicant prepares the following three categories of materials and submits them for verification; district education departments allocate places according to enrolment plans and points."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Household registration documents: the child's birth certificate, household register, ID card and the parents' household register and ID cards, and a valid Shenzhen Special Economic Zone Residence Permit; for children of Hong Kong/Macao residents, the permanent identity card of Hong Kong/Macao, the Mainland Travel Permit for Hong Kong and Macao Residents (Home Return Permit) and a certificate of parent-child relationship issued by a notary department must also be verified."
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Residence documents: for actual housing within the school's enrolment area, the Property Ownership Certificate, Real Estate Ownership Certificate or House Purchase Contract (including purchase payment receipts) shall be verified; for rented housing within the school's enrolment area, the housing lease registration/filing records shall be verified."
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Social insurance documents: records showing that both or one of the parents have continuously participated in social insurance in Shenzhen (pension and medical insurance) for one full year. The one full year is counted backwards from the time of application; years made up by retroactive payment are not counted."
+    }
+  ],
+  "totalTime": "Not specified in the official source; refer to the handling authority for current information",
+  "estimatedCost": "Not specified in the official source; refer to the handling authority for current information",
+  "source": "https://szeb.sz.gov.cn/home/zdyw/xwsq/xyxwsq/xyzbcl/content/post_2948385.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://szeb.sz.gov.cn/home/zdyw/xwsq/xyxwsq/xyzbcl/content/post_2948385.html",
+  "documentTitle": "非深户籍人员子女——准备报名材料（深圳市教育局）",
+  "documentTitleEn": "Children of Persons with Non-Shenzhen Household Registration - Preparing Application Materials (Shenzhen Municipal Education Bureau)",
+  "documentIssuers": [
+    "深圳市教育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市教育局 (非深户籍人员子女——准备报名材料（深圳市教育局）)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "All reachable .gov.cn endpoints in this direction are **HTTPS** (no http-only found), so no scheme field is set. *.sz.gov.cn uses wildcard DNS (a successful DNS lookup does NOT prove a site exists).",
+    "Source page dated 2025-07-07; source Shenzhen Municipal Education Bureau; section \"Key Services > School Place Application > Primary 1 School Place Application > Preparing Application Materials\".",
+    "For children of Hong Kong/Macao residents, the permanent identity card of Hong Kong/Macao, the Mainland Travel Permit for Hong Kong and Macao Residents (Home Return Permit) and a certificate of parent-child relationship issued by a notary department must also be verified (verbatim).",
+    "Children of foreign personnel accompanying them (per the district school place application guides on Shenzhen Government Online > Schools, verbatim): some districts (e.g. Luohu District) require the parents' Foreigner's Permanent Residence Permit of the PRC.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/home/zdyw/xwsq/xyxwsq/xyzbcl/content/post_2948385.html",
+  "datePublishedBasis": "not-stated"
+}

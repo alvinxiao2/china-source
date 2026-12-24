@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:taiwan-lindabei-uprising-1895",
+  "name": "林大北起义与宜兰镇压（1895年）",
+  "description": "1895年11月16日（农历除夕），林大北与林李成在宜兰一带起义，首难顶双溪，攻克瑞芳，相继下罗东、头围、礁溪，遂围宜兰。日本援军登陆苏澳，抵礁溪，林大北战败被执死。源文载，义军战死者二百余人，株连平民数百户，遭难者达三千余人。",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "林大北起义与宜兰镇压（1895年）",
+      "item": {
+        "@type": "Event",
+        "name": "林大北起义与宜兰镇压（1895年）",
+        "startDate": "1895年11月16日",
+        "location": {
+          "@type": "Place",
+          "name": "中国台湾地区宜兰顶双溪、瑞芳、罗东、头围、礁溪一带"
+        },
+        "description": "1895年11月16日（农历除夕），林大北与林李成在宜兰一带起义，首难顶双溪，攻克瑞芳，相继下罗东、头围、礁溪，遂围宜兰。日本援军登陆苏澳，抵礁溪，林大北战败被执死。源文载，义军战死者二百余人，株连平民数百户，遭难者达三千余人。",
+        "casualties": "义军战死者二百余人，遭难者达三千余人"
+      }
+    }
+  ],
+  "source": "https://tm.ncl.edu.tw/article?u=016_001_0000008683",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "library",
+  "dateChecked": "2026-12-22",
+  "reviewByDate": "2027-06-20",
+  "documentTitle": "林大北",
+  "documentTitleEn": "Lin Dabei",
+  "documentIssuers": [
+    "國家圖書館（臺灣記憶·臺灣歷史人物小傳）"
+  ],
+  "retrievedAt": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "notes": [
+    "本件依國家圖書館「臺灣記憶·臺灣歷史人物小傳」的林大北小传；死亡与遭难数字照录，未换算。"
+  ],
+  "evidence": [
+    {
+      "anchor": "是年十一月十六日，即日曆除夕日，以日軍南下，臺北空虛，相約進攻臺北城。"
+    },
+    {
+      "anchor": "義軍戰死者二百餘人，株連平民數百戶，遭難者達三千餘人。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：國家圖書館（臺灣記憶·臺灣歷史人物小傳）《林大北》（https://tm.ncl.edu.tw/article?u=016_001_0000008683）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-12-22\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://tm.ncl.edu.tw/article?u=016_001_0000008683",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tm.ncl.edu.tw/article?u=016_001_0000008683",
+      "name": "林大北"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-lindabei-uprising-1895.jsonld",
+      "name": "林大北起义与宜兰镇压（1895年）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

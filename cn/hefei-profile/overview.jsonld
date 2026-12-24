@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:hefei-profile:overview",
+  "name": "合肥市情与文旅总览",
+  "description": "合肥（安徽省）的结构化总览：市情概况、行政区划、经济、地理交通、文化遗产、代表性景区、节庆活动与交通抵达，以及外籍人士办事的本地落地信息。",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.hefei.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/hefei-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:cn:hefei-profile:administrative-divisions",
+      "name": "合肥行政区划",
+      "sourceType": "official",
+      "entityPath": "hefei-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/hefei-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:cn:hefei-profile:city-profile-intro",
+      "name": "合肥市情概况",
+      "sourceType": "official",
+      "entityPath": "hefei-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/hefei-profile/economy.jsonld",
+      "identifier": "creativework:cn:hefei-profile:economy",
+      "name": "合肥经济概况",
+      "sourceType": "official",
+      "entityPath": "hefei-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/hefei-profile/geography-transport.jsonld",
+      "identifier": "creativework:cn:hefei-profile:geography-transport",
+      "name": "合肥地理与交通",
+      "sourceType": "official",
+      "entityPath": "hefei-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/hefei-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:cn:hefei-tourism:culture-heritage",
+      "name": "合肥文化遗产",
+      "sourceType": "official",
+      "entityPath": "hefei-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/hefei-tourism/festivals-events.jsonld",
+      "identifier": "creativework:cn:hefei-tourism:festivals-events",
+      "name": "合肥节庆活动",
+      "sourceType": "official",
+      "entityPath": "hefei-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/hefei-tourism/getting-there.jsonld",
+      "identifier": "creativework:cn:hefei-tourism:getting-there",
+      "name": "合肥交通抵达",
+      "sourceType": "official",
+      "entityPath": "hefei-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/hefei-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:cn:hefei-tourism:scenic-representative",
+      "name": "合肥代表景区",
+      "sourceType": "official",
+      "entityPath": "hefei-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

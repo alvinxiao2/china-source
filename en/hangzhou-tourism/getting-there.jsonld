@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:hangzhou-tourism:getting-there",
+  "name": "Hangzhou Getting There",
+  "alternateName": "杭州交通到达",
+  "description": "Per the Hangzhou Statistics Bureau 2024 communique, Xiaoshan International Airport served 175 destinations by year-end, including 48 international cities, up 7 from the previous year. Total road mileage in the city was 16,617 kilometres, including 879 kilometres of expressways. Rail transit in operation totalled 516 kilometres, with annual metro passenger volume of 1.47 billion trips.",
+  "text": [
+    "By year-end, Xiaoshan International Airport had 175 destinations with regular flights, including 48 international cities, an increase of 7 over the previous year.",
+    "At year-end, total road mileage within the city was 16,617 kilometres, of which 879 kilometres were expressways."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://tjj.hangzhou.gov.cn/art/2025/3/20/art_1229279682_4338665.html",
+  "sourceEn": "https://tjj.hangzhou.gov.cn/art/2025/3/20/art_1229279682_4338665.html",
+  "isBasedOn": "https://tjj.hangzhou.gov.cn/art/2025/3/20/art_1229279682_4338665.html",
+  "documentTitle": "2024年杭州市国民经济和社会发展统计公报（交通）",
+  "documentTitleEn": "Hangzhou 2024 Statistical Communique (Transport section)",
+  "documentIssuers": [
+    "杭州市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：杭州市统计局（《2024年杭州市国民经济和社会发展统计公报（交通）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tjj.hangzhou.gov.cn/art/2025/3/20/art_1229279682_4338665.html",
+      "name": "2024年杭州市国民经济和社会发展统计公报（交通）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/hangzhou-tourism/getting-there.jsonld",
+      "name": "Hangzhou Getting There"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

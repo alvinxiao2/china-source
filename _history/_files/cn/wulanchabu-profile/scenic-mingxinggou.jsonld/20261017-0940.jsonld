@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-profile:scenic-mingxinggou",
+  "name": "明星沟旅游度假区",
+  "alternateName": "Mingxinggou Tourist Resort",
+  "description": "明星沟旅游度假区位于卓资县西南部大榆树乡，西北与林胡古塞生态旅游区相邻，南和二龙什台森林公园毗邻，规划总面积17平方公里、总投资5.6亿元。度假区整体规划为八个区域，形成以“一心即综合休憩区”为“启明星”、其余七个区域为“北斗七星”的空间布局意向；",
+  "text": [
+    "明星沟旅游度假区位于卓资县西南部，地处大榆树乡，西北与林胡古塞生态旅游区相邻，南和二龙什台森林公园毗邻。",
+    "明星沟旅游度假区规划总面积17平方公里,总投资5.6亿元。"
+  ],
+  "datePublished": "2025-09-08",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/jqjd/1909951.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/jqjd/1909951.html",
+  "documentTitle": "明星沟旅游度假区",
+  "documentTitleEn": "Mingxinggou Tourist Resort",
+  "documentIssuers": [
+    "卓资县政府网"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：卓资县政府网（《明星沟旅游度假区》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/jqjd/1909951.html"
+}

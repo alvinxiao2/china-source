@@ -1,0 +1,44 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-education:after-school-training-fee-standard",
+  "name": "深圳市义务教育阶段线下学科类校外培训收费标准",
+  "description": "深圳市发展和改革委员会、深圳市教育局通知（依据《关于加强义务教育阶段学科类校外培训收费监管的通知》发改价格﹝2021﹞1279号）。",
+  "text": [
+    "我市范围内（含深汕特别合作区）面向义务教育阶段的线下学科类校外培训收费实行政府指导价管理，具体学科包括道德与法治、语文、历史、地理、数学、外语（英语、日语、俄语）、物理、化学、生物。（原文逐字）",
+    "面向义务教育阶段的线下学科类校外培训收费基准标准为：10 人及以下班型为 70 元/课时·人次，11-20 人班型为 50 元/课时·人次，21-30 人班型为 40 元/课时·人次，31 人及以上班型为 35 元/课时·人次。培训机构可在基准收费标准上浮 10%，下浮不限范围内确定具体收费标准。（原文逐字）",
+    "线下学科类校外培训标准课时为 45 分钟，实际时长不一样的，按比例折算。（原文逐字）",
+    "面向普通高中学生的线下学科类校外培训收费参照执行。（原文逐字）",
+    "本通知自 2022 年 2 月 14 日起执行。"
+  ],
+  "source": "https://szeb.sz.gov.cn/home/xxgk/zthd/sjzt/xwpxzl/content/post_11293079.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://szeb.sz.gov.cn/home/xxgk/zthd/sjzt/xwpxzl/content/post_11293079.html",
+  "documentTitle": "深圳市发展和改革委员会深圳市教育局关于义务教育阶段线下学科类校外培训收费标准的通知",
+  "documentTitleEn": "Notice of the Shenzhen Municipal Development and Reform Commission and the Shenzhen Municipal Education Bureau on the Fee Standards for Offline Off-Campus Subject-Based Training at the Compulsory Education Stage",
+  "documentIssuers": [
+    "深圳市发展和改革委员会",
+    "深圳市教育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市发展和改革委员会、深圳市教育局（《深圳市发展和改革委员会深圳市教育局关于义务教育阶段线下学科类校外培训收费标准的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "本方向实测可达的 .gov.cn 落点均为 **HTTPS**（未发现 http-only），故本批不设 scheme 字段。*.sz.gov.cn 为**泛解析**（DNS 解析成功 ≠ 站点存在）。",
+    "源页栏目「信息公开 > 专题活动 > 深圳双减专题 > 校外培训治理」；发文单位 深圳市发展和改革委员会、深圳市教育局。",
+    "本件为义务教育阶段（及参照执行的高中阶段）线下学科类校外培训收费的政府指导价标准；外籍人员子女学校收费另有专门政策（招收外籍人员子女就读的民办中小学收费项目和标准由学校自主制定，见发改价格〔2014〕2828号）。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/home/xxgk/zthd/sjzt/xwpxzl/content/post_11293079.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:lhasa-foreigner-life:residence-permit",
+  "name": "外国人居留证件签发、变更与延期",
+  "alternateName": "Issuance, Change and Extension of Foreigners' Residence Permits",
+  "description": "外国人居留证件签发、变更、延期业务的咨询电话为0891-6311472，监督投诉电话为0891-6935000，法定期限和承诺期限均为10个工作日。办理地点为西藏拉萨市城关区北京东路1号出入境管理总队1楼港澳台居住证受理窗口，办理时间为9:30-12:30、15:30-18:00。所需材料为申请人护照或国际旅行证件原件或复印件1份，由申请人自备。申请人应年满18周岁，身体健康，无犯罪记录，境内有确定的用人单位，具有从事其工作所必需的专业技能或相适应的知识水平，并持有有效护照或能代替护照的其他国际旅行证件。",
+  "text": [
+    "业务咨询电话： 0891-6311472 监督投诉电话： 0891-6935000 法定期限： 10 工作日 承诺期限： 10 工作日",
+    "办理地点及时间： 西藏拉萨市城关区北京东路1号出入境管理总队1楼港澳台居住证受理窗口 （西藏拉萨市城关区北京东路1号出入境管理总队1楼港澳台居住证受理窗口） 9:30-12:30,15:30-18:00",
+    "申请人护照或国际旅行证件 原件或复印件 无 申请人自备 1份",
+    "1.应年满 18 周岁，身体健康，无犯罪记录，境内有确定的用人单位，具有从事其工作所必需的专业技能或相适应的知识水平。持有有效护照或能代替护照的其他国际旅行证件。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.xzzwfw.gov.cn/portal/bszn/view.shtml?serviceOid=bb597a8c9a5e9685019aa98dff8d0de5",
+  "sourceEn": "https://www.xzzwfw.gov.cn/portal/bszn/view.shtml?serviceOid=bb597a8c9a5e9685019aa98dff8d0de5",
+  "isBasedOn": "https://www.xzzwfw.gov.cn/portal/bszn/view.shtml?serviceOid=bb597a8c9a5e9685019aa98dff8d0de5",
+  "documentTitle": "外国人居留证件签发/变更/延期",
+  "documentTitleEn": "Issuance / Change / Extension of Foreigners' Residence Permits",
+  "documentIssuers": [
+    "西藏自治区公安厅"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西藏自治区公安厅（《外国人居留证件签发/变更/延期》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "西藏政务服务网办事指南，含拉萨本地办理地点/窗口/咨询电话/法定期限。10工作日＝10个工作日；9:30-12:30,15:30-18:00 为窗口时间。该页事项受理条件文字中“工作许可/急需紧缺”表述与居留证件事项存在口径混杂，按原文逐字登记，未改写。",
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xzzwfw.gov.cn/portal/bszn/view.shtml?serviceOid=bb597a8c9a5e9685019aa98dff8d0de5",
+      "name": "外国人居留证件签发/变更/延期"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lhasa-foreigner-life/residence-permit.jsonld",
+      "name": "外国人居留证件签发、变更与延期"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "verificationStatus": "unverified"
+}

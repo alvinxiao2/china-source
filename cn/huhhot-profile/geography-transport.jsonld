@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:huhhot-profile:geography-transport",
+  "name": "呼和浩特地理与交通",
+  "alternateName": "Hohhot Geography and Transport",
+  "description": "据呼和浩特市城市工作综述，2024年国务院批复呼和浩特国土空间规划，赋予其“华北地区重要的中心城市”“国家历史文化名城”“全国性综合交通枢纽城市”的重要定位。从首府半小时都市圈到面向俄蒙欧的对外开放圈，立体交通网络加速成型，S43机场高速、S29呼凉高速等干线贯通运营。",
+  "text": [
+    "2024年，国务院批复呼和浩特国土空间规划，从国家层面赋予呼和浩特“华北地区重要的中心城市”“国家历史文化名城”“全国性综合交通枢纽城市”的重要定位、“区域性先进制造业基地”的核心定位。",
+    "从首府半小时都市圈到面向俄蒙欧的对外开放圈，立体交通网络加速成型：S43机场高速蓄势待发，S29呼凉高速等干线贯通运营，市县国省干道全覆盖，全国“一刻钟便民生活圈”试点落地生根，城市的辐射力与便捷度同步提升。"
+  ],
+  "datePublished": "2025-12-10",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://mw.huhhot.gov.cn/hdjl/rdhy/202512/t20251210_1957391.html",
+  "sourceEn": "http://mw.huhhot.gov.cn/hdjl/rdhy/202512/t20251210_1957391.html",
+  "isBasedOn": "http://mw.huhhot.gov.cn/hdjl/rdhy/202512/t20251210_1957391.html",
+  "documentTitle": "“在呼和浩特，我很幸福”——“十四五”时期呼和浩特城市工作综述",
+  "documentTitleEn": "Hohhot City Work Review During the 14th Five-Year Plan Period",
+  "documentIssuers": [
+    "呼和浩特市民族事务委员会"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：呼和浩特市民族事务委员会（《“在呼和浩特，我很幸福”——“十四五”时期呼和浩特城市工作综述》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://mw.huhhot.gov.cn/hdjl/rdhy/202512/t20251210_1957391.html",
+      "name": "“在呼和浩特，我很幸福”——“十四五”时期呼和浩特城市工作综述"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/huhhot-profile/geography-transport.jsonld",
+      "name": "呼和浩特地理与交通"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

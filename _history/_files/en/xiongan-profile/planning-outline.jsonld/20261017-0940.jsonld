@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-profile:planning-outline",
+  "name": "Outline of the Hebei Xiongan New Area Plan",
+  "alternateName": "河北雄安新区规划纲要",
+  "description": "Issued by the CPC Hebei Provincial Committee and the Hebei Provincial People's Government in April 2018. The Outline has ten chapters:General Requirements;Building a Scientific and Reasonable Spatial Layout;Shaping the Urban Style of the New Era;Creating a Beautiful Natural Ecological Environment;Developing High-End and High-Tech Industries;Providing High-Quality Shared Public Services;Building a Fast and Efficient Transportation Network;Building a Green and Smart New City;.",
+  "text": [
+    "Outline of the Hebei Xiongan New Area Plan (CPC Hebei Provincial Committee and Hebei Provincial People's Government, April 2018)",
+    "Promoting the coordinated development of the Beijing-Tianjin-Hebei region by relieving Beijing of non-capital functions as the \"bull's nose,\" and building Xiongan New Area to a high standard with high-level planning.",
+    "Contents: Foreword; Chapter 1 General Requirements; Chapter 2 Building a Scientific and Reasonable Spatial Layout; Chapter 3 Shaping the Urban Style of the New Era; Chapter 4 Creating a Beautiful Natural Ecological Environment; Chapter 5 Developing High-End and High-Tech Industries; Chapter 6 Providing High-Quality Shared Public Services; Chapter 7 Building a Fast and Efficient Transportation Network; Chapter 8 Building a Green and Smart New City; Chapter 9 Building a Modern Urban Security System; Chapter 10 Ensuring the Orderly and Effective Implementation of the Plan; Appendix: major planning indicators; attached maps."
+  ],
+  "datePublished": "2018-04-21",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/2018-04/21/c_129855813.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2018-04/21/c_129855813.htm",
+  "documentTitle": "河北雄安新区规划纲要",
+  "documentTitleEn": "Outline of the Hebei Xiongan New Area Plan",
+  "documentIssuers": [
+    "CPC Hebei Provincial Committee",
+    "Hebei Provincial People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: CPC Hebei Provincial Committee; Hebei Provincial People's Government (\"河北雄安新区规划纲要\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "The source page is the first page of the 11-page serial of the Outline of the Hebei Xiongan New Area Plan; this item consolidates the pages into one and does not list them page by page."
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/2018-04/21/c_129855813.htm"
+}

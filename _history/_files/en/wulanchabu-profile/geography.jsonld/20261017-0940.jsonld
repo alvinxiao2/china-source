@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:geography",
+  "name": "Physical Geography",
+  "alternateName": "自然地理",
+  "description": "The Physical Geography section page of Ulanqab,with its long text embedded directly in the section page,containing geology and landforms plus climate and meteorology. Geomorphologically,from north to south the area consists of the Inner Mongolia Plateau,the Ulanqab Hills,the Yinshan Mountains and hilly tablelands;it is 458 kilometers from east to west and 442 kilometers from north to south.",
+  "text": [
+    "1. Geology and landforms",
+    "Ulanqab lies in the central part of the Inner Mongolia Autonomous Region, stretching 458 kilometers from east to west and 442 kilometers from north to south, with a total area of 54,500 square kilometers. The landforms are diverse, and from north to south are mainly composed of four parts: the Inner Mongolia Plateau, the Ulanqab Hills, the Yinshan Mountains and hilly tablelands. The Huitengliang, the eastern section of the Daqing Mountains belonging to the Yinshan range, lies across the middle, at an altitude of 1,595–2,150 meters, while the Manhan, Matou and Sumu mountains, branches of the Daqing Mountains, wind through the southeastern part of the territory. By convention, the part south of the Daqing Mountains is called the Qianshan (front-mountain) area and the part north of it the Houshan (rear-mountain) area. The Qianshan area has complex terrain, rolling hills and crisscrossing gullies with occasional high mountains, at an average altitude of 1,152–1,321 meters; the highest point in Ulanqab, the main peak of Sumu Mountain, is 2,349 meters above sea level. In the north, hills alternate with intermountain basins and plains of varying size; the southernmost part is loess hills.",
+    "2. Climate and meteorology",
+    "Ulanqab lies between 40 and 44 degrees north latitude, in the middle temperate zone, and belongs to a continental monsoon climate region. Its special geographical conditions have formed special climatic features. Its average summer temperature is rarely and markedly lower than that of all surrounding areas (including areas to its north), and the average temperature of the hottest month is generally below 20°C, making it extremely suitable for summer holidays; it is one of the two best summer-climate areas in China (the other being the Yunnan-Guizhou Plateau, around Bijie, Qujing and Kunming). The city's average annual precipitation is 250–430 millimeters, 60%–70% of which falls in summer; therefore Ulanqab's summers are cool and humid, and with the air fresh and almost pollution-free, it has been named the \"Summer Resort Capital of the Chinese Grasslands\" by the Chinese Meteorological Society."
+  ],
+  "datePublished": "2026-03-30",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/zrdl/index.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zrdl/index.html",
+  "documentTitle": "自然地理",
+  "documentTitleEn": "Physical Geography",
+  "documentIssuers": [
+    "Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: Ulanqab Municipal People's Government (\"自然地理\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; the official original prevails.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "Page title taken from the section name because the page's <meta name=\"ArticleTitle\"> is absent (the site-wide <title> is a template value, \"乌兰察布市人民政府\")."
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/zrdl/index.html"
+}

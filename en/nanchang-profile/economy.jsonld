@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:nanchang-profile:economy",
+  "name": "Nanchang Economy",
+  "alternateName": "南昌经济概况",
+  "description": "According to the Nanchang Statistics Bureau's analysis of economic performance in 2025, the city's gross domestic product in 2025 was 814.169 billion yuan, up 4.7% at constant prices, with value added of 26.168 billion yuan in the primary industry, 338.113 billion yuan in the secondary industry and 449.888 billion yuan in the tertiary industry. Value added of industries above designated size grew 7.0%, and total retail sales of consumer goods reached 292.178 billion yuan, up 2.6%.",
+  "text": [
+    "According to the unified accounting results for gross regional product, in 2025 the city's gross domestic product reached 814.169 billion yuan, a new milestone, growing 4.7% at constant prices over the previous year. Value added was 26.168 billion yuan in the primary industry, up 3.2%; 338.113 billion yuan in the secondary industry, up 5.5%; and 449.888 billion yuan in the tertiary industry, up 4.2%.",
+    "Value added of industries above designated size across the city grew 7.0% over the previous year. By economic type, shareholding enterprises grew 6.9%, enterprises with foreign, Hong Kong, Macao and Taiwan investment grew 8.5%, and private enterprises grew 14.3%."
+  ],
+  "datePublished": "2026-01-26",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nc.gov.cn/ncszf/tjfx1/202601/05e40bffc5dd429aac122f372223620f.shtml",
+  "sourceEn": "https://www.nc.gov.cn/ncszf/tjfx1/202601/05e40bffc5dd429aac122f372223620f.shtml",
+  "isBasedOn": "https://www.nc.gov.cn/ncszf/tjfx1/202601/05e40bffc5dd429aac122f372223620f.shtml",
+  "documentTitle": "2025年全市经济总量实现新突破 高质量发展取得新成效",
+  "documentTitleEn": "Nanchang's Economic Aggregate Breaks New Ground in 2025",
+  "documentIssuers": [
+    "南昌市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南昌市统计局（《2025年全市经济总量实现新突破 高质量发展取得新成效》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nc.gov.cn/ncszf/tjfx1/202601/05e40bffc5dd429aac122f372223620f.shtml",
+      "name": "2025年全市经济总量实现新突破 高质量发展取得新成效"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanchang-profile/economy.jsonld",
+      "name": "Nanchang Economy"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:ssq-chanye",
+  "name": "深圳市深汕特别合作区产业",
+  "alternateName": "Industry of the Shenzhen-Shanwei Special Cooperation Zone",
+  "description": "深汕特别合作区产业以新能源汽车产业为主导支撑，以新能源储能产业、材料产业、智能制造机器人产业为辅助配套，形成“一主三辅”产业集群布局，并围绕广东省20个战略性产业集群和深圳市“20+8”产业集群布局推进。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市深汕特别合作区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "产业集群",
+      "value": "“一主三辅”：新能源汽车（主导）；新能源储能、材料、智能制造机器人（辅助）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "陆域面积",
+      "value": "460.41 平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "海岸线长",
+      "value": "69.8 公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "海域面积",
+      "value": "1802.03 平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖",
+      "value": "鹅埠、小漠、赤石、鲘门四镇；行政村34个、社区5个、自然村187个"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "户籍人口",
+      "value": "8.15 万人"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "实际管理人口",
+      "value": "13.63 万人"
+    }
+  ],
+  "source": "https://www.szss.gov.cn/sstbhzq/cs/zjss/ssgk/content/post_12770491.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szss.gov.cn/sstbhzq/cs/zjss/ssgk/content/post_12770491.html",
+  "documentTitle": "深汕概况",
+  "documentTitleEn": "Shenzhen-Shanwei Special Cooperation Zone Overview",
+  "documentIssuers": [
+    "深圳市深汕特别合作区党政办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市深汕特别合作区党政办公室（《深汕概况》 https://www.szss.gov.cn/sstbhzq/cs/zjss/ssgk/content/post_12770491.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "产业集群定位、面积、行政区划与人口取自深汕特别合作区「深汕概况」页，逐字转写；产业动态条目与日期取自深汕网「走进深汕 > 产业信息」页。"
+  ],
+  "isBasedOn": "https://www.szss.gov.cn/sstbhzq/cs/zjss/ssgk/content/post_12770491.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szss.gov.cn/sstbhzq/cs/zjss/ssgk/content/post_12770491.html",
+      "name": "深汕概况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ssq-chanye.jsonld",
+      "name": "深圳市深汕特别合作区产业"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,258 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:guangdong-massacres-list",
+  "name": "侵华日军在广东制造的惨案名录（部分）",
+  "description": "抗日战争纪念网《日寇暴行：1938年1月—1944年4月日军在广东省的暴行》一文所列日军在广东制造的惨案，按该文小标题逐案收录，共 10 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是广东全省的完整统计。",
+  "numberOfItems": 10,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "日机轰炸广州",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸广州",
+        "startDate": "1938年初",
+        "location": {
+          "@type": "Place",
+          "name": "广东省广州市"
+        },
+        "description": "从1937年七七事变到1938年10月日军入侵广州前，日机对广州进行56次狂轰滥炸；仅1938年初，日军飞机对广州连续进行10多天轰炸，广州人民被炸死7000多人，大量商店和居民住宅被炸毁。",
+        "casualties": "炸死7000多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "三灶岛大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "三灶岛大屠杀",
+        "startDate": "1938年1月17日",
+        "location": {
+          "@type": "Place",
+          "name": "广东省珠海市三灶岛"
+        },
+        "description": "1938年1月17日，日军6000多人在三灶岛莲塘湾登陆，平毁村庄修建机场。农历三月十二日洗劫鱼弄村，386人遭枪杀；十三日烧毁上表、定家湾等36座村庄和164艘渔船；十四日将抓来的男女老少2000多人分处殴打和集体枪杀。沦陷8年中被日军杀害2891人，饿死3500多人，另有从朝鲜、台湾以及万山、横琴等地抓来建飞机场的3000多名民工被秘密处死。",
+        "casualties": "死难2891人，饿死3500多人；另有建机场民工3000多人被秘密处死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "黄华塘惨案",
+      "item": {
+        "@type": "Event",
+        "name": "黄华塘惨案",
+        "startDate": "1938年5月",
+        "location": {
+          "@type": "Place",
+          "name": "广东省广州市东山区黄华塘"
+        },
+        "description": "1938年5月一个夜晚，日机夜袭黄华塘，将全村炸为平地，居民被炸死100多人。一户徐姓8口之家有7人中弹身亡。1946年村民在被炸地点刻石立碑，上刻“血泪洒黄华”。",
+        "casualties": "炸死100多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "南澳岛惨案",
+      "item": {
+        "@type": "Event",
+        "name": "南澳岛惨案",
+        "startDate": "1938年夏",
+        "location": {
+          "@type": "Place",
+          "name": "广东省南澳岛"
+        },
+        "description": "1938年夏日军在飞机、大炮掩护下登陆南澳岛，实行“三光”和“封海”政策，仅隆东、隆西二乡被烧毁房屋3900多间、竹排渔船462只。前江一次大屠杀杀害民众334人，其中86名妇女大都是在被奸淫未遂或强奸后被杀；另有7名妇女被掠到后江用刺刀刺死。全岛渔民被杀2000人以上，渔船被毁1000余艘，仅两万余人的岛上出现难民6700多人、孤儿难童800多人。",
+        "casualties": "前江大屠杀杀害334人；全岛渔民被杀2000人以上"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "日机轰炸电白",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸电白",
+        "startDate": "1939年农历九月二十八日",
+        "location": {
+          "@type": "Place",
+          "name": "广东省电白县城"
+        },
+        "description": "1939年农历九月二十八日中午，日军多架飞机对电白县城低空盘旋轰炸，一面机枪扫射一面投弹，许多房屋被炸毁，100多居民被炸死炸伤。",
+        "casualties": "100多居民被炸死炸伤"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "惠州惨案",
+      "item": {
+        "@type": "Event",
+        "name": "惠州惨案",
+        "startDate": "1938年10月12日-1945年1月14日",
+        "location": {
+          "@type": "Place",
+          "name": "广东省惠州市"
+        },
+        "description": "1938年10月12日日军在大亚湾登陆，次日入侵惠州，纵火烧毁水东街和坊下街商业区。1941年5月3日第二次入侵，在蓬瀛村屠杀村民和城内避难者400多人，城内商店住宅被烧毁占全市八九成。1942年第三次入侵，历时3天大屠杀，抓到男人活埋、见小孩刺死、捆绑丢入东江淹死，这次杀害3000多人。1945年1月14日第四次入侵，又有四五百居民惨遭杀害。",
+        "casualties": "1941年屠杀400多人；1942年杀害3000多人；1945年四五百人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "汕头金沙乡惨案",
+      "item": {
+        "@type": "Event",
+        "name": "汕头金沙乡惨案",
+        "startDate": "1939年",
+        "location": {
+          "@type": "Place",
+          "name": "广东省汕头市郊金沙乡"
+        },
+        "description": "1939年日军侵占汕头市郊金沙乡，将50多名农民用铁丝穿过掌心联成一串用军刀挑死，当天就有300名村民惨死。还有700多名青壮年被抓夫送往海南岛、菲律宾等地当劳工。这个7000多人口的大乡抗战期间被屠杀800多人、被抓走逼走900多人，抗战胜利时只剩3500多人。",
+        "casualties": "当天300名村民被杀；抗战期间屠杀800多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "日军在潮阳海门镇的暴行",
+      "item": {
+        "@type": "Event",
+        "name": "日军在潮阳海门镇的暴行",
+        "startDate": "1939年农历七月初七",
+        "location": {
+          "@type": "Place",
+          "name": "广东省潮阳县海门镇"
+        },
+        "description": "1939年农历七月初七日军侵入潮阳县海门镇，为害3年半。全镇被烧毁民房1400多间、渔船467艘，被砍头140多人，被活埋570多人，活活饿死17000多人，流浪外地15000多人。日军封锁海港，渔船不得出海，饿毙路尸横街塞巷。",
+        "casualties": "被砍头140多人，被活埋570多人，饿死17000多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "日军在遂溪岭头村的暴行",
+      "item": {
+        "@type": "Event",
+        "name": "日军在遂溪岭头村的暴行",
+        "startDate": "1943年3月",
+        "location": {
+          "@type": "Place",
+          "name": "广东省遂溪县岭头村"
+        },
+        "description": "1942年冬日军在遂溪县岭头村附近修飞机场，在附近村庄实行“三光”，800多间民房被烧毁，1000多名青壮年被抓去修机场，并在岭头村坎沟设“万人坑”，每完成一项工事就残杀一批劳工。1943年3月，平塘村和邻村80多名农民被抓去修机场，当天傍晚全被押至万人坑用机枪扫射。",
+        "casualties": "80多人被机枪扫射杀害"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "广州牛山万人坑",
+      "item": {
+        "@type": "Event",
+        "name": "广州牛山万人坑",
+        "startDate": "1938年-1945年",
+        "location": {
+          "@type": "Place",
+          "name": "广东省广州市黄埔区文冲乡牛山"
+        },
+        "description": "牛山为日军侵占广州期间屠杀中国同胞的刑场，原为清朝牛山炮台炮坑。1938年至1945年日军在此杀害中国同胞1万多人，故称“万人坑”。1939年农历正月初一，日军一次杀害无辜百姓280多人。",
+        "casualties": "杀害1万多人；1939年农历正月初一一次杀害280多人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-676-137993.html",
+  "datePublished": "2023-10-06",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-676-137993.html",
+  "documentTitle": "日寇暴行：1938年1月—1944年4月日军在广东省的暴行",
+  "documentTitleEn": "Japanese Atrocities in Guangdong Province, January 1938 - April 1944",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本件按源文小标题逐案收录，共 10 条；源文为《侵华日军暴行总录》广东部分，属媒体转载综述，不是广东全省惨案的完整统计。",
+    "数字与表述照源文串写，未换算、未合计；源文“惠州惨案”一节按四次入侵分述，合并为 1 条并保留各次数字。",
+    "开头“日机轰炸广州”一节无小标题但给出时间、地点与死难数（1938年初，广州，炸死7000多人），单独立条；三灶岛一节同。",
+    "未给死难数字的段落（如沦陷后广州市区人口由130万降至40万左右）不立条。"
+  ],
+  "evidence": [
+    {
+      "anchor": "广州人民被炸死7000多人"
+    },
+    {
+      "anchor": "386人遭枪杀"
+    },
+    {
+      "anchor": "被日军杀害的我国同胞2891人，饿死3500多人"
+    },
+    {
+      "anchor": "居民被炸死100多人"
+    },
+    {
+      "anchor": "前江的一次大屠杀中就杀害民众334人"
+    },
+    {
+      "anchor": "100多居民被炸死炸伤"
+    },
+    {
+      "anchor": "蓬瀛村屠杀村民和城内的避难者400多人"
+    },
+    {
+      "anchor": "这次杀害的就有3000多人"
+    },
+    {
+      "anchor": "当天，就有300名村民惨死在日军屠刀之下"
+    },
+    {
+      "anchor": "被砍头的有140多人，被活埋的有570多人，活活饿死的有17000多人"
+    },
+    {
+      "anchor": "80多人全被押至万人坑"
+    },
+    {
+      "anchor": "日军在此杀害中国同胞1万多人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《日寇暴行：1938年1月—1944年4月日军在广东省的暴行》（2023-10-06）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-676-137993.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-676-137993.html",
+      "name": "日寇暴行：1938年1月—1944年4月日军在广东省的暴行"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/guangdong-massacres-list.jsonld",
+      "name": "侵华日军在广东制造的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

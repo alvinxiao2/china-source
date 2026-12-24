@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-industry:gxj-normative-documents-list",
+  "name": "深圳市工业和信息化局规范性文件目录",
+  "description": "深圳市工业和信息化局规范性文件查询页，列出全部规范性文件的文号、标题、状态、生效日期、有效期与截止日期（含现行有效、失效、废止）。",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "《深圳市工业和信息化局优质中小企业梯度培育管理实施细则》（2025年修订版）（深工信规〔2025〕8号）",
+      "description": "现行有效，2025年10月11日生效，有效期5年，截止2030年10月10日。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "深圳市工业和信息化局科技型企业孵化器管理办法（深工信规〔2025〕10号）",
+      "description": "现行有效，2026年1月10日生效，有效期5年，截止2031年1月9日。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "深圳市工业和信息化局打造人工智能先锋城市项目扶持计划操作规程（2026年修订版）（深工信规〔2026〕1号）",
+      "description": "现行有效，2026年5月1日生效，截止2027年6月30日。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "深圳市工业和信息化局高端装备产业发展扶持计划操作规程（深工信规〔2025〕7号）",
+      "description": "现行有效，2025年8月17日生效，截止2029年3月19日。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "深圳市工业和信息化产业发展专项资金管理办法（深工信规〔2025〕6号）",
+      "description": "现行有效，2025年8月2日生效，有效期5年，截止2030年8月1日。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "深圳市工业和信息化局优质中小企业梯度培育管理实施细则（深工信规〔2022〕7号）",
+      "description": "已废止，2022年12月1日生效，原有效期5年至2027年12月1日。"
+    }
+  ],
+  "source": "https://gxj.sz.gov.cn/xxgk/xxgkml/zcfgjzcjd/gfxwjcx/content/post_8981615.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://gxj.sz.gov.cn/xxgk/xxgkml/zcfgjzcjd/gfxwjcx/content/post_8981615.html",
+  "documentTitle": "深圳市工业和信息化局规范性文件目录",
+  "documentTitleEn": "Catalogue of Normative Documents of the Shenzhen Municipal Bureau of Industry and Information Technology",
+  "documentIssuers": [
+    "深圳市工业和信息化局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市工业和信息化局（《深圳市工业和信息化局规范性文件目录》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页信息提供日期 2026-04-30；为动态查询页，条目随时间更新，以上为页面所列代表条目（照源页逐字）。",
+    "本件 itemListElement 为代表条目，非全量；全量请以源页实时列表为准。"
+  ],
+  "isBasedOn": "https://gxj.sz.gov.cn/xxgk/xxgkml/zcfgjzcjd/gfxwjcx/content/post_8981615.html",
+  "datePublishedBasis": "not-stated"
+}

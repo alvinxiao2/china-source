@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "en",
+  "identifier": "howto:en:shenzhen-immigration:residence-permit-guide",
+  "name": "Service Guide on Issuance, Extension, Change and Reissuance of Residence Permits for Foreigners",
+  "description": "National Immigration Administration's Service Guide on Issuance, Extension, Change and Reissuance of Residence Permits for Foreigners.Scope: applying for a foreigner residence permit.Legal basis: Exit and Entry Administration Law of the PRC and the Regulations of the PRC on the Administration of the Entry and Exit of Foreigners.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Application: a foreigner applying for a residence permit or its extension, change or reissuance shall do so in person at a public security exit-entry administration organ; for high-level talent and urgently needed specialists required by the State, and for those under 16 or over 60 or mobility-impaired due to illness, the application may be made by the inviting entity/person, a relative of the applicant, or a relevant specialised service agency."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Acceptance: materials shall be collected once and content reviewed once; where the application meets the acceptance conditions, it is accepted and an acceptance receipt is issued (valid for no more than 15 working days from acceptance); where formalities or materials are incomplete, the applicant is informed at one time of the formalities to be completed and materials to be supplemented."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Review: the exit-entry administration organ verifies the truthfulness of the application grounds through interview, telephone enquiry, on-site investigation, etc., and confirms the applicant's foreign nationality; if the applicant fails to attend an interview within the agreed time without justified reason, the document may lawfully not be issued."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Decision: where conditions and standards are met, the deciding authority makes a decision granting the administrative licence and issues the corresponding category of residence permit."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Time limit: the acceptance receipt is valid for no more than 15 working days from acceptance."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Delivery of result: the approved residence permit must be collected in person by the applicant with the acceptance receipt at the public security exit-entry administration organ."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Valid passport or other international travel document"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Completed foreigner visa document application form"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "One photo meeting the standard of the Guidelines for Photographing Exit-Entry Document Photographs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Supporting materials related to the application grounds"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "For a residence permit valid over 1 year: a health certificate issued by the local health and quarantine department or a health/medical department at or above the county level"
+    }
+  ],
+  "totalTime": "Not specified in the official source (acceptance-receipt validity is given in each guide); refer to the processing authority for current information",
+  "estimatedCost": "Not specified in the official source; refer to the processing authority for current information",
+  "source": "https://s.nia.gov.cn/mps/bszy/wgrcrj/sqwgrjlzj/201903/t20190313_1007.html",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "candidateDate": "2019-03",
+  "candidateDateNote": "Derived from the source URL; date not found on the source page (unverified)",
+  "sourceEn": "https://s.nia.gov.cn/mps/bszy/wgrcrj/sqwgrjlzj/201903/t20190313_1007.html",
+  "documentTitle": "外国人居留证件签发、延期、换发、补发服务指南（国家移民管理局）",
+  "documentTitleEn": "Service Guide on Issuance, Extension, Change and Reissuance of Residence Permits for Foreigners (National Immigration Administration)",
+  "documentIssuers": [
+    "国家移民管理局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-11",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 国家移民管理局 (外国人居留证件签发、延期、换发、补发服务指南（国家移民管理局）)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "In this direction all reachable .gov.cn endpoints are reachable over HTTPS (no http-only found), so no scheme field is set.",
+    "Permit durations (verbatim): Employment - high-level foreign talent, urgently needed specialists and investors may be issued a permit of not more than 5 years; persons working in units with a good credit record not more than 2 years; others not more than 1 year. Study - issued for the study period noted by the school. Journalist - not more than 1 year. Family reunion - not more than 3 years for those under 18 and over 60, not more than 2 years for others. Private affairs - not more than 1 year (not more than 3 years for foster foreign children and foreign nationals of Chinese origin over 60 who have purchased property in China).",
+    "A foreigner applying for a residence permit valid over 1 year shall submit a health certificate issued by the local health and quarantine department or a health/medical department at or above the county level, as prescribed.",
+    "Attachment download: Foreigner Visa Document Application Form (provided on the source page); the appendix includes a flowchart for the issuance of foreigner residence permits.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://s.nia.gov.cn/mps/bszy/wgrcrj/sqwgrjlzj/201903/t20190313_1007.html",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified"
+}

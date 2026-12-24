@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-profile:foreign-crossborder-services",
+  "name": "Xiongan New Area: Facilitating Cross-Border Movement and Work/Life Convenience",
+  "alternateName": "Xiongan New Area: Facilitating Cross-Border Movement and Work/Life Convenience (Exit-Entry Service Hall; Work Permit & Residence Permit)",
+  "description": "Xiongan's implementation plan for deepening service-trade pilot reform proposes a high-standard exit-entry service hall with cross-level one-window processing, and implementation of national policies on residence/entry for high-level foreign talent and on integrating foreigners' work permits and work-type residence permits to facilitate employment in the New Area.",
+  "text": [
+    "The 'Implementation Plan' proposes establishing a high-standard exit-entry service hall in the new area to achieve cross-level 'one-window' processing.",
+    "Create the conditions to implement the various stay-and-residence policies for high-level foreign talent and exit-entry facilitation measures needed for the new area's high-quality development, implement the relevant arrangements of national ministries and commissions on integrating foreign nationals' work permits and work-type residence permits, and facilitate foreign nationals' employment in the new area."
+  ],
+  "datePublished": "2021-07-27",
+  "source": "https://www.xiongan.gov.cn/2021-07/27/c_1211261790.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2021-07/27/c_1211261790.htm",
+  "documentTitle": "【雄安之声】雄安新区促进人员跨境流动和工作生活便利",
+  "documentTitleEn": "[Voice of Xiongan] Xiongan New Area Facilitates Cross-Border Movement and Work/Life Convenience",
+  "documentIssuers": [
+    "中共河北雄安新区工作委员会",
+    "河北雄安新区管理委员会"
+  ],
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "retrievedAt": "2026-10-10",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：China Xiongan Official Website (source text in Chinese; this is a non-official translation)\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "新区出入境办事大厅“一窗通办”",
+      "anchor": "高标准设立新区出入境办事大厅，实现跨层级“一窗通办”。"
+    },
+    {
+      "fact": "整合外国人工作许可与工作类居留许可",
+      "anchor": "贯彻落实国家部委关于整合外国人工作许可和工作类居留许可工作的相关部署，便利外国人来新区就业。"
+    }
+  ],
+  "notes": [
+    "发布为2021-07-27，系《全面深化服务贸易创新发展试点实施方案》介绍稿；具体办事指南/窗口清单以新区政务服务平台最新发布为准（列入缺口）。",
+    "河北为2026-03-20起外国人旅馆以外住宿登记网上办理试点省份之一，2026-09-21起全国推广（见 APEC 住宿登记件）。"
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Relevant national systems",
+      "value": "Foreigner's Work Permit in China: processed by the human resources and social security department / foreign experts administration department in accordance with the Service Guide (Interim) (fuwu.most.gov.cn)"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/2021-07/27/c_1211261790.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/2021-07/27/c_1211261790.htm",
+      "name": "【雄安之声】雄安新区促进人员跨境流动和工作生活便利"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/foreign-crossborder-services.jsonld",
+      "name": "Xiongan New Area: Facilitating Cross-Border Movement and Work/Life Convenience"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

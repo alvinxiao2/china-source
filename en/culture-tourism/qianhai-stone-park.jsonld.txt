@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "identifier": "place:en:culture-tourism:qianhai-stone-park",
+  "inLanguage": "en",
+  "name": "Qianhai Stone Park",
+  "description": "Qianhai Stone Park covers about 84,600 square metres and has witnessed the vigorous growth of the Qianhai Free Trade Zone. On 7 December 2012,General Secretary Xi Jinping stood before this huge rock and issued the call to relaunch reform and opening-up;.",
+  "address": "Qianwan 2nd Rd., Qianhai Free Trade Cooperation Zone, Nanshan District, Shenzhen, Guangdong Province",
+  "openingHours": "6:00-23:00",
+  "source": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12595655.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12595655.html",
+  "documentTitle": "Qianhai Stone Park",
+  "documentTitleEn": "Qianhai Stone Park",
+  "alternateName": "前海石公园",
+  "documentIssuers": [
+    "Urban Management and Comprehensive Law Enforcement Bureau of Shenzhen Municipality"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Urban Management and Comprehensive Law Enforcement Bureau of Shenzhen Municipality (\"Qianhai Stone Park\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12595655.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12595655.html",
+      "name": "Qianhai Stone Park"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/qianhai-stone-park.jsonld",
+      "name": "Qianhai Stone Park"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

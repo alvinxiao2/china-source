@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-profile:global-governance-forum",
+  "name": "2026全球治理论坛（雄安）",
+  "alternateName": "2026 Global Governance Forum (Xiongan)",
+  "description": "2026全球治理论坛（雄安）将于2026年10月下旬在河北雄安新区举办，由中国人民外交学会主办，外交学会正在与河北省、雄安新区等密切协作推进筹备。背景：2026年5月，中共中央政治局委员、外交部长王毅在纽约出席「全球治理之友小组」会议时表示，今年秋天，中方将在雄安举办「全球治理论坛」。",
+  "text": [
+    "新华社北京9月23日电（记者马卓言）记者23日从中国人民外交学会了解到，2026全球治理论坛（雄安）将于今年10月下旬在河北雄安新区举办，外交学会作为主办单位正在与河北省、雄安新区等密切协作，紧锣密鼓推进论坛筹备工作。"
+  ],
+  "datePublished": "2026-09-23",
+  "sourceLanguage": "zh-Hans",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.yidaiyilu.gov.cn/p/0879SQ1I.html",
+  "sourceEn": "https://www.yidaiyilu.gov.cn/p/0879SQ1I.html",
+  "documentTitle": "2026全球治理论坛（雄安）将于10月下旬举办",
+  "documentTitleEn": "2026 Global Governance Forum (Xiongan) to be held in late October",
+  "documentIssuers": [
+    "中国人民外交学会"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "sourceType": "official",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国人民外交学会（《2026全球治理论坛（雄安）将于10月下旬举办》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "议程待更新",
+    "事件驱动，非长期内容"
+  ],
+  "isBasedOn": "https://www.yidaiyilu.gov.cn/p/0879SQ1I.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.yidaiyilu.gov.cn/p/0879SQ1I.html",
+      "name": "2026全球治理论坛（雄安）将于10月下旬举办"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/global-governance-forum.jsonld",
+      "name": "2026全球治理论坛（雄安）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

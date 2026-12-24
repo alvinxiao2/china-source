@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-industry:population-communique-2025",
+  "name": "Ulanqab Communique on Main Data of the Resident Population 2025",
+  "alternateName": "2025年乌兰察布市常住人口主要数据公报",
+  "description": "The communique on main data of the resident population in 2025 released by the Ulanqab Municipal Bureau of Statistics on April 21, 2026.According to the 2025 national 1% population sample survey, the city sampled 272 survey blocks covering 193 gacha villages (neighborhood committees) and registered over 10,000 households and more than 24,000 people.",
+  "text": [
+    "At the end of 2025, the city's permanent resident population was 1,557,000, a decrease of 23,700 from 2024, down 1.50%.",
+    "At the end of 2025, among the city's permanent resident population, the urban population was 997,500, an increase of 700 from 2024; the rural population was 559,500, a decrease of 24,400 from 2024. The urbanization rate of the permanent resident population was 64.07%, up 1.01 percentage points from 2024."
+  ],
+  "datePublished": "2026-04-21",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "dataYear": 2025,
+  "source": "https://www.wulanchabu.gov.cn/tjgb1/1957297.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/tjgb1/1957297.html",
+  "documentTitle": "2025年乌兰察布市常住人口主要数据公报",
+  "documentTitleEn": "Ulanqab Communique on Main Data of the Resident Population 2025",
+  "documentIssuers": [
+    "乌兰察布市统计局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 乌兰察布市统计局 (\"2025年乌兰察布市常住人口主要数据公报\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "全市共抽取272个调查小区",
+      "anchor": "全市共抽取272个调查小区"
+    },
+    {
+      "fact": "比2024年减少2.37万人",
+      "anchor": "比2024年减少2.37万人"
+    }
+  ],
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "汇总口径，非企业名册 —— 公报为常住人口总量/结构汇总数据，不含人口名册。"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/tjgb1/1957297.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/tjgb1/1957297.html",
+      "name": "2025年乌兰察布市常住人口主要数据公报"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/population-communique-2025.jsonld",
+      "name": "Ulanqab Communique on Main Data of the Resident Population 2025"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,202 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:hubei-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Hubei (Partial List)",
+  "description": "Massacres committed by the Japanese invading army in Hubei listed in the article \"Record of Japanese Atrocities: Japanese Atrocities in Hubei Province, September 1937 - April 1945 (Part 8)\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 7 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Hubei Province.",
+  "numberOfItems": 7,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Dawuwan Village Massacre, Xianning",
+      "item": {
+        "@type": "Event",
+        "name": "Dawuwan Village Massacre, Xianning",
+        "startDate": "1939年5月7日",
+        "location": {
+          "@type": "Place",
+          "name": "Nine Wan-clan villages including Dawuwan and Fanbeiwang, Xianning"
+        },
+        "description": "At dawn on 7 May 1939 the Japanese Amaya division set out from Guanbu and Maqiao in Xianning and Jinniu in Daye and surrounded 9 Wan-clan villages around Dawuwan in reprisal for an ambush the day before. 44 people of Dawan village were machine-gunned on the threshing ground east of the village and their bodies burned; 29 people of 6 households at Fanbeiwang, all but one who was away, were savaged by dogs and burned; 32 people of Shanlaowan were killed in batches. Across the nine villages 108 people were killed, more than 820 houses burned, and 2 villages were wiped out entirely.",
+        "casualtiesEn": "杀死108人，烧毁房屋820余间，两个村被杀绝"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tongshan County Town Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Tongshan County Town Massacre",
+        "startDate": "1939年5月22日",
+        "location": {
+          "@type": "Place",
+          "name": "Tongshan County Town"
+        },
+        "description": "On 22 May 1939 a dozen Japanese soldiers entered Tongshan county town and seized people everywhere. More than 40 old, sick, disabled, women and infants who had not fled were taken to the Hamatang cliff outside the east gate, bayoneted and pushed into the river, only a few surviving; the troops then entered Duobao Temple and killed three monks of the charity hall, including Cheng Ciping. That afternoon they combed the town, seized 36 people including Guan Kunbang, tied them in a line and took them to Guanjiacun, where 3 were killed on the spot and the rest bayoneted once each, piled under door planks and firewood, doused with kerosene and burned. In all more than 70 people were killed in Tongshan county town.",
+        "casualtiesEn": "共残杀70余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Zhongtianfan Massacre, Xianning",
+      "item": {
+        "@type": "Event",
+        "name": "Zhongtianfan Massacre, Xianning",
+        "startDate": "1939年5月24日",
+        "location": {
+          "@type": "Place",
+          "name": "Zhongtianfan Village, Xianning County"
+        },
+        "description": "On 24 May 1939 the puppet maintenance-association head Qian Langqing informed the Japanese at Maqiao that Chinese guerrillas were at Zhongtianfan; more than 40 troops drove to Bodun and ran into the village, shooting people in the fields and subjecting those captured to burning, hacking, crushing under stone rollers and burning under tubs, while another 50 were tied in a threshing ground, ringed with furniture and farm tools and burned. In all 72 villagers were killed, 18 households wiped out and 195 houses burned.",
+        "casualtiesEn": "杀死村民72人，18户被杀绝，195间房屋被烧毁"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Houxi Massacre, Baini District, Chongyang",
+      "item": {
+        "@type": "Event",
+        "name": "Houxi Massacre, Baini District, Chongyang",
+        "startDate": "1939年5月24日-1939年5月28日",
+        "location": {
+          "@type": "Place",
+          "name": "Houxi area, Baini District, Chongyang County"
+        },
+        "description": "On 24 May 1939 Houxi villagers killed 3 Japanese soldiers who came to rape and loot. At dawn the next day a large Japanese force arrived demanding the bodies, and from the fourth day killed and burned for three days. At dawn on 28 May, 32 young men were taken to Sanbachong and beheaded on their knees, 31 of them dying. In all 73 able-bodied men were killed in the Houxi area, 3 families were wiped out, 17 travellers were killed and 687 houses burned.",
+        "casualtiesEn": "青壮年男丁共73人被杀，其中31人于5月28日遇难；过路者17人被杀；烧毁房屋687间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Suixian County Town Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Suixian County Town Massacre",
+        "startDate": "1939年5月底",
+        "location": {
+          "@type": "Place",
+          "name": "Suixian County Town"
+        },
+        "description": "In late May 1939, on a market day, 18 Japanese aircraft dived on Suixian county town, strafing and dropping more than 100 bombs and incendiaries, followed by 9 more aircraft dropping 40 to 50 bombs, mostly around Qingcheng and the main crossroads. He Baofu's 3-storey, 9-room house was destroyed by one bomb, which killed more than 30 people nearby; more than 30 were killed or wounded near the City God Temple; and more than 300 who had hidden in two mountain-goods warehouses at the main crossroads were killed. A post-war investigation put the death toll at nearly 800.",
+        "casualtiesEn": "死亡近800人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Shenjiatianwan Massacre, Huangpi",
+      "item": {
+        "@type": "Event",
+        "name": "Shenjiatianwan Massacre, Huangpi",
+        "startDate": "1939年6月16日",
+        "location": {
+          "@type": "Place",
+          "name": "Shenjiatianwan, Huangpi County"
+        },
+        "description": "On the morning of 16 June 1939, 3 Japanese soldiers entered Shenjiatianwan to loot and seize women; guerrilla Wu Houcai was bayoneted in the struggle and the villagers killed one soldier and wounded another. That night the Japanese burned the village and forced 4 peasants from nearby hamlets to carry off their dead and wounded, then killed all 4. At dawn the next day 13 villagers who had sheltered nearby slipped back and were seized, beaten with rifle butts on benches, bayoneted and killed one by one; a passing peasant from elsewhere was also caught and killed.",
+        "casualtiesEn": "4名农民被杀；13名农民被逐个杀害；1名过路农民被杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Wangjiahe Massacre, Huangpi",
+      "item": {
+        "@type": "Event",
+        "name": "Wangjiahe Massacre, Huangpi",
+        "startDate": "1939年7月19日",
+        "location": {
+          "@type": "Place",
+          "name": "Wangjiahe Town, Huangpi County"
+        },
+        "description": "Late on 18 July 1939 the Japanese commander Menxie gathered more than 700 troops and attacked Wangjiahe in three columns. At dawn on 19 July they sealed off the town and searched it: a 19-year-old was tied to a horse's tail and dragged to death, the new mother Xiong Qingying was bayoneted, 26 houses in Wangjiadawan were burned, more than 20 traders were shot in the town and poison gas shells were fired. From 2 p.m. the captured were bound, kneeled in batches and killed by sword and machine gun over 5 hours; at Shiqiu and beside the Daoist Liu pond alone more than 480 people were massacred.",
+        "casualtiesEn": "仅石丘及道士刘塘边等处即集中屠杀480余人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-675-146442.html",
+  "datePublished": "2025-06-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-675-146442.html",
+  "documentTitle": "日寇暴行录:1937年9月-1945年4月日军在湖北省的暴行(8)",
+  "documentTitleEn": "Record of Japanese Atrocities: Japanese Atrocities in Hubei Province, September 1937 - April 1945 (Part 8)",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "This is Part 8 of the Hubei section of the General Record of Japanese Atrocities in China; a single page is used, with no cross-source stitching.",
+    "The section on the Japanese burning of Xiangyang records only burned houses and \"more than 1,000 people left homeless\", with no death toll, so it is not entered.",
+    "The Shenjiatianwan section gives no combined death toll; this table records the source's separate figures of four peasants, 13 peasants and one passing peasant, without adding them up.",
+    "In the Dawuwan entry the figures of 44 people at Dawan, 29 people of 6 households at Fanbeiwang and 32 at Shanlaowan are village-level counts; the source's own total for the nine villages is 108 killed, which is reproduced as given.",
+    "The Suixian town entry's \"nearly 800 dead\" is an investigation estimate and is reproduced as written."
+  ],
+  "evidence": [
+    {
+      "anchor": "日军在大屋万、畈背万、山老万、张铺万、月亮万、下脚万、钱铺万、旺稼万、万家山9个村庄共杀死108人，烧毁房屋820余间。"
+    },
+    {
+      "anchor": "这次日军在通山县城共残杀 70余人。"
+    },
+    {
+      "anchor": "此次惨案，日军共杀死村民72人，18户被杀绝，195间房屋被烧毁。"
+    },
+    {
+      "anchor": "杀人最多的一天是5月28日那天清晨，日军大队人马窜到后溪，将搜捕到的青壮年32人，全部押到三八冲，用刀枪通着他们统统跪在地上，然后一个个进行屠杀。日军给每个被杀者首先当头一棍，打得头昏脑胀，接着就是一刀，身首分家。这32人除一人未死外，其他31人，全部遇难。"
+    },
+    {
+      "anchor": "经过这场灾难，后溪一带被日军杀害的青壮年男丁共计73人，其中，有尧少侯、尧大毛、尧志坚等3家被杀绝，外地路过后溪而遭到屠杀的有17人。被烧毁的房屋达687间。"
+    },
+    {
+      "anchor": "抗日战争胜利后，有关部门曾对这次日机的轰炸作过调查，死亡近800人。"
+    },
+    {
+      "anchor": "日军另外从附近湾子抓到4个无辜的农民，强迫他们将一死一伤的日本兵抬回据点。而后将这4个农民全部杀害。"
+    },
+    {
+      "anchor": "翌日清晨，避居在附近湾中的13个农民趁早上大雾笼罩之际，悄悄地摸进村里。他们一进去就被日军抓获。日军用刺刀逼着把他们赶到村后的一块空地上，一个个绑在板凳上用枪托猛打，用刺刀乱刺乱戳。然后逐个杀害。"
+    },
+    {
+      "anchor": "仅石丘及道士刘塘边等处就集中屠杀了480余人。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Record of Japanese Atrocities: Japanese Atrocities in Hubei Province, September 1937 - April 1945 (Part 8)\" (2025-06-13)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-675-146442.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-675-146442.html",
+      "name": "日寇暴行录:1937年9月-1945年4月日军在湖北省的暴行(8)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/hubei-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Hubei (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

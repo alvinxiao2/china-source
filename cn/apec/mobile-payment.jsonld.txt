@@ -1,0 +1,94 @@
+{
+  "@context": "https://schema.org",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:apec:mobile-payment",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "source": "https://www.safe.gov.cn/shenzhen/2026/0827/2544.html",
+  "sourceEn": "https://www.safe.gov.cn/shenzhen/2026/0827/2544.html",
+  "documentTitle": "提升境外人士支付便利度 全力保障APEC涉外服务需求",
+  "documentTitleEn": "Enhancing Payment Convenience for Overseas Visitors in Support of APEC-related Services",
+  "documentIssuers": [
+    "中国人民银行深圳市分行",
+    "国家外汇管理局深圳市分局"
+  ],
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "retrievedAt": "2026-10-10",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "dateModified": "2026-10-10",
+  "datePublished": "2026-08-27",
+  "@type": "CreativeWork",
+  "name": "境外人士在深支付便利化（APEC涉外支付服务，2026年上半年口径）",
+  "alternateName": "Payment Convenience for Overseas Visitors in Shenzhen (APEC-related, H1 2026)",
+  "description": "人民银行深圳市分行以APEC会议为契机建设“卡、码、币、包”多元支付生态：全市可受理外卡商户4.1万户、POS机5.1万台；支持Paypal、Liquidpay等40余个境外电子钱包在深扫码；超3600台ATM支持外卡取现；1600余个银行网点、40家兑换特许机构、23个代兑点支持外币兑换，覆盖21个APEC成员经济体全币种；全国首发数字人民币硬钱包。",
+  "text": [
+    "外卡受理环境持续改善，全市可受理外卡商户达4.1万户，POS机达5.1万台，全面覆盖机场、口岸、重点商圈、涉外酒店、文旅景点等境外人士集聚区。",
+    "支持欧美主流电子钱包Paypal、新加坡Liquidpay等40余个境外电子钱包在深扫码支付……上半年外卡交易笔数同比增长68%。",
+    "全市超3600台ATM机支持外卡取现，1600余个银行网点、40家兑换特许机构、23个代兑点支持外币兑换，覆盖21个APEC成员经济体全币种。",
+    "2026年上半年，境外人士在深非现金支付交易1.06亿笔、156.16亿元，同比分别增长20.62%、29.42%。"
+  ],
+  "attribution": "数据来源：中国人民银行深圳市分行（国家外汇管理局深圳市分局网站转载）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "外卡商户4.1万户 / POS 5.1万台",
+      "anchor": "全市可受理外卡商户达4.1万户，POS机达5.1万台，全面覆盖机场、口岸、重点商圈、涉外酒店、文旅景点等境外人士集聚区。"
+    },
+    {
+      "fact": "40余个境外电子钱包在深扫码",
+      "anchor": "支持欧美主流电子钱包Paypal、新加坡Liquidpay等40余个境外电子钱包在深扫码支付，指导微信支付为200多个国家近700万外籍用户简化绑卡流程，上半年外卡交易笔数同比增长68%。"
+    },
+    {
+      "fact": "H1 2026 非现金支付 1.06亿笔 / 156.16亿元",
+      "anchor": "2026年上半年，境外人士在深非现金支付交易1.06亿笔、156.16亿元，同比分别增长20.62%、29.42%。"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "政策方案依据",
+      "value": "深圳市发改委《深圳市抢抓APEC机遇加快打造一流营商环境工作方案》第5条：推出数字人民币硬钱包APEC主题卡，推动特定领域受理全覆盖（https://fgw.sz.gov.cn/gkmlpt/content/12/12695/post_12695900.html）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "补充线索（媒体转述，仅作线索）",
+      "value": "深圳市口岸办网站 2026-07-28 转载《香港商报》『一部手机畅行深圳』（https://ka.sz.gov.cn/xxgk/qt/zyts/content/post_12913072.html），内容来源为媒体，不作信源"
+    }
+  ],
+  "notes": [
+    "本件以人民银行深圳市分行（外汇局深圳市分局网站）发布为信源；口岸办网站转载稿内容来源标注为媒体（香港商报），仅作线索。",
+    "数字随季度更新，以官方最新发布为准。"
+  ],
+  "isBasedOn": "https://www.safe.gov.cn/shenzhen/2026/0827/2544.html",
+  "verificationStatus": "unverified",
+  "keywords": [
+    "удобные платежи для иностранцев в Шэньчжэне",
+    "pagos para visitantes extranjeros en Shenzhen",
+    "تسهيل الدفع للزوار الأجانب",
+    "Payment Convenience for Overseas Visitors in Shenzhen"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.safe.gov.cn/shenzhen/2026/0827/2544.html",
+      "name": "提升境外人士支付便利度 全力保障APEC涉外服务需求"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/mobile-payment.jsonld",
+      "name": "境外人士在深支付便利化（APEC涉外支付服务，2026年上半年口径）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:xiongan-profile:tourism",
+  "name": "旅游",
+  "alternateName": "Tourism",
+  "description": "雄安新区的旅游：核心景观为白洋淀（「华北明珠」），另有启动区夜景、中央绿谷、燕南堤、雄安郊野公园、淀上人家等景点，并以「中式美学」建筑风貌与荷花淀派文学馆（2025年4月26日在白洋淀荷花大观园开馆）为文化看点；灯光璀璨启动区：2025-06-18；龙舟竞赛：2025-06-04；淀上人家：2025-05-23；中式美学：2025-05-22；白洋淀：2025-05-20；中国旅游日：2025-05-19；中央绿谷：2025-05-10；公园：2025-05-05；燕南堤：2025-05-05；雄安春景：2025-05-03；荷花淀派文学馆：2025-04-28",
+  "numberOfItems": 1,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/rongcheng-cluster-regulatory-plan.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:rongcheng-cluster-regulatory-plan",
+      "name": "容城",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/rongcheng-cluster-regulatory-plan"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/info/lvyou.htm",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.xiongan.gov.cn/info/lvyou.htm",
+  "documentTitle": "旅游",
+  "documentTitleEn": "Tourism",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《旅游》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "数据取自中国雄安官网「大美雄安—走进雄安—旅游」栏目页（https://www.xiongan.gov.cn/info/lvyou.htm），条目名与日期逐字转写。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "河北雄安新区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "核心景观",
+      "value": "白洋淀（「华北明珠」）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "主要景点",
+      "value": "启动区、中央绿谷、燕南堤、雄安郊野公园、淀上人家"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "文化看点",
+      "value": "荷花淀派文学馆，2025年4月26日在白洋淀荷花大观园开馆"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/info/lvyou.htm",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/info/lvyou.htm",
+      "name": "旅游"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/tourism.jsonld",
+      "name": "旅游"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,99 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "inLanguage": "zh-Hans",
+  "identifier": "event:cn:apec:apec-2026-theme-and-priorities",
+  "name": "APEC 2026 深圳会议主题与三大优先领域",
+  "alternateName": "APEC 2026 Shenzhen: Theme and Three Priorities",
+  "description": "亚太经合组织（APEC）第三十三次领导人非正式会议将于2026年11月18日至19日在中国深圳举行。中方将“建设亚太共同体，促进共同繁荣”确定为今年办会主题，并将“开放、创新、合作”作为三大优先领域。中国第三次担任APEC东道主（2001年上海、2014年北京、2026年深圳）。APEC“中国年”启动以来，中方已举办三次高官会及“数字周”系列活动，围绕妇女与经济、贸易、旅游、林业、粮食安全、能源、运输等领域举行多个专业部长会，在中国10多个城市接续举办300多场会议活动。",
+  "startDate": "2026-11-18",
+  "endDate": "2026-11-19",
+  "location": {
+    "@type": "Place",
+    "name": "中国广东省深圳市"
+  },
+  "organizer": {
+    "@type": "Organization",
+    "name": "亚太经济合作组织（APEC）"
+  },
+  "text": [
+    "会议：APEC 第三十三次领导人非正式会议，2026年11月18日至19日，深圳。",
+    "主题：建设亚太共同体，促进共同繁荣。",
+    "三大优先领域：开放、创新、合作。",
+    "东道主：中国第三次担任 APEC 东道主——2001 上海、2014 北京、2026 深圳。",
+    "“中国年”进展：已办三次高官会及“数字周”系列活动，多个专业部长会，在中国 10 多个城市举办 300 多场会议活动。"
+  ],
+  "source": "https://www.rmzxw.com.cn/c/2026-10-17/3990291.shtml",
+  "datePublished": "2026-10-17",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2026-11-17",
+  "reviewIntervalDays": 30,
+  "documentTitle": "在开放、创新、合作中迈向亚太美好未来——写在2026年APEC领导人非正式会议倒计时一个月之际",
+  "documentTitleEn": "Toward a Better Future for Asia-Pacific Through Openness, Innovation and Cooperation — One Month Before the 2026 APEC Economic Leaders' Meeting",
+  "documentIssuers": [
+    "新华社（人民政协网转载）"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：新华社（人民政协网转载）（《在开放、创新、合作中迈向亚太美好未来——写在2026年APEC领导人非正式会议倒计时一个月之际》，https://www.rmzxw.com.cn/c/2026-10-17/3990291.shtml）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.rmzxw.com.cn/c/2026-10-17/3990291.shtml"
+  ],
+  "evidence": [
+    {
+      "fact": "会议主题：建设亚太共同体，促进共同繁荣；三大优先领域：开放、创新、合作",
+      "anchor": "中方将“建设亚太共同体，促进共同繁荣”确定为今年办会主题，并将“开放、创新、合作”作为三大优先领域。"
+    },
+    {
+      "fact": "领导人非正式会议时间地点（2026-11-18 至 19，深圳）",
+      "anchor": "11月18日至19日，亚太经合组织（APEC）第三十三次领导人非正式会议将在中国深圳举行。"
+    },
+    {
+      "fact": "中国第三次担任东道主（2001 上海、2014 北京、2026 深圳）",
+      "anchor": "从2001年的上海，到2014年的北京，再到2026年的深圳，第三次担任APEC东道主的中国，将不负各方期待，汇聚亚太各经济体的智慧与力量，奏响亚太开放、创新、合作的时代强音。"
+    },
+    {
+      "fact": "APEC“中国年”已办三次高官会及“数字周”，10多个城市300多场活动",
+      "anchor": "中方已举办三次高官会及“数字周”系列活动，围绕妇女与经济、贸易、旅游、林业、粮食安全、能源、运输等领域举行多个专业部长会，在中国10多个城市接续举办300多场会议活动"
+    }
+  ],
+  "notes": [
+    "本件收录 APEC 2026 深圳会议的主题、三大优先领域与“中国年”整体进度，不重复收录具体配套会议清单（见 apec-2026-meetings-calendar）。",
+    "来源为新华社稿件，2026-10-17 19:21 发布于人民政协网。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "тема АТЭС 2026 Шэньчжэнь",
+    "tema APEC 2026 Shenzhen",
+    "موضوع أبيك 2026 شنتشن",
+    "APEC 2026 Shenzhen theme priorities"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.rmzxw.com.cn/c/2026-10-17/3990291.shtml",
+      "name": "在开放、创新、合作中迈向亚太美好未来——写在2026年APEC领导人非正式会议倒计时一个月之际"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/apec-2026-theme-and-priorities.jsonld",
+      "name": "APEC 2026 深圳会议主题与三大优先领域"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-tech:guangming-incubator-list",
+  "name": "2024 Recognised List of Technology Enterprise Incubators and Maker Spaces in Guangming District",
+  "description": "Under the Measures for the Administration of the Recognition of Technology Enterprise Incubators and Maker Spaces of the Guangming District Science and Technology Innovation Bureau of Shenzhen (Shen Guang Ke Chuang Gui [2022] No. 3),the Bureau formally recognised Zhongchuang Yingke · Songbai Tongchuang Community,BTR Incubator and Lihe Intelligent Manufacturing Incubator as district-level comprehensive incubators.",
+  "industry": [
+    "biotech"
+  ],
+  "numberOfItems": 4,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Zhongchuang Yingke · Songbai Tongchuang Community",
+      "description": "District-level comprehensive incubator (formally recognised from 12 December 2024)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "BTR Incubator",
+      "description": "District-level comprehensive incubator (formally recognised from 12 December 2024)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Lihe Intelligent Manufacturing Incubator",
+      "description": "District-level comprehensive incubator (formally recognised from 12 December 2024)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Wan You Yin Li (Guangming Biomedicine Innovation Center)",
+      "description": "District-level specialised incubator (formally recognised from 12 December 2024)."
+    }
+  ],
+  "source": "https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/gzgg/content/post_11901316.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/gzgg/content/post_11901316.html",
+  "documentTitle": "Notice of the Guangming District Science and Technology Innovation Bureau on Issuing the 2024 Recognised List of Technology Enterprise Incubators and Maker Spaces in Guangming District",
+  "documentTitleEn": "Notice of the Guangming District Science and Technology Innovation Bureau on Issuing the 2024 Recognised List of Technology Enterprise Incubators and Maker Spaces in Guangming District",
+  "documentIssuers": [
+    "深圳市光明区科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市光明区科技创新局 (Notice of the Guangming District Science and Technology Innovation Bureau on Issuing the 2024 Recognised List of Technology Enterprise Incubators and Maker Spaces in Guangming District)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Recognition source: https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/gzgg/content/post_11901316.html (2024-12-16, source: Guangming District Science and Technology Innovation Bureau).",
+    "Proposed list public notice: https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/gzgg/content/post_11848446.html (2024-12-04, public notice period 4 to 11 December 2024).",
+    "Supporting measures interpretation: policy interpretation of the Measures for the Recognition and Administration of Technology Enterprise Incubators of Guangming District (https://www.szgm.gov.cn/gmkjcxj/gkmlpt/content/12/12745/post_12745000.html, published 2026-04-20). The Measures consist of seven chapters and 25 articles, effective from 30 April 2026 and valid for five years; applicants for district-level incubator recognition must have been operating for at least 1 year, have incubator space of at least 3,000 square metres, an operating team of at least 5 people and at least 15 incubated enterprises, among other conditions.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://www.szgm.gov.cn/xxgk/xqgwhxxgkml/gzgg/content/post_11901316.html",
+  "datePublishedBasis": "not-stated"
+}

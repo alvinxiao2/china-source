@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "inLanguage": "en",
+  "identifier": "newsarticle:en:apec:apec-2026-som3-dalian",
+  "name": "2026 APEC Third Senior Officials' Meeting (SOM3) in Dalian",
+  "alternateName": "2026年APEC第三次高官会（SOM3）在大连举行",
+  "description": "The 2026 APEC Third Senior Officials' Meeting was held in Dalian, Liaoning, on 27-28 August 2026, addressed by Vice Foreign Minister Ma Zhaoxu. It was the largest and most activity-rich SOM of the APEC China Year: committees and working groups held nearly 130 meetings and events across trade, transport, food, customs, science and technology, energy, health, disaster reduction and anti-corruption, with more than 3,000 representatives from member economies, the Secretariat and observers.",
+  "text": [
+    "Date and place: 27-28 August 2026, Dalian, Liaoning Province.",
+    "Chinese participation: Vice Foreign Minister Ma Zhaoxu attended and addressed the meeting.",
+    "Status: the largest and most activity-rich SOM during the APEC China Year.",
+    "Scale: APEC committees and working groups convened nearly 130 meetings and events.",
+    "Coverage: trade, transport, food, customs, science and technology, energy, health, disaster reduction, anti-corruption and more.",
+    "Participation: more than 3,000 representatives from member economies, the APEC Secretariat and observers.",
+    "Preparatory role: builds outcomes for the November Leaders' Meeting; participants look forward to fruitful results in Shenzhen."
+  ],
+  "source": "https://www.apec2026.cn/content/2026-08/28/content_1916.html",
+  "datePublished": "2026-08-28",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "en",
+  "sourceType": "official-portal",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2026-11-17",
+  "reviewIntervalDays": 30,
+  "documentTitle": "APEC CHINA 2026：Third APEC Senior Officials' Meeting Held in Dalian",
+  "documentTitleEn": "Third APEC Senior Officials' Meeting Held in Dalian",
+  "documentIssuers": [
+    "APEC 中国 2026 官方网站"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：APEC 中国 2026 官方网站（《APEC CHINA 2026：Third APEC Senior Officials' Meeting Held in Dalian》，https://www.apec2026.cn/content/2026-08/28/content_1916.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.apec2026.cn/content/2026-08/28/content_1916.html"
+  ],
+  "evidence": [
+    {
+      "fact": "8月27-28日在大连举行",
+      "anchor": "held in Dalian, Liaoning Province from August 27 to 28, 2026"
+    },
+    {
+      "fact": "近130场会议和活动",
+      "anchor": "nearly 130 meetings and events"
+    },
+    {
+      "fact": "3000多名代表参会",
+      "anchor": "More than 3,000 representatives"
+    }
+  ],
+  "notes": [
+    "中文为结构化翻译，原文为APEC中国2026官网英文稿。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "APEC SOM3 Dalian 2026",
+    "APEC China Year SOM3"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.apec2026.cn/content/2026-08/28/content_1916.html",
+      "name": "APEC CHINA 2026：Third APEC Senior Officials' Meeting Held in Dalian"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/apec-2026-som3-dalian.jsonld",
+      "name": "2026 APEC Third Senior Officials' Meeting (SOM3) in Dalian"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

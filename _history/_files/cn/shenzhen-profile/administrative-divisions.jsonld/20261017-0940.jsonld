@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-profile:administrative-divisions",
+  "name": "深圳行政区划",
+  "description": "深圳下辖9个行政区和1个新区：福田区、罗湖区、盐田区、南山区、宝安区、龙岗区、龙华区、坪山区、光明区，大鹏新区。2018年12月16日，位于汕尾市的深汕特别合作区正式揭牌。",
+  "numberOfItems": 11,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "福田区"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "罗湖区"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "盐田区"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "南山区"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "宝安区"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "龙岗区"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "龙华区"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "坪山区"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "光明区"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "大鹏新区"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "深汕特别合作区",
+      "description": "2018年12月16日，位于汕尾市的深汕特别合作区正式揭牌。"
+    }
+  ],
+  "source": "https://www.sz.gov.cn/cn/zjsz/gl/content/post_12318787.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.sz.gov.cn/en_szgov/aboutsz/profile/content/post_12542766.html",
+  "documentTitle": "区划（深圳概览）",
+  "documentTitleEn": "Division (Shenzhen Basics)",
+  "documentIssuers": [
+    "深圳市人民政府新闻办公室"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府新闻办公室（《区划（深圳概览）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页表述为「深圳下辖9个行政区和1个新区：福田区、罗湖区、盐田区、南山区、宝安区、龙岗区、龙华区、坪山区、光明区，大鹏新区」；深汕特别合作区为单列说明（2018年12月16日正式揭牌），故本件 itemListElement 共 11 项（9 个行政区 + 大鹏新区 + 深汕特别合作区）。"
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/cn/zjsz/gl/content/post_12318787.html",
+  "datePublishedBasis": "not-stated",
+  "keywords": [
+    "административное деление Шэньчжэня",
+    "divisiones administrativas de Shenzhen",
+    "التقسيمات الإدارية لشنتشن",
+    "Administrative Divisions of Shenzhen"
+  ]
+}

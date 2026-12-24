@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:xinan",
+  "name": "深圳市宝安区新安街道办事处",
+  "alternateName": "Xin'an Subdistrict Office, Bao'an District, Shenzhen",
+  "description": "新安街道成立于1994年，位于珠江口东岸、深圳市西南部，毗邻南山、前海，是宝安区委、区政府所在地，辖区面积30.9平方公里，107国道、广深高速贯穿辖区。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市宝安区新安街道办事处",
+    "telephone": "0755-23496505",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "宝安区宝城29区宝民一路202-8号",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "成立时间",
+      "value": "1994 年"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "辖区面积",
+      "value": "30.9 平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "区位",
+      "value": "位于珠江口东岸、深圳市西南部，毗邻南山、前海，是宝安区委、区政府所在地"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "交通",
+      "value": "107 国道、广深高速贯穿辖区"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "机构设置",
+      "value": "党政和人大办公室、党建和组织人事办公室、平安法治办公室、公共服务办公室、应急管理办公室、城市建设办公室、经济发展办公室、重点工作办公室、综合行政执法队、纪律检查工作委员会、集体资产监督管理办公室、党群服务中心、网格综合管理中心、综合事务中心（退役军人服务站）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公地址",
+      "value": "宝安区宝城29区宝民一路202-8号"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系电话",
+      "value": "0755-23496505（政务服务）、12388（纪检监督）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "政务邮箱",
+      "value": "xajdwed@baoan.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公时间",
+      "value": "法定工作日上午 9:00-12:00，下午 2:00-6:00"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "深圳市宝安区新安街道办事处",
+  "documentTitleEn": "Xin'an Sub-district Office, Bao'an District, Shenzhen",
+  "documentIssuers": [
+    "深圳市宝安区新安街道办事处"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市宝安区新安街道办事处（《深圳市宝安区新安街道办事处》 https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "街道概况（成立时间、区位、面积、交通）、机构设置、办公地址、联系方式与工作时间，取自官方「机构职能 > 机构概况」页，逐字转写。"
+  ],
+  "datePublishedBasis": "not-stated"
+}

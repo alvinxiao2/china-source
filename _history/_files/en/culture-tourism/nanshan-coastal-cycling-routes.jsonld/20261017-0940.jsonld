@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:culture-tourism:nanshan-coastal-cycling-routes",
+  "inLanguage": "en",
+  "name": "3 Coastal Cycling Routes in Nanshan District (Shekou)",
+  "description": "This record lists 3 coastal cycling routes in Nanshan District (Shekou), as recommended by the \"Ecological Nanshan\" section of the Nanshan District Government website: (1) the Shanhai Liancheng Taizi Bay section (about 2 km, 270-degree ring sea view); (2) from Liyuan Road to Wanghai Road (beginner-friendly, about 3 km); and (3) the Shanhai Liancheng–Qianhai–Shekou section (coastal greenway, relatively easy).",
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shanhai Liancheng Taizi Bay section: starts at Taizi Bay Coastline Park in Shekou, about 2 km, with a 270-degree ring sea view taking in the Shenzhen Bay cross-sea bridge and the mountains of Hong Kong; the coastal ride connects to Sea World."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "From Liyuan Road to Wanghai Road: a beginner-friendly route of about 3 km; Liyuan Road has a natural green tree tunnel, passing Park Road and Gongyuan Nan Road before reaching the Wanghai Road coastline."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Shanhai Liancheng–Qianhai–Shekou section: starting from the living heart of Shekou, it blends port-city bustle, quiet mountain scenery and modern urban views; the coastal greenway ride is relatively easy with good sunset views in the evening."
+    }
+  ],
+  "source": "https://www.szns.gov.cn/mlns/stns/kh/hax/content/post_12608556.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/kh/hax/content/post_12608556.html",
+  "documentTitle": "Bookmark Now! Three Coastal Cycling Routes in Nanshan, Shenzhen",
+  "documentTitleEn": "Bookmark Now! Three Coastal Cycling Routes in Nanshan, Shenzhen",
+  "alternateName": "一键收藏！深圳南山3条滨海骑行路线！",
+  "documentIssuers": [
+    "Daka Shenzhen Bay",
+    "Shekou Research Institute et al."
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Daka Shenzhen Bay; Shekou Research Institute et al. (\"Bookmark Now! Three Coastal Cycling Routes in Nanshan, Shenzhen\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/kh/hax/content/post_12608556.html",
+  "datePublishedBasis": "not-stated"
+}

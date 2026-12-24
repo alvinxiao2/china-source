@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "inLanguage": "zh-Hans",
+  "identifier": "newsarticle:cn:apec:apec-2026-transport-ministers-meeting",
+  "name": "第12届APEC交通部长会议在北京举行",
+  "alternateName": "The 12th APEC Transport Ministers' Meeting in Beijing",
+  "description": "2026年9月22日，以“协作与创新：塑造亚太交通美好未来”为主题的第12届APEC交通部长会议在北京举行，由中国交通运输部部长刘伟主持，APEC成员经济体和APEC秘书处代表出席。会议听取了APEC 2026高官会主席陈旭关于“中国年”的介绍及交通工作组进展报告，通过《第12届APEC交通部长会议联合声明》。",
+  "text": [
+    "时间地点：2026年9月22日，北京。",
+    "主题：“协作与创新：塑造亚太交通美好未来”。",
+    "主持：中国交通运输部部长刘伟；出席：APEC成员经济体代表、APEC秘书处代表。",
+    "中方三点建议：推进交通网络互联互通；加强智慧交通协同创新（智慧公路、智慧港口、智慧航运、智慧城市交通）；深化多边务实合作。",
+    "会议内容：听取高官会主席陈旭关于APEC“中国年”的介绍、APEC交通工作组（TPTWG）进展报告。",
+    "成果：通过《第12届APEC交通部长会议联合声明》。"
+  ],
+  "source": "https://www.apec2026.cn/content/2026-09/22/content_1977.html",
+  "datePublished": "2026-09-22",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "en",
+  "sourceType": "official-portal",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2026-11-17",
+  "reviewIntervalDays": 30,
+  "documentTitle": "APEC CHINA 2026：The 12th APEC Transport Ministers' Meeting Held in Beijing",
+  "documentTitleEn": "The 12th APEC Transport Ministers' Meeting Held in Beijing",
+  "documentIssuers": [
+    "APEC 中国 2026 官方网站"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：APEC 中国 2026 官方网站（《APEC CHINA 2026：The 12th APEC Transport Ministers' Meeting Held in Beijing》，https://www.apec2026.cn/content/2026-09/22/content_1977.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.apec2026.cn/content/2026-09/22/content_1977.html"
+  ],
+  "evidence": [
+    {
+      "fact": "9月22日在北京举行",
+      "anchor": "On September 22, 2026"
+    },
+    {
+      "fact": "主题“协作与创新”",
+      "anchor": "Collaboration and Innovation: Shaping a Better Future for Transportation"
+    },
+    {
+      "fact": "刘伟主持",
+      "anchor": "chaired by Mr. Liu Wei, Minister of Transport of China"
+    },
+    {
+      "fact": "通过联合声明",
+      "anchor": "The meeting adopted the 12th APEC Transportation Ministers"
+    }
+  ],
+  "notes": [
+    "中文为结构化翻译，原文为APEC中国2026官网英文稿。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "APEC 交通部长会议 北京",
+    "第12届 APEC 交通部长会议"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.apec2026.cn/content/2026-09/22/content_1977.html",
+      "name": "APEC CHINA 2026：The 12th APEC Transport Ministers' Meeting Held in Beijing"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/apec-2026-transport-ministers-meeting.jsonld",
+      "name": "第12届APEC交通部长会议在北京举行"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

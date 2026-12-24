@@ -1,0 +1,600 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:culture-tourism:guide",
+  "name": "Shenzhen Travel Guide",
+  "alternateName": "深圳旅游指南",
+  "description": "Shenzhen Travel Guide, gathering directories published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports of A-level scenic spots, art galleries, cultural centres, libraries, museums, heritage sites, intangible cultural heritage items, travel agencies and star-rated hotels, as well as featured routes, cultural and sports events, parks and greenways and cultural tourism services.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "A-level scenic spots",
+      "value": "20"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Heritage sites at or above municipal level",
+      "value": "56 (3 national, 15 provincial, 38 municipal)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Industrial tourism resource points",
+      "value": "39 provincial, 8 municipal demonstration sites"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Languages of the Service Manual for Foreign Nationals",
+      "value": "English, French, Portuguese, Arabic, Korean, Spanish, German, Russian, Japanese (9 languages)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "One-stop comprehensive service centres for overseas visitors",
+      "value": "Shenzhen Bao'an International Airport and Shenzhen Bay Port (payment, culture and tourism, communications, transport, immigration affairs)"
+    }
+  ],
+  "numberOfItems": 64,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/a-level-scenic-spots.jsonld",
+      "identifier": "creativework:en:culture-tourism:a-level-scenic-spots",
+      "name": "List of A-Level Tourist Attractions in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/a-level-scenic-spots"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/antoushan-culture-center.jsonld",
+      "identifier": "creativework:en:culture-tourism:antoushan-culture-center",
+      "name": "Antoushan Public Culture Center",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/antoushan-culture-center"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/art-galleries-shenzhen.jsonld",
+      "identifier": "creativework:en:culture-tourism:art-galleries-shenzhen",
+      "name": "List of Art Galleries in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/art-galleries-shenzhen"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/autumn-tours-24.jsonld",
+      "identifier": "creativework:en:culture-tourism:autumn-tours-24",
+      "name": "\"Shenzhen Autumn Heartbeat\" Six Themes and 24 Urban Culture-and-Tourism Visiting Routes",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/autumn-tours-24"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/cultural-industry-parks-shenzhen.jsonld",
+      "identifier": "creativework:en:culture-tourism:cultural-industry-parks-shenzhen",
+      "name": "List of Municipal-Level Cultural Industry Parks in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/cultural-industry-parks-shenzhen"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/culture-centers-shenzhen.jsonld",
+      "identifier": "creativework:en:culture-tourism:culture-centers-shenzhen",
+      "name": "List of Culture Centres in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/culture-centers-shenzhen"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/dameisha-xiaomeisha-eco-tourism-guide.jsonld",
+      "identifier": "creativework:en:culture-tourism:dameisha-xiaomeisha-eco-tourism-guide",
+      "name": "The \"Dameisha–Xiaomeisha Eco-Tourism Guide Handbook\"",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/dameisha-xiaomeisha-eco-tourism-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/dananshan-park.jsonld",
+      "identifier": "creativework:en:culture-tourism:dananshan-park",
+      "name": "Dananshan Park",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/dananshan-park"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/dashahe-eco-corridor.jsonld",
+      "identifier": "creativework:en:culture-tourism:dashahe-eco-corridor",
+      "name": "Dashahe Ecological Corridor",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/dashahe-eco-corridor"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/dongshan-luzui-tourism-area.jsonld",
+      "identifier": "creativework:en:culture-tourism:dongshan-luzui-tourism-area",
+      "name": "Dongshan Luzui Tourism Area",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/dongshan-luzui-tourism-area"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/foreigner-guide-shenzhen.jsonld",
+      "identifier": "creativework:en:culture-tourism:foreigner-guide-shenzhen",
+      "name": "Foreigner's Guide to Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/foreigner-guide-shenzhen"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/foreign-invested-travel-agencies.jsonld",
+      "identifier": "creativework:en:culture-tourism:foreign-invested-travel-agencies",
+      "name": "List of Foreign-Invested Travel Agencies in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/foreign-invested-travel-agencies"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/foreign-visitor-service-center.jsonld",
+      "identifier": "creativework:en:culture-tourism:foreign-visitor-service-center",
+      "name": "One-Stop Comprehensive Service Center for Overseas Visitors (Shenzhen Airport / Shenzhen Bay Port)",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/foreign-visitor-service-center"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/futian-cbd-noon-concerts.jsonld",
+      "identifier": "creativework:en:culture-tourism:futian-cbd-noon-concerts",
+      "name": "Futian CBD Lunchtime Concerts",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/futian-cbd-noon-concerts"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/futian-cultural-venues-list.jsonld",
+      "identifier": "creativework:en:culture-tourism:futian-cultural-venues-list",
+      "name": "Directory of Major Cultural Venues in Futian District",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/futian-cultural-venues-list"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/futian-embedded-cultural-spaces.jsonld",
+      "identifier": "creativework:en:culture-tourism:futian-embedded-cultural-spaces",
+      "name": "List of Futian District Embedded New Public Culture-and-Sports Spaces (30 Added in 2025)",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/futian-embedded-cultural-spaces"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/futian-heritage-themed-hall.jsonld",
+      "identifier": "creativework:en:culture-tourism:futian-heritage-themed-hall",
+      "name": "Futian Culture and Sports Center · Intangible Cultural Heritage Hall",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/futian-heritage-themed-hall"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/futian-music-themed-hall.jsonld",
+      "identifier": "creativework:en:culture-tourism:futian-music-themed-hall",
+      "name": "Futian Culture and Sports Center · Music-Themed Hall",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/futian-music-themed-hall"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/futian-shared-spaces.jsonld",
+      "identifier": "creativework:en:culture-tourism:futian-shared-spaces",
+      "name": "Futian \"Citizens' Shared Space\" Application Guide",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/futian-shared-spaces"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/futian-swimming-pool.jsonld",
+      "identifier": "creativework:en:culture-tourism:futian-swimming-pool",
+      "name": "Futian Government-Service Swimming Pool",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/futian-swimming-pool"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/global-tourism-destination-city.jsonld",
+      "identifier": "creativework:en:culture-tourism:global-tourism-destination-city",
+      "name": "Shenzhen Accelerates Building a World-Class City for Sightseeing, Leisure and Vacation",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/global-tourism-destination-city"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/heritage-sites-shenzhen.jsonld",
+      "identifier": "creativework:en:culture-tourism:heritage-sites-shenzhen",
+      "name": "List of Cultural Heritage Protection Units at or Above Municipal Level in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/heritage-sites-shenzhen"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/hotel-departure-tax-refund.jsonld",
+      "identifier": "creativework:en:culture-tourism:hotel-departure-tax-refund",
+      "name": "Hotel-Scenario Departure Tax Refund for Overseas Visitors (Buy Now, Refund Now)",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/hotel-departure-tax-refund"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/industrial-tourism-resource-points.jsonld",
+      "identifier": "creativework:en:culture-tourism:industrial-tourism-resource-points",
+      "name": "Shenzhen Industrial Tourism Resource Points (39 Provincial Resource Points, 8 Municipal Demonstration Points)",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/industrial-tourism-resource-points"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/intangible-heritage-shenzhen.jsonld",
+      "identifier": "creativework:en:culture-tourism:intangible-heritage-shenzhen",
+      "name": "List of Intangible Cultural Heritage Items in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/intangible-heritage-shenzhen"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/lianhuashan-grass-music-festival.jsonld",
+      "identifier": "creativework:en:culture-tourism:lianhuashan-grass-music-festival",
+      "name": "Lianhuashan Grass Music Festival Ticket Reservation",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/lianhuashan-grass-music-festival"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/libraries-shenzhen.jsonld",
+      "identifier": "creativework:en:culture-tourism:libraries-shenzhen",
+      "name": "List of Libraries in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/libraries-shenzhen"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/lixiang-park.jsonld",
+      "identifier": "creativework:en:culture-tourism:lixiang-park",
+      "name": "Lixiang Park",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/lixiang-park"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/miracles-shenzhen-routes.jsonld",
+      "identifier": "creativework:en:culture-tourism:miracles-shenzhen-routes",
+      "name": "\"Miracles Shenzhen\" Visiting-Routes Platform",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/miracles-shenzhen-routes"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/museums-shenzhen.jsonld",
+      "identifier": "creativework:en:culture-tourism:museums-shenzhen",
+      "name": "List of Museums in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/museums-shenzhen"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/nanshan-camping-sites.jsonld",
+      "identifier": "creativework:en:culture-tourism:nanshan-camping-sites",
+      "name": "Free Camping Sites in Nanshan District",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/nanshan-camping-sites"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/nanshan-coastal-cycling-routes.jsonld",
+      "identifier": "creativework:en:culture-tourism:nanshan-coastal-cycling-routes",
+      "name": "3 Coastal Cycling Routes in Nanshan District (Shekou)",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/nanshan-coastal-cycling-routes"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/national-fitness-day.jsonld",
+      "identifier": "creativework:en:culture-tourism:national-fitness-day",
+      "name": "Shenzhen “National Fitness Day” Activities and Public-Benefit Venue Opening",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/national-fitness-day"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/outbound-travel-agencies.jsonld",
+      "identifier": "creativework:en:culture-tourism:outbound-travel-agencies",
+      "name": "List of Outbound-Travel Agencies in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/outbound-travel-agencies"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/park-parking-reservation.jsonld",
+      "identifier": "creativework:en:culture-tourism:park-parking-reservation",
+      "name": "Shenzhen Park Online Parking Reservation Service Guide",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/park-parking-reservation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/play-pengcheng-inbound-routes.jsonld",
+      "identifier": "creativework:en:culture-tourism:play-pengcheng-inbound-routes",
+      "name": "\"Play Around Pengcheng\" Premium Inbound-Tourism Routes of Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/play-pengcheng-inbound-routes"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/public-sports-venues.jsonld",
+      "identifier": "creativework:en:culture-tourism:public-sports-venues",
+      "name": "Directory of Public Sports Venues and Fitness Facilities in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/public-sports-venues"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/qianhai-snow-world.jsonld",
+      "identifier": "creativework:en:culture-tourism:qianhai-snow-world",
+      "name": "Qianhai Snow World",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/qianhai-snow-world"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/qianhai-stone-park.jsonld",
+      "identifier": "creativework:en:culture-tourism:qianhai-stone-park",
+      "name": "Qianhai Stone Park",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/qianhai-stone-park"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/shenzhen-bay-park.jsonld",
+      "identifier": "creativework:en:culture-tourism:shenzhen-bay-park",
+      "name": "Shenzhen Bay Park",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/shenzhen-bay-park"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/shenzhen-talent-park.jsonld",
+      "identifier": "creativework:en:culture-tourism:shenzhen-talent-park",
+      "name": "Shenzhen Talent Park",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/shenzhen-talent-park"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/star-hotels-shenzhen.jsonld",
+      "identifier": "creativework:en:culture-tourism:star-hotels-shenzhen",
+      "name": "List of Star-Rated Hotels in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/star-hotels-shenzhen"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/taizi-bay-coastline-park.jsonld",
+      "identifier": "creativework:en:culture-tourism:taizi-bay-coastline-park",
+      "name": "Taizi Bay Coastline Park",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/taizi-bay-coastline-park"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/tanglangshan-park.jsonld",
+      "identifier": "creativework:en:culture-tourism:tanglangshan-park",
+      "name": "Tanglangshan Country Park",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/tanglangshan-park"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/travel-agencies-shenzhen.jsonld",
+      "identifier": "creativework:en:culture-tourism:travel-agencies-shenzhen",
+      "name": "List of Travel Agencies in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/travel-agencies-shenzhen"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/travel-agency-approval.jsonld",
+      "identifier": "creativework:en:culture-tourism:travel-agency-approval",
+      "name": "Approval for Establishing Travel Agencies Operating Domestic and Inbound Tourism Business",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/travel-agency-approval"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/visitor-centers-shenzhen.jsonld",
+      "identifier": "creativework:en:culture-tourism:visitor-centers-shenzhen",
+      "name": "List of Visitor Centres in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/visitor-centers-shenzhen"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/wtl-2025-work-priorities.jsonld",
+      "identifier": "creativework:en:culture-tourism:wtl-2025-work-priorities",
+      "name": "2025 Work Priorities of the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/wtl-2025-work-priorities"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/xiaonanshan-park.jsonld",
+      "identifier": "creativework:en:culture-tourism:xiaonanshan-park",
+      "name": "Xiaonanshan Park",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/xiaonanshan-park"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/xichong-international-dark-sky-community.jsonld",
+      "identifier": "creativework:en:culture-tourism:xichong-international-dark-sky-community",
+      "name": "Xichong International Dark Sky Community",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/xichong-international-dark-sky-community"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/xili-lake-greenway.jsonld",
+      "identifier": "creativework:en:culture-tourism:xili-lake-greenway",
+      "name": "Xili Lake Greenway (Blueway)",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/xili-lake-greenway"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/yangtaishan-forest-park.jsonld",
+      "identifier": "creativework:en:culture-tourism:yangtaishan-forest-park",
+      "name": "Yangtaishan Forest Park",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/yangtaishan-forest-park"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/yue-style-new-trends-shenzhen-17.jsonld",
+      "identifier": "creativework:en:culture-tourism:yue-style-new-trends-shenzhen-17",
+      "name": "Fourth Batch of \"Guangdong-Style New Trends\" Popular Venues for New Culture-and-Tourism Consumption Formats (17 Shenzhen Selections)",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/yue-style-new-trends-shenzhen-17"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/zhongshan-park-nanshan.jsonld",
+      "identifier": "creativework:en:culture-tourism:zhongshan-park-nanshan",
+      "name": "Zhongshan Park (Nanshan)",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/zhongshan-park-nanshan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/zijingshequ-library.jsonld",
+      "identifier": "creativework:en:culture-tourism:zijingshequ-library",
+      "name": "Zijing Community Library",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/zijingshequ-library"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/metro.jsonld",
+      "identifier": "creativework:en:transport:metro",
+      "name": "Taking the Metro",
+      "sourceType": "official",
+      "entityPath": "transport/metro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/bus.jsonld",
+      "identifier": "creativework:en:transport:bus",
+      "name": "Taking the Bus",
+      "sourceType": "official",
+      "entityPath": "transport/bus"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/flight-ticket.jsonld",
+      "identifier": "creativework:en:transport:flight-ticket",
+      "name": "Taking Flights: Ticket Purchase, Changes, and Refunds",
+      "sourceType": "official",
+      "entityPath": "transport/flight-ticket"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/stay/hotel-booking.jsonld",
+      "identifier": "creativework:en:stay:hotel-booking",
+      "name": "Hotel Reservation and Check-in Registration",
+      "sourceType": "official",
+      "entityPath": "stay/hotel-booking"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/stay/accommodation-registration.jsonld",
+      "identifier": "creativework:en:stay:accommodation-registration",
+      "name": "Residence Registration Upon Entry into the Chinese Mainland",
+      "sourceType": "official",
+      "entityPath": "stay/accommodation-registration"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/bank-card.jsonld",
+      "identifier": "creativework:en:payment:bank-card",
+      "name": "Applying for a Bank Card",
+      "sourceType": "official",
+      "entityPath": "payment/bank-card"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/foreign-card-binding.jsonld",
+      "identifier": "creativework:en:payment:foreign-card-binding",
+      "name": "Adding an Overseas Bank Card to a Mobile Payment App",
+      "sourceType": "official",
+      "entityPath": "payment/foreign-card-binding"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/currency-exchange.jsonld",
+      "identifier": "creativework:en:payment:currency-exchange",
+      "name": "Foreign Currency Exchange",
+      "sourceType": "official",
+      "entityPath": "payment/currency-exchange"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/small-denomination-exchange.jsonld",
+      "identifier": "creativework:en:payment:small-denomination-exchange",
+      "name": "Small Denomination RMB Exchange",
+      "sourceType": "official",
+      "entityPath": "payment/small-denomination-exchange"
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://wtl.sz.gov.cn/",
+  "documentTitle": "深圳市文化广电旅游体育局",
+  "documentTitleEn": "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"深圳市文化广电旅游体育局\" https://wtl.sz.gov.cn/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The culture-and-tourism entries (scenic spots/venues/libraries/museums/heritage sites/intangible heritage/travel agencies/hotels/parks/routes/events/tourism services) are taken from the public pages of the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports and others and transcribed verbatim."
+  ],
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wtl.sz.gov.cn/",
+      "name": "深圳市文化广电旅游体育局"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/guide.jsonld",
+      "name": "Shenzhen Travel Guide"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

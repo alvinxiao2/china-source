@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-industry:erlianhot-logistics-hub",
+  "name": "Invest in Ulanqab - Ulanqab-Erenhot National Logistics Hub Park",
+  "alternateName": "投资乌兰察布 | 乌兰察布•二连浩特国家物流枢纽园区",
+  "description": "A park-level investment introduction released by the Investment Promotion Bureau of Ulanqab on April 1, 2026.It states that the Ulanqab-Erenhot National Logistics Hub Park is the only cross-league/city development zone in the Inner Mongolia Autonomous Region, officially inaugurated on March 17, 2022, covering a total area of 64.05 square kilometers.",
+  "text": [
+    "Ulanqab–Erenhot National Logistics Hub Park is the only development zone spanning leagues and cities in the Inner Mongolia Autonomous Region, and was officially inaugurated on March 17, 2022. The park covers a total area of 64.05 square kilometers. Focusing on the import of resource-based products from Russia, Mongolia and Europe and the export of domestic industrial and agricultural products, it integrates commercial services, logistics services and on-site processing industry services, and builds a \"one park, six zones\" development pattern combining a three-in-one comprehensive transportation system (\"rail port + road port + air port\") + port functions + industrial economy."
+  ],
+  "datePublished": "2026-04-01",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/cyyq/1893145.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/cyyq/1893145.html",
+  "documentTitle": "投资乌兰察布 | 乌兰察布•二连浩特国家物流枢纽园区",
+  "documentTitleEn": "Invest in Ulanqab - Ulanqab-Erenhot National Logistics Hub Park",
+  "documentIssuers": [
+    "市投资促进局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 市投资促进局 (\"投资乌兰察布 | 乌兰察布•二连浩特国家物流枢纽园区\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "源页含招商联系人及联系电话，本件不予收录；完整园区投资指南以附件形式提供下载。"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/cyyq/1893145.html"
+}

@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:wulanchabu-profile:city-profile-hub",
+  "name": "市情概况",
+  "alternateName": "City Overview",
+  "description": "乌兰察布市市情：地处内蒙古自治区中部，总面积5.45万平方公里，户籍人口255.1万；2025年末常住人口155.7万人（城镇99.75万、乡村55.95万），辖11个旗县市区。风光资源丰富，风电等效年利用小时数3000—3600小时，光伏等效年利用小时数1500—1800小时，新能源装机规模2028万千瓦，被誉为「空中三峡、风光之都」；年平均气温4.3℃、夏季平均18.8℃，有12个4A级、9个3A级景区；",
+  "numberOfItems": 8,
+  "text": [
+    "乌兰察布市地处内蒙古自治区中部，总面积5.45万平方公里，户籍人口255.1万。抽样调查统计，2025年末全市常住人口155.7万人，其中：城镇人口99.75万人，乡村人口55.95万人。辖11个旗县市区，荣获“全国文明城市”“国家园林城市”“国家卫生城市”“国家食品安全示范城市”等称号，享有“中国马铃薯之都”“中国草原避暑之都”“中国燕麦之都”“中国草原酸奶之都”等美誉。",
+    "乌兰察布是资源富足、绿能无限的风光宝地。钼矿、萤石探明及保有资源储量居内蒙古前列，石墨晶质磷片大、品质居全国第1，电气石、优质玄武岩储量居内蒙古第1。风光资源非常丰富，风电等效年利用小时数3000—3600小时，光伏等效年利用小时数1500—1800小时，国内首条输氢管道“乌兰察布—北京”线列入国家规划，新能源装机规模2028万千瓦，被誉为“空中三峡、风光之都”。",
+    "乌兰察布是生态良好、休闲游憩的避暑福地。空气清新舒爽，年平均气温4.3℃，夏季平均气温18.8℃。全市旅游资源丰富，有12个4A级景区、9个3A级景区。乌兰哈达火山、林胡古塞、辉腾锡勒草原、“乌兰察布之夜”等景区已成为全国网红打卡地，受到各地游客的青睐。",
+    "乌兰察布是科技引领、生机无限的产业热地。种蔬、种薯、种羊等种业取得重大突破，多项前沿储能技术创下“国内之最”和“行业首次”纪录。地处世界公认的燕麦、马铃薯、肉牛和奶源“黄金产业带”，原滋、原香、原生态“原味乌兰察布”区域公用品牌全面打响。传统产业蝶变升级，成为全国最大的合金材料、负极材料、PVDF、PVA、薯条生产基地。获批全国一体化算力网络国家枢纽节点，建成2条直通北京的双回路大容量专用光缆，端对端时延4.2毫秒，签约落地华为、阿里巴巴、苹果等89个数据中心项目，目前算力运营规模约17.2万P，智算占比90%以上，走在全国前列。",
+    "乌兰察布是区位优越、交通便捷的开放高地。北京向西一步，就是乌兰察布。距离北京240公里，是自治区距离北京最近的盟市，也是中蒙俄经济走廊和“一带一路”重要节点、中欧班列非省会枢纽节点城市，荣获国家陆港型物流枢纽、国家进口贸易促进创新示范区、国家加工贸易梯度转移重点承接地、国家现代流通战略支点城市四张“国字号”名片。",
+    "2025年全市地区生产总值完成1260.3亿元，同比增长4.8%；规模以上工业增加值同比增长8.6%，全市固定资产投资同比增长11%；社会消费品零售总额完成252亿元，同比增长4.3%；一般公共预算收入完成77亿元，同比增长9.7%；全市城乡居民人均可支配收入分别完成44150元和19408元，同比增长5%和6.6%。",
+    "2026年全市第一季度地区生产总值完成285.3亿元，同比增长4.4%；规模以上工业增加值同比增长6.2%，全市固定资产投资同比增长17.1%；社会消费品零售总额完成69亿元，同比增长3.6%；一般公共预算收入完成20.4亿元，同比增长5.5%；全市城乡居民人均可支配收入分别完成12368元和5069元，同比增长5.1%和7.5%。"
+  ],
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "历史人文"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "自然地理"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "矿产资源"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "人口民族"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "经济发展"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "地方特产"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "文化艺术"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "社会事业"
+    }
+  ],
+  "source": "https://www.wulanchabu.gov.cn/sqgk/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.wulanchabu.gov.cn/sqgk/index.html",
+  "documentTitle": "市情概况",
+  "documentTitleEn": "City Overview",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《市情概况》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "数据取自乌兰察布市人民政府门户「市情概况」栏目页（https://www.wulanchabu.gov.cn/sqgk/index.html），正文逐字转写；text 字段为源页正文全文。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "乌兰察布市"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "总面积",
+      "value": "5.45 万平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "户籍人口",
+      "value": "255.1 万"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "常住人口",
+      "value": "155.7 万人（2025年末）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖",
+      "value": "11 个旗县市区"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "风光资源",
+      "value": "风电等效年利用小时数3000—3600小时；新能源装机2028万千瓦"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "气候",
+      "value": "年平均气温4.3℃，夏季平均18.8℃"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "景区",
+      "value": "12个4A级、9个3A级"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "算力",
+      "value": "签约89个数据中心项目，算力运营规模约17.2万P"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2025年GDP",
+      "value": "1260.3 亿元，增长4.8%"
+    }
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/sqgk/index.html",
+  "datePublishedBasis": "not-stated"
+}

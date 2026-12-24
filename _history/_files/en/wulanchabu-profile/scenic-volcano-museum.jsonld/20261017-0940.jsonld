@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:scenic-volcano-museum",
+  "name": "Natural Volcano Museum",
+  "alternateName": "天然火山博物馆",
+  "description": "The Ulanqab volcano cluster is the youngest volcanic cluster on the southern edge of the Inner Mongolia Plateau, with eruptions dating back about 10,000 years.There are more than 30 volcanoes, distributed like a string of beads along crustal fissures; the large, varied pillow structures they formed are important volcanic geological relics.",
+  "text": [
+    "Recent eruptions (about 10,000 years ago)",
+    "It is the youngest volcanic cluster on the southern edge of the Inner Mongolia Plateau"
+  ],
+  "datePublished": "2025-06-02",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/jqjd/1557365.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/jqjd/1557365.html",
+  "documentTitle": "天然火山博物馆",
+  "documentTitleEn": "Natural Volcano Museum",
+  "documentIssuers": [
+    "Ulan Hada Grassland Volcano WeChat Official Account"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Ulan Hada Grassland Volcano WeChat Official Account (\"天然火山博物馆\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/jqjd/1557365.html"
+}

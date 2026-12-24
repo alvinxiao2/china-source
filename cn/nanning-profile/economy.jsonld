@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:nanning-profile:economy",
+  "name": "经济概况",
+  "alternateName": "Economy",
+  "description": "南宁市文旅发布会披露市场主体培育情况：2025年全市入选广西视听产业发展标杆的企业占全区94％以上，助力南宁优秀文化扬帆出海；今年入境过夜游客同比增长70.9％，花费增幅接近一倍，一场演出带动一城消费，体现文旅消费对经济的拉动作用。",
+  "text": [
+    "三是培育壮大市场主体，2025年全市入选广西视听产业发展标杆的企业占全区94%以上，助力南宁优秀文化扬帆出海，为文化强市建设注入新动能。",
+    "入境游方面，培育国际文化旅游聚集区，赴越南河内、海防等客源地开展跨国春晚等交流，落实入境游奖补、出台专项行动方案吸引东盟客商游客来邕旅居消费，上半年入境过夜游客同比增长70.9%，花费增幅接近一倍。"
+  ],
+  "datePublished": "2026-11-03",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nanning.gov.cn/jdhy/xwfbh/zflxxwfbh/2026zfyear/t6757879.html",
+  "sourceEn": "https://www.nanning.gov.cn/jdhy/xwfbh/zflxxwfbh/2026zfyear/t6757879.html",
+  "isBasedOn": "https://www.nanning.gov.cn/jdhy/xwfbh/zflxxwfbh/2026zfyear/t6757879.html",
+  "documentTitle": "文化广电和旅游局新闻发布会",
+  "documentTitleEn": "Press Conference of the Culture, Radio, Television and Tourism Bureau",
+  "documentIssuers": [
+    "南宁市文化广电和旅游局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南宁市文化广电和旅游局（《文化广电和旅游局新闻发布会》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nanning.gov.cn/jdhy/xwfbh/zflxxwfbh/2026zfyear/t6757879.html",
+      "name": "文化广电和旅游局新闻发布会"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/nanning-profile/economy.jsonld",
+      "name": "经济概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

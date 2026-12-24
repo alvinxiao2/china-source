@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:xiongan-profile:millennium-xiongan",
+  "name": "千年雄安",
+  "alternateName": "Millennium Xiongan",
+  "description": "「千年雄安」聚合层：汇总河北雄安新区规划纲要、2026全球治理论坛（雄安）与央企疏解（雄安）。河北雄安新区规划纲要由中共河北省委、河北省人民政府2018年4月发布，共十章；2026全球治理论坛（雄安）将于2026年10月下旬在河北雄安新区举办，由中国人民外交学会主办；",
+  "hasPart": [
+    {
+      "@id": "xiongan-profile/planning-outline",
+      "name": "河北雄安新区规划纲要",
+      "description": "中共河北省委、河北省人民政府2018年4月发布。纲要共十章，依次为总体要求、构建科学合理空间布局、塑造新时代城市风貌、打造优美自然生态环境、发展高端高新产业、提供优质共享公共服务、构建快捷高效交通网、建设绿色智慧新城、构筑现代化城市安全体系、保障规划有序有效实施，附有新区规划主要指标与附图。源页为 11 页连载（首页 3,191 字），本件并页成篇。"
+    },
+    {
+      "@id": "xiongan-profile/global-governance-forum",
+      "name": "2026全球治理论坛（雄安）",
+      "description": "2026全球治理论坛（雄安）将于2026年10月下旬在河北雄安新区举办，由中国人民外交学会主办，外交学会正在与河北省、雄安新区等密切协作推进筹备。背景：2026年5月，中共中央政治局委员、外交部长王毅在纽约出席「全球治理之友小组」会议时表示，今年秋天，中方将在雄安举办「全球治理论坛」。 论坛具体议程、官网暂未见公布。"
+    },
+    {
+      "@id": "xiongan-profile/central-soe-relocation",
+      "name": "央企疏解（雄安）",
+      "description": "国务院国有资产监督管理委员会推动中央企业加大向雄安新区的疏解与投资力度。据国资委，中央企业在雄安已设立140余家机构或部门；中国中化控股有限责任公司、中国华能集团有限公司等3家央企正在雄安建设总部。雄安新区承接北京非首都功能，包括部分企业总部、高校、金融机构等。"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.xiongan.gov.cn/",
+  "documentTitle": "千年雄安",
+  "documentTitleEn": "Millennium Xiongan",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《千年雄安》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "本件为聚合层，具体内容以各被引实体为准。",
+    "规划纲要正文见 xiongan-profile/planning-outline；论坛、央企疏解为事件驱动件。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "河北雄安新区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "规划纲要",
+      "value": "河北雄安新区规划纲要，2018年4月发布，共十章"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2026全球治理论坛",
+      "value": "2026年10月下旬在河北雄安新区举办，中国人民外交学会主办"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "央企疏解",
+      "value": "中央企业在雄安已设立140余家机构或部门；3家央企总部在建"
+    }
+  ],
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:psq-home",
+  "name": "Pingshan District, Shenzhen",
+  "alternateName": "深圳市坪山区人民政府门户网站",
+  "description": "Pingshan District is located in the north-east of Shenzhen, Guangdong Province, bordering Huiyang District and the Daya Bay Economic and Technological Development Zone of Huizhou to the east, Yantian District and Dapeng New District to the south, and Longgang District to the west and north.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Pingshan District, Shenzhen",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "District Government Building, 5333 Pingshan Avenue",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Total area",
+      "value": "166.31 sq km (2024)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Subdistricts",
+      "value": "Pingshan, Kengzi, Longtian, Shijing, Maluan, Biling (6)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Communities",
+      "value": "24 communities and 171 residents' groups"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Permanent population",
+      "value": "616,100 (2023)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Established",
+      "value": "Approved by the State Council on 14 September 2016; inaugurated as an administrative district on 7 January 2017"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Government service hotline",
+      "value": "0755-12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Law-enforcement complaint line",
+      "value": "0755-28318923"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Address",
+      "value": "District Government Building, 5333 Pingshan Avenue, Pingshan District, Shenzhen"
+    }
+  ],
+  "source": "https://www.szpsq.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szpsq.gov.cn/",
+  "documentTitle": "坪山区人民政府",
+  "documentTitleEn": "Pingshan District People's Government",
+  "documentIssuers": [
+    "General Office of the CPC Pingshan District Committee (Office of the People's Government of Pingshan District, Shenzhen; Foreign Affairs Office of Pingshan District; Archives Bureau of Pingshan District)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the CPC Pingshan District Committee (Office of the People's Government of Pingshan District, Shenzhen; Foreign Affairs Office of Pingshan District; Archives Bureau of Pingshan District) ('坪山区人民政府' https://www.szpsq.gov.cn/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "District profile data are rendered verbatim from the official Pingshan overview page and district fiscal disclosure documents; the permanent population figure is for 2023."
+  ],
+  "datePublishedBasis": "not-stated"
+}

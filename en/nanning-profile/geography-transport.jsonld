@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:nanning-profile:geography-transport",
+  "name": "Nanning — Geography and Transport",
+  "alternateName": "南宁地理与交通",
+  "description": "Nanning lies in south-central Guangxi, facing Southeast Asia, backed by the southwest, bordering Guangdong, Hong Kong and Macao to the east and the Beibu Gulf to the south. It is the provincial capital closest to ASEAN. The city covers 22,100 square km south of the Tropic of Cancer, at an average elevation of 76.5 m, with an annual average temperature of 21.8 degrees Celsius and rainfall of 1,453.4 mm. On transport, the Pinglu Canal runs about 135 km at inland waterway Class I and will become the shortest and most economical sea route from the southwest; the city has the Laokou and Yongning navigation hubs and the Nanning–Guigang Class II waterway, and metro lines 1 to 5 are in operation.",
+  "text": [
+    "Nanning has a strong locational advantage: in south-central Guangxi, facing Southeast Asia, backed by the southwest, bordering Guangdong, Hong Kong and Macao to the east and the Beibu Gulf to the south, on the Belt and Road, at the intersection of the South China, Southwest China and China-ASEAN economic circles; it is close to the sea and the border and lies along a river and a rail line, and is the provincial capital closest to ASEAN.",
+    "Nanning covers 22,100 square km and administers 7 urban districts (Xingning, Jiangnan, Qingxiu, Xixiangtang, Yongning, Liangqing and Wuming) and 5 counties or county-level cities (Hengzhou, Binyang, Shanglin, Mashan and Long'an), with 3 national development zones.",
+    "Nanning lies south of the Tropic of Cancer at an average elevation of 76.5 m, with an annual average temperature of 21.8 degrees Celsius, rainfall of 1,453.4 mm and sunshine of 1,480.4 hours — a typical subtropical monsoon climate with abundant sunshine and rain, long summers and short winters.",
+    "Over the past five years the city's good-air-quality rate has stayed above 94 percent, and air quality has met the standard for seven consecutive years; Nanning was among the first National Ecological Garden Cities and the first batch of excellent sponge-city pilot cities.",
+    "The Pinglu Canal is a backbone project of the New International Land-Sea Trade Corridor: it starts at Pingtang River mouth in Xijin Reservoir, Hengzhou, Nanning, runs through Lubu Town in Lingshan County, Qinzhou, and follows the Qin River into the Beibu Gulf; it is about 135 km long at inland waterway Class I and will be the shortest, most economical and most convenient sea route from southwest China.",
+    "Water transport has been upgraded along the Pearl River–West River economic belt: the Laokou and Yongning navigation hubs and the Nanning–Guigang Class II waterway are complete.",
+    "Nanning metro lines 1, 2, 3, 4 and 5 are in operation, forming a network that crosses the river and links the city east to west and north to south."
+  ],
+  "datePublished": "2026-07-23",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "translationType": "machine",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nanning.gov.cn/zjnn/lcjj/t4360717.html",
+  "sourceEn": "https://www.nanning.gov.cn/zjnn/lcjj/t4360717.html",
+  "isBasedOn": "https://www.nanning.gov.cn/zjnn/lcjj/t4360717.html",
+  "documentTitle": "南宁简介_南宁市人民政府",
+  "documentTitleEn": "Nanning Geography and Transport — Municipal Government Portal",
+  "documentIssuers": [
+    "中共南宁市委宣传部、南宁市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中共南宁市委宣传部、南宁市统计局（《南宁简介_南宁市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "English text is a machine translation of the official Chinese page; the Chinese original prevails."
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nanning.gov.cn/zjnn/lcjj/t4360717.html",
+      "name": "南宁简介_南宁市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanning-profile/geography-transport.jsonld",
+      "name": "Nanning — Geography and Transport"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

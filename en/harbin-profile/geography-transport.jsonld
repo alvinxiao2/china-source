@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:harbin-profile:geography-transport",
+  "name": "Harbin Geography and Urban Space",
+  "alternateName": "哈尔滨地理与城市空间",
+  "description": "The Harbin government portal home page reports on urban space renewal and ice-and-snow scenes. Idle corner plots are turned into parking lots and leisure squares, ice-and-snow landscapes are renewed, and diverse scenes burst with vitality. 100-year-old neighbourhoods are not only good-looking, and riverside ice and snow add new ways to play; the portal also launches 3 characteristic routes and meticulously builds 3 major ski resorts, painting a picture of culture and tourism.",
+  "text": [
+    "Century-old neighbourhoods are not only \"good-looking\", riverside ice and snow add \"new ways to play\", 2026-11-25; 3 characteristic routes invite all to an ice-and-snow feast, 2026-11-25; 3 major ski resorts are meticulously built to paint a culture-and-tourism picture.",
+    "Idle corner plots are transformed into parking lots and leisure squares, 2026-11-25; ice-and-snow landscapes are renewed and diverse scenes burst with vitality."
+  ],
+  "datePublished": "2026-11-24",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.harbin.gov.cn/",
+  "sourceEn": "https://www.harbin.gov.cn/",
+  "isBasedOn": "https://www.harbin.gov.cn/",
+  "documentTitle": "哈尔滨市人民政府网 首页",
+  "documentTitleEn": "Harbin Municipal People's Government Portal Home",
+  "documentIssuers": [
+    "哈尔滨市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：哈尔滨市人民政府（《哈尔滨市人民政府网 首页》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.harbin.gov.cn/",
+      "name": "哈尔滨市人民政府网 首页"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/harbin-profile/geography-transport.jsonld",
+      "name": "Harbin Geography and Urban Space"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

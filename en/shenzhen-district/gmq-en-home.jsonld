@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:gmq-en-home",
+  "name": "Guangming District (English City Portal)",
+  "alternateName": "English portal of the Guangming District Government",
+  "description": "The English-language edition of the official portal of the Guangming District Government,Shenzhen (szgm.gov.cn/english). Guangming District lies in the northwest of Shenzhen and has evolved through three stages:farm,new area and administrative district. In 1958 Guangdong Province established the Guangming State Farm;in 2007 Guangming New Area was created;in February 2018 the State Council approved the establishment of Guangming District.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Guangming District, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Area",
+      "value": "155.38 sq km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Permanent population",
+      "value": "about 1.174 million"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Registered population",
+      "value": "about 270,500"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Subdistricts",
+      "value": "6: Guangming, Gongming, Xinhu, Fenghuang, Yutang, Matian"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Communities",
+      "value": "37"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Public primary and secondary schools",
+      "value": "54"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Kindergartens",
+      "value": "100"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Class III Grade A general hospitals",
+      "value": "3"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Community health service centers",
+      "value": "66"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Protected immovable cultural relics",
+      "value": "192"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Intangible cultural heritage projects",
+      "value": "27"
+    }
+  ],
+  "source": "https://www.szgm.gov.cn/english/aboutguangming/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szgm.gov.cn/zjgm/",
+  "documentTitle": "About Guangming",
+  "documentTitleEn": "About Guangming (Guangming District Government - English)",
+  "documentIssuers": [
+    "General Office of the Guangming District People's Government, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Guangming District People's Government, Shenzhen (\"About Guangming\", https://www.szgm.gov.cn/english/aboutguangming/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（无官方英文版）",
+    "English-site data (area, population, subdistricts, communities and social, healthcare, cultural, ecological, transport, industrial and scientific information) are rendered verbatim from the official English \"About Guangming\" page.",
+    "The English site's population figures (about 1.174 million permanent, about 270,500 registered) differ from the Chinese \"Guangming Overview\" page (about 1.159 million permanent, about 243,300 registered); this entity records each source verbatim and does not reconcile them."
+  ],
+  "isBasedOn": "https://www.szgm.gov.cn/english/aboutguangming/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szgm.gov.cn/english/aboutguangming/index.html",
+      "name": "About Guangming"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/gmq-en-home.jsonld",
+      "name": "Guangming District (English City Portal)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

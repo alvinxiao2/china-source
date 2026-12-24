@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:tianjin-profile:economy",
+  "name": "Tianjin Economic Policies",
+  "alternateName": "天津经济政策",
+  "description": "The \"Investing in Tianjin\" section of the Tianjin government portal lists several industrial policy documents, including the action plan for high-quality development of the advertising industry (2026-2028) issued on 2026-07-16, several measures to expand and improve the service sector, and the action plan for innovative development of brain-computer interfaces (2026-2030) issued on 2026-05-28. The local portal discloses industrial policies as a list of document titles.",
+  "text": [
+    "2026-07-16: Notice of the Tianjin Municipal People's Government Office on issuing the action plan for promoting high-quality development of the advertising industry in Tianjin (2026-2028).",
+    "2026-06-18: Notice of the Tianjin Municipal People's Government on issuing several measures to promote expansion and quality improvement of the service sector in Tianjin; 2026-05-28: notice of the Tianjin Municipal People's Government Office on issuing the action plan for promoting innovative development of brain-computer interfaces in Tianjin (2026-2030)."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.tj.gov.cn/sq/",
+  "sourceEn": "https://www.tj.gov.cn/sq/",
+  "isBasedOn": "https://www.tj.gov.cn/sq/",
+  "documentTitle": "市情_天津政务网 投资天津",
+  "documentTitleEn": "City Profile — Tianjin Government Portal, Investing in Tianjin",
+  "documentIssuers": [
+    "天津市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：天津市人民政府（《市情_天津政务网 投资天津》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.tj.gov.cn/sq/",
+      "name": "市情_天津政务网 投资天津"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/tianjin-profile/economy.jsonld",
+      "name": "Tianjin Economic Policies"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

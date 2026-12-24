@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:scenic-linhu-gusai",
+  "name": "Linhu Gusai (AAAA)",
+  "alternateName": "林胡古塞(AAAA)",
+  "description": "The Linhu Gusai scenic area is invested in and developed by Inner Mongolia Baihualin Eco-Tourism Co., Ltd., with planned total investment of 2.58 billion yuan, of which 2.15 billion yuan has been completed; the planned total area is about 21.06 square kilometres.",
+  "text": [
+    "The Linhu Gusai scenic area is invested in and developed by Inner Mongolia Baihualin Eco-Tourism Co., Ltd., with planned total investment of 2.58 billion yuan, of which 2.15 billion yuan has been completed; the planned total area is about 21.06 square kilometres",
+    "In September 2019, at the request of the Ulanqab Municipal Government, the Zhuozi County Government and the relevant departments of the scenic area, and with the strong support of the China Conservation and Research Centre for the Giant Panda, four giant pandas moved into the Linhu Gusai scenic area."
+  ],
+  "datePublished": "2025-09-08",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/jqjd/1909865.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/jqjd/1909865.html",
+  "documentTitle": "林胡古塞(AAAA)",
+  "documentTitleEn": "Linhu Gusai (AAAA)",
+  "documentIssuers": [
+    "Zhuozi County Government Website"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Zhuozi County Government Website (\"林胡古塞(AAAA)\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/jqjd/1909865.html"
+}

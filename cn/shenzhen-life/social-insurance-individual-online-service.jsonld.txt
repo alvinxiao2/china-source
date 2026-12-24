@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-life:social-insurance-individual-online-service",
+  "name": "深圳市社会保险基金管理局 个人网上服务（网上办事入口）",
+  "alternateName": "Shenzhen Social Insurance Fund Administration — Online Service for Individuals",
+  "description": "深圳市社会保险基金管理局“个人网上服务”是参保个人在线办理社会保险业务的登录入口（广东政务服务网）。页面推荐使用广东省统一身份认证平台登录，人社局账号密码登录方式即将下线；登录方式：“广东省统一身份认证平台登录”（推荐使用）与“人社局账号密码登录”（即将下线）。；社会统一用户平台迁移与注册调整通知：（1）2021年3月2日通知：即日起我局社会统一用户平台关闭居民身份证注册功能，系统不支持新用户使用居民身份证号注册，建议通过广东省统一身份认证平台实名认证注册、登录申办政务服务；社会统一用户平台登录功能和非居民身份证（如外国护照、港澳台相关证件）注册功能暂时保留。（2）“社会统一用户平台即将关闭，统一使用广东省统一身份认证平台登录”的通知：无省平台账号者请通过省平台实名认证注册后登录申办政务服务。；深圳人社AI管家：个人网上服务提供的“深圳人社AI管家”入口。；咨询服务：热线电话 0755-12333。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市社会保险基金管理局",
+    "telephone": "0755-12333"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "热线电话",
+      "value": "0755-12333"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "推荐登录方式",
+      "value": "广东省统一身份认证平台登录"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "即将下线的登录方式",
+      "value": "人社局账号密码登录"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "版权所有",
+      "value": "深圳市人力资源和社会保障局"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "平台迁移通知落款",
+      "value": "深圳市人力资源和社会保障局 2021年3月2日"
+    }
+  ],
+  "numberOfItems": 0,
+  "hasPart": [],
+  "source": "https://sipub.sz.gov.cn/hspms/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://sipub.sz.gov.cn/hspms/",
+  "documentTitle": "个人网上服务",
+  "documentTitleEn": "Online Service for Individuals",
+  "documentIssuers": [
+    "深圳市人力资源和社会保障局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人力资源和社会保障局（《个人网上服务》 https://sipub.sz.gov.cn/hspms/）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "登录方式、平台迁移通知与热线电话均取自深圳市社会保险基金管理局《个人网上服务》登录页（https://sipub.sz.gov.cn/hspms/），逐字转写；页面为 GBK 编码，按响应头声明字符集解码。",
+    "源页为登录入口页，未标注发布/更新日期。"
+  ],
+  "isBasedOn": "https://sipub.sz.gov.cn/hspms/",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://sipub.sz.gov.cn/hspms/",
+      "name": "个人网上服务"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-life/social-insurance-individual-online-service.jsonld",
+      "name": "深圳市社会保险基金管理局 个人网上服务（网上办事入口）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:lhasa-profile:city-profile-intro",
+  "name": "拉萨市情概况",
+  "alternateName": "Lhasa Overview",
+  "description": "拉萨市位于西藏中南部，东西长约277公里、南北宽约202公里，面积29640平方公里（2.964万平方公里），平均海拔3658米，年日照时间3000小时以上，素有\"日光城\"的美誉，是国务院首批公布的24个历史文化名城之一。全市常住人口总数为88.30万人，其中城镇人口65.20万人、占73.8%，乡村人口23.10万人、占26.2%；人口出生率11.33‰、死亡率6.55‰、自然增长率4.78‰。拉萨市辖8个县（区），全市共有16个乡、33个镇、21个街道办，以及99个居民委员会、218个村民委员会。1960年1月设立拉萨市，1965年9月西藏自治区成立后，拉萨市成为自治区首府。",
+  "text": [
+    "拉萨市位于西藏中南部，东西长约 277公里，南北宽约202公里，东与林芝市相连，西与日喀则市交界，南与山南市接壤，北与那曲 市 毗邻，面积 29640 平方公里（2.964万平方公里），平均海拔 3658米，年日照时间3000小时以上，素有“日光城”的美誉，是国务院首批公布的24个历史文化名城之一。",
+    "全市常住人口总数为88.30万人。其中，城镇人口65.20万人，占总人口的73.8%；乡村人口23.10万人，占总人口的26.2%。人口出生率11.33‰，死亡率6.55‰，自然增长率4.78‰。",
+    "拉萨市辖城关区、堆龙德庆区、达孜区、林周县、当雄县、尼木县、曲水县、墨竹工卡县8个县（区）及拉萨国家级经济技术开发区、柳梧新区、文创园区、八廓古城管委会，全市共有16个乡，33个镇、21个街道办；99个居民委员会、218个村民委员会。",
+    "1960年1月，设立拉萨市;1965年9月，西藏自治区成立，拉萨市成为自治区首府。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.lasa.gov.cn/yxls/yx.shtml",
+  "sourceEn": "https://www.lasa.gov.cn/yxls/yx.shtml",
+  "isBasedOn": "https://www.lasa.gov.cn/yxls/yx.shtml",
+  "documentTitle": "印象_拉萨市人民政府",
+  "documentTitleEn": "Impressions of Lhasa — Lhasa Municipal People's Government",
+  "documentIssuers": [
+    "拉萨市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：拉萨市人民政府（《印象_拉萨市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "拉萨市政府门户“印象拉萨”页，含自然地理（面积）、拉萨人口、行政区划、历史沿革与定位。29640平方公里＝2.964万平方公里；88.30万人＝883,000人；65.20万人＝652,000人；23.10万人＝231,000人。页面未设独立的发布日期标注，datePublished 记 null。",
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.lasa.gov.cn/yxls/yx.shtml",
+      "name": "印象_拉萨市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lhasa-profile/city-profile-intro.jsonld",
+      "name": "拉萨市情概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

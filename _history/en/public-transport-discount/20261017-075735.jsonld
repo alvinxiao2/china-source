@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "en",
+  "identifier": "howto:en:apec:public-transport-discount",
+  "name": "APEC 2026 Metro and Bus Fare Discount and Green Travel Arrangements",
+  "alternateName": "APEC 2026 会期地铁、公交票价五折优惠与绿色出行安排",
+  "description": "During APEC 2026, Shenzhen will halve metro and bus fares and increase public transport capacity: headways on some metro lines will be shortened to 2 minutes, more than 50 new bus-metro feeder routes will be opened and bus capacity will rise by 20%. Starting from 15 October 2026, the 'Green Travel, Smooth With Me' campaign encourages residents to voluntarily park their private cars, with commemorative-card incentives.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Fare discount: during the APEC meeting, Shenzhen will halve metro and bus fares."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Capacity: headways on some metro lines will be shortened to 2 minutes and spare trains added as needed; more than 50 new bus-metro feeder routes will be opened, bus capacity will rise by 20%, and services will be flexibly increased according to demand."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Green-travel incentives: from 15 October 2026, the 'Green Travel, Smooth With Me' campaign started. Residents may voluntarily apply to park their private cars; staff of Party and government organs, public institutions and state-owned enterprises take the lead, and all official and SOE vehicles except service vehicles are parked at a rate of 90%. Residents who voluntarily apply to park their private cars receive commemorative 'Shenzhen Tong' cards with an APEC theme and a certain value, and exclusive commemorative car stickers."
+    }
+  ],
+  "tool": [],
+  "totalTime": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "estimatedCost": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "source": "https://www.stcn.com/article/detail/4219651.html",
+  "datePublished": "2026-10-15",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "sourceEn": "https://www.stcn.com/article/detail/4219651.html",
+  "datePublishedBasis": "page",
+  "documentTitle": "地铁公交五折、倡导灵活办公……APEC会议临近，深圳这样保障出行",
+  "documentTitleEn": "Metro and Bus Fares Halved, Flexible Work Encouraged: Shenzhen's Travel Arrangements as APEC Approaches",
+  "documentIssuers": [
+    "Securities Times (证券时报)"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Securities Times (证券时报)（《地铁公交五折、倡导灵活办公……APEC会议临近，深圳这样保障出行》，https://www.stcn.com/article/detail/4219651.html）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。",
+  "isBasedOn": [
+    "https://www.stcn.com/article/detail/4219651.html"
+  ],
+  "evidence": [
+    {
+      "fact": "会期地铁、公交票价五折优惠",
+      "anchor": "APEC会议期间，深圳将实施地铁、公交票价五折优惠等措施。"
+    },
+    {
+      "fact": "地铁行车间隔缩短至2分钟、公交新开50条以上接驳专线、运力班次增加20%",
+      "anchor": "地铁方面，部分线路行车间隔缩短至2分钟、视客流增加备用车。公交方面，新开50条以上公交地铁接驳专线，运力班次增加20%。"
+    },
+    {
+      "fact": "绿色出行激励与公车停用比例",
+      "anchor": "对自愿申报并停驶私家车的市民，发放具有APEC纪念意义和一定面值的“深圳通”纪念卡、专属纪念车贴。"
+    }
+  ],
+  "notes": [
+    "This entry is compiled from the public-transport discount and green-travel arrangements announced at the Shenzhen municipal press conference of 2026-10-15; the specific applicable periods and detailed rules are subject to subsequent official announcements."
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "скидка на метро и автобус АТЭС 2026",
+    "descuento de transporte público APEC 2026",
+    "خصم النقل العام خلال أبيك 2026",
+    "APEC 2026 Shenzhen public transport fare discount"
+  ]
+}

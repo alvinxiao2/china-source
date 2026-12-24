@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:lhq-touzi",
+  "name": "深圳市龙华区投资促进服务中心",
+  "alternateName": "Investment Promotion Service Center of Longhua District, Shenzhen",
+  "description": "深圳市龙华区投资促进服务中心部门信息公开页，主办单位为深圳市龙华区投资促进服务中心，联系方式 0755-23332227。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市龙华区投资促进服务中心",
+    "telephone": "0755-23332227"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "主办单位",
+      "value": "深圳市龙华区投资促进服务中心"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系方式",
+      "value": "0755-23332227"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "目录",
+      "value": "机构职能（机构概况、机构领导、内设机构、联系方式）、政策法规、规划计划、资金信息、信息公开工作、其他"
+    }
+  ],
+  "source": "https://www.szlhq.gov.cn/bmxxgk/tztghqyfwzx/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlhq.gov.cn/bmxxgk/tztghqyfwzx/index.html",
+  "documentTitle": "深圳市龙华区投资促进服务中心",
+  "documentTitleEn": "Investment Promotion Service Center of Longhua District, Shenzhen",
+  "documentIssuers": [
+    "深圳市龙华区投资促进服务中心"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市龙华区投资促进服务中心（《深圳市龙华区投资促进服务中心》 https://www.szlhq.gov.cn/bmxxgk/tztghqyfwzx/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "主办单位与联系方式取自该部门页，逐字转写。",
+    "目录结构与工作动态标题引自页面栏目，照源页逐字转写。",
+    "页面按机构职能（机构概况、机构领导、内设机构、联系方式）、政策法规、规划计划、资金信息、信息公开工作、其他等目录组织，并发布投资促进、招商引资相关工作动态，如“投资龙华第一站”海外联络点、应用场景项目清单、经贸合作交流等。"
+  ],
+  "isBasedOn": "https://www.szlhq.gov.cn/bmxxgk/tztghqyfwzx/index.html",
+  "datePublishedBasis": "not-stated"
+}

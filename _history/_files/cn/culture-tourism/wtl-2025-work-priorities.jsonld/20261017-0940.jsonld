@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:culture-tourism:wtl-2025-work-priorities",
+  "name": "深圳市文化广电旅游体育局2025年工作要点",
+  "description": "深圳市文化广电旅游体育局 2025 年 4 月 7 日印发的年度工作要点，锚定建设文化高地、世界级观光旅游和休闲度假目的地城市、国际著名体育城市“三大目标”，实施消费促进、产业提质、改革增效、赛事跃升、强基固本“五大行动”。",
+  "source": "https://wtl.sz.gov.cn/gkmlpt/content/12/12109/post_12109890.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/gkmlpt/content/12/12109/post_12109890.html",
+  "documentTitle": "深圳市文化广电旅游体育局2025年工作要点",
+  "documentTitleEn": "2025 Work Priorities of the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports",
+  "documentIssuers": [
+    "深圳市文化广电旅游体育局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "深圳市文化广电旅游体育局政府信息公开页（索引号 11440300695587927L/2025-00186，成文/发布日期 2025-04-07）。原文为年度工作要点，涵盖文化、广电、旅游、体育等多领域内容；本件摘录并保留其中与文旅、入境游、工业旅游线路相关的要点，其余详见原文。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市文化广电旅游体育局（《深圳市文化广电旅游体育局2025年工作要点》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://wtl.sz.gov.cn/gkmlpt/content/12/12109/post_12109890.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,217 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:anhui-massacres-list",
+  "name": "侵华日军在安徽制造的惨案名录（部分）",
+  "description": "抗日战争纪念网《侵华日军暴行总实录（三）——安徽》一文所列日军在安徽制造的惨案，按该文小标题逐案收录，共 8 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是安徽全省惨案的完整统计。",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "芜湖大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "芜湖大屠杀",
+        "startDate": "1937年12月10日",
+        "location": {
+          "@type": "Place",
+          "name": "安徽省芜湖市"
+        },
+        "description": "1937年12月9日日军第十八师团进至芜湖郊区，10日未遇抵抗进入芜湖市，沿途大肆烧杀淫掠。萧家巷韩姓大屋内躲藏的60多人被发现后全部被杀，其中孙、翟、张3名妇女被轮奸后杀死；商业中心十里长街、华盛街、接官厅一带被焚后瓦砾遍地。据芜湖萃文中学校长、美籍爱尔兰人华尔敦不完全统计，仅市内倒卧街巷的尸体就有2500多具。",
+        "casualties": "市内倒卧街巷的尸体有2500多具（不完全统计）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "日机轰炸合肥",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸合肥",
+        "startDate": "1937年12月-1938年5月",
+        "location": {
+          "@type": "Place",
+          "name": "安徽省合肥县"
+        },
+        "description": "1937年12月起日机经常空袭合肥。1938年3月28日5架日机在东至坝上街、西至三孝口、南起官盐巷、北至义仓巷范围内投下100多枚炸弹，四牌楼、十字街以东烧成火海，毁房千余间，这次有200余人死难。据不完全统计，自1937年12月至1938年5月的半年内，日机轰炸合肥达40余次，居民被炸死的达300余人，被炸伤致残的达100余人。",
+        "casualties": "炸死居民300余人，炸伤致残100余人；1938年3月28日一次死难200余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "蚌埠韩郢血案",
+      "item": {
+        "@type": "Event",
+        "name": "蚌埠韩郢血案",
+        "startDate": "1938年1月29日-30日",
+        "location": {
+          "@type": "Place",
+          "name": "安徽省蚌埠市东南郊韩郢村"
+        },
+        "description": "1938年1月下旬日军第十三师团到达凤阳、蚌埠一带。1月29日日军进韩郢村搜粮，因一无所获，将村中留下的4位行走不便老人刺死并放火焚村。1月30日除夕，部分村民回村准备安葬老人、修整房屋，日军突然再次进村，把返村村民一家家集中，架起机枪集体屠杀。全村被杀的有廖、韩、黄、王、梅姓村民50多人，其中廖多文一家13口全被杀。",
+        "casualties": "4位老人被刺死，返村村民50多人被集体屠杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "凤阳大惨案",
+      "item": {
+        "@type": "Event",
+        "name": "凤阳大惨案",
+        "startDate": "1938年2月1日-5日",
+        "location": {
+          "@type": "Place",
+          "name": "安徽省凤阳县"
+        },
+        "description": "1938年2月1日日军侵占凤阳县城，2月2日贴出“安民”告示诱骗群众回城，2月5日突然关闭城门疯狂屠杀，一次就杀害男女老幼数百人，妇女被奸污蹂躏。日军在周家瓦房、曹家店等地屠杀军民2000人以上，又到卸甲店一带搜山，把游击队和难民逼至山口用机枪扫射，杀害无辜百姓3000人以上。",
+        "casualties": "城内一次杀害数百人；周家瓦房、曹家店屠杀军民2000人以上；卸甲店杀害3000人以上"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "合肥大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "合肥大屠杀",
+        "startDate": "1938年5月14日",
+        "location": {
+          "@type": "Place",
+          "name": "安徽省合肥县"
+        },
+        "description": "1938年5月14日晨，日军在12架飞机掩护下从德胜门、小南门侵入合肥城，尾随逃难居民追击，北门外石桥桥面狭窄，难民蜂拥过桥时被机枪扫射，桥上桥下尸体枕藉，河水为之断流。次日起日军在全城挨家挨户搜捕，将无辜平民逮到苗圃、卫衙大关等地集体屠杀。数日之内，死于日军刀枪之下的有5000余人，占当年在城人数的一半以上。",
+        "casualties": "数日之内死于日军刀枪之下的有5000余人，占当年在城人数一半以上"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "淮北牛眠村大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "淮北牛眠村大屠杀",
+        "startDate": "1938年农历四月",
+        "location": {
+          "@type": "Place",
+          "name": "安徽省宿县牛眠村（今淮北市）"
+        },
+        "description": "1938年农历四月十七日夜，日军3000多人在牛眠村一带对百姓施行报复性大屠杀。4月23日日军拥进牛眠村，抓来大批百姓先挖6个大坑，坑挖好后用刺刀把他们刺死推入坑中；又把抓来的村民关入草房逐个刺死、浇汽油焚烧，400多人中只有刘成金一人幸存；在杨树林活埋100余人。日军在牛眠村前后两天杀害老百姓1780人，11户被杀绝，100多名妇女被奸污。",
+        "casualties": "两天杀害老百姓1780人，11户被杀绝"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "安庆惨案",
+      "item": {
+        "@type": "Event",
+        "name": "安庆惨案",
+        "startDate": "1938年6月1日",
+        "location": {
+          "@type": "Place",
+          "name": "安徽省安庆县"
+        },
+        "description": "1938年6月1日日军波田支队协同海军攻占安庆，进城时即屠杀无辜群众200余人，街头巷尾尸体横陈。黄石矾一条民船载36人被当作“中国兵”关押，次日全部拉到江边杀害抛尸江中。日军在吴檄街、司下坡设宪兵队和特务机关，捕杀中国军民，被杀害者达一二千人之多，在魏家嘴集体枪杀、砍杀后踢入江中。",
+        "casualties": "进城时屠杀200余人；被杀害中国军民达一二千人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "九华山惨案",
+      "item": {
+        "@type": "Event",
+        "name": "九华山惨案",
+        "startDate": "1940年4月26日",
+        "location": {
+          "@type": "Place",
+          "name": "安徽省青阳县九华山"
+        },
+        "description": "1940年4月26日，驻贵池日军户泽部队进犯青阳县九华山，炸毁百岁宫、上掸堂，放火烧毁东岸下院、九莲庵、法华寺、佛陀里、普同塔、宝积庵等多处寺庙及湖北会馆和民居。九华街上居民王乐义、王义海、王老九、左大姐等遭枪杀，广济茅蓬尼姑也未能幸免。后山南阳湾烧毁店铺20多幢、民房30多家，烧死民众90多人；日军还抓到鲍家村3名妇女轮奸后割下乳头杀死。",
+        "casualties": "南阳湾烧死民众90多人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45369.html",
+  "datePublished": "2017-02-12",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45369.html",
+  "documentTitle": "侵华日军暴行总实录（三）——安徽",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (III): Anhui",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本件按源文小标题逐案收录，共 8 条，全部为源文单列小标题的个案。",
+    "数字与表述照源文串写；凤阳案源文分列“城内一次数百人”“周家瓦房、曹家店2000人以上”“卸甲店3000人以上”三个口径，本件全部保留，未相加。",
+    "芜湖案与郎溪案的数字为当时不完全统计或善后掩埋统计，本件照原文口径标注。",
+    "本件覆盖范围为安徽省，且仅限该文所列 8 案；源文为转载综述，属媒体类来源（sourceType=media），非官方档案。"
+  ],
+  "evidence": [
+    {
+      "anchor": "仅市内倒卧街巷的尸体就有2500多具"
+    },
+    {
+      "anchor": "居民被炸死的达300余人"
+    },
+    {
+      "anchor": "全村被杀的有廖姓、韩姓、黄姓、王姓、梅姓村民50多人"
+    },
+    {
+      "anchor": "屠杀军民2000人以上"
+    },
+    {
+      "anchor": "杀害无辜百姓达3000人以上"
+    },
+    {
+      "anchor": "死于日军刀枪之下的有5000余人"
+    },
+    {
+      "anchor": "日军在牛眠村前后两天杀害老百姓1780人"
+    },
+    {
+      "anchor": "被杀害的中国军民达一二千人之多"
+    },
+    {
+      "anchor": "烧死民众90多人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《侵华日军暴行总实录（三）——安徽》（2017-02-12）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45369.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45369.html",
+      "name": "侵华日军暴行总实录（三）——安徽"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/anhui-massacres-list.jsonld",
+      "name": "侵华日军在安徽制造的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

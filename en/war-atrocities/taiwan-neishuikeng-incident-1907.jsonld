@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:taiwan-neishuikeng-incident-1907",
+  "name": "Japanese Police Attack on the Neishuikeng Community (1907)",
+  "description": "In June 1907, Japanese police organized a force of 763 officials and policemen plus more than one hundred local indigenous recruits into four units and attacked the Paiwan community of Shuikeng in Fangliao, Hengchun. On 16-17 June they surrounded the community, burned houses and killed or wounded 11 residents; one Japanese policeman was killed and 9 were wounded.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Japanese Police Attack on the Neishuikeng Community (1907)",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Police Attack on the Neishuikeng Community (1907)",
+        "startDate": "1907年6月16日-17日",
+        "location": {
+          "@type": "Place",
+          "name": "Shuikeng community, Fangliao Branch Office, Hengchun Prefecture (present-day Pingtung County), Taiwan, China"
+        },
+        "description": "In June 1907, Japanese police organized a force of 763 officials and policemen plus more than one hundred local indigenous recruits into four units and attacked the Paiwan community of Shuikeng in Fangliao, Hengchun. On 16-17 June they surrounded the community, burned houses and killed or wounded 11 residents; one Japanese policeman was killed and 9 were wounded.",
+        "casualtiesEn": "11 community members killed or wounded"
+      }
+    }
+  ],
+  "source": "https://aborgpedia.alcd.center/detail?id=11843",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-22",
+  "reviewByDate": "2027-06-20",
+  "documentTitle": "恆春內水坑社事件",
+  "documentTitleEn": "Hengchun Neishuikeng Community Incident",
+  "documentIssuers": [
+    "National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples)"
+  ],
+  "retrievedAt": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "notes": [
+    "This entry records the Japanese police attack on the Paiwan Shuikeng community and the forced relocation that followed; figures follow the source verbatim."
+  ],
+  "evidence": [
+    {
+      "anchor": "日本警察於1907年（明治40年）6月攻擊恒春廳枋寮支廳轄內排灣族草埔後社之一小社水坑社族人"
+    },
+    {
+      "anchor": "16-17兩日包圍水坑社，焚毀家屋，殺傷11名族人，18日返回楓港。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples), \"Hengchun Neishuikeng Community Incident\" (https://aborgpedia.alcd.center/detail?id=11843)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-12-22\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://aborgpedia.alcd.center/detail?id=11843",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://aborgpedia.alcd.center/detail?id=11843",
+      "name": "恆春內水坑社事件"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-neishuikeng-incident-1907.jsonld",
+      "name": "Japanese Police Attack on the Neishuikeng Community (1907)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "sourceEn": "https://aborgpedia.alcd.center/detail?id=11843",
+  "translationType": "machine"
+}

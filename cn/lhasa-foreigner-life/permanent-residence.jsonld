@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:lhasa-foreigner-life:permanent-residence",
+  "name": "新版外国人永久居留身份证",
+  "alternateName": "New Foreigner Permanent Residence Identity Card",
+  "description": "9月15日，国家移民管理局在北京召开新闻发布会，宣布12月1日起新版中华人民共和国外国人永久居留身份证正式签发启用。永居证是国家移民管理局对符合条件的外国人批准其在境内永久居留后签发的法定身份证件，在中国境内与本人有效外国护照具有同等身份证明效力，可在办理教育、医疗、交通、住宿、通信等事务时单独使用。证件号码由15位调整为18位，编列外国人标识码、国籍代码、申领地代码等信息码，一人一号、终身不变。持证人如有换证需求，可在常住地设区的市级公安机关或者直辖市公安分、县局出入境管理机构申请换发。",
+  "text": [
+    "9月15日，记者从国家移民管理局在北京召开的新闻发布会上获悉，12月1日起，新版中华人民共和国外国人永久居留身份证正式签发启用。",
+    "永居证是国家移民管理局对符合条件的外国人批准其在境内永久居留后，为其签发的法定身份证件。在中国境内，永居证与本人有效外国护照具有同等身份证明效力，持证人可以在办理教育、医疗、交通、住宿、通信等事务需要证明个人身份时单独使用。",
+    "证件号码由 15位调整为18位，编列外国人标识码、国籍代码、申领地代码等信息码，一人一号，终身不变。",
+    "持证人如有换证需求，可在常住地设区的市级公安机关或者直辖市公安分、县局出入境管理机构申请换发新版外国人永久居留身份证。"
+  ],
+  "datePublished": "2023-10-07",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://gat.xizang.gov.cn/zwgk_3249/zcjd_220/202310/t20231007_379313.html",
+  "sourceEn": "https://gat.xizang.gov.cn/zwgk_3249/zcjd_220/202310/t20231007_379313.html",
+  "isBasedOn": "https://gat.xizang.gov.cn/zwgk_3249/zcjd_220/202310/t20231007_379313.html",
+  "documentTitle": "新版外国人永居证更安全实用美观 贯彻落实人才强国战略 服务保障国家高水平对外开放_西藏自治区公安厅",
+  "documentTitleEn": "The New Foreigner Permanent Residence Card Is Safer, More Practical and More Attractive; Implementing the Talent-Power Strategy and Serving and Safeguarding High-Level Opening Up — Tibet Autonomous Region Public Security Department",
+  "documentIssuers": [
+    "西藏自治区公安厅"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西藏自治区公安厅（《新版外国人永居证更安全实用美观 贯彻落实人才强国战略 服务保障国家高水平对外开放_西藏自治区公安厅》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "西藏自治区公安厅政策解读页，转载国家移民管理局新版永居证信息，未列拉萨本地受理窗口具体地址与材料清单。15位→18位；12月1日＝12月1日。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://gat.xizang.gov.cn/zwgk_3249/zcjd_220/202310/t20231007_379313.html",
+      "name": "新版外国人永居证更安全实用美观 贯彻落实人才强国战略 服务保障国家高水平对外开放_西藏自治区公安厅"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lhasa-foreigner-life/permanent-residence.jsonld",
+      "name": "新版外国人永久居留身份证"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "verificationStatus": "unverified"
+}

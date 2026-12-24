@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:lhasa-foreigner-life:work-permit",
+  "name": "外国人工作许可通知申请",
+  "alternateName": "Application for a Foreigner Work Permit Notice",
+  "description": "申请《中华人民共和国外国人工作许可通知》的业务咨询电话为0891-6838159，监督投诉电话为0891-6953000。承诺受理时限为5，承诺审批时限和法定审批时限均为20个工作日。办理地点为拉萨三级政务服务大厅，即西藏自治区拉萨市城关区纳如路1号拉萨三级政务服务大厅1楼个人综合窗口、2楼法人综合窗口；夏季办理时间为周一至周五上午9:30-13:00、下午15:30-18:30（节假日除外）。申请人基本条件为年满18周岁、身体健康、无犯罪记录、境内有确定的用人单位，并具有从事其工作所必需的专业技能或相适应的知识水平。",
+  "text": [
+    "业务咨询电话： 0891-6838159 监督投诉电话： 0891-6953000",
+    "承诺受理时限： 5 承诺审批时限： 20 工作日 法定审批时限： 20 工作日",
+    "办理地点及时间： 拉萨三级政务服务大厅 （西藏自治区拉萨市城关区纳如路1号拉萨三级政务服务大厅1楼个人综合窗口2楼法人综合窗口） 夏季：周一至周五 上午9:30-13:00，下午15:30-18:30（节假日除外）",
+    "申请人基本条件：应年满18周岁，身体健康，无犯罪记录，境内有确定的用人单位，具有从事其工作所必需的专业技能或相适应的知识水平；"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.xzzwfw.gov.cn/portal/bszn/view.shtml?serviceOid=bb597aae8c80348c018c812344e16b53",
+  "sourceEn": "https://www.xzzwfw.gov.cn/portal/bszn/view.shtml?serviceOid=bb597aae8c80348c018c812344e16b53",
+  "isBasedOn": "https://www.xzzwfw.gov.cn/portal/bszn/view.shtml?serviceOid=bb597aae8c80348c018c812344e16b53",
+  "documentTitle": "申请《中华人民共和国外国人工作许可通知》",
+  "documentTitleEn": "Applying for the Notice of Work Permit for Foreigners of the People's Republic of China",
+  "documentIssuers": [
+    "西藏自治区科学技术厅"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西藏自治区科学技术厅（《申请《中华人民共和国外国人工作许可通知》》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "西藏政务服务网办事指南，含拉萨本地办理大厅、窗口、咨询电话、承诺/法定审批时限与材料清单。20工作日＝20个工作日；受理5＝5个工作日；18周岁＝18周岁；6个月＝6个月。",
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xzzwfw.gov.cn/portal/bszn/view.shtml?serviceOid=bb597aae8c80348c018c812344e16b53",
+      "name": "申请《中华人民共和国外国人工作许可通知》"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lhasa-foreigner-life/work-permit.jsonld",
+      "name": "外国人工作许可通知申请"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "verificationStatus": "unverified"
+}

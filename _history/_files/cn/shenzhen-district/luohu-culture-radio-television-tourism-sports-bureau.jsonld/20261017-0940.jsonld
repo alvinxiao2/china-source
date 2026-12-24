@@ -1,0 +1,220 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:luohu-culture-radio-television-tourism-sports-bureau",
+  "name": "深圳市罗湖区文化广电旅游体育局",
+  "alternateName": "Culture, Radio, Television, Tourism and Sports Bureau of Luohu District, Shenzhen",
+  "description": "深圳市罗湖区文化广电旅游体育局是深圳市罗湖区政府工作部门，管理全区文化艺术、文物、广播电视、旅游和体育行业，指导群众文化、文艺创作、文化交流、群众体育、竞技体育与全民健身活动，承担文物与非物质文化遗产保护、旅游市场秩序与服务质量监管、文化市场（文化、文物、新闻出版。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市罗湖区文化广电旅游体育局",
+    "telephone": "0755-88161300",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市罗湖区文锦中路罗湖管理中心大厦22楼",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "机构地址",
+      "value": "深圳市罗湖区文锦中路罗湖管理中心大厦22楼"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公时间",
+      "value": "周一至周五 上午9:00-12:00、下午2:00-6:00（节假日除外）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系方式",
+      "value": "0755-88161300；lh_wglt@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "投诉渠道",
+      "value": "投诉电话 0755-88161300；旅游投诉电话 0755-25666627"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "主要领导",
+      "value": "马瑛（党组书记、局长）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "内设机构",
+      "value": "办公室、文化科（非物质文化遗产保护办）、体育科（文体设施管理科）、旅游科、行政审批科（广电办）、重点企业招商与服务科、执法一至四科"
+    }
+  ],
+  "source": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12629/post_12629454.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12629/post_12629454.html",
+  "documentTitle": "罗湖区文化广电旅游体育局机构概况",
+  "documentTitleEn": "Organisation Overview of the Culture, Radio, Television, Tourism and Sports Bureau of Luohu District",
+  "documentIssuers": [
+    "深圳市罗湖区文化广电旅游体育局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市罗湖区文化广电旅游体育局（《罗湖区文化广电旅游体育局机构概况》 https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12629/post_12629454.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "罗湖区文化广电旅游体育局关于产业发展专项资金拟扶持项目公示",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12995/post_12995725.html",
+      "datePublished": "2026-09-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "深圳市罗湖区文化广电旅游体育局行政处罚听证公告",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12953/post_12953334.html",
+      "datePublished": "2026-08-25"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "罗湖区文化广电旅游体育局关于产业发展专项资金拟扶持项目公示",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12924/post_12924421.html",
+      "datePublished": "2026-08-06"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "深圳市罗湖区文化广电旅游体育局关于印发《罗湖区非物质文化遗产项目申报评审管理办法》的通知",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12915/post_12915713.html",
+      "datePublished": "2026-07-30"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "《罗湖区非物质文化遗产项目申报评审管理办法》解读",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12915/post_12915720.html",
+      "datePublished": "2026-07-30"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "罗湖区文化广电旅游体育局2026年第二季度双随机检查（含娱乐场所、文化旅游领域“综合查一次”）情况公示",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12888/post_12888168.html",
+      "datePublished": "2026-07-13"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "罗湖区文化广电旅游体育局关于产业发展专项资金拟扶持项目公示",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12872/post_12872088.html",
+      "datePublished": "2026-07-01"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "罗湖区文化广电旅游体育局关于2025年罗湖区体育彩票公益金筹集使用情况的公告",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12868/post_12868713.html",
+      "datePublished": "2026-06-30"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "深圳市罗湖区公共文化服务领域政务公开事项标准目录",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12862/post_12862918.html",
+      "datePublished": "2026-06-25"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "深圳市罗湖区文化广电旅游体育局主动公开基本目录",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12862/post_12862921.html",
+      "datePublished": "2026-06-25"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "深圳市罗湖区文化广电旅游体育局2026年第一季度双随机检查情况公示",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12860/post_12860606.html",
+      "datePublished": "2026-06-24"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "罗湖区旅游行业导游乱象、强制消费等问题行政处罚典型案例（2026年第一批）",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12861/post_12861219.html",
+      "datePublished": "2026-06-24"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "罗湖区文化广电旅游体育局关于产业发展专项资金拟扶持项目公示",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12852/post_12852371.html",
+      "datePublished": "2026-06-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "关于罗湖区第八批非物质文化遗产代表性项目名录推荐名单的公示",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12833/post_12833824.html",
+      "datePublished": "2026-06-10"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "罗湖区文化广电旅游体育局关于产业发展专项资金拟扶持项目公示",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12819/post_12819118.html",
+      "datePublished": "2026-06-03"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "罗湖区文化馆文化活动参与及发展意见调查问卷",
+      "url": "https://www.szlh.gov.cn/hdjlpt/yjzj/answer/50680",
+      "datePublished": "2026-05-29"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "罗湖区文化广电旅游体育局关于《罗湖区非物质文化遗产项目申报评审管理办法（征求意见稿）》公开征求意见的结果反馈",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12808/post_12808200.html",
+      "datePublished": "2026-05-27"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "罗湖区文化广电旅游体育局关于公布第三批不可移动革命文物名录的通知",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12795/post_12795197.html",
+      "datePublished": "2026-05-19"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "罗湖区文化广电旅游体育局关于拟注销“深圳市合正物业服务有限公司合正荣悦府物业服务中心”等6家经营单位《高危险性体育项目经营许可证》的公告",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12781/post_12781083.html",
+      "datePublished": "2026-05-15"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "罗湖区文化广电旅游体育局关于拟注销“深圳市喜点娱乐有限公司”等2家经营单位《娱乐经营许可证》的公告",
+      "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12781/post_12781152.html",
+      "datePublished": "2026-05-15"
+    }
+  ],
+  "notes": [
+    "机构名称、机构地址、办公时间、联系方式、机构职能、主要领导与内设机构取自该局官网机构概况、机构领导及内设机构页，逐字转写。"
+  ],
+  "url": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12629/post_12629454.html",
+  "isBasedOn": "https://www.szlh.gov.cn/lhwhgdlytyj/gkmlpt/content/12/12629/post_12629454.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-policy:sme-growth-plan-implementation",
+  "name": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan of Ulanqab City for the Autonomous Region's Three-Year Growth Plan for Small and Micro Enterprises and Self-Employed Businesses (2023-2025)",
+  "alternateName": "乌兰察布市人民政府办公室关于印发《乌兰察布市落实〈内蒙古自治区小微企业个体工商户三年成长计划（2023-2025年）〉实施方案》的通知",
+  "description": "Issued by the General Office of Ulanqab Municipal People's Government in December 2023 (dated December 20, 2023); the Implementation Plan was reviewed and adopted at the 26th executive meeting of the Municipal People's Government in 2023. It is formulated to implement the Three-Year Growth Plan for Small and Micro Enterprises and Self-Employed Businesses (2023-2025) of Inner Mongolia Autonomous Region (Nei Zheng Ban Fa [2023] No. 30), and proposes that by the end of 2025 the city's small and micro enterprises strive to exceed 45,000 and self-employed businesses strive to exceed 136,000, with market entity activity exceeding 65%.",
+  "text": [
+    "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan of Ulanqab City for the Autonomous Region's Three-Year Growth Plan for Small and Micro Enterprises and Self-Employed Businesses (2023-2025) (General Office of Ulanqab Municipal People's Government, December 20, 2023)",
+    "By the end of 2025, strive to establish more than 10,400 new small and micro enterprises and more than 26,000 self-employed businesses cumulatively. By the end of 2025, the city's small and micro enterprises strive to exceed 45,000 and self-employed businesses strive to exceed 136,000, with market entity activity exceeding 65%."
+  ],
+  "datePublished": "2023-12-21",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "planPeriod": {
+    "start": "2023",
+    "end": "2025"
+  },
+  "source": "https://www.wulanchabu.gov.cn/gfxwj/1462829.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/gfxwj/1462829.html",
+  "documentTitle": "乌兰察布市人民政府办公室关于印发《乌兰察布市落实〈内蒙古自治区小微企业个体工商户三年成长计划（2023-2025年）〉实施方案》的通知",
+  "documentTitleEn": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan of Ulanqab City for the Autonomous Region's Three-Year Growth Plan for Small and Micro Enterprises and Self-Employed Businesses (2023-2025)",
+  "documentIssuers": [
+    "General Office of Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of Ulanqab Municipal People's Government (\"乌兰察布市人民政府办公室关于印发《乌兰察布市落实〈内蒙古自治区小微企业个体工商户三年成长计划（2023-2025年）〉实施方案》的通知\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "个体工商户力争突破13.6万户",
+      "anchor": "个体工商户力争突破13.6万户"
+    },
+    {
+      "fact": "市场主体活跃度突破65%",
+      "anchor": "市场主体活跃度突破65%"
+    }
+  ],
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/gfxwj/1462829.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/gfxwj/1462829.html",
+      "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市落实〈内蒙古自治区小微企业个体工商户三年成长计划（2023-2025年）〉实施方案》的通知"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-policy/sme-growth-plan-implementation.jsonld",
+      "name": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan of Ulanqab City for the Autonomous Region's Three-Year Growth Plan for Small and Micro Enterprises and Self-Employed Businesses (2023-2025)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,172 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:health:guide",
+  "name": "深圳本地就医指南",
+  "alternateName": "Shenzhen Local Medical Guide",
+  "description": "深圳本地就医指南，汇集医院名录查询、预约挂号、医保办事、疫苗接种、社区健康与应急热线等信息。深圳政府在线“公共企事业单位 > 医院”提供按医院名称、所在区（福田、罗湖、盐田、南山、宝安、龙岗、龙华、坪山、光明、大鹏新区、深汕特别合作区）、级别、等级、诊疗科目筛选的医院名录；",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市卫生健康委员会"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "社区健康服务中心",
+      "value": "945 家（全市）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "预约挂号渠道",
+      "value": "“健康深圳”小程序、“深圳健康云”公众号、“健康深圳”App"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "医保咨询电话",
+      "value": "12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "疾控咨询热线",
+      "value": "0755-88812320"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "应急电话",
+      "value": "110 / 119 / 120"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "涉外医疗",
+      "value": "深圳市人民医院国际医疗部（2026 年 1 月 11 日揭牌）"
+    }
+  ],
+  "numberOfItems": 10,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/hospitals.jsonld",
+      "identifier": "creativework:cn:health:hospitals",
+      "name": "深圳医院名录与医疗机构查询（含涉外医疗）",
+      "sourceType": "official",
+      "entityPath": "health/hospitals"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/appointment.jsonld",
+      "identifier": "creativework:cn:health:appointment",
+      "name": "深圳预约挂号（健康深圳平台）",
+      "sourceType": "official",
+      "entityPath": "health/appointment"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/medical-insurance.jsonld",
+      "identifier": "creativework:cn:health:medical-insurance",
+      "name": "深圳医保办事指南与常用查询",
+      "sourceType": "official",
+      "entityPath": "health/medical-insurance"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/vaccination.jsonld",
+      "identifier": "creativework:cn:health:vaccination",
+      "name": "广东省国家免疫规划疫苗免疫程序（深圳）",
+      "sourceType": "official",
+      "entityPath": "health/vaccination"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/community-health.jsonld",
+      "identifier": "creativework:cn:health:community-health",
+      "name": "深圳社区健康服务中心与公共卫生服务",
+      "sourceType": "official",
+      "entityPath": "health/community-health"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/safety/emergency-hotlines.jsonld",
+      "identifier": "creativework:cn:safety:emergency-hotlines",
+      "name": "在华工作生活快速获取帮助事项（应急电话）",
+      "sourceType": "official",
+      "entityPath": "safety/emergency-hotlines"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/emergency-hotlines-contact.jsonld",
+      "identifier": "creativework:cn:shenzhen-emergency:emergency-hotlines-contact",
+      "name": "深圳市应急管理局联系方式（举报/接报/咨询热线）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-emergency/emergency-hotlines-contact"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/foreigners-multilingual-service-guide.jsonld",
+      "identifier": "creativework:cn:shenzhen-emergency:foreigners-multilingual-service-guide",
+      "name": "深圳发布外籍人士便利化服务全媒体指引",
+      "sourceType": "official",
+      "entityPath": "shenzhen-emergency/foreigners-multilingual-service-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/disaster-accident-emergency-handling-regulation.jsonld",
+      "identifier": "creativework:cn:shenzhen-emergency:disaster-accident-emergency-handling-regulation",
+      "name": "《深圳经济特区灾害事故应急处置条例》",
+      "sourceType": "official",
+      "entityPath": "shenzhen-emergency/disaster-accident-emergency-handling-regulation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/shenzhen-foreigner-services.jsonld",
+      "identifier": "creativework:cn:shenzhen-immigration:shenzhen-foreigner-services",
+      "name": "深圳外国人业务入口（网上预约 / 护照报失 / 出生登记 / 临时住宿登记）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/shenzhen-foreigner-services"
+    }
+  ],
+  "source": "https://wjw.sz.gov.cn/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://wjw.sz.gov.cn/",
+  "documentTitle": "深圳市卫生健康委员会",
+  "documentTitleEn": "Shenzhen Municipal Health Commission",
+  "documentIssuers": [
+    "深圳市卫生健康委员会"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市卫生健康委员会（《深圳市卫生健康委员会》 https://wjw.sz.gov.cn/）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "就医相关条目（医院名录/预约挂号/医保/疫苗接种/社区健康/应急与涉外服务）取自深圳市卫生健康委员会、深圳市医疗保障局等公开页，逐字转写。"
+  ],
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wjw.sz.gov.cn/",
+      "name": "深圳市卫生健康委员会"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/guide.jsonld",
+      "name": "深圳本地就医指南"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

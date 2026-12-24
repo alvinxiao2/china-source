@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:donghu",
+  "name": "深圳市罗湖区东湖街道办事处",
+  "alternateName": "Donghu Subdistrict Office, Luohu District, Shenzhen",
+  "description": "东湖街道位于深圳市罗湖区，东至梧桐山顶与盐田区接壤，南至太宁路为界，西至东晓路、沿原特区二线分界到市戒毒所，北起石牙头山顶至沙湾特检站关口；行政管辖区域面积29.055平方公里。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市罗湖区东湖街道办事处",
+    "telephone": "0755-22256262",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市罗湖区东湖路92号东湖社区服务楼",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "成立时间",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "总面积",
+      "value": "29.055 平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖社区",
+      "value": "翠鹏、翠湖、东乐、大望、布心、梧桐山、金岭、金湖、金鹏 9 个社区工作站"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "居委会",
+      "value": "12 个：翠鹏、太白居、翠湖、翠新、东民、乐群、大望、布心、梧桐山、金岭、金湖、金鹏"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "人口",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "业务咨询",
+      "value": "0755-22256262（工作时间）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "综合行政执法办咨询投诉",
+      "value": "0755-22257018；dhzfd@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "应急管理办执法咨询投诉",
+      "value": "0755-22256880；lhdhajk@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "工作时间",
+      "value": "周一至周五 9:00-12:00、14:00-18:00（节假日除外）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公交指引",
+      "value": "景亿山庄站：29、83、107、M140、M172、M329、M559、N2、N3 路"
+    }
+  ],
+  "url": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12774080.html",
+  "source": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12774080.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12774080.html",
+  "documentTitle": "罗湖区东湖街道办事处",
+  "documentTitleEn": "Donghu Subdistrict Office, Luohu District",
+  "documentIssuers": [
+    "深圳市罗湖区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市罗湖区人民政府办公室（《罗湖区东湖街道办事处》 https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12774080.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "机构简介、地址、联系方式、工作时间、公交指引均取自官方「政府机构 > 街道办事处」页，逐字转写。源页未载成立时间与人口，标为查不到。"
+  ],
+  "isBasedOn": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12774080.html",
+  "datePublishedBasis": "not-stated"
+}

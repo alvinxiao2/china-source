@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:culture-tourism:play-pengcheng-inbound-routes",
+  "name": "《“玩转鹏城”入境游深精品线路》",
+  "description": "深圳市文化广电旅游体育局编制的《“玩转鹏城”入境游深精品线路》中英双语版折页日前正式发布。此次发布的线路共集纳六类各具特色的入境旅游玩法、共 27 条，为外籍游客更高效地规划游深线路提供方便，折页将于近日陆续在深圳机场、各口岸和游客中心上架。",
+  "source": "https://www.mct.gov.cn/whzx/qgwhxxlb/gd/202405/t20240508_952735.htm",
+  "datePublished": "2024-05",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished 来源",
+      "value": "来源页原文标注：2024-05（https://www.mct.gov.cn/whzx/qgwhxxlb/gd/202405/t20240508_952735.htm）"
+    }
+  ],
+  "sourceEn": "https://www.mct.gov.cn/whzx/qgwhxxlb/gd/202405/t20240508_952735.htm",
+  "documentTitle": "深圳推出“玩转鹏城”入境游深精品线路",
+  "documentTitleEn": "Shenzhen Launches \"Play Around Pengcheng\" Premium Inbound Tourism Routes",
+  "documentIssuers": [
+    "中国旅游报"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "本条 source 为中华人民共和国文化和旅游部网站“信息发布 > 全国联播 > 广东”栏目对深圳市文化广电旅游体育局发布的转载（来源：中国旅游报，2024-05-08）。原文仅说明线路“分为六大类共 27 条”，未逐条列明 27 条线路名称，故本件落为 CreativeWork（不枚举路线名）；27 条线路的逐条名称官方原文未列明，建议以官方实时信息为准。原始发布主体为深圳市文化广电旅游体育局，本条采用 .gov.cn 站点上的官方转载页。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国旅游报（《深圳推出“玩转鹏城”入境游深精品线路》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://www.mct.gov.cn/whzx/qgwhxxlb/gd/202405/t20240508_952735.htm",
+  "datePublishedBasis": "not-stated"
+}

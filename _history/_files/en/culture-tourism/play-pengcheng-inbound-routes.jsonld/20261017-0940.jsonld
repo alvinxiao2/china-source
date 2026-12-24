@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "identifier": "creativework:en:culture-tourism:play-pengcheng-inbound-routes",
+  "inLanguage": "en",
+  "name": "\"Play Around Pengcheng\" Premium Inbound-Tourism Routes of Shenzhen",
+  "description": "The Chinese-English bilingual leaflet \"Play Around Pengcheng — Premium Inbound-Tourism Routes of Shenzhen\",compiled by the Shenzhen Municipal Bureau of Culture,Radio,Television,Tourism and Sports,has been officially released. The routes released this time bring together six categories of distinctive inbound-tourism experiences,27 routes in total,making it easier for foreign visitors to plan their trips to Shenzhen;the leaflet will be made available at Shenzhen Airport.",
+  "source": "https://www.mct.gov.cn/whzx/qgwhxxlb/gd/202405/t20240508_952735.htm",
+  "datePublished": "2024-05",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished source",
+      "value": "Stated on the source page: 2024-05 (https://www.mct.gov.cn/whzx/qgwhxxlb/gd/202405/t20240508_952735.htm)"
+    }
+  ],
+  "sourceEn": "https://www.mct.gov.cn/whzx/qgwhxxlb/gd/202405/t20240508_952735.htm",
+  "documentTitle": "深圳推出“玩转鹏城”入境游深精品线路",
+  "documentTitleEn": "Shenzhen Launches \"Play Around Pengcheng\" Premium Inbound Tourism Routes",
+  "alternateName": "《“玩转鹏城”入境游深精品线路》",
+  "documentIssuers": [
+    "China Tourism News"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. The source is the Ministry of Culture and Tourism of the PRC website (\"Information Release > National Relay > Guangdong\"), reprinting a release by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (source: China Tourism News, 2024-05-08). The original text states only that the routes are \"divided into six categories, 27 in total\" without itemising the 27 route names, so this record is typed as CreativeWork (no route enumeration); the individual names of the 27 routes are not specified in the official source, so please refer to the latest official information. The original releasing body is the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports; this record uses the official reprint page on a .gov.cn site."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: China Tourism News (\"深圳推出“玩转鹏城”入境游深精品线路\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://www.mct.gov.cn/whzx/qgwhxxlb/gd/202405/t20240508_952735.htm",
+  "datePublishedBasis": "not-stated"
+}

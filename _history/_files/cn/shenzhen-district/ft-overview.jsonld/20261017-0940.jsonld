@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:ft-overview",
+  "name": "深圳市福田区",
+  "alternateName": "Futian District, Shenzhen",
+  "description": "福田区于1990年1月设立，是深圳市的中心城区、市委市政府机关驻地，全市的行政、文化、金融、商务和国际交往中心。位于深圳市中南部，东邻罗湖区，西连南山区，南望香港新界，北接龙华区；辖区总面积78.66平方公里，约占深圳市总面积的4%。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市福田区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "设立",
+      "value": "1990 年 1 月"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "辖区面积",
+      "value": "78.66 平方公里（约占深圳市总面积的 4%）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "区位",
+      "value": "深圳市中南部，东邻罗湖区、西连南山区、南望香港新界、北接龙华区"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖街道",
+      "value": "园岭、南园、福田、沙头、梅林、华富、香蜜湖、莲花、华强北、福保 10 个街道"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "社区数",
+      "value": "92 个"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "常住人口",
+      "value": "约 153.63 万人"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2025 年地区生产总值",
+      "value": "6420.22 亿元"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/zjft/ftgk/content/post_12655608.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szft.gov.cn/zjft/ftgk/content/post_12655608.html",
+  "documentTitle": "福田概况",
+  "documentTitleEn": "Futian Overview",
+  "documentIssuers": [
+    "深圳市福田区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市福田区人民政府办公室（《福田概况》 https://www.szft.gov.cn/zjft/ftgk/content/post_12655608.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "福田区区情（设立时间、区位、面积、街道、社区、人口、经济数据）取自官方「走进福田 > 福田概况」页文章《福田概况》，逐字转写；原文信息提供日期 2026-02-26。"
+  ],
+  "isBasedOn": "https://www.szft.gov.cn/zjft/ftgk/content/post_12655608.html",
+  "datePublishedBasis": "not-stated"
+}

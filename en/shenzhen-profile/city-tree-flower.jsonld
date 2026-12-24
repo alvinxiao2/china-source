@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "en",
+  "identifier": "place:en:shenzhen-profile:city-tree-flower",
+  "name": "City Trees and City Flower of Shenzhen",
+  "description": "The city trees of Shenzhen are the litchi tree and the mangrove tree; the city flower is the bougainvillea.",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "City trees",
+      "value": "litchi tree and mangrove tree"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "City flower",
+      "value": "bougainvillea"
+    }
+  ],
+  "source": "https://www.sz.gov.cn/en_szgov/aboutsz/profile/content/post_12542766.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://www.sz.gov.cn/en_szgov/aboutsz/profile/content/post_12542766.html",
+  "documentTitle": "Shenzhen Basics",
+  "documentTitleEn": "Shenzhen Basics",
+  "documentIssuers": [
+    "Information Office of Shenzhen Municipal Government"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Information Office of Shenzhen Municipal Government (\"Shenzhen Basics\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/en_szgov/aboutsz/profile/content/post_12542766.html",
+      "name": "Shenzhen Basics"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-profile/city-tree-flower.jsonld",
+      "name": "City Trees and City Flower of Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

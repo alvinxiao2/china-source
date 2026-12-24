@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:beijing-tourism:culture-heritage",
+  "name": "Beijing Intangible Cultural Heritage Inheritors",
+  "alternateName": "北京市非物质文化遗产传承",
+  "description": "On the morning of June 12, 2025, at the launching ceremony of Beijing's “Cultural and Natural Heritage Day” intangible cultural heritage publicity and exhibition series, the Beijing Municipal Culture and Tourism Bureau announced the fifth batch of representative inheritors of municipal-level intangible cultural heritage in Beijing. The municipality has 118 national-level inheritors and 348 municipal-level inheritors. A total of 123 people were selected in the fifth batch, of whom 54% are under the age of 60 and the youngest is 30 years old. The recognition covers classic items such as the “Eight Exquisite Arts of Yanjing” and Peking opera, rural heritage such as the Huabo Drum of Houniufang Village in Changping and the Dry Boat of Yanqing, and inheritors from central institutions such as the Palace Museum.",
+  "text": [
+    "On the morning of June 12, at the launching ceremony of Beijing's 2025 “Cultural and Natural Heritage Day” intangible cultural heritage publicity and exhibition series, the Beijing Municipal Culture and Tourism Bureau announced the fifth batch of representative inheritors of municipal-level intangible cultural heritage in Beijing.",
+    "At present, the municipality has 118 national-level intangible cultural heritage inheritors and 348 municipal-level inheritors; the risk of a break in the transmission chain has been effectively alleviated, and the strength of rural intangible cultural heritage and young inheritors has been significantly enhanced.",
+    "A total of 123 people were selected into the fifth batch of representative inheritors of municipal-level intangible cultural heritage in Beijing, of whom 54% are under the age of 60, and the youngest is 30 years old.",
+    "The recognition covers classic items such as the “Eight Exquisite Arts of Yanjing” (燕京八绝) and Peking opera, as well as rural intangible cultural heritage such as the Huabo Drum of Houniufang Village in Changping and the Dry Boat of Yanqing; it also includes inheritors from central institutions such as the Palace Museum, forming a transmission pattern of “cohesion among the old, middle-aged, and young, coordination between urban and rural areas, and joint construction by central and local authorities.”"
+  ],
+  "datePublished": "2025-06-13",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.beijing.gov.cn/ywdt/gzdt/202506/t20250613_4112500.html",
+  "sourceEn": "https://www.beijing.gov.cn/ywdt/gzdt/202506/t20250613_4112500.html",
+  "isBasedOn": "https://www.beijing.gov.cn/ywdt/gzdt/202506/t20250613_4112500.html",
+  "documentTitle": "“文化和自然遗产日”非遗宣传展示活动启动 第五批市级非遗代表性传承人公布_部门动态_首都之窗_北京市人民政府门户网站",
+  "documentTitleEn": "“Cultural and Natural Heritage Day” Intangible Cultural Heritage Publicity and Exhibition Event Launched; Fifth Batch of Municipal-Level Representative Inheritors of Intangible Cultural Heritage Announced - Department News - Capital Window - Beijing Municipal People's Government Portal",
+  "documentIssuers": [
+    "北京市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：北京市人民政府（《“文化和自然遗产日”非遗宣传展示活动启动 第五批市级非遗代表性传承人公布_部门动态_首都之窗_北京市人民政府门户网站》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面来源标注为北京日报，登载于北京市人民政府门户网站；非遗传承人：国家级118人、市级348人、第五批123人。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.beijing.gov.cn/ywdt/gzdt/202506/t20250613_4112500.html",
+      "name": "“文化和自然遗产日”非遗宣传展示活动启动 第五批市级非遗代表性传承人公布_部门动态_首都之窗_北京市人民政府门户网站"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/beijing-tourism/culture-heritage.jsonld",
+      "name": "Beijing Intangible Cultural Heritage Inheritors"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

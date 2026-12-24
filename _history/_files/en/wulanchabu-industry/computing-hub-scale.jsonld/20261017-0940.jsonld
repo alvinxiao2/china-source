@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:wulanchabu-industry:computing-hub-scale",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "source": "https://www.wulanchabu.gov.cn/tpxw/1971611.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/tpxw/1971611.html",
+  "documentTitle": "从“草原云谷”到“Token之都”——乌兰察布市加快构建全链条数智产业新生态",
+  "documentTitleEn": "From \"Grassland Cloud Valley\" to \"Token Capital\" – Ulanqab Builds a Full-Chain Digital-Intelligence Industry Ecosystem",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "retrievedAt": "2026-10-10",
+  "dateChecked": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "datePublished": "2026-06-03",
+  "@type": "ItemList",
+  "name": "Ulanqab Computing Power (Data Center) Scale and Operators",
+  "alternateName": "Ulanqab Computing Power (Data Center) Scale and Operators",
+  "description": "Ulanqab is a starting area of the Inner Mongolia hub under China's \"East Data, West Computing\" project. By H1 2026 the city had signed 68 enterprises and 89 data-center projects, with over 5 million standard racks contracted and 165,000 PFLOPS operating; intelligent computing exceeds 90%.",
+  "dataYear": 2026,
+  "numberOfItems": 4,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Contracted Projects",
+      "description": "A cumulative total of 68 enterprises and 89 data center projects have been signed and landed (as of the first half of 2026)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Operating Computing Capacity",
+      "description": "165,000 P (first half of 2026 figures)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Share of Intelligent Computing Power",
+      "description": "Over 90% (firmly in the national first tier)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Beijing Computing Power Undertaken",
+      "description": "Has undertaken 75,000 P of Beijing computing-power business"
+    }
+  ],
+  "attribution": "数据来源：Ulanqab Municipal People's Government (source text in Chinese; this is a non-official translation)\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "evidence": [
+    {
+      "fact": "89个项目 / 16.5万P / 智算占比超90%",
+      "anchor": "全市累计签约落地68家企业、89个数据中心项目；签约标准机架规模超500万架，算力运行规模达16.5万P，其中智能算力占比超90%。"
+    },
+    {
+      "fact": "承接北京算力7.5万P",
+      "anchor": "全市已承接北京算力业务7.5万P。"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Data as of",
+      "value": "First half of 2026"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Related plan",
+      "value": "Three-Year Action Plan for Building Ulanqab into the \"Token Capital\""
+    }
+  ],
+  "notes": [
+    "不同官方/媒体时点数字可能不同，本件只取该官方页原始口径，勿与其它时点混用。"
+  ]
+}

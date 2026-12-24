@@ -1,0 +1,94 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "identifier": "howto:en:culture-tourism:travel-agency-approval",
+  "inLanguage": "en",
+  "name": "Approval for Establishing Travel Agencies Operating Domestic and Inbound Tourism Business",
+  "description": "The Shenzhen Municipal Bureau of Culture,Radio,Television,Tourism and Sports applies the notification-and-commitment reform to the approval of establishing travel agencies operating domestic and inbound tourism business. The applicant must first obtain legal-person enterprise status with a registered capital of no less than RMB 300,000 yuan,have a fixed place of business and operating facilities that meet the requirements.",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Source reference",
+      "value": "Business Guide for the Approval of Travel Agencies Operating Domestic and Inbound Tourism Business (https://wtl.sz.gov.cn/xxgk/qt/tzgg/content/post_9121578.html)"
+    }
+  ],
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Obtain legal-person enterprise status and apply for a business license from the industry and commerce authority: registered capital of no less than RMB 300,000 yuan, with the business scope including “inbound tourism business”, “domestic tourism business” or related tourism business."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "On the National Tourism Supervision Service Platform (https://jianguan.12301.cn/), click the “Travel Agencies and Industry Organizations Entry” and then “I Want to Apply to Establish a Travel Agency” to register: the registered mobile phone number is the login account (one mobile phone number can only be registered once; if it is reported as already taken, change the registration number)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Fill in the relevant information, scan the originals of the relevant documents, save them as image files, upload them at the designated positions in the system, and submit the application."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "The Municipal Bureau of Culture, Radio, Television, Tourism and Sports reviews the materials within 5 working days after receiving the application: if the materials are incomplete or do not conform to the statutory form, the applicant is notified with reasons; if the review passes, a written approval document is issued to the applicant."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Within 3 working days after receiving the written approval document, deposit the tourism service quality guarantee: open a dedicated account at a bank and deposit RMB 200,000 yuan as the tourism service quality guarantee, or provide a bank guarantee of no less than RMB 200,000 yuan, and sign the “Tourism Service Quality Guarantee Deposit Agreement” with the bank; after depositing or providing the guarantee, immediately log in to the National Tourism Supervision Service Platform to file the relevant materials."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Purchase travel agency liability insurance in accordance with the “Regulations on Travel Agencies” and other relevant provisions, and immediately after purchase log in to the National Tourism Supervision Service Platform to complete the liability insurance information."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Collect the “Travel Agency Business License”: submit the tourism service quality guarantee deposit agreement, the deposit certificate (or the original letter of guarantee if a bank guarantee is provided), the travel agency liability insurance policy and the policy invoice (photocopy with company seal)."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "National Tourism Supervision Service Platform"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Business license (legal-person enterprise)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Tourism service quality guarantee account"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Travel agency liability insurance policy"
+    }
+  ],
+  "totalTime": "A decision on approval or non-approval is made within 20 working days from the date of acceptance",
+  "estimatedCost": "No fee is charged",
+  "source": "https://wtl.sz.gov.cn/xxgk/qt/tzgg/content/post_9121578.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://wtl.sz.gov.cn/xxgk/qt/tzgg/content/post_9121578.html",
+  "documentTitle": "Business Guide for the Approval of Travel Agencies Operating Domestic and Inbound Tourism Business",
+  "documentTitleEn": "Business Guide for the Approval of Travel Agencies Operating Domestic and Inbound Tourism Business",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"Business Guide for the Approval of Travel Agencies Operating Domestic and Inbound Tourism Business\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://wtl.sz.gov.cn/xxgk/qt/tzgg/content/post_9121578.html",
+  "datePublishedBasis": "not-stated"
+}

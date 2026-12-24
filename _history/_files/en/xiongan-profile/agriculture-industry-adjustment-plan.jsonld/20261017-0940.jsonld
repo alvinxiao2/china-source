@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-profile:agriculture-industry-adjustment-plan",
+  "name": "Special Plan for the Adjustment of the Agricultural Industry Structure of Hebei Xiongan New Area (2021-2025)",
+  "alternateName": "河北雄安新区农业产业结构调整专项规划（2021-2025年）",
+  "description": "The plan proposes advancing the adjustment of the agricultural industry structure and developing green,eco-friendly agriculture to achieve quality,efficiency and momentum changes in Xiongan New Area's agricultural development;this is an important task for the new area's agricultural and rural economic development at present and in the period ahead,and a major strategic decision made by the CPC Central Committee.",
+  "datePublished": "2021-08-06",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "planPeriod": {
+    "start": "2021",
+    "end": "2025"
+  },
+  "source": "https://www.xiongan.gov.cn/2021-08/06/c_1211321045.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2021-08/06/c_1211321045.htm",
+  "documentTitle": "河北雄安新区农业产业结构调整专项规划（2021-2025年）",
+  "documentTitleEn": "Special Plan for the Adjustment of the Agricultural Industry Structure of Hebei Xiongan New Area (2021-2025)",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"河北雄安新区农业产业结构调整专项规划（2021-2025年）\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/2021-08/06/c_1211321045.htm"
+}

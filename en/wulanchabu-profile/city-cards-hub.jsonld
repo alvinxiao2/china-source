@@ -1,0 +1,177 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:wulanchabu-profile:city-cards-hub",
+  "name": "City Cards",
+  "alternateName": "城市名片",
+  "description": "City cards (honorary titles) of Ulanqab City:National Food Safety Demonstration City (awarded 28 November 2023),Capital of Chinese Potatoes (potato planting area stable at about 4 million mu),Top 10 Summer Resort Cities (designated 2019),Summer Resort Capital of the Chinese Grasslands (named by the Chinese Meteorological Society on 23 October 2014),National Garden City (awarded 28 May 2016).",
+  "numberOfItems": 9,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/card-food-safety-demo.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:card-food-safety-demo",
+      "name": "National Food Safety Demonstration City",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-food-safety-demo"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/card-potato-capital.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:card-potato-capital",
+      "name": "Capital of Chinese Potatoes",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-potato-capital"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/card-summer-resort-top10.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:card-summer-resort-top10",
+      "name": "Top Ten Summer Resort Tourism Cities",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-summer-resort-top10"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/card-grassland-summer-capital.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:card-grassland-summer-capital",
+      "name": "Summer Resort Capital of the Chinese Grasslands",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-grassland-summer-capital"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/card-national-garden-city.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:card-national-garden-city",
+      "name": "National Garden City",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-national-garden-city"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/card-national-hygienic-city.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:card-national-hygienic-city",
+      "name": "National Sanitary City",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-national-hygienic-city"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/card-oat-capital.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:card-oat-capital",
+      "name": "Capital of Chinese Oats",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-oat-capital"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/card-air-three-gorges.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:card-air-three-gorges",
+      "name": "\"Three Gorges in the Air\", Capital of Wind and Light",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-air-three-gorges"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/card-grassland-leather-capital.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:card-grassland-leather-capital",
+      "name": "Capital of Grassland Leather",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-grassland-leather-capital"
+    }
+  ],
+  "source": "https://www.wulanchabu.gov.cn/csmp/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/index.html",
+  "documentTitle": "城市名片",
+  "documentTitleEn": "City Cards",
+  "documentIssuers": [
+    "Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: Ulanqab Municipal People's Government (\"城市名片\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "Data taken from the \"City Cards\" section of the Ulanqab government portal (https://www.wulanchabu.gov.cn/csmp/index.html) and each card's detail page; titles, dates and figures are transcribed verbatim.",
+    "The source page shows totalcount=10 via pagination and renders 9 items on the first screen; the 10th item \"Shenzhou Homeland\" appears in its own detail item."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Ulanqab City"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "National Food Safety Demonstration City",
+      "value": "awarded 28 November 2023"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Capital of Chinese Potatoes",
+      "value": "potato planting area stable at about 4 million mu"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Summer Resort Capital of the Chinese Grasslands",
+      "value": "named 23 October 2014"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "National Garden City",
+      "value": "awarded 28 May 2016"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "National Sanitary City",
+      "value": "named 14 July 2017"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "\"Three Gorges in the Air\" / Capital of Wind and Light",
+      "value": "installed new-energy capacity 20.28 million kW"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Grassland Leather Capital",
+      "value": "Jining International Leather City"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Shenzhou Homeland",
+      "value": "Siziwang Banner space landing site"
+    }
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/csmp/index.html",
+      "name": "城市名片"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/city-cards-hub.jsonld",
+      "name": "City Cards"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:culture-tourism:lianhuashan-grass-music-festival",
+  "name": "莲花山草地音乐节门票预约",
+  "description": "莲花山草地音乐节是深圳市民每年必赴的艺术约会，2025年第十一届于11月21日-23日举办。门票为惠民福利门票，需实名预约摇号中签后使用，免费，不可倒卖、不可兑换现金。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "原文出处",
+      "value": "第十一届莲花山草地音乐节门票如何预约？（https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12488590.html）"
+    }
+  ],
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "预约方式：打开“幸福福田”公众号菜单栏【文体通】-【福田文体通】莲花山草地音乐节专栏页面预约。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "预约须知：每个账户仅可中签五场演出其中的一场的2张门票；首轮已中签账户不能再参与之后几轮的预约，未中签的可以继续预约后面的场次；一人一票制，本次活动仅限3周岁及以上观众参与预约。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "中签与取消：摇号中签后如临时不能前往观演，可在演出开始24小时前在个人中心【我的订单】自行取消；未及时取消也未核验将产生不良记录，影响下次预约。中签用户会同步收到中签短信通知，入场码可在个人中心【我的订单】查看；没中签的用户没有短信通知。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "入场须知：演出开始前40分钟开放入场，演出开始30分钟后停止入场；演出当天在活动入口处核验电子门票入场码后入场（扫码核验后自动失效）；实行一人一票制，3周岁及以上儿童凭票入场，3周岁以下儿童谢绝入场，每位大人限携带一位儿童。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "环保倡议：音乐节秉持“绿色环保”理念，提倡绿色出行和垃圾不落地，请文明观演。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "“幸福福田”微信公众号"
+    }
+  ],
+  "totalTime": "第十一届：2025年11月21日-23日",
+  "estimatedCost": "免费（惠民福利门票，需实名预约摇号中签后使用）",
+  "source": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12488590.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12488590.html",
+  "documentTitle": "第十一届莲花山草地音乐节门票如何预约？",
+  "documentTitleEn": "How to Reserve Tickets for the 11th Lianhuashan Grass Music Festival?",
+  "documentIssuers": [
+    "区公共文化体育发展中心"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：区公共文化体育发展中心（《第十一届莲花山草地音乐节门票如何预约？》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "需实名预约摇号中签后使用",
+      "anchor": "需实名预约摇号中签后使用"
+    }
+  ],
+  "isBasedOn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12488590.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12488590.html",
+      "name": "第十一届莲花山草地音乐节门票如何预约？"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/lianhuashan-grass-music-festival.jsonld",
+      "name": "莲花山草地音乐节门票预约"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

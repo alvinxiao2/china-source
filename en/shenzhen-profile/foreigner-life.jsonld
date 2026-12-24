@@ -1,0 +1,242 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-profile:foreigner-life",
+  "name": "Foreigner Life Guide in Shenzhen",
+  "alternateName": "外国人深圳生活指南",
+  "description": "Foreigner Life Guide in Shenzhen,gathering information on payment (bank cards,foreign currency exchange,small-denomination RMB exchange,adding an overseas bank card to a mobile payment app),connectivity (SIM card / eSIM,mobile service plans),accommodation (hotel booking and residence registration),transport (metro,bus,ride-hailing),healthcare (community health service centres,hospital directory and international healthcare),residence and work compliance,and emergency assistance (110/119/120,immigration matters 12367). For example:.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Payment",
+      "value": "Bank cards, foreign currency exchange, small-denomination RMB exchange, adding an overseas bank card to a mobile payment app"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Connectivity",
+      "value": "SIM card / eSIM, mobile service plans"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Accommodation and entry registration",
+      "value": "Hotel booking and check-in registration; stays elsewhere reported to a police station within 24 hours"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Transport",
+      "value": "Metro, bus, ride-hailing"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Healthcare",
+      "value": "Community health service centres (945 citywide), hospital directory and international healthcare"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Compliance",
+      "value": "Residence permit within 30 days of entry; work permit renewal 30 days before expiry"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Emergency and enquiries",
+      "value": "110 / 119 / 120; immigration and exit-entry enquiries 12367"
+    }
+  ],
+  "numberOfItems": 18,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/bank-card.jsonld",
+      "identifier": "creativework:en:payment:bank-card",
+      "name": "Applying for a Bank Card",
+      "sourceType": "official",
+      "entityPath": "payment/bank-card"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/currency-exchange.jsonld",
+      "identifier": "creativework:en:payment:currency-exchange",
+      "name": "Foreign Currency Exchange",
+      "sourceType": "official",
+      "entityPath": "payment/currency-exchange"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/foreign-card-binding.jsonld",
+      "identifier": "creativework:en:payment:foreign-card-binding",
+      "name": "Adding an Overseas Bank Card to a Mobile Payment App",
+      "sourceType": "official",
+      "entityPath": "payment/foreign-card-binding"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/small-denomination-exchange.jsonld",
+      "identifier": "creativework:en:payment:small-denomination-exchange",
+      "name": "Small Denomination RMB Exchange",
+      "sourceType": "official",
+      "entityPath": "payment/small-denomination-exchange"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/connectivity/sim-card.jsonld",
+      "identifier": "creativework:en:connectivity:sim-card",
+      "name": "Applying for a SIM Card (Mobile / eSIM)",
+      "sourceType": "official",
+      "entityPath": "connectivity/sim-card"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/connectivity/mobile-data-plan.jsonld",
+      "identifier": "creativework:en:connectivity:mobile-data-plan",
+      "name": "Choosing a Mobile Communication Service Plan",
+      "sourceType": "official",
+      "entityPath": "connectivity/mobile-data-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/stay/accommodation-registration.jsonld",
+      "identifier": "creativework:en:stay:accommodation-registration",
+      "name": "Residence Registration Upon Entry into the Chinese Mainland",
+      "sourceType": "official",
+      "entityPath": "stay/accommodation-registration"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/stay/hotel-booking.jsonld",
+      "identifier": "creativework:en:stay:hotel-booking",
+      "name": "Hotel Reservation and Check-in Registration",
+      "sourceType": "official",
+      "entityPath": "stay/hotel-booking"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/metro.jsonld",
+      "identifier": "creativework:en:transport:metro",
+      "name": "Taking the Metro",
+      "sourceType": "official",
+      "entityPath": "transport/metro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/bus.jsonld",
+      "identifier": "creativework:en:transport:bus",
+      "name": "Taking the Bus",
+      "sourceType": "official",
+      "entityPath": "transport/bus"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/ride-hailing.jsonld",
+      "identifier": "creativework:en:transport:ride-hailing",
+      "name": "Booking Online Ride-Hailing Services",
+      "sourceType": "official",
+      "entityPath": "transport/ride-hailing"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/community-health.jsonld",
+      "identifier": "creativework:en:health:community-health",
+      "name": "Shenzhen Community Health Service Centres and Public Health Services",
+      "sourceType": "official",
+      "entityPath": "health/community-health"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/hospitals.jsonld",
+      "identifier": "creativework:en:health:hospitals",
+      "name": "Shenzhen Hospital Directory and Medical Institution Lookup (Including International Healthcare)",
+      "sourceType": "official",
+      "entityPath": "health/hospitals"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/compliance/stay-and-work-validity.jsonld",
+      "identifier": "creativework:en:compliance:stay-and-work-validity",
+      "name": "Validity Periods and Compliance Matters for Working and Living in China",
+      "sourceType": "official",
+      "entityPath": "compliance/stay-and-work-validity"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/safety/emergency-hotlines.jsonld",
+      "identifier": "creativework:en:safety:emergency-hotlines",
+      "name": "How to Get Help in Case of Emergencies (Hotlines)",
+      "sourceType": "official",
+      "entityPath": "safety/emergency-hotlines"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/shenzhen-police-contact-directory.jsonld",
+      "identifier": "creativework:en:shenzhen-immigration:shenzhen-police-contact-directory",
+      "name": "Public Telephone Numbers and Addresses of Shenzhen PSB Departments (Including the Exit-Entry Administration Detachment)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/shenzhen-police-contact-directory"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/shenzhen-foreigner-services.jsonld",
+      "identifier": "creativework:en:shenzhen-immigration:shenzhen-foreigner-services",
+      "name": "Shenzhen Foreigner Service Entrances (Online Appointment / Passport Loss / Birth Registration / Temporary Residence Registration)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/shenzhen-foreigner-services"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-emergency/foreigners-multilingual-service-guide.jsonld",
+      "identifier": "creativework:en:shenzhen-emergency:foreigners-multilingual-service-guide",
+      "name": "Shenzhen Releases an All-Media Guide to Convenience Services for Foreign Nationals",
+      "sourceType": "official",
+      "entityPath": "shenzhen-emergency/foreigners-multilingual-service-guide"
+    }
+  ],
+  "source": "https://www.sz.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.sz.gov.cn/",
+  "documentTitle": "深圳政府在线（外籍人士服务）",
+  "documentTitleEn": "Shenzhen Government Online (Foreigner Services)",
+  "documentIssuers": [
+    "General Office of the Shenzhen Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Shenzhen Municipal People's Government (\"深圳政府在线（外籍人士服务）\" https://www.sz.gov.cn/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The foreigner-life entries (payment/connectivity/accommodation/transport/healthcare/compliance/emergency and foreign-related services) are taken from Shenzhen Government Online (https://www.sz.gov.cn/) and the public pages of the relevant authorities and transcribed verbatim."
+  ],
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/",
+      "name": "深圳政府在线（外籍人士服务）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-profile/foreigner-life.jsonld",
+      "name": "Foreigner Life Guide in Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-industry:industrial-statistics-publications",
+  "name": "深圳市工业和信息化局数据发布（数说工业）",
+  "description": "深圳市工业和信息化局“数据发布”栏目，汇集“数说工业”“数据解读”“统计分析”“统计研究”“数据下载”。其中“统计分析”逐月发布《深圳工业运行简况》与《深圳工业和信息化部分指标》，最新可见期为 2026年1-8月（2026-09-23发布，来源：深圳市统计局）。",
+  "numberOfItems": 5,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "数说工业",
+      "description": "以数据可视化方式呈现工业和信息化发展亮点。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "数据解读",
+      "description": "对工业与信息化数据的解读（如“11组数据，速览三季度工业和信息化发展亮点”“‘数说2023’深圳中小企业高质量发展”）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "统计分析",
+      "description": "逐月发布《深圳工业运行简况》，最新可见 2026年1-8月（2026-09-23）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "统计研究",
+      "description": "逐月发布《深圳工业和信息化部分指标》，最新可见 2026年1-8月（2026-09-23）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "数据下载",
+      "description": "提供统计数据文件下载。"
+    }
+  ],
+  "source": "https://gxj.sz.gov.cn/xxgk/xxgkml/tjsj/sjfb/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://gxj.sz.gov.cn/xxgk/xxgkml/tjsj/sjfb/index.html",
+  "documentTitle": "数据发布（深圳市工业和信息化局）",
+  "documentTitleEn": "Data Releases (Shenzhen Municipal Bureau of Industry and Information Technology)",
+  "documentIssuers": [
+    "深圳市工业和信息化局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市工业和信息化局（《数据发布（深圳市工业和信息化局）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页为栏目索引页；itemListElement 为栏目结构，非全量稿件列表。",
+    "《深圳工业运行简况》来源标注为深圳市统计局；本件不逐条复制统计数据。"
+  ],
+  "isBasedOn": "https://gxj.sz.gov.cn/xxgk/xxgkml/tjsj/sjfb/index.html",
+  "datePublishedBasis": "not-stated"
+}

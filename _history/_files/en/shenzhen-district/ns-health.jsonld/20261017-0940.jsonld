@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-district:ns-health",
+  "name": "Medical Services of Nanshan District - Directory of Medical Institutions in the District",
+  "alternateName": "南山区医疗服务·辖区医疗机构名录",
+  "description": "The directory of medical institutions and service information listed on the \"Thematic Services > Medical Services\" page of the People's Government of Nanshan District, Shenzhen. The source page lists, institution by institution, the name, address, institution level, institution grade, competent authority, whether it is a designated medical insurance hospital, and contact telephone number (verbatim).",
+  "numberOfItems": 7,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shenzhen Nanshan District People's Hospital",
+      "description": "Address: 89 Taoyuan Road, Nanshan District, Shenzhen; Level: Level 3; Grade: Grade A; Competent authority: Nanshan District Health Bureau; Designated medical insurance hospital: Yes; Supervision and complaint phone: 0755-26553111; Contact phone: 0755-26553111"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Qianhai-Shekou Free Trade Zone Hospital",
+      "description": "Address: 128 Gongye 7th Road, Shekou, Shenzhen; Level: Level 3; Grade: None; Competent authority: Nanshan District Health Bureau; Designated medical insurance hospital: Yes; Supervision and complaint phone: 0755-21606999-3018; Contact phone: 0755-21606999"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Southern University of Science and Technology Hospital",
+      "description": "Address: 6019 Liuxian Avenue, Xili, Nanshan District, Shenzhen; Level: Level 3; Grade: None; Competent authority: Nanshan District Health Bureau; Designated medical insurance hospital: Yes; Supervision and complaint phone: 0755-26999580; Contact phone: 0755-25232188-3030"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Shenzhen Nanshan District Maternity and Child Healthcare Hospital",
+      "description": "Address: 1 Wanxia Road, Shekou, Nanshan District, Shenzhen; Level: Level 3; Grade: Grade A; Competent authority: Nanshan District Health Bureau; Designated medical insurance hospital: Yes; Supervision and complaint phone: 0755-87850088-60666; Contact phone: 0755-87850088-10126, 0755-26566646"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Shenzhen Nanshan District Chronic Disease Prevention and Treatment Hospital",
+      "description": "Address: 16 Nanshang Road, Yuehai Sub-district, Nanshan District, Shenzhen; Level: None; Grade: None; Competent authority: Nanshan District Health Bureau; Designated medical insurance hospital: Yes; Supervision and complaint phone: 0755-26648381; Contact phone: 0755-26403300"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Shenzhen Nanshan District Health Supervision Institute",
+      "description": "Address: 1298 Liuxian Avenue, Nanshan District, Shenzhen; Office phone: 0755-26640480; Supervision phone: 0755-26648321"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Shenzhen Nanshan District Center for Disease Control and Prevention",
+      "description": "Address: 95 Nanshang Road, Yuehai Sub-district, Nanshan District, Shenzhen; Office phone: 0755-26413125; Supervision phone: 0755-26417387"
+    }
+  ],
+  "source": "https://www.szns.gov.cn/bsfw/ztfw/yljszt/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/bsfw/ztfw/yljszt/index.html",
+  "documentTitle": "医疗服务",
+  "documentTitleEn": "Medical Services of Nanshan District",
+  "documentIssuers": [
+    "General Office of the People's Government of Nanshan District, Shenzhen",
+    "Nanshan District Government Service and Data Administration"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the People's Government of Nanshan District, Shenzhen; Nanshan District Government Service and Data Administration (\"医疗服务\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Institution information is rendered verbatim from the source page, adding nothing beyond the source.",
+    "The source page also carries notices, policy documents and FAQs (and service-guide entries); this entity only collects the institution directory."
+  ],
+  "isBasedOn": "https://www.szns.gov.cn/bsfw/ztfw/yljszt/index.html",
+  "datePublishedBasis": "not-stated"
+}

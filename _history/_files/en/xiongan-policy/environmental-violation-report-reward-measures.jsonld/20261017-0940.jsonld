@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-policy:environmental-violation-report-reward-measures",
+  "name": "Measures of the Ecology and Environment Bureau of Hebei Xiongan New Area for Rewarding Reports of Eco-Environmental Violations (Trial)",
+  "alternateName": "河北雄安新区生态环境局生态环境违法行为举报奖励办法（试行）",
+  "description": "Released by the Ecology and Environment Bureau of Xiongan New Area on September 20, 2026.The Measures encourage the public to provide clues on eco-environmental violations through letters, visits, telephone, the internet and WeChat, and grant administrative rewards after verification; reporting channels include the 12345 hotline and the national eco-environmental petition and complaint reporting management platform.",
+  "text": [
+    "Measures of the Ecology and Environment Bureau of Hebei Xiongan New Area for Rewarding Reports of Eco-Environmental Violations (Trial) (Ecology and Environment Bureau of Xiongan New Area, 2026-09-20)",
+    "(1) A reward of 20,000 yuan is given to a reporter for reporting: 1. Discharging, dumping or disposing of radioactive waste, waste containing infectious disease pathogens, or toxic substances in a first-grade drinking water source protection area or the core area of a nature reserve."
+  ],
+  "datePublished": "2026-09-20",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/20260920/d7a9467be0c04573b56dfc38bf5dcf60/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260920/d7a9467be0c04573b56dfc38bf5dcf60/c.html",
+  "documentTitle": "河北雄安新区生态环境局生态环境违法行为举报奖励办法（试行）",
+  "documentTitleEn": "Measures of the Ecology and Environment Bureau of Hebei Xiongan New Area for Rewarding Reports of Eco-Environmental Violations (Trial)",
+  "documentIssuers": [
+    "Ecology and Environment Bureau of Hebei Xiongan New Area"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Ecology and Environment Bureau of Hebei Xiongan New Area (\"河北雄安新区生态环境局生态环境违法行为举报奖励办法（试行）\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260920/d7a9467be0c04573b56dfc38bf5dcf60/c.html"
+}

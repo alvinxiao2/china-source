@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:guiyang-profile:economy",
+  "name": "贵阳经济概况",
+  "alternateName": "Guiyang Economy",
+  "description": "据贵阳市统计局、国家统计局贵阳调查队发布的《2024年贵阳市国民经济和社会发展统计公报》，全年全市生产总值5777.41亿元，比上年增长6.0%；其中第一产业增加值215.17亿元、第二产业1740.41亿元、第三产业3821.83亿元。全市年末常住人口660.25万人。",
+  "text": [
+    "根据市（州）生产总值统一核算结果，全年全市生产总值（2）5777.41亿元，比上年增长6.0%。",
+    "其中，第一产业增加值215.17亿元，增长4.2%；第二产业增加值1740.41亿元，增长6.6%；第三产业增加值3821.83亿元，增长5.8%。"
+  ],
+  "datePublished": "2025-04-01",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html",
+  "sourceEn": "https://guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html",
+  "isBasedOn": "https://guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html",
+  "documentTitle": "2024年贵阳市国民经济和社会发展统计公报",
+  "documentTitleEn": "Guiyang 2024 Statistical Communique on National Economic and Social Development",
+  "documentIssuers": [
+    "贵阳市统计局",
+    "国家统计局贵阳调查队"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：贵阳市统计局（《2024年贵阳市国民经济和社会发展统计公报》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html",
+      "name": "2024年贵阳市国民经济和社会发展统计公报"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/guiyang-profile/economy.jsonld",
+      "name": "贵阳经济概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:apec:apec-session-traffic-control",
+  "name": "APEC 2026 Shenzhen Traffic Control and Travel Advisory (official position as of 2026-10-15)",
+  "alternateName": "APEC 2026 深圳会期交通管制与出行提示（截至2026-10-15官方口径）",
+  "description": "As of 2026-10-15, Shenzhen's published arrangements for APEC-related traffic are: during the meeting, metro and bus fares will be halved, enterprises are encouraged to adopt flexible work arrangements and the public is encouraged to travel green. The traffic police will release traffic-control policies in stages — temporary restrictions on freight and dangerous-goods vehicles immediately after the press conference, and area- and time-specific temporary traffic-control measures for some districts from late October to early November 2026, when some arterial roads, elevated roads, tunnels and junctions may be adjusted by one-way operation or temporary closure, with diversion routes prepared in advance.",
+  "validFrom": "2026-09-30",
+  "validUntil": "2026-11-30",
+  "text": [
+    "During the APEC meeting, Shenzhen will halve metro and bus fares, among other measures.",
+    "During the meeting (November 16-20), enterprises are encouraged to actively create conditions to arrange remote work from home for employees according to their production and work situation and location; for posts that must be on site, enterprises should fully consult employees and encourage staggered or flexible commuting and give priority to public transport such as buses and the metro.",
+    "Temporary restrictions on freight vehicles and dangerous-goods vehicles will be released immediately after the press conference, and area- and time-specific temporary traffic-control measures for some districts will be released from late October to early November. Some arterial roads, elevated roads, tunnels and junctions may be adjusted by one-way operation or temporary closure, and diversion routes have been prepared in advance.",
+    "For light trucks, heavy trucks and dangerous-goods vehicles, 2-to-5-day restrictions will be applied precisely to avoid long disruption. Light and micro enclosed trucks (commonly known as 'vans') are not included in these restrictions. Express delivery companies may be allowed to run in certain periods through permits. Vehicles for fresh produce delivery, medical supplies and emergency repair may file records or apply for temporary permits; for emergency medical or rescue travel, the traffic police will arrange a green emergency channel."
+  ],
+  "source": "https://www.stcn.com/article/detail/4219651.html",
+  "datePublished": "2026-10-15",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "sourceEn": "https://www.stcn.com/article/detail/4219651.html",
+  "datePublishedBasis": "page",
+  "documentTitle": "地铁公交五折、倡导灵活办公……APEC会议临近，深圳这样保障出行",
+  "documentTitleEn": "Metro and Bus Fares Halved, Flexible Work Encouraged: Shenzhen's Travel Arrangements as APEC Approaches",
+  "documentIssuers": [
+    "Securities Times (证券时报)"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Securities Times (证券时报)（《地铁公交五折、倡导灵活办公……APEC会议临近，深圳这样保障出行》，https://www.stcn.com/article/detail/4219651.html）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。",
+  "isBasedOn": [
+    "https://www.stcn.com/article/detail/4219651.html",
+    "http://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13008811.html"
+  ],
+  "evidence": [
+    {
+      "fact": "会期地铁、公交票价五折优惠",
+      "anchor": "APEC会议期间，深圳将实施地铁、公交票价五折优惠等措施。"
+    },
+    {
+      "fact": "灵活工作安排（11月16日至20日）",
+      "anchor": "会议期间（11月16日至20日），倡导企业根据生产、工作的具体情况及所在区域，积极创造条件，安排职工居家远程办公。"
+    },
+    {
+      "fact": "货运/危运车辆临时限行与分路段管制发布安排",
+      "anchor": "发布会后第一时间发布货运车辆、危运车辆临时限行措施，10月下旬至11月上旬陆续发布部分区域分时段、分路段的临时交通管制措施。"
+    },
+    {
+      "fact": "分流疏解与应急绿色通道",
+      "anchor": "遇紧急就医、应急救助等特殊出行需求，交警将安排应急绿色通道通行。"
+    }
+  ],
+  "notes": [
+    "This entry is compiled from the arrangements announced at the Shenzhen municipal press conference of 2026-10-15 on the theme 'Green Travel, Smooth With Me'; the specific controlled sections and restricted hours are subject to the formal notices subsequently issued by the traffic police.",
+    "The legal basis for temporary administrative measures during the meeting is in apec-session-temporary-measures (decision of the Standing Committee of the Shenzhen Municipal People's Congress, 2026-09-30)."
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "creativework:cn:apec:apec-session-temporary-measures"
+    }
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "ограничение движения на саммите АТЭС",
+    "restricciones de tráfico APEC 2026",
+    "تنظيم المرور خلال أبيك 2026",
+    "APEC 2026 Shenzhen Traffic Control and Travel Advisory"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-tech:key-labs-engineering",
+  "name": "深圳市创新载体名单（重点实验室、工程技术研究中心）——入口级",
+  "description": "深圳市科技创新局“科技服务 > 创新载体 > 深圳市创新载体名单”为创新载体名录入口，页面提示“该名单信息仅供参考，相关认定应以载体项目下达、验收等文件为准，由项目主管部门负责核实”。",
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "深圳市创新载体名单（入口）",
+      "description": "URL：https://stic.sz.gov.cn/kjfw/cxzt/szscxztmd/index.html；页面提示“该名单信息仅供参考，相关认定应以载体项目下达、验收等文件为准，由项目主管部门负责核实”。名单正文为 JS 空壳（8441B，仅样式），未取到条目。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "《深圳市重点实验室管理办法》",
+      "description": "深科创规〔2024〕2号；发布机关 深圳市科技创新局；签发 2024-11-27；实施 2024-12-09。分基础研究类、应用研究类；固定人员20人以上；科研用房700平方米以上、科研仪器设备原值不低于700万元（软件领域不低于400万元）；事前资助、单个最高资助额500万元，依托单位为企业的资助额不高于项目总预算的50%；实施期一般3年（可选4年或5年）；统一命名为“深圳市××重点实验室”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "《深圳市工程技术研究中心认定与运行管理办法》",
+      "description": "深科技创新规〔2020〕9号；发布机关 深圳市科技创新委员会；签发 2020-06-29；实施 2020-07-01。依托国家或深圳市高新技术企业；上一年度销售额不低于5000万元、近2年每年研发费用1000万元以上；专职研发人员20人以上；补助按依托单位上两年度研发经费之和扣除同期财政补助部分后的50%核定、不超过300万元；评估优秀单个最高200万元、良好100万元、合格不奖励、不合格整改或取消资格；自动放弃或被取消资格的，依托单位5年内不得申请。"
+    }
+  ],
+  "source": "https://stic.sz.gov.cn/kjfw/cxzt/szscxztmd/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://stic.sz.gov.cn/kjfw/cxzt/szscxztmd/index.html",
+  "documentTitle": "深圳市创新载体名单（深圳市科技创新局）",
+  "documentTitleEn": "List of Shenzhen Innovation Carriers (Shenzhen Science and Technology Innovation Bureau)",
+  "documentIssuers": [
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市科技创新局（《深圳市创新载体名单（深圳市科技创新局）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "降级为入口级：名单页（source）返回 200 但正文为 JS 空壳（8441B，仅样式壳），未取到逐条认定名单；名单正文待二次抓取。",
+    "《深圳市重点实验室管理办法》：https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12826912.html（2024-11-28 发布）。",
+    "《深圳市工程技术研究中心认定与运行管理办法》：https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12826828.html（2020-06-29 发布）。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/kjfw/cxzt/szscxztmd/index.html",
+  "datePublishedBasis": "not-stated"
+}

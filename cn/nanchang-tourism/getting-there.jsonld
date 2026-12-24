@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:nanchang-tourism:getting-there",
+  "name": "南昌交通到达",
+  "alternateName": "Nanchang Transport and Access",
+  "description": "据南昌市政府“市情简介”页，南昌区位优越，现代交通网络便捷畅通。昌北国际机场运营航线114条，通达国内外79个城市，已纳入240小时过境免签口岸；“5A级”南昌国际陆港服务外贸进出口通达134个国家和地区。京九、浙赣等多条铁路在南昌交汇，公路联通沪昆高速、福银高速，实现与国内重点区域快速通达。",
+  "text": [
+    "现代交通网络便捷畅通，昌北国际机场运营航线114条，通达国内外79个城市，已纳入240小时过境免签口岸。“5A级”南昌国际陆港依托铁海联运外贸班列和中欧（亚）班列优势，服务外贸进出口通达134个国家和地区。",
+    "京九、浙赣等多条铁路在南昌交汇，公路联通沪昆高速、福银高速，实现与国内重点区域快速通达。"
+  ],
+  "datePublished": "2026-08-05",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nc.gov.cn/ncszf/mjls/201905/6dc73931d792456bb06dbc58121cfa16.shtml",
+  "sourceEn": "https://www.nc.gov.cn/ncszf/mjls/201905/6dc73931d792456bb06dbc58121cfa16.shtml",
+  "isBasedOn": "https://www.nc.gov.cn/ncszf/mjls/201905/6dc73931d792456bb06dbc58121cfa16.shtml",
+  "documentTitle": "市情简介（交通）",
+  "documentTitleEn": "City Profile (Transport section)",
+  "documentIssuers": [
+    "南昌市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南昌市人民政府（《市情简介（交通）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nc.gov.cn/ncszf/mjls/201905/6dc73931d792456bb06dbc58121cfa16.shtml",
+      "name": "市情简介（交通）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/nanchang-tourism/getting-there.jsonld",
+      "name": "南昌交通到达"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

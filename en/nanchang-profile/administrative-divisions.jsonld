@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:nanchang-profile:administrative-divisions",
+  "name": "Nanchang Administrative Divisions",
+  "alternateName": "南昌行政区划",
+  "description": "According to the Nanchang municipal government 'City Profile' page, Nanchang is the capital of Jiangxi Province and administers 3 counties (Nanchang, Jinxian and Anyi), 6 districts (Donghu, Xihu, Qingyunpu, Qingshanhu, Xinjian and Honggutan), 3 national development zones and the Wanli Administration Bureau. It covers 7,195 square kilometres, has a permanent resident population of 6.6704 million, and is home to 51 higher education institutions with 890,000 students.",
+  "text": [
+    "Nanchang is the capital of Jiangxi Province and a National Civilized City, a National Historical and Cultural City, a National Sanitary City, and an important central city in the middle reaches of the Yangtze River.",
+    "It administers 3 counties (Nanchang, Jinxian and Anyi), 6 districts (Donghu, Xihu, Qingyunpu, Qingshanhu, Xinjian and Honggutan) and 3 national development zones (Nanchang National Economic and Technological Development Zone, Nanchang National High-tech Industrial Development Zone and Nanchang Xiaolan Economic and Technological Development Zone), plus the Wanli Administration Bureau, covering 7,195 square kilometres with a permanent resident population of 6.6704 million, 51 higher education institutions and 890,000 students."
+  ],
+  "datePublished": "2026-08-05",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nc.gov.cn/ncszf/mjls/201905/6dc73931d792456bb06dbc58121cfa16.shtml",
+  "sourceEn": "https://www.nc.gov.cn/ncszf/mjls/201905/6dc73931d792456bb06dbc58121cfa16.shtml",
+  "isBasedOn": "https://www.nc.gov.cn/ncszf/mjls/201905/6dc73931d792456bb06dbc58121cfa16.shtml",
+  "documentTitle": "市情简介（行政区划）",
+  "documentTitleEn": "City Profile (Administrative Divisions section)",
+  "documentIssuers": [
+    "南昌市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南昌市人民政府（《市情简介（行政区划）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nc.gov.cn/ncszf/mjls/201905/6dc73931d792456bb06dbc58121cfa16.shtml",
+      "name": "市情简介（行政区划）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanchang-profile/administrative-divisions.jsonld",
+      "name": "Nanchang Administrative Divisions"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

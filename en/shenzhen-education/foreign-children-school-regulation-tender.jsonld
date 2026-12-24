@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-education:foreign-children-school-regulation-tender",
+  "name": "Public Tender Announcement for the Research and Drafting Project of the Regulations on the Administration of Schools for Children of Foreign Personnel of the Shenzhen Special Economic Zone",
+  "description": "Announcement by the Shenzhen Municipal Education Bureau dated 2021-03-31. To ensure the high-quality and regulated development of schools for children of foreign personnel,it was proposed to carry out research on and drafting of the Regulations on the Administration of Schools for Children of Foreign Personnel of the Shenzhen Special Economic Zone,with a public tender for the project contractor;.",
+  "text": [
+    "Tenderer: Shenzhen Municipal Education Bureau.",
+    "Funding source: the 2021 departmental budget of the bureau's Social Forces School-Running Management Division; budget within RMB 600,000.",
+    "Research content: collect and organise the laws, regulations and policy documents on the administration of schools for children of foreign personnel issued by national, Guangdong provincial and Shenzhen municipal authorities since 1995, and materials on such administration in major developed countries, first- and second-tier Chinese cities and Hong Kong, Macao and Taiwan for a comparative study; on that basis, and combined with Shenzhen's practice, carry out research on the framework and text of the Regulations on the Administration of Schools for Children of Foreign Personnel of the Shenzhen Special Economic Zone, organise expert demonstration meetings and solicit opinions widely.",
+    "Deliverables: the Comparative Research Report on Laws, Regulations and Policies Concerning the Administration of Schools for Children of Foreign Personnel (International Schools) at Home and Abroad and the draft Regulations on the Administration of Schools for Children of Foreign Personnel of the Shenzhen Special Economic Zone (for submission) with drafting notes, and a compilation of the relevant literature; to be completed by 30 November 2021.",
+    "Bidder requirements (excerpt): the bidder must be an independent legal person officially registered in the territory of the PRC for at least three years and possessing the relevant qualifications for education policy research."
+  ],
+  "source": "https://szeb.sz.gov.cn/home/xxgk/flzy/gggs/content/post_8662454.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://szeb.sz.gov.cn/home/xxgk/flzy/gggs/content/post_8662454.html",
+  "documentTitle": "深圳市教育局关于公开招标《深圳经济特区外籍人员子女学校管理条例》研制项目承办机构的公告",
+  "documentTitleEn": "Shenzhen Municipal Education Bureau Announcement on Public Tender for the Contractor of the Research and Drafting Project of the Regulations on the Administration of Schools for Children of Foreign Personnel of the Shenzhen Special Economic Zone",
+  "documentIssuers": [
+    "深圳市教育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市教育局 (深圳市教育局关于公开招标《深圳经济特区外籍人员子女学校管理条例》研制项目承办机构的公告)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "为保障外籍人员子女学校优质规范发展",
+      "anchor": "为保障外籍人员子女学校优质规范发展"
+    },
+    {
+      "fact": "拟开展《深圳经济特区外籍人员子女学校管理条例》研究与编制",
+      "anchor": "拟开展《深圳经济特区外籍人员子女学校管理条例》研究与编制工作"
+    },
+    {
+      "fact": "公开招标项目承办机构",
+      "anchor": "公开招标项目承办机构"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "All .gov.cn sites in scope are served over HTTPS. *.sz.gov.cn uses wildcard DNS (a successful DNS lookup does NOT prove a site exists).",
+    "Source page dated 2021-03-31; source Shenzhen Municipal Education Bureau; section \"Information Disclosure > Classified Guidance > Announcements\".",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/home/xxgk/flzy/gggs/content/post_8662454.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://szeb.sz.gov.cn/home/xxgk/flzy/gggs/content/post_8662454.html",
+      "name": "深圳市教育局关于公开招标《深圳经济特区外籍人员子女学校管理条例》研制项目承办机构的公告"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-education/foreign-children-school-regulation-tender.jsonld",
+      "name": "Public Tender Announcement for the Research and Drafting Project of the Regulations on the Administration of Schools for Children of Foreign Personnel of the Shenzhen Special Economic Zone"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

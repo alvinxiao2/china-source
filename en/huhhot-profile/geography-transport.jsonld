@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:huhhot-profile:geography-transport",
+  "name": "Hohhot Geography and Transport",
+  "alternateName": "呼和浩特地理与交通",
+  "description": "According to a Hohhot city-work review, in 2024 the State Council approved Hohhot's territorial spatial plan, designating it an 'important central city in North China', a 'national historical and cultural city' and a 'national comprehensive transport hub city'. From the half-hour capital metropolitan circle to an opening-up circle facing Russia, Mongolia and Europe, an integrated transport network is taking shape, with the S43 airport expressway and the S29 Hohhot–Liangcheng expressway in operation.",
+  "text": [
+    "In 2024 the State Council approved Hohhot's territorial spatial plan, giving the city the national-level designations of 'important central city in North China', 'national historical and cultural city' and 'national comprehensive transport hub city', as well as the core designation of 'regional advanced manufacturing base'.",
+    "From the half-hour capital metropolitan circle to an opening-up circle facing Russia, Mongolia and Europe, an integrated transport network is taking shape: the S43 airport expressway is poised to open, trunk roads such as the S29 Hohhot–Liangcheng expressway are in operation, national and provincial roads cover all counties, the national quarter-hour convenient living circle pilot has taken root, and the city's reach and convenience are increasing."
+  ],
+  "datePublished": "2025-12-10",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://mw.huhhot.gov.cn/hdjl/rdhy/202512/t20251210_1957391.html",
+  "sourceEn": "http://mw.huhhot.gov.cn/hdjl/rdhy/202512/t20251210_1957391.html",
+  "isBasedOn": "http://mw.huhhot.gov.cn/hdjl/rdhy/202512/t20251210_1957391.html",
+  "documentTitle": "“在呼和浩特，我很幸福”——“十四五”时期呼和浩特城市工作综述",
+  "documentTitleEn": "Hohhot City Work Review During the 14th Five-Year Plan Period",
+  "documentIssuers": [
+    "呼和浩特市民族事务委员会"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：呼和浩特市民族事务委员会（《“在呼和浩特，我很幸福”——“十四五”时期呼和浩特城市工作综述》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://mw.huhhot.gov.cn/hdjl/rdhy/202512/t20251210_1957391.html",
+      "name": "“在呼和浩特，我很幸福”——“十四五”时期呼和浩特城市工作综述"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/huhhot-profile/geography-transport.jsonld",
+      "name": "Hohhot Geography and Transport"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

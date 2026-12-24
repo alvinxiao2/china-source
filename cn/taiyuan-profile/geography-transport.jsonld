@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:taiyuan-profile:geography-transport",
+  "name": "太原自然地理",
+  "alternateName": "Taiyuan Natural Geography",
+  "description": "太原地处山西省中部、晋中盆地北部地区，地理坐标约在北纬37°27′～38°25′、东经111°30′～113°09′之间，北、东、西三面群山巍峙，汾水自北向南纵贯全境。全市轮廓呈簸箕形，东西宽114.25千米、南北长107千米，总面积6909平方千米，约占山西省总面积的4.50%。地势北高南低，山地占总面积64.79%，中南部为汾河河谷平原；气候属暖温带大陆性季风气候，冬寒夏热、春秋短促、降水少且集中。",
+  "text": [
+    "【位置 面积】 太原市位于山西省中部、晋中盆地北部地区，地理坐标为北纬37°27′～38°25′，东经111°30′～113°09′。",
+    "北、东、西三面群山巍峙，北靠系舟山、云中山，东据太行，西依吕梁，南接晋中平原，汾水自北向南纵贯全境。",
+    "古昔有“襟四塞之要冲，控五原之都邑”之称誉。",
+    "太原市东、东北与榆次区、寿阳县、盂县为邻，南与交城县、文水县、祁县、太谷区接壤，西、西北与岚县、方山县毗连，北与静乐县、忻府区、定襄县交界。",
+    "太原市轮廓呈簸箕形。",
+    "东西宽114.25千米，南北长107千米，周长约560千米。",
+    "总面积6909平方千米，约占山西省总面积的4.50%。",
+    "地貌。太原市东、西、北三面群山合抱，中南部为汾河河谷平原，整个地势北高南低。",
+    "地貌类型可分为山地、丘陵、平原、盆地、谷地五种。",
+    "山地4528平方千米，占总面积的64.79%；丘陵904平方千米，占12.94%；平原1093平方千米，占15.64%；盆地279平方千米，占3.99%；谷地184平方千米，占2.63%。",
+    "境内地势起伏较大，高低悬殊，位于境西北娄烦县的赫赫岩山主峰，海拔2708米，为全市最高峰；位于清徐县西青堆的汾河漫滩，海拔760米，为全市最低处，高差1948米。",
+    "【气候】 太原市地处大陆内部，属于暖温带大陆性季风气候，冬寒夏热、春秋短促、昼夜温差大、降水少且集中。",
+    "全年日照总时数为2285～2587小时，年平均降水量390～423毫米，气温8.10℃～11℃，积温2375℃～3121℃"
+  ],
+  "datePublished": "2024-02-02",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.taiyuan.gov.cn/tygk2/20240202/30100570.html",
+  "sourceEn": "https://www.taiyuan.gov.cn/tygk2/20240202/30100570.html",
+  "isBasedOn": "https://www.taiyuan.gov.cn/tygk2/20240202/30100570.html",
+  "documentTitle": "太原市人民政府门户网站-地理位置",
+  "documentTitleEn": "Taiyuan Geography and Transport — Municipal Government Portal",
+  "documentIssuers": [
+    "太原市人民政府办公室"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：太原市人民政府办公室（《太原市人民政府门户网站-地理位置》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页仅载自然地理；交通另见本城「到达方式」条。",
+    "页面标注发布日期：2024-02-02。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.taiyuan.gov.cn/tygk2/20240202/30100570.html",
+      "name": "太原市人民政府门户网站-地理位置"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/taiyuan-profile/geography-transport.jsonld",
+      "name": "太原自然地理"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

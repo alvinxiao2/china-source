@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:scenic-ulanqab-night",
+  "name": "Ulanqab Night",
+  "alternateName": "乌兰察布之夜",
+  "description": "\"One Step West of Beijing · Ulanqab Night\" Hi-Play New Realm is a new night-tourism landmark themed on refined Chinese-trend culture,bringing together elements of ancient style and charm,smart night tours,interactive art installations and photo spots. The project is located on Temoqin Road south of the Ulanqab High-Speed Railway Station;the block is 500 metres long and 33 metres wide.",
+  "text": [
+    "\"One Step West of Beijing · Ulanqab Night\" Hi-Play New Realm is a new night-tourism landmark themed on refined Chinese-trend culture, bringing together elements of ancient style and charm, smart night tours, interactive art installations and photo spots, with distinctive regional and cultural features.",
+    "The block is 500 metres long and 33 metres wide, covering a total area of 16,500 m², with 13 themed performance stages, 21 entertainment check-in installations, 80 shops and two large activity squares."
+  ],
+  "datePublished": "2024-07-11",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/jqjd/1561539.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/jqjd/1561539.html",
+  "documentTitle": "乌兰察布之夜",
+  "documentTitleEn": "Ulanqab Night",
+  "documentIssuers": [
+    "Ulanqab Cloud"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Ulanqab Cloud (\"乌兰察布之夜\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "项目坐落于乌兰察布高铁站南侧特莫沁路",
+      "anchor": "项目坐落于乌兰察布高铁站南侧特莫沁路"
+    },
+    {
+      "fact": "整体占地面积16500㎡",
+      "anchor": "整体占地面积16500㎡"
+    },
+    {
+      "fact": "其中主题演绎舞台13处",
+      "anchor": "其中主题演绎舞台13处"
+    }
+  ],
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/jqjd/1561539.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/jqjd/1561539.html",
+      "name": "乌兰察布之夜"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/scenic-ulanqab-night.jsonld",
+      "name": "Ulanqab Night"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

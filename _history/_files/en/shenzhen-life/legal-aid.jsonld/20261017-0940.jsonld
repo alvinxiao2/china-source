@@ -1,0 +1,112 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-life:legal-aid",
+  "name": "Legal Aid (Shenzhen Municipal Justice Bureau)",
+  "alternateName": "法律援助",
+  "description": "Legal aid in Shenzhen is organised and implemented by the Shenzhen Legal Aid Office,a public institution directly under the Shenzhen Municipal Justice Bureau (managed by reference to the Civil Servant Law). The Office accepts and reviews legal aid applications,assigns lawyers and other legal aid personnel to provide legal aid services,pays legal aid subsidies,sets up legal aid workstations or contact points.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Shenzhen Legal Aid Office",
+    "telephone": "12348",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1/F, Tianping Building, No. 72 Jingtian Road, Futian District, Shenzhen, Guangdong Province",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Enquiry telephone",
+      "value": "12348"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "8:30-12:00 and 14:00-17:30 on working days"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "1/F, Tianping Building, No. 72 Jingtian Road, Futian District, Shenzhen, Guangdong Province"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Parent authority",
+      "value": "Shenzhen Municipal Justice Bureau"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Institutional nature",
+      "value": "Public institution managed by reference to the Civil Servant Law"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Directory entries",
+      "value": "13"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Petition and consultation complaints",
+      "value": "sfjxfb@sf.sz.gov.cn, 0755-82019898"
+    }
+  ],
+  "numberOfItems": 5,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Profile and functions of the Shenzhen Legal Aid Office",
+      "description": "The Shenzhen Legal Aid Office is a public institution directly under the Shenzhen Municipal Justice Bureau, managed by reference to the Civil Servant Law. Its main functions are: to accept and review legal aid applications; to assign lawyers and other legal aid personnel to provide legal aid services; to pay legal aid subsidies; to set up legal aid workstations or contact points; to station duty lawyers at courts, procuratorates and detention centres to provide legal assistance to suspects and defendants without a defender; to provide legal consultation through service windows, telephone and the internet; to supervise and improve service quality through trial observation, case-file inspection and return visits to recipients; and to maintain a legal aid information disclosure system."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Legal aid institution directory (13 entries)",
+      "description": "Shenzhen Legal Aid Office (municipal, 1/F, Tianping Building, No. 72 Jingtian Road, Futian District, Shenzhen, 12348); Futian District Legal Aid Office (1/F, Futian District Public Legal Service Centre, North Block, Tongye Building, No. 7008 Beihuan Avenue, 0755-83340148); Luohu District Legal Aid Office (1/F, Building 5, Taining Estate, No. 3013 Aiguo Road, Xincun Community, Cuizhu Subdistrict, 0755-25541449); Nanshan District Legal Aid Office (1/F, Public Legal Service Centre, No. 165 Taoyuan Road (Tianxia Commercial Building), Nantou Subdistrict, 0755-26411958); Yantian District Legal Aid Office (Units 114 and 115, 1/F and Units 631, 632, 634-637, 6/F, Jingmao City, No. 1018 Haijing 2nd Road, Haishan Subdistrict, 0755-25350148); Bao'an District Public Legal Service Centre (Bao'an District Legal Aid Office, 1/F, Public Legal Service Centre, Xinshentaifeng Building, No. 86 Qianjin 1st Road, 0755-27786696); Longgang District Legal Aid Office (Longgang District Public Legal Service Centre, No. 676 Jixiang Road, Longcheng Subdistrict, 0755-28917148); Longhua District Legal Aid Centre (Longhua District Social Security Comprehensive Management Centre, No. 10 Yanhe Road, Square, 0755-23778294); Pingshan District Legal Aid Centre (Legal Aid Service Hall, 1/F, Building 90, Pinghuan Industrial City, Maluan Subdistrict, 0755-85211551); Guangming District Legal Service Centre (Units 16-25, 1/F, Building 7, Keyu Xincun, Fenghuang Subdistrict, 0755-23420161); Dapeng New District Legal Aid Centre (Building 5, Dapeng New District Management Committee, No. 1 Jinling Road, 0755-85213237); Shenshan Special Cooperation Zone Public Legal Service Centre (Shenshan Special Cooperation Zone Legal Aid Centre, 4/F, Building A4, Dabaohui Science and Technology Park, 0755-22100504); Shenzhen Legal Aid Office Labour and Personnel Dispute Arbitration Commission Workstation (West Hall, 1/F, Shenzhen Talent Park, No. 8005 Shennan Avenue, Futian District, 12348)."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Legal aid lawyer list",
+      "description": "A list of legal aid lawyers arranged by surname pinyin (a long list on the source page; not transcribed entry by entry here)."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Application materials and FAQ",
+      "description": "\"Document downloads\" provides the legal aid application form set; \"FAQ\" provides Q&A on where and how to apply for legal aid; the \"legal aid business handling flowchart\" gives the process in image form."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Petition and consultation complaint channels",
+      "description": "Petition and consultation complaint email sfjxfb@sf.sz.gov.cn, telephone 0755-82019898; reception address A417, Tianping Building, No. 72 Jingtian Road, Futian District, Shenzhen; reception hours working days (9:00-12:00, 14:00-18:00)."
+    }
+  ],
+  "source": "https://sf.sz.gov.cn/ztzl/mssszt/flyz/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://sf.sz.gov.cn/ztzl/mssszt/flyz/index.html",
+  "documentTitle": "法律援助",
+  "documentTitleEn": "Legal Aid",
+  "documentIssuers": [
+    "Shenzhen Municipal Justice Bureau"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Justice Bureau (\"法律援助\" https://sf.sz.gov.cn/ztzl/mssszt/flyz/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The institutional profile, office address, office hours, enquiry telephone and the 13-entry institution directory are taken from the \"Legal Aid\" page of the Shenzhen Municipal Justice Bureau (https://sf.sz.gov.cn/ztzl/mssszt/flyz/index.html) and transcribed verbatim.",
+    "The source page marks no publication or update date, and does not list legal aid eligibility conditions or processing time limits."
+  ],
+  "isBasedOn": "https://sf.sz.gov.cn/ztzl/mssszt/flyz/index.html",
+  "datePublishedBasis": "not-stated"
+}

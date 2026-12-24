@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-profile:global-governance-forum",
+  "name": "2026 Global Governance Forum (Xiongan)",
+  "alternateName": "2026全球治理论坛（雄安）",
+  "description": "The 2026 Global Governance Forum (Xiongan) will be held in Xiongan New Area, Hebei Province, in late October 2026.It is hosted by the Chinese People's Institute of Foreign Affairs, which is working closely with Hebei Province and Xiongan New Area on preparations.",
+  "text": [
+    "Xinhua, Beijing, Sept. 23 (Reporter Ma Zhuoyan) -- The reporter learned from the Chinese People's Institute of Foreign Affairs on the 23rd that the 2026 Global Governance Forum (Xiongan) will be held in Xiongan New Area, Hebei Province, in late October this year; the Institute, as the host, is working closely with Hebei Province and Xiongan New Area to press ahead with the forum's preparations."
+  ],
+  "datePublished": "2026-09-23",
+  "sourceLanguage": "zh-Hans",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.yidaiyilu.gov.cn/p/0879SQ1I.html",
+  "sourceEn": "https://www.yidaiyilu.gov.cn/p/0879SQ1I.html",
+  "documentTitle": "2026全球治理论坛（雄安）将于10月下旬举办",
+  "documentTitleEn": "2026 Global Governance Forum (Xiongan) to be held in late October",
+  "documentIssuers": [
+    "Chinese People's Institute of Foreign Affairs"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "sourceType": "official",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Chinese People's Institute of Foreign Affairs (\"2026 Global Governance Forum (Xiongan) to be held in late October\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "议程待更新",
+    "事件驱动，非长期内容"
+  ],
+  "isBasedOn": "https://www.yidaiyilu.gov.cn/p/0879SQ1I.html"
+}

@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-profile:reform-pilot-achievements",
+  "name": "深圳综合改革试点：累计48条经验全国推广",
+  "description": "近年来，国家发展改革委分三批对深圳综合改革试点形成的48条经验举措向全国推广。加大营商环境改革力度，按照市场化、法治化、国际化和对照世界银行评估标准的思路，迭代实施优化营商环境年度工作方案，推出“虚拟园区”“腾飞贷”“园区贷”等措施。",
+  "text": [
+    "6月12日，在国新办举行的新闻发布会上，国家发展改革委充分肯定深圳综合改革试点成效，表示深圳在重点领域和关键环节率先突破，形成了一批重要改革创新成果，为全国进一步深化改革开放提供了经验资源、发挥了重要的引领示范作用。",
+    "加大营商环境改革力度，按照市场化、法治化、国际化和对照世界银行评估标准的思路，迭代实施优化营商环境年度工作方案，推出“虚拟园区”“腾飞贷”“园区贷”等措施。目前，全市经营主体448.7万户，境内外上市公司586家，国家高新技术企业突破2.5万家。",
+    "近年来，国家发展改革委分三批对深圳综合改革试点形成的48条经验举措向全国推广，要求各地将这些有效举措和管用经验用于解决经济社会发展中的实际问题，形成改革联动效应和放大效应。"
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "综合改革试点经验推广",
+      "value": "累计3批48条典型经验获国家发展改革委发文推广"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "经营主体",
+      "value": "448.7万户"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "境内外上市公司",
+      "value": "586家"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "国家高新技术企业",
+      "value": "突破2.5万家"
+    }
+  ],
+  "datePublished": "2025-07-14",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12277068.html",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12277068.html",
+  "documentTitle": "全面深化改革蹄疾步稳形成示范效应 深圳综合改革试点从无到有积厚成势 累计48条经验全国推广",
+  "documentTitleEn": "Shenzhen's Comprehensive Reform Pilot: 48 Experiences Promoted Nationwide",
+  "documentIssuers": [
+    "深圳特区报"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳特区报（《全面深化改革蹄疾步稳形成示范效应 深圳综合改革试点从无到有积厚成势 累计48条经验全国推广》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12277068.html"
+}

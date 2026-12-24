@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "en",
+  "identifier": "howto:en:shenzhen-tech:natural-science-fund",
+  "name": "2026 Shenzhen Basic Research Special Programme - Natural Science Foundation Programme (General / Key / Youth Projects)",
+  "description": "The 2026 application guidelines for the Shenzhen Basic Research Special Programme - Natural Science Foundation Programme were issued in batches:the general project acceptance period is 11 May 2026 to 10 June 2026 (12:00 deadline);the key project (first batch) acceptance period is 1 June 2026 to 30 June 2026,12:00;the youth project acceptance period is 31 July 2026 to 31 August 2026.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "General project: online filing and acceptance period from 11 May 2026 to 10 June 2026 (12:00 deadline); business consultation hotlines 0755-86724178 and 0755-86724036; system technical support hotlines 0755-86576087 and 0755-86576088; business consultation e-mail pszx3@sticmail.sz.gov.cn; system technical consultation e-mail szstisupport@nsccsz.cn (telephone hours: workdays 9:00-12:00 and 14:00-18:00)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Key project (first batch): online filing and acceptance period from 1 June 2026 to 30 June 2026, 12:00."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Youth project: online filing and acceptance period from 31 July 2026 to 31 August 2026, 16:00; attachments include application forms for youth projects of Category A, B and C and overseas."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Independent application and submission: use the project leader's account to log in to the Shenzhen Science and Technology Business Management System to file online or download the form, upload scanned application materials as required (copies must bear the applicant's official seal), click \"print signature and seal page\" after submission, and sign, seal and upload the scan within the acceptance period."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "No paper application materials need to be submitted to the government service centre counter; after the project is approved for funding, the applicant submits paper materials and presents the originals as required."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Shenzhen Science and Technology Business Management System (https://sticapply.sz.gov.cn)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Application form template"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Application report template"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Formal review points"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Project commitment letter"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Project leader knowledge statement"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Self-raised fund commitment letter"
+    }
+  ],
+  "totalTime": "Not specified in the official source; refer to the processing authority for current information",
+  "estimatedCost": "Not specified in the official source; refer to the processing authority for current information",
+  "source": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_12757050.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_12757050.html",
+  "documentTitle": "Notice of the Shenzhen Science and Technology Innovation Bureau on Issuing the 2026 Application Guidelines for General Projects of the Natural Science Foundation Programme under the Basic Research Special Programme",
+  "documentTitleEn": "Notice of the Shenzhen Science and Technology Innovation Bureau on Issuing the 2026 Application Guidelines for General Projects of the Natural Science Foundation Programme under the Basic Research Special Programme",
+  "documentIssuers": [
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市科技创新局 (Notice of the Shenzhen Science and Technology Innovation Bureau on Issuing the 2026 Application Guidelines for General Projects of the Natural Science Foundation Programme under the Basic Research Special Programme)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Three batches merged: general project https://stic.sz.gov.cn/xxgk/tzgg/content/post_12757050.html (2026-04-28, this item's source); key project (first batch) https://stic.sz.gov.cn/xxgk/tzgg/content/post_12807588.html (2026-05-27); youth project https://stic.sz.gov.cn/xxgk/tzgg/content/post_12871215.html (2026-06-30).",
+    "The general project provides English-language attachments for guidelines and application templates (attachments 2, 4, 6, 8, 10 and 12 of the source page).",
+    "The source page lists no totalTime / estimatedCost.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_12757050.html",
+  "datePublishedBasis": "not-stated"
+}

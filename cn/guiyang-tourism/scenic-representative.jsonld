@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:guiyang-tourism:scenic-representative",
+  "name": "贵阳代表景区",
+  "alternateName": "Guiyang Representative Scenic Areas",
+  "description": "贵阳市政府“爽爽贵阳A级景区大盘点”页介绍：青岩古镇位于贵阳花溪区，始建于明洪武年间，距今600余年历史，原为军事要塞，后成商贾重镇，以青色岩石筑就城墙、街巷、院墙和房屋，独具“石城”风貌。天河潭景区位于花溪区石板镇，是贵州省著名的喀斯特地貌景观胜地，集山、水、洞、潭、瀑布等自然景观于一体。",
+  "text": [
+    "青岩古镇位于贵阳花溪区，始建于明洪武年间，距今600余年历史。原为军事要塞，后成商贾重镇。古镇以青色岩石筑就城墙、街巷、院墙和房屋，独具“石城”风貌。",
+    "位于贵阳市花溪区石板镇，是贵州省著名的喀斯特地貌景观胜地，景区集山、水、洞、潭、瀑布、等自然景观于一体，风光秀丽，景色奇绝。"
+  ],
+  "datePublished": "2025-08-08",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202508/t20250808_88435506.html",
+  "sourceEn": "https://guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202508/t20250808_88435506.html",
+  "isBasedOn": "https://guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202508/t20250808_88435506.html",
+  "documentTitle": "爽爽贵阳A级景区大盘点！收藏起来，一起领略多彩贵州风情！",
+  "documentTitleEn": "A-Level Scenic Spots of Cool Guiyang",
+  "documentIssuers": [
+    "贵阳市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：贵阳市人民政府（《爽爽贵阳A级景区大盘点！收藏起来，一起领略多彩贵州风情！》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://guiyang.gov.cn/ztzl/yhjsms/yk/sygy/202508/t20250808_88435506.html",
+      "name": "爽爽贵阳A级景区大盘点！收藏起来，一起领略多彩贵州风情！"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/guiyang-tourism/scenic-representative.jsonld",
+      "name": "贵阳代表景区"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "en",
+  "identifier": "howto:en:shenzhen-life:unit-housing-fund-deposit",
+  "name": "How Units Deposit Housing Provident Fund (Shenzhen Municipal Housing and Construction Bureau)",
+  "alternateName": "单位如何缴存住房公积金",
+  "description": "The \"Special Topic — Unit Deposit\" section page of the Shenzhen Municipal Housing and Construction Bureau,for units handling housing provident fund deposit business. It organizes nine high-frequency unit deposit businesses:unit deposit registration,registration of a new dedicated officer,disassociation of a dedicated officer,individual account setup,intra-city transfer,deposit base adjustment,deposit ratio adjustment,make-up of underpaid amounts.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Unit deposit registration: pursuant to the State Council’s Regulations on the Management of Housing Provident Fund and the Shenzhen Measures and Provisions on Housing Provident Fund Deposit Management, state organs, public institutions, enterprises, social service institutions (formerly private non-enterprise units) and social organizations shall complete housing provident fund deposit registration, i.e., open a unit housing provident fund account, within 30 days of establishment."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Registration of a new dedicated officer: a unit shall designate a person as its dedicated housing provident fund officer; the officer links the unit’s housing provident fund account by handling this business."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Disassociation of a dedicated officer: if a dedicated officer resigns or changes post, the association with the unit’s housing provident fund account shall be promptly dissolved."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Individual account setup: a unit shall, in accordance with the law, promptly set up individual accounts for its serving employees and deposit housing provident fund compliantly."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Intra-city transfer: transfer an employee’s individual account from another unit account or the centralized closed account in the city to the unit’s account."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Deposit base adjustment: within each housing provident fund year (from 1 July each year to 30 June of the following year), a unit shall adjust the deposit base for employees once; the deposit base is the employee’s average monthly wage of the previous year."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Deposit ratio adjustment: the unit deposit ratio is set between 5% and 12%; employees may voluntarily apply to raise their individual deposit ratio on the basis of the unit ratio, up to a maximum of 12%; deposit ratios are in whole multiples of 1%."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Make-up of underpaid amounts: a unit makes up, for the employee’s individual account, the housing provident fund that was in arrears or underpaid."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Reduction of the deposit ratio / deferral: a unit that has been at a loss for a full year and truly has difficulty depositing may, after discussion and approval by the employees’ congress or trade union and internal publicity of the resolution and the approval of the housing provident fund center, reduce the deposit ratio to 1%-4% or defer deposits; a single application period shall not exceed 24 months."
+    }
+  ],
+  "supply": [
+    {
+      "@type": "HowToSupply",
+      "name": "Unit housing provident fund deposit registration and dedicated officer registration confirmation form; housing provident fund entrusted collection agreement; valid identity document of the legal representative (person in charge); unit establishment supporting materials, etc."
+    },
+    {
+      "@type": "HowToSupply",
+      "name": "The confirmation form corresponding to each business (e.g., individual account setup confirmation form, intra-city transfer confirmation form, deposit ratio or base adjustment confirmation form) and the applicant’s identity document."
+    }
+  ],
+  "totalTime": "Not specified in the official source; refer to the official platform for current information",
+  "estimatedCost": "Not specified in the official source; refer to the official platform for current information",
+  "source": "https://zjj.sz.gov.cn/xxgk/ztzl/dwjc/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://zjj.sz.gov.cn/xxgk/ztzl/dwjc/",
+  "documentTitle": "单位如何缴存住房公积金",
+  "documentTitleEn": "How Units Deposit Housing Provident Fund",
+  "documentIssuers": [
+    "Shenzhen Municipal Housing and Construction Bureau"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Housing and Construction Bureau (\"How Units Deposit Housing Provident Fund\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The source page is the \"Special Topic — Unit Deposit\" section page of the Shenzhen Municipal Housing and Construction Bureau; no publication or update date is marked on the page.",
+    "The nine high-frequency businesses and their descriptions are transcribed from the source page; the online/offline channels and material checklists for each business are in the source page.",
+    "Service hotline 0755-12329 (verbatim)."
+  ],
+  "isBasedOn": "https://zjj.sz.gov.cn/xxgk/ztzl/dwjc/",
+  "datePublishedBasis": "not-stated"
+}

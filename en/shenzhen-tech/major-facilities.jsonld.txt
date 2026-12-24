@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-tech:major-facilities",
+  "name": "Major Science and Technology Infrastructure in Shenzhen: National Supercomputing Center in Shenzhen (Phase II) and Pengcheng Laboratory Shibilong Campus",
+  "description": "Major science and technology infrastructure in Shenzhen (verbatim from the source):the National Supercomputing Center in Shenzhen (Shenzhen Cloud Computing Center) is one of the first national supercomputing centres approved by the Ministry of Science and Technology in May 2009 and the first in south-central China;.",
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "National Supercomputing Center in Shenzhen (Shenzhen Cloud Computing Center)",
+      "description": "One of the first national supercomputing centres approved by the Ministry of Science and Technology in May 2009 and the first in south-central China; a major science and technology innovation platform deployed by the state in Guangdong Province during the 11th Five-Year Plan period. Office telephone 0755-86576015 (office hours: 9:00-12:00, 14:00-18:00)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Supercomputing Center upgrade (Phase II) civil and installation works",
+      "description": "National code 2020-440309-65-01-010106; building area temporarily 107,368.00 square metres; construction mainly includes computer rooms and supporting facilities, research rooms and supporting facilities, and other rooms and supporting facilities; located in the Large Scientific Facility Area of Guangming Science City; planned total investment of about RMB 1.6 billion."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Pengcheng Laboratory Shibilong Campus Phase I construction works",
+      "description": "National code 2019-440305-64-01-103281; total building area 436,560 square metres; construction mainly includes research rooms, research auxiliary rooms, supporting service rooms, an elevated layer and connecting corridors, and underground rooms; located at the northwest corner of the intersection of Shahe West Road and Likang Road in Xili Lake International Science and Education Town (northwest), Nanshan District, Shenzhen; planned total investment of RMB 4,458,645,600."
+    }
+  ],
+  "source": "https://stic.sz.gov.cn/xxgk/zzjg/xsdw/content/post_12140498.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://stic.sz.gov.cn/xxgk/zzjg/xsdw/content/post_12140498.html",
+  "documentTitle": "National Supercomputing Center in Shenzhen (Shenzhen Cloud Computing Center) (Shenzhen Science and Technology Innovation Bureau · Subordinate Unit)",
+  "documentTitleEn": "National Supercomputing Center in Shenzhen (Shenzhen Cloud Computing Center) (Shenzhen Science and Technology Innovation Bureau · Subordinate Unit)",
+  "documentIssuers": [
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市科技创新局 (National Supercomputing Center in Shenzhen (Shenzhen Cloud Computing Center) (Shenzhen Science and Technology Innovation Bureau · Subordinate Unit))\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Supercomputing centre main page: https://stic.sz.gov.cn/xxgk/zzjg/xsdw/content/post_12140498.html (2025-04-23).",
+    "Supercomputing Phase II project page: https://stic.sz.gov.cn/xxgk/ztzl/zdjsxm/content/post_8356384.html (2020-12-17, source: Shenzhen Science and Technology Innovation Commission).",
+    "Pengcheng Laboratory Shibilong Campus project page: https://stic.sz.gov.cn/xxgk/ztzl/zdjsxm/content/post_8365835.html (2020-12-22, source: Shenzhen Science and Technology Innovation Commission).",
+    "Pengcheng Laboratory's own website pengchenglab.ac.cn (.ac.cn) is not .gov.cn, and is only noted, not included, in this batch.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/xxgk/zzjg/xsdw/content/post_12140498.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://stic.sz.gov.cn/xxgk/zzjg/xsdw/content/post_12140498.html",
+      "name": "National Supercomputing Center in Shenzhen (Shenzhen Cloud Computing Center) (Shenzhen Science and Technology Innovation Bureau · Subordinate Unit)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-tech/major-facilities.jsonld",
+      "name": "Major Science and Technology Infrastructure in Shenzhen: National Supercomputing Center in Shenzhen (Phase II) and Pengcheng Laboratory Shibilong Campus"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:guanhu",
+  "name": "深圳市龙华区观湖街道办事处",
+  "alternateName": "Guanhu Subdistrict Office, Longhua District, Shenzhen",
+  "description": "深圳市龙华区观湖街道办事处是深圳市龙华区人民政府的派出机关。街道党工委、办事处主要职责包括：宣传和执行党的理论、路线方针政策和国家法律法规；贯彻党管干部、党管人才原则；以党建为引领统筹社区发展、组织公共服务、实施综合管理、动员社会参与；",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市龙华区观湖街道办事处",
+    "telephone": "0755-28027130"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "成立时间",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "面积",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖社区",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "人口",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系电话",
+      "value": "0755-28027130"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "工作时间",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公交指引",
+      "value": "查不到（官方简介页未载）"
+    }
+  ],
+  "url": "https://www.szlhq.gov.cn/jdbxxgkml/ghjdb/jgzn_124583/jggk_124584/index.html",
+  "source": "https://www.szlhq.gov.cn/jdbxxgkml/ghjdb/jgzn_124583/jggk_124584/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlhq.gov.cn/jdbxxgkml/ghjdb/jgzn_124583/jggk_124584/index.html",
+  "documentTitle": "机构概况（深圳市龙华区观湖街道办事处）",
+  "documentTitleEn": "Institutional Overview (Guanhu Subdistrict Office, Longhua District, Shenzhen)",
+  "documentIssuers": [
+    "深圳市龙华区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市龙华区人民政府办公室（《机构概况（深圳市龙华区观湖街道办事处）》 https://www.szlhq.gov.cn/jdbxxgkml/ghjdb/jgzn_124583/jggk_124584/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "本街道未检索到官方面向公众的「街道办事处简介」页；机构性质与主要职责逐字取自官方「机构职能 > 机构概况」页（该页仅载职能）。联系方式取自官方信息公开平台。面积/下辖社区/人口/驻地地址/工作时间/公交指引源页未载，标为查不到。"
+  ],
+  "isBasedOn": "https://www.szlhq.gov.cn/jdbxxgkml/ghjdb/jgzn_124583/jggk_124584/index.html",
+  "datePublishedBasis": "not-stated"
+}

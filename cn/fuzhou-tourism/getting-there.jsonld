@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:fuzhou-tourism:getting-there",
+  "name": "福州交通到达",
+  "alternateName": "Fuzhou Getting There",
+  "description": "据福州市统计局2024年统计公报，年末公路里程（不含平潭）11686公里，其中高速公路764公里；铁路总里程599.29公里，其中高速铁路466.6公里；地铁运营线路5条，运营里程139公里，全年地铁客运总量3.06亿人次。",
+  "text": [
+    "年末公路里程（不含平潭）11686公里，其中高速公路总里程764公里；年末铁路总里程599.29公里（干线533.2公里、支线66.09公里），其中高速铁路总里程466.6公里。",
+    "年末地铁运营线路5条，运营里程139公里，全年地铁客运总量3.06亿人次。"
+  ],
+  "datePublished": "2025-04-03",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://tjj.fuzhou.gov.cn/zwgk/tjzl/ndbg/202504/t20250403_4999354.htm",
+  "sourceEn": "https://tjj.fuzhou.gov.cn/zwgk/tjzl/ndbg/202504/t20250403_4999354.htm",
+  "isBasedOn": "https://tjj.fuzhou.gov.cn/zwgk/tjzl/ndbg/202504/t20250403_4999354.htm",
+  "documentTitle": "2024年福州市国民经济和社会发展统计公报（交通）",
+  "documentTitleEn": "Fuzhou 2024 Statistical Communique (Transport section)",
+  "documentIssuers": [
+    "福州市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：福州市统计局（《2024年福州市国民经济和社会发展统计公报（交通）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tjj.fuzhou.gov.cn/zwgk/tjzl/ndbg/202504/t20250403_4999354.htm",
+      "name": "2024年福州市国民经济和社会发展统计公报（交通）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/fuzhou-tourism/getting-there.jsonld",
+      "name": "福州交通到达"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

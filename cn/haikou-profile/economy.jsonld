@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:haikou-profile:economy",
+  "name": "海口经济与产业",
+  "alternateName": "Haikou — Economy and Industry",
+  "description": "2026年前三季度，海口全市实现地区生产总值1825.35亿元，按不变价格计算同比增长0.5%；其中第一产业增加值85.13亿元、第二产业增加值244.35亿元、第三产业增加值1495.87亿元。同期全市规模以上工业增加值同比下降13.6%，货物贸易进出口总额1399.26亿元、同比增长1.1倍。",
+  "text": [
+    "2026年前三季度海口市经济运行情况",
+    "一、前三季度，全市实现地区生产总值1825.35亿元，按不变价格计算，同比增长0.5%。",
+    "分产业看，第一产业增加值85.13亿元，同比增长3.0%；第二产业增加值244.35亿元，同比下降14.1%；第三产业增加值1495.87亿元，同比增长3.2%。",
+    "二、前三季度，全市农林牧渔业总产值133.69亿元，同比增长3.3%。",
+    "三、前三季度，全市规模以上工业增加值同比下降13.6%。",
+    "分行业看酒、饮料和精制茶制造业，文教、工美、体育和娱乐用品制造业，金属制品、机械和设备修理业分别增长5.6%、3.4倍、79.4%；石油和天然气开采业，医药制造业分别下降23.3%、2.0%。",
+    "四、前三季度，全市完成旅客周转总量同比增长2.2%，其中航空旅客周转量同比增长2.1%，航空旅客周转量占全市旅客周转总量91.9%。",
+    "全市完成货物周转总量同比增长6.4%，其中水上货物周转量同比增长6.4%。",
+    "前三季度，全市货物贸易进出口总额1399.26亿元，同比增长1.1倍。",
+    "其中，货物进口额553.92亿元，增长31.1%；货物出口额845.34亿元，增长2.5倍。"
+  ],
+  "datePublished": "2026-10-28",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://tjj.haikou.gov.cn/hkstjj/dqfx/202610/b07fa7dbeb3f404bba8d968419d5112f.shtml",
+  "sourceEn": "https://tjj.haikou.gov.cn/hkstjj/dqfx/202610/b07fa7dbeb3f404bba8d968419d5112f.shtml",
+  "isBasedOn": "https://tjj.haikou.gov.cn/hkstjj/dqfx/202610/b07fa7dbeb3f404bba8d968419d5112f.shtml",
+  "documentTitle": "2026年前三季度海口市经济运行情况_地区分析",
+  "documentTitleEn": "Haikou Economy and Industry — Municipal Government Portal",
+  "documentIssuers": [
+    "海口市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：海口市统计局（《2026年前三季度海口市经济运行情况_地区分析》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面标注发布日期：2026-10-28。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tjj.haikou.gov.cn/hkstjj/dqfx/202610/b07fa7dbeb3f404bba8d968419d5112f.shtml",
+      "name": "2026年前三季度海口市经济运行情况_地区分析"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/haikou-profile/economy.jsonld",
+      "name": "海口经济与产业"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

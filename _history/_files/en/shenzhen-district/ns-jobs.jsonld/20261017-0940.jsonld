@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:ns-jobs",
+  "name": "Employment Services of Nanshan District, Shenzhen",
+  "alternateName": "深圳市南山区就业服务",
+  "description": "Nanshan District's employment services cover employment services, business-startup services and talent introduction.Employment services: flexible-employment social insurance subsidy, employment-traineeship subsidy, business-startup-driven employment subsidy, unemployment registration, vocational qualifications, and filing for the establishment of privately-run vocational training institutions.Business-startup services: one-off startup grant, startup rent subsidy, verification of self-employed status, and startup training subsidy.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Nanshan District Public Employment Service Centre, Shenzhen",
+    "telephone": "0755-26665890"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Employment services",
+      "value": "Flexible-employment social insurance subsidy; employment-traineeship subsidy; business-startup-driven employment subsidy; unemployment registration; vocational qualifications; filing for privately-run vocational training institutions"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Business-startup services",
+      "value": "One-off startup grant; startup rent subsidy; verification of self-employed status; startup training subsidy"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Talent introduction",
+      "value": "In-service talent introduction; reception of fresh graduates; introduction of returning overseas students; rent-and-living subsidy for newly introduced talents"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Public employment service enquiry",
+      "value": "0755-26665890, 0755-26662293"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Talent introduction enquiry",
+      "value": "0755-26660524"
+    }
+  ],
+  "source": "https://www.szns.gov.cn/bsfw/ztfw/jyzt/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szns.gov.cn/bsfw/ztfw/jyzt/index.html",
+  "documentTitle": "就业服务",
+  "documentTitleEn": "Employment Services of Nanshan District",
+  "documentIssuers": [
+    "General Office of the People's Government of Nanshan District, Shenzhen",
+    "Government Services and Data Administration Bureau of Nanshan District"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the People's Government of Nanshan District, Shenzhen ('就业服务' https://www.szns.gov.cn/bsfw/ztfw/jyzt/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Item names and telephone numbers are rendered verbatim from the source page.",
+    "Subdistrict-level public employment enquiry numbers are not listed on the current source page and are therefore not included."
+  ],
+  "isBasedOn": "https://www.szns.gov.cn/bsfw/ztfw/jyzt/index.html",
+  "datePublishedBasis": "not-stated"
+}

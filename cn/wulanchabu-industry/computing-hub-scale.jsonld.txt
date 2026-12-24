@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:wulanchabu-industry:computing-hub-scale",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "source": "https://www.wulanchabu.gov.cn/tpxw/1971611.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/tpxw/1971611.html",
+  "documentTitle": "从“草原云谷”到“Token之都”——乌兰察布市加快构建全链条数智产业新生态",
+  "documentTitleEn": "From \"Grassland Cloud Valley\" to \"Token Capital\" – Ulanqab Builds a Full-Chain Digital-Intelligence Industry Ecosystem",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "retrievedAt": "2026-10-10",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "dateModified": "2026-10-10",
+  "datePublished": "2026-06-03",
+  "@type": "ItemList",
+  "name": "乌兰察布算力（数据中心）规模与运营主体",
+  "alternateName": "Ulanqab Computing Power (Data Center) Scale and Operators",
+  "description": "乌兰察布是国家“东数西算”内蒙古枢纽起步区之一。截至2026年上半年，全市累计签约落地68家企业、89个数据中心项目；签约标准机架规模超500万架，算力运行规模16.5万P，智能算力占比超90%，已承接北京算力业务7.5万P。",
+  "dataYear": 2026,
+  "numberOfItems": 4,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "签约项目",
+      "description": "累计签约落地68家企业、89个数据中心项目（截至2026年上半年）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "算力运行规模",
+      "description": "16.5万P（2026年上半年口径）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "智能算力占比",
+      "description": "超90%（稳居全国第一梯队）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "承接北京算力",
+      "description": "已承接北京算力业务7.5万P"
+    }
+  ],
+  "attribution": "数据来源：乌兰察布市人民政府（《从“草原云谷”到“Token之都”》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "89个项目 / 16.5万P / 智算占比超90%",
+      "anchor": "全市累计签约落地68家企业、89个数据中心项目；签约标准机架规模超500万架，算力运行规模达16.5万P，其中智能算力占比超90%，稳居全国第一梯队。"
+    },
+    {
+      "fact": "承接北京算力7.5万P",
+      "anchor": "全市已承接北京算力业务7.5万P，绿色算力正源源不断赋能全国AI产业创新发展。"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "数据时点",
+      "value": "2026年上半年"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "相关规划",
+      "value": "《乌兰察布“Token之都”建设三年行动计划》"
+    }
+  ],
+  "notes": [
+    "不同官方/媒体时点数字可能不同，本件只取该官方页原始口径，勿与其它时点混用。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/tpxw/1971611.html",
+      "name": "从“草原云谷”到“Token之都”——乌兰察布市加快构建全链条数智产业新生态"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/computing-hub-scale.jsonld",
+      "name": "乌兰察布算力（数据中心）规模与运营主体"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

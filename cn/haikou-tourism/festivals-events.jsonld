@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:haikou-tourism:festivals-events",
+  "name": "海口节庆与活动",
+  "alternateName": "Haikou — Festivals and Events",
+  "description": "海口大型传统民俗活动有正月十五的闹元宵灯会、换花节、舞龙舞狮和纪念冼夫人的军坡节，大型节庆活动有欢乐节、万春会等。元宵换花节源于琼山区府城的换香习俗，1984年改为“换花”；欢乐节自2000年11月首届中国海南岛欢乐节起每年举办，2015年更名为海南国际旅游岛欢乐节。冼夫人文化节又称“军坡节”，2023年2月举办第二十二届；万春会自2006年首届起每逢春节在万绿园举办。",
+  "text": [
+    "【节庆】 近年来，各类民俗节庆活动逐渐成为海口的一大亮点。",
+    "吸引不少爱好者前来观摩或参与，文化与旅游进一步融合。",
+    "海口市大型传统民俗活动有正月十五的闹元宵灯会、换花节、舞龙舞狮，纪念冼夫人的军坡节等；大型节庆活动有欢乐节、万春会等。",
+    "元宵换花节 原称换香节，原为琼山区府城的一个传统文化活动，意在香火不绝。",
+    "每年正月十五，大批人潮涌到府城参加换香节。",
+    "1984 年，府城民间“换香”习俗改为“换花”，逐渐成为人们元宵闹春的主要活动，并演变成年轻人追求爱情的新习俗。",
+    "2003 年之前，府城元宵换花节活动由琼山市政府举办，内容有文艺演出、换花活动、花灯展、游园会及传统文化活动等。",
+    "欢乐节 2000 年 11 月，海南省在海口举办第一届中国海南岛欢乐节，为期 1个月。",
+    "2015 年开始，中国海南岛欢乐节更名为海南国际旅游岛欢乐节。",
+    "2023 年 （第二十四届） 海南国际旅游岛欢乐节于12月1—31日举办，海口作为主会场，共策划美食、体育赛事、演艺活动、欢乐驿站等 12 项配套活动。",
+    "开幕式及海口主会场系列活动现场累计接待超 20 万人次，线上触达超 5亿人次，线上线下直接销售额累计超5000万元。",
+    "冼夫人文化节 2002年 3月，由琼山市政府组织指导的首届冼夫人文化节在新坡镇冼太夫人纪念馆举行。",
+    "冼夫人文化节，又称“军坡节”，是民间纪念冼夫人的传统节日，也是在海南岛流传最久、分布最广、最隆重热闹且具有丰富内涵的传统庙会活动，从唐代延续至今已有 1400 多年历史，有着深厚的群众基础。",
+    "万春会 2006 年 1 月 29 日，海口市组织新春系列群众文化活动——第一届万春会。",
+    "至 2019 年，每逢春节，均在万绿园举办。",
+    "2023 年 2月 25日至 3月 3日，第二十二届海口冼夫人文化节举办。"
+  ],
+  "datePublished": "2025-05-20",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.haikou.gov.cn/sq/hkgk/wzmj/202203/t690889.shtml",
+  "sourceEn": "https://www.haikou.gov.cn/sq/hkgk/wzmj/202203/t690889.shtml",
+  "isBasedOn": "https://www.haikou.gov.cn/sq/hkgk/wzmj/202203/t690889.shtml",
+  "documentTitle": "节庆_海口市人民政府",
+  "documentTitleEn": "Haikou Festivals and Events — Municipal Government Portal",
+  "documentIssuers": [
+    "海口市人民政府（来源：《海口年鉴2024》）"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：海口市人民政府（来源：《海口年鉴2024》）（《节庆_海口市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面标注发布日期：2025-05-20。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.haikou.gov.cn/sq/hkgk/wzmj/202203/t690889.shtml",
+      "name": "节庆_海口市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/haikou-tourism/festivals-events.jsonld",
+      "name": "海口节庆与活动"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

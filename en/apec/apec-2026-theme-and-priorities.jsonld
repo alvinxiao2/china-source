@@ -1,0 +1,99 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "inLanguage": "en",
+  "identifier": "event:en:apec:apec-2026-theme-and-priorities",
+  "name": "APEC 2026 Shenzhen: Theme and Three Priorities",
+  "alternateName": "APEC 2026 深圳会议主题与三大优先领域",
+  "description": "The thirty-third APEC Economic Leaders' Meeting will be held in Shenzhen, China, on 18-19 November 2026. China has set \"Building an Asia-Pacific Community to Prosper Together\" as the theme of this year's hosting and identified \"openness, innovation and cooperation\" as the three priorities. China is hosting APEC for the third time (Shanghai 2001, Beijing 2014, Shenzhen 2026). Since the start of APEC China Year, China has held three Senior Officials' Meetings and a Digital Week series, multiple sectoral ministerial meetings covering women and the economy, trade, tourism, forestry, food security, energy and transport, and more than 300 meetings and events in over 10 Chinese cities.",
+  "startDate": "2026-11-18",
+  "endDate": "2026-11-19",
+  "location": {
+    "@type": "Place",
+    "name": "Shenzhen, Guangdong Province, China"
+  },
+  "organizer": {
+    "@type": "Organization",
+    "name": "Asia-Pacific Economic Cooperation (APEC)"
+  },
+  "text": [
+    "Meeting: thirty-third APEC Economic Leaders' Meeting, 18-19 November 2026, Shenzhen.",
+    "Theme: Building an Asia-Pacific Community to Prosper Together.",
+    "Three priorities: openness, innovation and cooperation.",
+    "Host: China's third time hosting APEC — Shanghai 2001, Beijing 2014, Shenzhen 2026.",
+    "APEC China Year to date: three Senior Officials' Meetings and a Digital Week series, multiple sectoral ministerial meetings, and more than 300 meetings and events in over 10 Chinese cities."
+  ],
+  "source": "https://www.rmzxw.com.cn/c/2026-10-17/3990291.shtml",
+  "datePublished": "2026-10-17",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2026-11-17",
+  "reviewIntervalDays": 30,
+  "documentTitle": "Toward a Better Future for Asia-Pacific Through Openness, Innovation and Cooperation — One Month Before the 2026 APEC Economic Leaders' Meeting",
+  "documentTitleEn": "Toward a Better Future for Asia-Pacific Through Openness, Innovation and Cooperation — One Month Before the 2026 APEC Economic Leaders' Meeting",
+  "documentIssuers": [
+    "Xinhua News Agency (republished by CPPCC Daily)"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Xinhua News Agency (republished by CPPCC Daily)（《Toward a Better Future for Asia-Pacific Through Openness, Innovation and Cooperation — One Month Before the 2026 APEC Economic Leaders' Meeting》，https://www.rmzxw.com.cn/c/2026-10-17/3990291.shtml）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.rmzxw.com.cn/c/2026-10-17/3990291.shtml"
+  ],
+  "evidence": [
+    {
+      "fact": "会议主题：建设亚太共同体，促进共同繁荣；三大优先领域：开放、创新、合作",
+      "anchor": "中方将“建设亚太共同体，促进共同繁荣”确定为今年办会主题，并将“开放、创新、合作”作为三大优先领域。"
+    },
+    {
+      "fact": "领导人非正式会议时间地点（2026-11-18 至 19，深圳）",
+      "anchor": "11月18日至19日，亚太经合组织（APEC）第三十三次领导人非正式会议将在中国深圳举行。"
+    },
+    {
+      "fact": "中国第三次担任东道主（2001 上海、2014 北京、2026 深圳）",
+      "anchor": "从2001年的上海，到2014年的北京，再到2026年的深圳，第三次担任APEC东道主的中国，将不负各方期待，汇聚亚太各经济体的智慧与力量，奏响亚太开放、创新、合作的时代强音。"
+    },
+    {
+      "fact": "APEC“中国年”已办三次高官会及“数字周”，10多个城市300多场活动",
+      "anchor": "中方已举办三次高官会及“数字周”系列活动，围绕妇女与经济、贸易、旅游、林业、粮食安全、能源、运输等领域举行多个专业部长会，在中国10多个城市接续举办300多场会议活动"
+    }
+  ],
+  "notes": [
+    "This entry records the theme, three priorities and overall China-Year progress; the list of related ministerial meetings is kept in apec-2026-meetings-calendar.",
+    "Source is a Xinhua piece published on CPPCC Daily at 19:21 on 17 October 2026."
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "APEC 2026 Shenzhen theme",
+    "APEC 2026 priorities openness innovation cooperation",
+    "тема АТЭС 2026",
+    "tema APEC 2026"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.rmzxw.com.cn/c/2026-10-17/3990291.shtml",
+      "name": "Toward a Better Future for Asia-Pacific Through Openness, Innovation and Cooperation — One Month Before the 2026 APEC Economic Leaders' Meeting"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/apec-2026-theme-and-priorities.jsonld",
+      "name": "APEC 2026 Shenzhen: Theme and Three Priorities"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-district:dpq-touzidongtai",
+  "name": "Investment Updates of Dapeng New District",
+  "alternateName": "大鹏新区投资动态",
+  "description": "Investment promotion and investor-visit developments of Dapeng New District,including company visits to the Baguang Exhibition Hall (Shenzhen Hanlong Times Optoelectronics,Nanning Hanhe Biotechnology,Zhuangyimei Health Investment Group,Blue Horizon Power,Shenzhen Chedian Xingneng Technology and others),the Investment Promotion Center's \"three-map linkage\" push for investment promotion in the second half of 2026,\"government-enterprise\" cooperation exploring a new path for marine data elements.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Dapeng New District, Shenzhen"
+  },
+  "numberOfItems": 10,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shenzhen Hanlong Times Optoelectronics Co., Ltd. visits the Baguang Exhibition Hall for exchange",
+      "description": "2026-09-30"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Nanning Hanhe Biotechnology Co., Ltd. visits the Baguang Exhibition Hall for exchange",
+      "description": "2026-09-21"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Dapeng New District Investment Promotion Center focuses on the \"three-map linkage\" to push hard on investment promotion in the second half of 2026",
+      "description": "2026-09-09"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "\"Government-Enterprise\" cooperation to explore a new path for marine data element development",
+      "description": "2026-09-01"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Zhuangyimei Health Investment Group visits the Baguang Exhibition Hall for exchange",
+      "description": "2026-08-24"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Blue Horizon Power (Shenzhen) Technology Co., Ltd. visits Dapeng Baguang for a research exchange",
+      "description": "2026-08-14"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Mountains and seas as one, paired for mutual benefit! Three years of assistance between Dapeng and Yuancheng paints a new answer sheet for high-quality development",
+      "description": "2026-08-03"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Dapeng New District Development and Finance Bureau holds a briefing on ultra-long-term special government bonds for equipment renewal",
+      "description": "2026-07-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Shenzhen Dapeng releases six major industrial space matrices to build a \"1+1+3\" industrial cluster highland",
+      "description": "2026-07-13"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Shenzhen Chedian Xingneng Technology Co., Ltd. visits the Baguang Exhibition Hall for exchange",
+      "description": "2026-07-09"
+    }
+  ],
+  "source": "https://www.dpxq.gov.cn/zjdp/yshj/tzdt/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.dpxq.gov.cn/zjdp/yshj/tzdt/index.html",
+  "documentTitle": "投资动态-大鹏新区政府在线",
+  "documentTitleEn": "Investment Updates - Dapeng New District Government Online",
+  "documentIssuers": [
+    "General Office of the Dapeng New District, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Dapeng New District, Shenzhen (\"Investment Updates - Dapeng New District Government Online\", https://www.dpxq.gov.cn/zjdp/yshj/tzdt/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The list is taken from page 1 of the \"About Dapeng > Investment Promotion > Investment Updates\" section (19 pages in total); titles and dates are rendered verbatim."
+  ],
+  "isBasedOn": "https://www.dpxq.gov.cn/zjdp/yshj/tzdt/index.html",
+  "datePublishedBasis": "not-stated"
+}

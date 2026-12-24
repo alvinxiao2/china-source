@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alvinxiao2.github.io/china-source/sitemap.xml

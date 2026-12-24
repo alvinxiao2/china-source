@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-tech:rnd-fund-management",
+  "name": "深圳市科技研发资金管理办法",
+  "description": "《深圳市科技研发资金管理办法》文号 深科创规〔2024〕4号，签发日期 2024-12-01，实施日期 2025-01-01。办法所称深圳市科技研发资金，是指在市级财政专项资金中安排并纳入市科技行政主管部门预算，专项用于基础研究、技术研发、成果产业化以及其他提升科技创新能力等活动的资金。",
+  "text": [
+    "第二条 本办法所称深圳市科技研发资金，是指在市级财政专项资金中安排的并且纳入市科技行政主管部门预算，由市科技行政主管部门围绕市委市政府工作部署，聚焦战略性新兴产业和未来产业发展需要，专项用于基础研究、技术研发、成果产业化以及其他提升科技创新能力等活动的资金。",
+    "第八条 科技研发资金资助主要包括以下方式：（一）事前资助。（二）事后补助。（三）奖励补助。（四）深圳市有关政策规定的其他资助方式。",
+    "第十条 直接费用是指在项目研究过程中发生的与之直接相关的费用，包括设备费、业务费、人力资源费等三项。",
+    "第十一条 间接费用是指项目承担单位在组织实施项目过程中发生的无法在直接费用中列支的相关费用，包括单位水电暖等消耗、管理费用、绩效支出等三项。间接费用实行总额控制，按照不超过直接费用扣除设备费后的30%核定，对数学等纯理论基础研究项目，间接费用比例进一步提高到不超过60%。"
+  ],
+  "source": "https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12826921.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12826921.html",
+  "documentTitle": "深圳市科技创新局 深圳市财政局关于印发《深圳市科技研发资金管理办法》的通知",
+  "documentTitleEn": "Notice of the Shenzhen Science and Technology Innovation Bureau and the Shenzhen Finance Bureau on Issuing the Measures for the Administration of Shenzhen Science and Technology R&D Funds",
+  "documentIssuers": [
+    "深圳市科技创新局",
+    "深圳市财政局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市科技创新局、深圳市财政局（《深圳市科技创新局 深圳市财政局关于印发《深圳市科技研发资金管理办法》的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "单一权威位：规范性文件专栏（https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12826921.html，2024-12-20 发布）。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12826921.html",
+  "datePublishedBasis": "not-stated"
+}

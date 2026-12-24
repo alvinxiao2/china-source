@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "en",
+  "identifier": "howto:en:shenzhen-immigration:visa-extension-guide",
+  "name": "Service Guide on Approval of Visa Extension, Change and Reissuance for Foreigners",
+  "description": "National Immigration Administration's Service Guide on Approval of Visa Extension, Change and Reissuance for Foreigners. Scope: foreigners applying for extension, change or reissuance of a visa after entering with an ordinary visa. Legal basis: Exit and Entry Administration Law of the PRC and the Regulations of the PRC on the Administration of the Entry and Exit of Foreigners. Receiving authority: the NIA entrusts public security exit-entry administration organs at or above the prefecture-city level (including districts/counties of municipalities directly under the Central Government) to accept and issue foreigner visa documents; with approval of the NIA upon request of the provincial authority, county-level organs may accept and issue them under entrustment. Conditions: foreigners who entered with an ordinary visa and need to stay in China for non-diplomatic, non-official reasons may apply; in principle the application is made in person, but it may be made by the inviting entity/person, a relative of the applicant, or a specialised service agency where the applicant is under 16 or over 60 or mobility-impaired due to illness, has good stay/residence records and is not a first-time entrant, or the inviting entity/person provides a guarantee for the applicant's expenses. Time limit: the acceptance receipt is valid for no more than 7 working days from acceptance. Fees (non-reciprocal countries): zero-entry visa RMB 160/person; single-entry 206; double-entry 313; half-year multiple (incl. half-year) 413; one-year (incl. one-year) multiple 619; adding/removing accompanying persons 160; reciprocal countries charged per the prescribed standard.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Application: a foreigner applying for extension, change or reissuance of a visa shall do so in person at a public security exit-entry administration organ; where requirements are met, the application may be made by the inviting entity/person, a relative of the applicant, or a relevant specialised service agency."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Acceptance: the receiving authority reviews and decides whether to accept; if the matter falls within its authority and the materials are complete and compliant, it accepts on the spot and issues an acceptance receipt; if formalities or materials are incomplete, it informs the applicant at one time of the formalities to be completed and materials to be supplemented."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Review: the exit-entry administration organ verifies the truthfulness of the application grounds through interview, telephone enquiry, on-site investigation, etc., and confirms the applicant's foreign nationality; if the applicant fails to attend an interview within the agreed time without justified reason, the visa document may lawfully not be issued."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Decision: where conditions and standards are met, the deciding authority issues the corresponding category of visa."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Time limit: the acceptance receipt is valid for no more than 7 working days from acceptance."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Delivery of result: the approved visa must be collected in person by the applicant with the acceptance receipt at the public security exit-entry administration organ."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Valid passport or other international travel document"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Completed foreigner visa document application form"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "One recent photo meeting the standard of the Guidelines for Photographing Exit-Entry Document Photographs"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Supporting materials related to the application grounds"
+    }
+  ],
+  "totalTime": "The acceptance receipt is valid for no more than 7 working days from acceptance (i.e. the time limit). Source anchor: section 'VIII. Time Limit' of the source page.",
+  "estimatedCost": "Non-reciprocal countries: zero-entry visa CNY 160/person; single-entry CNY 206; double-entry CNY 313; half-year multiple (incl. half-year) CNY 413; one-year (incl. one-year) multiple CNY 619; adding/reducing accompanying persons CNY 160. Reciprocal countries are charged per the prescribed standards. Source anchor: section 'IX. Charging Standards' of the source page.",
+  "source": "https://s.nia.gov.cn/mps/bszy/wgrcrj/sqwgrqz/201903/t20190313_1006.html",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-11",
+  "sourceEn": "https://en.nia.gov.cn/n147423/n147478/n147715/c158249/content.html",
+  "translationType": "machine",
+  "documentTitle": "外国人签证延期、换发、补发审批服务指南（国家移民管理局）",
+  "documentTitleEn": "Service Guide on Approval of Visa Extension, Change and Reissuance for Foreigners (National Immigration Administration)",
+  "documentIssuers": [
+    "国家移民管理局"
+  ],
+  "retrievedAt": "2026-10-11",
+  "dateModified": "2026-10-11",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 国家移民管理局 (外国人签证延期、换发、补发审批服务指南（国家移民管理局）)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-11\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "本件英文为自译（机器翻译）。",
+    "Timing for extension: to extend the stay period of a visa, the application shall be filed with the exit-entry administration organ at least 7 days before the stay period noted in the visa expires. The cumulative extension shall not exceed the stay period originally noted in the visa.",
+    "Supporting materials by visa category (verbatim examples): C (≤30 days), F (≤180 days), G (≤30 days), J2 (≤30 days), L (≤30 days), M (≤180 days), Q2 (≤180 days), R (≤180 days), S2 (family visit ≤180 days, others ≤90 days), X2 (≤180 days).",
+    "Change (reissuance): F/M/Q2/S2 may be reissued with a validity for entry of not more than 5 years and a stay period of not more than 180 days; R not more than 10 years and 180 days; X2 not more than 1 year and 180 days. The stay period of a reissued visa shall not exceed 1 year cumulatively from the date of the current entry.",
+    "Attachment download: Foreigner Visa Document Application Form (provided on the source page).",
+    "An official English edition also exists (see sourceEn; 2021-04-01). It is a different version with a different fee schedule (English edition: single-entry CNY 168, one-year multiple CNY 672; the Chinese page used here: single-entry CNY 206, one-year multiple CNY 619). Refer to the official latest information.",
+    "dateModified is the compilation date (2026-10-11), not the source site's publication date."
+  ],
+  "isBasedOn": "https://s.nia.gov.cn/mps/bszy/wgrcrj/sqwgrqz/201903/t20190313_1006.html",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified"
+}

@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-emergency:disaster-accident-regulation-interpretation",
+  "name": "Interpretation of the Regulation of the Shenzhen Special Economic Zone on Emergency Handling of Disasters and Accidents",
+  "description": "The official interpretation by the Standing Committee of the Shenzhen Municipal People's Congress of the \"Regulation of the Shenzhen Special Economic Zone on Emergency Handling of Disasters and Accidents\".On 27 December 2024, the 34th session of the Standing Committee of the 7th Shenzhen Municipal People's Congress adopted the Regulation, which took effect on 1 March 2025.",
+  "source": "https://www.sz.gov.cn/zfgb/zcjd/content/post_11960565.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.sz.gov.cn/zfgb/zcjd/content/post_11960565.html",
+  "documentTitle": "《深圳经济特区灾害事故应急处置条例》解读",
+  "documentTitleEn": "Interpretation of the Regulation of the Shenzhen Special Economic Zone on Emergency Handling of Disasters and Accidents",
+  "documentIssuers": [
+    "Standing Committee of the Shenzhen Municipal People's Congress"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Standing Committee of the Shenzhen Municipal People's Congress (\"Interpretation of the Regulation of the Shenzhen Special Economic Zone on Emergency Handling of Disasters and Accidents\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "2024年12月27日",
+      "anchor": "2024年12月27日"
+    },
+    {
+      "fact": "自2025年3月1日起施行",
+      "anchor": "自2025年3月1日起施行"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The source page states \"Source: Standing Committee of the Shenzhen Municipal People's Congress\", provided on 2025-01-13; carried by Shenzhen Government Online - Government Gazette - Policy Interpretation.",
+    "The Regulation has six chapters and 43 articles, effective from 1 March 2025 (verbatim from the source page)."
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/zfgb/zcjd/content/post_11960565.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/zfgb/zcjd/content/post_11960565.html",
+      "name": "《深圳经济特区灾害事故应急处置条例》解读"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-emergency/disaster-accident-regulation-interpretation.jsonld",
+      "name": "Interpretation of the Regulation of the Shenzhen Special Economic Zone on Emergency Handling of Disasters and Accidents"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

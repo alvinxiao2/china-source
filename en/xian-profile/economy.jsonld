@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xian-profile:economy",
+  "name": "Xi'an Economy",
+  "alternateName": "西安经济概况",
+  "description": "The Xi'an Tourism Environment Improvement Year Work Plan lists marked results in boosting consumption through environment improvement as one of the goals to be achieved by the end of 2027. Responding to visitors' consumption needs, it focuses on the 6 major elements of tourism — food, accommodation, transport, sightseeing, shopping and entertainment — and takes the 6+2 key tasks as the lever to optimize the tourism market consumption environment, promoting the continuing role of culture-tourism integration in retaining visitors and an increasingly resonant city-specific service brand. The plan also establishes a comprehensive tourism market supervision mechanism, under which relevant municipal departments perform supervision duties in accordance with Guoban Han [2025] No. 95, safeguarding the legitimate rights and interests of tourists and tourism practitioners.",
+  "text": [
+    "Establish a comprehensive supervision mechanism for the tourism market; the relevant municipal departments shall, in accordance with the requirements of the Notice of the General Office of the State Council on Further Strengthening Comprehensive Supervision of the Tourism Market (Guoban Han [2025] No. 95), perform their duties of comprehensive tourism market supervision and safeguard the legitimate rights and interests of tourists and tourism practitioners.",
+    "I. Overall requirements Closely focusing on the goal of building a culturally strong city, with the theme of comprehensively improving the tourism environment, focusing on the six major elements of tourism — food, accommodation, transport, sightseeing, shopping and entertainment — and responding to visitors' needs for in-depth experience, quality service, cultural immersion, human warmth, transparent consumption and reassuring care, with the 6+2 key tasks as the lever, the tourism environment improvement year work is carried out in depth; by the end of 2027, strive to achieve increasingly visible results in market order governance, vigorous progress in the industry star-standard system, sound development of industry-leading benchmarks, a continuing prominent role of culture-tourism integration in retaining visitors, an increasingly resonant city-specific service brand, and marked results of environment improvement in boosting consumption."
+  ],
+  "datePublished": "2026-09-02",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.xa.gov.cn/gk/zcfg/zcwj/szfbgtwj/2095035127906242562.html",
+  "sourceEn": "https://www.xa.gov.cn/gk/zcfg/zcwj/szfbgtwj/2095035127906242562.html",
+  "isBasedOn": "https://www.xa.gov.cn/gk/zcfg/zcwj/szfbgtwj/2095035127906242562.html",
+  "documentTitle": "西安市人民政府办公厅关于印发旅游环境提升年工作方案的通知--西安市人民政府",
+  "documentTitleEn": "Notice of the Xi'an Municipal People's Government Office on Issuing the Tourism Environment Improvement Year Work Plan",
+  "documentIssuers": [
+    "西安市人民政府办公厅"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西安市人民政府办公厅（《西安市人民政府办公厅关于印发旅游环境提升年工作方案的通知--西安市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xa.gov.cn/gk/zcfg/zcwj/szfbgtwj/2095035127906242562.html",
+      "name": "西安市人民政府办公厅关于印发旅游环境提升年工作方案的通知--西安市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xian-profile/economy.jsonld",
+      "name": "Xi'an Economy"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

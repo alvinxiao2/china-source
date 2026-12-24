@@ -1,0 +1,118 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-street:dongxiao",
+  "name": "Dongxiao Subdistrict Office, Luohu District, Shenzhen",
+  "alternateName": "深圳市罗湖区东晓街道办事处",
+  "description": "Dongxiao Subdistrict was approved by the Shenzhen Municipal People's Government on 19 March 2003 and formally inaugurated on 8 October the same year. It lies in the northwest of Luohu District:from Dongxiao Road in the east,Guangzhou-Shenzhen Railway in the west,Buxin Road in the south and the northern boundary line north of Xiawei New Village.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Dongxiao Subdistrict Office, Luohu District, Shenzhen",
+    "telephone": "0755-82673031",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Floors 7-11, Guofang Building, Cuishan Road, Luohu District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Establishment",
+      "value": "Approved by the Shenzhen Municipal People's Government on 19 March 2003; inaugurated 8 October 2003"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Total area",
+      "value": "3.482 km²"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Communities",
+      "value": "8 community work stations: Songquan, Lvjing, Caopudong, Dongxiao, Dushu, Lanhua, Mashan, Mumianling"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Joint-stock companies",
+      "value": "5: Yinglong, Xiawei, Dushu, Xinwuxia, Xiawu"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Population",
+      "value": "120,495 (23,650 registered residents)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Public enquiries",
+      "value": "0755-82673031"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Complaints",
+      "value": "0755-25671472; lh_dxb@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Holiday duty phone",
+      "value": "0755-82673032"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "Mon-Fri 9:00-18:00 (except public holidays)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Bus",
+      "value": "Dongxiao Subdistrict Office stop: routes 82, 307, M403, M402, M192, M239; Metro Line 3 Caopu Station Exit B"
+    }
+  ],
+  "url": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12629108.html",
+  "source": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12629108.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12629108.html",
+  "documentTitle": "罗湖区东晓街道办事处",
+  "documentTitleEn": "Dongxiao Subdistrict Office, Luohu District",
+  "documentIssuers": [
+    "深圳市罗湖区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: 深圳市罗湖区人民政府办公室 (《罗湖区东晓街道办事处》, https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12629108.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Institutional profile, address, contact, working hours and bus guidance are taken verbatim from the official \"Government Agencies > Subdistrict Offices\" page."
+  ],
+  "isBasedOn": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12629108.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12629108.html",
+      "name": "罗湖区东晓街道办事处"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-street/dongxiao.jsonld",
+      "name": "Dongxiao Subdistrict Office, Luohu District, Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

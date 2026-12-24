@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:lixiang-park",
+  "name": "荔香公园",
+  "description": "荔香公园位于南山区中心地带，北临深南大道，南望南山区委大楼，东接南海大道，西连南光路。公园于2000年10月开园，总面积23万平方米，是集休闲、观赏、健身、娱乐为一体的现代化生态公园。公园建设有“明珠风采”“绿茵细浪”“荔香琪林”“荔荫寻幽”“珠石足浴”等景点，以及“百花园”和“棕榈园”等专类园；",
+  "address": "深圳市南山区（北临深南大道，南望南山区委大楼，东接南海大道，西连南光路）",
+  "source": "https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12600691.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12600691.html",
+  "documentTitle": "荔香公园",
+  "documentTitleEn": "Lixiang Park",
+  "documentIssuers": [
+    "深圳市城市管理和综合执法局",
+    "打卡深圳湾"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "交通指引：地铁1号线桃园站A出口，步行700米约10分钟；M364路至荔香公园站；自驾定位至荔香公园西门。温馨提醒：放风筝应选择开阔平坦的场地；文明游园，请随手带走垃圾保护环境。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市城市管理和综合执法局、打卡深圳湾（《荔香公园》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12600691.html",
+  "datePublishedBasis": "not-stated"
+}

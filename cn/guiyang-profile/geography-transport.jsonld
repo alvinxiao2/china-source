@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:guiyang-profile:geography-transport",
+  "name": "贵阳地理与交通",
+  "alternateName": "Guiyang Geography and Transport",
+  "description": "贵阳市政府“贵阳简介”页记载：贵阳地处东经106°07′～107°17′、北纬26°11′～27°22′，东南与黔南布依族苗族自治州的瓮安、龙里、惠水、长顺4县接壤，西靠安顺市平坝区和毕节市织金县，北邻毕节市黔西市、金沙县和遵义市播州区。贵阳又称“林城”“筑城”，是连接丝绸之路经济纽带和21世纪海上丝绸之路的重要门户。",
+  "text": [
+    "地处东经106°07′～107°17′，北纬26°11′～27°22′。东南与黔南布依族苗族自治州的瓮安、龙里、惠水、长顺4县接壤，西靠安顺市的平坝区和毕节市的织金县，北邻毕节市的黔西市、金沙县和遵义市的播州区。",
+    "贵阳又称“林城”“筑城”，是连接丝绸之路经济纽带和21世纪海上丝绸之路的重要门户。"
+  ],
+  "datePublished": "2026-05-12",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://guiyang.gov.cn/jcgy_5903964/gyjj/202605/t20260512_90163605.html",
+  "sourceEn": "https://guiyang.gov.cn/jcgy_5903964/gyjj/202605/t20260512_90163605.html",
+  "isBasedOn": "https://guiyang.gov.cn/jcgy_5903964/gyjj/202605/t20260512_90163605.html",
+  "documentTitle": "贵阳简介（地理位置）",
+  "documentTitleEn": "Guiyang Introduction (Geography section)",
+  "documentIssuers": [
+    "贵阳市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：贵阳市人民政府（《贵阳简介（地理位置）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://guiyang.gov.cn/jcgy_5903964/gyjj/202605/t20260512_90163605.html",
+      "name": "贵阳简介（地理位置）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/guiyang-profile/geography-transport.jsonld",
+      "name": "贵阳地理与交通"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

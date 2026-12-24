@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "inLanguage": "zh-Hans",
+  "identifier": "event:cn:apec:apec-preparations-shenzhen",
+  "name": "深圳 APEC 2026 筹备进展与东道主保障（百日倒计时）",
+  "alternateName": "Shenzhen's APEC 2026 Preparations and Host-City Readiness (100-Day Countdown)",
+  "description": "2026年8月10日，随着APEC第三十三次领导人非正式会议（2026年11月18日至19日在深圳举行）进入百日倒计时，深圳在福田区市民中心举行“APEC中国年——相约深圳，见证精彩”百日倒计时活动，约300名政府代表、商界领袖、志愿者及国际传播大使出席。会上，深圳从制造中心迈向全球科技创新中心的历程被表述为城市发展的里程碑。",
+  "startDate": "2026-08-10",
+  "endDate": "2026-08-10",
+  "location": {
+    "@type": "Place",
+    "name": "深圳市福田区市民中心"
+  },
+  "organizer": {
+    "@type": "Organization",
+    "name": "深圳市人民政府"
+  },
+  "text": [
+    "约300名政府代表、商界领袖、志愿者及国际传播大使出席百日倒计时活动。",
+    "深圳是中国第三个举办APEC会议的东道城市，此前为2001年上海、2014年北京。",
+    "深圳于2025年11月启动“Make it Shenzhen”APEC中国年全球推广；深圳外办推出APEC“双语宝典”。"
+  ],
+  "source": "https://www.szft.gov.cn/en/apec/news/content/post_12931909.html",
+  "sourceEn": "https://www.szft.gov.cn/en/apec/news/content/post_12931909.html",
+  "datePublished": "2026-08-10",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "reviewByDate": "2027-01-14",
+  "documentTitle": "APEC countdown: Shenzhen rolls out red carpet as 100-day marker hits",
+  "documentTitleEn": "APEC countdown: Shenzhen rolls out red carpet as 100-day marker hits",
+  "documentIssuers": [
+    "深圳市福田区人民政府 · APEC 专区（原文署名 Shenzhen Daily）"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市福田区人民政府 · APEC 专区（原文署名 Shenzhen Daily）（《APEC countdown: Shenzhen rolls out red carpet as 100-day marker hits》，https://www.szft.gov.cn/en/apec/news/content/post_12931909.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.szft.gov.cn/en/apec/news/content/post_12931909.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12821923.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12780078.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12775982.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12883599.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12747757.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12748200.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12747885.html",
+    "https://www.sz.gov.cn/"
+  ],
+  "evidence": [
+    {
+      "fact": "百日倒计时活动与规模（约300人）",
+      "anchor": "On Monday morning, about 300 guests gathered at the Civic Center in Shenzhen's Futian District for the “APEC China 2026 — Gather in Shenzhen, Witness the Wonders” 100-day countdown event."
+    },
+    {
+      "fact": "深圳为第三个中国东道城市",
+      "anchor": "It is the third Chinese city to host the meeting, following Shanghai in 2001 and Beijing in 2014."
+    },
+    {
+      "fact": "“Make it Shenzhen”全球推广（2025-11-17 启动）",
+      "anchor": "The \"Make it Shenzhen\" initiative for the APEC China Year officially kicks off today, inviting friends from home and abroad to visit the city, experience its services, and share their unique perspectives."
+    }
+  ],
+  "notes": [
+    "本件收录深圳作为 APEC 2026 东道城市的筹备进展（以百日倒计时活动为代表），并汇总相关筹备报道。",
+    "来源页发布日期 2026-08-10。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "подготовка АТЭС 2026 Шэньчжэнь",
+    "preparativos APEC 2026 Shenzhen",
+    "استعدادات أبيك 2026 شنتشن",
+    "Shenzhen APEC 2026 preparations"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szft.gov.cn/en/apec/news/content/post_12931909.html",
+      "name": "APEC countdown: Shenzhen rolls out red carpet as 100-day marker hits"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/apec-preparations-shenzhen.jsonld",
+      "name": "深圳 APEC 2026 筹备进展与东道主保障（百日倒计时）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:lhasa-profile:city-profile-intro",
+  "name": "Lhasa Overview",
+  "alternateName": "拉萨市情概况",
+  "description": "Lhasa is located in south-central Tibet, about 277 kilometres from east to west and about 202 kilometres from north to south. It covers an area of 29,640 square kilometres (29,640 square kilometres), with an average altitude of 3,658 metres and more than 3,000 hours of sunshine a year. Known as the \"City of Sunshine\", it is one of the first 24 historic and cultural cities announced by the State Council. The city has a permanent resident population of 0.883 million (883,000), of whom 0.652 million (652,000) are urban residents (73.8%) and 0.231 million (231,000) are rural residents (26.2%); the birth rate is 11.33‰, the death rate 6.55‰ and the natural growth rate 4.78‰. Lhasa administers eight districts and counties, as well as the Lhasa National Economic and Technological Development Zone, Liuwu New District, the Cultural and Creative Park and the Barkhor Old Town Management Committee. It has 16 townships, 33 towns, 21 sub-district offices, 99 residents' committees and 218 villagers' committees. Lhasa City was established in January 1960, and in September 1965 it became the capital of the Tibet Autonomous Region.",
+  "text": [
+    "Lhasa is located in south-central Tibet, about 277 kilometres from east to west and about 202 kilometres from north to south. It borders Nyingchi City to the east, Shigatse City to the west, Shannan City to the south and Nagqu City to the north. It covers an area of 29,640 square kilometres, with an average altitude of 3,658 metres and more than 3,000 hours of sunshine a year. It is known as the \"City of Sunshine\" and is one of the first 24 historic and cultural cities announced by the State Council.",
+    "The total permanent resident population of the city is 0.883 million (883,000). Of this total, 0.652 million (652,000) are urban residents, accounting for 73.8% of the population, and 0.231 million (231,000) are rural residents, accounting for 26.2%. The birth rate is 11.33‰, the death rate 6.55‰ and the natural growth rate 4.78‰.",
+    "Lhasa administers Chengguan District, Duilongdeqing District, Dazi District, Linzhou County, Damxung County, Nimu County, Qushui County and Maizhokunggar County — eight districts and counties — as well as the Lhasa National Economic and Technological Development Zone, Liuwu New District, the Cultural and Creative Park and the Barkhor Old Town Management Committee. The city has 16 townships, 33 towns and 21 sub-district offices, along with 99 residents' committees and 218 villagers' committees.",
+    "In January 1960, Lhasa City was established; in September 1965, the Tibet Autonomous Region was founded, and Lhasa became the capital of the autonomous region."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.lasa.gov.cn/yxls/yx.shtml",
+  "sourceEn": "https://www.lasa.gov.cn/yxls/yx.shtml",
+  "isBasedOn": "https://www.lasa.gov.cn/yxls/yx.shtml",
+  "documentTitle": "印象_拉萨市人民政府",
+  "documentTitleEn": "Impressions of Lhasa — Lhasa Municipal People's Government",
+  "documentIssuers": [
+    "拉萨市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：拉萨市人民政府（《印象_拉萨市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "拉萨市政府门户“印象拉萨”页，含自然地理（面积）、拉萨人口、行政区划、历史沿革与定位。29640平方公里＝2.964万平方公里；88.30万人＝883,000人；65.20万人＝652,000人；23.10万人＝231,000人。页面未设独立的发布日期标注，datePublished 记 null。",
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.lasa.gov.cn/yxls/yx.shtml",
+      "name": "印象_拉萨市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-profile/city-profile-intro.jsonld",
+      "name": "Lhasa Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

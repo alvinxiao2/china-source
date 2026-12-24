@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-life:national-legal-profession-qualification-exam",
+  "name": "国家统一法律职业资格考试（深圳市司法局专题）",
+  "alternateName": "National Unified Legal Profession Qualification Examination",
+  "description": "深圳市司法局“国家统一法律职业资格考试”专题，提供法律职业资格档案调转、法律职业资格证明书办理两项办事指南，并汇集法考最新通知、政策法规与业务问答；法律职业资格档案调转办理指南：取得法律职业资格人员因工作、生活地变更需调转法律职业资格档案的，由调入地的地市司法局受理；申请人登录司法部政务服务平台（https://zwfw.12348.gov.cn/zheng/login）注册后进入法律职业资格管理系统，点击“资格档案调转”如实填写并提交，经调入地司法厅（局）核查后生成《法律职业资格档案调转函》，调出地司法局审查确认后生成《法律职业资格档案调出函》，申请人可自行下载打印。取得 A 类资格人员、取得 B 类资格并获相应专业学历且上传毕业证书后可申请全国范围内调转，C 类原则上不予调转；档案调转仅适用于跨省（区、市）迁移，办结时限五个工作日。；法律职业资格证明书办理指南：申请人可于每年法律职业资格申请期间，向法律职业资格档案所在地司法局申请补办《法律职业资格证明书》；登录司法部政务服务平台注册后进入法律职业资格管理系统，点击“证明书办理”如实填写并提交，再到指定地点现场提交居民身份证原件和复印件、与本人考试报名同一底片的照片 3 张及其他材料（仅遗失新版证书备案页或旧版证书正本的，需交回新版证书主页或旧版证书副本）；证书印制完成后由相关司法局通知申请人本人现场领取。；最新通知：如《深圳市司法局关于颁发2025年国家统一法律职业资格考试合格人员（2026年应届毕业生）法律职业资格证书的通知》及《〈2026年国家统一法律职业资格考试大纲〉将于近日出版发行》等。；政策法规：含《法律职业资格管理办法》《国家统一法律职业资格考试违纪行为处理办法》《国家统一法律职业资格考试工作规则》《国家统一法律职业资格考试监考规则》《取得国家法律职业资格的台湾居民在大陆从事律师职业管理办法》等。；业务问答：含报考专业学历条件“老人老办法”、往届成绩处理等问答。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市司法局",
+    "telephone": "0755-82019607"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "法考咨询电话",
+      "value": "0755-82019607"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "法考邮箱",
+      "value": "szfk@sf.sz.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "档案调转办结时限",
+      "value": "五个工作日"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办理平台",
+      "value": "司法部政务服务平台（https://zwfw.12348.gov.cn/zheng/login）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "档案调转受理机关",
+      "value": "调入地的地市司法局"
+    }
+  ],
+  "numberOfItems": 0,
+  "hasPart": [],
+  "source": "https://sf.sz.gov.cn/ztzl/gjtyflzyzgks/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://sf.sz.gov.cn/ztzl/gjtyflzyzgks/index.html",
+  "documentTitle": "国家统一法律职业资格考试",
+  "documentTitleEn": "National Unified Legal Profession Qualification Examination",
+  "documentIssuers": [
+    "深圳市司法局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市司法局（《国家统一法律职业资格考试》 https://sf.sz.gov.cn/ztzl/gjtyflzyzgks/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "两项办事指南要点（调转条件、受理机关、流程、要求、办结时限；证明书申请时间、受理机关、程序、材料）取自深圳市司法局《国家统一法律职业资格考试》页（https://sf.sz.gov.cn/ztzl/gjtyflzyzgks/index.html），逐字转写。",
+    "源页未标注发布/更新日期。"
+  ],
+  "isBasedOn": "https://sf.sz.gov.cn/ztzl/gjtyflzyzgks/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://sf.sz.gov.cn/ztzl/gjtyflzyzgks/index.html",
+      "name": "国家统一法律职业资格考试"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-life/national-legal-profession-qualification-exam.jsonld",
+      "name": "国家统一法律职业资格考试（深圳市司法局专题）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

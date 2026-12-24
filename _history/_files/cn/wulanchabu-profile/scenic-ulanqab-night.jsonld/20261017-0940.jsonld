@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-profile:scenic-ulanqab-night",
+  "name": "乌兰察布之夜",
+  "alternateName": "Ulanqab Night",
+  "description": "“北京向西一步·乌兰察布之夜”嗨耍新境界是以精致国潮文化为主线的夜游新地标，汇聚古风古韵、智能夜游、互动美陈、景观打卡等元素。项目坐落于乌兰察布高铁站南侧特莫沁路，街区全长500米、街宽33米，整体占地面积16500㎡，其中主题演绎舞台13处、娱乐打卡装置21处、商铺80间，设两个大型活动广场。",
+  "text": [
+    "“北京向西一步·乌兰察布之夜”嗨耍新境界是以精致国潮文化为主线，汇聚古风古韵、智能夜游、互动美陈、景观打卡等元素，具有鲜明地域特征和文化特色的夜游新地标。",
+    "街区全长500米，街宽33米，街区整体占地面积16500㎡。其中主题演绎舞台13处，娱乐打卡装置21处，商铺80间，两个大型活动广场。"
+  ],
+  "datePublished": "2024-07-11",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/jqjd/1561539.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/jqjd/1561539.html",
+  "documentTitle": "乌兰察布之夜",
+  "documentTitleEn": "Ulanqab Night",
+  "documentIssuers": [
+    "乌兰察布云"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布云（《乌兰察布之夜》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/jqjd/1561539.html"
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:huhhot-tourism:scenic-representative",
+  "name": "Hohhot Representative Scenic Areas",
+  "alternateName": "呼和浩特代表景区",
+  "description": "The Hohhot Culture, Tourism, Radio and Television Bureau's list of A-level tourist attractions includes the Laoniuwan Yellow River Grand Canyon Tourism Area (5A), Inner Mongolia Museum, Daqingshan Taiwei Sports and Leisure Resort, Inner Mongolia Racecourse and Xiaocao Seed Paradise (all 4A), as well as the Zhaojun Museum and Dazhao Historical and Cultural Tourism Area.",
+  "text": [
+    "1 Laoniuwan Yellow River Grand Canyon Tourism Area, 5A, Laoniuwan Town, Qingshuihe County, Hohhot; 2 Inner Mongolia Museum, 4A, 76 Xinhua East Street, Saihan District, Hohhot.",
+    "11 Zhaojun Museum, 4A, 6 km south of Hohhot; 12 Dazhao Historical and Cultural Tourism Area, 4A, Dazhao Front Street, Yuquan District, Hohhot."
+  ],
+  "datePublished": "2025-11-27",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://wlgd.huhhot.gov.cn/ggfw/lyqy/202511/t20251127_1953067.html",
+  "sourceEn": "http://wlgd.huhhot.gov.cn/ggfw/lyqy/202511/t20251127_1953067.html",
+  "isBasedOn": "http://wlgd.huhhot.gov.cn/ggfw/lyqy/202511/t20251127_1953067.html",
+  "documentTitle": "呼和浩特市A级旅游景区名录",
+  "documentTitleEn": "List of A-Level Tourist Attractions in Hohhot",
+  "documentIssuers": [
+    "呼和浩特市文化旅游广电局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：呼和浩特市文化旅游广电局（《呼和浩特市A级旅游景区名录》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://wlgd.huhhot.gov.cn/ggfw/lyqy/202511/t20251127_1953067.html",
+      "name": "呼和浩特市A级旅游景区名录"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/huhhot-tourism/scenic-representative.jsonld",
+      "name": "Hohhot Representative Scenic Areas"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

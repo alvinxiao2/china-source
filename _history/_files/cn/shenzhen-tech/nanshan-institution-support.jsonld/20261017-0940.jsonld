@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:shenzhen-tech:nanshan-institution-support",
+  "name": "2026年度南山区重点科技创新类机构支持计划（第三批）申报",
+  "description": "深圳市南山区科技创新局开通2026年度重点科技创新类机构支持计划（第三批）申报，申报时间为2026年9月30日-2026年11月30日18:00。",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "申报时间：2026年9月30日-2026年11月30日18:00。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "申报平台：项目在“Ai南山企业服务综合平台”网站上进行在线申报。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "在平台首页点击“找政策——资金申报”进入资金申报页面，点击“展开筛选”，“管理部门”栏选择“南山区科技创新局”，浏览并进入区科技创新局已开通申报项目。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "申报前请仔细研读《南山区促进产业高质量发展专项资金管理办法》《南山区促进科技创新专项扶持措施》、支持计划操作规程（详见附件）及申报通知，按具体要求申报；注册登录、文件上传下载等技术问题可拨打技术支持电话 400-161-6289 咨询。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "网上提交申请材料后，可通过手机短信或申报系统查看项目申请进展状态。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Ai南山企业服务综合平台"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "支持计划操作规程（附件）"
+    }
+  ],
+  "totalTime": "官方原文未列明，建议以办理机构实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以办理机构实时信息为准",
+  "source": "https://www.szns.gov.cn/xxgk/qzfxxgkml/tzgg/content/post_13007235.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.szns.gov.cn/xxgk/qzfxxgkml/tzgg/content/post_13007235.html",
+  "documentTitle": "关于申报2026年度重点科技创新类机构支持计划（第三批）的通知",
+  "documentTitleEn": "Notice on Applying for the 2026 Support Programme for Key Science and Technology Innovation Institutions (Third Batch)",
+  "documentIssuers": [
+    "深圳市南山区科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市南山区科技创新局（《关于申报2026年度重点科技创新类机构支持计划（第三批）的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "来源：深圳市南山区人民政府网站通知公告（https://www.szns.gov.cn/xxgk/qzfxxgkml/tzgg/content/post_13007235.html，2026-09-30，来源 南山区科技创新局）。",
+    "项目负责部门：融合创新科，电话 88168118。",
+    "申报平台需注册登录（“i南山”相关平台）。",
+    "源页未列 totalTime / estimatedCost。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://www.szns.gov.cn/xxgk/qzfxxgkml/tzgg/content/post_13007235.html",
+  "datePublishedBasis": "not-stated"
+}

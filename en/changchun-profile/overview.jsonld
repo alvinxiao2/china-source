@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:changchun-profile:overview",
+  "name": "Changchun — Profile & Tourism Overview",
+  "description": "Structured overview of Changchun: city profile, administrative divisions, economy, geography and transport, cultural heritage, scenic spots, festivals, and arrival information.",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.changchun.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changchun-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:en:changchun-profile:administrative-divisions",
+      "name": "Changchun Administrative Divisions",
+      "sourceType": "official",
+      "entityPath": "changchun-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changchun-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:en:changchun-profile:city-profile-intro",
+      "name": "Changchun Overview",
+      "sourceType": "official",
+      "entityPath": "changchun-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changchun-profile/economy.jsonld",
+      "identifier": "creativework:en:changchun-profile:economy",
+      "name": "Changchun Economy",
+      "sourceType": "official",
+      "entityPath": "changchun-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changchun-profile/geography-transport.jsonld",
+      "identifier": "creativework:en:changchun-profile:geography-transport",
+      "name": "Changchun Geography and Transport",
+      "sourceType": "official",
+      "entityPath": "changchun-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changchun-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:en:changchun-tourism:culture-heritage",
+      "name": "Changchun Cultural Heritage and Historic Streets",
+      "sourceType": "official",
+      "entityPath": "changchun-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changchun-tourism/festivals-events.jsonld",
+      "identifier": "creativework:en:changchun-tourism:festivals-events",
+      "name": "Changchun Festivals and Events",
+      "sourceType": "official",
+      "entityPath": "changchun-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changchun-tourism/getting-there.jsonld",
+      "identifier": "creativework:en:changchun-tourism:getting-there",
+      "name": "Changchun Transport and Access",
+      "sourceType": "official",
+      "entityPath": "changchun-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changchun-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:en:changchun-tourism:scenic-representative",
+      "name": "Changchun Representative Scenic Areas",
+      "sourceType": "official",
+      "entityPath": "changchun-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

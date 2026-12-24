@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:shenzhen-education:foreign-children-school-application",
+  "name": "申请开办外籍人员子女学校需提交的材料",
+  "description": "深圳市教育局「业务知识库 > 服务学校 > 服务社会力量办学」问答：申请开办外籍人员子女学校需提交的材料共 6 项——开办学校的申请书（包括办学宗旨、招生规划、招生区域、办学规模等）；学校章程；申请人证明文件；学校校长、董事会成员名单及其资格证明文件；",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "由申请方按下列清单备齐材料，向深圳市教育局（社会力量办学管理处/教育国际交流处）提出开办外籍人员子女学校申请。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "开办学校的申请书（包括办学宗旨、招生规划、招生区域、办学规模等）"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "学校章程"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "申请人证明文件"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "学校校长、董事会成员名单及其资格证明文件"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "拟建学校的设施、资金、校舍、场地、经费来源及有关证明文件"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "师资来源"
+    }
+  ],
+  "totalTime": "官方原文未列明，建议以办理机构实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以办理机构实时信息为准",
+  "source": "https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxx/mbptgzslyzdbg/content/post_9769389.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxx/mbptgzslyzdbg/content/post_9769389.html",
+  "documentTitle": "申请开办外籍人员子女学校需提交哪些材料？（深圳市教育局）",
+  "documentTitleEn": "What Materials Must Be Submitted to Apply to Establish a School for Children of Foreign Personnel? (Shenzhen Municipal Education Bureau)",
+  "documentIssuers": [
+    "深圳市教育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市教育局（《申请开办外籍人员子女学校需提交哪些材料？（深圳市教育局）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "学校校长、董事会成员名单及其资格证明文件",
+      "anchor": "学校校长、董事会成员名单及其资格证明文件"
+    }
+  ],
+  "notes": [
+    "本方向涉及的 .gov.cn 站点均可通过 HTTPS 访问。*.sz.gov.cn 为**泛解析**（DNS 解析成功不代表站点存在）。",
+    "源页时间 2022-05-09；来源 深圳市教育局。本件为「业务知识库」问答，栏目父级为「服务学校 > 服务社会力量办学」。",
+    "招生对象（据深圳政府在线·学校页引《广东省外籍人员子女学校管理指导意见》第八条，逐字）：学校自行确定学制、课程设置、教材和教学计划。自行组织招生，对象应为在粤具有合法居留手续的外籍人员的子女。学校不得招收境内中国公民子女。",
+    "如实记（查不到）：深圳本级未检索到公开的「当前外籍人员子女学校名录」.gov.cn 页面；广东省教育厅发布的名单属省级站点（gd.gov.cn），按本批口径跨级不建件。未编造 URL。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxx/mbptgzslyzdbg/content/post_9769389.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxx/mbptgzslyzdbg/content/post_9769389.html",
+      "name": "申请开办外籍人员子女学校需提交哪些材料？（深圳市教育局）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-education/foreign-children-school-application.jsonld",
+      "name": "申请开办外籍人员子女学校需提交的材料"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

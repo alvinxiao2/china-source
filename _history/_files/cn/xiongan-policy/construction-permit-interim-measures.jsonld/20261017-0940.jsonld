@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-policy:construction-permit-interim-measures",
+  "name": "河北雄安新区建设和交通管理局关于印发《雄安新区建设工程施工许可管理暂行办法》的通知",
+  "alternateName": "Notice of the Construction and Transport Management Bureau of Hebei Xiongan New Area on Issuing the Interim Measures for the Administration of Construction Permits for Construction Projects in Xiongan New Area",
+  "description": "文号雄安建交字〔2026〕44号，2026年6月24日发布。《雄安新区建设工程施工许可管理暂行办法》已经雄安新区党工委委员会2026年第22次扩大会议审议通过。办法所称施工许可包含施工意见登记函、施工许可证和施工准备函3种类型；",
+  "text": [
+    "雄安建交字〔2026〕44号（河北雄安新区建设和交通管理局 2026年6月18日）",
+    "第二条 本办法所称的施工许可，包含施工意见登记函、施工许可证和施工准备函3种类型。"
+  ],
+  "datePublished": "2026-06-24",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/20260624/a5f2c62fac04428ba232acf83304784f/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260624/a5f2c62fac04428ba232acf83304784f/c.html",
+  "documentTitle": "河北雄安新区建设和交通管理局关于印发《雄安新区建设工程施工许可管理暂行办法》的通知",
+  "documentTitleEn": "Notice of the Construction and Transport Management Bureau of Hebei Xiongan New Area on Issuing the Interim Measures for the Administration of Construction Permits for Construction Projects in Xiongan New Area",
+  "documentIssuers": [
+    "河北雄安新区建设和交通管理局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：河北雄安新区建设和交通管理局（《河北雄安新区建设和交通管理局关于印发《雄安新区建设工程施工许可管理暂行办法》的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260624/a5f2c62fac04428ba232acf83304784f/c.html"
+}

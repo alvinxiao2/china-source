@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:nanchang-tourism:scenic-representative",
+  "name": "南昌代表性景区",
+  "alternateName": "Nanchang Representative Scenic Areas",
+  "description": "据南昌市政府“英雄城”页面介绍，南昌汉代海昏侯国遗址是全国重点文物保护单位，由紫金城城址、墎墩苑等西部墓群及南部墓群组成，是我国目前发现的面积最大、保存最好、格局最完整、内涵最丰富的典型汉代列侯国都城聚落遗址。安义千年古村群距南昌60公里，距昌北机场35公里，距庐山110公里，由罗田、水南、京台三大自然村连缀而成。",
+  "text": [
+    "南昌汉代海昏侯国遗址是全国重点文物保护单位，由紫金城城址、墎墩苑等西部墓群及南部墓群组成，是我国目前发现的面积最大、保存最好、格局最完整、内涵最丰富的典型汉代列侯国都城聚落遗址。",
+    "安义千年古村群座落在南昌市西山南麓，安义县石鼻镇境内，距南昌60公里，距昌北机场35公里，距庐山110公里，由罗田、水南、京台三大自然村连缀而成。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nc.gov.cn/ncszf/yxcn/2021_yxc.shtml",
+  "sourceEn": "https://www.nc.gov.cn/ncszf/yxcn/2021_yxc.shtml",
+  "isBasedOn": "https://www.nc.gov.cn/ncszf/yxcn/2021_yxc.shtml",
+  "documentTitle": "英雄城",
+  "documentTitleEn": "Heroic City (Nanchang Municipal Government)",
+  "documentIssuers": [
+    "南昌市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南昌市人民政府（《英雄城》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nc.gov.cn/ncszf/yxcn/2021_yxc.shtml",
+      "name": "英雄城"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/nanchang-tourism/scenic-representative.jsonld",
+      "name": "南昌代表性景区"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

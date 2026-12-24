@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "identifier": "place:en:culture-tourism:qianhai-snow-world",
+  "inLanguage": "en",
+  "name": "Qianhai Snow World",
+  "address": "Bao'an District (Qianhai), Shenzhen",
+  "description": "The world's largest indoor ski centre,located in Qianhai,whose cumulative visitor total officially passed one million within less than a year of opening. Relying on a year-round constant indoor environment of minus six degrees Celsius,the snow park is equipped with five professional ski runs with a total length of 1,569 metres and 14 special snow-play activities.",
+  "source": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12878762.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12878762.html",
+  "documentTitle": "前海冰雪世界 客流量破百万",
+  "documentTitleEn": "Qianhai Snow World Sees Over One Million Visitors",
+  "alternateName": "前海冰雪世界",
+  "documentIssuers": [
+    "Shenzhen Evening News"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. This record is a Place (tourism point). The information comes from the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports travel news (source: Shenzhen Evening News). The source's address only says \"located in Qianhai\", so this record gives the address as \"深圳市宝安区（前海）\" per the source's wording; please refer to the latest official information."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Evening News (\"前海冰雪世界 客流量破百万\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12878762.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:hangzhou-profile:overview",
+  "name": "Hangzhou — Profile & Tourism Overview",
+  "description": "Structured overview of Hangzhou: city profile, administrative divisions, economy, geography and transport, cultural heritage, scenic spots, festivals, and arrival information.",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.hangzhou.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/hangzhou-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:en:hangzhou-profile:administrative-divisions",
+      "name": "Hangzhou Administrative Divisions",
+      "sourceType": "official",
+      "entityPath": "hangzhou-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/hangzhou-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:en:hangzhou-profile:city-profile-intro",
+      "name": "Hangzhou Overview",
+      "sourceType": "official",
+      "entityPath": "hangzhou-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/hangzhou-profile/economy.jsonld",
+      "identifier": "creativework:en:hangzhou-profile:economy",
+      "name": "Hangzhou Economy",
+      "sourceType": "official",
+      "entityPath": "hangzhou-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/hangzhou-profile/geography-transport.jsonld",
+      "identifier": "creativework:en:hangzhou-profile:geography-transport",
+      "name": "Hangzhou Geography and Transport",
+      "sourceType": "official",
+      "entityPath": "hangzhou-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/hangzhou-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:en:hangzhou-tourism:culture-heritage",
+      "name": "Hangzhou Yichuang Town: Culture and Technology Integration",
+      "sourceType": "official",
+      "entityPath": "hangzhou-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/hangzhou-tourism/festivals-events.jsonld",
+      "identifier": "creativework:en:hangzhou-tourism:festivals-events",
+      "name": "Hangzhou Festivals and Events",
+      "sourceType": "official",
+      "entityPath": "hangzhou-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/hangzhou-tourism/getting-there.jsonld",
+      "identifier": "creativework:en:hangzhou-tourism:getting-there",
+      "name": "Hangzhou Getting There",
+      "sourceType": "official",
+      "entityPath": "hangzhou-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/hangzhou-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:en:hangzhou-tourism:scenic-representative",
+      "name": "Hangzhou Yichuang Town: IP-based Offline Tourism Scenarios",
+      "sourceType": "official",
+      "entityPath": "hangzhou-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

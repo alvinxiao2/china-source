@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:mineral-resources",
+  "name": "Mineral Resources",
+  "alternateName": "矿产资源",
+  "description": "The Mineral Resources section page of Ulanqab,with its long text embedded directly in the section page,containing mineral resources,water resources,biological resources and green energy. More than 80 minerals have been discovered and 49 have proven reserves;a large oil field with reserves of 100 million tons has been found within Siziwang Banner;.",
+  "text": [
+    "1. Mineral resources",
+    "More than 80 minerals have been discovered so far, 49 have proven reserves, with a potential economic value of about 450 billion yuan, and 29 have been developed and utilized; among them, reserves of copper, fluorite, graphite, bentonite, diatomite, limestone and coal are abundant. A large oil field with reserves of 100 million tons has been discovered within Siziwang Banner, with recoverable reserves of 35–40 million tons; coal reserves are 4 billion tons, iron ore reserves more than 500 million tons, molybdenum metal reserves 2.6 million tons (the world's largest molybdenum mine), fluorite reserves more than 30 million tons, graphite reserves more than 30 million tons and silica reserves 1.3 billion tons, with huge development potential.",
+    "2. Water resources",
+    "Ulanqab's water resources are mainly rivers and lakes. Rivers fall into two major types, exorheic and endorheic; the exorheic rivers belong to the Yellow River and Yongding River systems. The main tributaries flowing into the Yellow River include the Dahei, Hunhe and Yangjiachuan rivers, and those flowing into the Yongding River include the Erdao, Yinma and Yinzi rivers. The two exorheic systems have a catchment area of about 18,000 square kilometers within Ulanqab, accounting for 32.7% of the city's total area, with a multi-year average runoff of 875 million cubic meters. The endorheic river system is divided into two parts: the Tabu River and Wuweilü River systems in the Houshan area, and more than 20 rivers in the Qianshan area including the Daihai, Huangqihai, Chahannao and Jianhaizi systems. The endorheic system accounts for 67.3% of the city's total water system area, with a multi-year average runoff of about 400 million cubic meters.",
+    "3. Biological resources",
+    "Ulanqab lies at the interlocking zone of China's Loess Plateau, the Shanxi-Hebei mountains and the Inner Mongolia Plateau, and is an area where the flora of North China and Mongolia interpenetrate, with relatively rich wild plant and animal resources.",
+    "The city is dominated by grassland vegetation; from northwest to southeast there are, in horizontal distribution, a steppe-desert belt, a desert-steppe belt and a typical steppe belt, with small areas of mountain meadow steppe in between.",
+    "Ulanqab has relatively rich wild animal resources; more than 30 species of relatively precious wild animals have been identified. Among those listed as national first-class protected animals are the Mongolian gazelle, the Asiatic wild ass, the great bustard, the golden eagle and the snow leopard; national second-class protected animals include the mute swan, the goitered gazelle, the argali, the blue sheep and the demoiselle crane.",
+    "There are many kinds of wild plants: 107 families, 358 genera and 702 species, of which wild medicinal plants are the largest group, with as many as 487 species.",
+    "4. Green energy",
+    "Ulanqab has an ample supply of green energy; its effective wind farm area accounts for one tenth of the country's, with 3,200 hours of sunshine a year and total radiation in a high-value zone, and it is known as the \"Three Gorges in the Air, Capital of Wind and Light\". China's leading single-unit 8-megawatt main engines, the longest onshore 120-meter large carbon-fiber blades, and towers and other key components have rolled off the line and been put into use, and a ten-million-kilowatt-level new energy base is taking shape. The city has built Inner Mongolia's densest power transmission and transformation network; it is the connection point between the West Inner Mongolia power grid and the North China power grid, and a major corridor of the national \"West-to-East Power Transmission\" program. The country's first hydrogen transmission pipeline, the \"Ulanqab–Beijing\" line, is included in national planning; the integrated wind-solar hydrogen production demonstration project has started construction, filling a gap in the downstream hydrogen market."
+  ],
+  "datePublished": "2026-03-30",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/kczy/index.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/kczy/index.html",
+  "documentTitle": "矿产资源",
+  "documentTitleEn": "Mineral Resources",
+  "documentIssuers": [
+    "Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: Ulanqab Municipal People's Government (\"矿产资源\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; the official original prevails.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "Page title taken from the section name because the page's <meta name=\"ArticleTitle\"> is absent (the site-wide <title> is a template value, \"乌兰察布市人民政府\")."
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/kczy/index.html"
+}

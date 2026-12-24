@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:apec:apec-green-sustainability-shenzhen",
+  "name": "APEC 绿色低碳与可持续议题（深圳相关）",
+  "alternateName": "APEC Green, Low-Carbon and Sustainability Agenda (Shenzhen-related)",
+  "description": "汇总 APEC 2026 绿色低碳与生态议题相关活动：APEC 技术赋能低碳行动（TELCA）研讨会（深圳龙华）；APEC 蓝色市民社区暑期学校（珊瑚礁生态与社区发展）；长距离迁徙物种保护工作坊；2026 APEC 林业部长级会议（深圳，通过联合声明）；“太平洋小小公民：APEC 绿色与智慧冒险”儿童营。",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "APEC 长距离迁徙物种保护工作坊 深圳 2026-07-13 起（为期三天）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "APEC 蓝色市民社区暑期学校：珊瑚礁生态与社区发展 2026-07-15 开幕"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "“太平洋小小公民：APEC 绿色与智慧冒险”儿童营 2026-07-21 至 2026-07-24（龙华）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "2026 APEC 林业部长级会议 深圳 2026-07-27 至 2026-07-28（通过联合声明）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "APEC 技术赋能低碳行动（TELCA）研讨会 深圳龙华 2026-09-02 至 2026-09-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "APEC Link ⑦“无国界的绿色”短视频（2026-08-19）"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/en/apec/news/content/post_12971925.html",
+  "sourceEn": "https://www.szft.gov.cn/en/apec/news/content/post_12971925.html",
+  "datePublished": "2026-09-08",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "reviewByDate": "2027-01-14",
+  "documentTitle": "APEC scholars, experts share insights into low-carbon development",
+  "documentTitleEn": "APEC scholars, experts share insights into low-carbon development",
+  "documentIssuers": [
+    "深圳市福田区人民政府 · APEC 专区（原文署名 Shenzhen Daily）"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市福田区人民政府 · APEC 专区（原文署名 Shenzhen Daily）（《APEC scholars, experts share insights into low-carbon development》，https://www.szft.gov.cn/en/apec/news/content/post_12971925.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.szft.gov.cn/en/apec/news/content/post_12971925.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12906282.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12888833.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12912722.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12913514.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12963390.html"
+  ],
+  "evidence": [
+    {
+      "fact": "TELCA 研讨会举行时间与地点（龙华，2026-09-02 至 09-04）",
+      "anchor": "the Seminar on APEC Technologies Empower Low-Carbon Action (TELCA): Roadmaps, Accessibility and Partnership, held in Longhua District from Sept. 2 to 4."
+    },
+    {
+      "fact": "林业部长级会议通过联合声明",
+      "anchor": "The 2026 APEC Ministerial Meeting on Forestry was held in Shenzhen yesterday and today with the adoption of a joint statement, bringing together high-level representatives, experts, and scholars from 21 APEC economies and seven international organizations."
+    },
+    {
+      "fact": "珊瑚礁生态暑期学校 2026-07-15 开幕",
+      "anchor": "the APEC Blue Citizen Community Summer School: Coral Reef Ecosystem Conservation and Community Development officially opened."
+    }
+  ],
+  "notes": [
+    "本件为 APEC 绿色低碳/生态议题的聚合索引，非全量名录。",
+    "来源页发布日期 2026-09-08。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "АТЭС зелёное развитие",
+    "APEC sostenibilidad verde",
+    "أبيك التنمية الخضراء",
+    "APEC green low-carbon Shenzhen"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szft.gov.cn/en/apec/news/content/post_12971925.html",
+      "name": "APEC scholars, experts share insights into low-carbon development"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/apec-green-sustainability-shenzhen.jsonld",
+      "name": "APEC 绿色低碳与可持续议题（深圳相关）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

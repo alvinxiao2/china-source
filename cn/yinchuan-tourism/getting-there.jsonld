@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:yinchuan-tourism:getting-there",
+  "name": "银川交通到达",
+  "alternateName": "Yinchuan Getting There",
+  "description": "据银川市统计局2024年统计公报，全年全市铁路客运量674.94万人，增长5.7%，铁路货运量690.62万吨，下降3.8%；民航客运量425.07万人，增长16.1%，民航货邮运输量2.81万吨，增长28.3%。",
+  "text": [
+    "全年全市铁路客运量674.94万人，比上年增长5.7%；铁路货运量690.62万吨，下降3.8%。",
+    "民航客运量425.07万人，比上年增长16.1%；民航旅客周转量643424.14万人公里，增长16.5%；民航货邮运输量2.81万吨，增长28.3%；民航货邮周转量4589.63万吨公里，增长31.1%。"
+  ],
+  "datePublished": "2025-04-30",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://yinchuan.gov.cn/xxgk/bmxxgkml/stjj/xxgkml_2517/tjxx_7670/tjgb_7671/202504/t20250430_4897469.html",
+  "sourceEn": "https://yinchuan.gov.cn/xxgk/bmxxgkml/stjj/xxgkml_2517/tjxx_7670/tjgb_7671/202504/t20250430_4897469.html",
+  "isBasedOn": "https://yinchuan.gov.cn/xxgk/bmxxgkml/stjj/xxgkml_2517/tjxx_7670/tjgb_7671/202504/t20250430_4897469.html",
+  "documentTitle": "银川市2024年国民经济和社会发展统计公报（交通）",
+  "documentTitleEn": "Yinchuan 2024 Statistical Communique (Transport section)",
+  "documentIssuers": [
+    "银川市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：银川市统计局（《银川市2024年国民经济和社会发展统计公报（交通）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://yinchuan.gov.cn/xxgk/bmxxgkml/stjj/xxgkml_2517/tjxx_7670/tjgb_7671/202504/t20250430_4897469.html",
+      "name": "银川市2024年国民经济和社会发展统计公报（交通）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/yinchuan-tourism/getting-there.jsonld",
+      "name": "银川交通到达"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "inLanguage": "zh-Hans",
+  "identifier": "article:cn:wulanchabu-policy:huangqihai-restoration-measures",
+  "name": "黄旗海自然保护区生态保护治理八项举措与投入明细",
+  "alternateName": "Huangqihai Nature Reserve Restoration: Eight Measures and Investment Breakdown",
+  "description": "乌兰察布市察右前旗成立黄旗海自然保护区修复工作领导小组，制定总体方案和9个配套子方案，以“优、拆、围、禁、收、疏、补、管”八项举措为抓手，累计投入3.17亿元、实施33个项目，从河道疏浚、生态修复、农业四控、污水垃圾处理及保护管理基础建设等方面推进治理。",
+  "text": [
+    "组织：成立黄旗海自然保护区修复工作领导小组，研究制定总体方案和9个配套子方案，组建工作专班。",
+    "总投入：累计投入资金3.17亿元，实施项目33个。",
+    "“优”：合理调整优化保护区范围，编制黄旗海自然保护区总体规划（初稿）。",
+    "“拆”：投资3500余万元，拆除退出保护区内16家养殖场（户）；划定50个肉牛发展重点村，新规划42平方公里肉牛集中养殖区。",
+    "“围”：实施核心区围封，修复网围栏；流转围封区域内耕地10653.9亩统一种植牧草，实现禁膜、禁肥、禁药和“水改旱”。",
+    "“禁”：保护区内实行禁牧，累计处罚偷牧滥牧行为57起，教育劝阻300次。",
+    "“收”：保护区内2个及周边18个村实现生活污水集中收集处理，畜禽粪污日产日清、有机肥还田。",
+    "“疏”：疏浚治理重点河道2条26.69公里，生态小流域治理1000公顷，推动储水量和湖面面积稳步恢复。",
+    "“补”：累计投入8556.6万元实施生态恢复工程，逐步恢复生物多样性。",
+    "“管”：封停机电井637眼，推广高标准农田及水肥一体化；投入2600万元建成自然保护区智慧化监管中心，全天候智能监测野生动植物及林草湿资源。",
+    "成效：区域生态明显改善，水域面积稳定增长，草原植被盖度达重度覆盖水平，国家重点保护鸟类种群显著增加。"
+  ],
+  "source": "http://nmg.news.cn/20250325/675864883717443dbdc2f437fbb00b05/c.html",
+  "scheme": "http-only",
+  "datePublished": "2025-03-25",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2027-04-16",
+  "reviewIntervalDays": 180,
+  "documentTitle": "新华网内蒙古频道：内蒙古察右前旗绘就黄旗海生态新图景",
+  "documentTitleEn": "Xinhua Inner Mongolia Channel: Chahar Right Front Banner Paints a New Picture of Huangqihai Ecological Restoration",
+  "documentIssuers": [
+    "新华网内蒙古频道"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：新华网内蒙古频道（《新华网内蒙古频道：内蒙古察右前旗绘就黄旗海生态新图景》，http://nmg.news.cn/20250325/675864883717443dbdc2f437fbb00b05/c.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "http://nmg.news.cn/20250325/675864883717443dbdc2f437fbb00b05/c.html"
+  ],
+  "evidence": [
+    {
+      "fact": "八项举措“优拆围禁收疏补管”",
+      "anchor": "以“优、拆、围、禁、收、疏、补、管”八项举措为抓手"
+    },
+    {
+      "fact": "总投入3.17亿元、33个项目",
+      "anchor": "共投入资金3.17亿元，实施项目33个"
+    },
+    {
+      "fact": "疏浚2条26.69公里、小流域1000公顷",
+      "anchor": "疏浚治理重点河道2条26.69公里，生态小流域治理1000公顷"
+    },
+    {
+      "fact": "封停机电井637眼",
+      "anchor": "封停机电井637眼"
+    },
+    {
+      "fact": "智慧监管中心投入2600万元",
+      "anchor": "投入2600万元建成全区首个自然保护区智慧化监管中心"
+    }
+  ],
+  "notes": [
+    "本件为治理措施与投入的结构化摘录，不构成政策文件；具体项目进度以察右前旗政府发布为准。",
+    "本件与 huangqihai-nature-reserve 同源（同一篇报道）：本件聚焦修复措施，保护区概况见该件。"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "article:cn:wulanchabu-profile:huangqihai-nature-reserve"
+    }
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "黄旗海 生态治理",
+    "八项举措 黄旗海",
+    "察右前旗 生态修复"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://nmg.news.cn/20250325/675864883717443dbdc2f437fbb00b05/c.html",
+      "name": "新华网内蒙古频道：内蒙古察右前旗绘就黄旗海生态新图景"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/huangqihai-restoration-measures.jsonld",
+      "name": "黄旗海自然保护区生态保护治理八项举措与投入明细"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

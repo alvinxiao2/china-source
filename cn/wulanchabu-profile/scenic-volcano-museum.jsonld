@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-profile:scenic-volcano-museum",
+  "name": "天然火山博物馆",
+  "alternateName": "Natural Volcano Museum",
+  "description": "乌兰察布火山群是内蒙古高原南缘最年轻的火山群，喷发时间距今约1万年，共30多座火山，呈串珠状分布在地壳裂隙上，形成的枕状构造规模庞大、形态各异，是重要的火山地质遗迹。景区内有堰塞湖（由火山熔岩流堵截形成的湖泊）、玛尼堆、熔岩河（又称“石湖”）以及编号3号、4号（黑脑包山）、5号等火山景观。",
+  "text": [
+    "喷发时间近（距今1万年）",
+    "是内蒙古高原南缘最年轻的火山群"
+  ],
+  "datePublished": "2025-06-02",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/jqjd/1557365.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/jqjd/1557365.html",
+  "documentTitle": "天然火山博物馆",
+  "documentTitleEn": "Natural Volcano Museum",
+  "documentIssuers": [
+    "乌兰哈达草原火山公众号"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰哈达草原火山公众号（《天然火山博物馆》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "形成的枕状构造规模庞大",
+      "anchor": "形成的枕状构造规模庞大"
+    },
+    {
+      "fact": "是重要的火山地质遗迹",
+      "anchor": "是重要的火山地质遗迹"
+    }
+  ],
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/jqjd/1557365.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/jqjd/1557365.html",
+      "name": "天然火山博物馆"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/scenic-volcano-museum.jsonld",
+      "name": "天然火山博物馆"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

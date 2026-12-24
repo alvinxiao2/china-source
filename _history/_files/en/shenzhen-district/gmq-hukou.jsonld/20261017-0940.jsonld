@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:gmq-hukou",
+  "name": "Household Registration (Hukou) Processing in Guangming District",
+  "alternateName": "光明区户口办理",
+  "description": "A guide to household registration (hukou) services in Guangming District, Shenzhen.Application notes cover release from prison, military dependants, household population information queries, receiving fresh graduates (self-application), residents with non-local hukou, and Hong Kong, Macao, Taiwan, overseas Chinese and foreign nationals; policies and regulations and FAQs are also provided.Household registration telephone: 0755-84465000; complaint telephone: 0755-12345.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Guangming Public Security Sub-bureau, Shenzhen",
+    "telephone": "0755-84465000"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Household registration telephone",
+      "value": "0755-84465000"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Application notes",
+      "value": "release from prison, military dependants, household population information queries, receiving fresh graduates (self-application), residents with non-local hukou, Hong Kong/Macao/Taiwan, overseas Chinese and foreign nationals"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Related services",
+      "value": "Shenzhen Municipal Public Security Bureau online service window; Guangming Public Security Sub-bureau hukou service window; full workflow for handling hukou matters"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Complaint telephone",
+      "value": "0755-12345"
+    }
+  ],
+  "source": "https://www.szgm.gov.cn/132100/135232/544144/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/132100/135232/544144/index.html",
+  "documentTitle": "户口办理",
+  "documentTitleEn": "Household Registration (Hukou) Processing",
+  "documentIssuers": [
+    "General Office of the Guangming District People's Government, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Guangming District People's Government, Shenzhen (\"Household Registration (Hukou) Processing\", https://www.szgm.gov.cn/132100/135232/544144/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.",
+  "notes": [
+    "自译（无官方英文版）",
+    "Application notes, the household registration telephone and related services are rendered verbatim from the official \"Household Registration\" page."
+  ],
+  "isBasedOn": "https://www.szgm.gov.cn/132100/135232/544144/index.html",
+  "datePublishedBasis": "not-stated"
+}

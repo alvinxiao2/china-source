@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:guangzhou-profile:administrative-divisions",
+  "name": "行政区划",
+  "alternateName": "Administrative Divisions",
+  "description": "广州市政务新闻披露的供地地块涉及番禺区化龙镇与石楼镇等镇街单元：化龙镇金轩三路南侧地块二约80亩，拟引入现代物流业与供应链管理服务；石楼镇浮莲路东侧地块一、地块三合计约65亩，拟引入船舶及相关装置制造产业。本地门户据此呈现镇级单元与产业导向的对应关系。",
+  "text": [
+    "化龙镇金轩三路南侧地块二约80亩，拟引入现代物流业、供应链管理服务，为片区产业物流运输提供坚实基础。",
+    "石楼镇浮莲路东侧地块一、地块三合计约65亩，拟引入船舶及相关装置制造产业，为园区建设和海洋装备产业集聚发展提供有力用地支撑。"
+  ],
+  "datePublished": "2026-11-25",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11119990.html",
+  "sourceEn": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11119990.html",
+  "isBasedOn": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11119990.html",
+  "documentTitle": "广州政务新闻动态",
+  "documentTitleEn": "Guangzhou Government News Update",
+  "documentIssuers": [
+    "广州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：广州市人民政府（《广州政务新闻动态》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11119990.html",
+      "name": "广州政务新闻动态"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/guangzhou-profile/administrative-divisions.jsonld",
+      "name": "行政区划"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

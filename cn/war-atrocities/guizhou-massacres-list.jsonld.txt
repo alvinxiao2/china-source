@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:guizhou-massacres-list",
+  "name": "日军轰炸贵州造成的惨案名录（部分）",
+  "description": "抗日战争纪念网《日寇暴行：1939年2月-1944年12月日军在贵州省的暴行（上）》一文所列日军轰炸贵州造成的惨案，按该文小标题逐案收录，共 3 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是贵州全省的完整统计。",
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "贵阳二·四大轰炸惨案",
+      "item": {
+        "@type": "Event",
+        "name": "贵阳二·四大轰炸惨案",
+        "startDate": "1939年2月4日",
+        "location": {
+          "@type": "Place",
+          "name": "贵州省贵阳市"
+        },
+        "description": "1939年2月4日中午11时许，日军18架大型轰炸机自贵阳城东门外东山垭口侵入市区，分三队轰炸中山东路、大十字、中山西路、富水中路、打鱼街等处，投弹近200枚，其中不少是燃烧弹。民教馆广场正在集合数千人讲授防空知识，炸死炸伤200余人；太平桥王姓院内中一弹，40余人被炸死；大十字岗亭3名警察丧生。全城被炸死者488人，重伤735人，被毁房屋1326幢（间），财产损失3380万元以上。",
+        "casualties": "炸死488人，重伤735人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "荔波大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "荔波大屠杀",
+        "startDate": "1944年11月下旬",
+        "location": {
+          "@type": "Place",
+          "name": "贵州省荔波县"
+        },
+        "description": "1944年11月下旬，日军第十一军团由广西分两路进犯荔波，12月3日千余人由南门攻入县城，4日拂晓撤离，8日全部撤出县境。日军任意枪杀手无寸铁的群众，向躲在山洞的群众施放毒气，将妇女奸污后就地杀掉，屠杀群众近2000人，打伤3000多人；全县13个乡（镇）7000多户房屋被烧被炸，宰杀耕牛7000多头、猪15000多头，2万多人无家可归。",
+        "casualties": "屠杀群众近2000人，打伤3000多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "日军在三都的暴行",
+      "item": {
+        "@type": "Event",
+        "name": "日军在三都的暴行",
+        "startDate": "1944年11月27日",
+        "location": {
+          "@type": "Place",
+          "name": "贵州省三都县"
+        },
+        "description": "1944年11月27日，日军第三师团第六联队1500多人由荔波佳荣乡进犯九阡，28日侵占九阡，打死群众13人、打伤7人、烧毁房屋253间；29日侵入三洞乡，向躲在板栗洞的群众开枪并施放毒气，打死毒死30多人；30日进犯三都县城，沿途烧毁民房28家84间，仅三合到单尧不过6里就杀了15人。12月5日日军复抵三都，在上江烧毁民房80多间。日军在三都境内5天左右，打死无辜群众119人，打伤180人。",
+        "casualties": "打死无辜群众119人，打伤180人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-680-151406.html",
+  "datePublished": "2026-02-10",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-680-151406.html",
+  "documentTitle": "日寇暴行：1939年2月-1944年12月日军在贵州省的暴行（上）",
+  "documentTitleEn": "Japanese Atrocities: Japanese Atrocities in Guizhou Province, February 1939 - December 1944 (Part 1)",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本件只用《日寇暴行：1939年2月-1944年12月日军在贵州省的暴行（上）》一篇源文，收该文小标题下 3 个有独立死难数字的个案，未与其他篇目拼接。",
+    "源文“日机轰炸贵州的暴行”一节是1938—1942年逐次空袭的年表，其中1939年2月4日一条与“贵阳二·四大轰炸惨案”重复记载同一事件，为避免重复，本件不单独立条。",
+    "数字照源文串写，未换算、未合计；源文对同一事件偶有异说（如日机架次），本件只取正文主叙数字。",
+    "源文为抗日战争纪念网转载《侵华日军暴行总录》，属媒体类来源（sourceType=media），非官方档案。"
+  ],
+  "evidence": [
+    {
+      "anchor": "被炸死者488人，重伤735人"
+    },
+    {
+      "anchor": "屠杀群众近2000人，打伤3000多人"
+    },
+    {
+      "anchor": "打死无辜群众119人，打伤180人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《日寇暴行：1939年2月-1944年12月日军在贵州省的暴行（上）》（2026-02-10）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-680-151406.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-680-151406.html",
+      "name": "日寇暴行：1939年2月-1944年12月日军在贵州省的暴行（上）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/guizhou-massacres-list.jsonld",
+      "name": "日军轰炸贵州造成的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

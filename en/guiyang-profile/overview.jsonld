@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:guiyang-profile:overview",
+  "name": "Guiyang — Profile & Tourism Overview",
+  "description": "Structured overview of Guiyang: city profile, administrative divisions, economy, geography and transport, cultural heritage, scenic spots, festivals, and arrival information.",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.guiyang.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/guiyang-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:en:guiyang-profile:administrative-divisions",
+      "name": "Guiyang Administrative Divisions",
+      "sourceType": "official",
+      "entityPath": "guiyang-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/guiyang-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:en:guiyang-profile:city-profile-intro",
+      "name": "Guiyang Overview",
+      "sourceType": "official",
+      "entityPath": "guiyang-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/guiyang-profile/economy.jsonld",
+      "identifier": "creativework:en:guiyang-profile:economy",
+      "name": "Guiyang Economy",
+      "sourceType": "official",
+      "entityPath": "guiyang-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/guiyang-profile/geography-transport.jsonld",
+      "identifier": "creativework:en:guiyang-profile:geography-transport",
+      "name": "Guiyang Geography and Transport",
+      "sourceType": "official",
+      "entityPath": "guiyang-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/guiyang-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:en:guiyang-tourism:culture-heritage",
+      "name": "Guiyang Cultural Heritage",
+      "sourceType": "official",
+      "entityPath": "guiyang-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/guiyang-tourism/festivals-events.jsonld",
+      "identifier": "creativework:en:guiyang-tourism:festivals-events",
+      "name": "Guiyang Festivals and Events",
+      "sourceType": "official",
+      "entityPath": "guiyang-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/guiyang-tourism/getting-there.jsonld",
+      "identifier": "creativework:en:guiyang-tourism:getting-there",
+      "name": "Guiyang Transport and Access",
+      "sourceType": "official",
+      "entityPath": "guiyang-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/guiyang-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:en:guiyang-tourism:scenic-representative",
+      "name": "Guiyang Representative Scenic Areas",
+      "sourceType": "official",
+      "entityPath": "guiyang-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

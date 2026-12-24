@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:xiongan-profile:food",
+  "name": "Food",
+  "alternateName": "美食",
+  "description": "Local food of Xiongan New Area: featuring produce from the Baiyangdian waters, representative dishes and foods include Baiyangdian stewed fish, Anxin whole-fish banquet, haggis rice noodles (yangza fen), candied hawthorn, tanggua (maltose) sweets, Xiongan sweet potato and Baiyangdian local specialties.；Candied Hawthorns：2025-04-22；Baiyangdian Stewed Fish：2025-04-15；Taiwanese Cuisine：2025-04-04；Lamb Offal Noodles：2025-01-24；Maltose Melon：2025-01-22；Xiongan Countryside Park：2025-01-11；Anxin Whole-Fish Banquet：2025-01-07；Taiwanese Snacks：2024-12-19；Baiyangdian Stewed Fish：2024-11-29；Xiongan Sweet Potato：2024-11-28；Baiyangdian Local Specialties：2024-11-27；Baiyangdian：2024-08-15",
+  "numberOfItems": 0,
+  "hasPart": [],
+  "source": "https://www.xiongan.gov.cn/info/wams.htm",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.xiongan.gov.cn/info/wams.htm",
+  "documentTitle": "美食",
+  "documentTitleEn": "Food",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"美食\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "Data taken from the \"Food\" section page of the official Xiongan website (https://www.xiongan.gov.cn/info/wams.htm); entry names are transcribed verbatim."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area, Hebei"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Representative foods",
+      "value": "Baiyangdian stewed fish, Anxin whole-fish banquet, yangza fen, candied hawthorn, tanggua sweets, Xiongan sweet potato, Baiyangdian local specialties"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/info/wams.htm",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/info/wams.htm",
+      "name": "美食"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/food.jsonld",
+      "name": "Food"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

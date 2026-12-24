@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:nanchang-tourism:festivals-events",
+  "name": "南昌节庆活动",
+  "alternateName": "Nanchang Festivals and Events",
+  "description": "南昌市政府网2026年2月报道，南昌以多元品牌活动持续擦亮“天下英雄城”名片。2025年国庆烟花晚会以“盛世华彩 豫章欢歌”为主题，5000架无人机勾勒城市地标，吸引122万市民游客现场观看，创历史新高。2024年、2025年分别引入27场、36场重量级明星演唱会；南昌马拉松、国际龙舟赛等全民赛事接连上演。",
+  "text": [
+    "每年迎春、国庆两场烟花晚会更是场场出彩，2025年国庆烟花晚会以“盛世华彩 豫章欢歌”为主题，5000架无人机在夜空勾勒祖国江山与城市地标，多彩烟花依次演绎“滕阁耀千秋”“洪城铸忠魂”“赣水涌新潮”“豫章举鹏程”四大篇章，吸引122万市民游客现场观看，创下历史新高，无人机勾勒的“可爱的南昌”字样与四色烟花交织，实现了科技与文化的完美融合。",
+    "抢抓“票根经济”风口，南昌精准对接年轻群体需求，2024年、2025年分别引入27场、36场重量级明星演唱会，来自全国各地的歌迷齐聚，不少人看完演出后深度打卡南昌美食与景点。同时，“南昌市横渡赣江活动”“中国南昌国际龙舟赛”“南昌马拉松”“万人骑游夜跑”“骑行阅赣江”等全民赛事活动接连上演，推动形成“为一场演出、为一场赛事奔赴南昌”的旅游新常态，让英雄城的烟火气与活力持续迸发。"
+  ],
+  "datePublished": "2026-02-03",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nc.gov.cn/ncszf/jrnc/202602/0c27a835386844a182a906e227bffa21.shtml",
+  "sourceEn": "https://www.nc.gov.cn/ncszf/jrnc/202602/0c27a835386844a182a906e227bffa21.shtml",
+  "isBasedOn": "https://www.nc.gov.cn/ncszf/jrnc/202602/0c27a835386844a182a906e227bffa21.shtml",
+  "documentTitle": "英雄城城市品牌何以愈亮愈鲜",
+  "documentTitleEn": "Why the Heroic City Brand Keeps Shining Brighter",
+  "documentIssuers": [
+    "南昌市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南昌市人民政府（《英雄城城市品牌何以愈亮愈鲜》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nc.gov.cn/ncszf/jrnc/202602/0c27a835386844a182a906e227bffa21.shtml",
+      "name": "英雄城城市品牌何以愈亮愈鲜"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/nanchang-tourism/festivals-events.jsonld",
+      "name": "南昌节庆活动"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:customs:cross-border-trade-facilitation",
+  "name": "深圳海关跨境贸易便利化专项行动措施解读（一）（二）（三）",
+  "description": "深圳海关“关Sir”推出跨境贸易便利化专项行动措施解读共三篇：解读（一）《「要想快，先“补钙”」关Sir推出跨境贸易便利化专项行动措施解读（一）》（发布 2026-04-15 09:56）；解读（二）《全懂了！关Sir推出跨境贸易便利化专项行动措施解读（二）》（发布 2026-06-09 09:59）；解读（三）《还有高招？关Sir跨境贸易便利化专项行动措施解读（三）》（发布 2026-05-29 09:58）。",
+  "text": [
+    "解读（一）《「要想快，先“补钙”」关Sir推出跨境贸易便利化专项行动措施解读（一）》，文章来源：深圳海关，发布时间 2026-04-15 09:56。正文为图片，文本未取到。",
+    "解读（二）《全懂了！关Sir推出跨境贸易便利化专项行动措施解读（二）》，文章来源：深圳海关，发布时间 2026-06-09 09:59。正文为图片，文本未取到。",
+    "解读（三）《还有高招？关Sir跨境贸易便利化专项行动措施解读（三）》，文章来源：深圳海关，发布时间 2026-05-29 09:58。正文为图片，文本未取到。"
+  ],
+  "source": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324263033.html",
+  "scheme": "http-only",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "candidateDate": "2026-06-11",
+  "candidateDateNote": "由 source URL 推得；来源页正文未核到该日期（未核验）",
+  "sourceEn": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324263033.html",
+  "documentTitle": "关Sir推出跨境贸易便利化专项行动措施解读（一）（二）（三）（中华人民共和国深圳海关）",
+  "documentTitleEn": "Interpretation (I) (II) (III) of the Special Action Measures for Cross-Border Trade Facilitation (Shenzhen Customs of the PRC)",
+  "documentIssuers": [
+    "中华人民共和国深圳海关"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-11",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中华人民共和国深圳海关（《关Sir推出跨境贸易便利化专项行动措施解读（一）（二）（三）（中华人民共和国深圳海关）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "scheme:\"http-only\" —— 该政府站点当前仅 HTTP 可达（HTTPS 不可用），故 source 记 http 地址。",
+    "三篇合并：解读（一）http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324263033.html （200）；解读（二）http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324253326.html （200）；解读（三）http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324213196.html （200）。",
+    "降级为入口级：三篇正文均为单张图片，可提取文本为空，未逐条录入解读内容。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324263033.html",
+      "name": "关Sir推出跨境贸易便利化专项行动措施解读（一）（二）（三）（中华人民共和国深圳海关）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/customs/cross-border-trade-facilitation.jsonld",
+      "name": "深圳海关跨境贸易便利化专项行动措施解读（一）（二）（三）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

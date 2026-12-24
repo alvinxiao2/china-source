@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:huhhot-tourism:festivals-events",
+  "name": "呼和浩特节庆活动",
+  "alternateName": "Hohhot Festivals and Events",
+  "description": "据呼和浩特市文化旅游广电局总结，第24届昭君文化节在敕勒川草原、大黑河军事文化乐园、大召历史文化旅游区等地举办，以“唱响北疆文化 传承青城文脉”为主题，共设置艺术演艺、文化交流、互动体验、展览展示、潮玩露营5大类15项文旅活动；活动期间全市共计接待国内旅游人数514.66万人次。",
+  "text": [
+    "本届文化节于9月1日至10月6日在敕勒川草原、大黑河军事文化乐园、大召历史文化旅游区等地举办，以“唱响北疆文化 传承青城文脉 ”为主题，以铸牢中华民族共同体意识为主线，讲好“北疆文化”故事，唱响“北疆文化”品牌，共设置艺术演艺、文化交流、互动体验、展览展示、潮玩露营5大类15项文旅活动。",
+    "9月份昭君文化节活动集中举办期间，全市共计接待国内旅游人数514.66万人次，同比增长99.98%，实现国内旅游收入80.82亿元，同比增长187.31%，接待国内游客人数和国内旅游人数均为全区第一。"
+  ],
+  "datePublished": "2023-12-25",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://wlgd.huhhot.gov.cn/zwgk/tzgg/202403/t20240311_1670617.html",
+  "sourceEn": "http://wlgd.huhhot.gov.cn/zwgk/tzgg/202403/t20240311_1670617.html",
+  "isBasedOn": "http://wlgd.huhhot.gov.cn/zwgk/tzgg/202403/t20240311_1670617.html",
+  "documentTitle": "第二十四届呼和浩特昭君文化节工作总结",
+  "documentTitleEn": "Summary of the 24th Hohhot Zhaojun Culture Festival",
+  "documentIssuers": [
+    "呼和浩特市文化旅游广电局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：呼和浩特市文化旅游广电局（《第二十四届呼和浩特昭君文化节工作总结》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://wlgd.huhhot.gov.cn/zwgk/tzgg/202403/t20240311_1670617.html",
+      "name": "第二十四届呼和浩特昭君文化节工作总结"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/huhhot-tourism/festivals-events.jsonld",
+      "name": "呼和浩特节庆活动"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

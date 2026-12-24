@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:xiongan-profile:leadership-info",
+  "name": "Leadership of Xiongan New Area",
+  "alternateName": "雄安新区领导",
+  "description": "The \"Leadership Information\" section of the official website of Xiongan New Area lists 12 leaders: Zhang Guohua, Wu Bo, Luo Zhiqin, Yu Guoyi, Liu Zhiliang, Gao Huaijun, Wang Jiping, Geng Feng, Li Huaxia, Hao Zhonghua, Mei Xinyang and Yang Lei.",
+  "numberOfItems": 12,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Zhang Guohua"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Wu Bo"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Luo Zhiqin"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Yu Guoyi"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Liu Zhiliang"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Gao Huaijun"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Wang Jiping"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Geng Feng"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Li Huaxia"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Hao Zhonghua"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Mei Xinyang"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Yang Lei"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/zwgk/ldxx.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.xiongan.gov.cn/zwgk/ldxx.html",
+  "documentTitle": "领导信息",
+  "documentTitleEn": "Leadership Information",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"领导信息\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "This item lists only the names of the leaders on the source page; positions and portfolios are given on the source page."
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/zwgk/ldxx.html",
+  "datePublishedBasis": "not-stated"
+}

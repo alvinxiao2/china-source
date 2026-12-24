@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-policy:tourism-four-destinations-plan",
+  "name": "乌兰察布市人民政府关于印发乌兰察布市落实《关于促进文旅深度融合推动旅游业高质量发展的意见和打造“旅游四地”实施方案（2023-2025）》的任务清单的通知",
+  "alternateName": "Notice of Ulanqab Municipal People's Government on Issuing the Task List of Ulanqab City for Implementing the Opinions on Promoting the Deep Integration of Culture and Tourism and the High-Quality Development of the Tourism Industry and the Implementation Plan for Building the \"Four Tourism Destinations\" (2023-2025)",
+  "description": "乌兰察布市人民政府2024年4月印发，文末落款2024年4月10日，任务清单经市人民政府2024年第8次常务会议审议通过。",
+  "text": [
+    "乌兰察布市人民政府关于印发乌兰察布市落实《关于促进文旅深度融合推动旅游业高质量发展的意见和打造“旅游四地”实施方案（2023-2025）》的任务清单的通知（乌兰察布市人民政府 2024年4月10日）",
+    "目标：丰富旅游度假业态，推动产业融合发展。到2025年底，指导创建国家级旅游度假区或5A级景区1家，培育创建4A级景区2家，3A级景区2家，扩大2A级景区基础盘，培育创建自治区级旅游休闲街区达到3-5条，打造乌兰察布10条避暑度假精品线路，引流北京市民和外地游客400万人次以上。"
+  ],
+  "datePublished": "2024-04-10",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/zfwj/1525887.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zfwj/1525887.html",
+  "documentTitle": "乌兰察布市人民政府关于印发乌兰察布市落实《关于促进文旅深度融合推动旅游业高质量发展的意见和打造“旅游四地”实施方案（2023-2025）》的任务清单的通知",
+  "documentTitleEn": "Notice of Ulanqab Municipal People's Government on Issuing the Task List of Ulanqab City for Implementing the Opinions on Promoting the Deep Integration of Culture and Tourism and the High-Quality Development of the Tourism Industry and the Implementation Plan for Building the \"Four Tourism Destinations\" (2023-2025)",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《乌兰察布市人民政府关于印发乌兰察布市落实《关于促进文旅深度融合推动旅游业高质量发展的意见和打造“旅游四地”实施方案（2023-2025）》的任务清单的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/zfwj/1525887.html",
+  "evidence": [
+    {
+      "fact": "各旗县市区人民政府",
+      "anchor": "各旗县市区人民政府，市直各有关部门： 《乌兰察布市落实〈关于促进文旅深度融合推动旅游业高质量发展的意见和打造“旅游四地”实施方案（2023-2025）〉的任务清单〉》已经市人民政府2024年第8次常务会议审议通过，现印发给你们，请认真贯彻落实。"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/zfwj/1525887.html",
+      "name": "乌兰察布市人民政府关于印发乌兰察布市落实《关于促进文旅深度融合推动旅游业高质量发展的意见和打造“旅游四地”实施方案（2023-2025）》的任务清单的通知"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/tourism-four-destinations-plan.jsonld",
+      "name": "乌兰察布市人民政府关于印发乌兰察布市落实《关于促进文旅深度融合推动旅游业高质量发展的意见和打造“旅游四地”实施方案（2023-2025）》的任务清单的通知"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

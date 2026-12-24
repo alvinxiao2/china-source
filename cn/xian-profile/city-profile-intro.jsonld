@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xian-profile:city-profile-intro",
+  "name": "西安市情概况",
+  "alternateName": "Xi'an — City Profile",
+  "description": "西安古称长安，是中国西北部最大的中心城市，下辖11个区、2个县、6个国家及省级重点开发区，并代管西咸新区。2025年末全市常住人口1323.63万人。西安地处关中平原中部，是国家明确建设的国际化大都市、国家中心城市，获评国家卫生城市、国家园林城市、全国文明城市等。2025年全市地区生产总值（初步核算）13902.67亿元，按不变价格计算比上年增长4.7%。",
+  "text": [
+    "西安古称长安，是中国西北部最大的中心城市，下辖11个区（新城区、碑林区、莲湖区、灞桥区、未央区、雁塔区、阎良区、临潼区、长安区、高陵区、鄠邑区）、2个县（蓝田县、周至县）、6个国家及省级重点开发区（西安高新技术产业开发区、经济技术开发区、曲江新区、阎良国家航空产业基地、国家民用航天产业基地、浐灞国际港），并代管一个国家级新区，即西咸新区。",
+    "2025年，年末全市常住人口1323.63万人。",
+    "西安地处关中平原中部，是国家明确建设的国际化大都市、国家中心城市，获评国家卫生城市、国家园林城市、中国形象最佳城市、中国国际形象最佳城市、中国最具幸福感城市、全国文明城市等。",
+    "2025年，全市地区生产总值（初步核算）13902.67亿元，按不变价格计算，比上年增长4.7%。",
+    "一般公共预算收入979.35亿元，比上年下降2.3%，其中，税收收入701.77亿元，下降1.8%。",
+    "一般公共预算支出1513.02亿元，下降3.1%。",
+    "全年全市居民人均可支配收入47496元，比上年增长5.4%，按常住地分，城镇居民人均可支配收入56324元，增长4.9%，农村居民人均可支配收入22425元，增长5.9%。"
+  ],
+  "datePublished": "2026-06-03",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.xa.gov.cn/sq/csgk/sqjj/1.html",
+  "sourceEn": "https://www.xa.gov.cn/sq/csgk/sqjj/1.html",
+  "isBasedOn": "https://www.xa.gov.cn/sq/csgk/sqjj/1.html",
+  "documentTitle": "市情简介--西安市人民政府",
+  "documentTitleEn": "Xi'an City Profile — Municipal Government Portal",
+  "documentIssuers": [
+    "西安市人民政府门户网站（来源：市统计局）"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西安市人民政府门户网站（来源：市统计局）（《市情简介--西安市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面标注发布日期：2026-06-03。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xa.gov.cn/sq/csgk/sqjj/1.html",
+      "name": "市情简介--西安市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xian-profile/city-profile-intro.jsonld",
+      "name": "西安市情概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

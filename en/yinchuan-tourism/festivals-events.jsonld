@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:yinchuan-tourism:festivals-events",
+  "name": "Yinchuan Festivals and Events",
+  "alternateName": "银川节庆活动",
+  "description": "The Yinchuan municipal government reports that this year's May Day holiday, themed 'At the Foot of the Helan Mountains, Trendy Yinchuan', features 5 major activity sections and over 30 special cultural and tourism events, together with 3 boutique travel routes — the 'trendy photo tour', 'tipsy relaxation tour' and 'lively gathering tour' — catering to young visitors, quality leisure and family outings.",
+  "text": [
+    "For this year's May Day holiday, Yinchuan, under the theme 'At the Foot of the Helan Mountains, Trendy Yinchuan', has carefully planned 5 major activity sections, over 30 special cultural and tourism events, and a number of benefit measures.",
+    "To make visiting easier, Yinchuan has designed 3 boutique travel routes: the 'trendy photo tour' linking Zhenbeibao Western Film Studio and Lanshan Park for art and check-ins aimed at young visitors; the 'tipsy relaxation tour' covering Helan Mountain homestays and boutique wineries for quality leisure; and the 'lively gathering tour' integrating food markets and night markets for families and groups."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.yinchuan.gov.cn/xwzx/mrdt/202604/t20260422_5222911.html",
+  "sourceEn": "https://www.yinchuan.gov.cn/xwzx/mrdt/202604/t20260422_5222911.html",
+  "isBasedOn": "https://www.yinchuan.gov.cn/xwzx/mrdt/202604/t20260422_5222911.html",
+  "documentTitle": "银川“五一”30余项文旅活动邀你畅游",
+  "documentTitleEn": "Yinchuan Invites Visitors with Over 30 Cultural and Tourism Events for May Day",
+  "documentIssuers": [
+    "银川市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：银川市人民政府（《银川“五一”30余项文旅活动邀你畅游》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.yinchuan.gov.cn/xwzx/mrdt/202604/t20260422_5222911.html",
+      "name": "银川“五一”30余项文旅活动邀你畅游"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/yinchuan-tourism/festivals-events.jsonld",
+      "name": "Yinchuan Festivals and Events"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

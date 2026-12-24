@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-industry:specialized-sme-grading-rules",
+  "name": "Implementation Rules of the Shenzhen Municipal Bureau of Industry and Information Technology for the Tiered Cultivation and Management of High-Quality SMEs (2025 Revision)",
+  "description": "Formulated under the Interim Measures for the Tiered Cultivation and Management of High-Quality SMEs (MIIT Enterprise [2022] No.63); document number Shen Gong Xin Gui [2025] No.8, issued on 2025-10-14.High-quality SMEs consist of three tiers: innovative SMEs, specialized and sophisticated (\"specialized, refined, distinctive and innovative\") SMEs, and specialized and sophisticated \"little giant\" enterprises.",
+  "source": "https://gxj.sz.gov.cn/gkmlpt/content/12/12433/post_12433291.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://gxj.sz.gov.cn/gkmlpt/content/12/12433/post_12433291.html",
+  "documentTitle": "《深圳市工业和信息化局优质中小企业梯度培育管理实施细则》（2025年修订版）",
+  "documentTitleEn": "Implementation Rules of the Shenzhen Municipal Bureau of Industry and Information Technology for the Tiered Cultivation and Management of High-Quality SMEs (2025 Revision)",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Industry and Information Technology"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Industry and Information Technology (\"Implementation Rules of the Shenzhen Municipal Bureau of Industry and Information Technology for the Tiered Cultivation and Management of High-Quality SMEs (2025 Revision)\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Source index number 114403005907069935/2025-00316; document number Shen Gong Xin Gui [2025] No. 8; issued on 2025-10-14; expiry 2030-10-14.",
+    "This item is the normative document text (government information disclosure, regulations library); the description faithfully renders the key points of Chapters 1-5 (General Provisions)."
+  ],
+  "isBasedOn": "https://gxj.sz.gov.cn/gkmlpt/content/12/12433/post_12433291.html",
+  "datePublishedBasis": "not-stated"
+}

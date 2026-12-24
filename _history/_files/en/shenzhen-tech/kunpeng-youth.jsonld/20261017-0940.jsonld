@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "en",
+  "identifier": "howto:en:shenzhen-tech:kunpeng-youth",
+  "name": "2026 Shenzhen Kunpeng Youth Innovation Programme",
+  "description": "The 2026 application guidelines for the Shenzhen Kunpeng Youth Innovation Programme have been issued;the online filing and acceptance period is 3 August 2026 to 4 September 2026 (18:00 deadline). The Kunpeng Youth Programme targets young people worldwide engaged in innovation and entrepreneurship,using a \"enter the library first,then support\" mechanism;entry methods include direct entry,recommended entry and invited entry. After entry.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Online filing and acceptance period: 3 August 2026 to 4 September 2026 (18:00 deadline)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Applicants (units or teams) must apply independently; in principle, the project leader's account is used to log in to the Shenzhen Science and Technology Business Management System (https://sticapply.sz.gov.cn) to file online or download the form."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "File the application form online, upload scanned application materials as required (copies must bear the applicant's official seal or team signature), click \"print signature and seal page\" after submission, and sign, seal and upload the scan within the acceptance period."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "No paper application materials need to be submitted to the government service centre counter; after the project is approved for funding, the applicant must submit paper materials and present the originals (time and method to be notified separately)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Project entry: Kunpeng project entry at http://stic.sz.gov.cn/xxgk/ztzl/kunpeng/; business consultation hotlines 0755-83699869, 26551943 and 83672185."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Shenzhen Science and Technology Business Management System (https://sticapply.sz.gov.cn)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Kunpeng Youth Project library (http://stic.sz.gov.cn/xxgk/ztzl/kunpeng/)"
+    }
+  ],
+  "totalTime": "Not specified in the official source; refer to the processing authority for current information",
+  "estimatedCost": "Not specified in the official source; refer to the processing authority for current information",
+  "source": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_12897403.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_12897403.html",
+  "documentTitle": "Notice of the Shenzhen Science and Technology Innovation Bureau on Issuing the 2026 Application Guidelines for the Shenzhen Kunpeng Youth Innovation Programme",
+  "documentTitleEn": "Notice of the Shenzhen Science and Technology Innovation Bureau on Issuing the 2026 Application Guidelines for the Shenzhen Kunpeng Youth Innovation Programme",
+  "documentIssuers": [
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市科技创新局 (Notice of the Shenzhen Science and Technology Innovation Bureau on Issuing the 2026 Application Guidelines for the Shenzhen Kunpeng Youth Innovation Programme)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Measures: Measures for the Administration of the Shenzhen Kunpeng Youth Innovation and Entrepreneurship Programme (https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12826929.html, document number Shen Ke Chuang Gui [2025] No. 2, signed 2025-04-18, effective 2025-05-01, valid for 5 years). Key points: project leaders entering the library must be aged 40 or under (43 or under for women), with a college diploma or above (including those studying or on leave of absence); for leaders who are veterans the age limit is 45, and may be relaxed appropriately for exceptionally outstanding persons; project teams must have at least 2 members; the award subsidy may be combined with event prize money; entered projects are included in the Shenzhen Science and Technology Innovation Seed Fund library and may receive talent benefits, office space support and S&T finance support.",
+    "Policy interpretation: https://stic.sz.gov.cn/xxgk/zcfg/zcjd/content/post_12957992.html (2025-04-18).",
+    "The source page lists no totalTime / estimatedCost.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_12897403.html",
+  "datePublishedBasis": "not-stated"
+}

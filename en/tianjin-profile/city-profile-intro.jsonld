@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:tianjin-profile:city-profile-intro",
+  "name": "Tianjin Overview",
+  "alternateName": "天津市情概况",
+  "description": "The \"City Profile\" section of the Tianjin government portal compiles city information, listing annual statistical communiques on national economic and social development for 2025, 2024, 2023 and 2022. The site is hosted by the Tianjin Municipal People's Government Office and run by its Government Information Release Centre. The portal presents city information through section navigation and communique lists, and the captured corpus contains no narrative overview paragraph.",
+  "text": [
+    "Statistical communique on national economic and social development for 2025; for 2024; for 2023; for 2022.",
+    "Hosted by the Tianjin Municipal People's Government Office; all rights reserved ©; run by the Government Information Release Centre of the Tianjin Municipal People's Government Office."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.tj.gov.cn/sq/",
+  "sourceEn": "https://www.tj.gov.cn/sq/",
+  "isBasedOn": "https://www.tj.gov.cn/sq/",
+  "documentTitle": "市情_天津政务网",
+  "documentTitleEn": "City Profile — Tianjin Government Portal",
+  "documentIssuers": [
+    "天津市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：天津市人民政府（《市情_天津政务网》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.tj.gov.cn/sq/",
+      "name": "市情_天津政务网"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/tianjin-profile/city-profile-intro.jsonld",
+      "name": "Tianjin Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

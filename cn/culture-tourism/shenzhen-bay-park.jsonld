@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:shenzhen-bay-park",
+  "name": "深圳湾公园",
+  "description": "深圳湾公园位于深圳市西南部深圳湾沿岸，东起福田红树林鸟类自然保护区，西接望海路，南至深港跨海大桥，北靠滨海大道，与人才公园、沙河休闲带、西延段无缝衔接。公园由2000年建成的红树林海滨生态园和2011年建成的深圳湾滨海休闲带两部分组成，总面积约128.74公顷，沿海岸线长约13公里，有14个主题园。",
+  "address": "深圳市西南部深圳湾沿岸（深圳湾滨海休闲带西段：深圳市南山区望海路旁）",
+  "openingHours": "6:00-23:00",
+  "telephone": "0755-83706489",
+  "source": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12595646.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12595646.html",
+  "documentTitle": "深圳湾公园",
+  "documentTitleEn": "Shenzhen Bay Park",
+  "documentIssuers": [
+    "深圳市城市管理和综合执法局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "交通指引：深圳湾公园地铁站-A、C、D2口直达；深圳湾滨海休闲带西段咨询电话 21616774。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市城市管理和综合执法局（《深圳湾公园》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12595646.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12595646.html",
+      "name": "深圳湾公园"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/shenzhen-bay-park.jsonld",
+      "name": "深圳湾公园"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "identifier": "place:en:culture-tourism:zijingshequ-library",
+  "inLanguage": "en",
+  "name": "Zijing Community Library",
+  "description": "The Zijing Community Library is located in Lianhua Street, Futian District.It is the first community-level public library in China co-built with a picture-book author, upgraded from an old community library serving the area for over 20 years and co-built with the well-known original picture-book author Ma Penghao, officially opening on 7 September 2025.",
+  "address": "Lianhua Subdistrict, Futian District (Zijing Community Library)",
+  "source": "https://www.szft.gov.cn/bmxx/qwtj/gzdt/content/post_12972177.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.szft.gov.cn/bmxx/qwtj/gzdt/content/post_12972177.html",
+  "documentTitle": "Ma Penghao x Zijing Community Library: China's First Community-Level Public Library Co-Built with a Picture-Book Author Opens",
+  "documentTitleEn": "Ma Penghao x Zijing Community Library: China's First Community-Level Public Library Co-Built with a Picture-Book Author Opens",
+  "alternateName": "马鹏浩×紫荆社区图书馆：全国首家原创绘本作家联名社区公共图书馆开馆啦",
+  "documentIssuers": [
+    "Shenzhen Futian District Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Futian District Bureau of Culture, Radio, Television, Tourism and Sports (\"Ma Penghao x Zijing Community Library: China's First Community-Level Public Library Co-Built with a Picture-Book Author Opens\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.szft.gov.cn/bmxx/qwtj/gzdt/content/post_12972177.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szft.gov.cn/bmxx/qwtj/gzdt/content/post_12972177.html",
+      "name": "Ma Penghao x Zijing Community Library: China's First Community-Level Public Library Co-Built with a Picture-Book Author Opens"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/zijingshequ-library.jsonld",
+      "name": "Zijing Community Library"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

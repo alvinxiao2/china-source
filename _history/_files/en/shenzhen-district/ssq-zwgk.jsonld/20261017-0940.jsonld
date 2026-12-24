@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:ssq-zwgk",
+  "name": "Government Information Disclosure of the Shenzhen-Shanwei Special Cooperation Zone",
+  "alternateName": "深圳市深汕特别合作区政务公开",
+  "description": "Government information disclosure in the Shenzhen-Shanwei Special Cooperation Zone covers information disclosure, decision disclosure and disclosure of key areas.Information disclosure includes the leaders section, organisational structure, work reports, personnel information, website reports, rule-of-law government building, result disclosure, plans and programmes, administrative licensing and Credit Shenshan.Decision disclosure includes policies and regulations, policy interpretation, major administrative decisions and land requisition information.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Party and Government Office of the Shenzhen-Shanwei Special Cooperation Zone"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Information disclosure",
+      "value": "Leaders section, organisational structure, work reports, personnel information, website reports, rule-of-law government building, result disclosure, plans and programmes, administrative licensing, Credit Shenshan"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Decision disclosure",
+      "value": "Policies and regulations, policy interpretation, major administrative decisions, land requisition information"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Key-area disclosure",
+      "value": "Fiscal funds, emergency management, government procurement, work safety, tax and fee reduction, food and drug safety, ecology and environment, engineering construction"
+    }
+  ],
+  "source": "https://www.szss.gov.cn/sstbhzq/cs/zwgk/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szss.gov.cn/sstbhzq/cs/zwgk/index.html",
+  "documentTitle": "政务公开_深汕网",
+  "documentTitleEn": "Government Information Disclosure - Shenzhen-Shanwei Special Cooperation Zone",
+  "documentIssuers": [
+    "Party and Government Office of the Shenzhen-Shanwei Special Cooperation Zone"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Party and Government Office of the Shenzhen-Shanwei Special Cooperation Zone ('政务公开_深汕网' https://www.szss.gov.cn/sstbhzq/cs/zwgk/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Disclosure items are rendered verbatim from the source page."
+  ],
+  "isBasedOn": "https://www.szss.gov.cn/sstbhzq/cs/zwgk/index.html",
+  "datePublishedBasis": "not-stated"
+}

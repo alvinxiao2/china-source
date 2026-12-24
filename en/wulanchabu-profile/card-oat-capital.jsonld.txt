@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:card-oat-capital",
+  "name": "China's Oat Capital",
+  "alternateName": "中国燕麦之都",
+  "description": "At the 7th China-Mongolia-Russia Food Festival and the 2nd China Ulanqab Food Culture Festival,Ulanqab was awarded the title of \"China's Oat Capital\" by the China National Food Industry Association. The city's oat industry has now formed an industrial chain covering introduction,breeding,propagation,extension,processing,sales and storage;it has 6 large enterprises integrating research and development,processing and sales.",
+  "text": [
+    "At the 7th China-Mongolia-Russia Food Festival and the 2nd China Ulanqab Food Culture Festival, Ulanqab was awarded the title of \"China's Oat Capital\" by the China National Food Industry Association.",
+    "At present the city's oat industry has formed an industrial chain covering introduction, breeding, propagation, extension, processing, sales and storage; the city has 6 large enterprises integrating research and development, processing and sales, and more than 200 small and medium-sized enterprises engaged in processing and sales."
+  ],
+  "datePublished": "2021-11-04",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/csmp/16114.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/16114.html",
+  "documentTitle": "中国燕麦之都",
+  "documentTitleEn": "China's Oat Capital",
+  "documentIssuers": [
+    "People's Government of Ulanqab City"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: People's Government of Ulanqab City (\"中国燕麦之都\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "乌兰察布市被中国食品工业协会授予“中国燕麦之都”称号",
+      "anchor": "乌兰察布市被中国食品工业协会授予“中国燕麦之都”称号"
+    }
+  ],
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/16114.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/csmp/16114.html",
+      "name": "中国燕麦之都"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/card-oat-capital.jsonld",
+      "name": "China's Oat Capital"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

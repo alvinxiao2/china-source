@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:dongxiao",
+  "name": "深圳市罗湖区东晓街道办事处",
+  "alternateName": "Dongxiao Subdistrict Office, Luohu District, Shenzhen",
+  "description": "东晓街道于2003年3月19日经深圳市人民政府批准成立，同年10月8日正式挂牌；地处罗湖区西北部，东起东晓路，西至广深铁路，南起布心路，北至吓围新村北（行政线），总面积3.482平方公里，人口120495人，户籍人口23650人。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市罗湖区东晓街道办事处",
+    "telephone": "0755-82673031",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市罗湖区翠山路国防大厦7至11楼",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "成立时间",
+      "value": "2003 年 3 月 19 日经深圳市人民政府批准成立，同年 10 月 8 日正式挂牌"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "总面积",
+      "value": "3.482 平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖社区",
+      "value": "松泉、绿景、草埔东、东晓、独树、兰花、马山、木棉岭 8 个社区工作站"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "股份合作公司",
+      "value": "英隆、吓围、独树、新屋吓、吓屋 5 个"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "人口",
+      "value": "120495 人（户籍人口 23650 人）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "业务咨询",
+      "value": "0755-82673031"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "咨询投诉",
+      "value": "0755-25671472；lh_dxb@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "节假日值班电话",
+      "value": "0755-82673032"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "工作时间",
+      "value": "星期一至星期五 9:00—18:00（节假日除外）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公交指引",
+      "value": "东晓街道办公交站：82、307、M403、M402、M192、M239 路；地铁 3 号线草埔站 B 出口"
+    }
+  ],
+  "url": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12629108.html",
+  "source": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12629108.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12629108.html",
+  "documentTitle": "罗湖区东晓街道办事处",
+  "documentTitleEn": "Dongxiao Subdistrict Office, Luohu District",
+  "documentIssuers": [
+    "深圳市罗湖区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市罗湖区人民政府办公室（《罗湖区东晓街道办事处》 https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12629108.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "机构简介、地址、联系方式、工作时间、公交指引均取自官方「政府机构 > 街道办事处」页，逐字转写。"
+  ],
+  "isBasedOn": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12629108.html",
+  "datePublishedBasis": "not-stated"
+}

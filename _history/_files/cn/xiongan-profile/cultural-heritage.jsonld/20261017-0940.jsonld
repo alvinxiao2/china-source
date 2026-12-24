@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:xiongan-profile:cultural-heritage",
+  "name": "文化传承",
+  "alternateName": "Cultural Heritage",
+  "description": "雄安新区的历史文化传承：雄安境内有鄚州城遗址等历史遗存，2025年考古工作者对雄安古州城遗址出土的唐代龙首进行了发掘复原；2025年6月10日，河北雄安新区管理委员会公布《雄安新区第一批新区级非物质文化遗产代表性项目名录》；",
+  "numberOfItems": 12,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "科技考古重现龙首真容——雄安古州城遗址唐代龙首发掘复原记",
+      "description": "2025-06-30"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "【100个雄安文化名词】④鄚州城遗址",
+      "description": "2025-06-27"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "雄安“You”意思丨当非遗遇到“未来之城”",
+      "description": "2025-06-24"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "大美雄安丨灯光璀璨启动区",
+      "description": "2025-06-18"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "雄安级非物质文化遗产代表性项目名录来了",
+      "description": "2025-06-13"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "从千年遗址到未来“地标”",
+      "description": "2025-06-11"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "在雄安，见证乒超联赛顶尖对决",
+      "description": "2025-06-10"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "雄安新区安新县举办白洋淀首届龙舟竞赛",
+      "description": "2025-06-04"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "雄东片区粽叶飘香迎端午，温情传递暖人心",
+      "description": "2025-06-01"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "端午“顶流”带你开启河北“粽”动员",
+      "description": "2025-05-31"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "舞动千年！非遗皮影带你“粽”享端午",
+      "description": "2025-05-31"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "网络中国节·端午丨今日端午，祝安康！",
+      "description": "2025-05-31"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/info/whcc.htm",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.xiongan.gov.cn/info/whcc.htm",
+  "documentTitle": "文化传承",
+  "documentTitleEn": "Cultural Heritage",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《文化传承》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "数据取自中国雄安官网「大美雄安—人文雄安—文化传承」栏目页（https://www.xiongan.gov.cn/info/whcc.htm），条目名与日期逐字转写。",
+    "「100个雄安文化名词」仅见已列条目（鄚州城遗址、孙奇逢、潘龄皋、张鳞甲），完整清单源页未汇总。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "河北雄安新区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "历史遗存",
+      "value": "鄚州城遗址、雄安古州城遗址"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "重点考古",
+      "value": "2025年雄安古州城遗址出土唐代龙首发掘复原"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "非遗名录",
+      "value": "《雄安新区第一批新区级非物质文化遗产代表性项目名录》，2025年6月10日公布"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "文化栏目",
+      "value": "「100个雄安文化名词」系列"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "文化设施",
+      "value": "荷花淀派文学馆"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/info/whcc.htm",
+  "datePublishedBasis": "not-stated"
+}

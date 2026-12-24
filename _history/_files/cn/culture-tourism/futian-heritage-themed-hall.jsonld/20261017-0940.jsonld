@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:futian-heritage-themed-hall",
+  "name": "福田文体中心·非遗主题馆",
+  "description": "福田文体中心·非遗主题馆采用社会力量“整体运营”模式，打造深圳特色非遗文化传播基地，构建“可看、可学、可体验”的非遗服务体系，与百名非遗传承人合作。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "原文出处",
+      "value": "福田文体中心·非遗主题馆社会化运营装修提升后，到底有哪些变化呢？（https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12417676.html）"
+    }
+  ],
+  "address": "福田区福华路103号",
+  "telephone": "88396460-0",
+  "source": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12417676.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12417676.html",
+  "documentTitle": "福田文体中心·非遗主题馆社会化运营装修提升后，到底有哪些变化呢？",
+  "documentTitleEn": "What Has Changed at the Futian Culture and Sports Center Intangible Cultural Heritage Hall After Its Socially-Operated Renovation?",
+  "documentIssuers": [
+    "区公共文化体育发展中心"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：区公共文化体育发展中心（《福田文体中心·非遗主题馆社会化运营装修提升后，到底有哪些变化呢？》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12417676.html",
+  "datePublishedBasis": "not-stated"
+}

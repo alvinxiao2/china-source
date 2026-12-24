@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:zhengzhou-tourism:getting-there",
+  "name": "交通抵达",
+  "alternateName": "Getting There",
+  "description": "郑州市人民政府办公室主办页面公布地址为郑州市中原路233号，邮编450007；产业核心承载平台位于郑州时尚核心区二砂文创园，占地6300平米。市民游客可依据上述门户披露的办公地址与园区区位信息规划到访路线。本地门户未披露机场、铁路等交通枢纽接驳细节，本条仅依据原文列示地址与区位。",
+  "text": [
+    "打印此文 关闭窗口 联系我们 郑重声明 网站地图 主办单位：郑州市人民政府办公室 地址：郑州市中原路233号 邮编：450007 网站标识码：4101000002 豫ICP备05012610号-1 豫公网安备 41010202002520号",
+    "位于郑州时尚核心区二砂文创园，占地6300平米，是落实三年行动方案及建设培育钻石之都的核心承载平台，推广中心将在本次大会上集中完成20余家产业链头部品牌入驻签约，补齐产业公共推广与交易服务短板，助力郑州把产能优势转化为品牌优势、市场交易优势。"
+  ],
+  "datePublished": "2026-11-13",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+  "sourceEn": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+  "isBasedOn": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+  "documentTitle": "《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会",
+  "documentTitleEn": "Press Conference on the Zhengzhou Action Plan for High-Quality Development of the Cultivated Diamond Industry (2026-2028)",
+  "documentIssuers": [
+    "郑州市人民政府办公室"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：郑州市人民政府办公室（《《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+      "name": "《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/zhengzhou-tourism/getting-there.jsonld",
+      "name": "交通抵达"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

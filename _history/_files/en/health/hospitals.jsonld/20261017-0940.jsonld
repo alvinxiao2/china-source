@@ -1,0 +1,106 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:health:hospitals",
+  "name": "Shenzhen Hospital Directory and Medical Institution Lookup (Including International Healthcare)",
+  "description": "The \"Public Institutions > Hospitals\" section of Shenzhen Government Online is the searchable hospital directory:users can search by hospital name and filter by district (Futian,Luohu,Yantian,Nanshan,Bao'an,Longgang,Longhua,Pingshan,Guangming,Dapeng New District and Shenshan Special Cooperation Zone),level (Level 3/Level 2/Level 1/None),grade (Grade A/Grade B/Grade C/None) and clinical departments;the page notes that hospitals are ordered automatically by update time. On international healthcare.",
+  "numberOfItems": 11,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Institutions licensed by the Municipal Health Commission",
+      "description": "Directory of medical institutions licensed by the Shenzhen Municipal Health Commission (Home > Convenience Services > Lookup > Medical Services)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Community Health Service Centres",
+      "description": "Directory of community health service centres (SheKang)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Vaccination Institutions",
+      "description": "Directory of vaccination institutions (search by district and name)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "List of Midwifery Institutions",
+      "description": "List of midwifery institutions."
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Medical Service Price Lookup - Non-profit Institutions",
+      "description": "Medical service price lookup for non-profit medical institutions."
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Medical Service Price Lookup - For-profit Institutions",
+      "description": "Medical service price lookup for for-profit medical institutions."
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Basic Information Lookup of Medical Institutions",
+      "description": "Basic information lookup of medical institutions."
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Community Health Service Centre System",
+      "description": "Entry to the Community Health Service Centre system."
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "List of Institutions Providing COVID-19 Nucleic Acid Sampling Services",
+      "description": "List of institutions providing COVID-19 nucleic acid sampling services."
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "COVID-19 Vaccine Booking",
+      "description": "Entry for COVID-19 vaccine booking."
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Nucleic Acid Sampling Booking",
+      "description": "Entry for nucleic acid sampling booking."
+    }
+  ],
+  "source": "https://www.sz.gov.cn/hospital/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.sz.gov.cn/hospital/",
+  "documentTitle": "Hospitals (Shenzhen Government Online · Public Institutions)",
+  "documentTitleEn": "Hospitals (Shenzhen Government Online · Public Institutions)",
+  "documentIssuers": [
+    "General Office of the Shenzhen Municipal People's Government",
+    "Shenzhen Municipal Health Commission"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Shenzhen Municipal People's Government; Shenzhen Municipal Health Commission (\"Hospitals (Shenzhen Government Online · Public Institutions)\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The hospitals page is a search-style directory (search by name plus filters for district/level/grade/clinical departments); the directory rows are loaded by page scripts and were not captured, so itemListElement lists only the official lookup entries shown on that page (verbatim). This item is a navigation to official lookup entries, not a complete hospital directory; for specific hospitals, departments, and addresses, rely on the official real-time lookup.",
+    "International healthcare content is not on the hospitals page; see \"Pooling Global Wisdom! The International Medical Department of Shenzhen People's Hospital is Officially Established\" by the Shenzhen Municipal Health Commission (https://wjw.sz.gov.cn/gzdt/content/post_12599920.html, information date 2026-01-14): the department provides one-stop international health management services covering outpatient care, inpatient care and dedicated examinations; a multilingual volunteer team (more than 30 medical staff so far, covering English, Cantonese, Japanese and Korean) provides direct settlement services with overseas medical insurance through cooperation with several high-end medical insurers; the hospital has 6 national key clinical specialties and 18 provincial key clinical specialties, and has introduced 46 top domestic and international medical teams including those of Academicians Zhong Nanshan and Dong Jiahong.",
+    "An English version of the government portal exists (Shenzhen Government Online English site), but the hospital directory page has no separate English version."
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/hospital/",
+  "datePublishedBasis": "not-stated"
+}

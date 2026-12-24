@@ -1,0 +1,237 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:culture-tourism:outbound-travel-agencies",
+  "inLanguage": "en",
+  "name": "List of Outbound-Travel Agencies in Shenzhen",
+  "description": "Page 1 of the directory of outbound-travel agencies in Shenzhen published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (dated 2026-06-09), listing 20 agencies with their name and business address.",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Guangdong Yuezhong Tourism Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Guangdong Yuezhong Tourism Co., Ltd.",
+        "address": "Units 20B4 and 20B5, Building AB, Nanfang Securities Building, No. 2016, Jianshe Rd., Jiabei Community, Nanhu Subdistrict, Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Shenzhen Huanlv Tong International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Huanlv Tong International Travel Service Co., Ltd.",
+        "address": "Room 711, Middle/East Tower, Fengshan Building, No. 10, Fenghuang Rd., Xinyi Community, Huangbei Subdistrict, Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Shenzhen Yueqing International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Yueqing International Travel Service Co., Ltd.",
+        "address": "Unit 12D, Tower A, Jinfeng Building, No. 1001 & 1005, Shangbu South Rd., Yutian Community, Nanyuan Subdistrict, Futian District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Shenzhen Xingzhou International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Xingzhou International Travel Service Co., Ltd.",
+        "address": "Room 2008, Angel Building, No. 52, Bagua 4th Rd., Hualin Community, Yuanling Subdistrict"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Shenzhen Yueyou International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Yueyou International Travel Service Co., Ltd.",
+        "address": "Room 1717, Pacific Commercial Building, No. 4028, Jiabin Rd., Heping Community, Nanhu Subdistrict, Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Shenzhen GZL Holiday International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen GZL Holiday International Travel Service Co., Ltd.",
+        "address": "Room 1012, Jinwei Building, No. 4051, Jiabin Rd., Yucun Community, Nanhu Subdistrict, Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Guangdong Aiyou Global International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Guangdong Aiyou Global International Travel Service Co., Ltd.",
+        "address": "Unit A7D, World Finance Center, No. 4003, Shennan East Rd., Heping Community, Nanhu Subdistrict, Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Shenzhen Aomeng Holiday International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Aomeng Holiday International Travel Service Co., Ltd.",
+        "address": "Unit 509-1, Longtaili Technology Building (Customs Building), No. 30, Gaoxin Middle 4th Ave., Maling Community, Yuehai Subdistrict, Nanshan District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Guangdong Lucheng International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Guangdong Lucheng International Travel Service Co., Ltd.",
+        "address": "Unit A1005-2, Xinghe WORLD, No. 1, Yabao Rd., Nankeng Community, Bantian Subdistrict, Longgang District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Shenzhen China Merchants Shekou International Cruise Home Port Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen China Merchants Shekou International Cruise Home Port Co., Ltd.",
+        "address": "3rd Floor, Shekou Cruise Center, No. 1, Haiyun Rd., Shekou, Nanshan District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Shenzhen Huijin International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Huijin International Travel Service Co., Ltd.",
+        "address": "Room 24L, Pacific Commercial Building, No. 4028, Jiabin Rd., Heping Community, Nanhu Subdistrict, Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Shenzhen Junyue Zhilv International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Junyue Zhilv International Travel Service Co., Ltd.",
+        "address": "Room C227, Buildings B and C, Chengying Business Center, south side of the intersection of Yueliangwan Blvd. and Mianshan Rd., Yueliangwan Community, Nanshan Subdistrict, Nanshan District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Shenzhen Xiangxing International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Xiangxing International Travel Service Co., Ltd.",
+        "address": "Room 606, Building 544, Baguailing Industrial Area, No. 4, Bagua 5th St., Hualin Community, Yuanling Subdistrict, Futian District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Huanmei (Shenzhen) International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Huanmei (Shenzhen) International Travel Service Co., Ltd.",
+        "address": "Unit 508-1, Tower T2, Vanke Shennan Plaza, No. 2011, Shennan East Rd., Xinnan Community, Nanhu Subdistrict, Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Shenzhen Weilan International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Weilan International Travel Service Co., Ltd.",
+        "address": "Room 415, Dahua Business Building, No. 269, Baogang Rd., Sungang Subdistrict, Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Shenzhen Xiangyou International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Xiangyou International Travel Service Co., Ltd.",
+        "address": "Room 1821, 18th Floor, Tower B, Bank of China Building, No. 5015, Caitian Rd., Fuzhong Community, Lianhua Subdistrict, Futian District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Shenzhen Changhui International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Changhui International Travel Service Co., Ltd.",
+        "address": "Room 201, No. 12-16, Qinghu Xinbei Village, Qinghua Community, Longhua Subdistrict, Longhua District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Shenzhen Amber International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Amber International Travel Service Co., Ltd.",
+        "address": "Room 2425, Cunjin Building, No. 3005, Dongmen South Rd., Jiabei Community, Nanhu Subdistrict, Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Shenzhen Tianxia Fengqing International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Tianxia Fengqing International Travel Service Co., Ltd.",
+        "address": "Room 1707, Unit 2, Building A3 (Buildings A1-A6), Xinghe Shengshi, Mintai Community, Minzhi Subdistrict, Longhua District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Shenzhen Aizhilv International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Aizhilv International Travel Service Co., Ltd.",
+        "address": "Room 1301, Unit 2, Building 1, Dabaihui Life and Health Industrial Park, No. 2028, Shenyan Rd., Tiandong Community, Haishan Subdistrict, Yantian District, Shenzhen"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/lyl/szscjlylxsylb/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/lyl/szscjlylxsylb/index.html",
+  "documentTitle": "深圳市出境旅游旅行社一览表",
+  "documentTitleEn": "List of Outbound-Travel Agencies in Shenzhen",
+  "alternateName": "深圳市出境旅游旅行社一览表",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. The official directory page (2026-06-09) is a paged table; this record covers the 20 entries on page 1. Please refer to the official page for the complete list."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"深圳市出境旅游旅行社一览表\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/lyl/szscjlylxsylb/index.html",
+  "datePublishedBasis": "not-stated"
+}

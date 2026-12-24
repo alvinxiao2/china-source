@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:apec:public-transport-discount",
+  "name": "APEC 2026 会期地铁、公交票价五折优惠与绿色出行安排",
+  "alternateName": "APEC 2026 Metro and Bus Fare Discount and Green Travel Arrangements",
+  "description": "APEC 2026 会议期间，深圳实施地铁、公交票价五折优惠，并加大公共交通供给：地铁部分线路行车间隔缩短至2分钟，公交新开50条以上公交地铁接驳专线、运力班次增加20%。同时自2026年10月15日起启动“绿色出行、畅通有我”行动，鼓励市民自愿申报停驶私家车并给予纪念卡等激励。",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "票价优惠：APEC 会议期间，深圳将实施地铁、公交票价五折优惠等措施。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "运力保障：地铁方面，部分线路行车间隔缩短至2分钟，并视客流增加备用车；公交方面，新开50条以上公交地铁接驳专线，运力班次增加20%，并视客流需求采取加密班次等灵活调度方式。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "绿色出行激励：自2026年10月15日起启动“绿色出行、畅通有我”行动，市民可自愿申报并停驶私家车，党政机关、事业单位、国企工作人员带头申报，除承担保障任务的车辆外，其余公务车和国企公车按90%的比例停用；对自愿申报并停驶私家车的市民，发放具有APEC纪念意义和一定面值的“深圳通”纪念卡、专属纪念车贴。"
+    }
+  ],
+  "tool": [],
+  "totalTime": "官方原文未列明，建议以当地办理机构实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以当地办理机构实时信息为准",
+  "source": "https://www.stcn.com/article/detail/4219651.html",
+  "datePublished": "2026-10-15",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "sourceEn": "https://www.stcn.com/article/detail/4219651.html",
+  "datePublishedBasis": "page",
+  "documentTitle": "地铁公交五折、倡导灵活办公……APEC会议临近，深圳这样保障出行",
+  "documentTitleEn": "Metro and Bus Fares Halved, Flexible Work Encouraged: Shenzhen's Travel Arrangements as APEC Approaches",
+  "documentIssuers": [
+    "证券时报"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：证券时报（《地铁公交五折、倡导灵活办公……APEC会议临近，深圳这样保障出行》，https://www.stcn.com/article/detail/4219651.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。",
+  "isBasedOn": [
+    "https://www.stcn.com/article/detail/4219651.html"
+  ],
+  "evidence": [
+    {
+      "fact": "会期地铁、公交票价五折优惠",
+      "anchor": "APEC会议期间，深圳将实施地铁、公交票价五折优惠等措施。"
+    },
+    {
+      "fact": "地铁行车间隔缩短至2分钟、公交新开50条以上接驳专线、运力班次增加20%",
+      "anchor": "地铁方面，部分线路行车间隔缩短至2分钟、视客流增加备用车。公交方面，新开50条以上公交地铁接驳专线，运力班次增加20%。"
+    },
+    {
+      "fact": "绿色出行激励与公车停用比例",
+      "anchor": "对自愿申报并停驶私家车的市民，发放具有APEC纪念意义和一定面值的“深圳通”纪念卡、专属纪念车贴。"
+    }
+  ],
+  "notes": [
+    "本件依据深圳市政府 2026-10-15 新闻发布会公布的会期公共交通优惠与绿色出行安排整理；优惠的具体适用时段与细则以官方后续公告为准。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "скидка на метро и автобус АТЭС 2026",
+    "descuento de transporte público APEC 2026",
+    "خصم النقل العام خلال أبيك 2026",
+    "APEC 2026 Shenzhen public transport fare discount"
+  ]
+}

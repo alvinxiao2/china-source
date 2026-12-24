@@ -1,0 +1,328 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:hebei-massacres-list",
+  "name": "侵华日军在河北制造的惨案名录（部分）",
+  "description": "抗日战争纪念网《侵华日军在河北的暴行》一文所记日军在河北制造的惨案，按该文明确给出时间、地点与死难数字的条目逐条收录，共 14 项。该文为综述性文章，所列惨案为举例性质，不是河北惨案的完整统计；原文另载河北八年中一次屠杀 10 人以上的惨案近 500 起、一次屠杀 100 人以上 67 起，全省直接伤亡 171 万余人。",
+  "numberOfItems": 14,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "正定惨案",
+      "item": {
+        "@type": "Event",
+        "name": "正定惨案",
+        "startDate": "1937年10月8日",
+        "location": {
+          "@type": "Place",
+          "name": "河北省正定县"
+        },
+        "description": "1937年10月8日，日军在正定城内及近郊13个村（街）屠杀无辜百姓1506人，重伤103人，烧毁房屋106间，抢走牲畜80多头。",
+        "casualties": "死难1506人，重伤103人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "梅花镇惨案",
+      "item": {
+        "@type": "Event",
+        "name": "梅花镇惨案",
+        "startDate": "1937年10月12日-15日",
+        "location": {
+          "@type": "Place",
+          "name": "河北省藁城县梅花镇"
+        },
+        "description": "1937年10月12日至15日，日军在藁城县梅花镇残杀1547人，42户被杀绝，烧毁房屋600余间。",
+        "casualties": "死难1547人，42户被杀绝"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "成安惨案",
+      "item": {
+        "@type": "Event",
+        "name": "成安惨案",
+        "startDate": "1937年10月-1939年初",
+        "location": {
+          "@type": "Place",
+          "name": "河北省成安县"
+        },
+        "description": "1937年10月至1939年初，日军两次血洗成安县城和附近村庄，残杀无辜群众5300多人，仅城内就有3718人被残害，22户被杀绝，1200间房屋被烧毁。",
+        "casualties": "死难5300多人，城内3718人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "路家庄惨案",
+      "item": {
+        "@type": "Event",
+        "name": "路家庄惨案",
+        "startDate": "1939年初",
+        "location": {
+          "@type": "Place",
+          "name": "河北省冀县路家庄"
+        },
+        "description": "1939年初日军推行“治安肃正”时期，日军一一〇师团2000多人在冀县路家庄屠杀军民和其他百姓237人，烧毁房屋700多间。",
+        "casualties": "死难237人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "丰尔庄惨案",
+      "item": {
+        "@type": "Event",
+        "name": "丰尔庄惨案",
+        "startDate": "1939年5月5日",
+        "location": {
+          "@type": "Place",
+          "name": "河北省河间县丰尔庄"
+        },
+        "description": "1939年5月5日，日军在河间县丰尔庄残杀了15名五六十岁的老人。",
+        "casualties": "死难15名老人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "北阎庄惨案",
+      "item": {
+        "@type": "Event",
+        "name": "北阎庄惨案",
+        "startDate": "1940年2月5日",
+        "location": {
+          "@type": "Place",
+          "name": "河北省隆尧县北阎庄"
+        },
+        "description": "1940年2月5日，日军在隆尧县北阎庄屠杀无辜村民128人。",
+        "casualties": "死难128人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "白塔村惨案",
+      "item": {
+        "@type": "Event",
+        "name": "白塔村惨案",
+        "startDate": "1940年4月25日",
+        "location": {
+          "@type": "Place",
+          "name": "河北省博野县白塔村"
+        },
+        "description": "1940年4月25日，日军在博野县白塔村屠杀村民272人。",
+        "casualties": "死难272人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "潘家峪惨案",
+      "item": {
+        "@type": "Event",
+        "name": "潘家峪惨案",
+        "startDate": "1941年1月",
+        "location": {
+          "@type": "Place",
+          "name": "河北省丰润县潘家峪"
+        },
+        "description": "1941年1月，日军制造潘家峪大惨案，残杀百姓1237人，烧毁房屋1100多间。",
+        "casualties": "死难1237人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "北野惨案",
+      "item": {
+        "@type": "Event",
+        "name": "北野惨案",
+        "startDate": "1941年5月",
+        "location": {
+          "@type": "Place",
+          "name": "河北省曲阳县北野村"
+        },
+        "description": "1941年5月，日军在曲阳县北野村杀害干部群众147人，其中18岁以下的青少年、婴幼儿65名，妇女78人。",
+        "casualties": "死难147人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "北疃惨案",
+      "item": {
+        "@type": "Event",
+        "name": "北疃惨案",
+        "startDate": "1942年5月27日",
+        "location": {
+          "@type": "Place",
+          "name": "河北省定县北疃村"
+        },
+        "description": "1942年5月27日，日军在定县北疃将可致人窒息的毒气弹投入村民隐藏的地道，同时用点燃柴草堵住洞口，致大批村民窒息身亡，制造了800余人被杀的北疃惨案。",
+        "casualties": "死难800余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "井陉路南“无人区”",
+      "item": {
+        "@type": "Event",
+        "name": "井陉路南“无人区”",
+        "startDate": "1941年9月28日",
+        "location": {
+          "@type": "Place",
+          "name": "河北省井陉县路南柿庄、芦庄等8村"
+        },
+        "description": "1941年9月28日，日军划定井陉路南柿庄到芦庄8个村庄为“无人区”，将该地1100多户村民赶走，抓捕4000多人，杀害350多人，并放火烧毁村庄，大火烧了七天七夜。",
+        "casualties": "杀害350多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "潘家戴庄惨案",
+      "item": {
+        "@type": "Event",
+        "name": "潘家戴庄惨案",
+        "startDate": "1942年12月5日",
+        "location": {
+          "@type": "Place",
+          "name": "河北省滦南县潘家戴庄"
+        },
+        "description": "1942年12月5日，日军在滦南县潘家戴庄抓住几十名小孩，拎着小腿在碌碡上摔，30多名幼童被活活摔死在碌碡上。源文未给出该案死难总数。",
+        "casualties": "30多名幼童被摔死（源文未给总数）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "涉县投毒",
+      "item": {
+        "@type": "Event",
+        "name": "涉县投毒",
+        "startDate": "1942年5月",
+        "location": {
+          "@type": "Place",
+          "name": "河北省涉县"
+        },
+        "description": "1942年5月，日军二二二联队在“扫荡”中沿涉县一带向各村水井、水窖、池塘内投毒，致200余人中毒，30余人死亡，59人致残。",
+        "casualties": "30余人死亡，59人致残"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "杨沟河惨案",
+      "item": {
+        "@type": "Event",
+        "name": "杨沟河惨案",
+        "startDate": "1945年夏",
+        "location": {
+          "@type": "Place",
+          "name": "河北省冀东杨沟河"
+        },
+        "description": "1945年夏，日伪军在冀东杨沟河发动“剔抉扫荡”，活埋村民600人，打伤400人。",
+        "casualties": "活埋600人，打伤400人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-663-73008.html",
+  "datePublished": "2018-05-09",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-06",
+  "reviewByDate": "2027-05-05",
+  "sourceEn": "https://m.krzzjn.com/show-663-73008.html",
+  "documentTitle": "侵华日军在河北的暴行",
+  "documentTitleEn": "Atrocities of the Japanese Invading Army in Hebei",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-06",
+  "dateModified": "2026-11-06",
+  "notes": [
+    "本件只收源文明确给出时间、地点与死难数字的条目；源文提及但未给数字的情形（如冀东“无人区”、平山县八年合计14213人）不单独立条，避免只凭案名成条或把县累计当成个案。",
+    "条目数字与措辞照源文串写，未作换算、归一或跨源补数；源文对同一事件的不同口径（如成安“5300多人”与“仅城内3718人”）一并保留，不取其平均值。",
+    "潘家戴庄惨案在源文中只给出“30多名幼童被活活摔死在碌碡上”，未给该案死难总数，本件照实标注，不外补。",
+    "本件覆盖范围为河北省，不是全国名录；源文为转载综述，属媒体类来源（sourceType=media），非官方档案。"
+  ],
+  "evidence": [
+    {
+      "anchor": "日军在正定城内及近郊13个村(街)屠杀无辜百姓"
+    },
+    {
+      "anchor": "在藁城县梅花镇残杀1547人，42户被杀绝，烧毁房屋600余间"
+    },
+    {
+      "anchor": "日军两次血洗成安县城和附近村庄，残杀无辜群众5300多人，仅城内就有3718人被残害"
+    },
+    {
+      "anchor": "在冀县路家庄屠杀军民和其他百姓237人"
+    },
+    {
+      "anchor": "日军在河间县丰尔庄，残杀了15名五六十岁的老人"
+    },
+    {
+      "anchor": "隆尧县北阎庄惨案，屠杀无辜村民128人"
+    },
+    {
+      "anchor": "博野县白塔村惨案，屠杀村民272人"
+    },
+    {
+      "anchor": "1941年1月的潘家峪大惨案"
+    },
+    {
+      "anchor": "日军在曲阳县北野村杀害干部群众147人，其中18岁以下的青少年、婴幼儿65名，妇女78人"
+    },
+    {
+      "anchor": "制造了800余人被杀的北疃惨案"
+    },
+    {
+      "anchor": "抓捕4000多人，杀害350多人"
+    },
+    {
+      "anchor": "30多名天真活泼的幼童被活活摔死在碌碡上"
+    },
+    {
+      "anchor": "致200余人中毒，30余人死亡，59余人致残"
+    },
+    {
+      "anchor": "活埋村民600人，打伤400人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《侵华日军在河北的暴行》（2018-05-09）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-06\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-663-73008.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-663-73008.html",
+      "name": "侵华日军在河北的暴行"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/hebei-massacres-list.jsonld",
+      "name": "侵华日军在河北制造的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

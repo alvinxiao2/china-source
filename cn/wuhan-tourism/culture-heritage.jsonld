@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wuhan-tourism:culture-heritage",
+  "name": "武汉历史文化与文物",
+  "alternateName": "Wuhan — Culture and Heritage",
+  "description": "武汉市文化和旅游局主办“武汉非遗主题旅游线路旅行商踩线活动”，首站为江汉区汉口非遗圈，汇聚8家非遗工作室及1家民办博物馆。现场展示汉绣、金石器物全形传拓、青铜打击乐器铸制、汉派石雕、传统植物染色等技艺，并有武汉杂技《凤凰说》、京剧《锔大缸》、汉剧《宇宙锋》、楚剧《站花墙》、杖头木偶戏《化蝶》等展演。",
+  "text": [
+    "一曲非遗轻奏，唤醒江城千年烟火。",
+    "11月12日，由武汉市文化和旅游局主办的“武汉非遗主题旅游线路旅行商踩线活动”成功举办。",
+    "当日上午八点半，代表们首站走进江汉区汉口非遗圈，这里汇聚8家非遗工作室及1家民办博物馆。",
+    "汉绣的细腻、金石器物全形传拓的精妙、传统青铜打击乐器铸制的严谨、汉派石雕的厚重、传统植物染色染料制作的雅致",
+    "武汉杂技厅《凤凰说》演出。",
+    "随后，武汉杂技厅、天一戏院的展演让代表们沉浸于“非遗有戏”的魅力：武汉杂技《凤凰说》、京剧《锔大缸》、汉剧《宇宙锋》、楚剧《站花墙》、杖头木偶戏《化蝶》轮番上演，",
+    "江汉区非物质文化遗产保护中心主任余培表示，希望借此次活动深化与旅行社合作，定制特色非遗旅游线路，推广江汉区及武汉非遗资源。"
+  ],
+  "datePublished": "2025-11-20",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://wlj.wuhan.gov.cn/zwgk_27/zwdt/xydt/202511/t20251127_2684064.shtml",
+  "sourceEn": "http://wlj.wuhan.gov.cn/zwgk_27/zwdt/xydt/202511/t20251127_2684064.shtml",
+  "isBasedOn": "http://wlj.wuhan.gov.cn/zwgk_27/zwdt/xydt/202511/t20251127_2684064.shtml",
+  "documentTitle": "跟着非遗游武汉：非遗主题旅游线路旅行商踩线活动成功举办--武汉市文化和旅游局",
+  "documentTitleEn": "Wuhan Culture and Heritage — Municipal Government Portal",
+  "documentIssuers": [
+    "武汉市文化和旅游局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：武汉市文化和旅游局（《跟着非遗游武汉：非遗主题旅游线路旅行商踩线活动成功举办--武汉市文化和旅游局》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面标注发布日期：2025-11-20。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://wlj.wuhan.gov.cn/zwgk_27/zwdt/xydt/202511/t20251127_2684064.shtml",
+      "name": "跟着非遗游武汉：非遗主题旅游线路旅行商踩线活动成功举办--武汉市文化和旅游局"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wuhan-tourism/culture-heritage.jsonld",
+      "name": "武汉历史文化与文物"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

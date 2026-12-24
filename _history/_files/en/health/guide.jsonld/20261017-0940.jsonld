@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:health:guide",
+  "name": "Shenzhen Local Medical Guide",
+  "alternateName": "深圳本地就医指南",
+  "description": "Shenzhen Local Medical Guide,gathering hospital directory lookup,appointment booking,medical insurance services,vaccination,community health and emergency hotlines. The \"Public Institutions > Hospitals\" section of Shenzhen Government Online provides a hospital directory filterable by hospital name,district (Futian,Luohu,Yantian,Nanshan,Bao'an,Longgang,Longhua,Pingshan,Guangming,Dapeng New Area and Shenshan Special Cooperation Zone),level,grade and clinical departments;the International Medical Department of Shenzhen People's Hospital was inaugurated on 11 January 2026.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Shenzhen Municipal Health Commission"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Community health service centres",
+      "value": "945 citywide"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Appointment channels",
+      "value": "Jiankang Shenzhen mini-programme, Shenzhen Health Cloud official account, Jiankang Shenzhen App"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Medical insurance enquiry telephone",
+      "value": "12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "CDC consultation hotline",
+      "value": "0755-88812320"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Emergency numbers",
+      "value": "110 / 119 / 120"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "International healthcare",
+      "value": "International Medical Department of Shenzhen People's Hospital (inaugurated 11 January 2026)"
+    }
+  ],
+  "numberOfItems": 10,
+  "hasPart": [
+    {
+      "@id": "health/hospitals",
+      "name": "Shenzhen Hospital Directory and Medical Institution Lookup (Including International Healthcare)",
+      "description": "The \"Public Institutions > Hospitals\" section of Shenzhen Government Online is the searchable hospital directory: users can search by hospital name and filter by district (Futian, Luohu, Yantian, Nanshan, Bao'an, Longgang, Longhua, Pingshan, Guangming, Dapeng New District and Shenshan Special Cooperation Zone), level (Level 3/Level 2/Level 1/None), grade (Grade A/Grade B/Grade C/None) and clinical departments; the page notes that hospitals are ordered automatically by update time. On international healthcare, the International Medical Department of Shenzhen People's Hospital was officially inaugurated on 11 January 2026, integrating quality medical resources at home and abroad and providing one-stop international health management services covering outpatient care, inpatient care and dedicated examinations."
+    },
+    {
+      "@id": "health/appointment",
+      "name": "Appointment Booking in Shenzhen (Jiankang Shenzhen Platform)",
+      "description": "The \"Appointment Booking\" section of the Shenzhen Municipal Health Commission: Jiankang Shenzhen is a large internet healthcare service platform providing online appointment booking, guided consultation and triage, in-visit payment, health consultation and health management. Booking channels include the \"Jiankang Shenzhen\" mini-program, the \"Shenzhen Health Cloud\" official account and the \"Jiankang Shenzhen\" app (download via QR code). Users can use \"self-service triage\" to choose a department and use the \"Medical Institution Quick Lookup\" (hospital list and community health centre list) to find institutions. The Commission also regularly publishes the Public Hospital Appointment Booking Work Bulletin."
+    },
+    {
+      "@id": "health/medical-insurance",
+      "name": "Shenzhen Medical Insurance Service Guides and Common Lookups",
+      "description": "The \"Government Services\" section of the Shenzhen Municipal Healthcare Security Bureau provides service guides for medical insurance, maternity insurance and medical levy, covering selecting an ordinary outpatient designated medical institution, outpatient expense reimbursement, inpatient expense reimbursement, filing for retired persons resettled in another place, filing for long-term residents elsewhere, filing for staff stationed elsewhere, filing for referral patients, recognition of outpatient specific disease treatment, maternity allowance payment, prenatal examination confirmation, prenatal examination fee payment, maternity medical fee payment, family planning medical fee payment and more. The Bureau's official website provides common lookup services: designated hospitals, designated pharmacies, dental implant institutions, diagnosis and treatment items, service facilities, drug list and medical service price list, as well as reimbursement quota and personal account balance lookup; the consultation hotline is 12345."
+    },
+    {
+      "@id": "health/vaccination",
+      "name": "Guangdong Province National Immunization Programme Schedule (Shenzhen)",
+      "description": "The \"Vaccination\" section of the Shenzhen Municipal Health Commission publishes the Guangdong Province National Immunization Programme Schedule, listing doses by age for Hepatitis B vaccine, BCG vaccine, polio vaccine, DTaP vaccine, measles-rubella vaccine, MMR vaccine, Japanese encephalitis attenuated live vaccine, Group A meningococcal polysaccharide vaccine, varicella vaccine, Group A+C meningococcal vaccine and hepatitis A attenuated live vaccine. The platform provides smart reminders (automatic reminders before the vaccination date), online booking (book the time and vaccine type by phone; arrive on time to be vaccinated first without queuing), knowledge exchange and doctor explanations. Vaccination institutions can be searched by district (Futian, Luohu, Nanshan, Bao'an, Longgang, Yantian, Guangming, Pingshan, Longhua, Dapeng New District and Shenshan Special Cooperation Zone) and by name; service hours: no vaccinations are arranged on national statutory holidays."
+    },
+    {
+      "@id": "health/community-health",
+      "name": "Shenzhen Community Health Service Centres and Public Health Services",
+      "description": "The Shenzhen Municipal Health Commission publishes the Information List of Medical and Health Institutions Undertaking Basic Public Health Service Projects in Shenzhen, covering 945 community health service centres (SheKang institutions) across Futian, Luohu, Yantian, Nanshan, Bao'an, Longgang, Longhua, Pingshan, Guangming and Dapeng New District; each institution lists its district, address, parent hospital and available services (resident health record management, health education, preventive vaccination, child health management for ages 0-6, maternal health management, elderly health management, hypertension patient health management, type 2 diabetes patient management, severe mental disorder patient health management, tuberculosis patient health management, infectious disease public health reporting, health and family planning supervision, free contraceptive services, health literacy promotion, traditional Chinese medicine health management and more). The Shenzhen Center for Disease Control and Prevention (Health Supervision Bureau) consultation hotline is 0755-88812320, with health topics covering infectious disease prevention and control, HIV/AIDS prevention, nutrition and health, food safety, vaccines and immunization, disinfection and pest control, environment and health, adolescent health and parasitic disease prevention, and providing low-temperature health risk forecasts, heatwave health risk warnings and the Shenzhen Air Quality Health Index."
+    },
+    {
+      "@id": "safety/emergency-hotlines",
+      "name": "How to Get Help in Case of Emergencies (Hotlines)",
+      "description": "Foreign nationals in China can obtain help in emergencies through nationwide hotlines: dial 110 if personal safety or property is threatened, 119 in case of fire, and 120 for first aid. Lost passports should be reported promptly to the nearest police station, while the 12367 hotline answers immigration questions."
+    },
+    {
+      "@id": "shenzhen-emergency/emergency-hotlines-contact",
+      "name": "Contact Information of the Shenzhen Municipal Emergency Management Bureau (Reporting / Emergency Reporting / Enquiry Hotlines)",
+      "description": "The reporting, accident-reporting, enquiry and verification channels listed on the official \"Contact Information\" page of the Shenzhen Municipal Emergency Management Bureau, including the work-safety hazard reporting hotline, the reporting and complaint hotline (with email), the accident-reporting telephone number, the enquiry telephone number, the enquiry and accident-reporting emergency hotline, the assessment and certification enquiry telephone number, as well as the office address and government email address."
+    },
+    {
+      "@id": "shenzhen-emergency/foreigners-multilingual-service-guide",
+      "name": "Shenzhen Releases an All-Media Guide to Convenience Services for Foreign Nationals",
+      "description": "The \"Shenzhen Builds a First-Class Internationalized Business Environment - All-Media Guide to Convenience Services for Foreign Nationals\", planned by the Foreign Affairs Office of the Shenzhen Municipal People's Government and produced by the Global Communication Centre of the Shenzhen Press Group (released on 6 June 2024). The guide comprises a Chinese-English bilingual convenience-service video and the multilingual \"Service Manual for Foreign Nationals in Shenzhen\". The video covers topics such as tax handling, medical care, public transport, bank cards, mobile phone cards, mobile payment, cultural and sports venues, volunteer services and hotel check-in; the manual is written in nine languages - English, German, French, Spanish, Portuguese, Korean, Japanese, Russian and Arabic - and is divided into four parts: \"Overview of Shenzhen\", \"New to Shenzhen\", \"Exploring Shenzhen\" and \"Local Information Services\"."
+    },
+    {
+      "@id": "shenzhen-emergency/disaster-accident-emergency-handling-regulation",
+      "name": "Regulation of the Shenzhen Special Economic Zone on Emergency Handling of Disasters and Accidents",
+      "description": "The full text of the \"Regulation of the Shenzhen Special Economic Zone on Emergency Handling of Disasters and Accidents\" (adopted at the 34th session of the Standing Committee of the 7th Shenzhen Municipal People's Congress on 27 December 2024). A \"disaster or accident\" under the Regulation means a natural disaster or an accident disaster as defined by the Emergency Response Law of the People's Republic of China, i.e. one that occurs suddenly, causes or may cause serious social harm, and requires emergency handling measures. The Regulation comprises six chapters: General Provisions, Emergency Handling Procedures, Emergency Handling Measures, Emergency Handling Safeguards, Legal Liability and Supplementary Provisions. It is dedicated legislation focusing on the whole process of disaster and accident emergency handling, and sets out a handling system of Party leadership, government responsibility, departmental coordination, social collaboration and technological support, together with a tiered response mechanism, as the special local regulation of the Shenzhen Special Economic Zone for handling disasters and accidents."
+    },
+    {
+      "@id": "shenzhen-immigration/shenzhen-foreigner-services",
+      "name": "Shenzhen Foreigner Service Entrances (Online Appointment / Passport Loss / Birth Registration / Temporary Residence Registration)",
+      "description": "The four foreigner entrances under Exit-Entry business on the Shenzhen Police Livelihood Policing Platform (msjw.ga.sz.gov.cn). (1) Online Appointment for Visa Application In Shenzhen - the main entrance to the foreigner service hall (visa extension appointment), whose body is JS-rendered and yields only about 71 characters (extremely thin body; not built as a standalone item in this batch, only the entrance is recorded); (2) Passport Loss Reporting Guide for Foreigners - with a complete three-step process and materials, and the source of this item; (3) Application for Registration of New Born Child in China; (4) Overseas Personnel Temporary Residence Registration - the homepage link points to a PNG image, so there is no HTML endpoint on the Shenzhen side. Key points of passport loss reporting: a foreigner whose passport is lost or stolen in Shenzhen must first report to the police station of the place of occurrence and obtain a \"Police Report Receipt\", then apply to the Exit-Entry Administration Detachment of the Shenzhen PSB for a \"Foreigner Passport Loss Reporting Certificate\" (issued the next day after acceptance); the certificate is valid for 30 days, within which the holder must apply to the embassy/consulate of their country in China for a new passport and process visa documents with the public security organ; enquiry hotline 0755-12367."
+    }
+  ],
+  "source": "https://wjw.sz.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://wjw.sz.gov.cn/",
+  "documentTitle": "深圳市卫生健康委员会",
+  "documentTitleEn": "Shenzhen Municipal Health Commission",
+  "documentIssuers": [
+    "Shenzhen Municipal Health Commission"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Health Commission (\"深圳市卫生健康委员会\" https://wjw.sz.gov.cn/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The healthcare entries (hospital directory/appointment booking/medical insurance/vaccination/community health/emergency and foreign-related services) are taken from the public pages of the Shenzhen Municipal Health Commission, the Shenzhen Municipal Healthcare Security Bureau and others and transcribed verbatim."
+  ],
+  "datePublishedBasis": "not-stated"
+}

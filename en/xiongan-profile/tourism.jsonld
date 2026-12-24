@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:xiongan-profile:tourism",
+  "name": "Tourism",
+  "alternateName": "旅游",
+  "description": "Tourism in Xiongan New Area:the core attraction is Baiyangdian (the \"Pearl of North China\");other spots include the Startup Area at night,the Central Green Valley,the Yannan Embankment,Xiongan Country Park and islet households;cultural highlights include \"Chinese aesthetics\" architecture and the Hehuadian School Literature Museum,which opened on 26 April 2025 at the Baiyangdian Lotus Grand View Garden.；the Startup Area in Bright Lights：2025-06-18；Dragon Boat Race：2025-06-04；Households on the Islet：2025-05-23；Chinese Aesthetics：2025-05-22；Baiyangdian：2025-05-20；China Tourism Day：2025-05-19；Central Green Valley：2025-05-10；Park：2025-05-05；Yannan Embankment：2025-05-05；Xiongan Spring Scenery：2025-05-03；the Hehuadian School Literature Museum：2025-04-28",
+  "numberOfItems": 1,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/rongcheng-cluster-regulatory-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:rongcheng-cluster-regulatory-plan",
+      "name": "Rongcheng",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/rongcheng-cluster-regulatory-plan"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/info/lvyou.htm",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.xiongan.gov.cn/info/lvyou.htm",
+  "documentTitle": "旅游",
+  "documentTitleEn": "Tourism",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"旅游\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "Data taken from the \"Tourism\" section page of the official Xiongan website (https://www.xiongan.gov.cn/info/lvyou.htm); entry names and dates are transcribed verbatim."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area, Hebei"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Core attraction",
+      "value": "Baiyangdian (the \"Pearl of North China\")"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Other spots",
+      "value": "Startup Area, Central Green Valley, Yannan Embankment, Xiongan Country Park, islet households"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Cultural highlight",
+      "value": "Hehuadian School Literature Museum, opened 26 April 2025"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/info/lvyou.htm",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/info/lvyou.htm",
+      "name": "旅游"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/tourism.jsonld",
+      "name": "Tourism"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

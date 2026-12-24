@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-immigration:shenzhen-foreigner-services",
+  "name": "深圳外国人业务入口（网上预约 / 护照报失 / 出生登记 / 临时住宿登记）",
+  "description": "深圳公安民生警务平台（msjw.ga.sz.gov.cn）出入境业务下的外国人四项入口。①在深外国人网上预约（Online Appointment for Visa Application In Shenzhen）—— 外国人办事大厅主入口（签证延期预约），页面正文为 JS 渲染、渲染后仅约 71 字符（正文极薄，本批不单独立件，只记入口）；②外国人在深圳遗失护照申请护照报失指南（Passport Loss Reporting Guide for Foreigners）—— 三步流程与材料齐全，本件 source 即此页；",
+  "numberOfItems": 4,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "在深外国人网上预约（Online Appointment for Visa Application In Shenzhen）",
+      "description": "URL：https://msjw.ga.sz.gov.cn/crj/crjmsjw/wsyy/ajax/msjwsxMenu.html?ywpid=000000 （200；正文 JS 渲染、渲染后约 71 字符，正文极薄，仅记入口）。出入境业务（深户）?ywpid=110000、（非深户）?ywpid=120000 同页壳。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "外国人在深圳遗失护照申请护照报失指南（Passport Loss Reporting Guide for Foreigners）",
+      "description": "URL：https://msjw.ga.sz.gov.cn/crj/crjmsjw/wgryw/ajax/hzbsXys.html （200；本件 source）。含申请条件、申请方式、四步流程与所需材料。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "在中国出生的外籍儿童办理出生登记（Application for Registration of New Born Child in China）",
+      "description": "URL：https://msjw.ga.sz.gov.cn/crj/crjmsjw/wgryw/ajax/wjxserydj.html （200，6881 B）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "境外人员临时住宿登记（Overseas Personnel Temporary Residence Registration）",
+      "description": "首页该入口链接指向 PNG 图片 https://msjw.ga.sz.gov.cn/hzhz/images/440300/jwrylszs/jwrylszspc.png ；深圳侧无 HTML 落点（如实记）。"
+    }
+  ],
+  "source": "https://msjw.ga.sz.gov.cn/crj/crjmsjw/wgryw/ajax/hzbsXys.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://msjw.ga.sz.gov.cn/crj/crjmsjw/wgryw/ajax/hzbsXys.html",
+  "documentTitle": "外国人在深圳遗失护照申请护照报失指南（深圳市公安局）",
+  "documentTitleEn": "Passport Loss Reporting Guide for Foreigners in Shenzhen (Shenzhen Municipal Public Security Bureau)",
+  "documentIssuers": [
+    "深圳市公安局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市公安局（《外国人在深圳遗失护照申请护照报失指南（深圳市公安局）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "本方向全部实测可达的 .gov.cn 落点均为 **HTTPS**（未发现 http-only），故本批不设 scheme 字段。",
+    "平台入口：深圳公安民生警务平台 https://msjw.ga.sz.gov.cn/ （200，题「深圳市公安局」，个人/法人业务分流）。",
+    "护照报失三步（原文）：第一步前往案发地派出所报案取得显示当事人姓名的《报案回执》；第二步前往深圳市公安局出入境管理支队申请《外国人护照报失证明》（受理次日签发）；第三步凭报失证明前往所属国驻华使、领馆申请新护照；第四步申请到新护照后前往公安出入境部门申请相应种类签证证件。",
+    "所需材料（原文要点）：《外国人入出境证件报失表》、三张两寸免冠彩色照片、遗失或被盗抢的护照及签证复印件（如有）、派出所《报案回执》。",
+    "多事项页面因 JS 渲染正文极薄，本件以「入口清单」形态收录；不产独立薄页实体。",
+    "网页含隐藏注释项「《境外人员临时住宿登记表》」，源页以注释形式屏蔽（未启用）。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://msjw.ga.sz.gov.cn/crj/crjmsjw/wgryw/ajax/hzbsXys.html",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://msjw.ga.sz.gov.cn/crj/crjmsjw/wgryw/ajax/hzbsXys.html",
+      "name": "外国人在深圳遗失护照申请护照报失指南（深圳市公安局）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/shenzhen-foreigner-services.jsonld",
+      "name": "深圳外国人业务入口（网上预约 / 护照报失 / 出生登记 / 临时住宿登记）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

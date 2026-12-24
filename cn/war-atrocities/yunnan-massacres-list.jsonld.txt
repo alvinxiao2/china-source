@@ -1,0 +1,215 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:yunnan-massacres-list",
+  "name": "日军轰炸云南造成的惨案名录（部分）",
+  "description": "抗日战争纪念网《日寇暴行：1938年9月-1943年12月日军在云南省的暴行（下）》一文所列日军轰炸云南造成的惨案，按该文小标题逐案收录，共 8 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是云南全省的完整统计。",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "腾冲县中和乡惨案",
+      "item": {
+        "@type": "Event",
+        "name": "腾冲县中和乡惨案",
+        "startDate": "1942年7月13日",
+        "location": {
+          "@type": "Place",
+          "name": "云南省腾冲县中和乡"
+        },
+        "description": "1942年7月13日，侵占腾冲的日军一四八联队一部对中和乡血腥扫荡，在屈家营抓住9名农民排枪射死，又杀害樊有福、屈在福、寸长宝、李光华等人，村民郭汝尖被施“上绷杆”酷刑折磨至死。日军当天在中和乡共屠杀39人。",
+        "casualties": "屠杀39人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "腾冲县碗窑乡惨案",
+      "item": {
+        "@type": "Event",
+        "name": "腾冲县碗窑乡惨案",
+        "startDate": "1942年8月21日",
+        "location": {
+          "@type": "Place",
+          "name": "云南省腾冲县碗窑乡"
+        },
+        "description": "1942年8月21日夜，日军一四八联队扫荡碗窑乡菜子园，用刺刀捅死杨维强祖父母、杨维国父亲及二叔等13名妇孺老弱；又进犯红木树园、三元宫，将未及撤离的34名村民全部刺死；村民蒋恩弟被柴担敲死。此次血腥扫荡共杀害无辜农民百姓137人。",
+        "casualties": "杀害137人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "腾冲县河东街惨案",
+      "item": {
+        "@type": "Event",
+        "name": "腾冲县河东街惨案",
+        "startDate": "1942年9月11日",
+        "location": {
+          "@type": "Place",
+          "name": "云南省腾冲县河东街"
+        },
+        "description": "1942年9月上旬日军一四八联队占领河东街后大肆烧杀奸淫，在孙家寨刺死染布匠杨师及孙、肖两位老人，又枪杀徐老登、周新廷之父，尹学广的妻子孙老惠与背着的孩子中弹死亡。9月11日为搜捕梁河设治局杨毓榜进兵弄行，奸污妇女并纵火焚烧河东街。日军在河东街杀死无辜百姓12人。",
+        "casualties": "杀死12人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "日军在龙陵的暴行",
+      "item": {
+        "@type": "Event",
+        "name": "日军在龙陵的暴行",
+        "startDate": "1942年11月5日",
+        "location": {
+          "@type": "Place",
+          "name": "云南省龙陵县"
+        },
+        "description": "1942年11月5日，驻黄草坝日军100多人在蕨叶坝遭中国军队伏击后报复，三天内烧毁民房250多间，在湾塘、新寨、蚌渺等10多个寨子搜查屠杀，匡开文被泼汽油烧死，夏发开夫妇被丢入烈火；新寨等地250多名群众被捆绑吊打、灌水、勒脖。据战后不完全统计，日寇在龙陵沦陷期间杀害无辜民众6814人，烧毁房屋9618间。",
+        "casualties": "杀害无辜民众6814人（龙陵沦陷期间累计）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "耿马孟定街惨案",
+      "item": {
+        "@type": "Event",
+        "name": "耿马孟定街惨案",
+        "startDate": "1943年2月1日",
+        "location": {
+          "@type": "Place",
+          "name": "云南省耿马孟定街"
+        },
+        "description": "1943年2月1日，日军第十八师团五十六联队300余人进入孟定。次日清晨放火焚烧土司罕万贤的衙门与街子，并烧了波乃、波广、芒掌三座缅寺及沙坝、芒掌、允坎等6个寨子，在街子奸污妇女8人、打死6人（其中有怀孕妇女2人），烧毁民房300余户、粮食6万多公斤。",
+        "casualties": "打死6人（内有怀孕妇女2人），烧毁民房300余户"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "泸水县丙贡惨案",
+      "item": {
+        "@type": "Event",
+        "name": "泸水县丙贡惨案",
+        "startDate": "1943年2月19日",
+        "location": {
+          "@type": "Place",
+          "name": "云南省泸水县丙贡"
+        },
+        "description": "1943年2月19日，日军第五十六师团一股80余人窜至丙贡；20日在丙贡河口打死捕鱼的15岁哑巴陈文宝，在村口打死王撒花、王文正父子，刺死石相龙的老母和小脚老太婆徐陈氏，又剖杀孕妇杨阿咪及未出世胎儿、挑死其三岁儿子；21日在河边寨烧死彭三老倌和姜士学70岁老母。日军在丙贡残酷杀死无辜村民7人。",
+        "casualties": "杀死7人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "泸水县排路坝惨案",
+      "item": {
+        "@type": "Event",
+        "name": "泸水县排路坝惨案",
+        "startDate": "1943年10月下旬",
+        "location": {
+          "@type": "Place",
+          "name": "云南省泸水县排路坝"
+        },
+        "description": "1943年10月下旬，日军“黑风队”300余人受阻于泸水县排路坝，滞留8天，烧杀附近村寨：煮杀傈僳族农民普几张扒和侄女光学玛，另煮杀傈僳族农民亥富子，刺死出手相助的杨启周，将侦察员祝兴贵与在古炭河寨抓住的7男4女共11名民夫绑在攀枝花树下屠杀，4名女民夫被轮奸后刺死。这场劫难共被日军杀死17人。",
+        "casualties": "杀死17人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "泸水片马惨案",
+      "item": {
+        "@type": "Event",
+        "name": "泸水片马惨案",
+        "startDate": "1943年12月5日",
+        "location": {
+          "@type": "Place",
+          "name": "云南省泸水县片马"
+        },
+        "description": "1943年12月5日，日军“黑风队”200余人窜扰鲁掌，烧毁设治局、土司署、学校和140余户民房，抓25名民夫背运财物。到片马后日军将20名背夫绑起蒙眼，乔金贵被刺后装死逃生，其余19名背夫被刺死并踢下陡坡。",
+        "casualties": "19名背夫被杀"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-621-151634.html",
+  "datePublished": "2026-03-05",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-621-151634.html",
+  "documentTitle": "日寇暴行：1938年9月-1943年12月日军在云南省的暴行（下）",
+  "documentTitleEn": "Japanese Atrocities: Japanese Atrocities in Yunnan Province, September 1938 - December 1943 (Part 3)",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本件只用《日寇暴行：1938年9月-1943年12月日军在云南省的暴行（下）》一篇源文，按该文小标题逐案收录 8 条，未与其他篇目拼接。",
+    "源文“日军在腾冲县的暴行”一节为腾冲全县沦陷两年多的累计记述（杀死6400多人），其中中和乡、碗窑乡、河东街三案另有专节，为避免重复计数，本件只收三个专节，不另立全县累计条。",
+    "源文开头“1943年10月……日军在蛮云乡共杀害村民200多人”一段没有小标题，按本批口径未单独立条。",
+    "数字照源文串写，未换算、未合计；龙陵一条的 6814 人为沦陷期间累计数，日期取源文所述 1942年11月5日蕨叶坝报复屠杀之日。",
+    "源文为抗日战争纪念网转载《侵华日军暴行总录》，属媒体类来源（sourceType=media），非官方档案。"
+  ],
+  "evidence": [
+    {
+      "anchor": "日军当天在中和乡共屠杀39人"
+    },
+    {
+      "anchor": "此次日军的血腥扫荡，共杀害无辜农民百姓137人"
+    },
+    {
+      "anchor": "日军在河东街杀死无辜百姓12人"
+    },
+    {
+      "anchor": "杀害无辜民众6814人"
+    },
+    {
+      "anchor": "在街子奸污妇女8人、打死6人(其中有怀孕妇女2人)"
+    },
+    {
+      "anchor": "日军在丙贡残酷杀死无辜村民7人"
+    },
+    {
+      "anchor": "这场劫难共被日军杀死17人"
+    },
+    {
+      "anchor": "日军把另外19个背夫拉到一个陡坡前"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《日寇暴行：1938年9月-1943年12月日军在云南省的暴行（下）》（2026-03-05）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-621-151634.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-621-151634.html",
+      "name": "日寇暴行：1938年9月-1943年12月日军在云南省的暴行（下）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/yunnan-massacres-list.jsonld",
+      "name": "日军轰炸云南造成的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

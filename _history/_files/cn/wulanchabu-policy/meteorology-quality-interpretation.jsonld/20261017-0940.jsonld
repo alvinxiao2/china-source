@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-policy:meteorology-quality-interpretation",
+  "name": "关于《乌兰察布市推进气象高质量发展的工作措施》的政策解读",
+  "alternateName": "Policy Interpretation of the \"Work Measures for Promoting the High-Quality Development of Meteorology in Ulanqab City\"",
+  "description": "乌兰察布市人民政府2022年8月发布，为《乌兰察布市推进气象高质量发展的工作措施》的政策解读。解读介绍措施的起草背景、过程与框架：措施依据《内蒙古自治区人民政府关于推进气象事业高质量发展的意见》（内政发〔2021〕16号）起草，分总体要求、主要任务、组织实施三部分，主要任务涵盖气象灾害防御。",
+  "text": [
+    "关于《乌兰察布市推进气象高质量发展的工作措施》的政策解读（乌兰察布市人民政府 2022年8月13日）",
+    "《乌兰察布市人民政府关于推进气象事业高质量发展的工作措施》共分为总体要求、主要任务和组织实施三个部分。"
+  ],
+  "datePublished": "2022-08-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/zcjd/50214.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zcjd/50214.html",
+  "documentTitle": "关于《乌兰察布市推进气象高质量发展的工作措施》的政策解读",
+  "documentTitleEn": "Policy Interpretation of the \"Work Measures for Promoting the High-Quality Development of Meteorology in Ulanqab City\"",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《关于《乌兰察布市推进气象高质量发展的工作措施》的政策解读》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/zcjd/50214.html"
+}

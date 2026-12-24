@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:xiongan-profile:transportation",
+  "name": "Transportation (Beautiful Xiongan)",
+  "alternateName": "交通（大美雄安）",
+  "description": "Transport construction in Xiongan New Area:the Xiongan-Shangqiu section of the Beijing-Hong Kong high-speed railway opened to traffic on 28 September 2026;in August 2026 the Hebei section of the Xiongan-Shangqiu high-speed railway entered trial operation,track laying on the main line of the Xiongan-Xinzhou high-speed railway was completed.",
+  "numberOfItems": 18,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "the Xiongan-Shangqiu Section of the Beijing-Hong Kong High-Speed Railway Officially Opens",
+      "description": "2026-09-28"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Notice on the Full-Closure Construction of Part of Rongzhi Road",
+      "description": "2026-09-22"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "the Beijing-Xiongan Express Line Starts Full-Line Trial Operation",
+      "description": "2026-09-12"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "the Second Phase of the Beijing-Xiongan Expressway Accelerates",
+      "description": "2026-09-07"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "the Shijiazhuang-Xiongan Railway Completes Its First Bridge Rotation",
+      "description": "2026-08-21"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "the Continuous Beam of the Hutuo River Grand Bridge on the Shijiazhuang-Xiongan Railway Is Closed",
+      "description": "2026-08-18"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Track Laying on the Main Line of the Xiongan-Xinzhou High-Speed Railway Is Completed",
+      "description": "2026-08-14"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "the Hebei Section of the Xiongan-Shangqiu High-Speed Railway Begins Trial Running to Timetable",
+      "description": "2026-08-08"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "the Hebei Section of the Xiongan-Shangqiu High-Speed Railway Enters the Trial Operation Stage",
+      "description": "2026-08-02"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "the Xiongan Sales Office of Air China Is Inaugurated",
+      "description": "2026-07-31"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "the Xiongan-Shangqiu Section of the Beijing-Hong Kong High-Speed Railway Is About to Open!",
+      "description": "2026-07-21"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Notice on the Full-Closure Construction of Part of Duanyang Road",
+      "description": "2026-07-21"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Minglang North Street of Xiongan New Area Is Fully Opened",
+      "description": "2026-07-19"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "the Beijing-Xiongan Express Line Turns the 'Two-City Life' into a 'Same-City Circle'",
+      "description": "2026-07-15"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Notice on the Full-Closure Construction of Part of Haiyue Avenue",
+      "description": "2026-07-11"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "the Xiongan Terminal: Transfer Below the Central SOE Headquarters, Check-in and Baggage Drop within Half an Hour to Beijing",
+      "description": "2026-07-05"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "the Baoding-Xiongan New Area Convenience Express Bus Officially Opens",
+      "description": "2026-07-03"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "the 'Regulations on the Safe Operation of the Rail Express Line of Hebei Xiongan New Area' Take Effect",
+      "description": "2026-07-02"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/dmxa/jt.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.xiongan.gov.cn/dmxa/jt.html",
+  "documentTitle": "交通",
+  "documentTitleEn": "Transportation",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"交通\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "Data taken from the \"Transport\" section page of the official Xiongan website (https://www.xiongan.gov.cn/dmxa/jt.html); entry names and dates are transcribed verbatim."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area, Hebei"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Xiongan-Shangqiu HSR",
+      "value": "opened to traffic on 28 September 2026"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Beijing-Xiongan express line",
+      "value": "through-trial operation began 12 September 2026"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Xiongan-Xinzhou HSR",
+      "value": "main-line track laying completed 14 August 2026"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Shijiazhuang-Xiongan railway",
+      "value": "first bridge rotation on 21 August 2026"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Regulation",
+      "value": "Rail Express Operation Safety Regulations effective 2 July 2026"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/dmxa/jt.html",
+  "datePublishedBasis": "not-stated"
+}

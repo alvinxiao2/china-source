@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-profile:geothermal-geological-survey-plan",
+  "name": "The Plan for the Protection and Development of Geothermal Resources (2019-2025) and the Geological Survey Plan (2019-2025) of Xiongan New Area Are Issued for Implementation",
+  "alternateName": "《雄安新区地热资源保护与开发利用规划（2019-2025年）》《雄安新区地质勘查规划（2019-2025年）》印发实施",
+  "description": "China Xiongan official website,January 11,2020:the Plan for the Protection and Development of Geothermal Resources (2019-2025) and the Geological Survey Plan (2019-2025) of Xiongan New Area have recently been issued for implementation by the CPC Working Committee and the Management Committee of Hebei Xiongan New Area.",
+  "datePublished": "2020-01-12",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "planPeriod": {
+    "start": "2019",
+    "end": "2025"
+  },
+  "source": "https://www.xiongan.gov.cn/2020-01/12/c_1210435095.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2020-01/12/c_1210435095.htm",
+  "documentTitle": "《雄安新区地热资源保护与开发利用规划（2019-2025年）》《雄安新区地质勘查规划（2019-2025年）》印发实施",
+  "documentTitleEn": "The Plan for the Protection and Development of Geothermal Resources (2019-2025) and the Geological Survey Plan (2019-2025) of Xiongan New Area Are Issued for Implementation",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"《雄安新区地热资源保护与开发利用规划（2019-2025年）》《雄安新区地质勘查规划（2019-2025年）》印发实施\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "《雄安新区地热资源保护与开发利用规划（2019-2025",
+      "anchor": "《雄安新区地热资源保护与开发利用规划（2019-2025年）》和《雄安新区地质勘查规划（2019-2025年）》近期已由河北雄安新区党工委"
+    },
+    {
+      "fact": "将为雄安新区依法开展地质勘查",
+      "anchor": "将为雄安新区依法开展地质勘查"
+    },
+    {
+      "fact": "地热资源保护与开发利用监督管理提供重要依据",
+      "anchor": "地热资源保护与开发利用监督管理提供重要依据"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/2020-01/12/c_1210435095.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/2020-01/12/c_1210435095.htm",
+      "name": "《雄安新区地热资源保护与开发利用规划（2019-2025年）》《雄安新区地质勘查规划（2019-2025年）》印发实施"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/geothermal-geological-survey-plan.jsonld",
+      "name": "The Plan for the Protection and Development of Geothermal Resources (2019-2025) and the Geological Survey Plan (2019-2025) of Xiongan New Area Are Issued for Implementation"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

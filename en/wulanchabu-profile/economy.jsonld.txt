@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:economy",
+  "name": "Economic Development",
+  "alternateName": "经济发展",
+  "description": "The Economic Development section page of Ulanqab,with its long text embedded directly in the section page,as a review of 2025 work. It covers the building of the ecological security barrier,the security and stability barrier,the energy and strategic resource base,the agricultural and livestock product base and the bridgehead for opening up northward,as well as economic operation,project construction,consumption vitality,the computing power industry.",
+  "text": [
+    "2025 was a very extraordinary year in Ulanqab's development history. Facing a complex external environment and arduous tasks of reform, development and stability, we took Xi Jinping Thought on Socialism with Chinese Characteristics for a New Era as our guide, thoroughly implemented the spirit of the 20th CPC National Congress and its successive plenary sessions and of the Central Economic Work Conference, deeply studied, understood and practiced the spirit of General Secretary Xi Jinping's series of important speeches and instructions on Inner Mongolia, and fully implemented the decisions and arrangements of the CPC Central Committee and the State Council and the requirements of the Party Committee and Government of the autonomous region. Under the strong leadership of the Municipal Party Committee, with forging a strong sense of community for the Chinese nation as the main line, we strengthened confidence, worked earnestly, pooled our strength and strove hard, unswervingly promoted high-quality development, and fairly well completed all targets and tasks.",
+    "In 2025, bearing in mind our entrustment and grateful for the endeavor, we implemented things without compromise, and the construction of the \"two barriers\", the \"two bases\" and the \"one bridgehead\" was accelerated.",
+    "The economy operated steadily and improved. The gross regional product is expected to reach 126.03 billion yuan, up 4.8%, ranking 7th in the autonomous region; the added value of industries above designated size grew 8.6%, ranking 3rd in the region; fixed asset investment grew 11%, ranking 2nd in the region; total retail sales of consumer goods reached 25.2 billion yuan, up 4.3%, ranking 7th in the region; general public budget revenue reached 7.7 billion yuan, up 9.7%, ranking 2nd in the region; the per capita disposable income of urban residents reached 44,150 yuan, up 5%, ranking 1st in the region; and that of rural residents reached 19,408 yuan, up 6.6%, ranking 2nd in the region. The growth rates of five main economic indicators stayed in the first echelon of the autonomous region. The added value of equipment manufacturing and high-tech manufacturing grew 14.6% and 8% respectively. During the year 128 new \"above-scale\" units were added, reaching 835, and 148 individual businesses were converted into enterprises. Private investment grew 46.2%, accounting for 69.3%. Total electricity consumption reached 83.73 billion kilowatt-hours, up 10.6%, and the single-day maximum load of the power grid exceeded 10 million kilowatts. This demonstrated the Ulanqab speed of striving to be first and leaping forward."
+  ],
+  "datePublished": "2026-02-02",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/jjfz/index.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/jjfz/index.html",
+  "documentTitle": "经济发展",
+  "documentTitleEn": "Economic Development",
+  "documentIssuers": [
+    "Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: Ulanqab Municipal People's Government (\"经济发展\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; the official original prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "The text field is an excerpt of the source page's body; see the source for the full text.",
+    "Page title taken from the section name because the page's <meta name=\"ArticleTitle\"> is absent (the site-wide <title> is a template value, \"乌兰察布市人民政府\")."
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/jjfz/index.html",
+  "evidence": [
+    {
+      "fact": "能源和战略资源基地建设更加坚实",
+      "anchor": "能源和战略资源基地建设更加坚实。"
+    },
+    {
+      "fact": "农畜产品生产基地建设更加扎实",
+      "anchor": "农畜产品生产基地建设更加扎实。"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/jjfz/index.html",
+      "name": "经济发展"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/economy.jsonld",
+      "name": "Economic Development"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

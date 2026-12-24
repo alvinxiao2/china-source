@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-education:international-school-admission-rules",
+  "name": "Shenzhen Municipal Education Bureau Notice on the Admission and Enrollment of Ordinary Primary and Secondary Schools in 2021 (Provisions on Admission to Schools for Children of Foreign Personnel)",
+  "description": "The notice sets out arrangements for regulating the order of admission and enrolment in ordinary primary and secondary schools. It makes clear that the right of school-age children and adolescents to compulsory education shall be guaranteed in accordance with the law,and the joint control and joint guarantee mechanism and the register for controlling dropouts shall be improved;.",
+  "text": [
+    "Admission to schools for children of foreign personnel shall be strictly managed; Chinese-national students shall not be enrolled. (verbatim)",
+    "District education administrative departments and schools shall strictly implement the Compulsory Education Law of the PRC and the Law of the PRC on the Protection of Minors and other legal provisions, guarantee in accordance with the law the right of school-age children and adolescents to compulsory education, strictly perform the statutory duty of controlling dropouts, improve the joint control and joint guarantee mechanism, implement the responsibility system for persuading students who have dropped out to return to school, registration and written reporting, and establish and improve the register for controlling dropouts. (verbatim)",
+    "Balanced class placement: all compulsory-education schools shall implement balanced class placement and are strictly prohibited from organising key classes, including disguised key classes in the name of special-talent, fast/slow, top, interest or \"Olympiad\" classes, or international classes. (verbatim)"
+  ],
+  "source": "https://szeb.sz.gov.cn/home/xxgk/flzy/wjtz/content/post_8783258.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://szeb.sz.gov.cn/home/xxgk/flzy/wjtz/content/post_8783258.html",
+  "documentTitle": "深圳市教育局关于做好2021年普通中小学招生入学工作的通知",
+  "documentTitleEn": "Shenzhen Municipal Education Bureau Notice on the Admission and Enrollment of Ordinary Primary and Secondary Schools in 2021",
+  "documentIssuers": [
+    "深圳市教育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市教育局 (深圳市教育局关于做好2021年普通中小学招生入学工作的通知)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "All reachable .gov.cn endpoints in this direction are **HTTPS** (no http-only found), so no scheme field is set. *.sz.gov.cn uses wildcard DNS (a successful DNS lookup does NOT prove a site exists).",
+    "Source publisher Shenzhen Municipal Education Bureau; section \"Information Disclosure > Classified Guidance > Document Notices\".",
+    "Recorded as not found: no newer full-text .gov.cn notice on the same subject was found in this batch, so this item is used; its wording on the admission management of schools for children of foreign personnel is consistent with practice over the years.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/home/xxgk/flzy/wjtz/content/post_8783258.html",
+  "datePublishedBasis": "not-stated",
+  "evidence": [
+    {
+      "fact": "严格外籍人员子女学校招生管理",
+      "anchor": "严格外籍人员子女学校招生管理，不得招收中国籍学生。"
+    },
+    {
+      "fact": "（七）落实控辍保学法定职责 各区教育行政部门和学校要严格落实《中华人民共和国义务教育法》《中华人民共和国未成年人保护法》等法律规定",
+      "anchor": "（七）落实控辍保学法定职责 各区教育行政部门和学校要严格落实《中华人民共和国义务教育法》《中华人民共和国未成年人保护法》等法律规定，依法保障适龄儿童、少年接受义务教育的权利，要严格履行控辍保学法定职责，完善联控联保工作机制，落实失学辍学学生劝返复学、登记和书面报告责任制度，建立完善控辍保学工作台账，共同做好控辍保学工作。"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://szeb.sz.gov.cn/home/xxgk/flzy/wjtz/content/post_8783258.html",
+      "name": "深圳市教育局关于做好2021年普通中小学招生入学工作的通知"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-education/international-school-admission-rules.jsonld",
+      "name": "Shenzhen Municipal Education Bureau Notice on the Admission and Enrollment of Ordinary Primary and Secondary Schools in 2021 (Provisions on Admission to Schools for Children of Foreign Personnel)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

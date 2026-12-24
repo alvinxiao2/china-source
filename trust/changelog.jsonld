@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "identifier": "trust:changelog",
+  "url": "https://alvinxiao2.github.io/china-source/trust/changelog.jsonld",
+  "name": "变更日志 · Changelog",
+  "alternateName": "China Source Changelog",
+  "inLanguage": "zh-Hans",
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "isPartOf": {
+    "@type": "WebSite",
+    "url": "https://alvinxiao2.github.io/china-source/",
+    "name": "乾元 · 中国信源"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/",
+    "email": "contact@qianyuan.ltd"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "datePublished": "2026-10-10",
+  "dateChecked": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "description": "中国信源的内容变更记录：每次变更的日期、实体 ID 与变更原因。",
+  "mainEntity": {
+    "@type": "ItemList",
+    "name": "内容变更记录 / Content changes",
+    "numberOfItems": 1,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "2026-10-10 · 中国信源板块本批上线",
+        "description": "原因：落实中国信源改进方案本批，新增/补齐公开面。变更：① 新增信任页族（本目录 about/methodology/corrections/changelog，及 index.html）；② 新增中国信源独立只读 MCP 端点 /mcp/china-source（find / get / list，匿名只读）；③ APEC 2026 场景聚合层上线（cn/en）；④ 补充采集条目上线（雄安 / 乌兰察布 / APEC 相关）；⑤ 为中国信源全树 JSON-LD 增加 CC BY 4.0 许可字段（license）。",
+        "dateCreated": "2026-10-10",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/apec/index.jsonld"
+          },
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/apec/index.jsonld"
+          },
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/apec/accommodation-registration.jsonld"
+          },
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/apec/esim-mobile-service.jsonld"
+          },
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/computing-hub-scale.jsonld"
+          },
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/foreign-crossborder-services.jsonld"
+          }
+        ]
+      }
+    ]
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "recordFields",
+      "value": "date（变更日期）· entityIds（实体 ID / URL）· reason（变更原因）"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/trust/changelog.jsonld",
+      "name": "变更日志 · Changelog"
+    }
+  ],
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "attribution": "引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL."
+}

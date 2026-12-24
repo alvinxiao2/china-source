@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "identifier": "creativework:en:culture-tourism:dameisha-xiaomeisha-eco-tourism-guide",
+  "inLanguage": "en",
+  "name": "The \"Dameisha–Xiaomeisha Eco-Tourism Guide Handbook\"",
+  "description": "On the occasion of World Oceans Day, a public beach-cleaning activity themed \"Coexisting with the Tide, Guarding a Bay of Blue\" was held at Dameisha Beach Park in Yantian District, jointly initiated by the ecological and environmental departments of Shenzhen and Hong Kong to promote marine ecological protection and deepen Shenzhen-Hong Kong ecological cooperation.",
+  "source": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12829228.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12829228.html",
+  "documentTitle": "《大小梅沙生态旅游导引手册》发布",
+  "documentTitleEn": "The \"Dameisha–Xiaomeisha Eco-Tourism Guide Handbook\" Is Released",
+  "alternateName": "《大小梅沙生态旅游导引手册》",
+  "documentIssuers": [
+    "Shenzhen Special Zone Daily"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. Official report (Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports travel news, source: Shenzhen Special Zone Daily). It reports that the handbook was jointly compiled and released by the ecological and environmental departments of Shenzhen and Hong Kong, without listing the handbook's finer entries, so this record is typed as CreativeWork."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Special Zone Daily (\"《大小梅沙生态旅游导引手册》发布\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "守护一湾蓝”为主题的公益净滩活动在盐田区大梅沙海滨公园举",
+      "anchor": "守护一湾蓝”为主题的公益净滩活动在盐田区大梅沙海滨公园举行"
+    },
+    {
+      "fact": "活动由深港两地生态环境部门联合发起",
+      "anchor": "活动由深港两地生态环境部门联合发起"
+    },
+    {
+      "fact": "旨在推动海洋生态环境保护",
+      "anchor": "旨在推动海洋生态环境保护"
+    },
+    {
+      "fact": "活动现场，《大小梅沙生态旅游导引手册》正式发布",
+      "anchor": "活动现场，《大小梅沙生态旅游导引手册》正式发布"
+    }
+  ],
+  "isBasedOn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12829228.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12829228.html",
+      "name": "《大小梅沙生态旅游导引手册》发布"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/dameisha-xiaomeisha-eco-tourism-guide.jsonld",
+      "name": "The \"Dameisha–Xiaomeisha Eco-Tourism Guide Handbook\""
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

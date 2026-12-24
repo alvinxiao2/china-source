@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-immigration:shenzhen-crj-knowledge-base",
+  "name": "深圳市公安局出入境业务知识库与政策公告",
+  "description": "深圳市公安局门户 ga.sz.gov.cn 的出入境业务知识库与政策公告类落点。业务知识库（便民互动 > 业务知识库 > 出入境）栏目首页列出 15 条问答（首屏），分页共 9 页（index.html、index_2.html … index_9.html）；含「外国人工作类居留证件申请延期，是否需要本人到现场办理吗？」（2026-09-07）、「延期团聚类居留证件可以代办吗？」（2026-08-10）、「需要续签港澳旅游签注，怎么找附近智能签注设备？」（2026-08-20）等。",
+  "numberOfItems": 7,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "出入境业务知识库（分类首页，共 9 页）",
+      "description": "URL：https://ga.sz.gov.cn/JMHD/YWZSK/CRJGL_ZS/index.html （200，题「出入境«深圳市公安局」）；分页 index_2.html … index_9.html。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "外国人工作类居留证件申请延期，是否需要本人到现场办理吗？",
+      "description": "URL：https://ga.sz.gov.cn/JMHD/YWZSK/CRJGL_ZS/content/post_12971059.html （200）；发文日期 2026-09-07。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "延期团聚类居留证件可以代办吗？",
+      "description": "URL：https://ga.sz.gov.cn/JMHD/YWZSK/CRJGL_ZS/content/post_12929968.html （200）；发文日期 2026-08-10。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "需要续签港澳旅游签注，怎么找附近智能签注设备？",
+      "description": "URL：https://ga.sz.gov.cn/JMHD/YWZSK/CRJGL_ZS/content/post_12942890.html （200）；发文日期 2026-08-20。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "国家移民管理局关于实施进一步便民利企出入境管理若干政策措施的公告",
+      "description": "URL：https://ga.sz.gov.cn/ZWGK/ZCFG/SZZCFGS/JD_CRJGL/content/post_12460956.html （200，4936 B）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "关于启用电子边境管理区通行证的公告",
+      "description": "URL：https://ga.sz.gov.cn/ZWGK/ZCFG/SZZCFGS/JD_CRJGL/content/post_12754510.html （200，4411 B）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "出入境政策法规（市级）分类页",
+      "description": "URL：https://ga.sz.gov.cn/ZWGK/ZCFG/SZZCFGS/JD_CRJGL/index.html （200 但仅 373 B 空壳，JS 渲染，列表正文未取到 —— 如实记）。"
+    }
+  ],
+  "source": "https://ga.sz.gov.cn/JMHD/YWZSK/CRJGL_ZS/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://ga.sz.gov.cn/JMHD/YWZSK/CRJGL_ZS/index.html",
+  "documentTitle": "出入境（业务知识库·深圳市公安局）",
+  "documentTitleEn": "Exit-Entry (Business Knowledge Base · Shenzhen Municipal Public Security Bureau)",
+  "documentIssuers": [
+    "深圳市公安局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市公安局（《出入境（业务知识库·深圳市公安局）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "本方向全部实测可达的 .gov.cn 落点均为 **HTTPS**（未发现 http-only），故本批不设 scheme 字段。",
+    "办事服务总入口：https://ga.sz.gov.cn/WSBS/ （200，5360 B；含表格下载/预约/政务服务/状态查询）。",
+    "如实记：政策法规（市级）分类页 https://ga.sz.gov.cn/ZWGK/ZCFG/SZZCFGS/JD_CRJGL/index.html 返回 200 但仅 373 B 空壳，列表正文未取到；本件按可提取的问答与公告文章建件。",
+    "自助/电子通道附注：智能签注设备（港澳签注）问答见 post_12942890；电子边境管理区通行证公告见 post_12754510。",
+    "非 .gov.cn 门户（仅标注不收录）：zwfw.sz.gov.cn 未取回正文。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://ga.sz.gov.cn/JMHD/YWZSK/CRJGL_ZS/index.html",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified"
+}

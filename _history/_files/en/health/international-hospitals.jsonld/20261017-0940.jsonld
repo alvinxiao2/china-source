@@ -1,0 +1,118 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:health:international-hospitals",
+  "name": "International hospitals & international medical services in Shenzhen",
+  "alternateName": "深圳国际医院名录与涉外医疗服务",
+  "description": "Aggregates two reports: (1) Guangdong named the first group of 25 hospitals to pilot international medical services, 4 of them in Shenzhen; (2) many Shenzhen hospitals have opened international medical departments or centers for expats, cross-border residents and international visitors.",
+  "numberOfItems": 10,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shenzhen People's Hospital International Medical Department",
+      "description": "Shenzhen People’s Hospital’s International Medical Department integrates domestic and overseas medical resources with streamlined outpatient, inpatient, and specialized diagnostic services. Inpatient rooms have en-suite bathrooms and home-style furnishings. The department offers both general and specialist care (liver, digestive, pulmonary, neurological) and has a multilingual team. Direct billing agreements with several international insurers simplify cross-border care. Add: 1017 Dongmen North Road, Luohu District (No. 1017, Dongmen North Road, Luohu District). Metro: Line 3 to Cuizhu Station, Exit D."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Peking University Shenzhen Hospital International & VIP Health Center",
+      "description": "Located on the sixth floor of Peking University Shenzhen Hospital’s outpatient building, the International & VIP Health Center provides specialized outpatient care, advanced checkups, VIP health management, remote multidisciplinary services and a multidisciplinary consultation center. The center features specialist treatment rooms and a multidisciplinary consultation center, and collaborates with domestic and international insurers; registration, exams and treatments can be paid via commercial or international medical insurance. The center’s multilingual volunteer team comprises over 80 members, who receive regular language training. Add: 1120 Lianhua Road, Futian District (No. 1120, Lianhua Road, Futian District). Metro: Line 2 or 9 to Jingtian Station, Exit D."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "The University of Hong Kong-Shenzhen Hospital International Medical Center",
+      "description": "The University of Hong Kong-Shenzhen Hospital’s International Medical Center brings University of Hong Kong clinical expertise to Shenzhen with Centers of Excellence in cardiovascular disease, oncology, orthopedics, reproductive medicine and prenatal diagnosis. The International Medical Center offers advanced medical services and health assessments of international standards. Add: 1 Haiyuan First Road, Futian District (No. 1, Haiyuan 1st Road, Futian District). Metro: Line 9 to Shenzhen Bay Park Station, Exit E."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "The Fourth People's Hospital of Shenzhen (Shenzhen Samii Medical Center)",
+      "description": "The Fourth People’s Hospital of Shenzhen (Shenzhen Samii Medical Center) is a municipal hospital jointly operated by the Shenzhen Municipal Health Commission and a team led by Prof. Madjid Samii, Honorary President for Life of the World Federation of Neurosurgical Societies (WFNS). As a public hospital, it integrates medical services, research, education, disease prevention, public health and rehabilitation. Its staff includes international physicians and specialized personnel. The hospital adopts international management models and service standards, offering high-quality care to patients both at home and abroad. Add: 1 Jinniu West Road, Pingshan District (No. 1, Jinniu West Road, Pingshan District). Metro: Line 16 to Shijing Station, Exit B, and then take a taxi."
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Shenzhen Hospital of Southern Medical University International Medicine Division",
+      "description": "Shenzhen Hospital of Southern Medical University’s International Medicine Division offers single rooms and one- or two-bed apartments. The care team, including physicians, nurses and attending doctors with high qualifications, has extensive clinical experience. Add: 13 Xinhu Road, Bao’an District (No. 13, Xinhu Road, Bao'an District). Metro: Line 1 to Xin’an Station (Xin'an Station), Exit B."
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Shenzhen Qianhai Shekou Free Trade Zone Hospital International Specialists Center",
+      "description": "Shenzhen Qianhai Shekou Free Trade Zone Hospital’s International Specialists Center is located in Building 1. The center features experienced specialist teams and has billing services with commercial insurers. It facilitates referrals from general practice to specialists and supports cross-border referrals. Add: 36 Gongye 7th Road, Nanshan District (No. 36, Gongye 7th Road, Nanshan District). Metro: Line 12 to Sihai Station, Exit A."
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Shenzhen Qianhai Taikang Hospital International Medical Center",
+      "description": "Shenzhen Qianhai Taikang Hospital’s International Medical Center, located in Building A, provides one-stop life-cycle health services and direct billing with major international insurers. Services include personalized checkups, diagnostics, MDT for complex cases, and international remote consultations. It integrates top domestic specialists and overseas telemedicine support (including collaborations with Cedars-Sinai Medical Center in the U.S.). Advanced equipment includes a fourth-generation Da Vinci surgical robot, Elekta linear accelerator, GE 256-slice CT, GE PET-CT and Philips DSA. Add: 3099 Menghai Boulevard, Qianhai (No. 3099, Menghai Boulevard, Qianhai). Metro: Line 5 to Qianwan Park Station, Exit A."
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Guangzhou University of Chinese Medicine Shenzhen Hospital International Health Service Area",
+      "description": "Staffed by senior experts, Guangzhou University of Chinese Medicine Shenzhen Hospital’s International Health Service Area includes international VIP wards and an international medical team that develops individualized treatment plans for international patients. Add: 6001 Beihuan Boulevard, Futian District (No. 6001, Beihuan Boulevard, Futian District). Metro: Line 9 to Meijing Station, Exit A2."
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Shenzhen Hengsheng Hospital International Medical Center",
+      "description": "Shenzhen Hengsheng Hospital’s International Medical Center is located on the 10th floor of the inpatient building No. 1. The center offers checkups, specialist outpatient clinics and inpatient care. More than 100 senior multidisciplinary experts provide consultations, MDTs and international remote consultations. One-on-one multilingual escorts and services in English, Japanese, Indonesian and more are available. The center works with multiple commercial insurers for direct billing. Add: 20 Yintian Road, Bao’an District (No. 20, Yintian Road, Bao'an District). Metro: Line 11 to Bihaiwan Station, Exit A."
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Shenzhen New Frontier United Family Hospital",
+      "description": "Shenzhen New Frontier United Family Hospital offers full-life-cycle care with physicians from top domestic hospitals and experienced foreign doctors. It collaborates with the United Family Healthcare network and equipped with advanced diagnostic and therapeutic equipment (3.0T MRI, dual-source spiral CT, Hologic mammography). It also partners with insurance and health management companies for seamless billing. Add: 4012 Fuqiang Road, Futian District (No. 4012, Fuqiang Road, Futian District). Metro: Line 7 to Shawei Station, Exit C."
+    }
+  ],
+  "source": "https://www.amazingshenzhen.com.cn/content/2026-04/15/content_32016366.htm",
+  "datePublished": "2026-04-15",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished source",
+      "value": "Stated on the source page: 2026-04-15 (https://www.amazingshenzhen.com.cn/content/2026-04/15/content_32016366.htm)"
+    }
+  ],
+  "sourceEn": "https://www.amazingshenzhen.com.cn/content/2026-04/15/content_32016366.htm",
+  "sourceType": "official",
+  "documentTitle": "GD names 25 international hospitals, 4 in SZ",
+  "documentTitleEn": "GD names 25 international hospitals, 4 in SZ",
+  "documentIssuers": [
+    "Shenzhen Daily",
+    "Amazing Shenzhen (eyeshenzhen.com English portal)"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Daily; Amazing Shenzhen (eyeshenzhen.com English portal) (\"GD names 25 international hospitals, 4 in SZ\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original source.",
+  "notes": [
+    "Source: Amazing Shenzhen (content host amazingshenzhen.com.cn of the eyeshenzhen.com English portal, operated by Shenzhen Daily), section Work & Life > Hospitals.",
+    "This entry is an aggregate; the primary source is “GD names 25 international hospitals, 4 in SZ” (https://www.amazingshenzhen.com.cn/content/2026-04/15/content_32016366.htm).",
+    "Other source(s), listed one by one: “International medical services in SZ hospitals” https://www.amazingshenzhen.com.cn/content/2026-01/16/content_31904902.htm.",
+    "Source publish time: primary source 2026-04-15 09:25:00; other source 2026-01-16 10:10:52 (verbatim).",
+    "sourceType = official-portal: eyeshenzhen.com is the official English portal guided by the Publicity Department of the CPC Shenzhen Municipal Committee and operated by Shenzhen Daily; not .gov.cn, collected under the apec2026.cn-style exception rule.",
+    "The source pages are in English; one of them also gives Chinese names for the international departments, which are reproduced verbatim; addresses are reproduced verbatim from the source.",
+    "Shenzhen hospitals among Guangdong’s first group of 25 international-medical-service pilots (verbatim): Shenzhen People’s Hospital in Luohu, Peking University Shenzhen Hospital in Futian, the University of Hong Kong-Shenzhen Hospital (HKU-SZH) in Nanshan, and Shenzhen Hospital of Southern Medical University in Bao’an.",
+    "Policy and data (verbatim key points): Guangdong authorities approved the first group of 25 hospitals at a press conference on March 27 and will revise the list annually; international medical services are limited to patients with international commercial insurance and those who pay out of pocket, as these services are not covered by China’s basic medical insurance scheme; hospitals set their own pricing for international services; core and international service resources are kept separate, and doctors must fulfill their regular outpatient quotas before taking on work in the international division. Shenzhen published a three-year action plan in 2024 to pilot international medical services in two phases; 25 hospitals in the city have launched such pilots following international medical standards. From 2023 to 2025, outpatient and emergency visits by overseas patients in Shenzhen increased from 784,000 to 1.359 million (average annual growth rate 31.7%); inpatient admissions rose from 15,000 to 26,000 (average annual increase 33.6%). In March 2025 the city introduced 26 measures to support wholly foreign-owned hospitals; so far the city has one foreign-owned hospital and 14 Hong Kong- or Macao-invested clinics; eight hospitals have launched multilingual appointment and registration platforms, nine hospitals have deployed international telemedicine systems, 12 municipal-level medical institutions have enabled direct billing with international commercial insurers, seven medical institutions allow the use of Hong Kong’s Elderly Health Care Vouchers, and two medical and nursing care institutions have been included in Hong Kong’s Residential Care Services Scheme. Province-wide, the number of foreign nationals seeking medical treatment jumped by more than 20% last year, while demand for inpatient services surged by 76%.",
+    "Other source-page data (verbatim): HKU-SZH has already served over 1 million Hong Kong and Macao residents over the years, with traditional Chinese medicine, orthopedics, and cardiology being the most sought-after departments; videos under the hashtag “Medical Tourism” have been viewed more than 300 million times on TikTok."
+  ],
+  "isBasedOn": "https://www.amazingshenzhen.com.cn/content/2026-04/15/content_32016366.htm",
+  "keywords": [
+    "международные больницы Шэньчжэня",
+    "hospitales internacionales de Shenzhen",
+    "المستشفيات الدولية في شنتشن",
+    "International hospitals & international medical services in Shenzhen"
+  ]
+}

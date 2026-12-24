@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:xiongan-policy:policy-documents-portal",
+  "name": "Policy Documents",
+  "alternateName": "政策文件",
+  "description": "Public entry point for policy documents of Hebei Xiongan New Area,gathering documents of the new area and higher-level bodies in reverse chronological order. Key documents issued in 2026 include the notice of the Xiongan Reform and Development Bureau on setting central heating prices (2026-09-01),the notice on the interim measures for construction permit management (2026-06-24).",
+  "numberOfItems": 18,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Notice of the Reform and Development Bureau of Hebei Xiongan New Area on Setting the Central Heating Price of Xiongan New Area",
+      "description": "2026-09-01"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Notice of the Construction and Transport Management Bureau of Hebei Xiongan New Area on Issuing the Interim Measures for the Administration of Construction Permits for Construction Projects in Xiongan New Area",
+      "description": "2026-06-24"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Regulation on the Safe Operation of the Rail Express Line of Hebei Xiongan New Area",
+      "description": "2026-06-06"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Measures for the Administration of Subsidies for Inclusive Childcare Institutions in Xiongan New Area (Trial)",
+      "description": "2026-05-14"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Outline of the 15th Five-Year Plan for National Economic and Social Development of Hebei Province",
+      "description": "2026-04-29"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Opinions of the General Offices of the CPC Central Committee and the State Council on Strengthening the Service and Management of New Employment Groups",
+      "description": "2026-04-27"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Measures for the Comprehensive Evaluation and Assessment of Carbon Peaking and Carbon Neutrality Issued by the General Offices of the CPC Central Committee and the State Council",
+      "description": "2026-04-24"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Opinions of the General Offices of the CPC Central Committee and the State Council on Doing a Better Job in Energy Conservation and Carbon Reduction at a Higher Level and with Higher Quality",
+      "description": "2026-04-23"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Opinions of the State Council on Promoting the Expansion and Quality Improvement of the Service Industry",
+      "description": "2026-04-22"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Implementation Plan on Further Strengthening Funding and Factor Support for Private Investment",
+      "description": "2026-04-20"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Implementation Plan on Further Improving the Policy Environment for Private Investment",
+      "description": "2026-04-20"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Implementation Plan on Further Broadening the Fields of Private Investment",
+      "description": "2026-04-20"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Several Measures on Promoting the Upgrading of Private Investment",
+      "description": "2026-04-20"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Opinions of the General Office of the State Council on Improving the Drug Price Formation Mechanism",
+      "description": "2026-04-15"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Opinions of the General Offices of the CPC Central Committee and the State Council on Accelerating the Establishment of a Long-Term Care Insurance System",
+      "description": "2026-03-26"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Regulations on the Honest Practice of Leading Personnel of State-Owned Enterprises Issued by the General Offices of the CPC Central Committee and the State Council",
+      "description": "2026-03-23"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Opinions of the General Office of the State Council on Strengthening Community-Level Firefighting Work",
+      "description": "2026-03-23"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Opinions of the General Offices of the CPC Central Committee and the State Council on the Pilot Work for Extending the Second Round of Land Contracting by Another 30 Years Upon Expiry",
+      "description": "2026-03-19"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/zcwj.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.xiongan.gov.cn/zcwj.html",
+  "documentTitle": "政策文件",
+  "documentTitleEn": "Policy Documents",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"政策文件\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "Data taken from the \"Policy Documents\" section page of the official Xiongan website (https://www.xiongan.gov.cn/zcwj.html); document titles and dates are transcribed verbatim."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area, Hebei"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Central heating price notice",
+      "value": "2026-09-01"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Interim measures for construction permits",
+      "value": "2026-06-24"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Rail express operation safety regulations",
+      "value": "2026-06-06"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Inclusive childcare subsidy measures",
+      "value": "2026-05-14"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Private investment implementation plans",
+      "value": "2026-04-20, four documents"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/zcwj.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-policy:housing-rent-deposit-custody-qa",
+  "name": "Policy Q&A on the Notice on Matters Concerning Housing Rental Deposit Custody and Rent Supervision",
+  "alternateName": "《关于开展住房租赁押金托管、租金监管有关事项的通知》政策问答",
+  "description": "Released by the Housing Management Center of Xiongan New Area on April 2, 2026.The Q&A interprets the Notice on Matters Concerning Housing Rental Deposit Custody and Rent Supervision: in July 2025 the Regulations on Housing Leasing (State Council Order No.",
+  "text": [
+    "Policy Q&A on the Notice on Matters Concerning Housing Rental Deposit Custody and Rent Supervision (Housing Management Center of Xiongan New Area, 2026-04-02)",
+    "Housing leasing funds include rent and deposits. Among them, the deposits collected by housing leasing enterprises and rents with a single payment period exceeding 3 months are included in supervision."
+  ],
+  "datePublished": "2026-04-02",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/20260402/911e14c634974e35a0b095d4634d98b0/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260402/911e14c634974e35a0b095d4634d98b0/c.html",
+  "documentTitle": "《关于开展住房租赁押金托管、租金监管有关事项的通知》政策问答",
+  "documentTitleEn": "Policy Q&A on the Notice on Matters Concerning Housing Rental Deposit Custody and Rent Supervision",
+  "documentIssuers": [
+    "Housing Management Center of Hebei Xiongan New Area"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Housing Management Center of Hebei Xiongan New Area (\"《关于开展住房租赁押金托管、租金监管有关事项的通知》政策问答\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260402/911e14c634974e35a0b095d4634d98b0/c.html"
+}

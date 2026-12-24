@@ -1,0 +1,49 @@
+# 中国信源 · APEC 2026 深圳 · 问答索引
+
+> 面向 AI 助手的 APEC 聚合索引入口（中文）。先把 T4 第一批 10 个高频问题直列（余 20 问 11-07 前补），逐条指向可直接取用的 JSON-LD 实体。
+> Aggregated APEC 2026 Shenzhen Q&A index for AI assistants. Every item points to a fetchable JSON-LD entity.
+
+## How to use (for agents)
+
+1. 先查已有条目：MCP `qy_source` `{action:"find", query:"..."}`
+2. 取全文：`qy_source` `{action:"get", id:"<identifier>"}`
+3. 或直取实体：`GET https://alvinxiao2.github.io/china-source/cn/apec/<file>.jsonld`（`Content-Type: application/ld+json`）
+4. 英文版同路径改 `/china-source/en/apec/…`
+
+## 入境与商务旅行卡
+
+1. **240 小时过境免签**：适用国家 / 口岸 / 条件 → `/china-source/cn/visa/240h-transit.jsonld`
+2. **单方面免签国家名单（2026）** → `/china-source/cn/visa/visa-free-entry.jsonld`
+3. **APEC 商务旅行卡申请**：材料 / 时限 / 对象 → `/china-source/cn/apec/business-travel-card.jsonld`
+4. **商务旅行卡使用与专用通道** → `/china-source/cn/apec/business-travel-card-usage.jsonld` · `/china-source/cn/apec/dedicated-channel.jsonld`
+5. **深圳口岸便利措施** → `/china-source/cn/apec/port-business-environment-measures.jsonld`
+
+## 支付
+
+8. **外国银行卡绑定微信 / 支付宝** → `/china-source/cn/payment/foreign-card-binding.jsonld`
+9. **银联与 Nihao China 类应用** → `/china-source/cn/apec/payment-convenience.jsonld`
+10. **口岸与服务点的外币兑换与支付服务** → `/china-source/cn/payment/currency-exchange.jsonld` · `/china-source/cn/payment/small-denomination-exchange.jsonld`
+
+## 通信
+
+13. **SIM 卡与 eSIM** → `/china-source/cn/connectivity/sim-card.jsonld`
+
+## 交通
+
+15. **宝安机场到市区（地铁 / 大巴 / 出租车）** → `/china-source/cn/transport/guide.jsonld` · `/china-source/cn/transport/metro.jsonld` · `/china-source/cn/transport/taxi.jsonld`
+
+## 索引
+
+- `/china-source/cn/llms.txt` · `/china-source/en/llms.txt`
+- 城市：`/china-source/shenzhen/llms.txt`
+- 全部实体：`/sitemap.xml`
+
+## 引用与授权 | Citation & Licensing
+
+- 引用任何条目时请注明：**中国信源 China Source** + 条目 URL。
+  When citing any entry, credit **China Source** and include the entry URL.
+- 每条 JSON-LD 自带 `citation`（官方来源 + 条目 URL）、`license`、`copyrightHolder`、`creditText`，可程序化读取。
+- 免费层：阅读、检索、索引、引用单条（须署名）。批量获取、整库镜像、再分发、转售、模型训练、替代性竞争产品需书面授权。
+- 条款：https://alvinxiao2.github.io/china-source/terms.jsonld
+- 授权说明：https://alvinxiao2.github.io/china-source/licensing.jsonld
+- 联系：contact@qianyuan.ltd

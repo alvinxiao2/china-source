@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "en",
+  "identifier": "place:en:shenzhen-profile:population",
+  "name": "Population of Shenzhen",
+  "description": "By the end of 2025, Shenzhen had 18.2485 million permanent residents, an increase of 259,000 over the end of the previous year. Of these, the urban permanent resident population stood at 18.2096 million, accounting for 99.79% of the permanent resident population.",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Permanent residents (end of 2025)",
+      "value": "18.2485 million"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Increase over the end of the previous year",
+      "value": "259,000"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Urban permanent residents",
+      "value": "18.2096 million"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Share of urban permanent residents",
+      "value": "99.79%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Average age",
+      "value": "32.5 (seventh national population census)"
+    }
+  ],
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tjsj/tjgb/content/post_12805133.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "dataYear": 2025,
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tjsj/tjgb/content/post_12805133.html",
+  "documentTitle": "Statistical Communiqué of Shenzhen on the 2025 National Economic and Social Development",
+  "documentTitleEn": "Statistical Communiqué of Shenzhen on the 2025 National Economic and Social Development",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Statistics"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Statistics (\"Statistical Communiqué of Shenzhen on the 2025 National Economic and Social Development\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "The \"average age 32.5\" is taken from the seventh national population census; the Statistical Communiqué of Shenzhen on the 2025 National Economic and Social Development (dated May 25, 2026) does not state an average age (see also https://www.sz.gov.cn/en_szgov/aboutsz/profile/content/post_12542766.html, POPULATION section).",
+    "\"18.2485 million permanent residents (1824.85万人) by the end of 2025\" corresponds verbatim to the communiqué's original wording."
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tjsj/tjgb/content/post_12805133.html",
+  "datePublishedBasis": "not-stated",
+  "isRelatedTo": [
+    {
+      "@id": "collectionpage:cn:shenzhen-profile:overview"
+    }
+  ]
+}

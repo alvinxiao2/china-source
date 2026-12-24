@@ -1,0 +1,237 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:culture-tourism:libraries-shenzhen",
+  "inLanguage": "en",
+  "name": "List of Libraries in Shenzhen",
+  "description": "Page 1 of the library directory published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports, listing 20 libraries with their name and address, including Shenzhen Library (including its North Branch), Futian District Library and the street/community libraries of Futian District.",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shenzhen Library",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Library",
+        "address": "No. 2001, Fuzhong 1st Road, Futian District; Shenzhen Library North Branch, No. 30, Tenglong Road, Longhua District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Futian District Library",
+      "item": {
+        "@type": "Place",
+        "name": "Futian District Library",
+        "address": "Library Building, No. 70, Jingtian Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Yuanling Subdistrict Library",
+      "item": {
+        "@type": "Place",
+        "name": "Yuanling Subdistrict Library",
+        "address": "1st Floor, Yuanling Cultural Station, No. 6, Yuanling West Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Nantian Community Library",
+      "item": {
+        "@type": "Place",
+        "name": "Nantian Community Library",
+        "address": "Ground Floor, Building 2, Guocheng Garden, Baihua 1st Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Changcheng Community Library",
+      "item": {
+        "@type": "Place",
+        "name": "Changcheng Community Library",
+        "address": "1st Floor, Building 5, Baihua Apartments, Baihua 3rd Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Shanglin Community Library",
+      "item": {
+        "@type": "Place",
+        "name": "Shanglin Community Library",
+        "address": "1st Floor, Block F, Yixinju Residential Community, Bagua 4th Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Pengsheng Community Library",
+      "item": {
+        "@type": "Place",
+        "name": "Pengsheng Community Library",
+        "address": "Room 405, Building A, Pengsheng Nianhua Commercial Complex, Bagua 1st Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Hualin Community Library",
+      "item": {
+        "@type": "Place",
+        "name": "Hualin Community Library",
+        "address": "6th Floor, Angel Building, Bagua 4th Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Nanyuan Subdistrict Library",
+      "item": {
+        "@type": "Place",
+        "name": "Nanyuan Subdistrict Library",
+        "address": "2nd Floor, Nanyuan Sports and Cultural Center, No. 20, Yujing Huacheng, Binhe Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Binhe Community Library",
+      "item": {
+        "@type": "Place",
+        "name": "Binhe Community Library",
+        "address": "Room 3A, Building 3 North, Huigang Mingyuan, No. 3009, Binhe Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Nanyuan Subdistrict Yutian Library",
+      "item": {
+        "@type": "Place",
+        "name": "Nanyuan Subdistrict Yutian Library",
+        "address": "Unit C1-1009, 1st Floor, Podium of Guoqi Building, No. 152, Dongyuan Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Shaputou Community Library",
+      "item": {
+        "@type": "Place",
+        "name": "Shaputou Community Library",
+        "address": "3rd Floor, Community Work Station, East Village Entrance, Shaputou Village, Songling Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Jinlong Community Library",
+      "item": {
+        "@type": "Place",
+        "name": "Jinlong Community Library",
+        "address": "Ground Floor, Building 1, Jinhua Xinju, Huafa South Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Binjiang Community Library",
+      "item": {
+        "@type": "Place",
+        "name": "Binjiang Community Library",
+        "address": "Room 101, Building 29, Binhe Xincun, Dongyuan Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Nanyuan Subdistrict Business District Library (formerly Yuanxi Community Library)",
+      "item": {
+        "@type": "Place",
+        "name": "Nanyuan Subdistrict Business District Library (formerly Yuanxi Community Library)",
+        "address": "5th Floor, Block A, Feiyang Shidai Building, Huafa South Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Nanyuan Community Library",
+      "item": {
+        "@type": "Place",
+        "name": "Nanyuan Community Library",
+        "address": "2nd Floor, Nanyuan Subdistrict Office, No. 56, Songling Road, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Nanhua Community Library",
+      "item": {
+        "@type": "Place",
+        "name": "Nanhua Community Library",
+        "address": "Rooms 102-103, Building 22, Xiabumiao South Area, Binhe Road, Futian District (closed, relocating)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Baden Community Library",
+      "item": {
+        "@type": "Place",
+        "name": "Baden Community Library",
+        "address": "4th Floor, Gongmao Building, Baden Village, Bading Street, Futian District"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Futian Subdistrict Library",
+      "item": {
+        "@type": "Place",
+        "name": "Futian Subdistrict Library",
+        "address": "2nd Floor, Shangwu Building, No. 19, Fuhua Road, Futian District (2nd Floor, Fuhua Community Work Station)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Fushan Community Library",
+      "item": {
+        "@type": "Place",
+        "name": "Fushan Community Library",
+        "address": "Basement 1, Building 2, Fuyuan Building, Fuhua Xincun, Caitian Road, Futian District"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/whl/tsgylb/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/whl/tsgylb/index.html",
+  "documentTitle": "图书馆一览表",
+  "documentTitleEn": "List of Libraries in Shenzhen",
+  "alternateName": "图书馆一览表",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. The official directory page is a paged table; this record covers the 20 entries on page 1. Please refer to the official page for the complete list."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"图书馆一览表\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/whl/tsgylb/index.html",
+  "datePublishedBasis": "not-stated"
+}

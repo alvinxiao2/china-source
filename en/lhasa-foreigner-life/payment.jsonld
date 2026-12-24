@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:lhasa-foreigner-life:payment",
+  "name": "Inbound Payment Convenience in Lhasa",
+  "alternateName": "拉萨入境支付便利化",
+  "description": "At present, smooth inbound payment has become commonplace in Lhasa. The coverage of \"foreign cards bound to domestic apps\" and \"foreign wallets used domestically\" has enhanced the convenience and experience of inbound tourists' spending in Lhasa. Data from the Tibet Autonomous Region Branch of the People's Bank of China show that, as of the end of March this year, 1,392 key merchants in Tibet had completed the renovation of foreign-card acceptance equipment, and the coverage of overseas bank card acceptance among key merchants reached 100%. At the central refund point for \"tax refund upon purchase\" at Lhasa Gonggar International Airport, customs verification efficiency has been greatly improved, with an average time of only 10 minutes. Recently, at a handmade carpet stall on Barkhor Street in Chengguan District, Lhasa, Tibet Autonomous Region, Singaporean tourist Sarah tapped her Visa card on a POS machine, and the payment-received prompt sounded immediately.",
+  "text": [
+    "At present, smooth inbound payment has become commonplace in Lhasa. The coverage of \"foreign cards bound to domestic apps\" and \"foreign wallets used domestically\" has enhanced the convenience and experience of inbound tourists' spending in Lhasa.",
+    "Data from the Tibet Autonomous Region Branch of the People's Bank of China show that, as of the end of March this year, 1,392 key merchants in Tibet had completed the renovation of foreign-card acceptance equipment, and the coverage of overseas bank card acceptance among key merchants reached 100%.",
+    "At the central refund point for \"tax refund upon purchase\" at Lhasa Gonggar International Airport, customs verification efficiency has been greatly improved, with an average time of only 10 minutes.",
+    "Recently, at a handmade carpet stall on Barkhor Street in Chengguan District, Lhasa, Tibet Autonomous Region, Singaporean tourist Sarah tapped her Visa card on a POS machine, and the payment-received prompt sounded immediately."
+  ],
+  "datePublished": "2025-07-02",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/xz/202507/t20250702_960934.html",
+  "sourceEn": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/xz/202507/t20250702_960934.html",
+  "isBasedOn": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/xz/202507/t20250702_960934.html",
+  "documentTitle": "中华人民共和国文化和旅游部",
+  "documentTitleEn": "Ministry of Culture and Tourism of the People's Republic of China",
+  "documentIssuers": [
+    "文化和旅游部"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：文化和旅游部（《中华人民共和国文化和旅游部》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/xz/202507/t20250702_960934.html",
+      "name": "中华人民共和国文化和旅游部"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-foreigner-life/payment.jsonld",
+      "name": "Inbound Payment Convenience in Lhasa"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "verificationStatus": "unverified",
+  "translationType": "machine"
+}

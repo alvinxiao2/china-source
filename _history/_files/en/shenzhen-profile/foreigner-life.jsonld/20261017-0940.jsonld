@@ -1,0 +1,168 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-profile:foreigner-life",
+  "name": "Foreigner Life Guide in Shenzhen",
+  "alternateName": "外国人深圳生活指南",
+  "description": "Foreigner Life Guide in Shenzhen,gathering information on payment (bank cards,foreign currency exchange,small-denomination RMB exchange,adding an overseas bank card to a mobile payment app),connectivity (SIM card / eSIM,mobile service plans),accommodation (hotel booking and residence registration),transport (metro,bus,ride-hailing),healthcare (community health service centres,hospital directory and international healthcare),residence and work compliance,and emergency assistance (110/119/120,immigration matters 12367). For example:.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Payment",
+      "value": "Bank cards, foreign currency exchange, small-denomination RMB exchange, adding an overseas bank card to a mobile payment app"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Connectivity",
+      "value": "SIM card / eSIM, mobile service plans"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Accommodation and entry registration",
+      "value": "Hotel booking and check-in registration; stays elsewhere reported to a police station within 24 hours"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Transport",
+      "value": "Metro, bus, ride-hailing"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Healthcare",
+      "value": "Community health service centres (945 citywide), hospital directory and international healthcare"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Compliance",
+      "value": "Residence permit within 30 days of entry; work permit renewal 30 days before expiry"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Emergency and enquiries",
+      "value": "110 / 119 / 120; immigration and exit-entry enquiries 12367"
+    }
+  ],
+  "numberOfItems": 18,
+  "hasPart": [
+    {
+      "@id": "payment/bank-card",
+      "name": "Applying for a Bank Card",
+      "description": "Foreign nationals can apply for a bank card at outlets of commercial banks by presenting valid identity documents such as a passport or a Foreign Permanent Resident ID Card. Cardholders should keep their bank cards safe to prevent loss or unauthorized use by others, and promptly report any loss to the issuing bank."
+    },
+    {
+      "@id": "payment/currency-exchange",
+      "name": "Foreign Currency Exchange",
+      "description": "Visitors from abroad can exchange foreign currencies for RMB cash in relevant countries or regions before arriving in China, carrying up to RMB 20,000 in cash per entry or exit. After arrival, foreign currencies can be exchanged at commercial bank outlets, authorized money changers, and self-service machines, and RMB cash can be withdrawn from ATMs using international bank cards."
+    },
+    {
+      "@id": "payment/foreign-card-binding",
+      "name": "Adding an Overseas Bank Card to a Mobile Payment App",
+      "description": "Foreign nationals can download and install apps such as WeChat, Alipay, or UnionPay, register accounts using foreign or Chinese phone numbers, and follow the prompts to add bank cards. Cards with Visa, Mastercard, UnionPay, American Express, JCB, Diners Club, and Discover logos can be added, and payments are made by scanning QR codes."
+    },
+    {
+      "@id": "payment/small-denomination-exchange",
+      "name": "Small Denomination RMB Exchange",
+      "description": "Commercial bank outlets in China offer services to exchange small RMB notes. Foreign nationals can request an exchange at counters or self-service machines as necessary, or purchase change purse products containing equivalent RMB cash in various denominations at the counter."
+    },
+    {
+      "@id": "connectivity/sim-card",
+      "name": "Applying for a SIM Card (Mobile / eSIM)",
+      "description": "Foreign nationals can bring their passports or Foreign Permanent Resident ID Cards to service centers of telecom operators such as China Telecom, China Mobile, and China Unicom to apply for a SIM card and activate mobile communication services in China. Some providers also support eSIM; check details in advance."
+    },
+    {
+      "@id": "connectivity/mobile-data-plan",
+      "name": "Choosing a Mobile Communication Service Plan",
+      "description": "Mobile communication service plans typically include voice call minutes and data. Diverse plans tailored to customer needs are offered by different telecom operators, and users can choose the one that suits them. Mobile data plans often come with a cap, so heavy data users should consult operators."
+    },
+    {
+      "@id": "stay/accommodation-registration",
+      "name": "Residence Registration Upon Entry into the Chinese Mainland",
+      "description": "Upon entry into the Chinese mainland, foreign nationals must complete residence registration: those staying in hotels register at the front desk with a valid passport or other international travel documents, while those staying elsewhere must register with local police stations within 24 hours, using proof of address. Seven pilot provinces allow online registration."
+    },
+    {
+      "@id": "stay/hotel-booking",
+      "name": "Hotel Reservation and Check-in Registration",
+      "description": "Foreign travelers can book hotels online through Trip.com, HopeGoo.com, and other Internet platforms, paying directly with international bank cards, or reserve by phone. Check-in requires a passport, Foreign Permanent Resident ID Card, or other valid identity document. Payment options include RMB cash, bank cards, Alipay, and WeChat Pay."
+    },
+    {
+      "@id": "transport/metro",
+      "name": "Taking the Metro",
+      "description": "A total of 55 cities in China have metro lines. Foreign travelers can access the metro by purchasing single-journey tickets or passes at station ticket windows and self-service machines, or by using mobile payment apps, bank cards, or QR codes. In Beijing, Shanghai, Guangzhou, and Chengdu, overseas-issued bank cards can be swiped directly at fare gates."
+    },
+    {
+      "@id": "transport/bus",
+      "name": "Taking the Bus",
+      "description": "Foreign travelers can pay for bus rides using RMB cash, transit cards, mobile payment apps, or bank cards. Cash payments require exact change. Transit cards can be purchased at bus company service outlets with a passport. In Chengdu, bus fares can also be paid by tapping bank cards at the POS terminal."
+    },
+    {
+      "@id": "transport/ride-hailing",
+      "name": "Booking Online Ride-Hailing Services",
+      "description": "Foreign travelers can book rides on apps like Alipay, WeChat, and DiDi Travel, or book airport shuttle services on Trip.com. The DiDi Travel app allows registration using international phone numbers and bank cards, while Trip.com airport shuttle services support payment with international bank cards."
+    },
+    {
+      "@id": "health/community-health",
+      "name": "Shenzhen Community Health Service Centres and Public Health Services",
+      "description": "The Shenzhen Municipal Health Commission publishes the Information List of Medical and Health Institutions Undertaking Basic Public Health Service Projects in Shenzhen, covering 945 community health service centres (SheKang institutions) across Futian, Luohu, Yantian, Nanshan, Bao'an, Longgang, Longhua, Pingshan, Guangming and Dapeng New District; each institution lists its district, address, parent hospital and available services (resident health record management, health education, preventive vaccination, child health management for ages 0-6, maternal health management, elderly health management, hypertension patient health management, type 2 diabetes patient management, severe mental disorder patient health management, tuberculosis patient health management, infectious disease public health reporting, health and family planning supervision, free contraceptive services, health literacy promotion, traditional Chinese medicine health management and more). The Shenzhen Center for Disease Control and Prevention (Health Supervision Bureau) consultation hotline is 0755-88812320, with health topics covering infectious disease prevention and control, HIV/AIDS prevention, nutrition and health, food safety, vaccines and immunization, disinfection and pest control, environment and health, adolescent health and parasitic disease prevention, and providing low-temperature health risk forecasts, heatwave health risk warnings and the Shenzhen Air Quality Health Index."
+    },
+    {
+      "@id": "health/hospitals",
+      "name": "Shenzhen Hospital Directory and Medical Institution Lookup (Including International Healthcare)",
+      "description": "The \"Public Institutions > Hospitals\" section of Shenzhen Government Online is the searchable hospital directory: users can search by hospital name and filter by district (Futian, Luohu, Yantian, Nanshan, Bao'an, Longgang, Longhua, Pingshan, Guangming, Dapeng New District and Shenshan Special Cooperation Zone), level (Level 3/Level 2/Level 1/None), grade (Grade A/Grade B/Grade C/None) and clinical departments; the page notes that hospitals are ordered automatically by update time. On international healthcare, the International Medical Department of Shenzhen People's Hospital was officially inaugurated on 11 January 2026, integrating quality medical resources at home and abroad and providing one-stop international health management services covering outpatient care, inpatient care and dedicated examinations."
+    },
+    {
+      "@id": "compliance/stay-and-work-validity",
+      "name": "Validity Periods and Compliance Matters for Working and Living in China",
+      "description": "Foreign nationals who enter China with a visa and intend to work and reside there must observe several validity periods: apply for a residence permit within 30 days of entry, extend a residence permit 30 days before expiry, update it within 10 days of any change, and renew a work permit 30 days before expiry."
+    },
+    {
+      "@id": "safety/emergency-hotlines",
+      "name": "How to Get Help in Case of Emergencies (Hotlines)",
+      "description": "Foreign nationals in China can obtain help in emergencies through nationwide hotlines: dial 110 if personal safety or property is threatened, 119 in case of fire, and 120 for first aid. Lost passports should be reported promptly to the nearest police station, while the 12367 hotline answers immigration questions."
+    },
+    {
+      "@id": "shenzhen-immigration/shenzhen-police-contact-directory",
+      "name": "Public Telephone Numbers and Addresses of Shenzhen PSB Departments (Including the Exit-Entry Administration Detachment)",
+      "description": "Shenzhen Municipal Public Security Bureau's Public Telephone Numbers and Addresses of Departments (source: Shenzhen Municipal Public Security Bureau, published 2025-07-16). It lists the public telephone numbers and addresses of the Bureau's detachments, the district (new district) sub-bureaus, and the detention centre / drug rehabilitation centre. This item extracts the entries relevant to exit-entry and foreigner affairs: the Exit-Entry Administration Detachment (Shenzhen PSB Comprehensive Certificate Service Building, No. 4016 Jiefang Road, Luohu District; public telephone 0755-12367) and the district (new district) sub-bureaus."
+    },
+    {
+      "@id": "shenzhen-immigration/shenzhen-foreigner-services",
+      "name": "Shenzhen Foreigner Service Entrances (Online Appointment / Passport Loss / Birth Registration / Temporary Residence Registration)",
+      "description": "The four foreigner entrances under Exit-Entry business on the Shenzhen Police Livelihood Policing Platform (msjw.ga.sz.gov.cn). (1) Online Appointment for Visa Application In Shenzhen - the main entrance to the foreigner service hall (visa extension appointment), whose body is JS-rendered and yields only about 71 characters (extremely thin body; not built as a standalone item in this batch, only the entrance is recorded); (2) Passport Loss Reporting Guide for Foreigners - with a complete three-step process and materials, and the source of this item; (3) Application for Registration of New Born Child in China; (4) Overseas Personnel Temporary Residence Registration - the homepage link points to a PNG image, so there is no HTML endpoint on the Shenzhen side. Key points of passport loss reporting: a foreigner whose passport is lost or stolen in Shenzhen must first report to the police station of the place of occurrence and obtain a \"Police Report Receipt\", then apply to the Exit-Entry Administration Detachment of the Shenzhen PSB for a \"Foreigner Passport Loss Reporting Certificate\" (issued the next day after acceptance); the certificate is valid for 30 days, within which the holder must apply to the embassy/consulate of their country in China for a new passport and process visa documents with the public security organ; enquiry hotline 0755-12367."
+    },
+    {
+      "@id": "shenzhen-emergency/foreigners-multilingual-service-guide",
+      "name": "Shenzhen Releases an All-Media Guide to Convenience Services for Foreign Nationals",
+      "description": "The \"Shenzhen Builds a First-Class Internationalized Business Environment - All-Media Guide to Convenience Services for Foreign Nationals\", planned by the Foreign Affairs Office of the Shenzhen Municipal People's Government and produced by the Global Communication Centre of the Shenzhen Press Group (released on 6 June 2024). The guide comprises a Chinese-English bilingual convenience-service video and the multilingual \"Service Manual for Foreign Nationals in Shenzhen\". The video covers topics such as tax handling, medical care, public transport, bank cards, mobile phone cards, mobile payment, cultural and sports venues, volunteer services and hotel check-in; the manual is written in nine languages - English, German, French, Spanish, Portuguese, Korean, Japanese, Russian and Arabic - and is divided into four parts: \"Overview of Shenzhen\", \"New to Shenzhen\", \"Exploring Shenzhen\" and \"Local Information Services\"."
+    }
+  ],
+  "source": "https://www.sz.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.sz.gov.cn/",
+  "documentTitle": "深圳政府在线（外籍人士服务）",
+  "documentTitleEn": "Shenzhen Government Online (Foreigner Services)",
+  "documentIssuers": [
+    "General Office of the Shenzhen Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Shenzhen Municipal People's Government (\"深圳政府在线（外籍人士服务）\" https://www.sz.gov.cn/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The foreigner-life entries (payment/connectivity/accommodation/transport/healthcare/compliance/emergency and foreign-related services) are taken from Shenzhen Government Online (https://www.sz.gov.cn/) and the public pages of the relevant authorities and transcribed verbatim."
+  ],
+  "datePublishedBasis": "not-stated"
+}

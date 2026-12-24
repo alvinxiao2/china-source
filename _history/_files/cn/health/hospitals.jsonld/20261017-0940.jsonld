@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:health:hospitals",
+  "name": "深圳医院名录与医疗机构查询（含涉外医疗）",
+  "description": "深圳政府在线「公共企事业单位 > 医院」为医院名录检索入口：可按医院名称检索，并按所在区（福田区、罗湖区、盐田区、南山区、宝安区、龙岗区、龙华区、坪山区、光明区、大鹏新区、深汕特别合作区）、级别（三级/二级/一级/无）、等级（甲等/乙等/丙等/无）、诊疗科目筛选；页面注「医院顺序按更新时间自动排列」。",
+  "numberOfItems": 11,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "市卫健委发证机构",
+      "description": "市卫健委发证医疗机构名录查询（首页 > 便民服务 > 我要查询 > 医疗服务）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "社区健康服务中心",
+      "description": "社区健康服务中心（社康中心）名录查询。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "疫苗接种机构",
+      "description": "疫苗接种机构名录查询（按地区与名称）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "助产机构情况一览表",
+      "description": "助产机构情况一览表。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "非营利性医疗机构医疗服务价格查询",
+      "description": "非营利性医疗机构医疗服务价格查询。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "营利性医疗机构医疗服务价格查询",
+      "description": "营利性医疗机构医疗服务价格查询。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "医疗机构基本信息查询",
+      "description": "医疗机构基本信息查询。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "社区健康服务中心系统",
+      "description": "社区健康服务中心系统入口。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "开展新冠病毒核酸样服务机构名单",
+      "description": "开展新冠病毒核酸样服务机构名单。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "新冠疫苗预约",
+      "description": "新冠疫苗预约入口。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "核酸采样预约",
+      "description": "核酸采样预约入口。"
+    }
+  ],
+  "source": "https://www.sz.gov.cn/hospital/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.sz.gov.cn/hospital/",
+  "documentTitle": "医院（深圳政府在线 · 公共企事业单位）",
+  "documentTitleEn": "Hospitals (Shenzhen Government Online · Public Institutions)",
+  "documentIssuers": [
+    "深圳市人民政府办公厅",
+    "深圳市卫生健康委员会"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府办公厅、深圳市卫生健康委员会（《医院（深圳政府在线 · 公共企事业单位）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "医院页本身为检索式名录（按名称检索 + 所在区/级别/等级/诊疗科目筛选），名录明细行由页面脚本加载，本件未取到逐条医院名录，故 itemListElement 仅枚举该页所列官方查询入口（逐字）。本件为官方查询入口导航，非医院全量名录；具体医院、科室、地址以官方实时查询为准。",
+    "涉外医疗内容不在医院页，另见深圳市卫生健康委员会《汇聚全球智慧！深圳市人民医院国际医疗部正式成立》（https://wjw.sz.gov.cn/gzdt/content/post_12599920.html，信息提供日期 2026-01-14）：该部门提供门诊、住院、专属检查的一站式国际化健康管理服务；组建多语种志愿者团队（已有超过30名医护人员，语言覆盖英语、粤语、日语、韩语等）；与国内外多家高端医疗保险公司合作提供境外医保直接结算服务；医院拥有6个国家级临床重点专科、18个省临床重点专科，引进含钟南山院士、董家鸿院士等46个国内外顶尖医疗团队。",
+    "门户英文站存在（深圳政府在线英文版），但医院名录页无独立英文版。"
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/hospital/",
+  "datePublishedBasis": "not-stated"
+}

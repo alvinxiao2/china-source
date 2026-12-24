@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:ns-services",
+  "name": "深圳市南山区政务服务",
+  "alternateName": "Government Services of Nanshan District, Shenzhen",
+  "description": "深圳市南山区政务服务按主题、对象与场景组织。主题服务包括教育服务、医疗服务、公共文化、科技创新、住房服务、就业服务六类。个人服务按人生事项分类，覆盖教育、工作、婚姻、生活、养老。企业服务包括营商环境、一站式企业开办、资金申报、科技创新、互联网+政务服务、财企通。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "南山区政务服务中心",
+    "telephone": "0755-86975095",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "滨海大道辅路3001号深圳湾体育中心",
+      "addressLocality": "深圳市南山区",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "主题服务",
+      "value": "教育服务、医疗服务、公共文化、科技创新、住房服务、就业服务"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "企业服务",
+      "value": "营商环境、一站式企业开办、资金申报、科技创新、互联网+政务服务、财企通"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "政务服务中心地址电话",
+      "value": "深圳市南山区滨海大道辅路3001号深圳湾体育中心；0755-86975095"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "创新广场服务厅地址电话",
+      "value": "深圳市南山区白石路3609号深圳湾科技生态园9栋A座A1三层；0755-26923005"
+    }
+  ],
+  "source": "https://www.szns.gov.cn/bsfw/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szns.gov.cn/bsfw/index.html",
+  "documentTitle": "政务服务",
+  "documentTitleEn": "Government Services of Nanshan District",
+  "documentIssuers": [
+    "深圳市南山区人民政府办公室",
+    "深圳市南山区政务服务和数据管理局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市南山区人民政府办公室、深圳市南山区政务服务和数据管理局（《政务服务》 https://www.szns.gov.cn/bsfw/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "主题服务、企业服务与便民利企专区名称，以及政务服务中心地址、电话取自南山区政府「政务服务」页，逐字转写。"
+  ],
+  "isBasedOn": "https://www.szns.gov.cn/bsfw/index.html",
+  "datePublishedBasis": "not-stated"
+}

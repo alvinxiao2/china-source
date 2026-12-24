@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:culture-tourism:dameisha-xiaomeisha-eco-tourism-guide",
+  "name": "《大小梅沙生态旅游导引手册》",
+  "description": "在世界海洋日到来之际，以“潮起共生，守护一湾蓝”为主题的公益净滩活动在盐田区大梅沙海滨公园举行，活动由深港两地生态环境部门联合发起，旨在推动海洋生态环境保护，深化深港生态合作。活动现场，《大小梅沙生态旅游导引手册》正式发布。",
+  "source": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12829228.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12829228.html",
+  "documentTitle": "《大小梅沙生态旅游导引手册》发布",
+  "documentTitleEn": "The \"Dameisha–Xiaomeisha Eco-Tourism Guide Handbook\" Is Released",
+  "documentIssuers": [
+    "深圳特区报"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "官方原文（深圳市文化广电旅游体育局网站旅游新闻，来源：深圳特区报）。原文报道《大小梅沙生态旅游导引手册》由深港两地生态环境部门联合编制并发布，未列明手册的更细条目，故本件按描述性内容落为 CreativeWork。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳特区报（《《大小梅沙生态旅游导引手册》发布》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12829228.html",
+  "datePublishedBasis": "not-stated"
+}

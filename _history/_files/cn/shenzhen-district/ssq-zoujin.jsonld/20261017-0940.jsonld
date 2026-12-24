@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-district:ssq-zoujin",
+  "name": "深汕特别合作区·走进深汕（区情概况）",
+  "alternateName": "About Shenshan Special Cooperation Zone",
+  "description": "深圳市深汕特别合作区区情概况（照源页逐字）：深汕特别合作区陆域面积460.41平方公里，海岸线长69.8公里，海域面积1802.03平方公里。下辖原汕尾市海丰县鹅埠、小漠、赤石、鲘门四镇，行政村34个、社区5个，自然村187个。户籍人口8.15万人，实际管理人口13.63万人。距离深圳市坪山区60公里，距离广州市区170公里。",
+  "source": "https://www.szss.gov.cn/sstbhzq/cs/zjss/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szss.gov.cn/sstbhzq/cs/zjss/index.html",
+  "documentTitle": "走进深汕_深汕网",
+  "documentTitleEn": "About Shenshan - Shenshan Net",
+  "documentIssuers": [
+    "深圳市深汕特别合作区党政办公室"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市深汕特别合作区党政办公室（《走进深汕_深汕网》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页为深汕网“走进深汕”区情概况页；面积、海岸线、人口、下辖镇等数据照源页逐字转写，未增补。",
+    "源页另设发展规划、主导产业、投资指南等栏目，具体内容以各栏目页为准。"
+  ],
+  "isBasedOn": "https://www.szss.gov.cn/sstbhzq/cs/zjss/index.html",
+  "datePublishedBasis": "not-stated"
+}

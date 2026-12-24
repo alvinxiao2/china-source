@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-policy:maternity-insurance-rules",
+  "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市生育保险实施细则》的通知",
+  "alternateName": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Rules for Maternity Insurance of Ulanqab City",
+  "description": "乌兰察布市人民政府办公室2026年4月印发，文末落款2026年3月30日，《实施细则》经市人民政府2026年第10次常务会议审议通过。",
+  "text": [
+    "乌兰察布市人民政府办公室关于印发《乌兰察布市生育保险实施细则》的通知（乌兰察布市人民政府办公室 2026年3月30日）",
+    "（二）参保单位应在规定时限内按照0.5%的费率足额缴纳，与职工基本医保统一征缴，合并计算缴费费率。费率实行动态调整并报自治区医保部门批准。"
+  ],
+  "datePublished": "2026-04-07",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/gfxwj/1952823.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/gfxwj/1952823.html",
+  "documentTitle": "乌兰察布市人民政府办公室关于印发《乌兰察布市生育保险实施细则》的通知",
+  "documentTitleEn": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Rules for Maternity Insurance of Ulanqab City",
+  "documentIssuers": [
+    "乌兰察布市人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府办公室（《乌兰察布市人民政府办公室关于印发《乌兰察布市生育保险实施细则》的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "本文同一文另见 /zfwj/1952795.html（双址，本片去重只建 1 件）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/gfxwj/1952823.html",
+  "evidence": [
+    {
+      "fact": "各旗县市区人民政府",
+      "anchor": "各旗县市区人民政府，市直各委、办、局，各企事业单位： 《乌兰察布市生育保险实施细则》已经市人民政府2026年第10次常务会议审议通过，现印发给你们，请认真贯彻执行。"
+    },
+    {
+      "fact": "本细则自2026年4月1日起实施",
+      "anchor": "本细则自2026年4月1日起实施，本细则由乌兰察布市医疗保障局负责解释。"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/gfxwj/1952823.html",
+      "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市生育保险实施细则》的通知"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/maternity-insurance-rules.jsonld",
+      "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市生育保险实施细则》的通知"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-industry:20-plus-8-policy-report",
+  "name": "Shenzhen's \"20+8\" Industrial Policy Strengthens Enterprises' Confidence and Determination to Develop",
+  "description": "Shenzhen Government Online,Government Affairs News (source:Shenzhen Special Zone Daily,2022-06-08). It reports the response of industry and experts after Shenzhen issued the Opinions on Developing and Strengthening Strategic Emerging Industry Clusters and Cultivating Future Industries. The article states that \"by 2025,the added value of Shenzhen's strategic emerging industries will exceed RMB 1.5 trillion.",
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_9867263.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_9867263.html",
+  "documentTitle": "深圳“20+8”产业政策坚定企业发展信心决心",
+  "documentTitleEn": "Shenzhen's \"20+8\" Industrial Policy Strengthens Enterprises' Confidence and Determination to Develop",
+  "documentIssuers": [
+    "Shenzhen Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal People's Government (\"Shenzhen's \"20+8\" Industrial Policy Strengthens Enterprises' Confidence and Determination to Develop\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The source page's information source is \"Shenzhen Special Zone Daily\", provided on 2022-06-08, carried by Shenzhen Government Online.",
+    "This item is a news report, not the policy text; for the policy text see 20-plus-8-clusters-policy in the same batch."
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_9867263.html",
+  "datePublishedBasis": "not-stated"
+}

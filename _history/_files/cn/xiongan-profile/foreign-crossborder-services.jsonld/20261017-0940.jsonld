@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-profile:foreign-crossborder-services",
+  "name": "雄安新区促进人员跨境流动和工作生活便利（出入境办事大厅 / 外国人工作许可与居留许可）",
+  "alternateName": "Xiongan New Area: Facilitating Cross-Border Movement and Work/Life Convenience (Exit-Entry Service Hall; Work Permit & Residence Permit)",
+  "description": "雄安新区《全面深化服务贸易创新发展试点实施方案》提出：高标准设立新区出入境办事大厅，实现跨层级“一窗通办”；",
+  "text": [
+    "《实施方案》提出，高标准设立新区出入境办事大厅，实现跨层级“一窗通办”。",
+    "创造条件落实国家关于新区高质量发展需要的各类高层次外国人才停居留政策和出入境便利举措，贯彻落实国家部委关于整合外国人工作许可和工作类居留许可工作的相关部署，便利外国人来新区就业。"
+  ],
+  "datePublished": "2021-07-27",
+  "source": "https://www.xiongan.gov.cn/2021-07/27/c_1211261790.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2021-07/27/c_1211261790.htm",
+  "documentTitle": "【雄安之声】雄安新区促进人员跨境流动和工作生活便利",
+  "documentTitleEn": "[Voice of Xiongan] Xiongan New Area Facilitates Cross-Border Movement and Work/Life Convenience",
+  "documentIssuers": [
+    "中共河北雄安新区工作委员会",
+    "河北雄安新区管理委员会"
+  ],
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "retrievedAt": "2026-10-10",
+  "dateChecked": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《雄安之声》栏目）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "evidence": [
+    {
+      "fact": "新区出入境办事大厅“一窗通办”",
+      "anchor": "高标准设立新区出入境办事大厅，实现跨层级“一窗通办”。"
+    },
+    {
+      "fact": "整合外国人工作许可与工作类居留许可",
+      "anchor": "贯彻落实国家部委关于整合外国人工作许可和工作类居留许可工作的相关部署，便利外国人来新区就业。"
+    }
+  ],
+  "notes": [
+    "发布为2021-07-27，系《全面深化服务贸易创新发展试点实施方案》介绍稿；具体办事指南/窗口清单以新区政务服务平台最新发布为准（列入缺口）。",
+    "河北为2026-03-20起外国人旅馆以外住宿登记网上办理试点省份之一，2026-09-21起全国推广（见 APEC 住宿登记件）。"
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "相关国家制度",
+      "value": "外国人来华工作许可：由人社部门/外国专家管理部门按服务指南（暂行）办理（fuwu.most.gov.cn）"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/2021-07/27/c_1211261790.htm"
+}

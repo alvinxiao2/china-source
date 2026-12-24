@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:nanjing-profile:economy",
+  "name": "Nanjing Economy",
+  "alternateName": "南京经济概况",
+  "description": "According to the Nanjing Statistics Bureau's 2024 Statistical Communique on National Economic and Social Development, preliminary estimates put the city's gross domestic product in 2024 at 1,850.081 billion yuan, up 4.5% over the previous year, with value added of 33.100 billion yuan in the primary industry, 583.106 billion yuan in the secondary industry and 1,233.875 billion yuan in the tertiary industry. At year-end the permanent resident population was 9.577 million, up 30,000, with an urbanisation rate of 87.3%.",
+  "text": [
+    "By industry, value added was 33.100 billion yuan in the primary industry, up 3.5%; 583.106 billion yuan in the secondary industry, up 2.5%; and 1,233.875 billion yuan in the tertiary industry, up 5.4%.",
+    "At year-end the city's permanent resident population was 9.577 million, up 30,000 from the previous year-end, a growth of 0.31%. Of this, the urban population was 8.3607 million, accounting for 87.3% of the total (the permanent resident urbanisation rate), up 0.1 percentage points."
+  ],
+  "datePublished": "2025-04-01",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://tjj.nanjing.gov.cn/bmfw/njsj/202504/t20250401_5108490.html",
+  "sourceEn": "https://tjj.nanjing.gov.cn/bmfw/njsj/202504/t20250401_5108490.html",
+  "isBasedOn": "https://tjj.nanjing.gov.cn/bmfw/njsj/202504/t20250401_5108490.html",
+  "documentTitle": "南京市2024年国民经济和社会发展统计公报",
+  "documentTitleEn": "Nanjing 2024 Statistical Communique on National Economic and Social Development",
+  "documentIssuers": [
+    "南京市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南京市统计局（《南京市2024年国民经济和社会发展统计公报》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tjj.nanjing.gov.cn/bmfw/njsj/202504/t20250401_5108490.html",
+      "name": "南京市2024年国民经济和社会发展统计公报"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanjing-profile/economy.jsonld",
+      "name": "Nanjing Economy"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

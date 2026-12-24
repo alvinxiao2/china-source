@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:chongqing-profile:city-profile-intro",
+  "name": "Chongqing Overview",
+  "alternateName": "重庆市情概况",
+  "description": "The Chongqing municipal government portal's \"Getting to Know Chongqing\" section introduces the city's economic performance and history. In the first three quarters, production and supply grew steadily, employment and prices remained stable, high-quality development advanced, and the economy maintained overall stability with progress. The page shows a map with approval number Yu S (2025) No. 140, marking three major regions: the Main City Metropolitan Area, the Northeast Chongqing Three Gorges Reservoir Area, and the Southeast Chongqing Wuling Mountain Area. Chongqing has a long history and culture and many notable historical figures.",
+  "text": [
+    "Production and supply grew steadily, employment and prices remained basically stable, high-quality development advanced steadily, and the city's economy maintained overall stability with steady progress, preserving a trend of new momentum and improving structure.",
+    "Chongqing has a long history and culture and a glorious revolutionary tradition, and has produced numerous historical figures of outstanding merit and remarkable achievements through the ages."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.cq.gov.cn/zjcq/#bywh",
+  "sourceEn": "https://www.cq.gov.cn/zjcq/#bywh",
+  "isBasedOn": "https://www.cq.gov.cn/zjcq/#bywh",
+  "documentTitle": "走进重庆",
+  "documentTitleEn": "Getting to Know Chongqing",
+  "documentIssuers": [
+    "重庆市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：重庆市人民政府（《走进重庆》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cq.gov.cn/zjcq/#bywh",
+      "name": "走进重庆"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/chongqing-profile/city-profile-intro.jsonld",
+      "name": "Chongqing Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

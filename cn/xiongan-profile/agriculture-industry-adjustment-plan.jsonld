@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-profile:agriculture-industry-adjustment-plan",
+  "name": "河北雄安新区农业产业结构调整专项规划（2021-2025年）",
+  "alternateName": "Special Plan for the Adjustment of the Agricultural Industry Structure of Hebei Xiongan New Area (2021-2025)",
+  "description": "规划提出推进农业产业结构调整，发展绿色生态农业，实现雄安新区农业发展质量变革、效率变革和动力变革，是当前和今后一个时期雄安新区农业农村经济发展的重要任务，也是党中央、国务院，省委、省政府科学把握雄安新区建设做出的重大战略决策。",
+  "datePublished": "2021-08-06",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "planPeriod": {
+    "start": "2021",
+    "end": "2025"
+  },
+  "source": "https://www.xiongan.gov.cn/2021-08/06/c_1211321045.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2021-08/06/c_1211321045.htm",
+  "documentTitle": "河北雄安新区农业产业结构调整专项规划（2021-2025年）",
+  "documentTitleEn": "Special Plan for the Adjustment of the Agricultural Industry Structure of Hebei Xiongan New Area (2021-2025)",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《河北雄安新区农业产业结构调整专项规划（2021-2025年）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "实现雄安新区农业发展质量变革",
+      "anchor": "实现雄安新区农业发展质量变革"
+    },
+    {
+      "fact": "是当前和今后一个时期雄安新区农业农村经济发展的重要任务",
+      "anchor": "是当前和今后一个时期雄安新区农业农村经济发展的重要任务"
+    },
+    {
+      "fact": "省政府科学把握雄安新区建设做出的重大战略决策",
+      "anchor": "省政府科学把握雄安新区建设做出的重大战略决策"
+    }
+  ],
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/2021-08/06/c_1211321045.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/2021-08/06/c_1211321045.htm",
+      "name": "河北雄安新区农业产业结构调整专项规划（2021-2025年）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/agriculture-industry-adjustment-plan.jsonld",
+      "name": "河北雄安新区农业产业结构调整专项规划（2021-2025年）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

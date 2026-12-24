@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:xiongan-profile:xiongan-book-garden",
+  "name": "雄安书苑",
+  "alternateName": "Xiongan Book Garden",
+  "description": "中国雄安官网「雄安书苑」栏目，汇总图书出版与阅读动态，含故宫学者祝勇新作《从故乡到故宫》（2025-04-17）、《志在超车：智能网联汽车的中国方案》（2025-03-25）、《〈教育强国建设规划纲要（2024—2035年）〉学习辅导百问》（2025-03-13）、《秦山里的中国》（2024-12-25）、《新中国经济简史（1949-2024）》（2024-10-31）、《北京中轴线保护传承关键词（汉英对照）》（2024-08-13）等。",
+  "numberOfItems": 12,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "故宫学者祝勇新作《从故乡到故宫》出版",
+      "description": "2025-04-17"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "《志在超车：智能网联汽车的中国方案》新书在京发布",
+      "description": "2025-03-25"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "《〈教育强国建设规划纲要（2024—2035年）〉学习辅导百问》出版发行",
+      "description": "2025-03-13"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "讲述红色故事：《百年先锋》《红色文物青年说》出版",
+      "description": "2025-02-08"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "为“大国重器”立传：长篇报告文学《秦山里的中国》出版",
+      "description": "2024-12-25"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "小脚丫走雄安",
+      "description": "2024-12-03"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "“创新驱动创业系列丛书”发布会举办",
+      "description": "2024-11-28"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "《新中国经济简史（1949-2024）》出版发行",
+      "description": "2024-10-31"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "《设计研究理论》系列丛书：激发设计实践多重创造力",
+      "description": "2024-10-10"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "《北京中轴线保护传承关键词（汉英对照）》新书发布会在京举办",
+      "description": "2024-08-13"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "《中国共产党历次代表大会史丛书（第一辑）》出版发行",
+      "description": "2024-04-18"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "文化习酒 《在这里读懂习酒》出版",
+      "description": "2024-02-08"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/info/xasy.htm",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.xiongan.gov.cn/info/xasy.htm",
+  "documentTitle": "雄安书苑",
+  "documentTitleEn": "Xiongan Book Garden",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《雄安书苑》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "数据取自中国雄安官网「大美雄安—人文雄安—雄安书苑」栏目页（https://www.xiongan.gov.cn/info/xasy.htm），条目名与日期逐字转写。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "河北雄安新区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "收录书讯",
+      "value": "《从故乡到故宫》《志在超车：智能网联汽车的中国方案》《〈教育强国建设规划纲要（2024—2035年）〉学习辅导百问》《秦山里的中国》《新中国经济简史（1949-2024）》《北京中轴线保护传承关键词（汉英对照）》"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/info/xasy.htm",
+  "datePublishedBasis": "not-stated"
+}

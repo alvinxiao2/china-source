@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:xiaonanshan-park",
+  "name": "小南山公园",
+  "description": "小南山一直是不少人心中的最佳观赏日落宝藏地。即便平时不怎么爬山，也能轻松登顶，将山顶的美好风景收入眼底；建议赶在日落前30分钟抵达山顶，便能观赏到整个日落过程。在小南山顶俯瞰赤湾港和妈湾港，整个前海尽收眼底，江中的大铲岛、西孖岛和伶仃岛都清晰可见；",
+  "address": "深圳市南山区（小南山公园）",
+  "openingHours": "06:30-21:30",
+  "source": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12590867.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12590867.html",
+  "documentTitle": "小南山公园",
+  "documentTitleEn": "Xiaonanshan Park",
+  "documentIssuers": [
+    "南山区融媒体中心",
+    "ShenzhenLOOK"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "交通方式：地铁2号线赤湾站B出口，换乘B945公交至南山公司站，步行1.1公里。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南山区融媒体中心、ShenzhenLOOK（《小南山公园》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12590867.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12590867.html",
+      "name": "小南山公园"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/xiaonanshan-park.jsonld",
+      "name": "小南山公园"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

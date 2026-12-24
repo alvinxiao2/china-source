@@ -1,0 +1,652 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:culture-tourism:heritage-sites-shenzhen",
+  "name": "深圳市市级以上文物保护单位名录一览表",
+  "description": "深圳市文化广电旅游体育局公布的市级以上文物保护单位名录一览表（日期：2025-01-02），共 56 处：国家级重点文物保护单位 3 处（大鹏所城、中英街界碑、土洋村东江纵队司令部旧址）、省级文物保护单位 15 处、市级文物保护单位 38 处，逐处列明名称、所在区、单位类别、批次、时代与地址。",
+  "numberOfItems": 56,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "大鹏所城",
+      "item": {
+        "@type": "Place",
+        "name": "大鹏所城",
+        "address": "深圳市大鹏新区大鹏街道鹏城社区大鹏古城",
+        "description": "国家级重点文物保护单位｜大鹏新区｜古建筑｜第五批｜明-清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "中英街界碑",
+      "item": {
+        "@type": "Place",
+        "name": "中英街界碑",
+        "address": "盐田区沙头角街道中英街内",
+        "description": "国家级重点文物保护单位｜盐田区｜近现代重要史迹｜第八批｜1905年"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "土洋村东江纵队司令部旧址",
+      "item": {
+        "@type": "Place",
+        "name": "土洋村东江纵队司令部旧址",
+        "address": "深圳市大鹏新区葵涌街道土洋社区土洋居民小组",
+        "description": "国家级重点文物保护单位｜大鹏新区｜近现代重要史迹｜第八批｜1943-1945年"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "大万世居",
+      "item": {
+        "@type": "Place",
+        "name": "大万世居",
+        "address": "坪山区马峦街道坪环社区大万路33号",
+        "description": "省级文物保护单位｜坪山区｜古建筑｜第四批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "鹤湖新居",
+      "item": {
+        "@type": "Place",
+        "name": "鹤湖新居",
+        "address": "龙岗区龙岗街道罗瑞合社区",
+        "description": "省级文物保护单位｜龙岗区｜古建筑｜第四批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "龙田世居",
+      "item": {
+        "@type": "Place",
+        "name": "龙田世居",
+        "address": "坪山区龙田街道田心社区",
+        "description": "省级文物保护单位｜坪山区｜古建筑｜第四批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "茂盛世居",
+      "item": {
+        "@type": "Place",
+        "name": "茂盛世居",
+        "address": "龙岗区横岗街道四联社区",
+        "description": "省级文物保护单位｜龙岗区｜古建筑｜第四批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "曾氏大宗祠",
+      "item": {
+        "@type": "Place",
+        "name": "曾氏大宗祠",
+        "address": "宝安区沙井街道新桥社区",
+        "description": "省级文物保护单位｜宝安区｜古建筑｜第四批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "南头古城垣",
+      "item": {
+        "@type": "Place",
+        "name": "南头古城垣",
+        "address": "南山区南头街道南头古城",
+        "description": "省级文物保护单位｜南山区｜古城址｜第四批｜明"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "元勋旧址",
+      "item": {
+        "@type": "Place",
+        "name": "元勋旧址",
+        "address": "罗湖区笋岗街道笋岗社区",
+        "description": "省级文物保护单位｜罗湖区｜古建筑｜第四批｜明"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "黄默堂墓",
+      "item": {
+        "@type": "Place",
+        "name": "黄默堂墓",
+        "address": "福田区莲花街道莲花山西北坡",
+        "description": "省级文物保护单位｜福田区｜古墓葬｜第四批｜宋"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "铁仔山古墓群",
+      "item": {
+        "@type": "Place",
+        "name": "铁仔山古墓群",
+        "address": "宝安区西乡街道办臣田村铁仔山",
+        "description": "省级文物保护单位｜宝安区｜古墓葬｜第五批｜战国--明清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "绮云书室",
+      "item": {
+        "@type": "Place",
+        "name": "绮云书室",
+        "address": "宝安区西乡街道乐群社区西乡第二小学院内",
+        "description": "省级文物保护单位｜宝安区｜古建筑｜第八批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "龙津石塔",
+      "item": {
+        "@type": "Place",
+        "name": "龙津石塔",
+        "address": "宝安区沙井街道沙四村一巷19号对面",
+        "description": "省级文物保护单位｜宝安区｜古建筑｜第八批｜宋"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "屋背岭遗址",
+      "item": {
+        "@type": "Place",
+        "name": "屋背岭遗址",
+        "address": "南山区桃源街道南方科技大学校园内",
+        "description": "省级文物保护单位｜南山区｜古遗址｜第十批｜商周"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "咸头岭遗址",
+      "item": {
+        "@type": "Place",
+        "name": "咸头岭遗址",
+        "address": "大鹏新区大鹏街道王母社区",
+        "description": "省级文物保护单位｜大鹏新区｜古遗址｜第十批｜新石器时代"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "莲花山邓小平铜像",
+      "item": {
+        "@type": "Place",
+        "name": "莲花山邓小平铜像",
+        "address": "福田区红荔路6030号",
+        "description": "省级文物保护单位｜福田区｜近现代重要史迹｜第十批｜2000年"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "孺子牛雕塑",
+      "item": {
+        "@type": "Place",
+        "name": "孺子牛雕塑",
+        "address": "福田区深南大道市委大院门前",
+        "description": "省级文物保护单位｜福田区｜近现代重要史迹｜第十批｜1984年"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "刘起龙墓",
+      "item": {
+        "@type": "Place",
+        "name": "刘起龙墓",
+        "address": "深圳市大鹏新区大鹏街道鹏城社区东校场",
+        "description": "市级文物保护单位｜大鹏新区｜古墓葬｜第一批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "赤湾左炮台",
+      "item": {
+        "@type": "Place",
+        "name": "赤湾左炮台",
+        "address": "南山区赤湾港海湾",
+        "description": "市级文物保护单位｜南山区｜古建筑｜第一批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "宋少帝陵",
+      "item": {
+        "@type": "Place",
+        "name": "宋少帝陵",
+        "address": "南山区赤湾港海湾",
+        "description": "市级文物保护单位｜南山区｜古墓葬｜第一批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "大梅沙古遗址",
+      "item": {
+        "@type": "Place",
+        "name": "大梅沙古遗址",
+        "address": "盐田区大梅沙海湾",
+        "description": "市级文物保护单位｜盐田区｜古遗址｜第一批｜史前"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "东江游击队指挥部旧址",
+      "item": {
+        "@type": "Place",
+        "name": "东江游击队指挥部旧址",
+        "address": "罗湖区老东门",
+        "description": "市级文物保护单位｜罗湖区｜近现代重要史迹｜第一批｜抗日战争时期"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "东山寺石牌坊",
+      "item": {
+        "@type": "Place",
+        "name": "东山寺石牌坊",
+        "address": "深圳市大鹏新区大鹏街道鹏城社区大鹏古城东门东山寺前",
+        "description": "市级文物保护单位｜大鹏新区｜近现代重要史迹｜第二批｜抗日战争时期"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "振威将军赖恩爵墓",
+      "item": {
+        "@type": "Place",
+        "name": "振威将军赖恩爵墓",
+        "address": "深圳市大鹏新区大鹏街道王母社区黄歧塘大坑山",
+        "description": "市级文物保护单位｜大鹏新区｜古墓葬｜第二批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "name": "赖太母墓",
+      "item": {
+        "@type": "Place",
+        "name": "赖太母墓",
+        "address": "深圳市大鹏新区大鹏街道鹏城社区大鹏古城东侧",
+        "description": "市级文物保护单位｜大鹏新区｜古墓葬｜第二批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "name": "大坑烟墩",
+      "item": {
+        "@type": "Place",
+        "name": "大坑烟墩",
+        "address": "已登记为消失文物",
+        "description": "市级文物保护单位｜大鹏新区｜构筑物｜第二批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "name": "东江纵队《前进报社》旧址",
+      "item": {
+        "@type": "Place",
+        "name": "东江纵队《前进报社》旧址",
+        "address": "坪山区马峦街道江岭社区",
+        "description": "市级文物保护单位｜坪山区｜近现代重要史迹｜第二批｜抗日战争时期"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "name": "永兴桥",
+      "item": {
+        "@type": "Place",
+        "name": "永兴桥",
+        "address": "宝安区新桥街道新桥社区桥头村",
+        "description": "市级文物保护单位｜宝安区｜古建筑｜第二批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "name": "凤凰塔",
+      "item": {
+        "@type": "Place",
+        "name": "凤凰塔",
+        "address": "宝安区福永街道凤凰社区凤凰古村道入口",
+        "description": "市级文物保护单位｜宝安区｜古建筑｜第二批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "name": "文昌阁",
+      "item": {
+        "@type": "Place",
+        "name": "文昌阁",
+        "address": "宝安区西乡街道固戍社区",
+        "description": "市级文物保护单位｜宝安区｜古建筑｜第二批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "name": "信国公文氏祠",
+      "item": {
+        "@type": "Place",
+        "name": "信国公文氏祠",
+        "address": "南山区南头街道南头古城内",
+        "description": "市级文物保护单位｜南山区｜古建筑｜第二批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "name": "育婴堂",
+      "item": {
+        "@type": "Place",
+        "name": "育婴堂",
+        "address": "南山区南头街道南头古城内",
+        "description": "市级文物保护单位｜南山区｜近现代重要史迹｜第二批｜清末"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "name": "沙头角中英街",
+      "item": {
+        "@type": "Place",
+        "name": "沙头角中英街",
+        "address": "盐田区沙头角街道中英街内",
+        "description": "市级文物保护单位｜盐田区｜近现代重要史迹｜第二批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "name": "解放内伶仃纪念碑",
+      "item": {
+        "@type": "Place",
+        "name": "解放内伶仃纪念碑",
+        "address": "南山区中山公园内",
+        "description": "市级文物保护单位｜南山区｜当代文物｜第二批｜1950年"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "name": "陈郁故居",
+      "item": {
+        "@type": "Place",
+        "name": "陈郁故居",
+        "address": "南山区南园街道南园社区",
+        "description": "市级文物保护单位｜南山区｜近现代重要史迹｜第二批｜当代"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "name": "东莞会馆",
+      "item": {
+        "@type": "Place",
+        "name": "东莞会馆",
+        "address": "南山区南头街道南头古城内",
+        "description": "市级文物保护单位｜南山区｜古建筑｜第二批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "name": "赤湾天后庙遗址",
+      "item": {
+        "@type": "Place",
+        "name": "赤湾天后庙遗址",
+        "address": "南山区赤湾港海湾",
+        "description": "市级文物保护单位｜南山区｜古建筑｜第三批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 39,
+      "name": "汪刘二公祠",
+      "item": {
+        "@type": "Place",
+        "name": "汪刘二公祠",
+        "address": "南山区南头街道一甲社区",
+        "description": "市级文物保护单位｜南山区｜古建筑｜第三批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 40,
+      "name": "沙栏吓天后宫",
+      "item": {
+        "@type": "Place",
+        "name": "沙栏吓天后宫",
+        "address": "盐田区沙头角街道中英街",
+        "description": "市级文物保护单位｜盐田区｜古建筑｜第三批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 41,
+      "name": "沙栏吓吴氏宗祠",
+      "item": {
+        "@type": "Place",
+        "name": "沙栏吓吴氏宗祠",
+        "address": "盐田区沙头角街道中英街",
+        "description": "市级文物保护单位｜盐田区｜古建筑｜第三批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
+      "name": "赤湾烟墩",
+      "item": {
+        "@type": "Place",
+        "name": "赤湾烟墩",
+        "address": "南山区赤湾港海湾",
+        "description": "市级文物保护单位｜南山区｜古建筑｜第三批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 43,
+      "name": "省港大罢工委员会接待站旧址",
+      "item": {
+        "@type": "Place",
+        "name": "省港大罢工委员会接待站旧址",
+        "address": "罗湖区老东门",
+        "description": "市级文物保护单位｜罗湖区｜近现代重要史迹｜第三批｜1927年"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 44,
+      "name": "深圳革命烈士纪念碑",
+      "item": {
+        "@type": "Place",
+        "name": "深圳革命烈士纪念碑",
+        "address": "福田区烈士陵园",
+        "description": "市级文物保护单位｜福田区｜当代文物｜第三批｜现代"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 45,
+      "name": "南头古城址",
+      "item": {
+        "@type": "Place",
+        "name": "南头古城址",
+        "address": "南山区南头街道南头古城",
+        "description": "市级文物保护单位｜南山区｜古建筑｜第三批｜明"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 46,
+      "name": "黄思铭公世祠",
+      "item": {
+        "@type": "Place",
+        "name": "黄思铭公世祠",
+        "address": "福田区沙头街道下沙社区",
+        "description": "市级文物保护单位｜福田区｜古建筑｜第四批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 47,
+      "name": "文武帝宫",
+      "item": {
+        "@type": "Place",
+        "name": "文武帝宫",
+        "address": "坪山区坪山街道坪山社区坪山墟文化街",
+        "description": "市级文物保护单位｜坪山区｜古建筑｜第四批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 48,
+      "name": "黄氏宗祠古建群",
+      "item": {
+        "@type": "Place",
+        "name": "黄氏宗祠古建群",
+        "address": "宝安区新安街道上合社区",
+        "description": "市级文物保护单位｜宝安区｜古建筑｜第四批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 49,
+      "name": "王大中丞祠",
+      "item": {
+        "@type": "Place",
+        "name": "王大中丞祠",
+        "address": "宝安区西乡街道西乡社区巡抚大街",
+        "description": "市级文物保护单位｜宝安区｜古建筑｜第六批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 50,
+      "name": "沙井智熙家塾",
+      "item": {
+        "@type": "Place",
+        "name": "沙井智熙家塾",
+        "address": "宝安区沙井街道坣岗社区北帝路与村前路交叉口",
+        "description": "市级文物保护单位｜宝安区｜古建筑｜第六批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 51,
+      "name": "锦庭书室",
+      "item": {
+        "@type": "Place",
+        "name": "锦庭书室",
+        "address": "宝安区西乡街道乐群社区西乡小学院内",
+        "description": "市级文物保护单位｜宝安区｜古建筑｜第六批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 52,
+      "name": "麦氏大宗祠",
+      "item": {
+        "@type": "Place",
+        "name": "麦氏大宗祠",
+        "address": "马田街道合水口居委会",
+        "description": "市级文物保护单位｜光明区｜古建筑｜第七批｜明清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 53,
+      "name": "中共宝安县第一次党代会会址（素白陈公祠）",
+      "item": {
+        "@type": "Place",
+        "name": "中共宝安县第一次党代会会址（素白陈公祠）",
+        "address": "燕罗街道燕川社区107-108号之间",
+        "description": "市级文物保护单位｜宝安区｜近现代重要史迹及代表性建筑｜第七批｜清"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 54,
+      "name": "营救文化名人旧址（白石龙村天主堂）",
+      "item": {
+        "@type": "Place",
+        "name": "营救文化名人旧址（白石龙村天主堂）",
+        "address": "民治街道白石龙老村1号",
+        "description": "市级文物保护单位｜龙华区｜近现代重要史迹及代表性建筑｜第七批｜民国"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 55,
+      "name": "“时间就是金钱，效率就是生命”标语牌",
+      "item": {
+        "@type": "Place",
+        "name": "“时间就是金钱，效率就是生命”标语牌",
+        "address": "工业一路与南海大道交汇处",
+        "description": "市级文物保护单位｜南山区｜近现代重要史迹及代表性建筑｜第七批｜1984年"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 56,
+      "name": "前海石",
+      "item": {
+        "@type": "Place",
+        "name": "前海石",
+        "address": "南山街道前湾一路前海石公园内",
+        "description": "市级文物保护单位｜南山区｜近现代重要史迹及代表性建筑｜第七批｜2010年"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/whl/shwhttylb/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/whl/shwhttylb/index.html",
+  "documentTitle": "市级以上文物保护单位名录一览表",
+  "documentTitleEn": "List of Cultural Heritage Protection Units at or Above Municipal Level in Shenzhen",
+  "documentIssuers": [
+    "深圳市文化广电旅游体育局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "官方名录页（深圳市文化广电旅游体育局，2025-01-02）按国家级（3 处）、省级（15 处）、市级（38 处）分组排列，共 56 处；本件逐处落为 ListItem 并在说明中保留其级别组。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市文化广电旅游体育局（《市级以上文物保护单位名录一览表》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/whl/shwhttylb/index.html",
+  "datePublishedBasis": "not-stated"
+}

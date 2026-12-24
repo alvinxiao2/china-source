@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:dongshan-luzui-tourism-area",
+  "name": "东山鹿嘴旅游区",
+  "address": "深圳市大鹏新区南澳街道东山社区新东路",
+  "description": "位于深圳市大鹏新区南澳街道东山社区，是深圳市 A 级旅游景区（评定等级 3A，评定时间 2024 年）。中秋、国庆双节期间，东山鹿嘴旅游区依托山海生态与百年渔家文脉，联动多家高端度假酒店，推出民俗展演、滨海夜游、潮玩市集、国庆献礼等系列特色活动，打造一站式滨海度假体验；",
+  "source": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12993810.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12993810.html",
+  "documentTitle": "鹿嘴旅游区打造沉浸式滨海度假盛宴",
+  "documentTitleEn": "Luzui Tourism Area Creates an Immersive Coastal-Vacation Feast",
+  "documentIssuers": [
+    "深圳晚报"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "本件为 Place（旅游区点位）。活动信息取自深圳市文化广电旅游体育局网站旅游新闻（来源：深圳晚报）；A 级评定信息（3A，2024 年）取自该局 A 级旅游景区一览表。原文未列明景区更细的固定服务信息，建议以官方实时信息为准。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳晚报（《鹿嘴旅游区打造沉浸式滨海度假盛宴》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12993810.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12993810.html",
+      "name": "鹿嘴旅游区打造沉浸式滨海度假盛宴"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/dongshan-luzui-tourism-area.jsonld",
+      "name": "东山鹿嘴旅游区"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

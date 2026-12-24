@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:harbin-profile:economy",
+  "name": "哈尔滨数字经济",
+  "alternateName": "Harbin Digital Economy",
+  "description": "哈尔滨市政府门户报道，今年上半年全市数字经济核心产业营收同比增长21.2%，占全省同口径营收比重超过70%。全市一体化数据资源中心汇聚公共数据超1200亿条，市公共数据开放平台开放目录1766个、开放数据933万条，建成行业高质量数据集15个。",
+  "text": [
+    "日前，记者从市数据局了解到，今年上半年，全市数字经济核心产业营收同比增长21.2%，占全省同口径营收比重超过70%，全省数字经济跨越发展核心区地位进一步巩固。",
+    "全市一体化数据资源中心汇聚公共数据超1200亿条，市公共数据开放平台开放目录1766个、开放数据933万条，建成行业高质量数据集15个。"
+  ],
+  "datePublished": "2026-11-25",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.harbin.gov.cn/haerbin/c104696/202611/c01_1159174.shtml",
+  "sourceEn": "https://www.harbin.gov.cn/haerbin/c104696/202611/c01_1159174.shtml",
+  "isBasedOn": "https://www.harbin.gov.cn/haerbin/c104696/202611/c01_1159174.shtml",
+  "documentTitle": "哈市数字经济核心产业营收同比增21.2%，占全省比重超过70%",
+  "documentTitleEn": "Harbin's Core Digital Economy Industries' Revenue Grows 21.2 Percent Year on Year, Accounting for Over 70 Percent of the Province",
+  "documentIssuers": [
+    "哈尔滨市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：哈尔滨市人民政府（《哈市数字经济核心产业营收同比增21.2%，占全省比重超过70%》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.harbin.gov.cn/haerbin/c104696/202611/c01_1159174.shtml",
+      "name": "哈市数字经济核心产业营收同比增21.2%，占全省比重超过70%"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/harbin-profile/economy.jsonld",
+      "name": "哈尔滨数字经济"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:guiyang-tourism:getting-there",
+  "name": "贵阳交通抵达",
+  "alternateName": "Guiyang Transport and Access",
+  "description": "据《2024年贵阳市国民经济和社会发展统计公报》，贵阳机场共有航线205条，比上年增加1条，通航城市达到121个；其中国际地区航线17条、国际地区通航城市15个。全年各种方式完成旅客吞吐量2231.34万人，比上年增长14.6%；完成货邮吞吐量10.66万吨，增长16.7%。",
+  "text": [
+    "贵阳机场共有航线205条，比上年增加1条；通航城市达到121个，增加7个。其中国际地区航线17条，增加11条；国际地区通航城市15个，增加9个。",
+    "全年各种方式完成旅客吞吐量2231.34万人，比上年增长14.6%；完成货邮吞吐量10.66万吨，增长16.7%。"
+  ],
+  "datePublished": "2025-04-01",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html",
+  "sourceEn": "https://guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html",
+  "isBasedOn": "https://guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html",
+  "documentTitle": "2024年贵阳市国民经济和社会发展统计公报（交通）",
+  "documentTitleEn": "Guiyang 2024 Statistical Communique (Transport section)",
+  "documentIssuers": [
+    "贵阳市统计局",
+    "国家统计局贵阳调查队"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：贵阳市统计局（《2024年贵阳市国民经济和社会发展统计公报（交通）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html",
+      "name": "2024年贵阳市国民经济和社会发展统计公报（交通）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/guiyang-tourism/getting-there.jsonld",
+      "name": "贵阳交通抵达"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

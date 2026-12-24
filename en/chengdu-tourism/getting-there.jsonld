@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:chengdu-tourism:getting-there",
+  "name": "Getting to Chengdu",
+  "alternateName": "交通抵达",
+  "description": "Build an international aviation gateway hub: complete the high-quality construction of Chengdu Tianfu International Airport, build an international aviation hub, carry out capacity expansion and renovation of Shuangliu International Airport, and realize “integrated operation of the two airports” between Tianfu and Shuangliu. Jointly build a twin-city economic circle on rails: scientifically plan trunk railways, intercity railways, metropolitan suburban railways and urban rail transit, and improve the multi-level rail transit network system. A modern multi-level rail transit network has been initially completed, four-direction corridors out of Chongqing and Sichuan have basically taken shape, Chongqing and Chengdu are accessible within 1 hour, the total railway network reaches more than 9,000 kilometres and covers all cities with a population of over 200,000, the status of aviation hubs is more prominent, the upper Yangtze shipping and logistics centre has been basically completed, 5G networks cover all towns and key scenarios, the level of new infrastructure has clearly improved, and energy security capacity has been further enhanced.",
+  "text": [
+    "Build an international aviation gateway hub. Complete the high-quality construction of Chengdu Tianfu International Airport, build an international aviation hub, carry out capacity expansion and renovation of Shuangliu International Airport, and realize “integrated operation of the two airports” between Tianfu International Airport and Shuangliu International Airport.",
+    "Jointly build a twin-city economic circle on rails. Scientifically plan trunk railways, intercity railways, metropolitan suburban (suburban) railways and urban rail transit, and improve the multi-level rail transit network system.",
+    "A modern multi-level rail transit network has been initially completed, four-direction corridors out of Chongqing and Sichuan have basically taken shape, Chongqing and Chengdu are reachable within 1 hour, the total size of the railway network has reached more than 9,000 kilometres, covering all cities with a population of more than 200,000, the position of aviation hubs is more prominent, the upper Yangtze River shipping centre and logistics centre have been basically completed, 5G networks have achieved full coverage of towns and key scenarios, the level of new infrastructure has improved markedly, and energy security capacity has been further enhanced."
+  ],
+  "datePublished": "2021-10-21",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.gov.cn/zhengce/2021-10/21/content_5643875.htm",
+  "sourceEn": "https://www.gov.cn/zhengce/2021-10/21/content_5643875.htm",
+  "isBasedOn": "https://www.gov.cn/zhengce/2021-10/21/content_5643875.htm",
+  "documentTitle": "中共中央 国务院印发《成渝地区双城经济圈建设规划纲要》_中央文件_中国政府网",
+  "documentTitleEn": "CPC Central Committee and State Council Issue the Outline of the Plan for Building the Chengdu–Chongqing Twin-City Economic Circle — Central Documents — Chinese Government Website",
+  "documentIssuers": [
+    "中共中央",
+    "国务院"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中共中央（《中共中央 国务院印发《成渝地区双城经济圈建设规划纲要》_中央文件_中国政府网》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.gov.cn/zhengce/2021-10/21/content_5643875.htm",
+      "name": "中共中央 国务院印发《成渝地区双城经济圈建设规划纲要》_中央文件_中国政府网"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/chengdu-tourism/getting-there.jsonld",
+      "name": "Getting to Chengdu"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

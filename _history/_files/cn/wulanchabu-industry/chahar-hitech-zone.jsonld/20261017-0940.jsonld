@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-industry:chahar-hitech-zone",
+  "name": "投资乌兰察布•察哈尔高新技术开发区",
+  "alternateName": "Invest in Ulanqab - Chahar High-Tech Development Zone",
+  "description": "乌兰察布市投资促进局2026年4月1日发布的园区招商介绍。介绍称察哈尔高新技术开发区位于乌兰察布市中心城区东侧，是全市的产城融合示范区，2006年4月获批自治区级开发区，2022年8月获批自治区级高新技术开发区，由市委、市政府直接管理；",
+  "text": [
+    "察哈尔高新技术开发区位于乌兰察布市中心城区东侧，是全市的产城融合示范区。2006年4月获批自治区级开发区，2022年8月获批自治区级高新技术开发区，先后被批准为绿色园区、信用园区、两化融合试点园区、自治区首批数字产业园，由乌兰察布市委、市政府直接管理。",
+    "高新区规划面积62.3平方公里（包含益武堂片区、巴音片区、产城融合片区三个区域），区位优势明显、交通便捷、气候冷凉、地质稳定、资源丰富、政策优惠、基础设施完善等多种优势于一体。"
+  ],
+  "datePublished": "2026-04-01",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/cyyq/1858409.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/cyyq/1858409.html",
+  "documentTitle": "投资乌兰察布•察哈尔高新技术开发区",
+  "documentTitleEn": "Invest in Ulanqab - Chahar High-Tech Development Zone",
+  "documentIssuers": [
+    "市投资促进局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：市投资促进局（《投资乌兰察布•察哈尔高新技术开发区》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页含招商联系人及联系电话，本件不予收录；完整开发区投资指南以附件形式提供下载。"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/cyyq/1858409.html"
+}

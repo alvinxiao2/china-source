@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:zhengzhou-profile:geography-transport",
+  "name": "Geography and Transport",
+  "alternateName": "地理与交通",
+  "description": "Zhengzhou's cultivated diamond industry clusters mainly in the Economic Development Zone and the Ersha Cultural and Creative Park in the fashion core area. The zone gathers more than 20 backbone enterprises including Square Dar (Canran), Zhengzuan, Tianxuan, Taizuan and United Precision, forming a full chain of equipment development, diamond design, cutting and polishing, and display trading. The Ersha park covers 6,300 square metres and is the core platform for the three-year action plan and the Capital of Cultivated Diamonds; the promotion centre will complete signings with more than 20 leading brands at the conference.",
+  "text": [
+    "The Economic Development Zone has gathered more than 20 backbone enterprises led by Sifangda (Canran), Zhengzuan, Tianxuan, Taizuan and United Precision, initially forming a full-chain layout of equipment development, diamond design, cutting and polishing, and display trading.",
+    "Located in the Ersha Cultural and Creative Park in Zhengzhou's fashion core area and covering 6,300 square metres, the platform is core to implementing the three-year action plan and building the Capital of Cultivated Diamonds; the promotion centre will complete the entry signing of more than 20 leading industry-chain brands at this conference."
+  ],
+  "datePublished": "2026-11-13",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+  "sourceEn": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+  "isBasedOn": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+  "documentTitle": "《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会",
+  "documentTitleEn": "Press Conference on the Zhengzhou Action Plan for High-Quality Development of the Cultivated Diamond Industry (2026-2028)",
+  "documentIssuers": [
+    "郑州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：郑州市人民政府（《《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+      "name": "《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/zhengzhou-profile/geography-transport.jsonld",
+      "name": "Geography and Transport"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-street:yutang",
+  "name": "Yutang Subdistrict Office, Guangming District, Shenzhen",
+  "alternateName": "深圳市光明区玉塘街道办事处",
+  "description": "Yutang Sub-district governs 5 communities — Tianliao,Yulü,Changzhen,Hongxing and Yutang — covering about 21.5 km². It contains Shenzhen's only natural mineral hot spring,the Yulü hot spring,one of the \"Eight Sights of Xin'an\" of the Ming dynasty. The permanent population is about 260,000,and there are 2,075 industrial,mining and commercial enterprises,including well-known names such as Mindray,FRD,TP-Link,iVipson and Haixiangming;.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Yutang Subdistrict Office, Guangming District, Shenzhen",
+    "telephone": "0755-23405184"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Area",
+      "value": "about 21.5 km²"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Communities",
+      "value": "5: Tianliao, Yulü, Changzhen, Hongxing, Yutang"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Permanent population",
+      "value": "about 260,000"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Enterprises",
+      "value": "2,075 industrial/mining/commercial enterprises (480 above-scale industrial enterprises, about 26% of the district)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Geothermal resource",
+      "value": "Yulü hot spring (the only natural mineral hot spring in the city; one of the Ming-dynasty \"Eight Sights of Xin'an\")"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2022 economy",
+      "value": "Gross industrial output value (above-scale) RMB 110.35 billion; added value RMB 29.617 billion; fixed-asset investment RMB 8.572 billion; retail sales RMB 3.912 billion; GDP RMB 38.09 billion (first in the district for four consecutive years)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Telephone",
+      "value": "0755-23405184"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "深圳市光明区玉塘街道办事处概况",
+  "documentTitleEn": "Overview of Yutang Sub-district Office, Guangming District, Shenzhen",
+  "documentIssuers": [
+    "深圳市光明区玉塘街道办事处"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: 深圳市光明区玉塘街道办事处 (深圳市光明区玉塘街道办事处概况, https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.",
+  "notes": [
+    "Area, communities, population, enterprise composition, economic indicators and geothermal resources are taken verbatim from the official \"Overview of Yutang Sub-district Office, Guangming District, Shenzhen\" page; the page does not list an office address, so it is not included."
+  ],
+  "datePublishedBasis": "not-stated"
+}

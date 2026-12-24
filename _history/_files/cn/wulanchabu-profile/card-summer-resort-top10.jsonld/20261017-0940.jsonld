@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-profile:card-summer-resort-top10",
+  "name": "避暑旅游十强城市",
+  "alternateName": "Top 10 Summer Resort Cities",
+  "description": "2019年6月21日，由中国气象局公共气象服务中心、中国旅游研究院和长春市人民政府主办的“2019中国（长春）避暑旅游产业峰会”在吉林省长春市举办，峰会主题围绕“避暑旅游：人文休闲和都市夜游”。",
+  "text": [
+    "峰会主题围绕“避暑旅游：人文休闲和都市夜游”，吸引了来自全国各地的专家学者共同探讨避暑旅游产业发展前景。",
+    "避暑旅游市场需求大、产业链长、带动力强，现已上升为国家战略。"
+  ],
+  "datePublished": "2023-05-02",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/csmp/17169.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/17169.html",
+  "documentTitle": "避暑旅游十强城市",
+  "documentTitleEn": "Top 10 Summer Resort Cities",
+  "documentIssuers": [
+    "中国天气网"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国天气网（《避暑旅游十强城市》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/17169.html"
+}

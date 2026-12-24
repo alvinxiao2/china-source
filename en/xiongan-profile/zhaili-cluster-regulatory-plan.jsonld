@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-profile:zhaili-cluster-regulatory-plan",
+  "name": "Regulatory Detailed Plan for the Zhaili Cluster of Hebei Xiongan New Area",
+  "alternateName": "河北雄安新区寨里组团控制性详细规划",
+  "description": "The Zhaili cluster is one of the five peripheral clusters of Xiongan New Area, located southwest of the initial development area; it bears the mission of supporting the construction of the initial development area and developing in coordination with the first cluster of the initial development area.",
+  "datePublished": "2021-07-15",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.xiongan.gov.cn/2021-07/15/c_1211241129.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2021-07/15/c_1211241129.htm",
+  "documentTitle": "河北雄安新区寨里组团控制性详细规划",
+  "documentTitleEn": "Regulatory Detailed Plan for the Zhaili Cluster of Hebei Xiongan New Area",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"河北雄安新区寨里组团控制性详细规划\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "承担着支撑起步区建设",
+      "anchor": "承担着支撑起步区建设"
+    },
+    {
+      "fact": "与起步区第一组团协同发展的使命",
+      "anchor": "与起步区第一组团协同发展的使命"
+    },
+    {
+      "fact": "开展国土空间开发保护",
+      "anchor": "开展国土空间开发保护"
+    },
+    {
+      "fact": "实施国土空间用途管制和规划许可等的法定依据",
+      "anchor": "实施国土空间用途管制和规划许可等的法定依据"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/2021-07/15/c_1211241129.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/2021-07/15/c_1211241129.htm",
+      "name": "河北雄安新区寨里组团控制性详细规划"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/zhaili-cluster-regulatory-plan.jsonld",
+      "name": "Regulatory Detailed Plan for the Zhaili Cluster of Hebei Xiongan New Area"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

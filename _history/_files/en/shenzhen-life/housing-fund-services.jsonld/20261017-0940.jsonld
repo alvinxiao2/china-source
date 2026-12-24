@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-life:housing-fund-services",
+  "name": "Housing Provident Fund Services (Shenzhen Housing Provident Fund Management Center)",
+  "alternateName": "住房公积金服务",
+  "description": "Shenzhen's housing provident fund is administered by the Shenzhen Municipal Housing and Construction Bureau (Shenzhen Housing Provident Fund Management Center); contributing units and employees may handle provident fund deposit, withdrawal and loan business online or at service outlets.The online handling entry is https://gjj-zxbl.zjj.sz.gov.cn/ish#/login; service guides are at http://zjj.sz.gov.cn/ztfw/zfgjj/gjjbszn/jclqz/; business outlets are at http://zjj.sz.gov.cn/xxgk/ywwd/jctq/; a separate counter appointment entry is provided.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Shenzhen Municipal Housing and Construction Bureau (Shenzhen Housing Provident Fund Management Center)",
+    "telephone": "0755-12345",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1/F, Annex Building, Housing and Construction Research Building, No. 1 Zhenxing Road, Futian District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Enquiry telephone",
+      "value": "0755-12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Petition and enforcement complaint telephone",
+      "value": "0755-83788218"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Enforcement complaint email",
+      "value": "zcfgc@zjj.sz.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "9:00-12:00 and 14:00-18:00 (working days)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Mailing address",
+      "value": "1/F, Annex Building, Housing and Construction Research Building, No. 1 Zhenxing Road, Futian District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "First-home loan rate",
+      "value": "2.1% for 5 years (inclusive) or less; 2.6% for over 5 years"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Second-home loan rate",
+      "value": "2.525% for 5 years (inclusive) or less; 3.075% for over 5 years"
+    }
+  ],
+  "numberOfItems": 7,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Online handling of provident fund deposit, withdrawal and loans",
+      "description": "Online entry for contributing units and employees to handle provident fund deposit, withdrawal and loan business (https://gjj-zxbl.zjj.sz.gov.cn/ish#/login); service guides at http://zjj.sz.gov.cn/ztfw/zfgjj/gjjbszn/jclqz/; business outlets at http://zjj.sz.gov.cn/xxgk/ywwd/jctq/; a separate counter appointment entry is provided."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Provident fund loan interest rates",
+      "description": "First home: 2.1% for 5 years (inclusive) or less, 2.6% for over 5 years; second home: 2.525% for 5 years (inclusive) or less, 3.075% for over 5 years. A loan calculator is also provided."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Policies and regulations",
+      "description": "Including the Regulations on the Management of Housing Provident Fund (Decision of the State Council on Amending the Regulations on the Management of Housing Provident Fund, 2026-09-20), the Shenzhen Measures for the Management of Housing Provident Fund (issued by the Shenzhen Municipal People's Government, 2026-03-16) and the Shenzhen Provisions on the Management of Housing Provident Fund Withdrawal."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Notices and announcements",
+      "description": "Including the Notice of the Shenzhen Housing Provident Fund Management Center on the 2026 Mid-Autumn Festival and National Day Holiday Arrangements (09-18) and the Notice on the 2026 Annual Interest Settlement and System Maintenance (06-17)."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Enforcement documents",
+      "description": "Including service announcements such as the Decision on Ordering Deposit within a Time Limit, the Notice of Verification and the Letter of Demand."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Business knowledge base and service topics",
+      "description": "The business knowledge base includes Q&A such as \"What platforms are available for self-service enquiry and handling of provident fund business?\"; separate topics include \"A step-by-step guide to applying for a housing provident fund loan\", \"Shenzhen housing provident fund can be withdrawn by all\", \"How units deposit housing provident fund\", \"Account closure and withdrawal for non-Shenzhen hukou holders leaving Shenzhen\" and \"Self-service post-loan changes\"."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Enquiry and office information",
+      "description": "Enquiry telephone 0755-12345; petition/letter complaint and enforcement complaint telephone 0755-83788218, enforcement complaint email zcfgc@zjj.sz.gov.cn; office hours 9:00-12:00 and 14:00-18:00 (working days); mailing address: 1/F, Annex Building, Housing and Construction Research Building, No. 1 Zhenxing Road, Futian District, Shenzhen."
+    }
+  ],
+  "source": "https://zjj.sz.gov.cn/ztfw/zfgjj/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://zjj.sz.gov.cn/ztfw/zfgjj/",
+  "documentTitle": "住房公积金服务",
+  "documentTitleEn": "Housing Provident Fund Services",
+  "documentIssuers": [
+    "Shenzhen Municipal Housing and Construction Bureau",
+    "Shenzhen Housing Provident Fund Management Center"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Housing and Construction Bureau; Shenzhen Housing Provident Fund Management Center (\"住房公积金服务\" https://zjj.sz.gov.cn/ztfw/zfgjj/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The provident fund service entries, loan interest rates, policies and regulations, notices, and enquiry/office information are taken from the \"Housing Provident Fund Services\" page of the Shenzhen Municipal Housing and Construction Bureau (https://zjj.sz.gov.cn/ztfw/zfgjj/) and transcribed verbatim.",
+    "The source page marks no publication or update date; time limits for individual businesses are given in their respective service guides."
+  ],
+  "isBasedOn": "https://zjj.sz.gov.cn/ztfw/zfgjj/",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:futian-music-themed-hall",
+  "name": "福田文体中心·音乐主题馆",
+  "description": "福田文体中心·音乐主题馆创新“双团队＋平台化”合作模式，完成从单一音乐场馆到全龄艺术空间的蜕变：一楼打造绘本阅读、音乐直播、智慧钢琴、智慧健身、惠民水吧等配套；二楼设有创客空间与无人机足球区；三楼布局书法、舞蹈、合唱排练、口才、美学空间；",
+  "address": "福田区景田东一街2号",
+  "source": "https://www.szft.gov.cn/bmxx/qwtzx/gzdt/content/post_12741710.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szft.gov.cn/bmxx/qwtzx/gzdt/content/post_12741710.html",
+  "documentTitle": "深圳福田音乐主题馆升级启用 “一馆一策”改革开启精准惠民服务新阶段",
+  "documentTitleEn": "Shenzhen Futian Music-Themed Hall Reopens After Upgrade: the \"One Hall, One Policy\" Reform Enters a New Stage of Targeted Public-Benefit Services",
+  "documentIssuers": [
+    "深圳市福田区公共文化体育发展中心"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "咨询电话：25318321（见《福田区文化场馆春节开放时间》页面场馆名录）。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市福田区公共文化体育发展中心（《深圳福田音乐主题馆升级启用 “一馆一策”改革开启精准惠民服务新阶段》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://www.szft.gov.cn/bmxx/qwtzx/gzdt/content/post_12741710.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-policy:inclusive-childcare-subsidy-measures",
+  "name": "Measures for the Administration of Subsidies for Inclusive Childcare Institutions in Xiongan New Area (Trial)",
+  "alternateName": "雄安新区普惠托育机构补助管理办法（试行）",
+  "description": "Released by the Health Commission of Hebei Xiongan New Area on May 14,2026. An inclusive childcare institution referred to in the Measures means a privately-run inclusive childcare institution that provides accessible,quality-assured childcare services for families with children under 3 and charges childcare fees no higher than the new area's guided price standard;.",
+  "text": [
+    "Measures for the Administration of Subsidies for Inclusive Childcare Institutions in Xiongan New Area (Trial) (Health Commission of Hebei Xiongan New Area, 2026-05-14)",
+    "Article 3: An inclusive childcare institution referred to in these Measures means a privately-run inclusive childcare institution that provides accessible, quality-assured childcare services for families with children under 3 and charges childcare fees no higher than the new area's guided price standard."
+  ],
+  "datePublished": "2026-05-14",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.xiongan.gov.cn/20260514/86661faf02a5494a935305d2d9ae4545/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260514/86661faf02a5494a935305d2d9ae4545/c.html",
+  "documentTitle": "雄安新区普惠托育机构补助管理办法（试行）",
+  "documentTitleEn": "Measures for the Administration of Subsidies for Inclusive Childcare Institutions in Xiongan New Area (Trial)",
+  "documentIssuers": [
+    "Health Commission of Hebei Xiongan New Area"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Health Commission of Hebei Xiongan New Area (\"雄安新区普惠托育机构补助管理办法（试行）\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "办法所称普惠托育机构",
+      "anchor": "办法所称普惠托育机构，是指面向3岁以下婴幼儿家庭提供方便可及、质量有保障的托育服务，按照不高于新区收费指导价格标准收取保育费的社会办普惠托育机构"
+    },
+    {
+      "fact": "补助分为一次性建设（改造）补助和运营补助",
+      "anchor": "补助分为一次性建设（改造）补助和运营补助，由托育机构自愿申请"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260514/86661faf02a5494a935305d2d9ae4545/c.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/20260514/86661faf02a5494a935305d2d9ae4545/c.html",
+      "name": "雄安新区普惠托育机构补助管理办法（试行）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/inclusive-childcare-subsidy-measures.jsonld",
+      "name": "Measures for the Administration of Subsidies for Inclusive Childcare Institutions in Xiongan New Area (Trial)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

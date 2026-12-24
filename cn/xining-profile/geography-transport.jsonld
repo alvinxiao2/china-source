@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xining-profile:geography-transport",
+  "name": "西宁自然地理",
+  "alternateName": "Xining Natural Geography",
+  "description": "西宁市位于青海省东部、青藏高原东北部，地处湟水及其三条支流的交汇处。市区海拔2261米，呈东西向条带状，地势西南高、东北低，四周群山环抱，湟水河穿城而过。",
+  "text": [
+    "西宁市位于青海省东部，青藏高原东北部，地处湟水及其三条支流的交汇处。",
+    "市区海拔2261米，呈东西向条带状，地势西南高、东北低。",
+    "四周群山环抱，湟水河穿城而过。"
+  ],
+  "datePublished": "2023-08-14",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.xining.gov.cn/zjxn/xngk/ly/wzjy/202102/t20210201_72938.html",
+  "sourceEn": "https://www.xining.gov.cn/zjxn/xngk/ly/wzjy/202102/t20210201_72938.html",
+  "isBasedOn": "https://www.xining.gov.cn/zjxn/xngk/ly/wzjy/202102/t20210201_72938.html",
+  "documentTitle": "位置境域_西宁市人民政府",
+  "documentTitleEn": "Xining Geography and Transport — Municipal Government Portal",
+  "documentIssuers": [
+    "西宁市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西宁市人民政府（《位置境域_西宁市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页仅载自然地理，未含交通；本城交通由「到达方式」条承担。",
+    "页面标注发布日期：2023-08-14。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xining.gov.cn/zjxn/xngk/ly/wzjy/202102/t20210201_72938.html",
+      "name": "位置境域_西宁市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xining-profile/geography-transport.jsonld",
+      "name": "西宁自然地理"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

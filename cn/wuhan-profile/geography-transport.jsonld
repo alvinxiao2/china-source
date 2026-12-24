@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wuhan-profile:geography-transport",
+  "name": "武汉地理与交通",
+  "alternateName": "Wuhan — Geography and Transport",
+  "description": "武汉地处中国腹地中心、湖北省东部、长江与汉水交汇处，市域东西长约132.66千米、南北宽约154.23千米，土地面积8569.19平方千米。属北亚热带季风性（湿润）气候，水域面积约占国土面积的四分之一。交通方面，沿江高铁武汉至合肥段开工、武汉至宜昌段加快建设，天河国际机场进入“三航站楼＋三跑道”时代，中欧班列（武汉）新增阳逻港始发站。",
+  "text": [
+    "武汉位于中国腹地中心、湖北省东部、长江与汉水交汇处，地理位置为北纬29°58′—31°22′，东经113°41′—115°05′。",
+    "武汉市域东西长约132.66千米，南北宽约154.23千米，形如一只自西向东翩翩起舞的彩蝶。",
+    "根据2023年度国土变更调查成果，全市土地面积8569.19平方千米。",
+    "地面最高峰位于武汉市与孝感市交界处的黄陂区双峰尖，海拔873.7米（1985年国家高程基准，下同）；最低点在江夏区的豹澥后湖，海拔11.3米。",
+    "武汉市属北亚热带季风性（湿润）气候，具有常年雨量丰沛、热量充足、雨热同季、光热同季、冬冷夏热、四季分明等特点。",
+    "全市水面总面积2117.6平方千米，约占全市国土面积的1／4。",
+    "其中，境内长度5000米以上的河流有165条，水面面积471.31平方千米；列入湖泊保护名录的湖泊有166个，湖泊水域蓝线面积867.07平方千米；大中型水库9座，总库容7.10亿立方米。",
+    "武汉枢纽直通线启动建设，沿江高铁武汉至合肥段正式开工、武汉至宜昌段加快建设。",
+    "武汉天河国际机场迈入“三航站楼＋三跑道”时代，旅客吞吐量首次突破3000万人次，天河、鄂州花湖机场国际及地区航线拓展至48条。",
+    "中欧班列（武汉）新增阳逻港始发站，新开跨境运输线路4条。",
+    "武汉港集装箱铁水联运量突破21万标箱，居内河港口首位。"
+  ],
+  "datePublished": "2025-11-17",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "sourceEn": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "isBasedOn": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "documentTitle": "武汉市概况 - 武汉市人民政府门户网站",
+  "documentTitleEn": "Wuhan Geography and Transport — Municipal Government Portal",
+  "documentIssuers": [
+    "武汉市人民政府门户网站（来源：武汉年鉴）"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：武汉市人民政府门户网站（来源：武汉年鉴）（《武汉市概况 - 武汉市人民政府门户网站》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面标注发布日期：2025-11-17。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+      "name": "武汉市概况 - 武汉市人民政府门户网站"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wuhan-profile/geography-transport.jsonld",
+      "name": "武汉地理与交通"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

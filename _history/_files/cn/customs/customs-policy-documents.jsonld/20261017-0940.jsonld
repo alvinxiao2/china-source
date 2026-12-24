@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:customs:customs-policy-documents",
+  "name": "深圳海关政策法规与公告栏目清单",
+  "description": "深圳海关“政务公开 > 政策文件”下设政策文件、海关公告、通知通告、口岸通告、海关法规、政策解读等栏目。",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "政策文件",
+      "description": "URL：http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/tzgg23/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "海关公告",
+      "description": "URL：http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/tzgg23/hggg82/index.html ；列“深关公告”系列"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "通知通告",
+      "description": "URL：http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/tzgg23/tztg79/index.html ；含河套免税通告、加工贸易属地调整通告"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "口岸通告",
+      "description": "URL：http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/tzgg23/katg/index.html ；含皇岗海关、惠州港海关、观澜海关等通告"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "海关法规",
+      "description": "栏目入口指向海关总署 www.customs.gov.cn（正文获取受限，仅标注来源 URL，不收录正文）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "政策解读",
+      "description": "URL：http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/tzgg23/zcjd82/index.html ；实测已列条数：49 条（第 1/5 页）"
+    }
+  ],
+  "source": "http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/tzgg23/index.html",
+  "scheme": "http-only",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/tzgg23/index.html",
+  "documentTitle": "政策文件（中华人民共和国深圳海关）",
+  "documentTitleEn": "Policy Documents (Shenzhen Customs of the PRC)",
+  "documentIssuers": [
+    "中华人民共和国深圳海关"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中华人民共和国深圳海关（《政策文件（中华人民共和国深圳海关）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "scheme:\"http-only\" —— 该政府站点当前仅 HTTP 可达（HTTPS 不可用），故 source 记 http 地址。",
+    "“海关法规”栏指向海关总署门户 www.customs.gov.cn；**正文获取受限，仅标注来源 URL**（不作内容判断）。",
+    "政策解读栏目实测条数 49 条（第 1/5 页），含 APEC 话你知、跨境贸易便利化解读、加工贸易属地调整指南、未再加工证明等。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified"
+}

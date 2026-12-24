@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-policy:private-investment-expansion-plan",
+  "name": "关于进一步拓宽民间投资领域的实施方案",
+  "alternateName": "Implementation Plan on Further Broadening the Fields of Private Investment",
+  "description": "雄安新区改革发展局2026年4月20日发布。方案立足雄安新区“两个并重”“三个并举”阶段性特征，拓宽民间投资参与渠道，着力构建“产业引领、多元协同、深度参与”的民间投资领域开放新格局。",
+  "text": [
+    "关于进一步拓宽民间投资领域的实施方案（雄安新区改革发展局 2026-04-20）",
+    "2.支持民间投资参与主导产业发展。支持民营企业深度参与雄安新区空天信息、人工智能、新材料三大主导产业发展。"
+  ],
+  "datePublished": "2026-04-20",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/20260420/6b0eb2c61d624f5fb6a074120281e5e7/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260420/6b0eb2c61d624f5fb6a074120281e5e7/c.html",
+  "documentTitle": "关于进一步拓宽民间投资领域的实施方案",
+  "documentTitleEn": "Implementation Plan on Further Broadening the Fields of Private Investment",
+  "documentIssuers": [
+    "河北雄安新区改革发展局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：河北雄安新区改革发展局（《关于进一步拓宽民间投资领域的实施方案》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260420/6b0eb2c61d624f5fb6a074120281e5e7/c.html"
+}

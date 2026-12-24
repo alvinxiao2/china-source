@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-profile:administrative-divisions",
+  "name": "Administrative Divisions of Shenzhen",
+  "description": "Shenzhen has nine administrative districts and one new area: Futian District, Luohu District, Yantian District, Nanshan District, Bao'an District, Longgang District, Longhua District, Pingshan District, Guangming District, and Dapeng New Area. On December 16, 2018, the Shenshan Special Cooperation Zone in Shanwei City was officially inaugurated.",
+  "numberOfItems": 11,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Futian District"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Luohu District"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Yantian District"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Nanshan District"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Bao'an District"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Longgang District"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Longhua District"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Pingshan District"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Guangming District"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Dapeng New Area"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Shenshan Special Cooperation Zone",
+      "description": "On December 16, 2018, the Shenshan Special Cooperation Zone in Shanwei City was officially inaugurated."
+    }
+  ],
+  "source": "https://www.sz.gov.cn/en_szgov/aboutsz/profile/content/post_12542766.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.sz.gov.cn/en_szgov/aboutsz/profile/content/post_12542766.html",
+  "documentTitle": "Shenzhen Basics",
+  "documentTitleEn": "Shenzhen Basics",
+  "documentIssuers": [
+    "Information Office of Shenzhen Municipal Government"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Information Office of Shenzhen Municipal Government (\"Shenzhen Basics\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "The source page states: \"Shenzhen has nine administrative districts and one new area: Futian District, Luohu District, Yantian District, Nanshan District, Bao'an District, Longgang District, Longhua District, Pingshan District, Guangming District, and Dapeng New Area.\" The Shenshan Special Cooperation Zone is a separately stated item (officially inaugurated on December 16, 2018); hence this item's itemListElement has 11 entries in total (9 administrative districts + Dapeng New Area + Shenshan Special Cooperation Zone)."
+  ],
+  "datePublishedBasis": "not-stated",
+  "isRelatedTo": [
+    {
+      "@id": "collectionpage:cn:shenzhen-district:ba-government-services"
+    }
+  ]
+}

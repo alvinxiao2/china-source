@@ -1,0 +1,118 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:sichuan-massacres-list",
+  "name": "Massacres Caused by Japanese Bombing in Sichuan (Partial List)",
+  "description": "Massacres caused by Japanese bombing in Sichuan listed in the article \"Complete Record of Atrocities of the Japanese Invading Army (IX): Sichuan\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 3 items, each with date, place, casualties and the original account. The article is a reposted survey and its cases are illustrative, not a complete count of casualties in Sichuan.",
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Japanese Air Raids on Chengdu",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raids on Chengdu",
+        "startDate": "1938年11月8日-1941年8月11日",
+        "location": {
+          "@type": "Place",
+          "name": "Chengdu, Sichuan"
+        },
+        "description": "From 8 November 1938 Japanese aircraft repeatedly bombed Chengdu. On 11 June 1939 27 aircraft dropped 111 bombs around Yanshikou, killing 226 civilians and wounding 432, and burning 4709 houses; on 24 July 1940 36 aircraft dropped 138 bombs, killing 102 and wounding 133 and destroying 638 houses; on 27 July 1941 108 aircraft dropped 446 bombs, hitting 82 streets, destroying 3205 houses and killing 594 while wounding 1368.",
+        "casualtiesEn": "1941年7月27日死594人、伤1368人；1939年6月11日死226人、伤432人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Leshan \"August 19\" Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Leshan \"August 19\" Massacre",
+        "startDate": "1939年8月19日",
+        "location": {
+          "@type": "Place",
+          "name": "Leshan County town, Sichuan"
+        },
+        "description": "At 11:50 on 19 August 1939 a Japanese reconnaissance aircraft overflew Leshan; at noon 36 bombers came in low and dropped more than 100 bombs and incendiaries on about one square kilometre of the business district, machine-gunning residents. In the fires 49 households were wiped out; six members of the Luo family suffocated in a private shelter on East Street and five in Gou Ziyan's family were killed at Jiaochangba. By contemporary count 838 people were killed, 380 wounded, more than 3000 buildings destroyed and 27 streets hit, three quarters of the city.",
+        "casualtiesEn": "炸死838人，炸伤380人，毁房3000多幢"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Japanese Air Raids on Fuling",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raids on Fuling",
+        "startDate": "1939年7月6日-1944年6月16日",
+        "location": {
+          "@type": "Place",
+          "name": "Fuling County, Sichuan"
+        },
+        "description": "From the night of 6 July 1939 Japanese aircraft repeatedly raided Fuling. On 30 May 1940 three aircraft dropped 87 bombs, killing more than 200 and wounding more than 120 and damaging over 1000 buildings; on 19-20 August 1940 nine sorties dropped ten bombs, killing 31 and wounding 25 and damaging over 2000 buildings; on 25 October 1940 eight bombs killed three and seriously wounded five; and on 16 June 1944 nine aircraft passing Longtan dropped two bombs, killing seven and wounding 13.",
+        "casualtiesEn": "1940年5月30日死200余人、伤120余人；1940年8月19日至20日死31人、伤25人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45381.html",
+  "datePublished": "2017-02-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45381.html",
+  "documentTitle": "侵华日军暴行总实录（九）——四川",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (IX): Sichuan",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "Entries follow the source's subheadings, 3 in total. The Chengdu section recounts raids year by year; it is recorded as one entry retaining the casualty figures the source states for several raids, not split into multiple entries.",
+    "Figures follow the source; the Chengdu entry retains the figures for 11 June 1939, 24 July 1940 and 27 July 1941 rather than replacing them with a total or average.",
+    "Scope is Sichuan Province and only the 3 cases in this article. The source is a reposted survey (sourceType=media), not an official archive."
+  ],
+  "evidence": [
+    {
+      "anchor": "死亡人数594人，包括救护人员死亡19人"
+    },
+    {
+      "anchor": "被炸死838人，炸伤380人"
+    },
+    {
+      "anchor": "这次日机共倾弹87枚，造成20Q余人死亡，伤120余人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Complete Record of Atrocities of the Japanese Invading Army (IX): Sichuan\" (2017-02-13)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45381.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45381.html",
+      "name": "侵华日军暴行总实录（九）——四川"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/sichuan-massacres-list.jsonld",
+      "name": "Massacres Caused by Japanese Bombing in Sichuan (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

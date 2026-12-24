@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:guiyang-profile:administrative-divisions",
+  "name": "贵阳行政区划",
+  "alternateName": "Guiyang Administrative Divisions",
+  "description": "贵阳市政府“贵阳简介”页列明：全市现辖云岩、南明、花溪、乌当、白云、观山湖6个区和修文、息烽、开阳3个县及清镇市，另设贵阳国家高新技术产业开发区、贵阳经济技术开发区、贵阳综合保税区、双龙航空经济区4个开发区。2025年末全市常住人口666.89万人，共有56个民族，其中世居少数民族11个。",
+  "text": [
+    "贵阳市现辖云岩、南明、花溪、乌当、白云、观山湖6个区和修文、息烽、开阳3个县及清镇市；4个开发区（贵阳国家高新技术产业开发区、贵阳经济技术开发区、贵阳综合保税区、双龙航空经济区）。",
+    "2025年，全市年末常住人口666.89万人，有汉、苗、布依、土家、彝、侗、仡佬、白、回、满、壮、水、蒙古、黎、瑶族等共 56个民族，其中世居少数民族11个，以苗、布依族为主体。"
+  ],
+  "datePublished": "2026-05-12",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://guiyang.gov.cn/jcgy_5903964/gyjj/202605/t20260512_90163605.html",
+  "sourceEn": "https://guiyang.gov.cn/jcgy_5903964/gyjj/202605/t20260512_90163605.html",
+  "isBasedOn": "https://guiyang.gov.cn/jcgy_5903964/gyjj/202605/t20260512_90163605.html",
+  "documentTitle": "贵阳简介（行政区划）",
+  "documentTitleEn": "Guiyang Introduction (Administrative Divisions)",
+  "documentIssuers": [
+    "贵阳市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：贵阳市人民政府（《贵阳简介（行政区划）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://guiyang.gov.cn/jcgy_5903964/gyjj/202605/t20260512_90163605.html",
+      "name": "贵阳简介（行政区划）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/guiyang-profile/administrative-divisions.jsonld",
+      "name": "贵阳行政区划"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

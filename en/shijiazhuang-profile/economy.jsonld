@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shijiazhuang-profile:economy",
+  "name": "Shijiazhuang Economy and Industries",
+  "alternateName": "石家庄经济产业",
+  "description": "The Shijiazhuang municipal government portal published a report on the modern food industry, calling for continuous improvement of the business environment, stronger service awareness, better provision of production factors, proactive alignment with enterprise needs, and thorough implementation of pro-enterprise policies to help enterprises overcome difficulties. It also stressed that enterprises should value both safety and quality, combine heritage with innovation, deepen industry-university-research cooperation and continuously raise standardisation and intelligence levels.",
+  "text": [
+    "It is necessary to continuously optimise the business environment, strengthen service awareness, ensure all kinds of production factors, proactively align with enterprise needs, implement pro-enterprise policies in detail, and do everything possible to help enterprises overcome difficulties, so as to escort the quality and efficiency improvement of the modern food industry.",
+    "Enterprises should value both safety and quality, combine heritage with innovation, increase technological research and development, deepen industry-university-research cooperation, continuously raise standardisation and intelligence levels, and constantly improve the \"gold content\" and brand reputation of their products."
+  ],
+  "datePublished": "2026-11-24",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202611/24/e9dc0ac4-076b-4ee8-bb3c-6c174a6e83d7.html",
+  "sourceEn": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202611/24/e9dc0ac4-076b-4ee8-bb3c-6c174a6e83d7.html",
+  "isBasedOn": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202611/24/e9dc0ac4-076b-4ee8-bb3c-6c174a6e83d7.html",
+  "documentTitle": "市政协领导调研现代食品产业发展情况",
+  "documentTitleEn": "Shijiazhuang Leaders Inspect Modern Food Industry Development",
+  "documentIssuers": [
+    "石家庄市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：石家庄市人民政府（《市政协领导调研现代食品产业发展情况》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sjz.gov.cn/columns/839b1981-330e-4901-aba5-6c392154ce03/202611/24/e9dc0ac4-076b-4ee8-bb3c-6c174a6e83d7.html",
+      "name": "市政协领导调研现代食品产业发展情况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shijiazhuang-profile/economy.jsonld",
+      "name": "Shijiazhuang Economy and Industries"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

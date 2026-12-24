@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:urumqi-profile:administrative-divisions",
+  "name": "乌鲁木齐行政区划",
+  "alternateName": "Urumqi Administrative Divisions",
+  "description": "乌鲁木齐市政府门户“市情”页列明：全市现辖7区1县，有3个国家级开发区和1个综合保税区。2023年11月中国（新疆）自由贸易试验区获国务院批准设立，实施范围179.66平方公里，其中乌鲁木齐片区134.6平方公里，含兵团第十二师30.8平方公里与乌鲁木齐综合保税区2.41平方公里。（数字口径：12）",
+  "text": [
+    "现辖7区1县（米东区、天山区、沙依巴克区、新市区、水磨沟区、头屯河区、达坂城区、乌鲁木齐县），有3个国家级开发区〔乌鲁木齐经济技术开发区、乌鲁木齐高新技术产业开发区、乌鲁木齐甘泉堡经济技术开发区（工业区）〕和1个综合保税区",
+    "2023年11月，中国（新疆）自由贸易试验区获国务院批准设立，为我国西北沿边地区首个自贸试验区，实施范围179.66平方公里，其中乌鲁木齐片区134.6平方公里（含新疆生产建设兵团第十二师30.8平方公里，乌鲁木齐综合保税区2.41平方公里）。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.wlmq.gov.cn/wlmqs/c119048/sq.shtml",
+  "sourceEn": "https://www.wlmq.gov.cn/wlmqs/c119048/sq.shtml",
+  "isBasedOn": "https://www.wlmq.gov.cn/wlmqs/c119048/sq.shtml",
+  "documentTitle": "市情（行政区划）",
+  "documentTitleEn": "City Overview (Administrative Divisions)",
+  "documentIssuers": [
+    "乌鲁木齐市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌鲁木齐市人民政府（《市情（行政区划）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wlmq.gov.cn/wlmqs/c119048/sq.shtml",
+      "name": "市情（行政区划）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/urumqi-profile/administrative-divisions.jsonld",
+      "name": "乌鲁木齐行政区划"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

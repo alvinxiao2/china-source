@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-street:minzhi",
+  "name": "Minzhi Subdistrict Office, Longhua District, Shenzhen",
+  "alternateName": "深圳市龙华区民治街道办事处",
+  "description": "Minzhi Sub-district Office is an agency of the Longhua District People's Government of Shenzhen, located at No.26 Yangguang Road, Minzhi Sub-district, Longhua District, Shenzhen; office telephone 0755-81718200; postcode 518131; office hours on working days 9:00–12:00 and 14:00–18:00; government email mzxcwhk@szlhq.gov.cn.Enforcement complaint channels: Teams 1 and 2 (240 Chuangye Huayuan, Beizhan Community, 0755-81718885), Emergency Management Office (2/F, No.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Minzhi Subdistrict Office, Longhua District, Shenzhen",
+    "telephone": "0755-81718200",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Minzhi Sub-district Office, No. 26 Yangguang Road, Minzhi Sub-district, Longhua District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Address",
+      "value": "Minzhi Sub-district Office, No. 26 Yangguang Road, Minzhi Sub-district, Longhua District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office telephone",
+      "value": "0755-81718200"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Postcode",
+      "value": "518131"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "Working days 9:00–12:00, 14:00–18:00"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Government email",
+      "value": "mzxcwhk@szlhq.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Enforcement complaints (Teams 1 & 2)",
+      "value": "0755-81718885"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Emergency management office",
+      "value": "0755-29362030"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Public services office (labour)",
+      "value": "0755-28119857"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "民治街道办联系方式",
+  "documentTitleEn": "Contact details of Minzhi Sub-district Office",
+  "documentIssuers": [
+    "深圳市龙华区民治街道办"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: 深圳市龙华区民治街道办 (民治街道办联系方式, https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.",
+  "notes": [
+    "Address, office telephone, postcode, office hours, government email and enforcement complaint channels are taken verbatim from the official \"Sub-district Information Disclosure Directory > Minzhi Sub-district Office > Institutional Functions > Contact\" page; the page does not state the district area or number of communities, so they are not included."
+  ],
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,287 @@
+{
+  "@context": "https://schema.org",
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "sourceLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:scene:06-wulanchabu-computing",
+  "name": "乌兰察布与算力",
+  "documentTitle": "乌兰察布与算力",
+  "alternateName": "Ulanqab and Computing Power",
+  "description": "乌兰察布地处内蒙古中部，面积 5.45 万平方公里，气候冷凉、风光资源富集（有效风场占全国约十分之一，被称为「空中三峡、风光之都」），是全国一体化算力网络节点的理想承载地，以「草原云谷」大数据（算力）产业为招牌。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "乌兰察布市"
+  },
+  "aggregationNote": "本页为场景聚合层草案：只引用既有实体（hasPart / @id 指向实体 URL），不重写实体内容；实体原文以官方来源为准。",
+  "sourceTypeDefinition": {
+    "official": "政府/官方机构（.gov.cn 及党宣指导的官方门户）发布",
+    "corporate": "企业自行发布（引用时须写「该企业称……」）",
+    "thirdParty": "第三方非官方来源（默认不收）"
+  },
+  "sourceTypeSummary": {
+    "official": 27,
+    "corporate": 0,
+    "thirdParty": 0
+  },
+  "numberOfItems": 27,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:city-profile-intro",
+      "name": "乌兰察布市情简介",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/geography.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:geography",
+      "name": "自然地理",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/geography"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/history-humanities.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:history-humanities",
+      "name": "历史人文",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/history-humanities"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/mineral-resources.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:mineral-resources",
+      "name": "矿产资源",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/mineral-resources"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/population-ethnicity.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:population-ethnicity",
+      "name": "人口民族",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/population-ethnicity"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/economy.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:economy",
+      "name": "经济发展",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/gov-work-report-2026.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:gov-work-report-2026",
+      "name": "2026年政府工作报告",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/gov-work-report-2026"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/social-undertakings.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:social-undertakings",
+      "name": "社会事业",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/social-undertakings"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/local-specialties.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:local-specialties",
+      "name": "地方特产",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/local-specialties"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/banner-county-districts.jsonld",
+      "identifier": "collectionpage:cn:wulanchabu-profile:banner-county-districts",
+      "name": "各旗县市区介绍",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/banner-county-districts"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/city-cards-hub.jsonld",
+      "identifier": "collectionpage:cn:wulanchabu-profile:city-cards-hub",
+      "name": "城市名片",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/city-cards-hub"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/zjwlcb-overview.jsonld",
+      "identifier": "collectionpage:cn:wulanchabu-profile:zjwlcb-overview",
+      "name": "走进乌兰察布",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/zjwlcb-overview"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/scenic-spots-index.jsonld",
+      "identifier": "collectionpage:cn:wulanchabu-profile:scenic-spots-index",
+      "name": "名胜古迹",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/scenic-spots-index"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/investment-guide.jsonld",
+      "identifier": "creativework:cn:wulanchabu-industry:investment-guide",
+      "name": "《乌兰察布投资指南》",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/investment-guide"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/investment-policy-hub.jsonld",
+      "identifier": "collectionpage:cn:wulanchabu-industry:investment-policy-hub",
+      "name": "招商政策",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/investment-policy-hub"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/investment-huade.jsonld",
+      "identifier": "creativework:cn:wulanchabu-industry:investment-huade",
+      "name": "投资乌兰察布•化德县",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/investment-huade"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/investment-shangdu.jsonld",
+      "identifier": "creativework:cn:wulanchabu-industry:investment-shangdu",
+      "name": "投资乌兰察布•商都县",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/investment-shangdu"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/chahar-hitech-zone.jsonld",
+      "identifier": "creativework:cn:wulanchabu-industry:chahar-hitech-zone",
+      "name": "投资乌兰察布•察哈尔高新技术开发区",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/chahar-hitech-zone"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/erlianhot-logistics-hub.jsonld",
+      "identifier": "creativework:cn:wulanchabu-industry:erlianhot-logistics-hub",
+      "name": "投资乌兰察布 | 乌兰察布•二连浩特国家物流枢纽园区",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/erlianhot-logistics-hub"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/statistical-communique-2025.jsonld",
+      "identifier": "creativework:cn:wulanchabu-industry:statistical-communique-2025",
+      "name": "乌兰察布市2025年国民经济和社会发展统计公报",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/statistical-communique-2025"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/statistical-yearbook-2025.jsonld",
+      "identifier": "creativework:cn:wulanchabu-industry:statistical-yearbook-2025",
+      "name": "乌兰察布统计年鉴2025卷（2024年数据）",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/statistical-yearbook-2025"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/population-communique-2025.jsonld",
+      "identifier": "creativework:cn:wulanchabu-industry:population-communique-2025",
+      "name": "2025年乌兰察布市常住人口主要数据公报",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/population-communique-2025"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/economic-census-5th-no7.jsonld",
+      "identifier": "creativework:cn:wulanchabu-industry:economic-census-5th-no7",
+      "name": "乌兰察布市第五次全国经济普查公报（第七号）——分区域单位和从业人员情况",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/economic-census-5th-no7"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/big-data-14th-five-year-plan.jsonld",
+      "identifier": "creativework:cn:wulanchabu-policy:big-data-14th-five-year-plan",
+      "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市“十四五”大数据产业发展规划》的通知",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-policy/big-data-14th-five-year-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/modern-circulation-hub-plan.jsonld",
+      "identifier": "creativework:cn:wulanchabu-policy:modern-circulation-hub-plan",
+      "name": "乌兰察布市人民政府办公室关于印发乌兰察布市现代流通战略支点城市建设方案的通知",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-policy/modern-circulation-hub-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/business-environment-plan-2026.jsonld",
+      "identifier": "creativework:cn:wulanchabu-policy:business-environment-plan-2026",
+      "name": "乌兰察布市委办公室  市人民政府办公室关于印发《乌兰察布市2026年优化营商环境实施方案》的通知",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-policy/business-environment-plan-2026"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-events/2026-10-16-ulanqab-inspection.jsonld",
+      "identifier": "newsarticle:cn:wulanchabu-events:2026-10-16-ulanqab-inspection",
+      "name": "习近平在内蒙古乌兰察布考察",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-events/2026-10-16-ulanqab-inspection"
+    }
+  ],
+  "hasPartOf": {
+    "@type": "AdministrativeArea",
+    "name": "乌兰察布市"
+  },
+  "isBasedOn": "https://alvinxiao2.github.io/china-source/cn/",
+  "source": "https://www.wulanchabu.gov.cn/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-16",
+  "attribution": "数据来源：各实体条目的官方来源（见各实体 @id 页面的 source 字段）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n本页为聚合草案，非官方发布，以官方原文为准。\n\n本项目自产内容（结构化、整理、翻译）依 CC BY 4.0 授权；所引官方原文与摘录不纳入本授权，版权归原发布方。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "本聚合层为 T16 草案，不落生产、不生成 HTML。",
+    "引用实体 27 条；sourceType 均来自实体 source 域名判定。"
+  ],
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/",
+      "name": "乌兰察布与算力"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/06-wulanchabu-computing.jsonld",
+      "name": "乌兰察布与算力"
+    }
+  ],
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

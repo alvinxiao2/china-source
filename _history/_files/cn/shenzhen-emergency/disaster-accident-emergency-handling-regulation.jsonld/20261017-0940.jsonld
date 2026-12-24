@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-emergency:disaster-accident-emergency-handling-regulation",
+  "name": "《深圳经济特区灾害事故应急处置条例》",
+  "description": "《深圳经济特区灾害事故应急处置条例》全文（2024年12月27日深圳市第七届人民代表大会常务委员会第三十四次会议通过）。条例所称灾害事故，是指《中华人民共和国突发事件应对法》规定的突然发生，造成或者可能造成严重社会危害，需要采取应急处置措施予以应对的自然灾害和事故灾难。",
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zcfg/content/post_12067134.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zcfg/content/post_12067134.html",
+  "documentTitle": "深圳经济特区灾害事故应急处置条例",
+  "documentTitleEn": "Regulation of the Shenzhen Special Economic Zone on Emergency Handling of Disasters and Accidents",
+  "documentIssuers": [
+    "深圳市人民代表大会常务委员会"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民代表大会常务委员会（《深圳经济特区灾害事故应急处置条例》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页“信息来源：深圳市气象局”，信息提供日期 2025-03-12；通过机构为深圳市第七届人民代表大会常务委员会第三十四次会议（2024-12-27）。",
+    "条例自 2025 年 3 月 1 日起施行（见同批 disaster-accident-regulation-interpretation）。",
+    "全条共六章；本件 description 为源页要点的忠实转写，未逐条摘录全文。"
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zcfg/content/post_12067134.html",
+  "datePublishedBasis": "not-stated"
+}

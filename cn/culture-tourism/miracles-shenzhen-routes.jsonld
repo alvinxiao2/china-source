@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:culture-tourism:miracles-shenzhen-routes",
+  "name": "“奇迹深圳”参访线平台",
+  "description": "2026年8月10日，APEC CHINA 2026“相约深圳 见证奇迹”倒计时100天主题活动在深圳市民中心中轴平台举行。活动现场，“奇迹深圳”参访线平台全新上线。",
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12930888.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12930888.html",
+  "documentTitle": "全域全民动员 共迎亚太盛会 APEC CHINA 2026“相约深圳 见证奇迹”倒计时100天主题活动举行",
+  "documentTitleEn": "All-Out Mobilization Across the City to Welcome the APEC Event: APEC CHINA 2026 \"Meet in Shenzhen, Witness Miracles\" 100-Day Countdown Thematic Event Held",
+  "documentIssuers": [
+    "深圳特区报"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "notes": [
+    "官方原文（深圳特区报，2026-08-11）仅说明“奇迹深圳”参访线平台汇聚 400 多个特色参访点位、形成 6 条不同主题的精品路线，未逐条列明 6 条路线的具体名称。因原文无可枚举的名称清单，本件按描述性内容落为 CreativeWork（不枚举路线名）；6 条路线的逐条名称官方原文未列明，建议以官方实时信息为准。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳特区报（《全域全民动员 共迎亚太盛会 APEC CHINA 2026“相约深圳 见证奇迹”倒计时100天主题活动举行》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "APEC CHINA 2026“相约深圳 见证奇迹”倒计",
+      "anchor": "APEC CHINA 2026“相约深圳 见证奇迹”倒计时100天主题活动在深圳市民中心中轴平台举行"
+    },
+    {
+      "fact": "活动现场，“奇迹深圳”参访线平台全新上线",
+      "anchor": "活动现场，“奇迹深圳”参访线平台全新上线"
+    }
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12930888.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12930888.html",
+      "name": "全域全民动员 共迎亚太盛会 APEC CHINA 2026“相约深圳 见证奇迹”倒计时100天主题活动举行"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/miracles-shenzhen-routes.jsonld",
+      "name": "“奇迹深圳”参访线平台"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

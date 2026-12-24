@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:hefei-profile:administrative-divisions",
+  "name": "Hefei Administrative Divisions",
+  "alternateName": "合肥行政区划",
+  "description": "The Hefei Investment Promotion Bureau's 'City Overview' page lists 5 counties and county-level cities (Feidong, Feixi, Changfeng, Lujiang and Chaohu), 4 districts (Yaohai, Luyang, Shushan and Baohe) and 4 development zones (Hefei High-tech Zone, Hefei Economic and Technological Development Zone, Xinzhan High-tech Zone and Anhui Chaohu Economic Development Zone). The total area is 11,445 square kilometres, including 780 square kilometres of Chaohu Lake surface, with a permanent population of 10.002 million.",
+  "text": [
+    "Hefei, capital of Anhui Province, is an important central city in the Yangtze River Delta. It covers 11,445 square kilometres, including 780 square kilometres of Chaohu Lake surface, and has a permanent population of 10.002 million.",
+    "It governs 5 counties and county-level cities — Feidong, Feixi, Changfeng, Lujiang and Chaohu — 4 districts (Yaohai, Luyang, Shushan and Baohe), and 4 development zones: Hefei High-tech Zone, Hefei Economic and Technological Development Zone, Xinzhan High-tech Zone and Anhui Chaohu Economic Development Zone."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://tzcjj.hefei.gov.cn/zjhf/hfgk/csgk/index.html",
+  "sourceEn": "https://tzcjj.hefei.gov.cn/zjhf/hfgk/csgk/index.html",
+  "isBasedOn": "https://tzcjj.hefei.gov.cn/zjhf/hfgk/csgk/index.html",
+  "documentTitle": "城市概况",
+  "documentTitleEn": "City Overview (Hefei Investment Promotion Bureau)",
+  "documentIssuers": [
+    "合肥市投资促进局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：合肥市投资促进局（《城市概况》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tzcjj.hefei.gov.cn/zjhf/hfgk/csgk/index.html",
+      "name": "城市概况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/hefei-profile/administrative-divisions.jsonld",
+      "name": "Hefei Administrative Divisions"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-profile:initial-area-first-cluster-north-regulatory-plan",
+  "name": "Regulatory Detailed Plan for the North Part of the First Cluster of the Initial Development Area, Hebei Xiongan New Area",
+  "alternateName": "河北雄安新区起步区第一组团北片控制性详细规划",
+  "description": "The north part of the first cluster of the initial development area focuses on landing transferred universities, hospitals and other projects, fully implementing the innovation-driven development strategy and building a high-level, open highland for science and technology innovation, higher education and medical care.",
+  "datePublished": "2025-05-26",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/20250526/a8302e3edfd34785b6a3fc90728d3403/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20250526/a8302e3edfd34785b6a3fc90728d3403/c.html",
+  "documentTitle": "河北雄安新区起步区第一组团北片控制性详细规划",
+  "documentTitleEn": "Regulatory Detailed Plan for the North Part of the First Cluster of the Initial Development Area, Hebei Xiongan New Area",
+  "documentIssuers": [
+    "Natural Resources and Planning Bureau of Xiongan New Area"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Natural Resources and Planning Bureau of Xiongan New Area (\"河北雄安新区起步区第一组团北片控制性详细规划\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/20250526/a8302e3edfd34785b6a3fc90728d3403/c.html"
+}

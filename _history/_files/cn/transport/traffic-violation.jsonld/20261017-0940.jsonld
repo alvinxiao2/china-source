@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:transport:traffic-violation",
+  "name": "处理交通违法（深圳）",
+  "description": "在深圳处理机动车交通违法，可先在线查询违法与记分记录，再通过“交管12123”在线处理电子监控违法并缴款，或到车管所/交警大队窗口办理需现场办理的事项。广东省互联网交通安全综合服务管理平台（gd.122.gov.cn，即“交管12123”网页端）提供电子监控违法处理、机动车违法/驾驶证记分查询等业务；",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "查询违法记录：通过“网上深圳交警”（szjj.sz.gov.cn，主办：深圳市公安局交通管理局）的“机动车交通违法查询”，或广东省互联网交通安全综合服务管理平台（gd.122.gov.cn）的“机动车违法/驾驶证记分查询”查询记录与记分。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "线上处理与缴款：登录“交管12123”（gd.122.gov.cn 或 App），通过“违法处理业务·电子监控违法处理”在线处理电子监控违法并缴纳罚款；该平台的业务办理需注册并登录用户。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "线下窗口办理：对需现场办理的事项，携带身份证、行驶证和驾驶证前往深圳市车管所业务窗口或各辖区大队违法处理窗口办理（如机动车/驾驶证“状态重算”）。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "咨询交通违法业务：致电“深圳交警”热线 0755-83333333。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "身份证"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "行驶证"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "驾驶证"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "“交管12123”/网上深圳交警"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "线上缴款渠道"
+    }
+  ],
+  "totalTime": "官方原文未列明，建议以办理机构实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以办理机构实时信息为准",
+  "source": "https://szjj.sz.gov.cn/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://szjj.sz.gov.cn/",
+  "documentTitle": "网上深圳交警",
+  "documentTitleEn": "Online Shenzhen Traffic Police",
+  "documentIssuers": [
+    "深圳市公安局交通管理局"
+  ],
+  "documentSection": "首页（业务入口）+ 业务知识库 > 交通违法",
+  "documentVersion": "来源页未载版本号（更新日期未返回）",
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市公安局交通管理局（《网上深圳交警》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "协同来源：广东省公安厅交通管理局互联网交通安全服务管理平台（“交管12123”网页端） https://gd.122.gov.cn/ ，提供“电子监控违法处理、严重交通违法行为公开公示、机动车违法/驾驶证记分查询”等业务，业务办理需登录。",
+    "记分周期规则：机动车驾驶人在一个记分周期期限届满、累计记分未满12分的，该周期内记分予以清除；累计记分虽未满12分，但有罚款逾期未缴纳的，尚未缴纳罚款的交通违法行为记分分值转入下一记分周期（据“网上深圳交警”业务知识库·交通违法）。",
+    "“状态重算”办理口径（网上深圳交警业务知识库原答）：带齐身份证、行驶证和驾驶证前往深圳市车管所业务窗口或各辖区大队违法处理窗口办理；或致电“深圳交警”热线 0755-83333333。",
+    "本件为一般性办理路径整理；具体违法行为的罚款/记分标准以《深圳经济特区道路交通安全违法行为处罚条例》《道路交通安全违法行为记分管理办法》等现行法规为准。"
+  ],
+  "datePublishedBasis": "not-stated"
+}

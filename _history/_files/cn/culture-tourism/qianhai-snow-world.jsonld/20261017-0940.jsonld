@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:qianhai-snow-world",
+  "name": "前海冰雪世界",
+  "address": "深圳市宝安区（前海）",
+  "description": "坐落于前海的全球最大室内滑雪中心，开园未满一年，累计入园游客总量正式突破百万人次。依托四季恒温零下六摄氏度的室内环境，雪场配备五条总长 1569 米的专业雪道，搭配十四项特色嬉雪项目，兼顾专业滑雪训练与全年龄段亲子休闲需求，“夏日玩雪”成为湾区特色消费新风尚。",
+  "source": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12878762.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12878762.html",
+  "documentTitle": "前海冰雪世界 客流量破百万",
+  "documentTitleEn": "Qianhai Snow World Sees Over One Million Visitors",
+  "documentIssuers": [
+    "深圳晚报"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "本件为 Place（旅游点位）。信息取自深圳市文化广电旅游体育局网站旅游新闻（来源：深圳晚报）。原文地址仅称“坐落于前海”，本件地址按原文口径记为“深圳市宝安区（前海）”；建议以官方实时信息为准。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳晚报（《前海冰雪世界 客流量破百万》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12878762.html",
+  "datePublishedBasis": "not-stated"
+}

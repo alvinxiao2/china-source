@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:zhengzhou-profile:city-profile-intro",
+  "name": "City Overview",
+  "alternateName": "城市概况",
+  "description": "The Zhengzhou Municipal People's Government held a press conference on the Action Plan for High-Quality Development of the Cultivated Diamond Industry (2026-2028). To leverage advantages in capacity, innovation, location, hub and talent, the municipal authorities decided during the 15th Five-Year Plan period to build a Capital of Cultivated Diamonds and issued the action plan as institutional support. China's first synthetic diamond was born in Zhengzhou in 1963; over more than 60 years the city has become a national innovation source and core cluster for superhard materials, and a 2026 cultivated diamond industry conference will also be held.",
+  "text": [
+    "Today we are holding here the press conference on the Zhengzhou Action Plan for High-Quality Development of the Cultivated Diamond Industry (2026-2028), witnessing together another major event in the development of Zhengzhou's cultivated diamond industry.",
+    "To leverage Zhengzhou's advantages in production capacity, innovation, location, hub and talent, and on the basis of in-depth research, the municipal Party committee and government decided during the 15th Five-Year Plan period to build a Capital of Cultivated Diamonds, and the municipal government issued the Action Plan (2026-2028) to provide institutional guarantees."
+  ],
+  "datePublished": "2026-11-13",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+  "sourceEn": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+  "isBasedOn": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+  "documentTitle": "《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会",
+  "documentTitleEn": "Press Conference on the Zhengzhou Action Plan for High-Quality Development of the Cultivated Diamond Industry (2026-2028)",
+  "documentIssuers": [
+    "郑州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：郑州市人民政府（《《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+      "name": "《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/zhengzhou-profile/city-profile-intro.jsonld",
+      "name": "City Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

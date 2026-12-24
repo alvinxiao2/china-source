@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:apec:apec-green-travel-incentive-redemption",
+  "name": "APEC会期绿色出行奖励兑换规则（APEC深圳通纪念卡 / “粤B闪光辉”纪念车贴）",
+  "alternateName": "APEC 2026 Green Travel Incentive Redemption (Shenzhen Tong Commemorative Card / Commemorative Car Sticker)",
+  "description": "深圳对在2026年11月16日至20日申报并履约停驶的市民发放“金积分”，按每分兑换0.5元的标准全额兑换APEC深圳通纪念卡；申报停驶的市民可获具有唯一编码的纪念卡电子图片，并凭申报记录在加油站、充电站等场所领取“粤B闪光辉”APEC纪念车贴。实体纪念卡自2026年11月21日起可确认兑换并登记邮寄地址，包邮送达，申请截止2026年12月31日。",
+  "totalTime": "申报期2026-11-16至2026-11-20（共5天）；兑换自2026-11-21起至2026-12-31",
+  "estimatedCost": "申报与兑换不收费；纪念卡储值金额按金积分每分0.5元全额兑换",
+  "supply": [
+    {
+      "@type": "HowToSupply",
+      "name": "“深圳交警”星级用户账号（绑定粤B号牌车辆）"
+    },
+    {
+      "@type": "HowToSupply",
+      "name": "申报停驶截图等申报记录"
+    }
+  ],
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "申报停驶：登录“深圳交警”星级用户，在“深圳绿色出行季”专题页勾选2026年11月16日至20日中一天或多天，确认车牌、常停停车场与替代出行方式后提交。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "履约核验：系统通过停车场数据及相关数据比对核验停驶履约情况；车辆驶离深圳、当日没有市内出行记录的，也可以获得积分。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "获得金积分：成功履约的，按约发放当日“金积分”；当日违约不记录为交通违法行为、不作处罚，但无法获得当日积分和连续停驶奖励积分。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "兑换实体纪念卡：2026年11月21日起，符合条件的市民通过“深圳交警”星级用户确认积分兑换并登记邮寄地址，纪念卡包邮送达；兑换申请截止时间为2026年12月31日，逾期未申请的将不再受理。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "领取电子图片与车贴：申报停驶后即可自动获得具有唯一编号的APEC深圳通纪念卡电子图片；凭申报截图等申报记录，在全市有关加油站、充电站等场所扫码领取“粤B闪光辉”APEC纪念车贴，领取时间为10月27日起至2026年12月31日（11月16日至20日除外），具体以各发放点现场安排为准。"
+    }
+  ],
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13040846.html",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13040846.html",
+  "datePublished": "2026-10-27",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-01",
+  "documentTitle": "履约停驶可攒分换APEC深圳通纪念卡",
+  "documentTitleEn": "Fulfilling the Vehicle-Rest Pledge Earns Points for the APEC Shenzhen Tong Commemorative Card",
+  "documentIssuers": [
+    "深圳市交通运输局",
+    "深圳市公安局交通管理局",
+    "深圳特区报（报道）"
+  ],
+  "retrievedAt": "2026-11-01",
+  "dateModified": "2026-11-01",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市交通运输局、深圳市公安局交通管理局、深圳特区报（报道）（《履约停驶可攒分换APEC深圳通纪念卡》，https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13040846.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-01\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13040846.html",
+    "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13045028.html"
+  ],
+  "evidence": [
+    {
+      "fact": "金积分每分兑换0.5元，全额兑换纪念卡储值",
+      "anchor": "卡内储值金额按“金积分”每分兑换0.5元的标准全额兑换"
+    },
+    {
+      "fact": "11月21日起确认兑换并登记邮寄地址，截止2026年12月31日",
+      "anchor": "APEC会议闭幕后、11月21日起，符合条件的市民可通过“深圳交警”星级用户确认积分兑换并登记邮寄地址，深圳通纪念卡将包邮送达。兑换申请截止时间为2026年12月31日"
+    },
+    {
+      "fact": "车贴领取时间10月27日至12月31日（11月16日-20日除外）",
+      "anchor": "领取时间为10月27日起至2026年12月31日（11月16日-20日除外）"
+    },
+    {
+      "fact": "截至10月26日54.6万名市民申报停驶",
+      "anchor": "截至10月26日，已有54.6万名市民申报停驶"
+    }
+  ],
+  "notes": [
+    "本件依据深圳政府在线2026-10-27发布稿整理；截至2026-10-26，已有54.6万名市民申报停驶。",
+    "2026-10-29《一张纪念卡 全城齐赴约》补充：申报在APEC会议期间停驶的机动车已超80万辆。",
+    "积分兑换与车贴申领的具体细则以“深圳交警”星级用户页面为准；本件不列未在官方文本出现的面值上限。"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "howto:cn:apec:apec-green-travel-declaration"
+    },
+    {
+      "@id": "creativework:cn:apec:public-transport-discount"
+    }
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "APEC Shenzhen Tong commemorative card",
+    "APEC green travel reward Shenzhen",
+    "APEC 2026 绿色出行 纪念卡",
+    "APEC 2026 tarjeta conmemorativa Shenzhen"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13040846.html",
+      "name": "履约停驶可攒分换APEC深圳通纪念卡"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/apec-green-travel-incentive-redemption.jsonld",
+      "name": "APEC会期绿色出行奖励兑换规则（APEC深圳通纪念卡 / “粤B闪光辉”纪念车贴）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

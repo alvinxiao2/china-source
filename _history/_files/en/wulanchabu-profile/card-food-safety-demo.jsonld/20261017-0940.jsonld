@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:card-food-safety-demo",
+  "name": "National Food Safety Demonstration City",
+  "alternateName": "国家食品安全示范城市",
+  "description": "\"National Food Safety Demonstration City\" is the highest honour for the level of food safety governance of a city in China. On November 28,2023,the State Council Food Safety Office held an award ceremony for the third batch of \"National Food Safety Demonstration Cities\" in Beijing,at which Ulanqab was awarded the title of \"National Food Safety Demonstration City\".",
+  "text": [
+    "\"National Food Safety Demonstration City\" is an important symbol of a city's degree of civilisation, its concern for people's livelihoods and its governance capacity, and is the highest honour for the level of food safety governance of a city in China."
+  ],
+  "datePublished": "2025-02-11",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/csmp/1462173.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/1462173.html",
+  "documentTitle": "国家食品安全示范城市",
+  "documentTitleEn": "National Food Safety Demonstration City",
+  "documentIssuers": [
+    "People's Government of Ulanqab City"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: People's Government of Ulanqab City (\"国家食品安全示范城市\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/1462173.html"
+}

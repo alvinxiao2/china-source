@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:nanning-profile:city-profile-intro",
+  "name": "城市概况",
+  "alternateName": "City Overview",
+  "description": "南宁市文化广电和旅游局新闻发布会披露，今年上半年全市接待国内外游客同比增长9.8％，旅游总花费同比增长9.5％，实现全年目标任务双过半；今年已推出400多项文旅体商主题活动和惠游促销措施，103家重点监测景区接待游客同比增长33％，中秋国庆继续领跑全区。上述数字均来自本地门户原文。",
+  "text": [
+    "今年上半年，全市接待国内外游客同比增长9.8%，旅游总花费同比增长9.5%，实现全年目标任务“双过半”。",
+    "今年已推出400多项文旅体商主题活动和惠游促销措施，春节假期游客接待量和游客花费的绝对数、增长率均创历史同期新高；“三月三”假期区外游客占比大幅提升，南宁文旅政务微博登上全国文旅政务榜首位；五一跻身全国自驾热门城市和火车票新势力目的地；中秋、国庆继续领跑全区，103家重点监测景区接待游客同比增长33%。"
+  ],
+  "datePublished": "2026-11-03",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nanning.gov.cn/jdhy/xwfbh/zflxxwfbh/2026zfyear/t6757879.html",
+  "sourceEn": "https://www.nanning.gov.cn/jdhy/xwfbh/zflxxwfbh/2026zfyear/t6757879.html",
+  "isBasedOn": "https://www.nanning.gov.cn/jdhy/xwfbh/zflxxwfbh/2026zfyear/t6757879.html",
+  "documentTitle": "文化广电和旅游局新闻发布会",
+  "documentTitleEn": "Press Conference of the Culture, Radio, Television and Tourism Bureau",
+  "documentIssuers": [
+    "南宁市文化广电和旅游局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南宁市文化广电和旅游局（《文化广电和旅游局新闻发布会》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nanning.gov.cn/jdhy/xwfbh/zflxxwfbh/2026zfyear/t6757879.html",
+      "name": "文化广电和旅游局新闻发布会"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/nanning-profile/city-profile-intro.jsonld",
+      "name": "城市概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

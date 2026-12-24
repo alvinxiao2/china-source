@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wuhan-profile:geography-transport",
+  "name": "Wuhan — Geography and Transport",
+  "alternateName": "武汉地理与交通",
+  "description": "Wuhan lies in the centre of China's hinterland, eastern Hubei, where the Yangtze and Han rivers meet. The city stretches about 132.66 km east-west and 154.23 km north-south, with a land area of 8,569.19 square km. It has a northern subtropical monsoon (humid) climate, and water covers about a quarter of its land. On transport, the Wuhan–Hefei section of the riverside high-speed railway has started construction, the Wuhan–Yichang section is being accelerated, Tianhe International Airport has entered the era of three terminals and three runways, and the China–Europe freight train service added a Yangluo Port departure station.",
+  "text": [
+    "Wuhan is located in the centre of China's hinterland, eastern Hubei, at the confluence of the Yangtze and Han rivers, between 29°58′–31°22′ N and 113°41′–115°05′ E.",
+    "The city extends about 132.66 km east-west and 154.23 km north-south.",
+    "According to the 2023 national land change survey, the city's land area is 8,569.19 square km.",
+    "Wuhan has a northern subtropical monsoon (humid) climate with abundant rainfall, ample heat, rain and heat in the same season, cold winters and hot summers, and four distinct seasons.",
+    "The total water surface is 2,117.6 square km, about one quarter of the city's land area.",
+    "There are 165 rivers longer than 5,000 metres, 166 lakes on the protection list, and 9 large and medium reservoirs with a total capacity of 710 million cubic metres.",
+    "Construction of the Wuhan hub through line has started; the Wuhan–Hefei section of the riverside high-speed railway has formally begun and the Wuhan–Yichang section is being accelerated.",
+    "Wuhan Tianhe International Airport has entered the era of three terminals and three runways, with passenger throughput exceeding 30 million for the first time; international and regional routes from Tianhe and Ezhou Huahu airports have expanded to 48.",
+    "The China–Europe freight train service (Wuhan) added a Yangluo Port departure station and opened 4 new cross-border routes.",
+    "Container rail-water intermodal volume at Wuhan Port exceeded 210,000 TEU, ranking first among inland river ports."
+  ],
+  "datePublished": "2025-11-17",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "translationType": "machine",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "sourceEn": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "isBasedOn": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "documentTitle": "武汉市概况 - 武汉市人民政府门户网站",
+  "documentTitleEn": "Wuhan Geography and Transport — Municipal Government Portal",
+  "documentIssuers": [
+    "武汉市人民政府门户网站（来源：武汉年鉴）"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：武汉市人民政府门户网站（来源：武汉年鉴）（《武汉市概况 - 武汉市人民政府门户网站》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "English text is a machine translation of the official Chinese page; the Chinese original prevails."
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+      "name": "武汉市概况 - 武汉市人民政府门户网站"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wuhan-profile/geography-transport.jsonld",
+      "name": "Wuhan — Geography and Transport"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

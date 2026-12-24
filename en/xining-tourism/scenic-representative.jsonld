@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xining-tourism:scenic-representative",
+  "name": "Xining — Representative Scenic Spots",
+  "alternateName": "西宁代表性景区",
+  "description": "The Xining Municipal Bureau of Culture, Tourism, Radio and Television designed 12 winter and spring boutique routes covering intangible heritage study, folk history, food, ice and snow sports, events and urban leisure. The routes link representative sites including Kumbum Monastery, the Eight-Petal Lotus Intangible Heritage Centre, the Qinghai Tibetan Culture Museum, the Qinghai Provincial Museum, Mojia Street, Daheigou Scenic Area in Huangyuan County, Danga'er Ancient Town, Riyue Mountain, Laji Mountain in Huangzhong District, Xining Wildlife Park and Beichuan River Wetland Park.",
+  "text": [
+    "On 9 November it was learned from the Xining Municipal Bureau of Culture, Tourism, Radio and Television that the city, integrating culture and tourism resources across the province, has designed 12 winter and spring boutique routes covering intangible heritage study, folk history, food, ice and snow sports, events and urban leisure.",
+    "Route: Xining urban area — Kumbum Monastery — Eight-Petal Lotus Intangible Heritage Centre — Qinghai Tibetan Culture Museum — Xining urban area",
+    "Route: Xining urban area — Qinghai Provincial Museum — Jiaotong Alley — Xining Intangible Heritage Hall — Mojia Street — Xining urban area — Tongbao Mountain — Qinghai Lake Erlangjian Scenic Area — Zhongxia Nanguan Street — Chengdong District hand-grabbed mutton street",
+    "Route: Xining urban area — Daheigou Scenic Area, Huangyuan County — Danga'er Ancient Town — Riyue Mountain Scenic Area — Xining urban area",
+    "Route: Xining urban area — Laji Mountain, Huangzhong District — Riyue Mountain Scenic Area — Qinghai Lake Erlangjian Scenic Area — Tongbao Mountain — Danga'er Ancient Town — Xining urban area",
+    "Route: Xining Wildlife Park — Qinghai Provincial Museum — Kunlun Immortal Banquet — Xining urban area — Yaozigou Ski Resort — Wandering Wilderness Camp — Xining urban area",
+    "Route: Beichuan River Wetland Park — Qingtang City Health and Summer Resort Town — Xining urban area — Danga'er Ancient Town, Huangyuan County — Daheigou Scenic Area — Xining urban area"
+  ],
+  "datePublished": "2026-11-10",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "translationType": "machine",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://www.qinghai.gov.cn/dmqh/system/2026/11/10/030112234.shtml",
+  "sourceEn": "http://www.qinghai.gov.cn/dmqh/system/2026/11/10/030112234.shtml",
+  "isBasedOn": "http://www.qinghai.gov.cn/dmqh/system/2026/11/10/030112234.shtml",
+  "documentTitle": "12条精品旅游线路带您解锁西宁冬春多元体验-大美青海-青海省人民政府网",
+  "documentTitleEn": "Xining Representative Scenic Spots — Municipal Government Portal",
+  "documentIssuers": [
+    "青海省人民政府（来源：西海都市报）"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：青海省人民政府（来源：西海都市报）（《12条精品旅游线路带您解锁西宁冬春多元体验-大美青海-青海省人民政府网》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "English text is a machine translation of the official Chinese page; the Chinese original prevails."
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://www.qinghai.gov.cn/dmqh/system/2026/11/10/030112234.shtml",
+      "name": "12条精品旅游线路带您解锁西宁冬春多元体验-大美青海-青海省人民政府网"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xining-tourism/scenic-representative.jsonld",
+      "name": "Xining — Representative Scenic Spots"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

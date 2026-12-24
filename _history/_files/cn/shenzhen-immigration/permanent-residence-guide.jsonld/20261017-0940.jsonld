@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:shenzhen-immigration:permanent-residence-guide",
+  "name": "外国人永久居留资格审批服务指南",
+  "description": "国家移民管理局《外国人永久居留资格审批服务指南》。适用范围：外国人申请在中国永久居留资格。审批依据：《中华人民共和国出境入境管理法》《外国人在中国永久居留审批管理办法》。受理机构：设区的市级人民政府公安机关，直辖市公安分、县局。",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "申请：由本人，或未满 18 周岁未婚子女的父母，或被委托人，向主要投资地或者长期居留地的设区的市级人民政府公安机关或者直辖市公安分、县局提出申请；被委托人代申请的需提交经公证的委托书（境外出具的委托书需经中国驻该国使、领馆认证）。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "受理、审查和决定：受理机关自受理起 3 个月内完成调查工作，将符合条件的报审核机关；审核机关 2 个月内完成审核并报移民局审批；对不符合条件的，移民局作出不予批准的决定。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "审批：被批准在中国永久居留的外国人，由移民局签发外国人永久居留身份证；申请换发、补发证件的，受理机关完成调查后报审核机关，审核机关审核后报移民局审批。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "办结时限：公安机关自受理申请之日起 6 个月以内作出批准或不批准的决定，该决定为最终决定。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "结果送达：外国人永久居留身份证由受理机关转交申请人、监护人或被委托人，同时注销申请人原有效签证或居留证件。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "有效外国护照"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "健康证明书"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "国外无犯罪记录证明"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "与申请类别对应的证明材料（投资/任职/特殊人员/配偶及子女/夫妻团聚/亲子团聚/亲属投靠）"
+    }
+  ],
+  "totalTime": "官方原文未列明（受理回执有效期见各指南），建议以办理机构实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以办理机构实时信息为准",
+  "source": "https://s.nia.gov.cn/mps/bszy/wgrcrj/yjjl/201903/t20190313_1008.html",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "candidateDate": "2019-03",
+  "candidateDateNote": "由 source URL 推得；来源页正文未核到该日期（未核验）",
+  "sourceEn": "https://s.nia.gov.cn/mps/bszy/wgrcrj/yjjl/201903/t20190313_1008.html",
+  "documentTitle": "外国人永久居留资格审批服务指南（国家移民管理局）",
+  "documentTitleEn": "Service Guide on Approval of Permanent Residence Eligibility for Foreigners (National Immigration Administration)",
+  "documentIssuers": [
+    "国家移民管理局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-11",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：国家移民管理局（《外国人永久居留资格审批服务指南（国家移民管理局）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "本方向全部实测可达的 .gov.cn 落点均为 **HTTPS**（未发现 http-only），故本批不设 scheme 字段。",
+    "七类申请条件（原文要点）：①在中国直接投资、连续三年投资情况稳定且纳税记录良好；②在中国担任副总经理、副厂长等职务以上或具有副教授、副研究员等副高级职称以上，已连续任职满四年、四年内在中国居留累计不少于三年且纳税记录良好；③对中国有重大、突出贡献以及国家特别需要；④前三项人员的配偶及其未满 18 周岁未婚子女；⑤中国公民或在中国获得永久居留资格的外国人的配偶，婚姻关系存续满五年、已在中国连续居留满五年、每年在中国居留不少于九个月且有稳定生活保障和住所；⑥未满 18 周岁未婚子女投靠父母；⑦在境外无直系亲属，投靠境内直系亲属，且年满 60 周岁、已在中国连续居留满五年、每年在中国居留不少于九个月并有稳定生活保障和住所。",
+    "取消资格情形（《外国人在中国永久居留审批管理办法》第二十四条）：可能对国家安全和利益造成危害的；被人民法院判处驱逐出境的；通过提供虚假材料等非法手段骗取资格的；未经批准每年在中国累计居留不满三个月或者五年内在中国累计居留不满一年的。",
+    "附录含流程图、申请表、受理回执、不予批准决定书、申请材料示范文本、常见错误示例（源页提供）。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://s.nia.gov.cn/mps/bszy/wgrcrj/yjjl/201903/t20190313_1008.html",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified"
+}

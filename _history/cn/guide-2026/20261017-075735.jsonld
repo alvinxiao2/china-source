@@ -1,0 +1,216 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:apec:guide-2026",
+  "name": "深圳 APEC 2026 指南",
+  "alternateName": "Shenzhen APEC 2026 Guide",
+  "description": "深圳 APEC 2026 指南，汇集 APEC 商务旅行卡申办与使用、APEC 专用通道与绿色通道、口岸通关便利、入境支付便利化、涉外服务设施及深圳抢抓 APEC 机遇的营商环境措施等官方信息。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "APEC 商务旅行卡审批机关",
+      "value": "外交部领事司（深圳市外办负责深圳范围内初审）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "APEC 商务旅行卡有效期",
+      "value": "5 年（最多可前往 16 个 APEC 经济体，最长停留 60 天、90 天或 180 天不等）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "可受理外卡商户",
+      "value": "4.1 万户"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "POS 机",
+      "value": "5.1 万台"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2026 年上半年境外人士非现金支付",
+      "value": "1.06 亿笔、156.16 亿元"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "智能翻译机",
+      "value": "25 台，覆盖 153 种语言"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "多语种标识",
+      "value": "更新 7500 块"
+    }
+  ],
+  "numberOfItems": 16,
+  "hasPart": [
+    {
+      "@id": "apec/business-travel-card",
+      "name": "深圳市企业人员申办APEC商务旅行卡（初审）",
+      "description": "APEC商务旅行卡是亚太经合组织为促进亚太地区贸易投资便利化所作的一项多边签证便利政策。持卡者可凭旅行卡及背面注明的对应有效护照，享有签证和通关两大便利，5 年内多次出入获批经济体，最多可前往 16 个 APEC 经济体，各经济体允许最长停留期为 60 天、90 天或 180 天不等。外交部领事司是 APEC 商务旅行卡的审批机关，深圳市外办负责深圳市范围内初审工作。申办主体是我市企业或律师事务所。"
+    },
+    {
+      "@id": "apec/business-travel-card-usage",
+      "name": "APEC商务旅行卡使用须知（停留天数 / 签证覆盖 / 适用范围 / 专用通道）",
+      "description": "APEC商务旅行卡为持卡人提供签证和通关便利，但各经济体在停留天数、签证覆盖、适用范围及专用通道使用方面有不同规定：各经济体允许持卡人单次停留的最长期限不等（60 天／90 天／180 天）；部分经济体只允许申请人持一种有效入境签证，有效期较短的签证可能“覆盖”并导致有效期五年的 APEC 商务旅行卡失效；旅行卡不适用于学生、商务人员的配偶和子女、职业运动员、新闻从业者等特定人员；使用专用通道时持卡人须同时出示有效 APEC 商务旅行卡和申办时使用的有效护照。"
+    },
+    {
+      "@id": "apec/dedicated-channel",
+      "name": "APEC专用通道（深圳各口岸设置与使用要求）",
+      "description": "深圳各口岸为 APEC 商务旅行卡持卡人及往来宾客设置专用通道与绿色通道：深圳湾口岸设置 APEC 专用通道，并配套清晰的地面指引地贴，以及中、英、日、韩四国语言的水牌、指针式标识牌及双语指引图；咨询服务台安排口岸 APEC 形象大使并佩戴绶带，提供通关接洽与引导。除深圳湾口岸外，福田口岸、皇岗口岸、罗湖口岸、深圳机场口岸等全市各口岸结合自身功能定位与环境特点，开辟 APEC 绿色通道。使用时持卡人须同时出示有效 APEC 商务旅行卡和申办时使用的有效护照。"
+    },
+    {
+      "@id": "apec/payment-convenience",
+      "name": "深圳构建多元支付生态（境外人士支付便利化）",
+      "description": "深圳在APEC中国年背景下持续构建“卡、码、币、包”多元支付生态，打通境外人士消费全链条堵点。目前全市可受理外卡商户达4.1万户、POS机达5.1万台；全国首发“可碰、可视、可扫”的数字人民币硬钱包，覆盖深圳近4万个商户；2026年上半年，境外人士在深圳非现金支付交易达1.06亿笔，交易金额156.16亿元。"
+    },
+    {
+      "@id": "apec/port-business-environment-measures",
+      "name": "深圳市2026年优化口岸营商环境若干措施",
+      "description": "《深圳市2026年优化口岸营商环境若干措施》由深圳市优化口岸营商环境工作组于2026年7月20日印发实施，围绕抢抓 APEC 会议发展机遇、创新口岸通关监管模式、完善跨境低空监管体系、试点跨境电商监管改革、健全跨境电商服务体系、提速公路口岸升级改造、加快海空港基础设施建设、升级跨境快邮场站设施、完善口岸交通配套、培育壮大 AEO 企业、提升口岸消费服务水平、深化支付便利化改革、打造入境服务枢纽、升级城市旅行服务、加大邮轮支持政策力度、推动游艇政策创新、强化进出口环节收费执法检查、深化深港质量协同、加强绿色贸易服务等 19 个方面提出具体举措，持续营造市场化、法治化、国际化口岸营商环境。"
+    },
+    {
+      "@id": "apec/services-facilities",
+      "name": "APEC服务设施与便利措施（一站式服务中心 / 智能翻译机 / 支付服务中心 / 多语种标识）",
+      "description": "深圳口岸为 APEC 相关往来人员建设服务设施与便利措施：深圳机场、深圳湾口岸建成启用外籍人士一站式服务中心；投放 25 台智能翻译机，覆盖 153 种语言无障碍沟通；落地境外旅客支付服务中心，配备外币 ATM、兑换设备及多语种支付指南；更新各类多语种标识 7500 块。深圳湾口岸配置中、英、日、韩四国语言水牌、指针式标识牌及双语指引图。"
+    },
+    {
+      "@id": "apec/temporary-policy",
+      "name": "深圳市抢抓APEC机遇加快打造一流营商环境工作方案",
+      "description": "为充分抢抓亚太经合组织（APEC）第三十三次领导人非正式会议在深圳举办的重大历史机遇，主动对标国际一流，全面提升深圳营商环境，塑造开放合作新优势，增强发展新动能，特制定本工作方案。方案围绕五个方面提出 21 条措施：一、便利港澳和外籍人员在深工作和生活（7 条）；二、提升国际商贸往来便利度（5 条）；三、提升资金跨境流通效率（3 条）；四、稳妥有序开展数据跨境试点（3 条）；五、营造国际一流营商环境氛围（3 条）。"
+    },
+    {
+      "@id": "transport/port-crossing",
+      "name": "深圳口岸通关",
+      "description": "深圳已开通多个对外开放口岸，涵盖公路、铁路、水运（港口/邮轮）与航空口岸。深港陆路口岸多采用“两地两检”或“一地两检”查验模式，旅客出行前应确认目标口岸的运行时间与查验要求。本清单逐条列出各口岸的运行时间与基本情况，数据取自深圳市人民政府口岸办公室“口岸通关服务”栏目（2026-09-15 发布）。"
+    },
+    {
+      "@id": "customs/apec-shenzhen-customs",
+      "name": "APEC 深圳海关话你知（通关篇 / 中国篇）与对 APEC 经济体进出口统计",
+      "description": "深圳海关“政策解读”发布 APEC 系列“话你知”：通关篇《APEC 深圳海关话你知（APEC通关篇）》（发布 2026-05-13 09:57）、中国篇《APEC深圳海关话你知（APEC与中国篇）》（发布 2026-06-11 09:57），两篇正文均为单张图片（可提取文本为空）。另“统计分析”发布《2026年前8个月深圳市对APEC其他经济体进出口情况》（发布 2026-09-29 18:34），正文以 docx 附件形式提供。深圳海关站内未检出 APEC 专项专栏或专用通道/绿色通道落地页，APEC 信息仅以文章形式散见，本件为文章级入口，不编造专栏 URL。"
+    },
+    {
+      "@id": "customs/passenger-clearance-guide",
+      "name": "进出境旅客通关与行李物品监管指南（海关总署英文站）",
+      "description": "本件汇总海关总署（GACC）英文站三页旅客指南：进出境旅客通关指南（Customs Clearance Guide for International Passengers）、进出境旅客随身行李通关（Customs Clearance of Inward/Outward Passengers' Carried Baggage）、行李与邮递物品监管（Baggage & Postal Items Control）。要点：进出境旅客应在海关设立的地点进出境并接受海关监管、如实申报；除依规免验者及随成人旅行的未满 16 周岁者外，均须填写《进出境旅客行李物品申报单》并如实申报。无申报物品者走“无申报通道”（绿色通道），携有应申报物品者走“申报通道”（红色通道）。进境旅客携带下列物品须走红色通道申报：中国居民携自境外、价值人民币 5000 元及以上的自用物品；非中国居民拟留在境内、价值人民币 2000 元及以上的自用物品；酒精饮料 1500 毫升及以上（酒精含量 12% 及以上）、香烟 400 支及以上、雪茄 100 支及以上、烟丝 500 克及以上；现金人民币 20000 元及以上或等值外币 5000 美元及以上；动植物及其产品、微生物、生物制品、人体组织、血液及其制品等。超出自用合理数量的部分照章征税。"
+    },
+    {
+      "@id": "payment/foreign-card-binding",
+      "name": "境外银行卡绑定移动支付",
+      "description": "境外发行的银行卡（维萨 Visa、万事达 Mastercard、银联 UnionPay、美国运通 American Express、日本信用卡 JCB、大来卡 Diners Club、发现卡 Discover 等标识）可通过微信、支付宝或云闪付 App 绑定，用于在中国境内扫码消费。绑卡需通过发卡行验证，失败时可咨询支付产品或发卡行客服。"
+    },
+    {
+      "@id": "payment/currency-exchange",
+      "name": "办理外汇兑换",
+      "description": "境外来华人员可在入境前于相关国家或地区提前兑换人民币现钞后携带入境，出入境每人每次携带人民币限额为 20000 元；入境后可在国际机场、陆路口岸、港口等入境口岸所在地以及中国境内其他地区标有个人本外币兑换标识的商业银行网点柜台、外币兑换机构、自助兑换机兑换，也可通过 ATM 机使用国际银行卡提取人民币现钞。"
+    },
+    {
+      "@id": "shenzhen-immigration/port-visa-authorities",
+      "name": "中国主要口岸签证机关联系方式（含深圳口岸）",
+      "description": "国家移民管理局《中国主要口岸签证机关联系方式》（发布日期 2024-02-26），按省（市）、城市、口岸列出全国主要口岸签证机关的电子邮箱与电话。深圳（广东省）口岸签证机关共 5 处：罗湖口岸、皇岗口岸、蛇口算验中心口岸、宝安国际机场口岸、福永码头口岸。本件给出深圳 5 处逐字联系方式，并说明该页为全国清单入口。"
+    },
+    {
+      "@id": "shenzhen-immigration/foreigner-visa-residence-guides",
+      "name": "外国人入出境及停（居）留——国家移民管理局办事指引清单",
+      "description": "国家移民管理局政务服务平台「办事指引 > 外国人入出境及停（居）留」共 6 条指引：外国人签证延期、换发、补发审批服务指南；外国人居留证件签发、延期、换发、补发服务指南；外国人停留证件签发、换发、补发服务指南；外国人永久居留资格审批服务指南；外国人出入境证签发服务指南；外国人旅行证签发服务指南。栏目页（Last-Modified Tue, 15 Sep 2026 08:04:22 GMT）实测列出以上 6 条。"
+    },
+    {
+      "@id": "shenzhen-immigration/visa-extension-guide",
+      "name": "外国人签证延期、换发、补发审批服务指南",
+      "description": "国家移民管理局《外国人签证延期、换发、补发审批服务指南》。适用范围：外国人持普通签证入境后，申请签证的延期、换发、补发。审批依据：《中华人民共和国出境入境管理法》《中华人民共和国外国人入境出境管理条例》。受理机构：国家移民管理局委托地级市（含直辖市所辖区县）以上公安机关出入境管理机构受理签发签证证件；经省级机构请示国家移民管理局批准，县级机构可依委托受理签发。申请条件：外国人持普通签证入境后，因非外交、公务事由需要在中国境内停留的，可申请延期、换发、补发；原则上应由本人办理，未满 16 周岁或已满 60 周岁、因疾病等行动不便，非首次入境且停留居留记录良好，或邀请单位/个人提供费用保证措施的，可由他人代为申请。办结时限：受理回执有效期自受理之日起不超过 7 个工作日。收费标准（非对等国家）：零次签证 160 元/人；一次 206 元/人；二次 313 元/人；半年多次（含半年）413 元/人；一年（含一年）多次 619 元/人；增加、减少携行人 160 元/人；对等国家按规定标准收费。"
+    },
+    {
+      "@id": "health/hospitals",
+      "name": "深圳医院名录与医疗机构查询（含涉外医疗）",
+      "description": "深圳政府在线「公共企事业单位 > 医院」为医院名录检索入口：可按医院名称检索，并按所在区（福田区、罗湖区、盐田区、南山区、宝安区、龙岗区、龙华区、坪山区、光明区、大鹏新区、深汕特别合作区）、级别（三级/二级/一级/无）、等级（甲等/乙等/丙等/无）、诊疗科目筛选；页面注「医院顺序按更新时间自动排列」。涉外医疗方面，深圳市人民医院国际医疗部于2026年1月11日正式揭牌成立，整合国内外优质医疗资源，提供涵盖门诊、住院、专属检查的一站式国际化健康管理新服务。"
+    }
+  ],
+  "source": "https://www.sz.gov.cn/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.sz.gov.cn/",
+  "sourceBasis": "portal",
+  "documentTitle": "深圳政府在线（APEC）",
+  "documentTitleEn": "Shenzhen Government Online (APEC)",
+  "documentIssuers": [
+    "深圳市人民政府办公厅",
+    "深圳市人民政府外事办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府办公厅、深圳市人民政府外事办公室（《深圳政府在线（APEC）》 https://www.sz.gov.cn/）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "APEC 相关条目（商务旅行卡/专用通道/支付便利化/口岸营商环境/服务设施/临时政策/口岸通关/海关/支付/签证）取自深圳政府在线、深圳市外办、深圳海关等公开页，逐字转写。"
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "keywords": [
+    "гид по саммиту АТЭС 2026 в Шэньчжэне",
+    "guía APEC 2026 Shenzhen",
+    "دليل أبيك 2026 شنتشن",
+    "Shenzhen APEC 2026 Guide"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "howto:cn:apec:business-travel-card"
+    },
+    {
+      "@id": "howto:cn:apec:business-travel-card-usage"
+    },
+    {
+      "@id": "howto:cn:apec:dedicated-channel"
+    },
+    {
+      "@id": "creativework:cn:apec:payment-convenience"
+    },
+    {
+      "@id": "itemlist:cn:apec:port-business-environment-measures"
+    },
+    {
+      "@id": "howto:cn:apec:services-facilities"
+    },
+    {
+      "@id": "itemlist:cn:apec:temporary-policy"
+    },
+    {
+      "@id": "itemlist:cn:transport:port-crossing"
+    },
+    {
+      "@id": "creativework:cn:customs:apec-shenzhen-customs"
+    },
+    {
+      "@id": "howto:cn:customs:passenger-clearance-guide"
+    },
+    {
+      "@id": "howto:cn:payment:foreign-card-binding"
+    },
+    {
+      "@id": "howto:cn:payment:currency-exchange"
+    },
+    {
+      "@id": "itemlist:cn:shenzhen-immigration:port-visa-authorities"
+    },
+    {
+      "@id": "itemlist:cn:shenzhen-immigration:foreigner-visa-residence-guides"
+    },
+    {
+      "@id": "howto:cn:shenzhen-immigration:visa-extension-guide"
+    },
+    {
+      "@id": "itemlist:cn:health:hospitals"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:beijing-tourism:scenic-representative",
+  "name": "Representative Scenic Areas in Beijing",
+  "alternateName": "北京市代表性景区名录",
+  "description": "A list of scenic area ratings and districts published by the Beijing Municipal Culture and Tourism Bureau, giving each scenic area's name, A-level rating, and district by serial number. The first 10 scenic areas are 5A, including the Temple of Heaven Park Scenic Area, the Palace Museum, Prince Gong's Mansion Scenic Area, Beijing Olympic Park Scenic Area, Old Summer Palace Ruins Park Scenic Area, Summer Palace Scenic Area, Beijing (Tongzhou) Grand Canal Cultural Tourism Scenic Area, Ming Tombs Scenic Area, Mutianyu Great Wall Scenic Area, and Badaling Great Wall Scenic Area. These are followed by 4A scenic areas (such as the Temple of Earth Park Scenic Area and the Confucius Temple and Imperial College Museum Scenic Area) as well as 2A and 3A scenic areas, with serial numbers continuing up to 200.",
+  "text": [
+    "1 Temple of Heaven Park Scenic Area, 5A, Dongcheng District, Details; 2 The Palace Museum, 5A, Dongcheng District, Details; 3 Prince Gong's Mansion Scenic Area, 5A, Xicheng District, Details; 4 Beijing Olympic Park Scenic Area, 5A, Chaoyang District, Details; 5 Old Summer Palace Ruins Park Scenic Area, 5A, Haidian District, Details; 6 Summer Palace Scenic Area, 5A, Haidian District, Details",
+    "7 Beijing (Tongzhou) Grand Canal Cultural Tourism Scenic Area, 5A, Tongzhou District, Details; 8 Ming Tombs Scenic Area, 5A, Changping District, Details; 9 Mutianyu Great Wall Scenic Area, 5A, Huairou District, Details; 10 Badaling Great Wall Scenic Area, 5A, Yanqing District, Details",
+    "11 Beijing Dongcheng District Temple of Earth Park Scenic Area, 4A, Dongcheng District, Details; 12 Confucius Temple and Imperial College Museum Scenic Area, 4A, Dongcheng District, Details; 13 Beijing Zhongshan Park Scenic Area, 4A, Dongcheng District, Details; 14 Ming City Wall Ruins Park, 4A, Dongcheng District, Details",
+    "197 Beijing Conghaiyiyuan Scenic Area, 2A, Pinggu District, Details; 198 Beijing Pinggu District Hudongshui Scenic Area, 2A, Pinggu District, Details; 199 Beijing Miyun Yunxiugu Hunting and Leisure Nature Scenic Area, 2A, Miyun District, Details; 200 Beijing Tianmenshan Tourist Scenic Area, 3A, Miyun District, Details"
+  ],
+  "datePublished": "2025-10-21",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://whlyj.beijing.gov.cn/ggfw/ly/202511/t20251119_4287815.html",
+  "sourceEn": "https://whlyj.beijing.gov.cn/ggfw/ly/202511/t20251119_4287815.html",
+  "isBasedOn": "https://whlyj.beijing.gov.cn/ggfw/ly/202511/t20251119_4287815.html",
+  "documentTitle": "北京市文化和旅游局_旅游_北京旅游网景点链接列表",
+  "documentTitleEn": "Beijing Municipal Culture and Tourism Bureau - Tourism - Beijing Tourism Website Scenic Spot Link List",
+  "documentIssuers": [
+    "北京市文化和旅游局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：北京市文化和旅游局（《北京市文化和旅游局_旅游_北京旅游网景点链接列表》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面为景区等级与区域对照表，前10条为5A，其后为4A/3A/2A/1A；序号1—205。引文按表行逐字截取，含等级与所在区。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://whlyj.beijing.gov.cn/ggfw/ly/202511/t20251119_4287815.html",
+      "name": "北京市文化和旅游局_旅游_北京旅游网景点链接列表"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/beijing-tourism/scenic-representative.jsonld",
+      "name": "Representative Scenic Areas in Beijing"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

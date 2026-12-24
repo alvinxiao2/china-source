@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:ns-en",
+  "name": "南山区（英文城市门户）",
+  "alternateName": "People's Government of Nanshan District (English Portal)",
+  "description": "深圳市南山区位于广东省深圳市中西部，地域由陆地及内伶仃岛、大铲岛、孖洲岛、大矾石岛、小矾石岛组成，行政区域东起车公庙与福田区毗邻，西至南头安乐村、赤尾村与宝安区相连，北靠羊台山与宝安区、龙华区接壤，南临蛇口港、大铲岛和内伶仃岛，东南隔深圳湾与香港元朗比邻。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市南山区",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "南头街道桃园路2号",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "辖区土地面积",
+      "value": "185.30 平方千米"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "海岸线长",
+      "value": "43.7 千米"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖街道",
+      "value": "南头、南山、西丽、沙河、蛇口、招商、粤海、桃源 8 个街道"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "社区",
+      "value": "101 个社区、107 个社区居委会"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "设立",
+      "value": "1990 年 1 月经国务院批准设立，同年 9 月正式成立"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "常住人口",
+      "value": "截至 2024 年年末 184.44 万人（户籍 96.53 万、非户籍 87.91 万）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2025 年地区生产总值",
+      "value": "10102.38 亿元"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "上市企业",
+      "value": "226 家"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "累计商事主体",
+      "value": "63.7 万家"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "区政府驻地",
+      "value": "南头街道桃园路 2 号"
+    }
+  ],
+  "source": "https://www.szns.gov.cn/english/aboutnanshan/qverview/content/post_9571412.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szns.gov.cn/mlns/nsgk/content/post_12469491.html",
+  "documentTitle": "Nanshan at a glance",
+  "documentTitleEn": "Nanshan at a glance",
+  "documentIssuers": [
+    "深圳市南山区人民政府办公室",
+    "深圳市南山区政务服务和数据管理局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市南山区人民政府办公室、深圳市南山区政务服务和数据管理局（《Nanshan at a glance》 https://www.szns.gov.cn/english/aboutnanshan/qverview/content/post_9571412.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "区情数据（位置/面积/沿革/行政区划/人口/经济）取自南山区人民政府「南山概况」页（https://www.szns.gov.cn/mlns/nsgk/content/post_12469491.html），逐字转写；英文门户为南山区政府官方英文站。"
+  ],
+  "isBasedOn": "https://www.szns.gov.cn/english/aboutnanshan/qverview/content/post_9571412.html",
+  "datePublishedBasis": "not-stated"
+}

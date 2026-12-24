@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-street:shajing",
+  "name": "Shajing Subdistrict Office, Bao'an District, Shenzhen",
+  "alternateName": "深圳市宝安区沙井街道办事处",
+  "description": "Shajing Sub-district lies in the northwest of Bao'an District, bordering Xinqiao Sub-district to the east, Fuhai Sub-district to the south, the seawall to the west and Songgang Sub-district to the north.It covers 35.79 km² and governs 19 communities, with 22 community residents' committees and 30 joint-stock cooperative companies, divided into 602 work grids.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Shajing Subdistrict Office, Bao'an District, Shenzhen",
+    "telephone": "0755-27218007",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 488 Xinsha Road, Shajing Sub-district, Bao'an District",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Total area",
+      "value": "35.79 km²"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Governs",
+      "value": "19 communities; 22 community residents' committees; 30 joint-stock cooperative companies"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Work grids",
+      "value": "602"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Resident population",
+      "value": "about 638,800 (as of March 2026; 84,609 registered; about 554,200 floating)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Development positioning",
+      "value": "Western Centre, Smart-manufacturing Town, Charming Oyster Township"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "No. 488 Xinsha Road, Shajing Sub-district, Bao'an District"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "9:00–12:00 and 14:00–18:00 on statutory working days"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Telephone",
+      "value": "0755-27218007 (Convenience Service Centre); 0755-27200709 (disclosure)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Supervision/tip-off",
+      "value": "0755-27208825 (discipline inspection); 0755-23326629 (anti-gang tip-off)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Government email",
+      "value": "sjjd@baoan.gov.cn"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "沙井街道办事处",
+  "documentTitleEn": "Shajing Sub-district Office",
+  "documentIssuers": [
+    "深圳市宝安区沙井街道办事处"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: 深圳市宝安区沙井街道办事处 (沙井街道办事处, https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Boundaries, area, communities, population, development positioning, office address, contact details and office hours are taken verbatim from the official \"Institutional Functions > Institutional Overview\" page."
+  ],
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+      "name": "沙井街道办事处"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-street/shajing.jsonld",
+      "name": "Shajing Subdistrict Office, Bao'an District, Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

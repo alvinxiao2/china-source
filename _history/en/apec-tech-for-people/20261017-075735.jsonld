@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:apec:apec-tech-for-people",
+  "name": "APEC Science, Technology and Digital Agenda and Shenzhen's 'Tech for People'",
+  "alternateName": "APEC 科技/数字议题与深圳“Tech for People”",
+  "description": "An aggregate list of APEC 2026 science, technology and digital agenda activities: APEC Secretariat Executive Director Eduardo Pedrosa's visit to Shenzhen for the \"APEC China 2026 'Tech for People' Nanshan Day\"; the 27th Policy Partnership on Science, Technology and Innovation (PPSTI) Meeting (Guangzhou); the TELCA low-carbon seminar (Longhua); and the APEC Study Centers Consortium Youth Scholars Forum (CUHK-Shenzhen).",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "27th APEC Policy Partnership on Science, Technology and Innovation (PPSTI) Meeting Guangzhou 2026-02-01"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "APEC China 2026 'Tech for People' Nanshan Day Shenzhen 2026-05-06"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "APEC Secretariat Executive Director Eduardo Pedrosa: tech must be people-first (Shenzhen, 2026-05-13)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "APEC delegation tours Qianhai frontier technology exhibition (Shenzhen, 2026-05-05)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "APEC Study Centers Consortium Youth Scholars Forum (CUHK-Shenzhen) 2026-05-07 to 2026-05-08"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Seminar on APEC Technologies Empower Low Carbon Action (TELCA) Longhua, Shenzhen 2026-09-02 to 2026-09-04"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/en/apec/news/content/post_12778893.html",
+  "sourceEn": "https://www.szft.gov.cn/en/apec/news/content/post_12778893.html",
+  "datePublished": "2026-05-13",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "documentTitle": "Tech must win hearts: APEC Secretariat chief on innovation for people",
+  "documentTitleEn": "Tech must win hearts: APEC Secretariat chief on innovation for people",
+  "documentIssuers": [
+    "The People's Government of Futian District - APEC section (bylined Shenzhen Daily)"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：The People's Government of Futian District - APEC section (bylined Shenzhen Daily)（《Tech must win hearts: APEC Secretariat chief on innovation for people》，https://www.szft.gov.cn/en/apec/news/content/post_12778893.html）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。",
+  "isBasedOn": [
+    "https://www.szft.gov.cn/en/apec/news/content/post_12778893.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12766382.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12932313.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12778837.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12966008.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12767781.html"
+  ],
+  "evidence": [
+    {
+      "fact": "“Tech for People”南山日活动（2026-05-06）",
+      "anchor": "Eduardo Pedrosa, executive director of the Asia-Pacific Economic Cooperation (APEC) Secretariat, attended the APEC China 2026 “Tech for People” Nanshan Day on May 6 during his multi-day visit to Shenzhen."
+    },
+    {
+      "fact": "第27届 PPSTI 会议在广州举行（2026-02-01）",
+      "anchor": "the 27th APEC Policy Partnership on Science, Technology and Innovation (PPSTI) Meeting was successfully convened in Guangzhou on February 1, 2026."
+    },
+    {
+      "fact": "TELCA 低碳技术研讨会（龙华，2026-09-02 至 09-04）",
+      "anchor": "The Seminar on APEC Technologies Empower Low Carbon Action (TELCA): Roadmaps, Accessibility, and Partnership opened in Longhua District this morning."
+    }
+  ],
+  "notes": [
+    "This entry is an aggregate index of APEC science/technology/digital agenda activities; municipal science and technology department primary sources were not confirmed in this batch.",
+    "The source page was published on 2026-05-13."
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "АТЭС технологии для людей",
+    "APEC tecnología para las personas",
+    "أبيك التقنية للناس",
+    "APEC Tech for People Shenzhen"
+  ]
+}

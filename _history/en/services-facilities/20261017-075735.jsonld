@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "en",
+  "identifier": "howto:en:apec:services-facilities",
+  "name": "APEC Service Facilities and Convenience Measures (One-Stop Service Centre / Smart Translators / Payment Service Centre / Multilingual Signage)",
+  "description": "Shenzhen ports have built service facilities and convenience measures for people travelling in connection with APEC:one-stop service centres for foreign nationals have been completed and opened at Shenzhen Airport and Shenzhen Bay Port;25 smart translators covering 153 languages have been deployed for barrier-free communication;an overseas visitor payment service centre has been launched,equipped with foreign-currency ATMs and exchange devices.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "One-stop service centres for foreign nationals: completed and opened at Shenzhen Airport and Shenzhen Bay Port, providing one-stop services for foreign nationals."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Smart translation: 25 smart translators covering 153 languages have been deployed for barrier-free communication."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Payment convenience: with a focus on building a \"citywide payment demonstration area\", an overseas visitor payment service centre has been opened, equipped with foreign-currency ATMs and exchange devices, and multilingual payment guides are provided to precisely address the pain points of foreign visitors' spending."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Multilingual signage: ports across the city have updated 7,500 multilingual signs of various kinds and carry out regular inspections to correct mistranslations and damaged facilities."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Border-clearance enquiry and guidance: an APEC image ambassador wearing a sash is stationed at port enquiry desks to proactively provide border-clearance liaison and guidance to international travellers; Shenzhen Bay Port has signage, pointer signs and bilingual guide maps in Chinese, English, Japanese and Korean."
+    }
+  ],
+  "tool": [],
+  "totalTime": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "estimatedCost": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12957411.html",
+  "datePublished": "2026-08-28",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12957411.html",
+  "documentTitle": "Shenzhen Ports Set Sights on New APEC Opportunities to Build a Core Hub of Greater Bay Area Opening-Up",
+  "documentTitleEn": "Shenzhen Ports Set Sights on New APEC Opportunities to Build a Core Hub of Greater Bay Area Opening-Up",
+  "documentIssuers": [
+    "Port Office of the Shenzhen Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Port Office of the Shenzhen Municipal People's Government (\"Shenzhen Ports Set Sights on New APEC Opportunities to Build a Core Hub of Greater Bay Area Opening-Up\", https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12957411.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "Departure tax refund convenience: Shenzhen has 6 tax-refund ports and more than 2,500 tax-refund stores, making it the city with the largest number and most complete types of departure tax-refund ports in China; it has launched China's first \"one invoice, one bag, one code\" departure tax-refund model.",
+    "Port facilities: 5G networks, public Wi-Fi and convenience charging piles have been improved citywide; smoke-free ports and child-friendly ports are being developed, and gaps in barrier-free facilities are being addressed.",
+    "See also: the APEC dedicated channel and four-language signage at Shenzhen Bay Port https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12732041.html"
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12957411.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "unverified",
+  "isRelatedTo": [
+    {
+      "@id": "howto:cn:apec:dedicated-channel"
+    }
+  ]
+}

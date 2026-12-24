@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shanghai-profile:city-profile-intro",
+  "name": "Shanghai Overview",
+  "alternateName": "上海市情概况",
+  "description": "Shanghai's culture and tourism authorities are advancing urban micro-renewal to build high-quality small-scale cultural and tourism spaces fully integrated into residents' 15-minute life circle. Dozens of such \"community scenic spots\" have emerged. The Pudong intangible cultural heritage experience centre covers over 350 square metres and showcases 93 heritage items at various levels; the Pengpu photography gallery grew out of a farmers' photography group founded in 1982. By 2030, the number of community scenic spots will exceed 100, weaving a denser small-scale cultural and tourism network.",
+  "text": [
+    "Relying on a series of urban micro-renewal initiatives, Shanghai is continuously building high-quality small-scale cultural and tourism spaces, fully integrating them into residents' 15-minute life circle, so that cultural leisure, sightseeing and social consumption become part of everyday life.",
+    "Xu Jun, director of the Resources Development Division of the Shanghai Municipal Culture and Tourism Bureau, revealed that with sustained urban renewal and the cultivation of cultural and tourism spaces, by 2030 the number of community scenic spots in Shanghai will reach over 100, weaving a dense small-scale cultural and tourism network across the city and building a metropolitan major tourist area where scenery is everywhere, travel is convenient at all times, and hosts and visitors share alike."
+  ],
+  "datePublished": "2026-11-25",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.shanghai.gov.cn/nw4411/20261125/bc7079f956904d5eb112f87cf5219b2f.html",
+  "sourceEn": "https://www.shanghai.gov.cn/nw4411/20261125/bc7079f956904d5eb112f87cf5219b2f.html",
+  "isBasedOn": "https://www.shanghai.gov.cn/nw4411/20261125/bc7079f956904d5eb112f87cf5219b2f.html",
+  "documentTitle": "上海持续打造高品质小微文旅空间 全面融入居民“15分钟生活圈” 身在“社区景点” 读懂城市烟火",
+  "documentTitleEn": "Shanghai Builds High-Quality Small-Scale Cultural and Tourism Spaces Fully Integrated into Residents' 15-Minute Life Circle",
+  "documentIssuers": [
+    "上海市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：上海市人民政府（《上海持续打造高品质小微文旅空间 全面融入居民“15分钟生活圈” 身在“社区景点” 读懂城市烟火》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.shanghai.gov.cn/nw4411/20261125/bc7079f956904d5eb112f87cf5219b2f.html",
+      "name": "上海持续打造高品质小微文旅空间 全面融入居民“15分钟生活圈” 身在“社区景点” 读懂城市烟火"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shanghai-profile/city-profile-intro.jsonld",
+      "name": "Shanghai Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

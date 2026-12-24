@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:ns-services",
+  "name": "Government Services of Nanshan District, Shenzhen",
+  "alternateName": "深圳市南山区政务服务",
+  "description": "Nanshan District's government services are organised by theme, audience and scenario.Thematic services cover six categories: education, medical care, public culture, science and technology innovation, housing and employment.Personal services are grouped by life events covering education, work, marriage, daily life and elderly care.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Nanshan District Government Service Centre",
+    "telephone": "0755-86975095",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shenzhen Bay Sports Centre, No.3001 Binhai Boulevard Auxiliary Road",
+      "addressLocality": "Nanshan District, Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Thematic services",
+      "value": "Education, medical care, public culture, science and technology innovation, housing, employment"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Enterprise services",
+      "value": "Business environment, one-stop enterprise establishment, funding applications, science and technology innovation, Internet Plus government services, Caiqitong"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Government Service Centre",
+      "value": "Shenzhen Bay Sports Centre, No.3001 Binhai Boulevard Auxiliary Road; 0755-86975095"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Innovation Plaza Hall",
+      "value": "3/F, Block A1, Building 9, Shenzhen Bay Technology and Ecology Park, No.3609 Baishi Road; 0755-26923005"
+    }
+  ],
+  "source": "https://www.szns.gov.cn/bsfw/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szns.gov.cn/bsfw/index.html",
+  "documentTitle": "政务服务",
+  "documentTitleEn": "Government Services of Nanshan District",
+  "documentIssuers": [
+    "General Office of the People's Government of Nanshan District, Shenzhen",
+    "Government Services and Data Administration Bureau of Nanshan District"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the People's Government of Nanshan District, Shenzhen ('政务服务' https://www.szns.gov.cn/bsfw/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Service names and the addresses and telephone numbers of the government service centres are rendered verbatim from the source page."
+  ],
+  "isBasedOn": "https://www.szns.gov.cn/bsfw/index.html",
+  "datePublishedBasis": "not-stated"
+}

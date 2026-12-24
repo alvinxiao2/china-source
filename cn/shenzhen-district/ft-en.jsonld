@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:ft-en",
+  "name": "福田区（英文城市门户）",
+  "alternateName": "English - Futian Government Online",
+  "description": "深圳市福田区人民政府面向外籍人士的官方英文门户。门户按 Home（首页）、About Futian（走进福田）、Govt.（政府）、News（新闻）、Services（服务）、Business（商务）、Travel（观光）、Contact Us（联系我们）组织内容，首页另设 Latest news（最新动态）、Expats（外籍人士）、What's On（活动预告）、Photos & Videos（图片与视频）板块。页脚服务入口含 Transportation（交通）、Hospitals（医院）、Schools（学校）、Visa（签证）、Checkpoints（口岸）、Residence（居住）、Hotlines（热线）、Volunteers（志愿者）。门户列出的国际友好城区为 Oakville、Gangnam District、Togliatti、Issy、Iiyama、Apulia。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市福田区人民政府",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市福田区福民路123号1409室",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "门户栏目",
+      "value": "Home、About Futian、Govt.、News、Services、Business、Travel、Contact Us"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "页脚服务入口",
+      "value": "Transportation、Hospitals、Schools、Visa、Checkpoints、Residence、Hotlines、Volunteers"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "国际友好城区",
+      "value": "Oakville、Gangnam District、Togliatti、Issy、Iiyama、Apulia"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "主办单位",
+      "value": "深圳市福田区人民政府办公室"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "网址",
+      "value": "https://www.szft.gov.cn/en/"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/en/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szft.gov.cn/",
+  "documentTitle": "English-福田政府在线",
+  "documentTitleEn": "English - Futian Government Online",
+  "documentIssuers": [
+    "深圳市福田区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市福田区人民政府办公室（《English-福田政府在线》 https://www.szft.gov.cn/en/）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "源页为福田区政府官方英文门户首页；栏目与服务入口名称照源页英文逐字转写，中文为自译；页面未标注发布/更新日期。"
+  ],
+  "isBasedOn": "https://www.szft.gov.cn/en/",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szft.gov.cn/en/",
+      "name": "English-福田政府在线"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ft-en.jsonld",
+      "name": "福田区（英文城市门户）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

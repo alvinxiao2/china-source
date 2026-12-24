@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:apec:district-apec-activities-2026",
+  "name": "Shenzhen District Activities and Public Participation for APEC 2026",
+  "alternateName": "深圳各区迎 APEC 活动与市民参与（2026）",
+  "description": "An aggregate list of district activities and public participation in Shenzhen for APEC: Pingshan District's \"Welcoming APEC: Shenzhen Pingshan in Action\"; Longhua District's \"APEC 'China Year' - Let the World See Longhua\"; the Dapeng New District Party Working Committee (enlarged) meeting taking the APEC opportunity for high-quality development; the Futian District APEC Blue Citizen Community event; the Yantian District Haishan Subdistrict \"Welcome APEC and Celebrate National Day\" nail-art handicraft activity; and the Bao'an District special fund application for publicity, culture and sports.",
+  "numberOfItems": 7,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Pingshan District \"Welcoming APEC: Shenzhen Pingshan in Action\" 2026-10-10"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Longhua District Development and Reform Bureau \"APEC 'China Year' - Let the World See Longhua\" 2026-08-13"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Longhua District Party Committee Office \"APEC 'China Year' - Let the World See Longhua\" 2026-08-11"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Futian District \"APEC Blue Citizen Community event opens in Futian\" 2026-07-15"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Yantian District Haishan Subdistrict \"Welcome APEC and Celebrate National Day\" nail-art handicraft activity 2026-10-08"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Dapeng New District Party Working Committee (enlarged) meeting (APEC opportunity) 2026-02-24"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Bao'an District publicity, culture and sports development special fund 2026 annual project application 2026-01-07"
+    }
+  ],
+  "source": "https://www.szpsq.gov.cn/zwgk/mtbd/content/post_13013106.html",
+  "sourceEn": "https://www.szpsq.gov.cn/zwgk/mtbd/content/post_13013106.html",
+  "datePublished": "2026-10-10",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "documentTitle": "喜迎APEC，深圳坪山在行动",
+  "documentTitleEn": "Welcoming APEC: Shenzhen Pingshan in Action",
+  "documentIssuers": [
+    "The People's Government of Pingshan District, Shenzhen (深圳市坪山区人民政府)"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：The People's Government of Pingshan District, Shenzhen (深圳市坪山区人民政府)（《喜迎APEC，深圳坪山在行动》，https://www.szpsq.gov.cn/zwgk/mtbd/content/post_13013106.html）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。",
+  "isBasedOn": [
+    "https://www.szpsq.gov.cn/zwgk/mtbd/content/post_13013106.html",
+    "https://www.szlhq.gov.cn/bmxxgk/fzhggjtjj/dtxx_124181/gzdt_124182/content/post_12934557.html",
+    "https://www.szlhq.gov.cn/bmxxgk/qwzfb/dtxx_124122/gzdt_124123/content/post_12931555.html",
+    "https://www.szft.gov.cn/xxgk/ztbd/yshj/yszx/content/post_12911340.html",
+    "https://www.yantian.gov.cn/ythsjdb/gkmlpt/content/13/13008/post_13008907.html",
+    "https://www.dpxq.gov.cn/dpzhbgs/gkmlpt/content/12/12654/post_12654380.html",
+    "https://www.baoan.gov.cn/gkmlpt/content/12/12589/post_12589905.html"
+  ],
+  "evidence": [
+    {
+      "fact": "坪山区迎 APEC 行动（2026-10-10）",
+      "anchor": "今年是APEC“中国年”，作为深圳先进制造业集聚区，坪山区抢抓APEC机遇，把大会视为链接亚太市场，提升开放能级的重要窗口。"
+    },
+    {
+      "fact": "盐田区海山街道“迎APEC·庆国庆”钉子画手工活动（2026-10-08）",
+      "anchor": "为热烈庆祝新中国成立77周年……近日，海山鹏湾社区组织30多名儿童青少年开展“迎APEC·庆国庆”钉子画手工活动。"
+    },
+    {
+      "fact": "福田区 APEC 蓝色市民社区活动（2026-07-15 开幕）",
+      "anchor": "今日（7月15日），“APEC蓝色市民社区暑期学校：珊瑚礁生态系统保护与海洋经济社区发展”在深圳福田开幕。"
+    }
+  ],
+  "notes": [
+    "This entry is an aggregate index of district activities welcoming APEC in Shenzhen; no related entry was found for the Shenshan Special Cooperation Zone in this batch.",
+    "The source page (Pingshan) was published on 2026-10-10."
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "мероприятия районов АТЭС",
+    "actividades distritales APEC",
+    "أنشطة المناطق أبيك",
+    "Shenzhen district APEC activities"
+  ]
+}

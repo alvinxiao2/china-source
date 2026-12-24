@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-profile:reform-pilot-achievements",
+  "name": "Shenzhen's Comprehensive Reform Pilot: 48 Experiences Promoted Nationwide",
+  "description": "In recent years,the National Development and Reform Commission (NDRC) has promoted to the whole country,in three batches,48 experiences and measures formed by Shenzhen's comprehensive reform pilot. Strengthening business-environment reform,Shenzhen iterates annual work plans for optimizing the business environment in line with market-oriented,law-based and internationalized approaches and World Bank assessment standards.",
+  "text": [
+    "On June 12, at a press conference held by the State Council Information Office, the NDRC fully affirmed the effectiveness of Shenzhen's comprehensive reform pilot, stating that Shenzhen had made breakthroughs in key fields and links, formed a number of important reform and innovation achievements, and played an important leading and exemplary role in further deepening reform and opening up nationwide.",
+    "Strengthening business-environment reform, Shenzhen iterates annual work plans for optimizing the business environment in line with market-oriented, law-based and internationalized approaches and World Bank assessment standards, introducing measures such as \"virtual parks,\" \"soaring loans\" and \"park loans.\" At present, Shenzhen has 4.487 million business entities, 586 listed companies at home and abroad, and more than 25,000 national high-tech enterprises.",
+    "In recent years, the NDRC has promoted to the whole country, in three batches, 48 experiences and measures formed by Shenzhen's comprehensive reform pilot, requiring localities to apply these effective measures and useful experiences to solve practical problems in economic and social development."
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Reform pilot experiences promoted",
+      "value": "3 batches, 48 typical experiences issued by the NDRC for nationwide promotion"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Business entities",
+      "value": "4.487 million"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Listed companies at home and abroad",
+      "value": "586"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "National high-tech enterprises",
+      "value": "more than 25,000"
+    }
+  ],
+  "datePublished": "2025-07-14",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12277068.html",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12277068.html",
+  "documentTitle": "Shenzhen's Comprehensive Reform Pilot: 48 Experiences Promoted Nationwide",
+  "documentTitleEn": "Shenzhen's Comprehensive Reform Pilot: 48 Experiences Promoted Nationwide",
+  "documentIssuers": [
+    "Shenzhen Special Zone Daily"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Special Zone Daily (\"Shenzhen's Comprehensive Reform Pilot: 48 Experiences Promoted Nationwide\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12277068.html"
+}

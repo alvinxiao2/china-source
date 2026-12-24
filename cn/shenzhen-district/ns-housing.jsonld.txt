@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:ns-housing",
+  "name": "深圳市南山区住房保障服务",
+  "alternateName": "Housing Security Services of Nanshan District, Shenzhen",
+  "description": "深圳市南山区住房保障业务涵盖三类：安居型商品房（含认购申请、轮候申请、轮候信息公示）；公共租赁住房（含认租申请、轮候申请、轮候信息公示）；人才安居业务（面向杰出人才、领军人才及 I 类、II 类实用型临床医学人才等提供购房补贴或租房补贴）。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市南山区住房和建设局",
+    "telephone": "0755-26667797",
+    "email": "zjj@szns.gov.cn",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "桃园路2号区委大楼3楼",
+      "addressLocality": "深圳市南山区",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "安居型商品房",
+      "value": "认购申请、轮候申请、轮候信息公示"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公共租赁住房",
+      "value": "认租申请、轮候申请、轮候信息公示"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "人才安居",
+      "value": "杰出人才、领军人才、I 类和 II 类实用型临床医学人才；购房补贴/租房补贴"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "住房和建设局",
+      "value": "桃园路2号区委大楼3楼；0755-26667797；zjj@szns.gov.cn；统一社会信用代码 440300007542160"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "住宅保障中心",
+      "value": "常兴路162号；0755-26493866、0755-26493018"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "人才安居公司",
+      "value": "创智云城A5栋B座一楼大堂；0755-26416724"
+    }
+  ],
+  "source": "https://www.szns.gov.cn/bsfw/ztfw/zflyfwzt/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szns.gov.cn/bsfw/ztfw/zflyfwzt/index.html",
+  "documentTitle": "住房服务",
+  "documentTitleEn": "Housing Services of Nanshan District",
+  "documentIssuers": [
+    "深圳市南山区人民政府办公室",
+    "深圳市南山区政务服务和数据管理局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市南山区人民政府办公室、深圳市南山区政务服务和数据管理局（《住房服务》 https://www.szns.gov.cn/bsfw/ztfw/zflyfwzt/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "住房保障业务类型、服务机构地址、联系电话、邮箱与统一社会信用代码取自南山区政府「主题服务 > 住房服务」页，逐字转写。",
+    "政策文件标题照源页转写（源页未标注印发日期）。"
+  ],
+  "isBasedOn": "https://www.szns.gov.cn/bsfw/ztfw/zflyfwzt/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szns.gov.cn/bsfw/ztfw/zflyfwzt/index.html",
+      "name": "住房服务"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ns-housing.jsonld",
+      "name": "深圳市南山区住房保障服务"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

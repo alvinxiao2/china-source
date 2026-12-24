@@ -1,0 +1,216 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:hunan-massacres-list",
+  "name": "侵华日军在湖南制造的惨案名录（部分）",
+  "description": "抗日战争纪念网《侵华日军暴行总实录（五）——湖南》一文所列日军在湖南制造的惨案，按该文小标题逐案收录，共 8 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是湖南全省的完整统计。",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "长沙惨案",
+      "item": {
+        "@type": "Event",
+        "name": "长沙惨案",
+        "startDate": "1944年6月19日-1945年9月",
+        "location": {
+          "@type": "Place",
+          "name": "长沙市"
+        },
+        "description": "1944年6月，日军以20万之众再次进攻长沙，6月19日全市尽陷日军之手，至1945年9月光复，其间死亡68147人，受伤146224人。此前1937年11月24日起长沙即遭日机长期轰炸，1938年8月17日日机18架空袭，一次投弹百余枚，毁民房300余幢，炸伤800余人。",
+        "casualties": "死亡68147人，受伤146224人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "日机轰炸湖南大学",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸湖南大学",
+        "startDate": "1938年4月10日",
+        "location": {
+          "@type": "Place",
+          "name": "长沙岳麓山湖南大学"
+        },
+        "description": "1938年4月10日下午2时许，日机27架空袭长沙，于岳麓山湖南大学一带投弹30余枚，其中燃烧弹10余枚；炸死38人，伤20余人，校图书馆被炸毁，科学馆被毁三分之二。",
+        "casualties": "炸死38人，伤20余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "株洲防空洞惨案",
+      "item": {
+        "@type": "Event",
+        "name": "株洲防空洞惨案",
+        "startDate": "1941年7月",
+        "location": {
+          "@type": "Place",
+          "name": "株洲火车北站"
+        },
+        "description": "1941年7月，日机一批轰炸火车北站，投弹近100枚，炸塌车站防空洞一座，洞中男女者幼300多人全部遇难。",
+        "casualties": "洞中300多人全部遇难"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "衡阳大轰炸",
+      "item": {
+        "@type": "Event",
+        "name": "衡阳大轰炸",
+        "startDate": "1939年4月6日",
+        "location": {
+          "@type": "Place",
+          "name": "衡阳"
+        },
+        "description": "1939年4月6日，日机18架侵入衡阳上空，在万寿宫、太子码头、南正街、铁炉门、东华门、司前街、北正街、下长街卡路巷等处投下大量炸弹和燃烧弹，全市顿成火海；后据调查，这次大轰炸炸死炸伤居民近万人，炸毁房屋约500栋，其中工厂、商店约200家。",
+        "casualties": "炸死炸伤居民近万人，炸毁房屋约500栋"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "益阳“一一·三惨案”",
+      "item": {
+        "@type": "Event",
+        "name": "益阳“一一·三惨案”",
+        "startDate": "1941年11月3日",
+        "location": {
+          "@type": "Place",
+          "name": "益阳城区"
+        },
+        "description": "1941年11月3日下午1时，日机10架突然临空，在城区将军庙、熊家坪、木瓜园、鄂城义山、白骨塔一带低飞盘旋，疯狂投弹，房屋倒塌，尸横遍野，有尸、可查者1300多具，伤残不计其数，史称“一一·三惨案”。",
+        "casualties": "有尸、可查者1300多具"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "宁乡屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "宁乡屠杀",
+        "startDate": "1938年9月6日-1944年6月",
+        "location": {
+          "@type": "Place",
+          "name": "宁乡县"
+        },
+        "description": "自1938年9月6日宁乡始遭日机轰炸，至1944年6月，日机空袭宁乡达64架次，投弹221枚，炸死105人，炸伤197人；1944年6月14日日军第十一军入侵宁乡，7月29日日军第十军800余人攻入县城，据全县不完全统计，3451人被杀害，73231人受伤，62460人被掳。",
+        "casualties": "3451人被杀害，73231人受伤"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "岳阳新墙河施放毒气",
+      "item": {
+        "@type": "Event",
+        "name": "岳阳新墙河施放毒气",
+        "startDate": "1939年9月19日-1939年10月上旬",
+        "location": {
+          "@type": "Place",
+          "name": "岳阳新墙河"
+        },
+        "description": "1939年9月19日1时30分，日军第六师团向新墙河守军阵地施放毒气烟幕；23日4时，日军向新墙西之王街坊七步塘守军第十二团阵地施放毒气烟幕，守军400余名中毒死亡；10月上旬，日军利用东北风向守军阵地放射“赤筒”及特殊瓦斯一万个，毒死守军700余人。",
+        "casualties": "守军400余名中毒死亡，毒死守军700余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "南岳暴行",
+      "item": {
+        "@type": "Event",
+        "name": "南岳暴行",
+        "startDate": "1944年农历五月初-1945年9月",
+        "location": {
+          "@type": "Place",
+          "name": "南岳"
+        },
+        "description": "1944年农历五月初南岳沦陷，日军第六方面军司令长官冈村宁次将指挥部移设南岳白龙潭；9月8日日军偷袭上封寺，俊修和尚惨遭杀害；日军还拆毁省立工业专科学校、中山堂、省立南岳图书馆等建筑，1945年8月末9月初日本已宣布投降后仍继续大破坏；日军在南岳一带枪杀无辜百姓在百人以上。",
+        "casualties": "枪杀无辜百姓在百人以上"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45371.html",
+  "datePublished": "2017-02-12",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45371.html",
+  "documentTitle": "侵华日军暴行总实录（五）——湖南",
+  "documentTitleEn": "Complete Record of Japanese Atrocities in China (Part 5) — Hunan",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本篇为《侵华日军暴行总录》湖南部分，仅采用本页一文，未跨源拼接。",
+    "原文多处存在OCR错字（如“19％年”“17D3架”“1945年9月：日光复”），数字按硬约束照原文串写，未做任何换算或订正。",
+    "“日机轰炸株洲的暴行”“日机轰炸衡阳的暴行”等节为多次轰炸的合并叙述，本表只取其中日期、地点、数字均可对应的个案，不另立合计条目。"
+  ],
+  "evidence": [
+    {
+      "anchor": "其间死亡68147人，受伤146224人"
+    },
+    {
+      "anchor": "炸死38人，伤20余人"
+    },
+    {
+      "anchor": "洞中男女者幼300多人全部遇难"
+    },
+    {
+      "anchor": "炸死炸伤居民近万人，炸毁房屋约500栋"
+    },
+    {
+      "anchor": "有尸、可查者1300多具"
+    },
+    {
+      "anchor": "3451人被杀害，73231人受伤"
+    },
+    {
+      "anchor": "守军400余名中毒死亡"
+    },
+    {
+      "anchor": "毒死守军700余人"
+    },
+    {
+      "anchor": "枪杀无辜百姓在百人以上"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《侵华日军暴行总实录（五）——湖南》（2017-02-12）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45371.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45371.html",
+      "name": "侵华日军暴行总实录（五）——湖南"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/hunan-massacres-list.jsonld",
+      "name": "侵华日军在湖南制造的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

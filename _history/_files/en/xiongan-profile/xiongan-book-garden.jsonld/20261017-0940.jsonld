@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:xiongan-profile:xiongan-book-garden",
+  "name": "Xiongan Book Garden",
+  "alternateName": "雄安书苑",
+  "description": "The \"Xiongan Book Garden\" section of the official Xiongan website,a round-up of book publishing and reading news,including Gu Gong scholar Zhu Yong's new book \"From Hometown to the Forbidden City\" (2025-04-17),\"Determined to Overtake:China's Plan for Intelligent Connected Vehicles\" (2025-03-25),\"100 Questions on Studying the Outline for Building an Education Power (2024-2035)\" (2025-03-13),\"China in Qinshan\" (2024-12-25).",
+  "numberOfItems": 12,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Palace Museum Scholar Zhu Yong's New Work 'From Hometown to the Palace Museum' Is Published",
+      "description": "2025-04-17"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "'Aiming to Overtake: China's Solution for Intelligent Connected Vehicles' Launched in Beijing",
+      "description": "2025-03-25"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "'100 Questions on the Outline for Building a Strong Education Nation (2024-2035)' Published and Distributed",
+      "description": "2025-03-13"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Telling Red Stories: 'Century Pioneers' and 'Young People Talk about Red Relics' Published",
+      "description": "2025-02-08"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Biography of a 'National Heavy Weapon': the Long-Form Reportage 'China in Mount Qin' Published",
+      "description": "2024-12-25"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Little Feet Walk Xiongan",
+      "description": "2024-12-03"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "'Innovation-Driven Entrepreneurship Book Series' Launch Event Held",
+      "description": "2024-11-28"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "'A Brief History of the New China Economy (1949-2024)' Published and Distributed",
+      "description": "2024-10-31"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "'Design Research Theory' Book Series: Inspiring Multiple Creative Powers in Design Practice",
+      "description": "2024-10-10"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Book Launch for 'Keywords for the Protection and Inheritance of Beijing's Central Axis (Chinese-English)' Held in Beijing",
+      "description": "2024-08-13"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "'Book Series on the History of the CPC National Congresses (Volume 1)' Published and Distributed",
+      "description": "2024-04-18"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Cultural Xijiu: 'Understanding Xijiu Here' Published",
+      "description": "2024-02-08"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/info/xasy.htm",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.xiongan.gov.cn/info/xasy.htm",
+  "documentTitle": "雄安书苑",
+  "documentTitleEn": "Xiongan Book Garden",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"雄安书苑\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "Data taken from the \"Xiongan Book Garden\" section page of the official Xiongan website (https://www.xiongan.gov.cn/info/xasy.htm); entry names and dates are transcribed verbatim."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area, Hebei"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Books covered",
+      "value": "\"From Hometown to the Forbidden City\", \"Determined to Overtake\", \"100 Questions on Building an Education Power\", \"China in Qinshan\", \"A Brief Economic History of New China (1949-2024)\", \"Keywords for Beijing's Central Axis\""
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/info/xasy.htm",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "identifier": "creativework:en:culture-tourism:global-tourism-destination-city",
+  "inLanguage": "en",
+  "name": "Shenzhen Accelerates Building a World-Class City for Sightseeing, Leisure and Vacation",
+  "description": "Released by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports on 2025-12-25.In 2024 Shenzhen received 2.4167 million inbound foreign tourists, up 87.5% year on year; in the first three quarters of 2025 it received 2.2020 million inbound foreign tourists, maintaining 65.5% high growth, with tourism revenue of USD 1.903 billion.",
+  "source": "https://wtl.sz.gov.cn/gkmlpt/content/12/12567/post_12567969.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://wtl.sz.gov.cn/gkmlpt/content/12/12567/post_12567969.html",
+  "documentTitle": "深圳加快打造世界级观光旅游和休闲度假目的地城市",
+  "documentTitleEn": "Shenzhen Accelerates Building a World-Class City for Sightseeing, Leisure and Vacation",
+  "alternateName": "深圳加快打造世界级观光旅游和休闲度假目的地城市",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. Government information disclosure page of the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (index No. 11440300695587927L/2025-00677, date of completion/release 2025-12-25). The text states that 2025 saw \"50 thematic premium tourism routes added\" without itemising the route names, so this record is typed as CreativeWork (no route enumeration)."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"深圳加快打造世界级观光旅游和休闲度假目的地城市\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "In the first three quarters of 2025, Shenzhen received 2.2020 million inbound foreign tourists, maintaining high growth of 65.5%, with tourism revenue of USD 1.903 billion",
+      "anchor": "2025年前三季度，深圳全市接待入境外国游客220.20万人次，继续保持65.5%的高位增长，旅游收入19.03亿美元。"
+    }
+  ],
+  "isBasedOn": "https://wtl.sz.gov.cn/gkmlpt/content/12/12567/post_12567969.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wtl.sz.gov.cn/gkmlpt/content/12/12567/post_12567969.html",
+      "name": "深圳加快打造世界级观光旅游和休闲度假目的地城市"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/global-tourism-destination-city.jsonld",
+      "name": "Shenzhen Accelerates Building a World-Class City for Sightseeing, Leisure and Vacation"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

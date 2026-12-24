@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:culture-tourism:nanshan-camping-sites",
+  "inLanguage": "en",
+  "name": "Free Camping Sites in Nanshan District",
+  "description": "This record lists the free camping sites recommended by the \"Ecological Nanshan\" section of the Nanshan District Government website: Dashahe Park, Shenzhen Bay Park, Qianwan Park and Qianhai Stone Park, all free of charge.",
+  "numberOfItems": 4,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Dashahe Park: 6:00-23:00, No. 8228 Beihuan Boulevard, Nanshan District, Shenzhen; Metro Line 7, Zhuguang Station exit D, 1.3 km walk; buses to Dashahe Park stop and Songpingshan stop; by car navigate to the Dashahe Park car park (few spaces)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Shenzhen Bay Park: 6:00-23:00, Binhai Boulevard, Nanshan District, Shenzhen; Metro Line 13, \"Shenzhen Bay Port\" Station exit A; by car a parking space must be reserved in advance."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Qianwan Park: Qianwan River (Qianhai); Metro Line 5, \"Qianwan Park\" Station exit A, about 700 m walk."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Qianhai Stone Park: picnic time after 16:00; Metro Lines 5/9, \"Qianwan\" Station exit D."
+    }
+  ],
+  "source": "https://www.szns.gov.cn/mlns/stns/lc/yjns/content/post_12598221.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/lc/yjns/content/post_12598221.html",
+  "documentTitle": "Camping",
+  "documentTitleEn": "Camping",
+  "alternateName": "露营",
+  "documentIssuers": [
+    "Innovation Nanshan",
+    "Shenzhen Qianhai",
+    "Shenzhen News Network",
+    "Culture and Tourism Shenzhen"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. Camping notes: only small and medium household tents may be set up on park lawns (area less than 5 square metres, height no more than 1.5 m, no pegs); tents must not be fully enclosed so that the inside can be observed from outside; smoking, cooking or loud noise inside tents is prohibited; hammocks are harmful to trees and must not be used."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Innovation Nanshan; Shenzhen Qianhai; Shenzhen News Network; Culture and Tourism Shenzhen (\"Camping\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/lc/yjns/content/post_12598221.html",
+  "datePublishedBasis": "not-stated"
+}

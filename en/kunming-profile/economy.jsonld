@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:kunming-profile:economy",
+  "name": "Kunming Economy",
+  "alternateName": "昆明经济概况",
+  "description": "According to the Kunming Statistics Bureau's 2024 Statistical Communique on National Economic and Social Development, Kunming's gross domestic product in 2024 was 827.522 billion yuan, up 4.0% over the previous year. Value added was 33.970 billion yuan in the primary industry, up 2.8%; 244.119 billion yuan in the secondary industry, up 4.1%; and 549.433 billion yuan in the tertiary industry, up 4.0%. Year-end permanent resident population was 8.687 million, up 7,000 from the previous year-end.",
+  "text": [
+    "Of this, value added in the primary industry was 33.970 billion yuan, up 2.8%; in the secondary industry 244.119 billion yuan, up 4.1%; and in the tertiary industry 549.433 billion yuan, up 4.0%.",
+    "At year-end the city's permanent resident population was 8.687 million, up 7,000 from the previous year-end. Births during the year numbered 68,500, with a birth rate of 7.89 per thousand; deaths numbered 66,100, with a death rate of 7.61 per thousand; and the natural growth rate was 0.28 per thousand."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.km.gov.cn/c/2025-07-18/5003243.shtml",
+  "sourceEn": "https://www.km.gov.cn/c/2025-07-18/5003243.shtml",
+  "isBasedOn": "https://www.km.gov.cn/c/2025-07-18/5003243.shtml",
+  "documentTitle": "昆明市2024年国民经济和社会发展统计公报",
+  "documentTitleEn": "Kunming 2024 Statistical Communique on National Economic and Social Development",
+  "documentIssuers": [
+    "昆明市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：昆明市统计局（《昆明市2024年国民经济和社会发展统计公报》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.km.gov.cn/c/2025-07-18/5003243.shtml",
+      "name": "昆明市2024年国民经济和社会发展统计公报"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/kunming-profile/economy.jsonld",
+      "name": "Kunming Economy"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-industry:industrial-operation-bulletin-2026-08",
+  "name": "2026年1-8月深圳工业运行简况",
+  "description": "深圳市工业和信息化局2026-09-23发布（来源：深圳市统计局）。1—8月，全市规模以上工业增加值同比增长9.6%，比1—7月加快0.4个百分点。分门类看，采矿业增加值同比增长3.7%，制造业增长10.3%，电力、热力、燃气及水生产和供应业增长3.3%。",
+  "source": "https://gxj.sz.gov.cn/xxgk/xxgkml/tjsj/tjfx/content/post_12997005.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://gxj.sz.gov.cn/xxgk/xxgkml/tjsj/tjfx/content/post_12997005.html",
+  "documentTitle": "2026年1-8月深圳工业运行简况",
+  "documentTitleEn": "Brief Report on Shenzhen Industrial Operation, January-August 2026",
+  "documentIssuers": [
+    "深圳市工业和信息化局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市工业和信息化局（《2026年1-8月深圳工业运行简况》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "1—8月，全市规模以上工业增加值同比增长9.6%，比1—",
+      "anchor": "1—8月，全市规模以上工业增加值同比增长9.6%，比1—7月加快0.4个百分点"
+    },
+    {
+      "fact": "分门类看，采矿业增加值同比增长3.7%，制造业增长10.",
+      "anchor": "分门类看，采矿业增加值同比增长3.7%，制造业增长10.3%，电力、热力、燃气及水生产和供应业增长3.3%"
+    }
+  ],
+  "notes": [
+    "源页信息提供日期 2026-09-23；来源标注为“深圳市统计局”。",
+    "数字照源页逐字（同比增速、行业名称）。",
+    "相关稿件：《2026年1-8月深圳工业和信息化部分指标》（见同批 industrial-statistics-publications 栏目）。"
+  ],
+  "isBasedOn": "https://gxj.sz.gov.cn/xxgk/xxgkml/tjsj/tjfx/content/post_12997005.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://gxj.sz.gov.cn/xxgk/xxgkml/tjsj/tjfx/content/post_12997005.html",
+      "name": "2026年1-8月深圳工业运行简况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/industrial-operation-bulletin-2026-08.jsonld",
+      "name": "2026年1-8月深圳工业运行简况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

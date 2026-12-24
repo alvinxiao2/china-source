@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:fuzhou-tourism:festivals-events",
+  "name": "Fuzhou Festivals and Events",
+  "alternateName": "福州节庆活动",
+  "description": "The Fuzhou municipal government reports the launch of the 2025 Fuzhou Culture and Tourism Consumption Season, themed 'Blessed Fuzhou, Benefit for All', with the main event held at the Shangxiahang Historical and Cultural Block from April 24 to 26. In 2024 the city received over 128 million tourist visits, and total tourist spending reached 118.625 billion yuan, up 13.6% and 20.6% respectively.",
+  "text": [
+    "The main event, hosted by the Fuzhou Culture and Tourism Bureau and the Taijiang District People's Government, was held at the Shangxiahang Historical and Cultural Block from April 24 to 26.",
+    "Tourist arrivals for the year exceeded 128 million and total tourist spending reached 118.625 billion yuan, up 13.6% and 20.6% respectively over the same period of the previous year, becoming a new engine driving economic growth, employment and consumer spending in the city."
+  ],
+  "datePublished": "2025-04-25",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202504/t20250425_5009940.htm",
+  "sourceEn": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202504/t20250425_5009940.htm",
+  "isBasedOn": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202504/t20250425_5009940.htm",
+  "documentTitle": "来有福之州 享全民“惠”游",
+  "documentTitleEn": "Come to Fuzhou and Enjoy a 'Beneficial' Tour for All",
+  "documentIssuers": [
+    "福州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：福州市人民政府（《来有福之州 享全民“惠”游》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202504/t20250425_5009940.htm",
+      "name": "来有福之州 享全民“惠”游"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/fuzhou-tourism/festivals-events.jsonld",
+      "name": "Fuzhou Festivals and Events"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

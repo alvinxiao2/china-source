@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-policy:service-industry-expansion-interpretation",
+  "name": "Policy Interpretation: Ulanqab City's Work Plan for Expanding and Upgrading the Service Industry",
+  "alternateName": "政策解读：乌兰察布市推进服务业扩能提质工作方案",
+  "description": "Published by the Development and Reform Commission of Ulanqab City in July 2026 as the policy interpretation of Ulanqab City's Work Plan for Expanding and Upgrading the Service Industry. Implementing the State Council's Opinions on Promoting the Expansion and Quality Improvement of the Service Industry and the autonomous region's Implementation Plan,the Work Plan has four parts,covering producer services,consumer services,the digital,intelligent,standardized.",
+  "text": [
+    "Policy Interpretation: Ulanqab City's Work Plan for Expanding and Upgrading the Service Industry (Development and Reform Commission of Ulanqab City, July 10, 2026)",
+    "The Work Plan has four parts, covering producer services, consumer services, the digital, intelligent, standardized, integrated and internationalized development of the service industry, and the policy safeguard system, forming a systematic and complete work framework."
+  ],
+  "datePublished": "2026-07-10",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/zcjd/1993097.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zcjd/1993097.html",
+  "documentTitle": "政策解读：乌兰察布市推进服务业扩能提质工作方案",
+  "documentTitleEn": "Policy Interpretation: Ulanqab City's Work Plan for Expanding and Upgrading the Service Industry",
+  "documentIssuers": [
+    "Development and Reform Commission of Ulanqab City"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Development and Reform Commission of Ulanqab City (\"政策解读：乌兰察布市推进服务业扩能提质工作方案\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "在此背景下，制定《乌兰察布市推进服务业扩能提质工作方案》",
+      "anchor": "在此背景下，制定《乌兰察布市推进服务业扩能提质工作方案》（以下简称《工作方案》），既是落实上级决策部署的应有担当，也是破解本市服务业发展瓶颈、推动高质量发展的现实需要"
+    }
+  ],
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/zcjd/1993097.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/zcjd/1993097.html",
+      "name": "政策解读：乌兰察布市推进服务业扩能提质工作方案"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-policy/service-industry-expansion-interpretation.jsonld",
+      "name": "Policy Interpretation: Ulanqab City's Work Plan for Expanding and Upgrading the Service Industry"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

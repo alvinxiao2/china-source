@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:ssq-dongtai",
+  "name": "Government News of the Shenzhen-Shanwei Special Cooperation Zone",
+  "alternateName": "深圳市深汕特别合作区政务动态",
+  "description": "The government news section of the Shenzhen-Shanwei Special Cooperation Zone gathers recent governance and livelihood news of the zone (2026,verbatim from the source page):National Day at Bai'an,tasting the flavour of 'Jia' (2026-10-08);supplies delivered and first aid taught,a paired-support donation event held in Shenshan (2026-09-30);the Ebu power supply building of the Shenshan Power Supply Bureau officially put into operation (2026-09-23);.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Shenzhen-Shanwei Special Cooperation Zone"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Sample item",
+      "value": "National Day at Bai'an, tasting the flavour of 'Jia' (2026-10-08)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sample item",
+      "value": "Ebu power supply building of the Shenshan Power Supply Bureau put into operation (2026-09-23)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sample item",
+      "value": "Key progress in Shenshan railway construction (2026-08-26)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sample item",
+      "value": "18th Shenzhen Innovation and Entrepreneurship Competition Shenshan preliminary round concludes, 43 projects advance (2026-08-12)"
+    }
+  ],
+  "source": "https://www.szss.gov.cn/sstbhzq/ssw/jrss/sskx/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szss.gov.cn/sstbhzq/ssw/jrss/sskx/index.html",
+  "documentTitle": "政务动态_深汕网",
+  "documentTitleEn": "Government News - Shenzhen-Shanwei Special Cooperation Zone",
+  "documentIssuers": [
+    "Party and Government Office of the Shenzhen-Shanwei Special Cooperation Zone"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Party and Government Office of the Shenzhen-Shanwei Special Cooperation Zone ('政务动态_深汕网' https://www.szss.gov.cn/sstbhzq/ssw/jrss/sskx/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "News titles and dates are rendered verbatim from the source page."
+  ],
+  "isBasedOn": "https://www.szss.gov.cn/sstbhzq/ssw/jrss/sskx/index.html",
+  "datePublishedBasis": "not-stated"
+}

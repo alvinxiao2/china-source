@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-street:nanhu",
+  "name": "Nanhu Subdistrict Office, Luohu District, Shenzhen",
+  "alternateName": "深圳市罗湖区南湖街道办事处",
+  "description": "Nanhu Sub-district Office is an agency of the Luohu District People's Government of Shenzhen.Its offices are at the annex of Nanhua Building, Nanji Road, Luohu District, Shenzhen (Party and Government Office) and No.1122 Yanhe South Road, Luohu District, Shenzhen (Convenience Service Centre).",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Nanhu Subdistrict Office, Luohu District, Shenzhen",
+    "telephone": "0755-82172094",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Annex of Nanhua Building, Nanji Road, Luohu District, Shenzhen (Party & Government Office); No. 1122 Yanhe South Road, Luohu District, Shenzhen (Convenience Service Centre)",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Address (Party & Government Office)",
+      "value": "Annex of Nanhua Building, Nanji Road, Luohu District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Address (Convenience Service Centre)",
+      "value": "No. 1122 Yanhe South Road, Luohu District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Telephone",
+      "value": "0755-82172094 (Convenience Service Centre)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Enforcement complaints",
+      "value": "0755-82227063"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Complaint emails",
+      "value": "nhdzb@szlh.gov.cn, lhnhzzbzx@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "Mon–Fri 9:00–12:00, 14:00–18:00 (except statutory holidays)"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "罗湖区南湖街道办事处",
+  "documentTitleEn": "Nanhu Sub-district Office, Luohu District",
+  "documentIssuers": [
+    "深圳市罗湖区南湖街道办事处"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: 深圳市罗湖区南湖街道办事处 (罗湖区南湖街道办事处, https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Institution name, address, contact details, complaint channels and office hours are taken verbatim from the official \"Institutional Functions > Institutional Overview\" page; the page does not state the district area or number of communities, so they are not included."
+  ],
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+      "name": "罗湖区南湖街道办事处"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-street/nanhu.jsonld",
+      "name": "Nanhu Subdistrict Office, Luohu District, Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

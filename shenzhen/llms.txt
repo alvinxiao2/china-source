@@ -1,0 +1,215 @@
+# 深圳 · Shenzhen — China Source
+
+> 深圳官方信源结构化库（中英双语、JSON-LD、可溯源）。
+
+## 条目
+
+- /china-source/cn/shenzhen-district/ba-education-bureau.jsonld : 深圳市宝安区教育局 · EN: Education Bureau of Bao'an District, Shenzhen
+- /china-source/cn/shenzhen-district/ba-en-home.jsonld : 宝安区（英文城市门户） · EN: Bao'an District (English City Portal)
+- /china-source/cn/shenzhen-district/ba-government-services.jsonld : 宝安区政务服务 · EN: Bao'an District — Government Services
+- /china-source/cn/shenzhen-district/ba-health.jsonld : 宝安区医疗健康服务 · EN: Bao'an District — Healthcare Services
+- /china-source/cn/shenzhen-district/ba-investment.jsonld : 宝安区招商引资 · EN: Bao'an District — Investment Promotion
+- /china-source/cn/shenzhen-district/ba-jobs-training.jsonld : 宝安区培训就业 · EN: Bao'an District — Training and Employment
+- /china-source/cn/shenzhen-district/dpq-chanyejidi.jsonld : 大鹏新区产业基地 · EN: Industrial Bases in Dapeng New District
+- /china-source/cn/shenzhen-district/dpq-en-home.jsonld : 大鹏新区（英文城市门户） · EN: Dapeng New District (English City Portal)
+- /china-source/cn/shenzhen-district/dpq-home.jsonld : 深圳市大鹏新区 · EN: Dapeng New District, Shenzhen
+- /china-source/cn/shenzhen-district/dpq-jiuye.jsonld : 大鹏新区就业创业信息公开 · EN: Employment and Entrepreneurship in Dapeng New District
+- /china-source/cn/shenzhen-district/dpq-touzidongtai.jsonld : 大鹏新区投资动态 · EN: Investment Updates of Dapeng New District
+- /china-source/cn/shenzhen-district/dpq-xxgk.jsonld : 深圳市大鹏新区政府信息公开 · EN: Government Information Disclosure of Dapeng New District, Shenzhen
+- /china-source/cn/shenzhen-district/dpq-zoujin.jsonld : 大鹏新区概况 · EN: Overview of Dapeng New District
+- /china-source/cn/shenzhen-district/ft-en.jsonld : 福田区（英文城市门户） · EN: Futian District (English City Portal)
+- /china-source/cn/shenzhen-district/ft-health.jsonld : 福田区医疗卫生资源 · EN: Health and Medical Resources of Futian District
+- /china-source/cn/shenzhen-district/ft-overview.jsonld : 深圳市福田区 · EN: Futian District, Shenzhen
+- /china-source/cn/shenzhen-district/ft-services.jsonld : 福田区政务服务（办事服务） · EN: Government Services of Futian District
+- /china-source/cn/shenzhen-district/ft-zwgk.jsonld : 福田区政务公开 · EN: Government Information Disclosure of Futian District
+- /china-source/cn/shenzhen-district/gmq-en-home.jsonld : 光明区（英文城市门户） · EN: Guangming District (English City Portal)
+- /china-source/cn/shenzhen-district/gmq-home.jsonld : 深圳市光明区 · EN: Guangming District, Shenzhen
+- /china-source/cn/shenzhen-district/gmq-hukou.jsonld : 光明区户口办理 · EN: Household Registration (Hukou) Processing in Guangming District
+- /china-source/cn/shenzhen-district/guangming-culture-radio-television-tourism-sports-bureau.jsonld : 深圳市光明区文化广电旅游体育局 · EN: Culture, Radio, Television, Tourism and Sports Bureau of Guangming District, Shenzhen
+- /china-source/cn/shenzhen-district/guangming-government-services-and-data-administration.jsonld : 深圳市光明区政务服务和数据管理局 · EN: Government Services and Data Administration Bureau of Guangming District, Shenzhen
+- /china-source/cn/shenzhen-district/guangming-health-commission.jsonld : 深圳市光明区卫生健康局 · EN: Health Commission of Guangming District, Shenzhen
+- /china-source/cn/shenzhen-district/guangming-human-resources-bureau.jsonld : 深圳市光明区人力资源局 · EN: Human Resources Bureau of Guangming District, Shenzhen
+- /china-source/cn/shenzhen-district/lg-about.jsonld : 深圳市龙岗区 · EN: Longgang District, Shenzhen
+- /china-source/cn/shenzhen-district/lg-education.jsonld : 深圳市龙岗区教育局 · EN: Education Bureau of Longgang District, Shenzhen
+- /china-source/cn/shenzhen-district/lg-en-home.jsonld : 龙岗区（英文城市门户） · EN: Longgang District (English City Portal)
+- /china-source/cn/shenzhen-district/lg-government-services.jsonld : 龙岗区政务服务 · EN: Longgang District — Government Services
+- /china-source/cn/shenzhen-district/lg-health.jsonld : 深圳市龙岗区卫生健康局 · EN: Health Commission of Longgang District, Shenzhen
+- /china-source/cn/shenzhen-district/lg-investment.jsonld : 龙岗区招商引资 · EN: Longgang District — Investment Promotion
+- /china-source/cn/shenzhen-district/lh-en.jsonld : 罗湖区（英文城市门户） · EN: Luohu District (English City Portal)
+- /china-source/cn/shenzhen-district/lhq-en-home.jsonld : 龙华区（英文城市门户） · EN: Longhua District (English City Portal)
+- /china-source/cn/shenzhen-district/lhq-home.jsonld : 深圳市龙华区 · EN: Longhua District, Shenzhen
+- /china-source/cn/shenzhen-district/lhq-jiankang.jsonld : 深圳市龙华区卫生健康局 · EN: Health Commission of Longhua District, Shenzhen
+- /china-source/cn/shenzhen-district/lhq-shuzhi.jsonld : 数智龙华（龙华区情概况） · EN: Digital Longhua (District Profile)
+- /china-source/cn/shenzhen-district/lhq-touzi.jsonld : 深圳市龙华区投资促进服务中心 · EN: Investment Promotion Service Center of Longhua District, Shenzhen
+- /china-source/cn/shenzhen-district/lhq-wenlv.jsonld : 深圳市龙华区文化广电旅游体育局 · EN: Culture, Radio, Television, Tourism and Sports Bureau of Longhua District, Shenzhen
+- /china-source/cn/shenzhen-district/lhq-zhengwu.jsonld : 龙华区政务服务 · EN: Government Services of Longhua District
+- /china-source/cn/shenzhen-district/luohu-culture-radio-television-tourism-sports-bureau.jsonld : 深圳市罗湖区文化广电旅游体育局 · EN: Culture, Radio, Television, Tourism and Sports Bureau of Luohu District, Shenzhen
+- /china-source/cn/shenzhen-district/luohu-education-bureau.jsonld : 深圳市罗湖区教育局 · EN: Education Bureau of Luohu District, Shenzhen
+- /china-source/cn/shenzhen-district/luohu-government-services-and-data-administration.jsonld : 深圳市罗湖区政务服务和数据管理局 · EN: Government Services and Data Administration Bureau of Luohu District, Shenzhen
+- /china-source/cn/shenzhen-district/luohu-health-commission.jsonld : 深圳市罗湖区卫生健康局 · EN: Health Commission of Luohu District, Shenzhen
+- /china-source/cn/shenzhen-district/luohu-investment-promotion-bureau.jsonld : 深圳市罗湖区投资促进局 · EN: Investment Promotion Bureau of Luohu District, Shenzhen
+- /china-source/cn/shenzhen-district/ns-en.jsonld : 南山区（英文城市门户） · EN: Nanshan District (English City Portal)
+- /china-source/cn/shenzhen-district/ns-health.jsonld : 南山区医疗服务·辖区医疗机构名录 · EN: Medical Services of Nanshan District - Directory of Medical Institutions in the District
+- /china-source/cn/shenzhen-district/ns-housing.jsonld : 深圳市南山区住房保障服务 · EN: Housing Security Services of Nanshan District, Shenzhen
+- /china-source/cn/shenzhen-district/ns-jobs.jsonld : 深圳市南山区就业服务 · EN: Employment Services of Nanshan District, Shenzhen
+- /china-source/cn/shenzhen-district/ns-services.jsonld : 深圳市南山区政务服务 · EN: Government Services of Nanshan District, Shenzhen
+- /china-source/cn/shenzhen-district/ns-zwgk.jsonld : 深圳市南山区政务公开 · EN: Government Information Disclosure of Nanshan District, Shenzhen
+- /china-source/cn/shenzhen-district/psq-home.jsonld : 深圳市坪山区 · EN: Pingshan District, Shenzhen
+- /china-source/cn/shenzhen-district/psq-kjcx.jsonld : 深圳市坪山区科技创新 · EN: Science, Technology and Innovation of Pingshan District, Shenzhen
+- /china-source/cn/shenzhen-district/psq-zhuti.jsonld : 深圳市坪山区主题服务 · EN: Thematic Services of Pingshan District, Shenzhen
+- /china-source/cn/shenzhen-district/psq-zoujin.jsonld : 深圳市坪山区（走进坪山·坪山概况） · EN: Pingshan District, Shenzhen (About Pingshan - District Profile)
+- /china-source/cn/shenzhen-district/psq-zwgk.jsonld : 深圳市坪山区政务公开 · EN: Government Information Disclosure of Pingshan District, Shenzhen
+- /china-source/cn/shenzhen-district/ssq-chanye.jsonld : 深圳市深汕特别合作区产业 · EN: Industry of the Shenzhen-Shanwei Special Cooperation Zone
+- /china-source/cn/shenzhen-district/ssq-dongtai.jsonld : 深圳市深汕特别合作区政务动态 · EN: Government News of the Shenzhen-Shanwei Special Cooperation Zone
+- /china-source/cn/shenzhen-district/ssq-jiaoyu.jsonld : 深圳市深汕特别合作区教育服务 · EN: Education Services of the Shenzhen-Shanwei Special Cooperation Zone
+- /china-source/cn/shenzhen-district/ssq-zoujin.jsonld : 深汕特别合作区·走进深汕（区情概况） · EN: Shenshan Special Cooperation Zone - About Shenshan (District Profile)
+- /china-source/cn/shenzhen-district/ssq-zwgk.jsonld : 深圳市深汕特别合作区政务公开 · EN: Government Information Disclosure of the Shenzhen-Shanwei Special Cooperation Zone
+- /china-source/cn/shenzhen-education/after-school-training-fee-standard.jsonld : 深圳市义务教育阶段线下学科类校外培训收费标准 · EN: Shenzhen Fee Standards for Offline Off-Campus Subject-Based Training at the Compulsory Education Stage
+- /china-source/cn/shenzhen-education/china-foreign-coop-school-regulation.jsonld : 中华人民共和国中外合作办学条例（2013年修正） · EN: Regulations of the PRC on Chinese-Foreign Cooperation in Running Schools (2013 Amendment)
+- /china-source/cn/shenzhen-education/degree-application-guide.jsonld : 深圳市义务教育小一学位申请流程与报名材料 · EN: Shenzhen Compulsory-Education Primary 1 School Place Application Process and Application Materials
+- /china-source/cn/shenzhen-education/foreign-children-school-application.jsonld : 申请开办外籍人员子女学校需提交的材料 · EN: Materials Required to Apply to Establish a School for Children of Foreign Personnel
+- /china-source/cn/shenzhen-education/foreign-children-school-regulation-tender.jsonld : 《深圳经济特区外籍人员子女学校管理条例》研制项目公开招标公告 · EN: Public Tender Announcement for the Research and Drafting Project of the Regulations on the Administration of Schools for Children of Foreign Personnel of the Shenzhen Special Economic Zone
+- /china-source/cn/shenzhen-education/gaokao-registration-2026.jsonld : 深圳市2026年普通高校招生统一考试报名（含港澳台及外国侨民报考条件） · EN: Registration for the 2026 Unified National College Entrance Examination in Shenzhen (Including Eligibility for Hong Kong, Macao, Taiwan Residents and Foreign Nationals of Chinese Origin)
+- /china-source/cn/shenzhen-education/higher-education-overview.jsonld : 深圳高等教育总览 · EN: Overview
+- /china-source/cn/shenzhen-education/international-school-admission-rules.jsonld : 深圳市教育局关于做好2021年普通中小学招生入学工作的通知（外籍人员子女学校招生管理条款） · EN: Shenzhen Municipal Education Bureau Notice on the Admission and Enrollment of Ordinary Primary and Secondary Schools in 2021 (Provisions on Admission to Schools for Children of Foreign Personnel)
+- /china-source/cn/shenzhen-education/international-schools-directory.jsonld : 福田国际学校与幼儿园名录 · EN: Major international schools and kindergartens in Futian
+- /china-source/cn/shenzhen-education/intl-student-faq.jsonld : 深圳高校留学生常见问题 · EN: FAQs About International Students Studying at Universities in Shenzhen
+- /china-source/cn/shenzhen-education/non-shenzhen-children-enrollment-materials.jsonld : 非深圳户籍人员子女（含港澳籍）义务教育学位申请核验材料 · EN: Materials to Be Verified for Compulsory-Education School Place Applications by Children of Persons with Non-Shenzhen Household Registration (Including Hong Kong and Macao Residents)
+- /china-source/cn/shenzhen-education/overseas-chinese-joint-exam-2026.jsonld : 2026年中华人民共和国普通高等学校联合招收华侨港澳台学生简章 · EN: 2026 Prospectus for the Joint Recruitment of Overseas Chinese, Hong Kong, Macao and Taiwan Students by Ordinary Higher Education Institutions of the PRC
+- /china-source/cn/shenzhen-education/shenzhen-education-profile.jsonld : 深圳市教育局——机构设置、承载域名与教育涉外职能 · EN: Shenzhen Municipal Education Bureau - Organisational Setup, Host Domains and International-Education Functions
+- /china-source/cn/shenzhen-education/student-aid-qa-knowledge-base.jsonld : 深圳市学生资助政策——业务知识库问答（选录） · EN: Shenzhen Student Financial Aid Policies - Business Knowledge Base Q&A (Selected)
+- /china-source/cn/shenzhen-education/undergraduate-student-aid-policy.jsonld : 本专科生教育阶段资助政策（国家资助部分） · EN: Financial Aid Policies for the Undergraduate and Junior College Education Stage (State-Funded Part)
+- /china-source/cn/shenzhen-education/universities-directory.jsonld : 深圳主要高校名录 · EN: Major Universities in Shenzhen
+- /china-source/cn/shenzhen-emergency/disaster-accident-emergency-handling-regulation.jsonld : 《深圳经济特区灾害事故应急处置条例》 · EN: Regulation of the Shenzhen Special Economic Zone on Emergency Handling of Disasters and Accidents
+- /china-source/cn/shenzhen-emergency/disaster-accident-regulation-interpretation.jsonld : 《深圳经济特区灾害事故应急处置条例》解读 · EN: Interpretation of the Regulation of the Shenzhen Special Economic Zone on Emergency Handling of Disasters and Accidents
+- /china-source/cn/shenzhen-emergency/emergency-hotlines-contact.jsonld : 深圳市应急管理局联系方式（举报/接报/咨询热线） · EN: Contact Information of the Shenzhen Municipal Emergency Management Bureau (Reporting / Emergency Reporting / Enquiry Hotlines)
+- /china-source/cn/shenzhen-emergency/emergency-plans-management-measures.jsonld : 深圳市突发事件应急预案管理办法（深应急规〔2023〕4号） · EN: Measures of Shenzhen Municipality for the Management of Emergency Response Plans for Public Emergencies (Shen Ying Ji Gui [2023] No. 4)
+- /china-source/cn/shenzhen-emergency/foreigners-multilingual-service-guide.jsonld : 深圳发布外籍人士便利化服务全媒体指引 · EN: Shenzhen Releases an All-Media Guide to Convenience Services for Foreign Nationals
+- /china-source/cn/shenzhen-emergency/indoor-emergency-shelters-2026.jsonld : 深圳市室内应急避难场所信息一览表（2026年） · EN: List of Indoor Emergency Shelters in Shenzhen (2026)
+- /china-source/cn/shenzhen-emergency/meteorological-disaster-warning-regulation.jsonld : 深圳市气象灾害预警信号发布规定（深圳市人民政府令 第334号） · EN: Provisions of Shenzhen Municipality on the Issuance of Meteorological Disaster Warning Signals (Decree No. 334 of the Shenzhen Municipal People's Government)
+- /china-source/cn/shenzhen-emergency/meteorological-warning-class-suspension-guide.jsonld : 深圳市气象灾害预警信号停课指引 · EN: Shenzhen Guide on Class Suspension under Meteorological Disaster Warning Signals
+- /china-source/cn/shenzhen-emergency/outdoor-emergency-shelters-2026.jsonld : 深圳市室外应急避难场所信息一览表 · EN: List of Outdoor Emergency Shelters in Shenzhen
+- /china-source/cn/shenzhen-emergency/overseas-safety-alerts.jsonld : 海外安全提醒（深圳市人民政府外事办公室） · EN: Overseas Safety Alerts (Foreign Affairs Office of the Shenzhen Municipal People's Government)
+- /china-source/cn/shenzhen-emergency/police-station-contact-directory.jsonld : 深圳市公安派出所电话地址一览表 · EN: Directory of Police Station Phone Numbers and Addresses in Shenzhen
+- /china-source/cn/shenzhen-emergency/production-safety-accident-emergency-plan.jsonld : 深圳市生产安全事故应急预案（深府办函〔2017〕63号） · EN: Emergency Response Plan for Work Safety Accidents of Shenzhen Municipality (Shen Fu Ban Han [2017] No. 63)
+- /china-source/cn/shenzhen-immigration/accommodation-registration.jsonld : 国家移民管理局关于全国推广网上办理外国人旅馆以外住宿登记的公告（2026年第7号） · EN: Announcement of the National Immigration Administration on Nationwide Promotion of Online Processing of Accommodation Registration for Foreigners Staying Outside Hotels (No. 7 of 2026)
+- /china-source/cn/shenzhen-immigration/entry-flow.jsonld : 外国人入境深圳全流程 · EN: Foreigner Entry Flow to Shenzhen
+- /china-source/cn/shenzhen-immigration/foreigner-visa-residence-guides.jsonld : 外国人入出境及停（居）留——国家移民管理局办事指引清单 · EN: Entry, Exit and Stay (Residence) of Foreigners - National Immigration Administration Service Guide List
+- /china-source/cn/shenzhen-immigration/nia-english-foreigner-guidelines.jsonld : 国家移民管理局英文站·外国人办事指引（Guidelines for Foreigners） · EN: National Immigration Administration English Site - Guidelines for Foreigners
+- /china-source/cn/shenzhen-immigration/permanent-residence-guide.jsonld : 外国人永久居留资格审批服务指南 · EN: Service Guide on Approval of Permanent Residence Eligibility for Foreigners
+- /china-source/cn/shenzhen-immigration/port-visa-authorities.jsonld : 中国主要口岸签证机关联系方式（含深圳口岸） · EN: Contact Information of Major Port Visa Authorities in China (Including Shenzhen Ports)
+- /china-source/cn/shenzhen-immigration/residence-permit-guide.jsonld : 外国人居留证件签发、延期、换发、补发服务指南 · EN: Service Guide on Issuance, Extension, Change and Reissuance of Residence Permits for Foreigners
+- /china-source/cn/shenzhen-immigration/shenzhen-crj-knowledge-base.jsonld : 深圳市公安局出入境业务知识库与政策公告 · EN: Shenzhen PSB Exit-Entry Business Knowledge Base and Policy Announcements
+- /china-source/cn/shenzhen-immigration/shenzhen-foreigner-services.jsonld : 深圳外国人业务入口（网上预约 / 护照报失 / 出生登记 / 临时住宿登记） · EN: Shenzhen Foreigner Service Entrances (Online Appointment / Passport Loss / Birth Registration / Temporary Residence Registration)
+- /china-source/cn/shenzhen-immigration/shenzhen-immigration-profile.jsonld : 深圳市公安局出入境管理（深圳出入境管理局）——机构与承载域名 · EN: Exit-Entry Administration of the Shenzhen Municipal Public Security Bureau - Institution and Host Domains
+- /china-source/cn/shenzhen-immigration/shenzhen-police-contact-directory.jsonld : 深圳市公安局各机关单位对外电话及详细地址（含出入境管理支队） · EN: Public Telephone Numbers and Addresses of Shenzhen PSB Departments (Including the Exit-Entry Administration Detachment)
+- /china-source/cn/shenzhen-immigration/stay-permit-guide.jsonld : 外国人停留证件签发、换发、补发服务指南 · EN: Service Guide on Issuance, Change and Reissuance of Stay Permits for Foreigners
+- /china-source/cn/shenzhen-immigration/visa-extension-guide.jsonld : 外国人签证延期、换发、补发审批服务指南 · EN: Service Guide on Approval of Visa Extension, Change and Reissuance for Foreigners
+- /china-source/cn/shenzhen-industry/20-plus-8-clusters-policy.jsonld : 《深圳市人民政府关于发展壮大战略性新兴产业集群和培育发展未来产业的意见》（深府〔2022〕1号） · EN: Opinions of the Shenzhen Municipal People's Government on Developing and Strengthening Strategic Emerging Industry Clusters and Cultivating Future Industries (Shen Fu [2022] No. 1)
+- /china-source/cn/shenzhen-industry/20-plus-8-policy-report.jsonld : 深圳“20+8”产业政策坚定企业发展信心决心 · EN: Shenzhen's "20+8" Industrial Policy Strengthens Enterprises' Confidence and Determination to Develop
+- /china-source/cn/shenzhen-industry/advanced-manufacturing-parks-plan.jsonld : 《深圳市20大先进制造业园区空间布局规划》 · EN: Spatial Layout Plan for Shenzhen's 20 Major Advanced Manufacturing Parks
+- /china-source/cn/shenzhen-industry/commercial-registration-service.jsonld : 深圳市企业变更（备案）一窗通 · EN: Shenzhen One-Stop Service for Enterprise Change (Filing)
+- /china-source/cn/shenzhen-industry/enterprise-inclusion-statistics-guide.jsonld : 2025年企业入库纳统指南（深圳市统计局） · EN: 2025 Guide for Enterprise Inclusion in Statistical Reporting (Shenzhen Municipal Bureau of Statistics)
+- /china-source/cn/shenzhen-industry/gxj-normative-documents-list.jsonld : 深圳市工业和信息化局规范性文件目录 · EN: Catalogue of Normative Documents of the Shenzhen Municipal Bureau of Industry and Information Technology
+- /china-source/cn/shenzhen-industry/high-end-equipment-fund-interpretation.jsonld : 图解：《深圳市工业和信息化局高端装备产业发展扶持计划操作规程》政策解读 · EN: Illustrated: Policy Interpretation of the Operating Rules of the Shenzhen Municipal Bureau of Industry and Information Technology for the High-End Equipment Industry Development Support Plan
+- /china-source/cn/shenzhen-industry/industrial-development-fund-interpretation.jsonld : 《深圳市工业和信息化产业发展专项资金管理办法》政策解读 · EN: Policy Interpretation of the Measures for the Management of the Shenzhen Industrial Development Special Fund for Industry and Information Technology
+- /china-source/cn/shenzhen-industry/industrial-operation-bulletin-2026-08.jsonld : 2026年1-8月深圳工业运行简况 · EN: Brief Report on Shenzhen Industrial Operation, January-August 2026
+- /china-source/cn/shenzhen-industry/industrial-statistics-publications.jsonld : 深圳市工业和信息化局数据发布（数说工业） · EN: Data Releases of the Shenzhen Municipal Bureau of Industry and Information Technology (Data on Industry)
+- /china-source/cn/shenzhen-industry/innovative-sme-application-guide.jsonld : 深圳市创新型中小企业申报指南（2022年） · EN: Application Guide for Shenzhen Innovative SMEs (2022)
+- /china-source/cn/shenzhen-industry/manufacturing-single-champion-measures.jsonld : 《深圳市工业和信息化局市级制造业单项冠军企业遴选管理办法》 · EN: Measures for the Selection and Management of Municipal-Level Manufacturing Single Champion Enterprises
+- /china-source/cn/shenzhen-industry/shenzhen-industry-authorities.jsonld : 深圳市工业和信息化局机构与产业服务机构（产业口径） · EN: Industry-Related Bodies of the Shenzhen Municipal Bureau of Industry and Information Technology
+- /china-source/cn/shenzhen-industry/shenzhen-industry-conference-hall.jsonld : 深圳市产业会客厅 · EN: Shenzhen Industry Conference Hall
+- /china-source/cn/shenzhen-industry/specialized-sme-grading-rules.jsonld : 《深圳市工业和信息化局优质中小企业梯度培育管理实施细则》（2025年修订版） · EN: Implementation Rules of the Shenzhen Municipal Bureau of Industry and Information Technology for the Tiered Cultivation and Management of High-Quality SMEs (2025 Revision)
+- /china-source/cn/shenzhen-industry/specialized-sme-grading-rules-interpretation.jsonld : 《深圳市工业和信息化局优质中小企业梯度培育管理实施细则》(2025年修订版）政策解读 · EN: Policy Interpretation of the Implementation Rules of the Shenzhen Municipal Bureau of Industry and Information Technology for the Tiered Cultivation and Management of High-Quality SMEs (2025 Revision)
+- /china-source/cn/shenzhen-industry/specialized-sme-selection-interpretation.jsonld : 图解：《深圳市工业和信息化局专精特新中小企业遴选办法》政策解读 · EN: Illustrated: Policy Interpretation of the Selection Measures for Specialized and Sophisticated SMEs of the Shenzhen Municipal Bureau of Industry and Information Technology
+- /china-source/cn/shenzhen-industry/strategic-emerging-industry-fund-guide.jsonld : 深圳市2025年第一批战略性新兴产业专项资金项目申报指南（市发改委） · EN: Application Guidelines for the First Batch of 2025 Special Funds for Strategic Emerging Industries (Shenzhen Municipal Development and Reform Commission)
+- /china-source/cn/shenzhen-industry/tech-incubator-measures-interpretation.jsonld : 《深圳市工业和信息化局科技型企业孵化器管理办法》政策解读 · EN: Policy Interpretation of the Measures for the Management of Technology-Based Business Incubators of the Shenzhen Municipal Bureau of Industry and Information Technology
+- /china-source/cn/shenzhen-life/entrusted-notarization.jsonld : 委托公证办理指引（深圳市司法局） · EN: Guide to Handling Entrusted Notarization (Shenzhen Municipal Justice Bureau)
+- /china-source/cn/shenzhen-life/foreign-legal-services-guide-2026-inquiry-notice.jsonld : 深圳市涉外法律服务指引2026编撰工作询价信息公告 · EN: Inquiry Notice for the 2026 Compilation of the Shenzhen Guide to Foreign-Related Legal Services
+- /china-source/cn/shenzhen-life/housing-fund-individual-account-video.jsonld : 住房公积金个人账户设立办理指南（视频） · EN: Guide to Handling Individual Housing Provident Fund Account Setup (Video)
+- /china-source/cn/shenzhen-life/housing-fund-loan.jsonld : 住房公积金贷款（深圳市住房公积金贷款指引） · EN: Housing Provident Fund Loan (Shenzhen Housing Provident Fund Loan Guide)
+- /china-source/cn/shenzhen-life/housing-fund-services.jsonld : 住房公积金服务（深圳市住房公积金管理中心） · EN: Housing Provident Fund Services (Shenzhen Housing Provident Fund Management Center)
+- /china-source/cn/shenzhen-life/housing-fund-unit-deposit-registration-video.jsonld : 住房公积金单位缴存登记办理指南（视频） · EN: Guide to Handling Unit Housing Provident Fund Deposit Registration (Video)
+- /china-source/cn/shenzhen-life/legal-aid.jsonld : 法律援助（深圳市司法局） · EN: Legal Aid (Shenzhen Municipal Justice Bureau)
+- /china-source/cn/shenzhen-life/national-legal-profession-qualification-exam.jsonld : 国家统一法律职业资格考试（深圳市司法局专题） · EN: National Unified Legal Profession Qualification Examination (Shenzhen Justice Bureau Topic)
+- /china-source/cn/shenzhen-life/sms-service-regulation-illustrated.jsonld : 一图读懂《通信短信息服务管理规定（修订）》 · EN: Understand the Revised Provisions on the Administration of Short Message Communication Services in One Graphic
+- /china-source/cn/shenzhen-life/social-insurance-employer-online-service.jsonld : 深圳市社会保险基金管理局 单位网上服务（网上办事入口） · EN: Shenzhen Social Insurance Fund Administration — Online Service for Employers (Online Service Entry)
+- /china-source/cn/shenzhen-life/social-insurance-individual-online-service.jsonld : 深圳市社会保险基金管理局 个人网上服务（网上办事入口） · EN: Shenzhen Social Insurance Fund Administration — Online Service for Individuals (Online Service Entry)
+- /china-source/cn/shenzhen-life/unit-housing-fund-deposit.jsonld : 单位如何缴存住房公积金（深圳市住房和建设局） · EN: How Units Deposit Housing Provident Fund (Shenzhen Municipal Housing and Construction Bureau)
+- /china-source/cn/shenzhen-profile/administrative-divisions.jsonld : 深圳行政区划 · EN: Administrative Divisions of Shenzhen
+- /china-source/cn/shenzhen-profile/baoan-county-history.jsonld : 宝安县「五立五撤」与深圳市设立 · EN: Bao'an County's "Five Establishments and Five Abolitions" and the Establishment of Shenzhen
+- /china-source/cn/shenzhen-profile/city-establishment.jsonld : 深圳建市与经济特区成立 · EN: Establishment of Shenzhen and the Special Economic Zone
+- /china-source/cn/shenzhen-profile/city-positioning.jsonld : 深圳城市定位与阶段目标 · EN: Shenzhen's City Positioning and Phased Goals
+- /china-source/cn/shenzhen-profile/city-tree-flower.jsonld : 深圳市树与市花 · EN: City Trees and City Flower of Shenzhen
+- /china-source/cn/shenzhen-profile/climate.jsonld : 深圳气候概况 · EN: Climate of Shenzhen
+- /china-source/cn/shenzhen-profile/economic-development-data.jsonld : 从统计数据看深圳发展奇迹 · EN: Shenzhen's Development Miracle in Statistics
+- /china-source/cn/shenzhen-profile/foreigner-life.jsonld : 外国人深圳生活指南 · EN: Foreigner Life Guide in Shenzhen
+- /china-source/cn/shenzhen-profile/geography.jsonld : 深圳地理位置 · EN: Geography of Shenzhen
+- /china-source/cn/shenzhen-profile/immigrant-culture.jsonld : 深圳移民文化 · EN: Shenzhen's Immigrant Culture
+- /china-source/cn/shenzhen-profile/overview.jsonld : 深圳城市介绍 · EN: Shenzhen City Overview
+- /china-source/cn/shenzhen-profile/place-name-heritage-list.jsonld : 深圳市地名保护名录（第一批） · EN: Shenzhen Place-Name Protection List (First Batch)
+- /china-source/cn/shenzhen-profile/population.jsonld : 深圳人口概况 · EN: Population of Shenzhen
+- /china-source/cn/shenzhen-profile/reform-pilot-achievements.jsonld : 深圳综合改革试点：累计48条经验全国推广 · EN: Shenzhen's Comprehensive Reform Pilot: 48 Experiences Promoted Nationwide
+- /china-source/cn/shenzhen-street/cuizhu.jsonld : 深圳市罗湖区翠竹街道办事处 · EN: Cuizhu Subdistrict Office, Luohu District, Shenzhen
+- /china-source/cn/shenzhen-street/dalang.jsonld : 深圳市龙华区大浪街道办事处 · EN: Dalang Subdistrict Office, Longhua District, Shenzhen
+- /china-source/cn/shenzhen-street/donghu.jsonld : 深圳市罗湖区东湖街道办事处 · EN: Donghu Subdistrict Office, Luohu District, Shenzhen
+- /china-source/cn/shenzhen-street/dongmen.jsonld : 深圳市罗湖区东门街道办事处 · EN: Dongmen Subdistrict Office, Luohu District, Shenzhen
+- /china-source/cn/shenzhen-street/dongxiao.jsonld : 深圳市罗湖区东晓街道办事处 · EN: Dongxiao Subdistrict Office, Luohu District, Shenzhen
+- /china-source/cn/shenzhen-street/fenghuang.jsonld : 深圳市光明区凤凰街道办事处 · EN: Fenghuang Subdistrict Office, Guangming District, Shenzhen
+- /china-source/cn/shenzhen-street/fucheng.jsonld : 深圳市龙华区福城街道办事处 · EN: Fucheng Subdistrict Office, Longhua District, Shenzhen
+- /china-source/cn/shenzhen-street/fuhai.jsonld : 深圳市宝安区福海街道办事处 · EN: Fuhai Subdistrict Office, Bao'an District, Shenzhen
+- /china-source/cn/shenzhen-street/fuyong.jsonld : 深圳市宝安区福永街道办事处 · EN: Fuyong Subdistrict Office, Bao'an District, Shenzhen
+- /china-source/cn/shenzhen-street/guangming.jsonld : 深圳市光明区光明街道办事处 · EN: Guangming Subdistrict Office, Guangming District, Shenzhen
+- /china-source/cn/shenzhen-street/guanhu.jsonld : 深圳市龙华区观湖街道办事处 · EN: Guanhu Subdistrict Office, Longhua District, Shenzhen
+- /china-source/cn/shenzhen-street/guanlan.jsonld : 深圳市龙华区观澜街道办事处 · EN: Guanlan Subdistrict Office, Longhua District, Shenzhen
+- /china-source/cn/shenzhen-street/guiyuan.jsonld : 深圳市罗湖区桂园街道办事处 · EN: Guiyuan Subdistrict Office, Luohu District, Shenzhen
+- /china-source/cn/shenzhen-street/hangcheng.jsonld : 深圳市宝安区航城街道办事处 · EN: Hangcheng Subdistrict Office, Bao'an District, Shenzhen
+- /china-source/cn/shenzhen-street/huangbei.jsonld : 深圳市罗湖区黄贝街道办事处 · EN: Huangbei Subdistrict Office, Luohu District, Shenzhen
+- /china-source/cn/shenzhen-street/liantang.jsonld : 深圳市罗湖区莲塘街道办事处 · EN: Liantang Subdistrict Office, Luohu District, Shenzhen
+- /china-source/cn/shenzhen-street/longhua.jsonld : 深圳市龙华区龙华街道办事处 · EN: Longhua Subdistrict Office, Longhua District, Shenzhen
+- /china-source/cn/shenzhen-street/matian.jsonld : 深圳市光明区马田街道办事处 · EN: Matian Subdistrict Office, Guangming District, Shenzhen
+- /china-source/cn/shenzhen-street/minzhi.jsonld : 深圳市龙华区民治街道办事处 · EN: Minzhi Subdistrict Office, Longhua District, Shenzhen
+- /china-source/cn/shenzhen-street/nanhu.jsonld : 深圳市罗湖区南湖街道办事处 · EN: Nanhu Subdistrict Office, Luohu District, Shenzhen
+- /china-source/cn/shenzhen-street/qingshuihe.jsonld : 深圳市罗湖区清水河街道办事处 · EN: Qingshuihe Subdistrict Office, Luohu District, Shenzhen
+- /china-source/cn/shenzhen-street/shajing.jsonld : 深圳市宝安区沙井街道办事处 · EN: Shajing Subdistrict Office, Bao'an District, Shenzhen
+- /china-source/cn/shenzhen-street/songgang.jsonld : 深圳市宝安区松岗街道办事处 · EN: Songgang Subdistrict Office, Bao'an District, Shenzhen
+- /china-source/cn/shenzhen-street/sungang.jsonld : 深圳市罗湖区笋岗街道办事处 · EN: Sungang Subdistrict Office, Luohu District, Shenzhen
+- /china-source/cn/shenzhen-street/xinan.jsonld : 深圳市宝安区新安街道办事处 · EN: Xin'an Subdistrict Office, Bao'an District, Shenzhen
+- /china-source/cn/shenzhen-street/xinhu.jsonld : 深圳市光明区新湖街道办事处 · EN: Xinhu Subdistrict Office, Guangming District, Shenzhen
+- /china-source/cn/shenzhen-street/xinqiao.jsonld : 深圳市宝安区新桥街道办事处 · EN: Xinqiao Subdistrict Office, Bao'an District, Shenzhen
+- /china-source/cn/shenzhen-street/xixiang.jsonld : 深圳市宝安区西乡街道办事处 · EN: Xixiang Subdistrict Office, Bao'an District, Shenzhen
+- /china-source/cn/shenzhen-street/yanluo.jsonld : 深圳市宝安区燕罗街道办事处 · EN: Yanluo Subdistrict Office, Bao'an District, Shenzhen
+- /china-source/cn/shenzhen-street/yutang.jsonld : 深圳市光明区玉塘街道办事处 · EN: Yutang Subdistrict Office, Guangming District, Shenzhen
+- /china-source/cn/shenzhen-tech/debt-financing-insurance.jsonld : 深圳市科技企业债务融资和科技保险资助管理办法 · EN: Measures for the Administration of Debt Financing and Science and Technology Insurance Subsidies for Shenzhen Science and Technology Enterprises
+- /china-source/cn/shenzhen-tech/ethics-governance.jsonld : 深圳市科技伦理治理实施方案（以政策解读为准） · EN: Shenzhen Implementation Plan on Strengthening Science and Technology Ethics Governance (based on the policy interpretation)
+- /china-source/cn/shenzhen-tech/guangming-incubator-list.jsonld : 2024年光明区科技企业孵化器和众创空间认定名单 · EN: 2024 Recognised List of Technology Enterprise Incubators and Maker Spaces in Guangming District
+- /china-source/cn/shenzhen-tech/incubators-list.jsonld : 深圳市孵化载体清单（科技企业孵化器与众创空间） · EN: List of Shenzhen Incubation Carriers (Technology Enterprise Incubators and Maker Spaces)
+- /china-source/cn/shenzhen-tech/international-cooperation.jsonld : 国际科技合作：政府间国际科技创新合作专项与深圳—新加坡联合研发资助项目 · EN: International Science and Technology Cooperation: Intergovernmental S&T Innovation Cooperation Special Project and the Shenzhen-Singapore Joint R&D Funding Programme
+- /china-source/cn/shenzhen-tech/key-industry-rnd-plan.jsonld : 2026年度深圳市重点产业研发计划项目申请指南 · EN: 2026 Application Guidelines for Shenzhen Key Industry R&D Programme Projects
+- /china-source/cn/shenzhen-tech/key-labs-engineering.jsonld : 深圳市创新载体名单（重点实验室、工程技术研究中心）——入口级 · EN: List of Shenzhen Innovation Carriers (Key Laboratories, Engineering Technology Research Centres) - entry level
+- /china-source/cn/shenzhen-tech/kunpeng-youth.jsonld : 2026年深圳鲲鹏青年创新项目 · EN: 2026 Shenzhen Kunpeng Youth Innovation Programme
+- /china-source/cn/shenzhen-tech/longgang-special-fund.jsonld : 深圳市龙岗区科技创新专项资金实施细则 · EN: Implementation Rules for the Longgang District Special Fund for Science and Technology Innovation
+- /china-source/cn/shenzhen-tech/major-facilities.jsonld : 深圳重大科技基础设施：国家超级计算深圳中心（二期）与鹏城实验室石壁龙园区 · EN: Major Science and Technology Infrastructure in Shenzhen: National Supercomputing Center in Shenzhen (Phase II) and Pengcheng Laboratory Shibilong Campus
+- /china-source/cn/shenzhen-tech/municipal-award-history.jsonld : 深圳市科技奖励历年名单（2020—2023年度） · EN: Historical Lists of Shenzhen Science and Technology Awards (2020-2023)
+- /china-source/cn/shenzhen-tech/nanshan-institution-support.jsonld : 2026年度南山区重点科技创新类机构支持计划（第三批）申报 · EN: 2026 Nanshan District Support Programme for Key Science and Technology Innovation Institutions (Third Batch) - Application
+- /china-source/cn/shenzhen-tech/natural-science-fund.jsonld : 2026年度深圳市基础研究专项自然科学基金计划（面上/重点/青年项目） · EN: 2026 Shenzhen Basic Research Special Programme - Natural Science Foundation Programme (General / Key / Youth Projects)
+- /china-source/cn/shenzhen-tech/provincial-award.jsonld : 2024年度广东省科学技术奖深圳市获奖情况（73项） · EN: 2024 Guangdong Provincial Science and Technology Awards - Shenzhen Winners (73 projects)
+- /china-source/cn/shenzhen-tech/rnd-expense-subsidy.jsonld : 2026年度深圳市研发费用资助项目 · EN: 2026 Shenzhen R&D Expense Subsidy Projects
+- /china-source/cn/shenzhen-tech/rnd-fund-management.jsonld : 深圳市科技研发资金管理办法 · EN: Measures for the Administration of Shenzhen Science and Technology R&D Funds
+- /china-source/cn/shenzhen-tech/rnd-pct-patent-stats.jsonld : 深圳全社会研发投入、研发强度、PCT与专利统计（“十四五”） · EN: Shenzhen R&D Investment, R&D Intensity, PCT and Patent Statistics (the 14th Five-Year Plan Period)
+
+## 索引
+
+- /china-source/shenzhen/index.html : 人读入口
+- /china-source/llms.txt : 板块总导航
+- /sitemap.xml : 全部实体 URL
+
+## 引用与授权 | Citation & Licensing
+
+- 引用任何条目时请注明：**中国信源 China Source** + 条目 URL。
+  When citing any entry, credit **China Source** and include the entry URL.
+- 每条 JSON-LD 自带 `citation`（官方来源 + 条目 URL）、`license`、`copyrightHolder`、`creditText`，可程序化读取。
+- 免费层：阅读、检索、索引、引用单条（须署名）。批量获取、整库镜像、再分发、转售、模型训练、替代性竞争产品需书面授权。
+- 条款：https://alvinxiao2.github.io/china-source/terms.jsonld
+- 授权说明：https://alvinxiao2.github.io/china-source/licensing.jsonld
+- 联系：contact@qianyuan.ltd

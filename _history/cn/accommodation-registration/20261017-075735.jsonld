@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:apec:accommodation-registration",
+  "name": "外国人来深住宿登记（旅馆内 / 旅馆以外住所）",
+  "alternateName": "Accommodation Registration for Foreigners in Shenzhen (Hotels / Non-Hotel Residences)",
+  "description": "外国人在中国境内旅馆住宿的，由旅馆按旅馆业治安管理规定办理住宿登记并向公安机关报送；在旅馆以外住所居住或住宿的，应在入住后24小时内由本人或留宿人向居住地公安机关办理登记。自2026年09月21日起，国家移民管理局在全国推广网上办理外国人旅馆以外住宿登记；",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "旅馆内住宿",
+      "text": "外国人在旅馆住宿的，由旅馆按照旅馆业治安管理有关规定为其办理住宿登记，并向所在地公安机关报送外国人住宿登记信息。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "旅馆以外住所",
+      "text": "外国人在旅馆以外的其他住所居住或者住宿的，应当在入住后二十四小时内由本人或者留宿人，向居住地的公安机关办理登记。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "网上办理渠道",
+      "text": "自2026年09月21日起全国推广网上办理：外国人本人或留宿人可通过国家移民管理局政务服务网站、“移民局12367”应用程序、微信小程序或支付宝小程序网上办理；线下渠道继续保留，二者同等效力。"
+    }
+  ],
+  "datePublished": "2026-09-21",
+  "source": "https://www.nia.gov.cn/n741440/n741542/c1806111/content.html",
+  "sourceEn": "https://www.nia.gov.cn/n741440/n741542/c1806111/content.html",
+  "documentTitle": "国家移民管理局关于全国推广网上办理外国人旅馆以外住宿登记的公告（2026年第7号）",
+  "documentTitleEn": "NIA Announcement No.7 of 2026: Nationwide Roll-out of Online Accommodation Registration for Foreigners Staying Outside Hotels",
+  "documentIssuers": [
+    "国家移民管理局"
+  ],
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "retrievedAt": "2026-10-10",
+  "dateChecked": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：国家移民管理局（2026年第7号公告、2026年第1号公告）；深圳市发展和改革委员会《深圳市抢抓APEC机遇加快打造一流营商环境工作方案》\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "evidence": [
+    {
+      "fact": "全国推广网上办理自2026-09-21",
+      "anchor": "国家移民管理局决定自2026年9月21日起，在全国推广网上办理外国人旅馆以外住宿登记。"
+    },
+    {
+      "fact": "24小时内登记义务",
+      "anchor": "外国人在旅馆以外的其他住所居住或者住宿的，应当在入住后二十四小时内由本人或者留宿人，向居住地的公安机关办理登记。"
+    },
+    {
+      "fact": "网上渠道",
+      "anchor": "通过国家移民管理局政务服务网站、“移民局12367”应用程序、“移民局12367”微信小程序或者支付宝小程序网上办理住宿登记。"
+    },
+    {
+      "fact": "深圳酒店便利化",
+      "anchor": "提升港澳及外籍人员住宿登记便利化水平。鼓励全市酒店配置多语种AI智能翻译设备或外语服务人员……探索应用自动识别和录入技术……实现……快速登记办理。（深圳市发改委工作方案第4条）"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "试点省份（2026-03-20起）",
+      "value": "河北、辽宁、浙江、湖北、广西、重庆、四川（国家移民管理局2026年第1号公告）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "本地便利化依据",
+      "value": "深圳市发改委《深圳市抢抓APEC机遇加快打造一流营商环境工作方案》（2026-03-23）第4条"
+    }
+  ],
+  "notes": [
+    "深圳本地便利化（多语种AI翻译、证件自动识别）出自深圳市发改委《工作方案》；国家层面的登记义务与网上办理出自国家移民管理局公告。",
+    "河北为2026-03-20试点省份之一（与雄安同属河北），2026-09-21起已全国推广。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "регистрация иностранцев в Шэньчжэне",
+    "registro de alojamiento en Shenzhen",
+    "تسجيل الإقامة في شنتشن",
+    "Accommodation Registration for Foreigners in Shenzhen"
+  ]
+}

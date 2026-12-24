@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenyang-profile:economy",
+  "name": "沈阳经济与产业",
+  "alternateName": "Shenyang Economy and Industries",
+  "description": "沈阳市政府门户首页披露县域经济与跨境贸易动态。新民市位列2026东北振兴城市（区县）营商环境评价20强第二位，浑南区跨境电商交易额突破5亿元。门户还发布《沈阳市全域土地综合整治工作管理办法》及修改《沈阳市户外广告设置管理办法》的决定等政策文件。",
+  "text": [
+    "新民市位列2026东北振兴城市（区县）营商环境评价20强第二位 浑南区跨境电商交易额突破5亿元",
+    "沈阳市人民政府办公厅关于印发《沈阳市全域土地综合整治工作管理... 沈阳市人民政府关于修改《沈阳市户外广告设置管理办法》的决定"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.shenyang.gov.cn/",
+  "sourceEn": "https://www.shenyang.gov.cn/",
+  "isBasedOn": "https://www.shenyang.gov.cn/",
+  "documentTitle": "沈阳市人民政府网 首页 百姓关注",
+  "documentTitleEn": "Shenyang Municipal Government Portal Home — Public Focus",
+  "documentIssuers": [
+    "沈阳市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：沈阳市人民政府（《沈阳市人民政府网 首页 百姓关注》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.shenyang.gov.cn/",
+      "name": "沈阳市人民政府网 首页 百姓关注"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenyang-profile/economy.jsonld",
+      "name": "沈阳经济与产业"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:shenzhen-profile:climate",
+  "name": "深圳气候概况",
+  "description": "深圳属亚热带季风气候，长夏短冬，气候温和，日照充足，雨量充沛。年平均气温23.3℃，历史极端最高气温38.7℃，历史极端最低气温0.2℃；一年中1月平均气温最低，平均为15.7℃，7月平均气温最高，平均为29.0℃；年日照时数平均为1853.0小时；年降水量平均为1932.9 毫米，全年86%的雨量出现在汛期（4～9月）。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "气候类型",
+      "value": "亚热带季风气候"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "气候特征",
+      "value": "长夏短冬，气候温和，日照充足，雨量充沛"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "年平均气温",
+      "value": "23.3℃"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "历史极端最高气温",
+      "value": "38.7℃"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "历史极端最低气温",
+      "value": "0.2℃"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "年降水量平均",
+      "value": "1932.9 毫米"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "夏季时长",
+      "value": "长达6个多月（平均夏季长202天）"
+    }
+  ],
+  "source": "https://weather.sz.gov.cn/qixiangfuwu/qihoufuwu/qihouguanceyupinggu/qihougaikuang",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://weather.sz.gov.cn/qixiangfuwu/qihoufuwu/qihouguanceyupinggu/qihougaikuang",
+  "documentTitle": "深圳市气候概况及四季特征",
+  "documentTitleEn": "Climate Overview and Seasonal Features of Shenzhen",
+  "documentIssuers": [
+    "深圳市气象局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市气象局（《深圳市气候概况及四季特征》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "口径差异：深圳市气象局本页年平均气温为 23.3℃；深圳市人民政府门户网站「地理」页记载「常年平均气温23.0℃」（https://www.sz.gov.cn/cn/zjsz/gl/content/post_12318788.html）。两处数值并列，均照源页逐字保留。"
+  ],
+  "isBasedOn": "https://weather.sz.gov.cn/qixiangfuwu/qihoufuwu/qihouguanceyupinggu/qihougaikuang",
+  "datePublishedBasis": "not-stated",
+  "keywords": [
+    "климат Шэньчжэня",
+    "clima de Shenzhen",
+    "مناخ شنتشن",
+    "Climate of Shenzhen"
+  ]
+}

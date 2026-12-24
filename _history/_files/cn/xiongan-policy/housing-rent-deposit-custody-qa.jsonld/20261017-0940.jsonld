@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-policy:housing-rent-deposit-custody-qa",
+  "name": "《关于开展住房租赁押金托管、租金监管有关事项的通知》政策问答",
+  "alternateName": "Policy Q&A on the Notice on Matters Concerning Housing Rental Deposit Custody and Rent Supervision",
+  "description": "雄安新区住房管理中心2026年4月2日发布。问答就《关于开展住房租赁押金托管、租金监管有关事项的通知》作解读：2025年7月《住房租赁条例》（国务院第812号令）发布，第十九条要求从事转租经营的住房租赁企业按规定设立住房租赁资金监管账户并向社会公示。",
+  "text": [
+    "《关于开展住房租赁押金托管、租金监管有关事项的通知》政策问答（雄安新区住房管理中心 2026-04-02）",
+    "住房租赁资金包括租金和押金。其中，住房租赁企业收取的押金和单次付款周期超过3个月的租金，纳入监管范围。"
+  ],
+  "datePublished": "2026-04-02",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/20260402/911e14c634974e35a0b095d4634d98b0/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260402/911e14c634974e35a0b095d4634d98b0/c.html",
+  "documentTitle": "《关于开展住房租赁押金托管、租金监管有关事项的通知》政策问答",
+  "documentTitleEn": "Policy Q&A on the Notice on Matters Concerning Housing Rental Deposit Custody and Rent Supervision",
+  "documentIssuers": [
+    "河北雄安新区住房管理中心"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：河北雄安新区住房管理中心（《《关于开展住房租赁押金托管、租金监管有关事项的通知》政策问答》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260402/911e14c634974e35a0b095d4634d98b0/c.html"
+}

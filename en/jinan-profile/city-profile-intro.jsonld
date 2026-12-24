@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:jinan-profile:city-profile-intro",
+  "name": "City Overview",
+  "alternateName": "城市概况",
+  "description": "The Jinan municipal government portal home page discloses city-calendar and public-service information: during the Dragon Boat Festival holiday Jinan rail transit will extend operating hours, weekly events are scheduled for 15–21 June, and candidates sitting the high school entrance examination may print admission tickets from 10 June. Rail transit will also extend hours during the Qingming holiday, the Spring Outing Flower Court 2026 Jinan Flower Court Fair is about to open, and the 2025-2026 heating season in the central urban area is extended to March. These items reflect routine public services and cultural-tourism activities.",
+  "text": [
+    "During the Dragon Boat Festival holiday, Jinan rail transit will extend its operating hours. Weekly events (15–21 June) include: candidates for the Jinan high school entrance examination may print their admission tickets from 10 June.",
+    "During the Qingming holiday, Jinan rail transit will extend operations, and the Spring Outing Flower Court · 2026 Jinan Flower Court Fair is about to open."
+  ],
+  "datePublished": "2026-10-23",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.jinan.gov.cn/",
+  "sourceEn": "https://www.jinan.gov.cn/",
+  "isBasedOn": "https://www.jinan.gov.cn/",
+  "documentTitle": "济南市政府门户网站首页",
+  "documentTitleEn": "Jinan Municipal Government Portal Home",
+  "documentIssuers": [
+    "济南市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：济南市人民政府（《济南市政府门户网站首页》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.jinan.gov.cn/",
+      "name": "济南市政府门户网站首页"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/jinan-profile/city-profile-intro.jsonld",
+      "name": "City Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

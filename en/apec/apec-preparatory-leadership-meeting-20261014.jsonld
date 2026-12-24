@@ -1,0 +1,101 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "inLanguage": "en",
+  "identifier": "event:en:apec:apec-preparatory-leadership-meeting-20261014",
+  "name": "Shenzhen APEC 2026 Preparatory Leading Group (Enlarged) Meeting — Final-Sprint Deployment",
+  "alternateName": "2026年APEC会议深圳市筹备工作领导小组（扩大）会议（决战决胜阶段部署）",
+  "description": "On 14 October 2026, the Shenzhen preparatory leading group for the 2026 APEC meetings held an enlarged meeting. Party Secretary Jin Lei spoke; Deputy Party Secretary and Mayor Li Yun presided; Dai Yunlong, Chair of the Municipal People's Congress Standing Committee, and Lin Jie, Chair of the Municipal CPPCC, attended. The meeting noted that only one month remains before APEC meeting week and that the most critical juncture has been reached, and required all departments to make full efforts in the final sprint to deliver a professional, well-governed, safe and people-satisfying high-level event. Tasks deployed included guest reception, medical and health care, food safety, transport, power and communications, volunteer service, full-process drills, urban environment upgrading, transport support, public security, work safety and disaster prevention and relief, together with an improved command system, checklist-based management and responsibilities assigned to specific people and posts. The meeting was held as a teleconference extended to all districts, Dapeng New District and Shenshan Special Cooperation Zone.",
+  "startDate": "2026-10-14",
+  "endDate": "2026-10-14",
+  "location": {
+    "@type": "Place",
+    "name": "Shenzhen (teleconference extended to all districts, Dapeng New District and Shenshan Special Cooperation Zone)"
+  },
+  "organizer": {
+    "@type": "Organization",
+    "name": "CPC Shenzhen Municipal Committee; Shenzhen Municipal People's Government"
+  },
+  "text": [
+    "Date: 14 October 2026; the source page gives an information date of 15 October 2026.",
+    "Attendees: Party Secretary Jin Lei spoke; Deputy Party Secretary and Mayor Li Yun presided; Dai Yunlong, Chair of the Municipal People's Congress Standing Committee, and Lin Jie, Chair of the Municipal CPPCC, attended.",
+    "Situation: only one month remains before APEC meeting week, described as the most critical juncture.",
+    "Service support: guest reception, medical and health care, food safety, transport, power and communications, and volunteer service; full-process, all-element, all-scenario drills.",
+    "Urban environment: 'embroidery-style' urban governance, greening, beautification and cleaning, and a higher level of internationalised services.",
+    "Grassroots and safety: transport support, public security, stability, work safety, and disaster prevention, mitigation and relief; improved command system, checklist-based management, and responsibilities assigned to specific people and posts.",
+    "Format: a teleconference extended to all districts, Dapeng New District and Shenshan Special Cooperation Zone."
+  ],
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/sldzc/szfld/ly/jqhd/content/post_13022891.html",
+  "datePublished": "2026-10-15",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2026-11-17",
+  "reviewIntervalDays": 30,
+  "documentTitle": "Shenzhen APEC 2026 Preparatory Leading Group (Enlarged) Meeting: Full Effort in the Final Sprint to Deliver Meeting Service and Support",
+  "documentTitleEn": "Shenzhen APEC 2026 Preparatory Leading Group (Enlarged) Meeting: Full Effort in the Final Sprint to Deliver Meeting Service and Support",
+  "documentIssuers": [
+    "Shenzhen Special Zone Daily (republished by Shenzhen Government Online)"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Shenzhen Special Zone Daily (republished by Shenzhen Government Online)（《Shenzhen APEC 2026 Preparatory Leading Group (Enlarged) Meeting: Full Effort in the Final Sprint to Deliver Meeting Service and Support》，https://www.sz.gov.cn/cn/xxgk/zfxxgj/sldzc/szfld/ly/jqhd/content/post_13022891.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.sz.gov.cn/cn/xxgk/zfxxgj/sldzc/szfld/ly/jqhd/content/post_13022891.html"
+  ],
+  "evidence": [
+    {
+      "fact": "会议于2026-10-14召开",
+      "anchor": "10月14日，2026年APEC会议深圳市筹备工作领导小组（扩大）会议召开"
+    },
+    {
+      "fact": "距会议周只剩一个月、已到最紧要关头",
+      "anchor": "现在距离APEC会议周只剩一个月时间，已经到了最紧要的关头。"
+    },
+    {
+      "fact": "服务保障六项与实战演练要求",
+      "anchor": "坚持精雕细琢、精细打磨抓好办会细节，周密细致做好内外宾接待安排，全面做好医疗卫生、食品安全、交通出行、电力通讯、志愿服务等工作。"
+    },
+    {
+      "fact": "会议以电视电话会议形式开至各区、大鹏新区、深汕特别合作区",
+      "anchor": "会议以电视电话会议形式开至各区、大鹏新区、深汕特别合作区。"
+    }
+  ],
+  "notes": [
+    "This entry records the final-sprint deployment of Shenzhen's APEC 2026 preparatory leading group on 14 October 2026.",
+    "The source page's information date is 15 October 2026, 12:07."
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "Shenzhen APEC 2026 preparatory leading group meeting",
+    "APEC 2026 Shenzhen final sprint deployment",
+    "Шэньчжэнь АТЭС 2026 руководящая группа",
+    "shanthen APEC 2026 reunión grupo dirigente"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/sldzc/szfld/ly/jqhd/content/post_13022891.html",
+      "name": "Shenzhen APEC 2026 Preparatory Leading Group (Enlarged) Meeting: Full Effort in the Final Sprint to Deliver Meeting Service and Support"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/apec-preparatory-leadership-meeting-20261014.jsonld",
+      "name": "Shenzhen APEC 2026 Preparatory Leading Group (Enlarged) Meeting — Final-Sprint Deployment"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

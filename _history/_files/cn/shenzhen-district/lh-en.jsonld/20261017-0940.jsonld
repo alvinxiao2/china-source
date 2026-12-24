@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:lh-en",
+  "name": "罗湖区（英文城市门户）",
+  "alternateName": "LUOHU GOVERNMENT ONLINE",
+  "description": "深圳市罗湖区人民政府官方英文门户（LUOHU GOVERNMENT ONLINE），面向外籍人士提供 About（关于）、Services（服务）、News（新闻）、Exploring（探索罗湖）、Specials（专题）、Govt（政府）以及 APEC 2026 Luohu、Investment（投资）等内容。服务入口含 Visa（签证）、Transportation（交通）、Education（教育）、Career（职业）、Healthcare（医疗）、Marriage（婚姻）、Cultural & sports facilities（文体设施）、Emergency Services（应急服务）；投资板块含 Preferential Policies（优惠政策）、Investment Guide（投资指南）、Business Environment（营商环境）、Key Investors（重点投资商）、Attractions（景点）、Shopping & Dining（购物与餐饮）。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市罗湖区人民政府",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市罗湖区文锦中路1008号罗湖管理中心大厦",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "门户栏目",
+      "value": "About、Services、News、Exploring、Specials、Govt、APEC 2026 Luohu、Investment"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "服务入口",
+      "value": "Visa、Transportation、Education、Career、Healthcare、Marriage、Cultural & sports facilities、Emergency Services"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "投资板块",
+      "value": "Preferential Policies、Investment Guide、Business Environment、Key Investors、Attractions、Shopping & Dining"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "辖区面积",
+      "value": "78.79 平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "行政区划",
+      "value": "10 个街道、81 个社区工作站、109 个居委会"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "常住人口",
+      "value": "104.5004 万人（2024 年末）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "政府热线",
+      "value": "12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "执法投诉热线",
+      "value": "0755-88160915"
+    }
+  ],
+  "source": "https://www.szlh.gov.cn/English/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlh.gov.cn/lhlh/zjlh/lhgk/content/post_12970007.html",
+  "documentTitle": "LUOHU GOVERNMENT ONLINE",
+  "documentTitleEn": "LUOHU GOVERNMENT ONLINE",
+  "documentIssuers": [
+    "深圳市罗湖区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市罗湖区人民政府办公室（《LUOHU GOVERNMENT ONLINE》 https://www.szlh.gov.cn/English/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页为罗湖区政府官方英文门户；栏目与服务名称照源页英文逐字转写，中文为自译。",
+    "区情数据（面积、街道/社区、人口）取自罗湖区《罗湖概况》（https://www.szlh.gov.cn/lhlh/zjlh/lhgk/content/post_12970007.html），逐字转写。"
+  ],
+  "isBasedOn": "https://www.szlh.gov.cn/English/index.html",
+  "datePublishedBasis": "not-stated"
+}

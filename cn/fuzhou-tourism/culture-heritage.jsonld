@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:fuzhou-tourism:culture-heritage",
+  "name": "福州文化遗产",
+  "alternateName": "Fuzhou Cultural Heritage",
+  "description": "福州市文化和旅游局元旦文旅活动报道：三坊七巷街区推出器乐合奏、国潮快闪等闽都特色演艺，上下杭街区推出主题互动巡游；活动邀请寿山石雕、软木画、福州脱胎漆器髹饰技艺等非遗项目传承人开展手作体验课程，展现闽都非遗魅力。",
+  "text": [
+    "三坊七巷街区推出器乐合奏、国潮快闪等闽都特色演艺，尽显本土文化底蕴；上下杭街区融合老福州商埠文化元素与新年氛围，推出《百年繁华上下杭》主题互动巡游",
+    "邀请寿山石雕、软木画、福州脱胎漆器髹饰技艺等非遗项目传承人开展手作体验课程"
+  ],
+  "datePublished": "2025-12-30",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://wlj.fuzhou.gov.cn/zwgk/ztzl/fzlyzn/ggfw/202512/t20251230_5264416.htm",
+  "sourceEn": "https://wlj.fuzhou.gov.cn/zwgk/ztzl/fzlyzn/ggfw/202512/t20251230_5264416.htm",
+  "isBasedOn": "https://wlj.fuzhou.gov.cn/zwgk/ztzl/fzlyzn/ggfw/202512/t20251230_5264416.htm",
+  "documentTitle": "好运新年 福游榕城！福州元旦假期文旅盛宴等你来嗨",
+  "documentTitleEn": "Happy New Year, Tour Fuzhou! Cultural and Tourism Feast for New Year's Day",
+  "documentIssuers": [
+    "福州市文化和旅游局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：福州市文化和旅游局（《好运新年 福游榕城！福州元旦假期文旅盛宴等你来嗨》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wlj.fuzhou.gov.cn/zwgk/ztzl/fzlyzn/ggfw/202512/t20251230_5264416.htm",
+      "name": "好运新年 福游榕城！福州元旦假期文旅盛宴等你来嗨"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/fuzhou-tourism/culture-heritage.jsonld",
+      "name": "福州文化遗产"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

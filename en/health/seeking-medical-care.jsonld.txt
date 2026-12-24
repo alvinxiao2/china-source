@@ -1,0 +1,110 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:health:seeking-medical-care",
+  "name": "Medical Guide for Foreigners in Shenzhen",
+  "alternateName": "外国人就医指南",
+  "description": "Shenzhen has top-quality medical resources across the city,offering diversified medical and health services. This guide for foreigners explains how to see a doctor in Shenzhen:how to make an appointment registration (WeChat,online,telephone and on-site),the six steps of the medical process,and the three payment modes of overseas commercial insurance;.",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "WeChat appointment",
+      "description": "Please follow the hospital’s official WeChat account to make an appointment. Alternatively, you can use “Health 160” or “Health Shenzhen” WeChat account. Please open the WeChat miniprogram “Shekangtong” to make an appointment registration."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Online appointment",
+      "description": "Use China’s dominant search engine Baidu to search the official website of the corresponding hospital to register."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Appointment by telephone",
+      "description": "To make an appointment, search the corresponding medical institution service phone via Baidu. (See the public hospital reservation phone numbers at the end of this article for more information)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "On-site appointment",
+      "description": "Attend the medical institution to either make an appointment or register."
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Medical process (6 steps)",
+      "description": "1. Registration 2. Attend the medical institution 3. Receive the doctor' s diagnosis 4. Obtain the examination application forms / prescriptions 5. Pay the fee 6. Undergo examinations / receive prescribed medicine."
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Overseas commercial insurance (three payment modes)",
+      "description": "A. Direct payment of commercial insurance; B. 1 Medical insurance paid first, 2 Then commercial insurance reimbursed; C. 1 Out-of-pocket expenses paid first, 2 Then commercial insurance reimbursed. The specific forms and amount of reimbursement shall be subject to the insurance company's instructions."
+    }
+  ],
+  "source": "https://www.amazingshenzhen.com.cn/content/2024-10/09/content_31260565.htm",
+  "datePublished": "2024-10-09",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished source",
+      "value": "Stated on the source page: 2024-10-09 (https://www.amazingshenzhen.com.cn/content/2024-10/09/content_31260565.htm)"
+    }
+  ],
+  "sourceEn": "https://www.amazingshenzhen.com.cn/content/2024-10/09/content_31260565.htm",
+  "sourceType": "official",
+  "documentTitle": "How to see a doctor in Shenzhen?",
+  "documentTitleEn": "How to see a doctor in Shenzhen?",
+  "documentIssuers": [
+    "Shenzhen Daily",
+    "Amazing Shenzhen (eyeshenzhen.com English portal)"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Daily; Amazing Shenzhen (eyeshenzhen.com English portal) (\"How to see a doctor in Shenzhen?\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original source.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Source: Amazing Shenzhen (content host amazingshenzhen.com.cn of the eyeshenzhen.com English portal, operated by Shenzhen Daily), section Work & Life > Hospitals.",
+    "Source publish time: 2024-10-09 18:17:05 (verbatim).",
+    "sourceType = official-portal: eyeshenzhen.com is the official English portal guided by the Publicity Department of the CPC Shenzhen Municipal Committee and operated by Shenzhen Daily; not .gov.cn, collected under the apec2026.cn-style exception rule.",
+    "The source page is in English and provides no Chinese institution names; this entry reproduces institution names and addresses verbatim from the source page.",
+    "Source medical process (verbatim): 1. Registration 2. Attend the medical institution 3. Receive the doctor' s diagnosis 4. Obtain the examination application forms / prescriptions 5. Pay the fee 6. Undergo examinations / receive prescribed medicine.",
+    "Source overseas commercial insurance (verbatim): A. Direct payment of commercial insurance; B. 1 Medical insurance paid first / 2 Then commercial insurance reimbursed; C. 1 Out-of-pocket expenses paid first / 2 Then commercial insurance reimbursed. Source note: the specific forms and amount of reimbursement shall be subject to the insurance company's instructions.",
+    "Source emergency note (verbatim): Call 120 for an ambulance escort which requires first aid. Make an appointment registration for general diseases.",
+    "List of public medical institutions in Futian (verbatim from source; 15 in total: 7 municipal + 8 district/community)\nMunicipal level hospitals\n1. Shenzhen Second People's Hospital — Address: No. 3002 Sungang West Road, Futian; Appointment hotline: 0755-83366388\n2. The University of HongKong-Shenzhen Hospital — Address: Haiyuan 1st Road, Futian (Junction of Qiaocheng East Road and Baishi Road); Appointment hotline: 0755-86913333\n3. Peking University Shenzhen Hospital — Address: No. 1120 Lianhua Road, Futian; Appointment hotline: 0755-83923333\n4. Shenzhen Traditional Chinese Medicine Hospital — Address: No.1 Fuhua Road, Futian; Appointment hotline: 0755-88359666\n5. Shenzhen Children's Hospital — Address: No.7019 Yitian Road, Futian; Appointment hotline: 0755-83936101\n6. Shenzhen Matcrnity &Child Healthcare Hospital — Address: No.2004 Hongli Road, Futian; Appointment hotline: 0755-82889999\n7. Shenzhen Eye Hospital — Address: No.18 Zetian Road, Futian; Appointment hotline: 0755-23959510\nDistric level hospitals\n8. The Eighth Afliated Hospital, Sun Yat-Sen Universily (Futian, Shenzhen) — Address: No.3025 Shennan Middle Road, Futian; Appointment hotline: 0755-83986136\n9. Shenzhen Hospital of Guangzhou University ofChinese Medicine (Futian) — Address: No.6001 Beihuan Blvd, Futian; Appointment hotline: 0755-83548611/83549999\n10. The Second People's Hospital of Futian District, Shenzhen — Address: No.27 Zhongkang Road, Shangmeilin, Futian; Appointment hotline: 0755-82811986\n11. Shenzhen Futian District Materity & Child Healthcare Hospital — Address: No.2002 Jintian Road, Futian; Appointment hotline: 0755-83823120\n12. Shenzhen Futian Hospital for Rheumatic Discases — Address: No.22 Nonglin Road, Futian; Appointment hotline: 18138433272\n13. Shenzhen TCM Anorectal Hospital (Futian) — Address: No.1 Songling Road, Futian; Appointment hotline: 0755-82058666\n14. Futian Centerfor Chronic Disease Control — Address: No. 18 Xinzhou 8th Street, Futian; Appointment hotline: 0755-83304922\n15. Xiasha Community HealthCenter — Address: 1F & 2F, Building 3, Kingkey Binhe; Appointment hotline: 0755-83868571",
+    "Spelling note: the source page contains several English spelling and spacing errors (Matcrnity, Afliated, Universily, Discases, Centerfor, HealthCenter, ofChinese, HongKong-Shenzhen, Distric, etc.); this entry reproduces the source verbatim rather than correcting it, so that cross-checks against the source page match.",
+    "Source list note (verbatim): See the public hospital reservation phone numbers at the end of this article.",
+    "This entry addresses medical care for foreigners and is a companion to the “Shenzhen Local Medical Guide” (collectionpage:cn:health:guide, source wjw.sz.gov.cn); the two cover different audiences and are not duplicates."
+  ],
+  "isBasedOn": "https://www.amazingshenzhen.com.cn/content/2024-10/09/content_31260565.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.amazingshenzhen.com.cn/content/2024-10/09/content_31260565.htm",
+      "name": "How to see a doctor in Shenzhen?"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/seeking-medical-care.jsonld",
+      "name": "Medical Guide for Foreigners in Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:kunming-tourism:festivals-events",
+  "name": "Kunming Festivals and Events",
+  "alternateName": "昆明节庆活动",
+  "description": "A September 2025 report on the Kunming municipal government website says that for the 2025 National Day and Mid-Autumn holidays the Kunming Culture and Tourism Bureau launched more than 500 cultural and tourism events covering six golden tourism routes. The Caohai opening bridge on Dianchi Lake opened to the public, with a flowing art week, the seventh Xishan Sleeping Beauty Culture and Art Season, a Harvest Art Festival at Fubao Peninsula on the east shore, the stage play 'Dianchi Silk Road Love', a sunset music festival and an intangible-heritage food market.",
+  "text": [
+    "For the upcoming 2025 National Day and Mid-Autumn holidays, how to tour Kunming? Besides the six must-see golden tourism routes, the Kunming Culture and Tourism Bureau has launched more than 500 cultural and tourism events.",
+    "During the National Day and Mid-Autumn holidays, the Caohai opening bridge over Dianchi Lake will open to the public. Visitors can stroll along this water walkway, experience 'crossing Caohai', attend the Flowing Art Week and the seventh Xishan Sleeping Beauty Culture and Art Season on the west shore, watch the drama 'Dianchi Night Moon', listen to music from a hot-air balloon, browse cultural and creative markets, and see a lighting exhibition; on the east shore's Fubao Peninsula they can join the Harvest Art Festival, watch the stage play 'Dianchi Silk Road Love', attend the sunset music festival and a mountain bike race, and sample food at an intangible-heritage market."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://km.gov.cn/c/2025-09-28/5023245.shtml",
+  "sourceEn": "http://km.gov.cn/c/2025-09-28/5023245.shtml",
+  "isBasedOn": "http://km.gov.cn/c/2025-09-28/5023245.shtml",
+  "documentTitle": "昆明加快建设世界级休闲度假旅游目的地 文旅新体验 留下远方客（节庆活动）",
+  "documentTitleEn": "Kunming World-Class Leisure Destination (Festivals and Events section)",
+  "documentIssuers": [
+    "昆明市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：昆明市人民政府（《昆明加快建设世界级休闲度假旅游目的地 文旅新体验 留下远方客（节庆活动）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://km.gov.cn/c/2025-09-28/5023245.shtml",
+      "name": "昆明加快建设世界级休闲度假旅游目的地 文旅新体验 留下远方客（节庆活动）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/kunming-tourism/festivals-events.jsonld",
+      "name": "Kunming Festivals and Events"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

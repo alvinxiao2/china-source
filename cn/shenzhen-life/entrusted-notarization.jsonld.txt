@@ -1,0 +1,121 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:shenzhen-life:entrusted-notarization",
+  "name": "委托公证办理指引（深圳市司法局）",
+  "alternateName": "Entrusted Notarization (Power of Attorney Notarization)",
+  "description": "委托书公证是指公证机构根据当事人的申请，依法证明其授权委托行为真实、合法的活动。委托书是委托人的单方意思表示。通过办理房产委托公证，委托人可以授权他人代为办理涉及房产的有关抵押、过户、签字等繁杂手续。",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "办理公证业务需要在办证大厅取号，公证员按照取号顺序办理公证业务。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "提交申请人身份证明以及申请公证事项相关的证明材料，如实回答公证员的询问。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "公证机构按照《公证程序规则》十九条的规定审查公证申请是否符合受理条件；受理公证申请后，向申请人发送受理通知单。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "公证机构根据不同公证事项的办证规则，审查公证事项，核实当事人提供的证明材料，起草公证书。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "认为申请公证的事项符合《中华人民共和国公证法》《公证程序规则》及有关办证规则规定的，应当自受理之日起十五个工作日内向当事人出具公证书。"
+    }
+  ],
+  "supply": [
+    {
+      "@type": "HowToSupply",
+      "name": "（1）委托人的身份证，户口簿；"
+    },
+    {
+      "@type": "HowToSupply",
+      "name": "（2）受托人的身份证复印件（受托人为法人的，提供营业执照复印件）；"
+    },
+    {
+      "@type": "HowToSupply",
+      "name": "（3）打印好的委托书；"
+    },
+    {
+      "@type": "HowToSupply",
+      "name": "（4）与委托事项相关的证明材料（如办理出售、抵押、互换等涉及房产处分的，房产无抵押的提供房产证原件和复印件，房产有抵押的提供房产证复印件和购房合同或抵押合同（按揭合同）或近期房地产权查档证明；如办理购房委托公证，提供能够反映所购房产具体位置的证明材料）；"
+    },
+    {
+      "@type": "HowToSupply",
+      "name": "（5）公证员综合既有材料后认为应当提交的其他证明材料。"
+    }
+  ],
+  "totalTime": "官方原文未列明，建议以官方平台实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以官方平台实时信息为准",
+  "source": "https://sf.sz.gov.cn/ztzl/wtgz/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://sf.sz.gov.cn/ztzl/wtgz/index.html",
+  "documentTitle": "委托公证",
+  "documentTitleEn": "Entrusted Notarization",
+  "documentIssuers": [
+    "深圳市司法局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市司法局（《委托公证》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "依法证明其授权委托行为真实",
+      "anchor": "依法证明其授权委托行为真实"
+    },
+    {
+      "fact": "委托书是委托人的单方意思表示",
+      "anchor": "委托书是委托人的单方意思表示"
+    },
+    {
+      "fact": "通过办理房产委托公证",
+      "anchor": "通过办理房产委托公证，委托人可以授权他人代为办理涉及房产的有关抵押、过户、签字等繁杂手续"
+    }
+  ],
+  "notes": [
+    "源页为深圳市司法局“专题专栏—委托公证”栏目页；页面未标注发布/更新日期。",
+    "办证流程与办证材料照源页逐字转写；所列材料为“个人委托书公证应提交的材料”。",
+    "公证机构名录（深圳、前海、先行、福田、罗湖、南山、宝安、龙岗、盐田、坪山公证处，共10家）见源页表格，本件未逐行转抄。"
+  ],
+  "isBasedOn": "https://sf.sz.gov.cn/ztzl/wtgz/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://sf.sz.gov.cn/ztzl/wtgz/index.html",
+      "name": "委托公证"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-life/entrusted-notarization.jsonld",
+      "name": "委托公证办理指引（深圳市司法局）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

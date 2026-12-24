@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:xiongan-profile:leadership-info",
+  "name": "雄安新区领导",
+  "alternateName": "Leadership of Xiongan New Area",
+  "description": "中国雄安官网“领导信息”栏目，共列出雄安新区领导12人：张国华、吴波、罗之芹、于国义、刘志亮、高怀军、王纪平、耿锋、李华夏、郝中华、梅新阳、杨磊。其中张国华为省政协主席、党组书记，省委常委，雄安新区党工委书记、管委会主任。",
+  "numberOfItems": 12,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "张国华"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "吴波"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "罗之芹"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "于国义"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "刘志亮"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "高怀军"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "王纪平"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "耿锋"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "李华夏"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "郝中华"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "梅新阳"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "杨磊"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/zwgk/ldxx.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.xiongan.gov.cn/zwgk/ldxx.html",
+  "documentTitle": "领导信息",
+  "documentTitleEn": "Leadership Information",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《领导信息》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "本件仅列源页领导姓名；各人职务与分工详见源页。"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/zwgk/ldxx.html",
+  "datePublishedBasis": "not-stated"
+}

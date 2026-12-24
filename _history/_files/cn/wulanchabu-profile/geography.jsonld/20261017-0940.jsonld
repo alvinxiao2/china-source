@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-profile:geography",
+  "name": "自然地理",
+  "alternateName": "Physical Geography",
+  "description": "乌兰察布自然地理栏目页，长正文直接嵌入栏目页，含地质地貌与气候气象两部分。地貌自北向南由内蒙古高原、乌兰察布丘陵、阴山山地和丘陵台地四部分组成，东西长458公里、南北宽442公里，总面积5.45万平方公里，最高点苏木山主峰海拔2349米。",
+  "text": [
+    "1、地质地貌",
+    "乌兰察布地处内蒙古自治区中部，东西长458公里，南北宽442公里，总面积5.45万平方公里。地貌类型多样，自北向南主要由内蒙古高原、乌兰察布丘陵、阴山山地和丘陵台地四部分组成。属于阴山山脉的大青山东段灰腾梁横亘中部，海拔为1595米～2150米，大青山支脉蛮汉山、马头山、苏木山蜿蜒曲折分布于境内的东南部。习惯上将大青山以南部分称为前山地区，以北部分称为后山地区。前山地区地形复杂、丘陵起伏、沟壑纵横、间有高山，平均海拔1152米～1321米，其中乌兰察布最高点苏木山主峰海拔为2349米。北部丘陵山间盆地相间，有大小不等的平原。最南部为黄土丘陵。",
+    "2、气候气象",
+    "乌兰察布处于北纬40—44度之间，地处中温带，属于大陆性季风气候区。其特殊的地理条件，形成了特殊的气候特点。其夏季平均气温则罕见地明显低于周边所有区域（包括其北部地区），最热月均气候一般也低于20℃，极其适合夏季避暑，是我国的两处最佳避暑气候区之一（另一处在云贵高原，毕节、曲靖、昆明等地）。全市年平均降水量250－430毫米，60%－70％的降水集中在夏季，因此，乌兰察布的夏季，凉爽湿润，兼之空气清新几乎无污染，被中国气象学会命名为“中国草原避暑之都”。"
+  ],
+  "datePublished": "2026-03-30",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/zrdl/index.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zrdl/index.html",
+  "documentTitle": "自然地理",
+  "documentTitleEn": "Physical Geography",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《自然地理》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "页内 <title> 为模板值「乌兰察布市人民政府」；本页 <meta name=\"ArticleTitle\"> 缺失，标题退回取自栏目名（<meta name=\"ColumnName\"> / 页内 .title_name）。"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/zrdl/index.html"
+}

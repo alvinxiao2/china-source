@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "en",
+  "identifier": "howto:en:apec:apec-ceo-summit-registration",
+  "name": "APEC CEO Summit Registration and Participation",
+  "alternateName": "APEC 工商领导人峰会（CEO Summit）报名与参加",
+  "description": "The 2026 APEC CEO Summit will be held in Shenzhen in November 2026, hosted by the China Council for the Promotion of International Trade (CCPIT). The organizer has opened a pre-registration channel for companies, with applications due by September 17, 2026; the summit is expected to draw about 1,000 participants.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Follow the pre-registration channel released by the organizer, the China Council for the Promotion of International Trade (CCPIT)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Companies submit a pre-registration application; the deadline is September 17, 2026."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Expected participants include leaders and government representatives from APEC economies, heads of international organizations, members of the APEC Business Advisory Council, corporate executives, trade and investment promotion agencies, media and think tanks."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Discussions are expected to cover regional trade and investment, artificial intelligence, the digital economy, clean energy, green finance, supply chains, connectivity and development of the Guangdong-Hong Kong-Macao Greater Bay Area."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Organizers plan to release the \"2026 APEC CEO Summit Shenzhen Initiative\" during the event."
+    }
+  ],
+  "totalTime": "Registration deadline: September 17, 2026",
+  "estimatedCost": "Not specified in the official source; please refer to information released by the organizer.",
+  "source": "https://www.szft.gov.cn/en/apec/news/content/post_12975798.html",
+  "sourceEn": "https://www.szft.gov.cn/en/apec/news/content/post_12975798.html",
+  "datePublished": "2026-09-10",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "documentTitle": "Registration opens for APEC CEO Summit in Shenzhen",
+  "documentTitleEn": "Registration opens for APEC CEO Summit in Shenzhen",
+  "documentIssuers": [
+    "The People's Government of Futian District - APEC section (bylined Shenzhen Daily)"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：The People's Government of Futian District - APEC section (bylined Shenzhen Daily)（《Registration opens for APEC CEO Summit in Shenzhen》，https://www.szft.gov.cn/en/apec/news/content/post_12975798.html）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。",
+  "isBasedOn": [
+    "https://www.szft.gov.cn/en/apec/news/content/post_12975798.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12883588.html",
+    "https://www.szlh.gov.cn/lhyw/content/post_12941722.html",
+    "https://www.apecceosummit2026.cn/apec2026/category/slug/about_apec_ceo_summit_2026_zh/articles"
+  ],
+  "evidence": [
+    {
+      "fact": "预报名通道已开放、报名截止 2026-09-17",
+      "anchor": "The China Council for the Promotion of International Trade, or CCPIT, has opened a pre-registration channel for companies, with applications due by Sept. 17, according to information released by the organizer."
+    },
+    {
+      "fact": "预计参会约1000人及参会范围",
+      "anchor": "The summit is expected to draw about 1,000 participants, including leaders and government representatives from APEC economies, heads of international organizations, members of the APEC Business Advisory Council, corporate executives, trade and investment promotion agencies, media and think tanks."
+    },
+    {
+      "fact": "峰会期间计划发布《深圳倡议》",
+      "anchor": "Organizers also plan to release the “2026 APEC CEO Summit Shenzhen Initiative” during the event."
+    }
+  ],
+  "notes": [
+    "This entry records the registration channel and participant scope of the CEO Summit as of the source page's publication date (2026-09-10).",
+    "The summit's basic information (dates 2026-11-17 to 11-18, theme, organizer) is in the built entry business-leaders-summit.",
+    "The source page was published on 2026-09-10."
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "event:en:apec:business-leaders-summit"
+    }
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "регистрация на саммит АТЭС 2026",
+    "inscripción cumbre de líderes empresariales APEC 2026",
+    "تسجيل قمة أبيك 2026",
+    "APEC CEO Summit registration"
+  ]
+}

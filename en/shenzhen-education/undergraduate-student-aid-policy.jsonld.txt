@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-education:undergraduate-student-aid-policy",
+  "name": "Financial Aid Policies for the Undergraduate and Junior College Education Stage (State-Funded Part)",
+  "description": "At the higher-education undergraduate/junior-college stage the State has established a system of student financial aid combining the National Scholarship,the National Inspirational Scholarship,the National Grant,the national student loan and other forms. Key points:the National Scholarship for undergraduates/junior-college students is RMB 8,000 per student per year (60,000 students rewarded annually);the National Inspirational Scholarship is RMB 5,000 per student per year;.",
+  "text": [
+    "At the higher-education undergraduate/junior-college stage the State has established a system of student financial aid combining the National Scholarship, the National Inspirational Scholarship, the National Grant, the national student loan and other forms. (verbatim)",
+    "1. National Scholarship for undergraduates/junior-college students: rewards exceptionally outstanding full-time undergraduate/junior-college students (including higher vocational and second bachelor's degree students) within the national enrolment plan; 60,000 students are rewarded annually, RMB 8,000 per student per year, with an honour certificate uniformly printed by the State.",
+    "2. National Inspirational Scholarship for undergraduates/junior-college students: rewards full-time undergraduate/junior-college students (including higher vocational and second bachelor's degree students) within the national enrolment plan who are both excellent in character and learning and from financially disadvantaged families; RMB 5,000 per student per year.",
+    "3. National Grant for undergraduates/junior-college students: supports full-time undergraduate/junior-college students from financially disadvantaged families within the national enrolment plan (including preparatory, higher vocational and second bachelor's degree students, excluding veteran students); the average standard is RMB 3,300 per student per year, and the specific standard is determined by the institution within RMB 2,000-4,500, in 2-3 tiers. All full-time in-school veteran students enjoy the National Grant at RMB 3,300 per student per year.",
+    "4. National student loan: a credit loan provided by financial institutions under the leadership of the government to financially disadvantaged higher-education students, used in priority for tuition and accommodation during study, with any excess usable to cover living expenses; capped at RMB 16,000 per student per year, with interest borne by the State during study. The loan term is the programme duration plus 15 years, with a maximum of 22 years. The interest rate is the same-period loan prime rate (LPR) minus 60 basis points. It is divided into the origin-based credit student loan and the campus-based national student loan; a borrower may not apply for both in the same academic year.",
+    "5. State education aid for higher-education students performing military service: for students conscripted for compulsory military service or recruited as non-commissioned officers, the tuition paid during study is compensated in a lump sum at enlistment or the national student loan used for tuition is repaid, and for those who resume or start study after discharge tuition is reduced or waived. The standard is at most RMB 16,000 per student per year.",
+    "6. Tuition compensation and student loan repayment for grassroots employment: for fresh graduates of central higher-education institutions who voluntarily take up employment at grassroots units below county level in the central and western regions, remote and border areas and old industrial bases for a service period of 3 years or more, tuition is compensated or the national student loan used for tuition is repaid, at up to RMB 16,000 per student per year. For local higher-education graduates, the compensation and repayment are formulated by local authorities with reference to central policy."
+  ],
+  "source": "https://szeb.sz.gov.cn/home/jyfw/fwxsjz/jyjz/zkzcwj/content/post_11567545.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://szeb.sz.gov.cn/home/jyfw/fwxsjz/jyjz/zkzcwj/content/post_11567545.html",
+  "documentTitle": "本专科生教育阶段资助政策（深圳市教育局）",
+  "documentTitleEn": "Financial Aid Policies for the Undergraduate and Junior College Education Stage (Shenzhen Municipal Education Bureau)",
+  "documentIssuers": [
+    "深圳市教育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市教育局 (本专科生教育阶段资助政策（深圳市教育局）)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "国家助学贷款等多种形式有机结合的高校学生资助政策体系",
+      "anchor": "国家助学贷款等多种形式有机结合的高校学生资助政策体系"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "All reachable .gov.cn endpoints in this direction are **HTTPS** (no http-only found), so no scheme field is set. *.sz.gov.cn uses wildcard DNS (a successful DNS lookup does NOT prove a site exists).",
+    "Source section \"Education Services > Serving Students (Parents) > Student Financial Aid > Policy Documents\"; source Shenzhen Municipal Education Bureau.",
+    "This item is a national financial aid policy (applicable nationwide), published via the Shenzhen Municipal Education Bureau website; this batch captures the key points of its full text on financial aid at the undergraduate/junior-college stage.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/home/jyfw/fwxsjz/jyjz/zkzcwj/content/post_11567545.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://szeb.sz.gov.cn/home/jyfw/fwxsjz/jyjz/zkzcwj/content/post_11567545.html",
+      "name": "本专科生教育阶段资助政策（深圳市教育局）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-education/undergraduate-student-aid-policy.jsonld",
+      "name": "Financial Aid Policies for the Undergraduate and Junior College Education Stage (State-Funded Part)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

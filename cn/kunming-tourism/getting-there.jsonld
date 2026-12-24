@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:kunming-tourism:getting-there",
+  "name": "昆明交通到达",
+  "alternateName": "Kunming Transport and Access",
+  "description": "据昆明市统计局《昆明市2024年国民经济和社会发展统计公报》，2024年全市铁路、公路、水路货物运输总量58691.95万吨，比上年增长1.3%，其中铁路5997.81万吨、公路52694.14万吨；旅客运输总量10517.12万人次，比上年增长19.1%，其中铁路4548.59万人次、公路5866.77万人次、水运101.76万人次。",
+  "text": [
+    "全年铁路、公路、水路货物运输总量58691.95万吨，比上年增长1.3%。其中，铁路货物运输量5997.81万吨，公路货物运输量52694.14万吨。",
+    "全年铁路、公路、水路旅客运输总量10517.12万人次，比上年增长19.1%。其中，铁路旅客运输量4548.59万人次，公路旅客运输量5866.77万人次，水运旅客运输量101.76万人次。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.km.gov.cn/c/2025-07-18/5003243.shtml",
+  "sourceEn": "https://www.km.gov.cn/c/2025-07-18/5003243.shtml",
+  "isBasedOn": "https://www.km.gov.cn/c/2025-07-18/5003243.shtml",
+  "documentTitle": "昆明市2024年国民经济和社会发展统计公报（交通运输）",
+  "documentTitleEn": "Kunming 2024 Statistical Communique (Transport section)",
+  "documentIssuers": [
+    "昆明市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：昆明市统计局（《昆明市2024年国民经济和社会发展统计公报（交通运输）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.km.gov.cn/c/2025-07-18/5003243.shtml",
+      "name": "昆明市2024年国民经济和社会发展统计公报（交通运输）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/kunming-tourism/getting-there.jsonld",
+      "name": "昆明交通到达"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

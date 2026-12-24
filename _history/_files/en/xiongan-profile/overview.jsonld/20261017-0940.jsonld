@@ -1,0 +1,174 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "identifier": "collectionpage:en:xiongan-profile:overview",
+  "name": "Xiongan New Area City Overview",
+  "documentTitle": "雄安新区概览（中国雄安官网）",
+  "documentTitleEn": "Xiongan New Area Overview (China Xiongan Official Website)",
+  "alternateName": "雄安新区城市介绍",
+  "description": "Overview of Xiongan New Area (Hebei Xiongan New Area):it lies in central Hebei,in the hinterland of Beijing,Tianjin and Baoding,105 km from both Beijing and Tianjin;on 1 April 2017 the CPC Central Committee and the State Council decided to establish Hebei Xiongan New Area;its planned scope covers the administrative areas of Xiongxian.",
+  "hasPart": [
+    {
+      "@id": "xiongan-profile/damei-xiongan",
+      "name": "Beautiful Xiongan",
+      "description": "The \"Beautiful Xiongan\" main section of the official website of Xiongan New Area. Overview: Xiongan New Area lies in the hinterland of Beijing, Tianjin and Baoding, 105 km from both Beijing and Tianjin, 155 km from Shijiazhuang, 30 km from Baoding and 55 km from Beijing's new airport. Administrative divisions: the planned scope of Xiongan New Area covers the administrative areas of the three counties of Xiongxian, Rongcheng and Anxin (including the Baiyangdian waters), plus Mozhou Town, Gougezhuang Town and Qijianfang Township of Renqiu City and Longhua Township of Gaoyang County, with a planned area of 1,770 square kilometers. The section has sub-sections on cultural heritage, transportation, tourism, food and historical evolution."
+    },
+    {
+      "@id": "xiongan-profile/institutional-functions",
+      "name": "Institutional Functions of Hebei Xiongan New Area",
+      "description": "The \"Institutional Functions\" section of the official website of Xiongan New Area lists institutions including the Party and Government Office, the Party-Masses Work Department, the Publicity, Internet and Information Office, the Social Work Department, the Reform and Development Bureau, the Education Bureau, the Industry, Information Technology, Science and Technology and Data Bureau, the Public Security Bureau, the Finance Bureau, the Natural Resources and Planning Bureau, the Public Services Bureau, the Ecology and Environment Bureau, the Construction and Transport Management Bureau, the Agriculture and Rural Affairs Bureau, the Commerce and Investment Promotion Bureau, the Health Commission, the Emergency Management Bureau, the Comprehensive Law Enforcement Bureau and the Business Environment Bureau of Hebei Xiongan New Area, as well as the Rongdong, Rongxi, Zangang and Startup Area Management Committees, the Management Committee of the Xiongan Area of the China (Hebei) Pilot Free Trade Zone and the Housing Management Center, 25 in total."
+    },
+    {
+      "@id": "xiongan-profile/three-counties-history",
+      "name": "Historical Evolution of the Three Counties under Xiongan New Area",
+      "description": "Records the administrative evolution of the three counties of Xiongxian, Rongcheng and Anxin. Xiongxian: in the Xia Dynasty it belonged to the Youyi clan; Emperor Shizong of the Later Zhou personally led a campaign against the Liao and recovered the Waqiao Pass, establishing Xiongzhou; in the seventh month of the second year of Hongwu of the Ming (1369), Guixin County was abolished and merged into Xiongzhou under Baoding Prefecture; after the founding of the People's Republic of China in October 1949, it belonged to Tianjin Prefecture. Anxin: in the Song Dynasty the Shun'an Jun was established and later elevated to Anzhou; in the Yuan Dynasty Anzhou and Xin'an County both belonged to Baoding Circuit; in the first year of Shunzhi of the Qing (1644), the Ming administrative setup continued to be used. The evolution of Rongcheng is described separately on the source page."
+    },
+    {
+      "@id": "xiongan-profile/historic-imprint",
+      "name": "Historical Imprint",
+      "description": "The \"Beautiful Xiongan — Historical Imprint\" section of the official website of Xiongan New Area, listing articles on Xiongan's history and culture in reverse chronological order, including \"Revealing the True Face of the Dragon Head through Archaeological Science — the Excavation and Restoration of a Tang-Dynasty Dragon Head at the Guzhou City Site in Xiongan\" (2025-06-30), \"The First Batch of Xiongan New Area-Level Intangible Cultural Heritage Representative Items Has Come\" (2025-06-13) and \"From a Millennium-Old Site to a Future 'Landmark'\" (2025-06-11)."
+    },
+    {
+      "@id": "xiongan-profile/planning-outline",
+      "name": "Outline of the Hebei Xiongan New Area Plan",
+      "description": "Issued by the CPC Hebei Provincial Committee and the Hebei Provincial People's Government in April 2018. The Outline has ten chapters: General Requirements; Building a Scientific and Reasonable Spatial Layout; Shaping the Urban Style of the New Era; Creating a Beautiful Natural Ecological Environment; Developing High-End and High-Tech Industries; Providing High-Quality Shared Public Services; Building a Fast and Efficient Transportation Network; Building a Green and Smart New City; Building a Modern Urban Security System; and Ensuring the Orderly and Effective Implementation of the Plan, with an appendix of major planning indicators and attached maps. The source page is a serial of 11 pages (the first page has 3,191 characters); this item consolidates the pages into one."
+    },
+    {
+      "@id": "xiongan-profile/planning-outline-approval",
+      "name": "Reply of the CPC Central Committee and the State Council on the Outline of the Hebei Xiongan New Area Plan",
+      "description": "Authorized for release by Xinhua News Agency on April 20, 2018. The reply approves the Outline of the Hebei Xiongan New Area Plan and states that the establishment of Hebei Xiongan New Area is another new area of national significance after the Shenzhen Special Economic Zone and the Shanghai Pudong New Area, and is a millennium plan and a matter of national importance. The reply specifies that Xiongan New Area adopts cluster-based development, forming an urban-rural spatial layout of \"one principal city, five auxiliary cities and multiple nodes\"; the initial development area forms a spatial layout of \"northern city, central garden, southern wetland.\" The blue-green space ratio is to remain at 70%, and the long-term development intensity is to be controlled at 30%; the startup area covers 20 to 30 square kilometers, the initial development area about 100 square kilometers, and the mid-term development area about 200 square kilometers."
+    },
+    {
+      "@id": "xiongan-profile/master-plan-approval",
+      "name": "Reply of the State Council on the Master Plan for Hebei Xiongan New Area (2018-2035)",
+      "description": "Document No. Guohan [2018] 159. The reply agrees in principle to the Master Plan for Hebei Xiongan New Area (2018-2035), and requires that Xiongan New Area's strategic positioning be firmly grasped, that Xiongan New Area and the Beijing Municipal Administrative Center form a new pair of wings for Beijing, and that together with the construction of the Zhangbei area driven by the 2022 Beijing Winter Olympics and Winter Paralympics they form the two wings of Hebei, so as to promote the coordinated development of the Beijing-Tianjin-Hebei region; it also requires the orderly transfer of Beijing's non-capital functions, focusing on universities, research institutes, medical institutions, corporate headquarters, financial institutions and public institutions."
+    },
+    {
+      "@id": "xiongan-profile/millennium-plan",
+      "name": "Millennium Plan (Xiongan Special Topic Overview)",
+      "description": "The \"Millennium Plan\" special topic overview on the official website of Xiongan New Area, gathering sections such as audio-visual records, central deployments and major moments. Major moments include: on November 13, 2024, Li Qiang, member of the Standing Committee of the Political Bureau of the CPC Central Committee and Premier of the State Council, conducted a survey in Hebei; from February 1 to 3, 2024, Li Xi, member of the Standing Committee of the Political Bureau of the CPC Central Committee and Secretary of the Central Commission for Discipline Inspection, visited Hebei for a survey; on June 30, 2023, the Political Bureau of the CPC Central Committee met to review the \"Opinions on Several Policies and Measures to Support the High-Standard and High-Quality Construction of Xiongan New Area\"; and on April 1, 2017, the CPC Central Committee and the State Council decided to establish Hebei Xiongan New Area."
+    },
+    {
+      "@id": "xiongan-profile/cultural-heritage",
+      "name": "Cultural Heritage",
+      "description": "The \"Beautiful Xiongan — Cultural Heritage\" section of the official website of Xiongan New Area, listing articles on Xiongan's history and culture, including \"Revealing the True Face of the Dragon Head through Archaeological Science\" (2025-06-30), \"100 Xiongan Cultural Terms No. 4: the Mozhou City Site\" (2025-06-27) and \"Xiongan 'You' Mean It — When Intangible Cultural Heritage Meets the 'City of the Future'\" (2025-06-24)."
+    },
+    {
+      "@id": "xiongan-profile/tourism",
+      "name": "Tourism",
+      "description": "The \"Beautiful Xiongan — Tourism\" section of the official website of Xiongan New Area, listing articles on Xiongan tourism, including \"the Startup Area in Bright Lights\" (2025-06-18), \"Dragon Boat Race\" (2025-06-04), \"Baiyangdian\" (2025-05-20), \"Central Green Valley\" (2025-05-10) and \"the Hehuadian School Literature Museum\" (2025-04-28)."
+    },
+    {
+      "@id": "xiongan-profile/transportation",
+      "name": "Transportation (Beautiful Xiongan)",
+      "description": "The \"Beautiful Xiongan — Transportation\" section of the official website of Xiongan New Area, gathering news on the new area's transport construction, including \"the Xiongan-Shangqiu Section of the Beijing-Hong Kong High-Speed Railway Officially Opens\" (2026-09-28), \"the Beijing-Xiongan Express Line Starts Full-Line Trial Operation\" (2026-09-12), \"the Shijiazhuang-Xiongan Railway Completes Its First Bridge Rotation\" (2026-08-21) and \"the 'Regulations on the Safe Operation of the Rail Express Line of Hebei Xiongan New Area' Take Effect\" (2026-07-02)."
+    },
+    {
+      "@id": "xiongan-profile/folk-customs",
+      "name": "Folk Customs",
+      "description": "The \"Beautiful Xiongan — Folk Customs\" section of the official website of Xiongan New Area, listing articles on Xiongan's folklore and intangible cultural heritage, including \"The First Batch of Xiongan New Area-Level Intangible Cultural Heritage Representative Items Has Come\" (2025-06-13), \"Anxin County of Xiongan New Area Holds the First Baiyangdian Dragon Boat Race\" (2025-06-04) and \"The Hehuadian School Literature Museum Opens\" (2025-04-28)."
+    },
+    {
+      "@id": "xiongan-profile/food",
+      "name": "Food",
+      "description": "The \"Beautiful Xiongan — Food\" section of the official website of Xiongan New Area, listing articles on Xiongan cuisine, including \"Candied Hawthorns\" (2025-04-22), \"Baiyangdian Stewed Fish\" (2025-04-15), \"Lamb Offal Noodles\" (2025-01-24), \"Anxin Whole-Fish Banquet\" (2025-01-07) and \"Xiongan Sweet Potato\" (2024-11-28)."
+    },
+    {
+      "@id": "xiongan-policy/policy-documents-portal",
+      "name": "Policy Documents",
+      "description": "The \"Policy Documents\" section page of the official website of Xiongan New Area, serving as the general portal for the new area's policy documents and displaying them in reverse chronological order. It includes the \"Notice of the Reform and Development Bureau of Hebei Xiongan New Area on Setting the Central Heating Price of Xiongan New Area\" (2026-09-01), the \"Notice of the Construction and Transport Management Bureau of Hebei Xiongan New Area on Issuing the Interim Measures for the Administration of Construction Permits for Construction Projects in Xiongan New Area\" (2026-06-24), the \"Regulation on the Safe Operation of the Rail Express Line of Hebei Xiongan New Area\" (2026-06-06) and the \"Measures for the Administration of Subsidies for Inclusive Childcare Institutions in Xiongan New Area (Trial)\" (2026-05-14)."
+    },
+    {
+      "@id": "xiongan-policy/private-investment-expansion-plan",
+      "name": "Implementation Plan on Further Broadening the Fields of Private Investment",
+      "description": "Released by the Reform and Development Bureau of Xiongan New Area on April 20, 2026. Based on the new area's phased characteristics of \"two equal emphases\" and \"three simultaneous advances,\" the plan broadens the channels for private investment participation and aims to build a new open pattern of private investment fields featuring \"industry-led, multi-party coordination and deep participation.\" The plan proposes driving industrial development through the transfer of functions, supporting private enterprises in deeply participating in the three leading industries of aerospace information, artificial intelligence and new materials: for R&D and manufacturing projects of key core components in the aerospace information industry chain, funding support of 20% of the actual project investment (excluding construction and installation investment and land investment), up to 10 million yuan; for major AI industry projects with total investment exceeding 200 million yuan, up to 100 million yuan at 20% of key equipment and system software input."
+    },
+    {
+      "@id": "xiongan-policy/private-investment-funding-support-plan",
+      "name": "Implementation Plan on Further Strengthening Funding and Factor Support for Private Investment",
+      "description": "Released by the Reform and Development Bureau of Xiongan New Area on April 20, 2026. Based on the new area's phased characteristics of \"two equal emphases\" and \"three simultaneous advances,\" the plan aims to build a funding and factor support system of \"government guidance, market operation and diversified supply.\" Relying on the new area's \"self-review and self-issuance\" policy advantage for government special bonds, and centering on the three leading industries of aerospace information and satellite internet, artificial intelligence and new materials, as well as key fields such as the digital economy, low-altitude economy, new infrastructure, green and low-carbon development, culture and tourism, smart cities, livelihood protection and rural revitalization, the plan explores a coordination mechanism between special bonds and private investment."
+    },
+    {
+      "@id": "xiongan-policy/private-investment-policy-environment-plan",
+      "name": "Implementation Plan on Further Improving the Policy Environment for Private Investment",
+      "description": "Released by the Reform and Development Bureau of Xiongan New Area on April 20, 2026. Based on the new area's phased characteristics of \"two equal emphases\" and \"three simultaneous advances,\" the plan aims to build a private investment policy environment system that is \"complete, fair and transparent, convenient and efficient, and high-quality in service.\" The plan proposes establishing a new area private investment project pool with dynamic updating and tiered, categorized management by project type and maturity; quality projects that meet the 109 major projects of the national \"15th Five-Year Plan\" and the new area's industrial orientation are included in the new area's annual key project list."
+    },
+    {
+      "@id": "xiongan-policy/construction-permit-interim-measures",
+      "name": "Notice of the Construction and Transport Management Bureau of Hebei Xiongan New Area on Issuing the Interim Measures for the Administration of Construction Permits for Construction Projects in Xiongan New Area",
+      "description": "Document No. Xiongan Jianjiao Zi [2026] 44, released on June 24, 2026. The Interim Measures for the Administration of Construction Permits for Construction Projects in Xiongan New Area were reviewed and adopted at the 22nd enlarged meeting of the Party Working Committee of Xiongan New Area in 2026. The construction permit referred to in the Measures includes three types: the construction opinion registration letter, the construction permit certificate and the construction preparation letter; Xiongan New Area exercises unified management of construction permits, and water conservancy, highway and waterway projects that handle construction permits under these Measures need not separately handle commencement filing, construction approval or commencement reports."
+    },
+    {
+      "@id": "xiongan-policy/rail-transit-safety-regulation",
+      "name": "Regulation on the Safe Operation of the Rail Express Line of Hebei Xiongan New Area",
+      "description": "Adopted on May 28, 2026 at the 21st session of the Standing Committee of the 14th Hebei Provincial People's Congress, and promulgated on June 6, 2026. The Regulation applies to the operation, safety, supervision and management of the express line from Xiongan New Area to Beijing Daxing International Airport and its branches within the administrative area of Hebei Province; it has six chapters: General Provisions; Protection of Lines and Facilities; Operation Safety and Services; Emergency Management; Legal Liability; and Supplementary Provisions."
+    },
+    {
+      "@id": "xiongan-profile/agriculture-industry-adjustment-plan",
+      "name": "Special Plan for the Adjustment of the Agricultural Industry Structure of Hebei Xiongan New Area (2021-2025)",
+      "description": "The plan proposes advancing the adjustment of the agricultural industry structure and developing green, eco-friendly agriculture to achieve quality, efficiency and momentum changes in Xiongan New Area's agricultural development; this is an important task for the new area's agricultural and rural economic development at present and in the period ahead, and a major strategic decision made by the CPC Central Committee, the State Council and the provincial Party committee and government in the course of Xiongan New Area's development."
+    },
+    {
+      "@id": "xiongan-profile/startup-area-regulatory-plan",
+      "name": "Regulatory Detailed Plan for the Startup Area of Hebei Xiongan New Area",
+      "description": "As the area to be built first in Xiongan New Area, the startup area bears the tasks of landing the first batch of projects transferred from Beijing's non-capital functions, gathering high-end innovation factors, leading high-quality development and presenting the embryonic form of the new area. Prepared on the basis of the Outline of the Hebei Xiongan New Area Plan, the Master Plan for Hebei Xiongan New Area and the Plan for the Ecological Treatment and Protection of Baiyangdian Lake, and coordinated with the Regulatory Plan for the Initial Development Area of Hebei Xiongan New Area, it is the statutory basis for guiding the construction and management of the startup area, carrying out territorial space development and protection, and implementing territorial space use control and planning permission."
+    },
+    {
+      "@id": "xiongan-profile/initial-area-regulatory-plan",
+      "name": "Regulatory Plan for the Initial Development Area of Hebei Xiongan New Area",
+      "description": "As the principal urban area of Xiongan New Area, the initial development area bears the era mission of concentrating the transfer of Beijing's non-capital functions and the historical mission of creating a model of \"Xiongan quality\" and cultivating a new engine for a modern economic system. This plan is the basic basis for guiding the planning and construction of the initial development area, with a planning horizon to 2035 and an outlook to the middle of this century."
+    },
+    {
+      "@id": "xiongan-profile/geothermal-geological-survey-plan",
+      "name": "The Plan for the Protection and Development of Geothermal Resources (2019-2025) and the Geological Survey Plan (2019-2025) of Xiongan New Area Are Issued for Implementation",
+      "description": "China Xiongan official website, January 11, 2020: the Plan for the Protection and Development of Geothermal Resources (2019-2025) and the Geological Survey Plan (2019-2025) of Xiongan New Area have recently been issued for implementation by the CPC Working Committee and the Management Committee of Hebei Xiongan New Area, providing an important basis for the lawful conduct of geological survey and the supervision and management of the protection and development of geothermal resources in Xiongan New Area."
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "This item is an aggregation layer; the specific content of each referenced entity prevails."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area, Hebei"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Establishment",
+      "value": "1 April 2017"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Planned area",
+      "value": "1,770 sq km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Location",
+      "value": "hinterland of Beijing, Tianjin and Baoding; 105 km from both Beijing and Tianjin"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Planned scope",
+      "value": "Xiongxian, Rongcheng and Anxin counties (incl. Baiyangdian) plus part of Renqiu City and Gaoyang County"
+    }
+  ],
+  "retrievedAt": "2026-10-10",
+  "inLanguage": "en",
+  "attribution": "Source: China Source\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "sourceEn": "https://www.xiongan.gov.cn/",
+  "datePublishedBasis": "not-stated"
+}

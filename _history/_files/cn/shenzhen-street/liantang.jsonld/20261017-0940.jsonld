@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:liantang",
+  "name": "深圳市罗湖区莲塘街道办事处",
+  "alternateName": "Liantang Subdistrict Office, Luohu District, Shenzhen",
+  "description": "莲塘街道办事处位于梧桐山麓、罗湖区东部，东起梧桐山西隧道口，西至罗芳路口，北依仙湖植物园，南至深港边防莲塘河，与香港新界打鼓岭毗邻。办公地址为深圳市罗湖区莲塘街道国威路152号松源大厦2楼，联系方式0755-25700352，投诉电话0755-25703235，电子邮箱lh_ltb@szlh.gov.cn，工作时间周一至周五9:00—12:00、14:00—18:00（法定节假日除外）。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市罗湖区莲塘街道办事处",
+    "telephone": "0755-25700352",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市罗湖区莲塘街道国威路152号松源大厦2楼",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "办公地址",
+      "value": "深圳市罗湖区莲塘街道国威路152号松源大厦2楼"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系方式",
+      "value": "0755-25700352"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "投诉电话",
+      "value": "0755-25703235"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "电子邮箱",
+      "value": "lh_ltb@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "工作时间",
+      "value": "周一至周五 9:00—12:00、14:00—18:00（法定节假日除外）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公交指引",
+      "value": "莲塘街道办站：113、214、218、220、27、311、333、336、381、57、B704、K113、N15 路"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "罗湖区莲塘街道办事处",
+  "documentTitleEn": "Liantang Subdistrict Office, Luohu District",
+  "documentIssuers": [
+    "深圳市罗湖区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市罗湖区人民政府办公室（《罗湖区莲塘街道办事处》 https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "机构边界、地址、联系方式、投诉渠道、工作时间、公交指引取自官方「政府机构 > 街道办事处」页，逐字转写；该页未列辖区面积与社区数，故不收录。"
+  ],
+  "datePublishedBasis": "not-stated"
+}

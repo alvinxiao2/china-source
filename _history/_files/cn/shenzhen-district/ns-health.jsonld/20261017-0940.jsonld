@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-district:ns-health",
+  "name": "南山区医疗服务·辖区医疗机构名录",
+  "alternateName": "Medical Services of Nanshan District - Directory of Medical Institutions",
+  "description": "深圳市南山区人民政府“主题服务 > 医疗服务”页所列辖区医疗机构名录与服务信息。源页按机构逐一列出名称、地址、机构级别、机构等级、上级主管部门、是否医保定点医院及联系电话（照源页逐字）。",
+  "numberOfItems": 7,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "深圳市南山区人民医院",
+      "description": "地址：深圳市南山区桃园路89号；机构级别：三级；机构等级：甲等；上级主管部门：南山区卫生健康局；是否医保定点医院：是；监督投诉电话：0755-26553111；联系电话：0755-26553111"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "前海蛇口自贸区医院",
+      "description": "地址：深圳市蛇口工业七路128号；机构级别：三级；机构等级：无；上级主管部门：南山区卫生健康局；是否医保定点医院：是；监督投诉电话：0755-21606999-3018；联系电话：0755-21606999"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "南方科技大学医院",
+      "description": "地址：深圳市南山区西丽留仙大道6019号；机构级别：三级；机构等级：无；上级主管部门：南山区卫生健康局；是否医保定点医院：是；监督投诉电话：0755-26999580；联系电话：0755-25232188-3030"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "深圳市南山区妇幼保健院",
+      "description": "地址：深圳市南山区蛇口湾厦路1号；机构级别：三级；机构等级：甲等；上级主管部门：南山区卫生健康局；是否医保定点医院：是；监督投诉电话：0755-87850088-60666；联系电话：0755-87850088-10126、0755-26566646"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "深圳市南山区慢性病防治院",
+      "description": "地址：深圳市南山区粤海街道南商路16号；机构级别：无；机构等级：无；上级主管部门：南山区卫生健康局；是否医保定点医院：是；监督投诉电话：0755-26648381；联系电话：0755-26403300"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "深圳市南山区卫生监督所",
+      "description": "地址：深圳市南山区留仙大道1298号；办公电话：0755-26640480；监督电话：0755-26648321"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "深圳市南山区疾病预防控制中心",
+      "description": "地址：深圳市南山区粤海街道南商路95号；办公电话：0755-26413125；监督电话：0755-26417387"
+    }
+  ],
+  "source": "https://www.szns.gov.cn/bsfw/ztfw/yljszt/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/bsfw/ztfw/yljszt/index.html",
+  "documentTitle": "医疗服务",
+  "documentTitleEn": "Medical Services of Nanshan District",
+  "documentIssuers": [
+    "深圳市南山区人民政府办公室",
+    "深圳市南山区政务服务和数据管理局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市南山区人民政府办公室、深圳市南山区政务服务和数据管理局（《医疗服务》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页为南山区政府“主题服务 > 医疗服务”页；机构信息照源页逐字转写，未增补源页以外的信息。",
+    "源页另含通知公告、政策文件与常见问题等动态条目（及办事指南入口），本件只收录机构名录部分。"
+  ],
+  "isBasedOn": "https://www.szns.gov.cn/bsfw/ztfw/yljszt/index.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:hongkong-massacres-list",
+  "name": "侵华日军在香港制造的惨案名录（部分）",
+  "description": "抗日战争纪念网《苦难的三年零八个月》一文所列日军在香港制造的惨案，按该文小标题逐案收录，共 2 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是香港的完整统计。",
+  "numberOfItems": 2,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "香港占领地人口普查屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "香港占领地人口普查屠杀",
+        "startDate": "1942年9月",
+        "location": {
+          "@type": "Place",
+          "name": "香港"
+        },
+        "description": "1942年9月，香港占领地政府举行首次人口普查，日军在清查中杀害大量平民，遇害及被捕后失踪者2千余人。",
+        "casualties": "遇害及被捕后失踪者2千余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "银矿湾惨案",
+      "item": {
+        "@type": "Event",
+        "name": "银矿湾惨案",
+        "startDate": "1945年8月15日后",
+        "location": {
+          "@type": "Place",
+          "name": "大屿山银矿湾（今香港大屿山）"
+        },
+        "description": "1945年8月15日日本宣布无条件投降后，日军在大屿山银矿湾等地搜捕游击队，逮捕村长和村民共300人，造成11名村民遇害，多人受伤，多间房屋被纵火焚毁。",
+        "casualties": "逮捕村长和村民共300人，11名村民遇害，多人受伤，多间房屋被纵火焚毁"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-923-122866.html",
+  "datePublished": "2022-07-27",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-923-122866.html",
+  "documentTitle": "苦难的三年零八个月",
+  "documentTitleEn": "The Three Years and Eight Months of Suffering",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本件收 2 条，均取自源文“日本占领香港期间犯下了罄竹难书的战争罪行，举数例如下”一节，两案均带明确死难数字。",
+    "该节另列“海南岛苦役”（约2万名港人和2万名内地人被强掳至海南岛，4万名华工中仅约5千人幸存），因发生地点在海南岛，不属香港，不立条。",
+    "源文其余内容（宪兵酷刑、军票、粮食配给、伐林等）只作概括叙述，未给个案死难数，不立条。",
+    "覆盖范围为香港日占时期，且仅限该文所举 2 案，不是香港全部惨案名录。"
+  ],
+  "evidence": [
+    {
+      "anchor": "人口普查杀害无辜：1942年9月，香港占领地政府举行首次人口普查，日军在清查中杀害大量平民，遇害及被捕后失踪者2千余人。"
+    },
+    {
+      "anchor": "银矿湾惨案：1945年8月15日日本宣布无条件投降后，日军在大屿山银矿湾等地搜捕游击队，逮捕村长和村民共300人，造成11名村民遇害，多人受伤，多间房屋被纵火焚毁。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《苦难的三年零八个月》（2022-07-27）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-923-122866.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-923-122866.html",
+      "name": "苦难的三年零八个月"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/hongkong-massacres-list.jsonld",
+      "name": "侵华日军在香港制造的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

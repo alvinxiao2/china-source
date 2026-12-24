@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:apec:apec-2026-meetings-calendar",
+  "name": "APEC 2026 配套部长级会议与高官会全清单",
+  "alternateName": "APEC 2026 Ministerial Meetings and Senior Officials' Meetings (Full List)",
+  "description": "汇总 APEC 2026“中国年”已公开的配套高官会与部长级会议：APEC 非正式高官会（ISOM，深圳）、第一次高官会（SOM1，广州）、第27届科技创新政策伙伴关系（PPSTI）会议（广州）、财金副手会（上海）、第二次高官会（SOM2，上海）、APEC 林业部长级会议（深圳）、第三次高官会（SOM3，大连）等。",
+  "numberOfItems": 10,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "APEC 研讨会与非正式高官会（ISOM）深圳 2025-12-11 至 2025-12-12"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "第27届 APEC 科技创新政策伙伴关系（PPSTI）会议 广州 2026-02-01"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "APEC 财金副手会 上海 2026-02-04 至 2026-02-05"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "第一次高官会（SOM1）广州 2026-02"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "第二次高官会（SOM2）上海 2026-05-18 至 2026-05-19"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "2026 APEC 林业部长级会议 深圳 2026-07-27 至 2026-07-28（通过联合声明）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "第三次高官会（SOM3）大连 2026-08-28"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "第16届 APEC 能源部长会议 北京 2026-09-11"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "第8届 APEC 人力资源开发部长会议 南京 2026-09-21"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "第12届 APEC 交通部长会议 北京 2026-09-22"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/en/apec/news/content/post_12806294.html",
+  "sourceEn": "https://www.szft.gov.cn/en/apec/news/content/post_12806294.html",
+  "datePublished": "2026-05-26",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "documentTitle": "Second APEC Senior Officials' Meeting held in Shanghai",
+  "documentTitleEn": "Second APEC Senior Officials' Meeting held in Shanghai",
+  "documentIssuers": [
+    "深圳市福田区人民政府 · APEC 专区（原文署名 Shenzhen Daily）"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市福田区人民政府 · APEC 专区（原文署名 Shenzhen Daily）（《Second APEC Senior Officials' Meeting held in Shanghai》，https://www.szft.gov.cn/en/apec/news/content/post_12806294.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。",
+  "isBasedOn": [
+    "https://www.szft.gov.cn/en/apec/news/content/post_12806294.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12795129.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12747770.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12775842.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12748278.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12747659.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12913514.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12875664.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12748278.html",
+    "https://www.szft.gov.cn/en/apec/photos/content/post_12758609.html",
+    "https://apec2026.cn/node_198.html"
+  ],
+  "evidence": [
+    {
+      "fact": "第二次高官会（SOM2）上海 2026-05-18 至 05-19",
+      "anchor": "The Second APEC Senior Officials' Meeting (SOM) for 2026 was held in Shanghai from May 18 to 19, 2026."
+    },
+    {
+      "fact": "高官会分广州/上海/大连三地（2026 年 2/5/8 月）",
+      "anchor": "This year’s senior officials’ meetings are being held in Guangzhou, Shanghai and Dalian in February, May and August, respectively."
+    },
+    {
+      "fact": "APEC 林业部长级会议 2026-07-27 至 07-28 在深圳",
+      "anchor": "The 2026 APEC Ministerial Meeting on Forestry is scheduled to take place in Shenzhen from July 27 to 28."
+    }
+  ],
+  "notes": [
+    "本件为已公开发布的配套高官会/部长级会议聚合索引，非全量名录；后续会议将陆续公布。",
+    "第7–10 项与已建件 related-ministerial-meetings（来源 APEC 中国 2026 官方站 EVENTS 页）为交叉引用，此处按时间并入全清单。",
+    "来源页发布日期 2026-05-26。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "встречи министров АТЭС 2026",
+    "reuniones ministeriales APEC 2026",
+    "اجتماعات أبيك الوزارية 2026",
+    "APEC 2026 ministerial meetings list"
+  ]
+}

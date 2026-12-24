@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "en",
+  "identifier": "place:en:customs:customs-service-map",
+  "name": "Shenzhen Customs Government Service Map (Trial Operation)",
+  "description": "Shenzhen Customs' \"Government Services > Government Service Map (Trial Operation)\", an entrance to the distribution of Shenzhen Customs and subordinate customs service premises. The page body (venue list) was not retrieved; only navigation and footer remain, so this item is entry-level. Shenzhen Customs office address: No. 2006 Shennan Avenue, Futian District, Shenzhen, postcode 518026; national customs 12360 unified service hotline.",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Sponsor",
+      "value": "Shenzhen Customs of the People's Republic of China"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "No. 2006 Shennan Avenue, Futian District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Postcode",
+      "value": "518026"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Service hotline",
+      "value": "0755-12360 (national customs 12360 unified service hotline)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Status",
+      "value": "trial operation"
+    }
+  ],
+  "source": "http://shenzhen.customs.gov.cn/shenzhen_customs/zwfw/zwdt/index.html",
+  "scheme": "http-only",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "http://shenzhen.customs.gov.cn/shenzhen_customs/zwfw/zwdt/index.html",
+  "documentTitle": "Government Service Map (Shenzhen Customs of the PRC)",
+  "documentTitleEn": "Government Service Map (Shenzhen Customs of the PRC)",
+  "documentIssuers": [
+    "中华人民共和国深圳海关"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 中华人民共和国深圳海关 (Government Service Map (Shenzhen Customs of the PRC))\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "scheme:\"http-only\" — this government site is currently reachable over HTTP only (HTTPS unavailable), so source records the http address.",
+    "Degraded to entry-level: the page returns 200, but the body (venue/map data) was not retrieved; only navigation and footer remain. This item gives only the entrance plus the known contact address.",
+    "The page describes itself as \"trial operation\".",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified"
+}

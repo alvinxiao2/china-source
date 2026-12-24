@@ -1,0 +1,121 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:shanghai-massacres-list",
+  "name": "侵华日军在上海制造的惨案名录（部分）",
+  "description": "抗日战争纪念网《侵华日军暴行总实录（四）——上海》一文所列日军在上海制造的惨案，按该文小标题逐案收录，共 3 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是上海惨案的完整统计。",
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "宝山县暴行",
+      "item": {
+        "@type": "Event",
+        "name": "宝山县暴行",
+        "startDate": "1932年2月-1937年11月",
+        "location": {
+          "@type": "Place",
+          "name": "江苏省宝山县（今上海市宝山区）"
+        },
+        "description": "1932年“一·二八”淞沪抗战期间，日军在江湾、吴淞、宝山一带烧杀，江湾一地房屋被烧被炸7539间；1937年8月23日日军第十一师团在罗泾小川沙登陆，罗泾一乡在不到100天内被杀害2244人，月浦沿江一带被杀2782人，大场被杀443人。据不完全统计，“八·一三”期间宝山全县被日军残杀的平民达11233人，连同瘟疫、饥饿，全县有2至3万无辜平民死于战祸，占战前人口的19.27%。",
+        "casualties": "1937年被残杀平民11233人；连同瘟疫、饥饿死亡2至3万人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "金山县松隐暴行",
+      "item": {
+        "@type": "Event",
+        "name": "金山县松隐暴行",
+        "startDate": "1937年11月",
+        "location": {
+          "@type": "Place",
+          "name": "江苏省金山县松隐镇（今上海市金山区）"
+        },
+        "description": "1937年农历十月初三日军第十八师团在金山卫登陆后，松隐镇数十家店铺、行庄、米厂被先后放火烧毁。源文列举三起屠杀：1937年农历十月上旬，吴仙搓等15人在朱家小学内被刺死；1938年农历三月十三日，陈慕文等7人在市南村被机枪扫射；1938年4月11日夜日军遭游击队袭击后报复，将朱金祥等数十人用铁丝串起推入火堆烧死。抗战八年中，松隐人民先后被日军杀害者达170人左右，房屋被焚毁1500余间。",
+        "casualties": "先后被杀170人左右，焚毁房屋1500余间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "金山卫暴行",
+      "item": {
+        "@type": "Event",
+        "name": "金山卫暴行",
+        "startDate": "1937年11月5日",
+        "location": {
+          "@type": "Place",
+          "name": "江苏省金山县金山卫（今上海市金山区）"
+        },
+        "description": "1937年11月5日拂晓，日军借大雾从戚家墩至白沙湾一带滩头偷袭金山卫，登陆后兵分两路向北推进。朱海、南门两地群众被杀71人，烧房94间；城内沈春泉一家6口均遭残杀；西门万人塘三四天内被杀30余人。事后统计，金山卫地区共有1015人遭惨杀，房屋被烧毁3059间。",
+        "casualties": "惨杀1015人，烧毁房屋3059间"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45370.html",
+  "datePublished": "2017-02-12",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45370.html",
+  "documentTitle": "侵华日军暴行总实录（四）——上海",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (IV): Shanghai",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本件按源文小标题逐案收录，共 3 条；源文另有两节（吴淞暴行、金山县张家库渔民暴行）未给出该案死难总数，本件不单独立条，避免只凭案名成条。",
+    "数字与表述照源文串写，未作换算或归一；“宝山县暴行”一节同时给出 1937 年全县被残杀 11233 人与连同瘟疫、饥饿死亡 2 至 3 万人两个口径，两者均保留。",
+    "本件覆盖范围为上海市，且仅限该文所列 3 案，不是上海全市名录；源文为转载综述，属媒体类来源（sourceType=media），非官方档案。"
+  ],
+  "evidence": [
+    {
+      "anchor": "全县被日军残杀的平民达11233人"
+    },
+    {
+      "anchor": "全县有2、3万无辜平民死于战祸"
+    },
+    {
+      "anchor": "先后被日军杀害者达170人左右"
+    },
+    {
+      "anchor": "共有1015人遭惨杀，房屋被烧毁3059间"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《侵华日军暴行总实录（四）——上海》（2017-02-12）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45370.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45370.html",
+      "name": "侵华日军暴行总实录（四）——上海"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/shanghai-massacres-list.jsonld",
+      "name": "侵华日军在上海制造的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

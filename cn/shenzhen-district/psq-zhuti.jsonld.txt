@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:psq-zhuti",
+  "name": "深圳市坪山区主题服务",
+  "alternateName": "Thematic Services of Pingshan District, Shenzhen",
+  "description": "深圳市坪山区主题服务按主题与场景汇集办事入口。为民服务含坪山区办事服务专题，覆盖坪山、坑梓、龙田、石井、马峦、碧岭6个街道，以及公共服务与政策精准推送。“一件事”服务含教师资格认定一件事、结婚登记一件事、营业场所装修一件事、餐厅开办一件事。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市坪山区人民政府"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "为民服务",
+      "value": "坪山区办事服务专题（下设坪山、坑梓、龙田、石井、马峦、碧岭6个街道）、公共服务、政策精准推送"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "一件事服务",
+      "value": "教师资格认定一件事、结婚登记一件事、营业场所装修一件事、餐厅开办一件事"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "全生命周期服务",
+      "value": "科技创新、社会保障、知识图谱、医疗卫生、法律援助、户政、企业开办、生育、质量一站式服务、产业空间租售"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "常用查询服务",
+      "value": "社保信息、公园停车、婚姻登记、房屋学位查询、定点医保单位查询、公积金网点查询、火车时刻、医院挂号、坪山气象、汽车摇号、新车登记、驾照约考、汽车违章、深圳地铁、航班动态、学历查询、水费查询、电费查询、燃气查询"
+    }
+  ],
+  "source": "https://www.szpsq.gov.cn/ztfw/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szpsq.gov.cn/ztfw/index.html",
+  "documentTitle": "主题服务-坪山区人民政府",
+  "documentTitleEn": "Thematic Services - Pingshan District People's Government",
+  "documentIssuers": [
+    "中共深圳市坪山区委办公室（深圳市坪山区人民政府办公室、深圳市坪山区外事局、深圳市坪山区档案局）"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中共深圳市坪山区委办公室（深圳市坪山区人民政府办公室、深圳市坪山区外事局、深圳市坪山区档案局）（《主题服务-坪山区人民政府》 https://www.szpsq.gov.cn/ztfw/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "为民服务、一件事服务、全生命周期服务与常用查询服务事项名称取自坪山区政府「主题服务」页，逐字转写。"
+  ],
+  "isBasedOn": "https://www.szpsq.gov.cn/ztfw/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szpsq.gov.cn/ztfw/index.html",
+      "name": "主题服务-坪山区人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/psq-zhuti.jsonld",
+      "name": "深圳市坪山区主题服务"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

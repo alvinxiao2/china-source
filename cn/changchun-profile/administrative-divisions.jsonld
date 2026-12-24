@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:changchun-profile:administrative-divisions",
+  "name": "长春行政区划",
+  "alternateName": "Changchun Administrative Divisions",
+  "description": "长春市政府“长春概貌”页列明：长春市辖朝阳区、南关区、宽城区、二道区、绿园区、双阳区、九台区7个区，以及榆树市、德惠市、公主岭市、农安县3市1县；另含长春经济技术开发区、长春净月高新技术产业开发区、长春新区等6个开发区。该市地处东北地区中部，是吉林省的政治、经济、文化中心。",
+  "text": [
+    "长春市辖朝阳区、南关区、宽城区、二道区、绿园区、双阳区、九台区7个区【含长春经济技术开发区、长春净月高新技术产业开发区、长春新区、长春汽车经济技术开发区、长春莲花山生态旅游度假区、中韩（长春）国际合作示范区6个开发区】和榆树市、德惠市、公主岭市、农安县3市1县。",
+    "地处中华人民共和国东北地区中部，是吉林省的政治、经济、文化中心。"
+  ],
+  "datePublished": "2026-06-20",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://www.changchun.gov.cn/zjzc/ljzc/zrgk/",
+  "sourceEn": "http://www.changchun.gov.cn/zjzc/ljzc/zrgk/",
+  "isBasedOn": "http://www.changchun.gov.cn/zjzc/ljzc/zrgk/",
+  "documentTitle": "长春概貌（行政区划）",
+  "documentTitleEn": "Changchun Overview (Administrative Divisions)",
+  "documentIssuers": [
+    "长春市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：长春市人民政府（《长春概貌（行政区划）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://www.changchun.gov.cn/zjzc/ljzc/zrgk/",
+      "name": "长春概貌（行政区划）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/changchun-profile/administrative-divisions.jsonld",
+      "name": "长春行政区划"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

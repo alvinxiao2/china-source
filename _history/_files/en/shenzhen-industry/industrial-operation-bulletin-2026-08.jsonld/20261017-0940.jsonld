@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-industry:industrial-operation-bulletin-2026-08",
+  "name": "Brief Report on Shenzhen Industrial Operation, January-August 2026",
+  "description": "Released by the Shenzhen Municipal Bureau of Industry and Information Technology on 2026-09-23 (source: Shenzhen Municipal Bureau of Statistics).In January-August, the city's value added of industrial enterprises above designated size grew 9.6% year on year, 0.4 percentage points faster than January-July.",
+  "source": "https://gxj.sz.gov.cn/xxgk/xxgkml/tjsj/tjfx/content/post_12997005.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://gxj.sz.gov.cn/xxgk/xxgkml/tjsj/tjfx/content/post_12997005.html",
+  "documentTitle": "2026年1-8月深圳工业运行简况",
+  "documentTitleEn": "Brief Report on Shenzhen Industrial Operation, January-August 2026",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Industry and Information Technology"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Industry and Information Technology (\"Brief Report on Shenzhen Industrial Operation, January-August 2026\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The source page was provided on 2026-09-23; the source is indicated as the Shenzhen Municipal Bureau of Statistics.",
+    "Figures follow the source page faithfully (year-on-year growth rates and industry names).",
+    "Related article: Selected Indicators of Shenzhen Industry and Information Technology, January-August 2026 (see the industrial-statistics-publications column in the same batch)."
+  ],
+  "isBasedOn": "https://gxj.sz.gov.cn/xxgk/xxgkml/tjsj/tjfx/content/post_12997005.html",
+  "datePublishedBasis": "not-stated"
+}

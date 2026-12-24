@@ -1,0 +1,257 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:culture-tourism:museums-shenzhen",
+  "inLanguage": "en",
+  "name": "List of Museums in Shenzhen",
+  "description": "Page 1 of the museum directory published by the Shenzhen Municipal Bureau of Culture,Radio,Television,Tourism and Sports (dated 2026-01-28),listing 20 museums with their name,address and opening hours,including Shenzhen Museum (Ancient Art Gallery),Shenzhen Museum (History and Folk Culture Gallery),Shenzhen Reform and Opening-up Exhibition Hall,Shenzhen Nanshan Museum,China Merchants History Museum and Shenzhen Zhongying Street History Museum.",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shenzhen Museum Ancient Art Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Museum Ancient Art Hall",
+        "address": "No. 6, Tongxin Rd., Shennan Middle Rd., Futian District",
+        "description": "Opening hours: 9:00—18:00, closed on Mondays"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Shenzhen Museum History and Folk Culture Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Museum History and Folk Culture Hall",
+        "address": "Zone A, Civic Center, Fuzhong Rd., Futian District, Shenzhen",
+        "description": "Opening hours: 9:00—18:00, closed on Mondays"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Shenzhen Reform and Opening-up Exhibition Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Reform and Opening-up Exhibition Hall",
+        "address": "No. 184, Fuzhong Rd., Futian District, Shenzhen (4th and 5th floors, Shenzhen Museum of Contemporary Art and Urban Planning)",
+        "description": "Opening hours: 9:00—18:00, closed on Mondays"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Huaqiangbei Museum, Futian District, Shenzhen",
+      "item": {
+        "@type": "Place",
+        "name": "Huaqiangbei Museum, Futian District, Shenzhen",
+        "address": "5th Floor, Guangbo Modern Window Building, No. 1058, Huaqiang North Rd., Futian District, Shenzhen",
+        "description": "Opening hours: 10:00-18:00, last admission at 17:30 (closed on Mondays), open as usual on national statutory holidays."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Shenzhen Paleontological Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Paleontological Museum",
+        "address": "Inside Xianhu Botanical Garden, No. 160, Xianhu Rd., Liantang, Luohu District",
+        "description": "Opening hours: Closed for renovation; school groups may visit by appointment."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Nanshan Museum, Shenzhen",
+      "item": {
+        "@type": "Place",
+        "name": "Nanshan Museum, Shenzhen",
+        "address": "No. 2093, Nanshan Blvd., Nanshan District",
+        "description": "Opening hours: 10:00-18:00 (last admission at 17:30; closed on Mondays, except major public holidays)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Nantou Ancient City Museum, Nanshan District, Shenzhen (Nanshan Museum Branch)",
+      "item": {
+        "@type": "Place",
+        "name": "Nantou Ancient City Museum, Nanshan District, Shenzhen (Nanshan Museum Branch)",
+        "address": "No. 2, Jiaochang Rd., Nantou Subdistrict, Nanshan District",
+        "description": "Opening hours: Tuesday to Sunday 10:00-17:00 (last admission at 16:30); closed on Mondays (except major national statutory holidays)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Tin Hau Museum, Nanshan District, Shenzhen (Nanshan Museum Branch)",
+      "item": {
+        "@type": "Place",
+        "name": "Tin Hau Museum, Nanshan District, Shenzhen (Nanshan Museum Branch)",
+        "address": "No. 6, Chiwan, Nanshan District",
+        "description": "Opening hours: Tuesday to Sunday 9:00-16:00 (last admission at 15:00); on the 1st and 15th day of each lunar month, opening hours are 8:00-16:00; closed on Mondays (except major national statutory holidays, traditional folk festivals, and the 1st, 15th and 16th days of the lunar month)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "China Merchants History Museum",
+      "item": {
+        "@type": "Place",
+        "name": "China Merchants History Museum",
+        "address": "No. 21, Yanshan Rd., Shekou, Nanshan District",
+        "description": "Opening hours: 9:00-12:00, 14:00-18:00 (closed on Sundays; closed on the last four days of the Spring Festival and National Day holidays, and on the first day of other short holidays)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "China Steel Structure Museum, Shenzhen",
+      "item": {
+        "@type": "Place",
+        "name": "China Steel Structure Museum, Shenzhen",
+        "address": "West side of China Construction Science and Industry Building, No. 3331, Zhongxin Rd., Nanshan District",
+        "description": "Opening hours: 09:00-17:00 (closed on Mondays; open as usual on national statutory holidays except the Spring Festival)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Nanshan Legal Culture Museum, Shenzhen",
+      "item": {
+        "@type": "Place",
+        "name": "Nanshan Legal Culture Museum, Shenzhen",
+        "address": "No. 26, Yuquan Rd., Nanshan District, Shenzhen",
+        "description": "Opening hours: 9:00-12:00, 14:00-18:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Shenzhen Chung Ying Street History Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Chung Ying Street History Museum",
+        "address": "No. 9, Huancheng Rd., Shatoujiao Town, Yantian District",
+        "description": "Opening hours: 9:00-12:00, 14:00-17:00 (closed on Mondays)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Shenzhen (Bao'an) Migrant Workers Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen (Bao'an) Migrant Workers Museum",
+        "address": "No. 6, Yonghe Rd., Shangwu Community, Shiyan Subdistrict, Bao'an District",
+        "description": "Opening hours: 9:00-21:00, closed on Mondays (open during major holidays; closed on the first day after major holidays)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Memorial Hall of the First CPC Bao'an County Congress",
+      "item": {
+        "@type": "Place",
+        "name": "Memorial Hall of the First CPC Bao'an County Congress",
+        "address": "Subai Chen Ancestral Hall, No. 24, Gongyuan Rd., Yanluo Subdistrict, Bao'an District",
+        "description": "Opening hours: Monday to Friday 9:00-12:00, 14:00-18:00; Saturday 9:00-12:00, 14:00-17:30; closed on Sundays and statutory holidays."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Longgang District Hakka Folk Custom Museum, Shenzhen",
+      "item": {
+        "@type": "Place",
+        "name": "Longgang District Hakka Folk Custom Museum, Shenzhen",
+        "address": "No. 1, Luoruihe North St., Nanlian Community, Longgang Subdistrict, Longgang District",
+        "description": "Opening hours: 9:00-17:30 (closed on Mondays; open as usual on holidays)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Shenzhen Traditional Chinese Medicine Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Traditional Chinese Medicine Museum",
+        "address": "No. 1, Dayun Rd., Sports New Town, Longgang District",
+        "description": "Opening hours: 8:00-12:00, 14:00-17:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Baishilong Cultural Celebrities Rescue Memorial Hall, Longhua District, Shenzhen",
+      "item": {
+        "@type": "Place",
+        "name": "Baishilong Cultural Celebrities Rescue Memorial Hall, Longhua District, Shenzhen",
+        "address": "No. 1, Baishilong Old Village, Minzhi Subdistrict, Longhua District",
+        "description": "Opening hours: 9:00-12:00, 14:00-17:30 (closed on Mondays)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Pingshan District East River Column Memorial Hall, Shenzhen",
+      "item": {
+        "@type": "Place",
+        "name": "Pingshan District East River Column Memorial Hall, Shenzhen",
+        "address": "No. 230-1, Dongzong Rd., Pingshan Subdistrict, Pingshan District, Shenzhen",
+        "description": "Opening hours: 9:00-17:30 (closed on Mondays)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Dapeng Ancient City Museum, Dapeng New Area, Shenzhen",
+      "item": {
+        "@type": "Place",
+        "name": "Dapeng Ancient City Museum, Dapeng New Area, Shenzhen",
+        "address": "No. 10, Laifu Lane, Pengcheng Community, Dapeng Subdistrict, Dapeng New District",
+        "description": "Opening hours: 9:00-17:00 (closed on Mondays)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Shenzhen Dapeng Peninsula National Geopark Museum",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Dapeng Peninsula National Geopark Museum",
+        "address": "Geopark Rd., Nan'ao Subdistrict, Dapeng New District",
+        "description": "Opening hours: Tuesday to Friday 9:30-16:30; 9:30-17:30 on rest days and statutory holidays"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/whl/bwgylb/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/whl/bwgylb/index.html",
+  "documentTitle": "博物馆一览表",
+  "documentTitleEn": "List of Museums in Shenzhen",
+  "alternateName": "博物馆一览表",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. The official directory page (2026-01-28) is a paged table; this record covers the 20 entries on page 1. Please refer to the official page for the complete list."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"博物馆一览表\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/whl/bwgylb/index.html",
+  "datePublishedBasis": "not-stated"
+}

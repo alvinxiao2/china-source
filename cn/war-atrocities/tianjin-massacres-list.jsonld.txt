@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:tianjin-massacres-list",
+  "name": "侵华日军在天津制造的惨案名录（部分）",
+  "description": "抗日战争纪念网《【侵华日军暴行总录】——日军在天津的暴行（四）》一文所列日军在天津制造的惨案，按该文小标题逐案收录，共 3 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是天津地区的完整统计。",
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "蓟县上仓惨案",
+      "item": {
+        "@type": "Event",
+        "name": "蓟县上仓惨案",
+        "startDate": "1938年8月25日",
+        "location": {
+          "@type": "Place",
+          "name": "蓟县上仓镇（今天津市蓟州区）"
+        },
+        "description": "1938年8月25日清晨，日军大队长石川率日军100余人侵袭上仓镇，进镇后对村民野蛮屠杀，将40余名青壮年押到酿酒作坊“兴泰德”院内屠杀，又将搜捕来的村民70余人拉到河边集体屠杀，屠杀持续数日，300余名无辜村民被杀害，100余间房屋被焚毁。",
+        "casualties": "死难300余人，烧房100余间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "静海县王口惨案",
+      "item": {
+        "@type": "Event",
+        "name": "静海县王口惨案",
+        "startDate": "1938年5月7日",
+        "location": {
+          "@type": "Place",
+          "name": "静海县王口镇"
+        },
+        "description": "1938年5月7日凌晨，日军300余人分三路合击王口镇，沿途及镇内见人便杀，镇北官道、西大坑、村边、街头、稻地到处伏尸；天主教堂妇孺救济会人员收尸，计收尸108具，数十人失踪，此为日军在静海制造的最大惨案。",
+        "casualties": "收尸108具，数十人失踪"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "排地惨案",
+      "item": {
+        "@type": "Event",
+        "name": "排地惨案",
+        "startDate": "1937年农历十月-1938年农历九月",
+        "location": {
+          "@type": "Place",
+          "name": "天津县排地（今天津市东丽区）"
+        },
+        "description": "自1937年农历十月起，日军在排地一带先后诱捕杀戮乡长保长等10余人、绑杀农民10余人；1938年农历八月十七日拂晓包围新德庄，枪杀单成玉、史凤春等28人，又用刺刀捅死被抓去抬担架的17名农民；不足一年间在仅37平方公里的排地屠杀中国农民百余人，烧毁民房百余间。",
+        "casualties": "屠杀中国农民百余人，烧毁民房百余间"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-662-129014.html",
+  "datePublished": "2023-02-06",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-662-129014.html",
+  "documentTitle": "【侵华日军暴行总录】——日军在天津的暴行（四）",
+  "documentTitleEn": "General Record of Japanese Atrocities in China — Japanese Atrocities in Tianjin (Part 4)",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本篇为《侵华日军暴行总录》天津部分之四，仅采用本页一文，未跨源拼接。",
+    "篇中“教育家赵天麟被杀惨案”系单一名人暗杀个案，源文未给伤亡总数，按硬约束不单独立条。",
+    "排地惨案原文以农历纪年，日期照录未换算。"
+  ],
+  "evidence": [
+    {
+      "anchor": "300余名无辜村民被杀害，100余间房屋被焚毁"
+    },
+    {
+      "anchor": "计收尸108具，数十人失踪"
+    },
+    {
+      "anchor": "农民单成玉、史凤春等28人被枪杀"
+    },
+    {
+      "anchor": "全部用刺刀捅死"
+    },
+    {
+      "anchor": "屠杀了中国农民百余人，烧毁了民房百余间"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《【侵华日军暴行总录】——日军在天津的暴行（四）》（2023-02-06）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-662-129014.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-662-129014.html",
+      "name": "【侵华日军暴行总录】——日军在天津的暴行（四）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/tianjin-massacres-list.jsonld",
+      "name": "侵华日军在天津制造的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

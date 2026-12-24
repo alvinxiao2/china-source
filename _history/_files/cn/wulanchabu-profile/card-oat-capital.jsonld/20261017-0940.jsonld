@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-profile:card-oat-capital",
+  "name": "中国燕麦之都",
+  "alternateName": "China's Oat Capital",
+  "description": "在第七届中蒙俄美食节暨第二届中国乌兰察布美食文化节上，乌兰察布市被中国食品工业协会授予“中国燕麦之都”称号。",
+  "text": [
+    "第七届中蒙俄美食节暨第二届中国乌兰察布美食文化节，乌兰察布市被中国食品工业协会授予“中国燕麦之都”称号。",
+    "目前，该市燕麦产业已形成引、育、繁、推、加、销、贮产业链格局，全市现有燕麦产业经营研发、加工、销售于一体的大型企业6家，从事加工销售的中小企业200多家。"
+  ],
+  "datePublished": "2021-11-04",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/csmp/16114.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/16114.html",
+  "documentTitle": "中国燕麦之都",
+  "documentTitleEn": "China's Oat Capital",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《中国燕麦之都》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/16114.html"
+}

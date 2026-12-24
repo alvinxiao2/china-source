@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shijiazhuang-tourism:culture-heritage",
+  "name": "Shijiazhuang County Cultural Updates",
+  "alternateName": "石家庄县区文化动态",
+  "description": "The county updates section of the Shijiazhuang government portal reports on grassroots culture and rural development. Yuanshi County's \"Four Good Rural Roads\" have paved a fast lane for rural revitalisation, and its grassroots art troupes help build civilised rural customs; Zhengding County's \"Three-Li Maker Community\" is under active preparation; Luquan District has for three consecutive years provided free physical examinations for people receiving special hardship support.",
+  "text": [
+    "Yuanshi County's \"Four Good Rural Roads\" pave a fast lane for rural revitalisation, 11-25; Chang'an District organises leading cadres to observe court trials, 11-24; Yuanshi County's grassroots art troupes help build civilised rural customs, 11-24.",
+    "Zhengding County's \"Three-Li Maker Community\" is being actively prepared, 11-23; Luquan District has provided free physical examinations for people receiving special hardship support for three consecutive years, 11-23; Qiaoxi District's business districts ignite year-end consumer enthusiasm through multiple links, 11-22."
+  ],
+  "datePublished": "2026-09-19",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.sjz.gov.cn/",
+  "sourceEn": "https://www.sjz.gov.cn/",
+  "isBasedOn": "https://www.sjz.gov.cn/",
+  "documentTitle": "石家庄市人民政府网 首页 县区动态",
+  "documentTitleEn": "Shijiazhuang Municipal Government Portal Home — County Updates",
+  "documentIssuers": [
+    "石家庄市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：石家庄市人民政府（《石家庄市人民政府网 首页 县区动态》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sjz.gov.cn/",
+      "name": "石家庄市人民政府网 首页 县区动态"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shijiazhuang-tourism/culture-heritage.jsonld",
+      "name": "Shijiazhuang County Cultural Updates"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

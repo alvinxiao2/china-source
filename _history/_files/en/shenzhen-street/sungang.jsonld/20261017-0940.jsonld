@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-street:sungang",
+  "name": "Sungang Subdistrict Office, Luohu District, Shenzhen",
+  "alternateName": "深圳市罗湖区笋岗街道办事处",
+  "description": "Sungang Sub-district was established in December 1983 at the junction of the Luohu and Futian central districts. Its area runs from Wenjin North Road in the east to Sungang East Road in the south,Hongling North Road in the west and Nigang Road in the north,covering about 4.03 km²,with the Buji River.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Sungang Subdistrict Office, Luohu District, Shenzhen",
+    "telephone": "0755-82268967",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5/F Sungang Building, Baogang Road, Luohu District, Shenzhen; Sungang Comprehensive Building Convenience Service Centre, No. 99 Baogang Road; Sungang Community Service Centre, Meiyuan Xincun (opposite the Tianxin Village archway), Baogang Road",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Established",
+      "value": "December 1983"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Area",
+      "value": "about 4.03 km²"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Total population",
+      "value": "155,000 (about 85,000 permanent residents)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Governs",
+      "value": "6 work stations, 8 residents' committees, 3 joint-stock companies"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Facilities",
+      "value": "8 community health centres, 4 primary/secondary schools, 10 kindergartens"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Telephone",
+      "value": "0755-82268967, 0755-25840650"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Enquiries/complaints",
+      "value": "0755-82266925, 0755-82262708; email lh_sgb@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "Mon–Fri 9:00–12:00 and 14:00–18:00 (except public holidays)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Bus",
+      "value": "Sungang Village stop: routes 18, 212, 237, 323 shuttle, 63, M406, N10 night"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "罗湖区笋岗街道办事处",
+  "documentTitleEn": "Sungang Sub-district Office, Luohu District",
+  "documentIssuers": [
+    "深圳市罗湖区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: 深圳市罗湖区人民政府办公室 (罗湖区笋岗街道办事处, https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.",
+  "notes": [
+    "Establishment, boundaries, area, population, community work stations, public facilities, office address, contact details, working hours and bus guidance are taken verbatim from the official \"Government Agencies > Subdistrict Offices\" page."
+  ],
+  "datePublishedBasis": "not-stated"
+}

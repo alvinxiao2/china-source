@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:chengdu-profile:administrative-divisions",
+  "name": "行政区划与人口经济",
+  "alternateName": "Administrative Divisions, Population and Economy",
+  "description": "四川常住人口总量位居全国第五位，占全国总人口比重5.93%。2020年，成都常住人口达到2093.8万人，仅次于重庆（3205.4万）、上海（2487.1万）、北京（2189.3万），成为非直辖市中常住人口最多的城市；十年来581.9万的增量人口仅次于深圳（713.7万）和广州（597.6万），常住人口占全省的比重由十年前的18.8%提升到25.02%。2020年成都市经济总量占全省比重达到36.5%，依靠全省1/4的人口贡献了全省1/3的GDP。",
+  "text": [
+    "四川常住人口总量位居全国第五位，占全国总人口比重 5.93% 。",
+    "2020 年，成都常住人口达到 2093.8 万人，仅次于重庆（ 3205.4 万）、上海（ 2487.1 万）、北京（ 2189.3 万），成为非直辖市中常住人口最多的城市，且十年来 581.9 万的增量人口仅次于深圳（ 713.7 万）和广州（ 597.6 万），常住人口占全省的比重也由十年前的 18.8% 提升到 25.02% 。",
+    "与此同时， 2020 年成都市经济总量占全省比重达到 36.5% ，成都市依靠全省 1/4 的人口贡献了全省 1/3 的 GDP ，这与推动成渝双城经济圈建设和“建强主干”构建新发展格局的区域经济布局密不可分。"
+  ],
+  "datePublished": "2021-06-17",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://tjj.sc.gov.cn/scstjj/c105846/2021/6/17/1b57c4ed3ce14de69e6ca2bc32cc8b63.shtml",
+  "sourceEn": "https://tjj.sc.gov.cn/scstjj/c105846/2021/6/17/1b57c4ed3ce14de69e6ca2bc32cc8b63.shtml",
+  "isBasedOn": "https://tjj.sc.gov.cn/scstjj/c105846/2021/6/17/1b57c4ed3ce14de69e6ca2bc32cc8b63.shtml",
+  "documentTitle": "地区人口变化与经济发展状况密切相关_四川省统计局",
+  "documentTitleEn": "Changes in Regional Population Are Closely Related to Economic Development — Sichuan Provincial Bureau of Statistics (地区人口变化与经济发展状况密切相关)",
+  "documentIssuers": [
+    "四川省统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：四川省统计局（《地区人口变化与经济发展状况密切相关_四川省统计局》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tjj.sc.gov.cn/scstjj/c105846/2021/6/17/1b57c4ed3ce14de69e6ca2bc32cc8b63.shtml",
+      "name": "地区人口变化与经济发展状况密切相关_四川省统计局"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chengdu-profile/administrative-divisions.jsonld",
+      "name": "行政区划与人口经济"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

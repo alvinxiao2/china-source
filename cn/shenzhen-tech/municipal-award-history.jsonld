@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-tech:municipal-award-history",
+  "name": "深圳市科技奖励历年名单（2020—2023年度）",
+  "description": "深圳市科技创新局“政务服务 > 重点业务 > 科技奖励 > 科技奖励历年名单”单页收录市长奖、市长特别奖、自然科学奖、技术发明奖、科技进步奖、青年科技奖、专利奖、标准奖各奖种历年获奖名册（含获奖人/项目名称/主要完成人/单位/等级/获奖年度）。按源页表格逐行计数：全部奖种合计536条，获奖年度覆盖2020—2023年。",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "市长奖",
+      "description": "获奖年度范围: 2020–2023；共7项（人）。授予在当代科学技术前沿取得重大突破或者在科学技术发展中有卓越建树的个人，以及在科学技术创新、科学技术成果转化和高技术产业化中，创造巨大经济效益、社会效益或者生态环境效益的个人（源页表述）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "市长特别奖",
+      "description": "获奖年度范围: 2020–2023；共1项（人）。市长特别奖（源页单列，获奖1人）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "自然科学奖",
+      "description": "获奖年度范围: 2020–2023；共59项（人）。授予在基础研究和应用基础研究中阐明自然现象、特征和规律，作出重要科学发现的个人（源页表述）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "技术发明奖",
+      "description": "获奖年度范围: 2020–2023；共18项（人）。授予运用科学技术知识作出产品、工艺、材料、器件及其系统等重要技术发明的个人（源页表述）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "科技进步奖",
+      "description": "获奖年度范围: 2020–2023；共260项（人）。授予完成和应用推广创新性科学技术成果，为推动科技进步和经济社会发展作出突出贡献的个人、组织（源页表述）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "青年科技奖",
+      "description": "获奖年度范围: 2020–2023；共32项（人）。授予年龄不超过38周岁的个人：在自然科学研究领域取得重要的、创新性的成就和作出突出贡献；在技术创新和产业化方面作出重要贡献并取得显著应用成效；在科学技术普及、科技交流、产学研合作、科技创业投资、科技管理等工作中取得突出成绩（源页表述）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "专利奖",
+      "description": "获奖年度范围: 2020–2023；共100项（人）。授予专利已获授权且仍在有效期内的专利权人（源页表述）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "标准奖",
+      "description": "获奖年度范围: 2020–2023；共59项（人）。授予在国际标准、国家标准、行业标准、地方标准、团体标准等标准化活动中作出重大贡献的个人、组织（源页表述）。"
+    }
+  ],
+  "source": "https://stic.sz.gov.cn/zxbs/zdyw/kjjl/lnmd/index.html",
+  "datePublished": "未标注",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "dataYear": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "sourceLanguage": "zh-Hans",
+  "sourceEn": "https://stic.sz.gov.cn/zxbs/zdyw/kjjl/lnmd/index.html",
+  "documentTitle": "科技奖励历年名单（深圳市科技创新局）",
+  "documentTitleEn": "Historical Lists of Science and Technology Awards (Shenzhen Science and Technology Innovation Bureau)",
+  "documentIssuers": [
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市科技创新局（《科技奖励历年名单（深圳市科技创新局）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "各奖种条数（按源页表格逐行计数，获奖年度均为2020—2023年）：市长奖7、市长特别奖1、自然科学奖59、技术发明奖18、科技进步奖260（二等奖189、一等奖71）、青年科技奖32、专利奖100、标准奖59，合计536条。",
+    "市长奖名单（逐字）：1 孙蓉（深圳先进电子材料国际创新研究院，2023）；2 李轶江（深圳汉诺医疗科技有限公司，2023）；3 嵇世山（深圳清华大学研究院，2022）；4 朱兴明（深圳市汇川技术股份有限公司，2022）；5 李清泉（深圳大学，2021）；6 黄三文（中国农业科学院深圳农业基因组研究所，2020）；7 李屹（深圳光峰科技股份有限公司，2020）。",
+    "市长特别奖：刘磊（深圳市第三人民医院，2020）。",
+    "相关：《深圳市科学技术奖励办法》政策解读（https://stic.sz.gov.cn/xxgk/zcfg/zcjd/content/post_9687077.html）；《科学技术奖评定》业务问答（https://stic.sz.gov.cn/xxgk/ywzsk/kxjsjpd/）。",
+    "本件 itemListElement 为奖种级条目；各奖种逐条获奖名册见源页。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/zxbs/zdyw/kjjl/lnmd/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://stic.sz.gov.cn/zxbs/zdyw/kjjl/lnmd/index.html",
+      "name": "科技奖励历年名单（深圳市科技创新局）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/municipal-award-history.jsonld",
+      "name": "深圳市科技奖励历年名单（2020—2023年度）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

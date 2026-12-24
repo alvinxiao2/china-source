@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "identifier": "creativework:en:culture-tourism:miracles-shenzhen-routes",
+  "inLanguage": "en",
+  "name": "\"Miracles Shenzhen\" Visiting-Routes Platform",
+  "description": "On August 10,2026,the APEC CHINA 2026 \"Meet in Shenzhen,Witness Miracles\" 100-day countdown thematic event was held on the central-axis platform of the Shenzhen Civic Center. At the event,the \"Miracles Shenzhen\" visiting-routes platform was newly launched. The platform brings together more than 400 featured visiting sites across the city,forms 6 premium routes on different themes,supports free switching between Chinese and English.",
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12930888.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12930888.html",
+  "documentTitle": "All-Out Mobilization Across the City to Welcome the APEC Event: APEC CHINA 2026 \"Meet in Shenzhen, Witness Miracles\" 100-Day Countdown Thematic Event Held",
+  "documentTitleEn": "All-Out Mobilization Across the City to Welcome the APEC Event: APEC CHINA 2026 \"Meet in Shenzhen, Witness Miracles\" 100-Day Countdown Thematic Event Held",
+  "alternateName": "全域全民动员 共迎亚太盛会 APEC CHINA 2026“相约深圳 见证奇迹”倒计时100天主题活动举行",
+  "documentIssuers": [
+    "Shenzhen Special Zone Daily"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. The official source (Shenzhen Special Zone Daily, via Shenzhen Government Online, 2026-08-11) states only that the \"Miracles Shenzhen\" visiting-routes platform brings together more than 400 featured visiting sites and forms 6 premium routes on different themes, without itemising the names of the 6 routes. As the source provides no enumerable name list, this record is typed as CreativeWork (no item enumeration); the individual names of the 6 routes are not specified in the official source, so please refer to the latest official information."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Special Zone Daily (\"All-Out Mobilization Across the City to Welcome the APEC Event: APEC CHINA 2026 \"Meet in Shenzhen, Witness Miracles\" 100-Day Countdown Thematic Event Held\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "APEC CHINA 2026“相约深圳 见证奇迹”倒计",
+      "anchor": "APEC CHINA 2026“相约深圳 见证奇迹”倒计时100天主题活动在深圳市民中心中轴平台举行"
+    },
+    {
+      "fact": "活动现场，“奇迹深圳”参访线平台全新上线",
+      "anchor": "活动现场，“奇迹深圳”参访线平台全新上线"
+    }
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12930888.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12930888.html",
+      "name": "All-Out Mobilization Across the City to Welcome the APEC Event: APEC CHINA 2026 \"Meet in Shenzhen, Witness Miracles\" 100-Day Countdown Thematic Event Held"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/miracles-shenzhen-routes.jsonld",
+      "name": "\"Miracles Shenzhen\" Visiting-Routes Platform"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:culture-tourism:futian-cbd-noon-concerts",
+  "name": "福田CBD午间音乐会",
+  "description": "福田CBD午间音乐会由福田区公共文化体育发展中心于2015年创立，是专为中心区白领打造的标杆公益文化项目，固定于每周三午间在福田CBD商务楼宇、金融机构常态化上演。截至2026年，已落地卓越、荣超、中环、绿景、皇庭等27座高端商务楼宇，累计演出数百场，服务观众超10万人次。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "原文出处",
+      "value": "福田CBD午间音乐会合作场地火热征集（https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12764342.html）"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12764342.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12764342.html",
+  "documentTitle": "福田CBD午间音乐会合作场地火热征集",
+  "documentTitleEn": "Venue Partners Sought for the Futian CBD Lunchtime Concerts",
+  "documentIssuers": [
+    "福田区公共文化体育发展中心"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：福田区公共文化体育发展中心（《福田CBD午间音乐会合作场地火热征集》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12764342.html",
+  "datePublishedBasis": "not-stated"
+}

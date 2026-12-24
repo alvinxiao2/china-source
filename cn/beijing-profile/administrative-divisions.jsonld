@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:beijing-profile:administrative-divisions",
+  "name": "北京市行政区划",
+  "alternateName": "Beijing Administrative Divisions",
+  "description": "北京市行政区划：东城区面积41.84平方千米，东西最宽处5.2千米、南北最长处13.0千米。西城区面积50.7平方公里，下辖15个街道、263个社区。朝阳区总面积470.8平方公里，下辖24个街道、19个乡，有672个社区、117个村，常住人口344.6万人（2023年底数据）。房山区总面积2019平方公里，平原、丘陵、山区各占三分之一，下辖28个乡镇（街道）、459个行政村、210个社区居委会。",
+  "text": [
+    "东城区地处北京市中心城区东部，面积41.84平方千米。东部、北部与朝阳区相连，南部同丰台区接壤，西部与西城区相接；东西最宽处5.2千米，南北最长处13.0千米。",
+    "西城区辖区面积50.7平方公里。下辖15个街道、263个社区。",
+    "朝阳区位于北京市东部，是中心城区面积最大、人口最多的区，总面积470.8平方公里，下辖24个街道、19个乡，有672个社区、117个村，常住人口344.6万人（2023年底数据）。",
+    "房山区地处北京西南，辖区总面积2019平方公里，平原、丘陵、山区各占三分之一，下辖28个乡镇(街道)、459个行政村、210个社区居委会。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.beijing.gov.cn/renwen/bjgk/xzqh/",
+  "sourceEn": "https://www.beijing.gov.cn/renwen/bjgk/xzqh/",
+  "isBasedOn": "https://www.beijing.gov.cn/renwen/bjgk/xzqh/",
+  "documentTitle": "行政区划_首都之窗_北京市人民政府门户网站",
+  "documentTitleEn": "Administrative Divisions (行政区划) - Capital Window - Beijing Municipal People's Government Portal",
+  "documentIssuers": [
+    "北京市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：北京市人民政府（《行政区划_首都之窗_北京市人民政府门户网站》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面逐区列出16个区：东城、西城、朝阳、海淀、丰台、石景山、门头沟、房山、通州、顺义、昌平、大兴、怀柔、平谷、密云、延庆。344.6万人＝3,446,000人；2019平方公里＝2,019平方公里。",
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.beijing.gov.cn/renwen/bjgk/xzqh/",
+      "name": "行政区划_首都之窗_北京市人民政府门户网站"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/beijing-profile/administrative-divisions.jsonld",
+      "name": "北京市行政区划"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

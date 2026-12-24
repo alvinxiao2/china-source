@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:beijing-tourism:culture-heritage",
+  "name": "北京市非物质文化遗产传承",
+  "alternateName": "Beijing Intangible Cultural Heritage Inheritors",
+  "description": "2025年6月12日上午，北京市文化和旅游局在“文化和自然遗产日”非遗宣传展示系列活动启动仪式上公布第五批北京市级非物质文化遗产代表性传承人名单。全市国家级非遗传承人达118人、市级348人。第五批共123人入选，其中60岁以下占比54%，最年轻者30岁。认定覆盖“燕京八绝”、京剧等经典项目及昌平后牛坊村花钹大鼓、延庆旱船等乡村非遗，并吸纳故宫博物院等中央单位传承人。",
+  "text": [
+    "6月12日上午，在北京市2025年“文化和自然遗产日”非遗宣传展示系列活动启动仪式上，北京市文化和旅游局公布了第五批北京市级非物质文化遗产代表性传承人名单。",
+    "目前，全市国家级非遗传承人达118人、市级348人，传承断层风险有效缓解，乡村非遗、青年传承力量显著增强。",
+    "第五批北京市级非物质文化遗产代表性传承人名单共123人入选，其中60岁以下占比54%，最年轻者30岁。",
+    "认定覆盖“燕京八绝”、京剧等经典项目，以及昌平后牛坊村花钹大鼓、延庆旱船等乡村非遗，更吸纳故宫博物院等中央单位传承人，形成了“老中青衔接、城乡协同、央地共建”的传承格局。"
+  ],
+  "datePublished": "2025-06-13",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.beijing.gov.cn/ywdt/gzdt/202506/t20250613_4112500.html",
+  "sourceEn": "https://www.beijing.gov.cn/ywdt/gzdt/202506/t20250613_4112500.html",
+  "isBasedOn": "https://www.beijing.gov.cn/ywdt/gzdt/202506/t20250613_4112500.html",
+  "documentTitle": "“文化和自然遗产日”非遗宣传展示活动启动 第五批市级非遗代表性传承人公布_部门动态_首都之窗_北京市人民政府门户网站",
+  "documentTitleEn": "“Cultural and Natural Heritage Day” Intangible Cultural Heritage Publicity and Exhibition Event Launched; Fifth Batch of Municipal-Level Representative Inheritors of Intangible Cultural Heritage Announced - Department News - Capital Window - Beijing Municipal People's Government Portal",
+  "documentIssuers": [
+    "北京市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：北京市人民政府（《“文化和自然遗产日”非遗宣传展示活动启动 第五批市级非遗代表性传承人公布_部门动态_首都之窗_北京市人民政府门户网站》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面来源标注为北京日报，登载于北京市人民政府门户网站；非遗传承人：国家级118人、市级348人、第五批123人。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.beijing.gov.cn/ywdt/gzdt/202506/t20250613_4112500.html",
+      "name": "“文化和自然遗产日”非遗宣传展示活动启动 第五批市级非遗代表性传承人公布_部门动态_首都之窗_北京市人民政府门户网站"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/beijing-tourism/culture-heritage.jsonld",
+      "name": "北京市非物质文化遗产传承"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

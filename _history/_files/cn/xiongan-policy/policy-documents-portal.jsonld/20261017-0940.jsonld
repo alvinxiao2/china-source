@@ -1,0 +1,159 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:xiongan-policy:policy-documents-portal",
+  "name": "政策文件",
+  "alternateName": "Policy Documents",
+  "description": "河北雄安新区政策文件公开入口：按时间倒序汇集新区及上级机关文件。2026年发布的重点文件包括《河北雄安新区改革发展局关于制定雄安新区集中供热价格的通知》（2026-09-01）、《河北雄安新区建设和交通管理局关于印发〈雄安新区建设工程施工许可管理暂行办法〉的通知》（2026-06-24）。",
+  "numberOfItems": 18,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "河北雄安新区改革发展局关于制定雄安新区集中供热价格的通知",
+      "description": "2026-09-01"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "河北雄安新区建设和交通管理局关于印发《雄安新区建设工程施工许可管理暂行办法》的通知",
+      "description": "2026-06-24"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "河北雄安新区轨道快线运营安全条例",
+      "description": "2026-06-06"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "雄安新区普惠托育机构补助管理办法（试行）",
+      "description": "2026-05-14"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "河北省国民经济和社会发展第十五个五年规划纲要",
+      "description": "2026-04-29"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "中共中央办公厅 国务院办公厅关于加强新就业群体服务管理的意见",
+      "description": "2026-04-27"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "中共中央办公厅 国务院办公厅印发《碳达峰碳中和综合评价考核办法》",
+      "description": "2026-04-24"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "中共中央办公厅 国务院办公厅关于更高水平更高质量做好节能降碳工作的意见",
+      "description": "2026-04-23"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "国务院关于推进服务业扩能提质的意见",
+      "description": "2026-04-22"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "关于进一步加强民间投资资金和要素保障的实施方案",
+      "description": "2026-04-20"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "关于进一步完善民间投资政策环境的实施方案",
+      "description": "2026-04-20"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "关于进一步拓宽民间投资领域的实施方案",
+      "description": "2026-04-20"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "关于促进民间投资提能级的若干措施",
+      "description": "2026-04-20"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "国务院办公厅关于健全药品价格形成机制的若干意见",
+      "description": "2026-04-15"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "中共中央办公厅 国务院办公厅关于加快建立长期护理保险制度的意见",
+      "description": "2026-03-26"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "中共中央办公厅 国务院办公厅印发《国有企业领导人员廉洁从业规定》",
+      "description": "2026-03-23"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "国务院办公厅关于加强基层消防工作的意见",
+      "description": "2026-03-23"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "中共中央办公厅 国务院办公厅关于做好第二轮土地承包到期后再延长30年试点工作的意见",
+      "description": "2026-03-19"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/zcwj.html",
+  "datePublished": "未标注",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceLanguage": "zh-Hans",
+  "sourceEn": "https://www.xiongan.gov.cn/zcwj.html",
+  "documentTitle": "政策文件",
+  "documentTitleEn": "Policy Documents",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《政策文件》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "数据取自中国雄安官网「政策文件」栏目页（https://www.xiongan.gov.cn/zcwj.html），文件题名与日期逐字转写。",
+    "入口含上级机关文件（河北省、中共中央办公厅/国务院办公厅等），本件仅列部分原文题名。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "河北雄安新区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "集中供热价格通知",
+      "value": "2026-09-01"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "建设工程施工许可管理暂行办法",
+      "value": "2026-06-24"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "轨道快线运营安全条例",
+      "value": "2026-06-06"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "普惠托育机构补助管理办法（试行）",
+      "value": "2026-05-14"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "民间投资系列实施方案",
+      "value": "2026-04-20，共4件"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/zcwj.html",
+  "datePublishedBasis": "not-stated"
+}

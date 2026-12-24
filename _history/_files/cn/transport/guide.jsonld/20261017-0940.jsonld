@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:transport:guide",
+  "name": "深圳交通指南",
+  "alternateName": "Shenzhen Transportation Guide",
+  "description": "深圳交通指南，汇集地铁、公交、巡游出租汽车、网约车、火车、飞机、租车、小型汽车临时驾驶许可、口岸通关、深圳通卡与交通违法处理等信息。中国共有 55 个城市开通地铁，外国乘客可购单次乘车卡或持护照办理一卡通，部分移动支付 App 支持乘车码扫码过闸。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市交通运输局"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "开通地铁城市",
+      "value": "全国 55 个城市"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "火车购票渠道",
+      "value": "中国铁路 12306 英文版网站、12306 App、车站售票窗口或自助售票机"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "小型汽车临时驾驶许可期限",
+      "value": "短期停留 3 个月；停居留超过 3 个月可延长至不超过 1 年"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "深圳通普通卡押金",
+      "value": "20 元（首次充值最低 50 元，卡内储值额最高不超过 1000 元）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "口岸通关数据来源",
+      "value": "深圳市人民政府口岸办公室“口岸通关服务”栏目（2026-09-15 发布）"
+    }
+  ],
+  "numberOfItems": 13,
+  "hasPart": [
+    {
+      "@id": "transport/metro",
+      "name": "乘坐地铁",
+      "description": "中国共有 55 个城市开通地铁。外国乘客可到地铁站售票窗口或自助售票机购买单次乘车卡，经常乘车可持护照办理一卡通；部分移动支付 App 支持乘车码扫码过闸；在北京、上海、广州、成都 4 座城市乘坐地铁及北京市郊铁路 S2 线、上海磁浮线和市域线，可持银联、维萨、万事达、美国运通等品牌银行卡直接在地铁闸机拍卡过闸。"
+    },
+    {
+      "@id": "transport/bus",
+      "name": "乘坐公交",
+      "description": "外国乘客乘坐中国公交，可支付人民币现金（建议提前备好零钱）、办理公交卡、使用移动支付 App 或银行卡。携带护照可到公交公司营业网点办理公交卡；部分移动支付 App 支持乘车码扫码；成都市公交支持持银联、维萨、万事达、美国运通等品牌银行卡在公交车 POS 机挥卡乘车。"
+    },
+    {
+      "@id": "transport/taxi",
+      "name": "乘坐巡游出租汽车",
+      "description": "巡游出租汽车经营服务，是指可在道路上巡游揽客、站点候客，喷涂、安装出租汽车标识，以七座及以下乘用车和驾驶劳务为乘客提供出行服务，并按照乘客意愿行驶、根据行驶里程和时间计费的经营活动。驾驶员应按乘客指定目的地选择合理路线，不得拒载、议价、途中甩客、故意绕道行驶；不按规定使用计程计价设备等情形下，乘客有权拒绝支付费用。"
+    },
+    {
+      "@id": "transport/ride-hailing",
+      "name": "预约网约车",
+      "description": "外国乘客可使用支付宝、微信和滴滴出行等 App 预约网约车，也可使用携程国际版 Trip.com 预约机场接送服务。滴滴出行 App 支持使用国外手机号、银行卡注册；携程国际版 Trip.com 的机场接送支持国际银行卡直接支付。"
+    },
+    {
+      "@id": "transport/train-ticket",
+      "name": "乘坐火车：购票、改签与退票",
+      "description": "外国旅客乘坐中国铁路（火车）可购票、改签、退票。购票可用外国人永久居留身份证、护照等有效证件，通过中国铁路 12306 英文版网站、12306 App、车站售票窗口或自助售票机办理，购票前需完成实名身份核验；可在线上或窗口使用境内外银行卡、人民币现金、移动支付 App 付款；改签、退票可能产生手续费。"
+    },
+    {
+      "@id": "transport/flight-ticket",
+      "name": "乘坐飞机：购票、改签与退票",
+      "description": "外国旅客在国内乘坐飞机，可通过航空公司官网、APP、小程序及航空销售网络平台在线预订机票，可采用支付宝、微信、银联银行卡支付；在机场窗口购票可使用人民币现金、微信、支付宝、银行卡支付；改签或退票可通过购票平台或机场窗口办理，可能产生费用。"
+    },
+    {
+      "@id": "transport/car-rental",
+      "name": "租车",
+      "description": "外国客户可在国际机场、市区租车网点现场租车，也可使用租车 App 或通过支付宝、微信搜索「租车小程序」注册登记后预约。租车需携带护照或外国人永久居留身份证、中国有效驾驶证、国际/国内信用卡；第一次租车需至少提前 1 个工作日核验身份证件信息。"
+    },
+    {
+      "@id": "transport/temporary-driving-permit",
+      "name": "申领小型汽车临时驾驶许可",
+      "description": "外国客户申领中国小型汽车临时驾驶许可，需携带护照、境外驾驶证及其中文翻译文本、近期一寸彩色照片（半身免冠正面白底）等材料，到公安交管服务大厅申领。对入境短期停留的可申领有效期 3 个月的临时驾驶许可；停居留时间超过 3 个月的有效期可延长至不超过 1 年，有效期内可多次入境使用、无需重新申请。中国已与法国、塞尔维亚、比利时、阿联酋签署驾照互认换领协议。"
+    },
+    {
+      "@id": "transport/port-crossing",
+      "name": "深圳口岸通关",
+      "description": "深圳已开通多个对外开放口岸，涵盖公路、铁路、水运（港口/邮轮）与航空口岸。深港陆路口岸多采用“两地两检”或“一地两检”查验模式，旅客出行前应确认目标口岸的运行时间与查验要求。本清单逐条列出各口岸的运行时间与基本情况，数据取自深圳市人民政府口岸办公室“口岸通关服务”栏目（2026-09-15 发布）。"
+    },
+    {
+      "@id": "transport/shenzhen-tong",
+      "name": "办理与使用深圳通卡",
+      "description": "深圳通卡由深圳市深圳通有限公司发行管理（公司成立于2004年12月13日，注册资本1亿元人民币），用于公共交通等场景。乘客可办理普通深圳通卡（押金卡，20元押金）或使用“深圳通二维码”乘车。普通卡不记名、不挂失；首次充值最低50元，卡内储值额最高不超过1000元。"
+    },
+    {
+      "@id": "transport/traffic-violation",
+      "name": "处理交通违法（深圳）",
+      "description": "在深圳处理机动车交通违法，可先在线查询违法与记分记录，再通过“交管12123”在线处理电子监控违法并缴款，或到车管所/交警大队窗口办理需现场办理的事项。广东省互联网交通安全综合服务管理平台（gd.122.gov.cn，即“交管12123”网页端）提供电子监控违法处理、机动车违法/驾驶证记分查询等业务；深圳市公安局交通管理局“网上深圳交警”提供机动车交通违法查询等服务。"
+    },
+    {
+      "@id": "customs/passenger-clearance-guide",
+      "name": "进出境旅客通关与行李物品监管指南（海关总署英文站）",
+      "description": "本件汇总海关总署（GACC）英文站三页旅客指南：进出境旅客通关指南（Customs Clearance Guide for International Passengers）、进出境旅客随身行李通关（Customs Clearance of Inward/Outward Passengers' Carried Baggage）、行李与邮递物品监管（Baggage & Postal Items Control）。要点：进出境旅客应在海关设立的地点进出境并接受海关监管、如实申报；除依规免验者及随成人旅行的未满 16 周岁者外，均须填写《进出境旅客行李物品申报单》并如实申报。无申报物品者走“无申报通道”（绿色通道），携有应申报物品者走“申报通道”（红色通道）。进境旅客携带下列物品须走红色通道申报：中国居民携自境外、价值人民币 5000 元及以上的自用物品；非中国居民拟留在境内、价值人民币 2000 元及以上的自用物品；酒精饮料 1500 毫升及以上（酒精含量 12% 及以上）、香烟 400 支及以上、雪茄 100 支及以上、烟丝 500 克及以上；现金人民币 20000 元及以上或等值外币 5000 美元及以上；动植物及其产品、微生物、生物制品、人体组织、血液及其制品等。超出自用合理数量的部分照章征税。"
+    },
+    {
+      "@id": "payment/foreign-card-binding",
+      "name": "境外银行卡绑定移动支付",
+      "description": "境外发行的银行卡（维萨 Visa、万事达 Mastercard、银联 UnionPay、美国运通 American Express、日本信用卡 JCB、大来卡 Diners Club、发现卡 Discover 等标识）可通过微信、支付宝或云闪付 App 绑定，用于在中国境内扫码消费。绑卡需通过发卡行验证，失败时可咨询支付产品或发卡行客服。"
+    }
+  ],
+  "source": "https://jtys.sz.gov.cn/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://jtys.sz.gov.cn/",
+  "documentTitle": "深圳市交通运输局",
+  "documentTitleEn": "Shenzhen Municipal Transport Bureau",
+  "documentIssuers": [
+    "深圳市交通运输局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市交通运输局（《深圳市交通运输局》 https://jtys.sz.gov.cn/）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "交通相关条目（地铁/公交/出租车/网约车/火车/飞机/租车/临时驾驶许可/口岸通关/深圳通/交通违法/海关/支付）取自深圳市交通运输局、口岸办、海关总署等公开页，逐字转写。"
+  ],
+  "datePublishedBasis": "not-stated",
+  "keywords": [
+    "транспорт Шэньчжэня",
+    "transporte de Shenzhen",
+    "النقل في شنتشن",
+    "Shenzhen Transportation Guide"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "howto:cn:transport:bus"
+    },
+    {
+      "@id": "howto:cn:transport:car-rental"
+    },
+    {
+      "@id": "howto:cn:transport:flight-ticket"
+    },
+    {
+      "@id": "howto:cn:transport:metro"
+    },
+    {
+      "@id": "itemlist:cn:transport:port-crossing"
+    },
+    {
+      "@id": "howto:cn:transport:ride-hailing"
+    },
+    {
+      "@id": "howto:cn:transport:shenzhen-tong"
+    },
+    {
+      "@id": "howto:cn:transport:taxi"
+    },
+    {
+      "@id": "howto:cn:transport:temporary-driving-permit"
+    },
+    {
+      "@id": "howto:cn:transport:traffic-violation"
+    },
+    {
+      "@id": "howto:cn:transport:train-ticket"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:harbin-tourism:scenic-representative",
+  "name": "Harbin Representative Scenic Spots",
+  "alternateName": "哈尔滨代表性景区",
+  "description": "The Ctrip 2027 annual list was announced, with 7 scenic spots in Heilongjiang making the list. Harbin Ice and Snow World spans 3 levels — global, Asian and Chinese — and won 6 must-visit and parent-child category lists; other attractions on the list include the Northeast Tiger Forest Park, Harbin Polarland, Volga Manor and the Yabuli Sunshine Resort Ski Resort.",
+  "text": [
+    "Harbin Ice and Snow World spans 3 levels — global, Asian and Chinese — and won 6 must-visit and parent-child category lists; the Northeast Tiger Forest Park, Harbin Polarland, Volga Manor and the Yabuli Sunshine Resort Ski Resort.",
+    "3 characteristic routes invite visitors to an ice-and-snow feast, 2026-11-25; 3 major ski resorts are meticulously built to paint a culture-and-tourism picture."
+  ],
+  "datePublished": "2026-11-24",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.harbin.gov.cn/",
+  "sourceEn": "https://www.harbin.gov.cn/",
+  "isBasedOn": "https://www.harbin.gov.cn/",
+  "documentTitle": "哈尔滨市人民政府网 首页",
+  "documentTitleEn": "Harbin Municipal People's Government Portal Home",
+  "documentIssuers": [
+    "哈尔滨市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：哈尔滨市人民政府（《哈尔滨市人民政府网 首页》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.harbin.gov.cn/",
+      "name": "哈尔滨市人民政府网 首页"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/harbin-tourism/scenic-representative.jsonld",
+      "name": "Harbin Representative Scenic Spots"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

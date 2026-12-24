@@ -1,0 +1,222 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:guangming-health-commission",
+  "name": "Health Commission of Guangming District, Shenzhen",
+  "description": "The Health Commission of Guangming District,Shenzhen is the department of the Guangming District Government in charge of health. It is responsible for planning the district’s health-resource allocation,advancing the reform of the pharmaceutical and healthcare systems,major-disease prevention and control and health emergency response,elderly health and integrated medical and elderly care,public health supervision (occupational,radiological,environmental,school,public-place and infectious-disease prevention).",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Health Commission of Guangming District, Shenzhen",
+    "telephone": "0755-88211358"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Internal units",
+      "value": "Office (Working Committee Office); Policy, Law and Health Emergency Division; Public Health Division; Institutional Reform and Primary Health Division; Planning, Information and Finance Division; Medical Administration and TCM Division (District Red Cross); Family Development and Maternal and Child Health Division"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Contact (petition)",
+      "value": "0755-88211358"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office",
+      "value": "0755-88212720"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Health supervision complaint hotline",
+      "value": "0755-81733385"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Hotline for reporting gang-related and evil forces",
+      "value": "0755-88211764"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Health law-enforcement complaint hotline",
+      "value": "0755-88211940"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Leadership",
+      "value": "Xie Yuhang (Party Secretary and Director), Wang Tieqiang, Luo Zhenzhou and Cheng Cai (Party Leadership Group members and Deputy Directors), Zhang Dianping (second-level researcher)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "not found (not stated on the source page)"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/index",
+  "source": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12132/post_12132567.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12132/post_12132567.html",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Health Commission of Guangming District, Shenzhen (\"Leadership and Internal Units of the Health Commission of Guangming District\", https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12132/post_12132567.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official original text.",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Announcement of the Approval Results for the Issuance of Physician and Nurse Practising Certificates in Guangming District",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12994/post_12994265.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Public Notice of the Proposed Appointments of Public Institution Staff through Open Recruitment by Shenzhen University of Advanced Technology General Hospital in January 2026 (First Batch)",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12991/post_12991636.html",
+      "datePublished": "2026-09-20"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Public Notice of the Health Commission of Guangming District on the Filing Information of the Runyaofu Branch of Shenzhen Musi Baby Childcare Co., Ltd., a Childcare Institution",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12989/post_12989395.html",
+      "datePublished": "2026-09-18"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Announcement of the Loss of an Administrative Law Enforcement Certificate",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12985/post_12985042.html",
+      "datePublished": "2026-09-17"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Announcement of the Approval Results for the Practising Licences of Medical Institutions and the Issuance of Physician and Nurse Practising Certificates in Guangming District",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12985/post_12985074.html",
+      "datePublished": "2026-09-17"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Public Notice of the Health Commission of Guangming District, Shenzhen, on the List of Candidates Who Passed the Registration Review for the 2026 Guangdong Province Qualification Examination for Physicians with Genuine Expertise in Traditional Chinese Medicine",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12981/post_12981755.html",
+      "datePublished": "2026-09-15"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Notice on the Monitoring Results of Tap Water Quality at User Taps in the Third Quarter of 2026",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12981/post_12981947.html",
+      "datePublished": "2026-09-15"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Public Notice of the Health Commission of Guangming District on the Filing Information of the Yutang Shangfu Branch of Shenzhen Musi Baby Childcare Co., Ltd., a Childcare Institution",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12980/post_12980295.html",
+      "datePublished": "2026-09-14"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Announcement of the Approval Results for the Practising Licences of Medical Institutions and the Issuance of Physician and Nurse Practising Certificates in Guangming District",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12975/post_12975241.html",
+      "datePublished": "2026-09-10"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Announcement of the Open Recruitment of Public Institution Staff by Shenzhen University of Advanced Technology General Hospital in September 2026",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12975/post_12975698.html",
+      "datePublished": "2026-09-10"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Notice on the Health Lecture (95th Session) of the Whole-Population Full-Life-Cycle Health Management Programme of Guangming District",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12973/post_12973405.html",
+      "datePublished": "2026-09-09"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Public Notice of the List of Resident Physicians and General Practitioners Receiving One-off Living Subsidies from Shenzhen University of Advanced Technology General Hospital in 2026",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12967/post_12967651.html",
+      "datePublished": "2026-09-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Announcement of the Approval Results for the Issuance of Physician and Nurse Practising Certificates in Guangming District",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12965/post_12965043.html",
+      "datePublished": "2026-09-03"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Notice on the Health Lecture (94th Session) of the Whole-Population Full-Life-Cycle Health Management Programme of Guangming District",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12965/post_12965271.html",
+      "datePublished": "2026-09-03"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Public Notice of the Health Commission of Guangming District on the Filing Information of the Childcare Center of Shenzhen University of Advanced Technology General Hospital",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12962/post_12962669.html",
+      "datePublished": "2026-09-01"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Public Notice of the Health Commission of Guangming District on the Filing Information of the Runlongyuan Garden Branch of Shenzhen Baotian Childcare Co., Ltd., a Childcare Institution",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12960/post_12960538.html",
+      "datePublished": "2026-08-31"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Announcement of the Approval Results for the Practising Licences of Medical Institutions and the Issuance of Physician and Nurse Practising Certificates in Guangming District",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12955/post_12955992.html",
+      "datePublished": "2026-08-27"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Notice on the Health Lecture (93rd Session) of the Whole-Population Full-Life-Cycle Health Management Programme of Guangming District",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12956/post_12956387.html",
+      "datePublished": "2026-08-27"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Public Notice of the Health Commission of Guangming District on the Filing Information of the Anju Jinhuating Branch of Shum Yip Childcare (Shenzhen) Co., Ltd., a Childcare Institution",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12944/post_12944401.html",
+      "datePublished": "2026-08-20"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Announcement of the Approval Results for the Issuance of Physician and Nurse Practising Certificates in Guangming District",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12941/post_12941928.html",
+      "datePublished": "2026-08-19"
+    }
+  ],
+  "notes": [
+    "Functions, internal units and leadership are taken verbatim from the commission’s official organisation pages (including its internal-units and leadership pages); contact details come from its official organisation-information page.",
+    "Office address: not found (not stated on the source page)."
+  ],
+  "alternateName": "深圳市光明区卫生健康局",
+  "documentTitle": "Leadership and Internal Units of the Health Commission of Guangming District",
+  "documentTitleEn": "Leadership and Internal Units of the Health Commission of Guangming District",
+  "isBasedOn": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12132/post_12132567.html",
+  "datePublishedBasis": "not-stated"
+}

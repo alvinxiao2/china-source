@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:chongqing-profile:economy",
+  "name": "重庆经济与开放",
+  "alternateName": "Chongqing Economy and Opening Up",
+  "description": "重庆市政府门户首页披露多条经济与人才政策动态。成渝地区“一带一路”国际技术转移中心促进创新资源跨境流动，新增东盟三国海外节点。重庆向重点企业开放高层次人才评价权限，不限学历、资历、职称、年龄。这些举措体现重庆推动跨境创新合作与人才评价改革的取向。",
+  "text": [
+    "成渝地区“一带一路”国际技术转移中心促进创新资源跨境流动 新增东盟三国海外节点",
+    "不限学历、资历、职称、年龄 我市向重点企业开放高层次人才评价权限"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.cq.gov.cn/",
+  "sourceEn": "https://www.cq.gov.cn/",
+  "isBasedOn": "https://www.cq.gov.cn/",
+  "documentTitle": "重庆市人民政府网 首页",
+  "documentTitleEn": "Chongqing Municipal Government Portal Home",
+  "documentIssuers": [
+    "重庆市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：重庆市人民政府（《重庆市人民政府网 首页》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cq.gov.cn/",
+      "name": "重庆市人民政府网 首页"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chongqing-profile/economy.jsonld",
+      "name": "重庆经济与开放"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

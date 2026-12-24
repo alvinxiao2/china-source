@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:guangzhou-tourism:festivals-events",
+  "name": "Festivals and Events",
+  "alternateName": "节庆活动",
+  "description": "Guangzhou government news reports on a forestry industry annual conference: themed on continuing four decades of ecological cultivation and empowering a new journey of forest park building for a beautiful China, about 200 representatives gathered by the Liuxi River in Conghua. The conference exchanges views on high-quality development of forest parks and is an industry meeting disclosed by the local portal; no festival performances are disclosed, so this entry presents only the conference information.",
+  "text": [
+    "About 200 representatives from provincial (municipal and district) forestry systems, universities and research institutes, industry organisations and national forest parks gathered by the Liuxi River in Conghua to discuss high-quality development of forest parks.",
+    "The annual conference is themed on continuing four decades of ecological cultivation and empowering a new journey of forest park building for a beautiful China."
+  ],
+  "datePublished": "2026-11-20",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.gz.gov.cn/xw/zwlb/content/post_11119771.html",
+  "sourceEn": "https://www.gz.gov.cn/xw/zwlb/content/post_11119771.html",
+  "isBasedOn": "https://www.gz.gov.cn/xw/zwlb/content/post_11119771.html",
+  "documentTitle": "广州政务新闻动态",
+  "documentTitleEn": "Guangzhou Government News Update",
+  "documentIssuers": [
+    "广州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：广州市人民政府（《广州政务新闻动态》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.gz.gov.cn/xw/zwlb/content/post_11119771.html",
+      "name": "广州政务新闻动态"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/guangzhou-tourism/festivals-events.jsonld",
+      "name": "Festivals and Events"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

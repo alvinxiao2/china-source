@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "identifier": "place:en:culture-tourism:shenzhen-bay-park",
+  "inLanguage": "en",
+  "name": "Shenzhen Bay Park",
+  "description": "Shenzhen Bay Park lies along the coast of Shenzhen Bay in the southwest of the city,starting from the Futian Mangrove Bird Nature Reserve in the east,connecting to Wanghai Road in the west,reaching the Shenzhen-Hong Kong cross-sea bridge in the south and backed by Binhai Avenue in the north,seamlessly linking with Talent Park.",
+  "address": "Along the Shenzhen Bay coast in the southwest of Shenzhen (Western Section of the Shenzhen Bay Coastal Leisure Belt: beside Wanghai Road, Nanshan District, Shenzhen)",
+  "openingHours": "6:00-23:00",
+  "telephone": "0755-83706489",
+  "source": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12595646.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12595646.html",
+  "documentTitle": "Shenzhen Bay Park",
+  "documentTitleEn": "Shenzhen Bay Park",
+  "alternateName": "深圳湾公园",
+  "documentIssuers": [
+    "Urban Management and Comprehensive Law Enforcement Bureau of Shenzhen Municipality"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. Transport: directly reachable from Shenzhen Bay Park Metro Station exits A, C and D2; the west section of the Shenzhen Bay Coastal Leisure Belt (by Wanghai Road, Nanshan District) has a separate enquiry phone 21616774. (Address and venue names are kept in the original Chinese as shown on the source page.)"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Urban Management and Comprehensive Law Enforcement Bureau of Shenzhen Municipality (\"Shenzhen Bay Park\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12595646.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "inLanguage": "en",
+  "identifier": "article:en:wulanchabu-policy:huangqihai-restoration-measures",
+  "name": "Huangqihai Nature Reserve Restoration: Eight Measures and Investment Breakdown",
+  "alternateName": "黄旗海自然保护区生态保护治理八项举措与投入明细",
+  "description": "Chahar Right Front Banner established a restoration leadership group, a master plan and nine supporting sub-plans, and has deployed eight measures (optimise, demolish, enclose, prohibit grazing, collect waste, dredge, restore, manage) with 317 million yuan across 33 projects covering river dredging, ecological restoration, agricultural controls, sewage and waste treatment, and protection infrastructure.",
+  "text": [
+    "Organisation: a restoration leadership group, a master plan, nine supporting sub-plans and dedicated task forces.",
+    "Total investment: 317 million yuan across 33 projects.",
+    "Optimise: rationalise the reserve boundary and draft a master plan.",
+    "Demolish: over 35 million yuan to remove 16 livestock farms; 50 beef-cattle villages and a new 42 sq km concentrated livestock zone designated.",
+    "Enclose: core-zone fencing repaired; 10,653.9 mu of farmland transferred and planted with grass, with no plastic film, fertiliser or pesticide and a shift from paddy to dryland.",
+    "Prohibit: grazing banned; 57 penalties and 300 educational warnings.",
+    "Collect: sewage collected and treated in two reserve villages and 18 surrounding villages; manure cleared daily and returned to fields as organic fertiliser.",
+    "Dredge: 2 rivers and 26.69 km dredged; 1,000 hectares of small watershed treated; storage volume and lake area recovering.",
+    "Restore: 85.566 million yuan in ecological restoration projects.",
+    "Manage: 637 electric wells sealed; high-standard farmland and integrated water-fertiliser technology promoted; a 26 million yuan smart supervision centre monitors wildlife, forest, grassland and wetland resources around the clock.",
+    "Results: visible ecological improvement, steady growth in water area, heavy grassland coverage and significantly more nationally protected birds."
+  ],
+  "source": "http://nmg.news.cn/20250325/675864883717443dbdc2f437fbb00b05/c.html",
+  "scheme": "http-only",
+  "datePublished": "2025-03-25",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2027-04-16",
+  "reviewIntervalDays": 180,
+  "documentTitle": "新华网内蒙古频道：内蒙古察右前旗绘就黄旗海生态新图景",
+  "documentTitleEn": "Xinhua Inner Mongolia Channel: Chahar Right Front Banner Paints a New Picture of Huangqihai Ecological Restoration",
+  "documentIssuers": [
+    "新华网内蒙古频道"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：新华网内蒙古频道（《新华网内蒙古频道：内蒙古察右前旗绘就黄旗海生态新图景》，http://nmg.news.cn/20250325/675864883717443dbdc2f437fbb00b05/c.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "http://nmg.news.cn/20250325/675864883717443dbdc2f437fbb00b05/c.html"
+  ],
+  "evidence": [
+    {
+      "fact": "八项举措“优拆围禁收疏补管”",
+      "anchor": "以“优、拆、围、禁、收、疏、补、管”八项举措为抓手"
+    },
+    {
+      "fact": "总投入3.17亿元、33个项目",
+      "anchor": "共投入资金3.17亿元，实施项目33个"
+    },
+    {
+      "fact": "疏浚2条26.69公里、小流域1000公顷",
+      "anchor": "疏浚治理重点河道2条26.69公里，生态小流域治理1000公顷"
+    },
+    {
+      "fact": "封停机电井637眼",
+      "anchor": "封停机电井637眼"
+    },
+    {
+      "fact": "智慧监管中心投入2600万元",
+      "anchor": "投入2600万元建成全区首个自然保护区智慧化监管中心"
+    }
+  ],
+  "notes": [
+    "本件为治理措施与投入的结构化摘录，不构成政策文件；具体项目进度以察右前旗政府发布为准。",
+    "本件与 huangqihai-nature-reserve 同源（同一篇报道）：本件聚焦修复措施，保护区概况见该件。"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "article:en:wulanchabu-profile:huangqihai-nature-reserve"
+    }
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "黄旗海 生态治理",
+    "八项举措 黄旗海",
+    "察右前旗 生态修复"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://nmg.news.cn/20250325/675864883717443dbdc2f437fbb00b05/c.html",
+      "name": "新华网内蒙古频道：内蒙古察右前旗绘就黄旗海生态新图景"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-policy/huangqihai-restoration-measures.jsonld",
+      "name": "Huangqihai Nature Reserve Restoration: Eight Measures and Investment Breakdown"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

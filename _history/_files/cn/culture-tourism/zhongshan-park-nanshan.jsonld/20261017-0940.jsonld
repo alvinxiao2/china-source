@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:zhongshan-park-nanshan",
+  "name": "中山公园（南山）",
+  "description": "深圳市南山区中山公园位于深圳西部南山中心地段，毗邻南头中学，东接南山大道，占地面积49万平方米，是深圳市历史最久也是唯一以孙中山名字命名的公园。这里有上百年古树名木36棵，有近6万㎡的疏林草地和2.3万㎡的水域面积。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "原文出处",
+      "value": "中山公园（https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12600732.html）"
+    }
+  ],
+  "address": "深圳市南山区（毗邻南头中学，东接南山大道）",
+  "source": "https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12600732.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12600732.html",
+  "documentTitle": "中山公园",
+  "documentTitleEn": "Zhongshan Park (Nanshan)",
+  "documentIssuers": [
+    "深圳市城市管理和综合执法局",
+    "打卡深圳湾"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市城市管理和综合执法局、打卡深圳湾（《中山公园》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12600732.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,123 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "inLanguage": "zh-Hans",
+  "identifier": "newsarticle:cn:wulanchabu-events:2026-10-16-ulanqab-inspection",
+  "name": "习近平在内蒙古乌兰察布考察",
+  "alternateName": "Xi Jinping Inspects Ulanqab, Inner Mongolia",
+  "description": "2026年10月16日，中共中央总书记、国家主席、中央军委主席习近平在内蒙古自治区乌兰察布市考察，强调绿色发展是高质量发展的应有之义，要统筹高质量发展和高水平保护，坚持山水林田湖草沙一体化保护和系统治理，协同推进降碳、减污、扩绿、增长，坚定不移走生态优先、绿色发展之路。",
+  "text": [
+    "习近平来到黄旗海自然保护区，听取内蒙古自治区加强生态环境保护和当地推进黄旗海环境综合治理、生态系统修复等情况汇报。他强调，湿地保护贵在保持原生态，要坚持尊重自然、顺应自然、保护自然，全面实施湿地保护法，严守生态保护红线。对退化的湿地生态系统，要坚持自然恢复为主、人工干预为辅，科学合理加以修复。",
+    "习近平前往察哈尔高新技术开发区，在展示厅了解内蒙古自治区推进“东数西算”工程枢纽节点建设和绿色算力产业发展等情况。他指出，实施“东数西算”工程、构建全国一体化算力网，是党中央一项重要部署；要加强科学规划、要素支撑、安全保障，确保已建成项目高效运行。",
+    "他强调，算力网是国家规划建设的“六张网”之一，算力产业正处在加速发展阶段，前景广阔；希望大家认真落实高效、绿色、安全的要求，注重“算电协同”、“算水协同”，搞好算力中心项目建设和运营。",
+    "16日上午，习近平在内蒙古自治区党委书记王伟中和自治区人民政府主席包钢陪同下，来到乌兰察布市考察调研。",
+    "位于乌兰察布市察哈尔右翼前旗的黄旗海，是一个内陆封闭式湖泊，受气候等影响一度濒临干涸；经过多年综合治理，水域面积逐步恢复扩大。",
+    "习近平来到黄旗海自然保护区，听取内蒙古自治区加强生态环境保护和当地推进黄旗海环境综合治理、生态系统修复等情况汇报，并实地察看水岸滩涂生态、栖息鸟类等。",
+    "湿地保护要求：坚持尊重自然、顺应自然、保护自然，全面实施湿地保护法，严守生态保护红线，着力提升生态系统质量和稳定性，维护生物多样性；对退化湿地坚持自然恢复为主、人工干预为辅，科学合理修复。",
+    "习近平前往察哈尔高新技术开发区，在展示厅了解内蒙古自治区推进“东数西算”工程枢纽节点建设和绿色算力产业发展等情况。",
+    "算力要求：加强科学规划、要素支撑、安全保障，确保已建成项目高效运行、如期完成后续项目建设；积极延伸产业链，推动数字经济与实体经济深度融合；注重“算电协同”“算水协同”。",
+    "习近平还察看了当地特色农牧产品展示，了解主要品种和品质特点，鼓励当地加强产销衔接，促进农牧民增收致富。",
+    "考察途中强调，各地区要立足自身条件、发挥比较优势，因地制宜推动高质量发展；何立峰及中央和国家机关有关部门负责同志陪同考察。"
+  ],
+  "about": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/chahar-hitech-zone.jsonld"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/east-data-west-computing-hub.jsonld"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/06-wulanchabu-computing.jsonld"
+    }
+  ],
+  "source": "http://china.chinadaily.com.cn/a/202610/16/WS6ad1fc86e4b09a165c78fc3b.html",
+  "scheme": "http-only",
+  "datePublished": "2026-10-16",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2027-04-16",
+  "reviewIntervalDays": 180,
+  "documentTitle": "习近平在内蒙古乌兰察布考察",
+  "documentTitleEn": "Xi Jinping Inspects Ulanqab, Inner Mongolia",
+  "documentIssuers": [
+    "新华社"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：新华社（《习近平在内蒙古乌兰察布考察》，http://china.chinadaily.com.cn/a/202610/16/WS6ad1fc86e4b09a165c78fc3b.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "http://china.chinadaily.com.cn/a/202610/16/WS6ad1fc86e4b09a165c78fc3b.html",
+  "evidence": [
+    {
+      "fact": "黄旗海为内陆封闭式湖泊、一度濒临干涸",
+      "anchor": "是一个内陆封闭式湖泊，受气候等影响一度濒临干涸"
+    },
+    {
+      "fact": "察看水岸滩涂生态、栖息鸟类",
+      "anchor": "实地察看水岸滩涂生态、栖息鸟类等"
+    },
+    {
+      "fact": "全面实施湿地保护法、严守生态保护红线",
+      "anchor": "全面实施湿地保护法，严守生态保护红线"
+    },
+    {
+      "fact": "察哈尔高新技术开发区了解东数西算",
+      "anchor": "前往察哈尔高新技术开发区"
+    },
+    {
+      "fact": "算力网是“六张网”之一",
+      "anchor": "算力网是国家规划建设的“六张网”之一"
+    },
+    {
+      "fact": "察看特色农牧产品展示",
+      "anchor": "习近平还察看了当地特色农牧产品展示"
+    }
+  ],
+  "notes": [
+    "本件为事件层首批条目，仅摘录官方报道要点，不含评论。",
+    "本件与 2026-10-16-green-computing-instruction 同源（同一篇通稿）：本件为考察全景，绿色算力/“东数西算”细节见该件。"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "newsarticle:cn:wulanchabu-events:2026-10-16-green-computing-instruction"
+    }
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "乌兰察布",
+    "东数西算",
+    "绿色算力",
+    "察哈尔高新技术开发区",
+    "黄旗海",
+    "生态保护"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://china.chinadaily.com.cn/a/202610/16/WS6ad1fc86e4b09a165c78fc3b.html",
+      "name": "习近平在内蒙古乌兰察布考察"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-events/2026-10-16-ulanqab-inspection.jsonld",
+      "name": "习近平在内蒙古乌兰察布考察"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

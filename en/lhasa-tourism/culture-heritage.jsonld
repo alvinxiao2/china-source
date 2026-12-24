@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:lhasa-tourism:culture-heritage",
+  "name": "Lhasa Tibetan Opera Performances and Intangible Cultural Heritage",
+  "alternateName": "拉萨藏戏展演与非遗传承",
+  "description": "12 August is the annual Lhasa Shoton Festival. On that day, the 2026 Lhasa Outstanding Tibetan Opera Performance, hosted by the Lhasa Municipal Bureau of Culture and Tourism and co-organised by the Lhasa Barkhor Old Town Management Committee and the Lhasa Intangible Cultural Heritage Protection Centre, officially opened at the sunken square of Zongjiao Lukang Park. Under the theme \"Intangible Cultural Heritage Makes Life Better\", the event comprehensively demonstrated new progress and achievements in the protection, inheritance and use of Lhasa's intangible cultural heritage. In addition to the Tibetan opera performances, intangible cultural heritage experience and display sales were held simultaneously around the sunken square of Zongjiao Lukang Park. Experience stations were set up by 3 intangible cultural heritage tourism demonstration bases and workshops, and 12 intangible cultural heritage institutions displayed and sold special products such as Tibetan incense, thangka, tsampa, duixiu (pile embroidery) and Tibetan opera costumes.",
+  "text": [
+    "12 August is the annual Lhasa Shoton Festival. On that day, the 2026 Lhasa Outstanding Tibetan Opera Performance, hosted by the Lhasa Municipal Bureau of Culture and Tourism and co-organised by the Lhasa Barkhor Old Town Management Committee and the Lhasa Intangible Cultural Heritage Protection Centre, officially opened at the sunken square of Zongjiao Lukang Park.",
+    "Under the theme \"Intangible Cultural Heritage Makes Life Better\", the event comprehensively demonstrated new progress and achievements in the protection, inheritance and use of Lhasa's intangible cultural heritage, further revitalised Tibetan opera in the new era and enhanced society-wide awareness of cultural heritage protection.",
+    "In addition to the Tibetan opera performances, intangible cultural heritage experience and display sales were held simultaneously around the sunken square of Zongjiao Lukang Park. Experience stations were set up by 3 intangible cultural heritage tourism demonstration bases and workshops, and 12 intangible cultural heritage institutions displayed and sold special products such as Tibetan incense, thangka, tsampa, duixiu (pile embroidery) and Tibetan opera costumes."
+  ],
+  "datePublished": "2026-08-13",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://lasa.gov.cn/lasa/fswh/202608/19f3914cb2da47948f1499008a5c34c3.shtml",
+  "sourceEn": "https://lasa.gov.cn/lasa/fswh/202608/19f3914cb2da47948f1499008a5c34c3.shtml",
+  "isBasedOn": "https://lasa.gov.cn/lasa/fswh/202608/19f3914cb2da47948f1499008a5c34c3.shtml",
+  "documentTitle": "非遗赋能雪顿盛会 藏戏唱响时代新声2026年拉萨优秀藏戏展演活动启幕_风俗文化_拉萨市人民政府",
+  "documentTitleEn": "Intangible Cultural Heritage Empowers the Shoton Festival; Tibetan Opera Sings a New Era — The 2026 Lhasa Outstanding Tibetan Opera Performances Begin — Local Customs and Culture — Lhasa Municipal People's Government",
+  "documentIssuers": [
+    "拉萨市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：拉萨市人民政府（《非遗赋能雪顿盛会 藏戏唱响时代新声2026年拉萨优秀藏戏展演活动启幕_风俗文化_拉萨市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "本页为拉萨市政府“风俗文化”栏目 2026 年藏戏展演与非遗展示报道，含非遗保护传承、藏戏、藏香/唐卡/堆绣等非遗产品与 3 家非遗旅游示范基地、12 家非遗机构。该页未列全国重点文保单位数量及历史文化街区清单；文保数量见 overview 页，但本条一址一源，不跨页补写。3家＝3家；12家＝12家。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://lasa.gov.cn/lasa/fswh/202608/19f3914cb2da47948f1499008a5c34c3.shtml",
+      "name": "非遗赋能雪顿盛会 藏戏唱响时代新声2026年拉萨优秀藏戏展演活动启幕_风俗文化_拉萨市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-tourism/culture-heritage.jsonld",
+      "name": "Lhasa Tibetan Opera Performances and Intangible Cultural Heritage"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

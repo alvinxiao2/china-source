@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xian-tourism:festivals-events",
+  "name": "西安节庆与活动",
+  "alternateName": "Xi'an — Festivals and Events",
+  "description": "2026长安诗会文化活动“唐诗里的长安”于10月30日下午在西安市工人文化宫内开幕，由西安市文化和旅游局主办，西安市群众艺术馆、碑林区文化和旅游体育局承办。诗会设置“烟火四季”“风骨长歌”“文脉千秋”三大篇章，采用“朗诵+表演”形式，线上线下同步直播。仅取到长安诗会一项市级文化活动，未取到春节灯会、音乐节等其他节庆的官方页面。",
+  "text": [
+    "10月30日下午，在西安市工人文化宫内，开场歌舞《梦回大唐》一登场，便把观众带回到盛唐长安，也正式拉开了2026长安诗会文化活动“唐诗里的长安”的帷幕。",
+    "本届诗会由西安市文化和旅游局主办，西安市群众艺术馆、碑林区文化和旅游体育局承办。",
+    "诗会设置“烟火四季”“风骨长歌”“文脉千秋”三大篇章，采用“朗诵+表演”的多元化文艺形式活化中华优秀传统文化，线上线下同步开启，以诗意贯通古今，既展现出古都西安的深厚文脉与新时代的文化气象，也凸显传统与现代交融的鲜明特色。",
+    "以诗为媒，绽放“唐诗之都”魅力与豪情。",
+    "据统计，现存5万余首唐诗中，涉及长安、咏叹长安、作于长安的篇目超2万首。",
+    "长安诗未竟，赓续盛世光。"
+  ],
+  "datePublished": "2026-11-02",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://wlj.xa.gov.cn/wlxw/gzdt/2117097826027171841.html",
+  "sourceEn": "http://wlj.xa.gov.cn/wlxw/gzdt/2117097826027171841.html",
+  "isBasedOn": "http://wlj.xa.gov.cn/wlxw/gzdt/2117097826027171841.html",
+  "documentTitle": "2026长安诗会文化活动“唐诗里的长安”精彩呈现--西安市文化和旅游局",
+  "documentTitleEn": "Xi'an Festivals and Events — Municipal Government Portal",
+  "documentIssuers": [
+    "西安市文化和旅游局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西安市文化和旅游局（《2026长安诗会文化活动“唐诗里的长安”精彩呈现--西安市文化和旅游局》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方公开面仅见 2026 长安诗会一项市级活动，未含灯会、音乐节等。",
+    "页面标注发布日期：2026-11-02。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://wlj.xa.gov.cn/wlxw/gzdt/2117097826027171841.html",
+      "name": "2026长安诗会文化活动“唐诗里的长安”精彩呈现--西安市文化和旅游局"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xian-tourism/festivals-events.jsonld",
+      "name": "西安节庆与活动"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

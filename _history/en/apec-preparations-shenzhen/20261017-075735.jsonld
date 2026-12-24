@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "inLanguage": "en",
+  "identifier": "event:en:apec:apec-preparations-shenzhen",
+  "name": "Shenzhen's APEC 2026 Preparations and Host-City Readiness (100-Day Countdown)",
+  "alternateName": "深圳 APEC 2026 筹备进展与东道主保障（百日倒计时）",
+  "description": "On August 10, 2026, as the 100-day countdown began for the 33rd APEC Economic Leaders' Meeting (to be held in Shenzhen on November 18-19, 2026), Shenzhen held the \"APEC China 2026 - Gather in Shenzhen, Witness the Wonders\" 100-day countdown event at the Civic Center in Futian District, with about 300 government representatives, business leaders, volunteers and international communication ambassadors attending.",
+  "startDate": "2026-08-10",
+  "endDate": "2026-08-10",
+  "location": {
+    "@type": "Place",
+    "name": "Civic Center, Futian District, Shenzhen"
+  },
+  "organizer": {
+    "@type": "Organization",
+    "name": "Shenzhen Municipal People's Government"
+  },
+  "text": [
+    "About 300 government representatives, business leaders, volunteers and international communication ambassadors attended the 100-day countdown event.",
+    "Shenzhen is the third Chinese city to host the APEC meeting, after Shanghai in 2001 and Beijing in 2014.",
+    "Shenzhen launched the \"Make it Shenzhen\" APEC China Year global promotion in November 2025; the Shenzhen Foreign Affairs Office released an APEC bilingual guide."
+  ],
+  "source": "https://www.szft.gov.cn/en/apec/news/content/post_12931909.html",
+  "sourceEn": "https://www.szft.gov.cn/en/apec/news/content/post_12931909.html",
+  "datePublished": "2026-08-10",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "documentTitle": "APEC countdown: Shenzhen rolls out red carpet as 100-day marker hits",
+  "documentTitleEn": "APEC countdown: Shenzhen rolls out red carpet as 100-day marker hits",
+  "documentIssuers": [
+    "The People's Government of Futian District - APEC section (bylined Shenzhen Daily)"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：The People's Government of Futian District - APEC section (bylined Shenzhen Daily)（《APEC countdown: Shenzhen rolls out red carpet as 100-day marker hits》，https://www.szft.gov.cn/en/apec/news/content/post_12931909.html）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。",
+  "isBasedOn": [
+    "https://www.szft.gov.cn/en/apec/news/content/post_12931909.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12821923.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12780078.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12775982.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12883599.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12747757.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12748200.html",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12747885.html",
+    "https://www.sz.gov.cn/"
+  ],
+  "evidence": [
+    {
+      "fact": "领导人非正式会议为第33次（2026-11-18 至 11-19）",
+      "anchor": "the 33rd APEC Economic Leaders' Meeting, scheduled for Nov. 18-19 in Shenzhen"
+    },
+    {
+      "fact": "百日倒计时活动与规模（约300人）",
+      "anchor": "On Monday morning, about 300 guests gathered at the Civic Center in Shenzhen's Futian District for the “APEC China 2026 — Gather in Shenzhen, Witness the Wonders” 100-day countdown event."
+    },
+    {
+      "fact": "深圳为第三个中国东道城市",
+      "anchor": "It is the third Chinese city to host the meeting, following Shanghai in 2001 and Beijing in 2014."
+    },
+    {
+      "fact": "“Make it Shenzhen”全球推广（2025-11-17 启动）",
+      "anchor": "The \"Make it Shenzhen\" initiative for the APEC China Year officially kicks off today, inviting friends from home and abroad to visit the city, experience its services, and share their unique perspectives."
+    }
+  ],
+  "notes": [
+    "This entry records Shenzhen's host-city preparations (represented by the 100-day countdown event) and aggregates related reports.",
+    "The source page was published on 2026-08-10."
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "подготовка АТЭС 2026 Шэньчжэнь",
+    "preparativos APEC 2026 Shenzhen",
+    "استعدادات أبيك 2026 شنتشن",
+    "Shenzhen APEC 2026 preparations"
+  ]
+}

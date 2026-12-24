@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-industry:20-plus-8-policy-report",
+  "name": "深圳“20+8”产业政策坚定企业发展信心决心",
+  "description": "深圳政府在线·政务动态（来源：深圳特区报，2022-06-08）。介绍深圳出台《关于发展壮大战略性新兴产业集群和培育发展未来产业的意见》后产业界与专家学者的反响。文中表述“到2025年，深圳战略性新兴产业增加值将超过1.5万亿元，成为推动经济社会高质量发展的主引擎”。",
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_9867263.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_9867263.html",
+  "documentTitle": "深圳“20+8”产业政策坚定企业发展信心决心",
+  "documentTitleEn": "Shenzhen's \"20+8\" Industrial Policy Strengthens Enterprises' Confidence and Determination to Develop",
+  "documentIssuers": [
+    "深圳市人民政府"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府（《深圳“20+8”产业政策坚定企业发展信心决心》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "深圳战略性新兴产业增加值将超过1.5万亿元",
+      "anchor": "深圳战略性新兴产业增加值将超过1.5万亿元"
+    }
+  ],
+  "notes": [
+    "源页信息来源为“深圳特区报”，信息提供日期 2022-06-08；载体为深圳政府在线。",
+    "本件为政务动态报道，非政策原文；政策原文见同批 20-plus-8-clusters-policy。"
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_9867263.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_9867263.html",
+      "name": "深圳“20+8”产业政策坚定企业发展信心决心"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/20-plus-8-policy-report.jsonld",
+      "name": "深圳“20+8”产业政策坚定企业发展信心决心"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

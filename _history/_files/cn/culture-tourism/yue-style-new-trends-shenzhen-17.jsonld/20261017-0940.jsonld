@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:culture-tourism:yue-style-new-trends-shenzhen-17",
+  "name": "第四批“粤式新潮流”广东文旅消费新业态热门场景（深圳入选 17 个）",
+  "description": "广东省文化和旅游厅正式发布第四批“粤式新潮流”广东文旅消费新业态热门场景，120 个兼具文化底蕴与创新活力的新业态场景脱颖而出，数量较第三批增长 50%、再创新高。深圳湾区之眼、前海冰雪世界和金啤坊艺术街区等 17 个场景入选，包括科技潮玩、文博艺术、工业旅游等多个类别。",
+  "source": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_13007922.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_13007922.html",
+  "documentTitle": "“粤式新潮流”再上新120个场景 深圳新添17个文旅打卡地",
+  "documentTitleEn": "\"Guangdong-Style New Trends\" Adds 120 More Venues: Shenzhen Gains 17 New Culture-and-Tourism Hotspots",
+  "documentIssuers": [
+    "深圳特区报"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "官方原文（深圳市文化广电旅游体育局网站旅游新闻，来源：深圳特区报，2026-10-02）报道广东省文化和旅游厅发布第四批“粤式新潮流”共 120 个场景、其中深圳 17 个入选；原文点名深圳场景包括湾区之眼、前海冰雪世界、金啤坊艺术街区、PARTYDAY MEGA 乐园、舞台间、光盒世界、INZLAB 沉浸式艺术展览、APark 数字艺术公园、南山能源生态园、湾区游轮“湾区明珠双城海上游”、世纪琥珀博物馆、深圳科学技术馆、梅沙文化创意产业园·《星海纪元》水上科技秀、光明国际马术中心等，但未逐条列全 17 个场景名单，故本件落为 CreativeWork（不枚举全部）。发布主体为省级（广东省文化和旅游厅），本条为深圳本级官方页对该省级发布的报道；省级原始发布页（gd.gov.cn / gdzwfw.gov.cn 等）非深圳本级，本批不收录，仅在此标注。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳特区报（《“粤式新潮流”再上新120个场景 深圳新添17个文旅打卡地》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_13007922.html",
+  "datePublishedBasis": "not-stated"
+}

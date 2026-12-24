@@ -1,0 +1,103 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:jinan-profile:overview",
+  "name": "Jinan — Profile & Tourism Overview",
+  "description": "Structured overview of Jinan: city profile, administrative divisions, economy, geography and transport, cultural heritage, scenic spots, festivals, and arrival information.",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.jinan.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-28",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/jinan-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:en:jinan-profile:administrative-divisions",
+      "name": "Jinan — Administrative Divisions",
+      "sourceType": "official",
+      "entityPath": "jinan-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/jinan-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:en:jinan-profile:city-profile-intro",
+      "name": "City Overview",
+      "sourceType": "official",
+      "entityPath": "jinan-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/jinan-profile/economy.jsonld",
+      "identifier": "creativework:en:jinan-profile:economy",
+      "name": "Economy",
+      "sourceType": "official",
+      "entityPath": "jinan-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/jinan-profile/geography-transport.jsonld",
+      "identifier": "creativework:en:jinan-profile:geography-transport",
+      "name": "Geography and Transport",
+      "sourceType": "official",
+      "entityPath": "jinan-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/jinan-profile/overview.jsonld",
+      "identifier": "collectionpage:en:jinan-profile:overview",
+      "name": "Jinan — Profile & Tourism Overview",
+      "sourceType": "official",
+      "entityPath": "jinan-profile/overview"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/jinan-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:en:jinan-tourism:culture-heritage",
+      "name": "Jinan — Culture and Heritage",
+      "sourceType": "official",
+      "entityPath": "jinan-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/jinan-tourism/festivals-events.jsonld",
+      "identifier": "creativework:en:jinan-tourism:festivals-events",
+      "name": "Festivals and Events",
+      "sourceType": "official",
+      "entityPath": "jinan-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/jinan-tourism/getting-there.jsonld",
+      "identifier": "creativework:en:jinan-tourism:getting-there",
+      "name": "Getting There",
+      "sourceType": "official",
+      "entityPath": "jinan-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/jinan-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:en:jinan-tourism:scenic-representative",
+      "name": "Representative Scenic Areas",
+      "sourceType": "official",
+      "entityPath": "jinan-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

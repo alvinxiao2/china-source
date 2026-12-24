@@ -1,0 +1,653 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:culture-tourism:heritage-sites-shenzhen",
+  "inLanguage": "en",
+  "name": "List of Cultural Heritage Protection Units at or Above Municipal Level in Shenzhen",
+  "description": "The list of cultural heritage protection units at or above municipal level in Shenzhen published by the Shenzhen Municipal Bureau of Culture,Radio,Television,Tourism and Sports (dated 2025-01-02),56 sites in total:3 National Key Cultural Relics Protection Units (Dapeng Fortress,Zhongying Street Boundary Stones and the Former Site of the Dongjiang Column Headquarters at Tuyang Village).",
+  "numberOfItems": 56,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Dapeng Fortress",
+      "item": {
+        "@type": "Place",
+        "name": "Dapeng Fortress",
+        "address": "Dapeng Ancient City, Pengcheng Community, Dapeng Subdistrict, Dapeng New District, Shenzhen",
+        "description": "National Key Cultural Relics Protection Unit | District: Dapeng New District | Category: Ancient Architecture | Batch: 5th Batch | Period: Ming-Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Chung Ying Street Boundary Stone",
+      "item": {
+        "@type": "Place",
+        "name": "Chung Ying Street Boundary Stone",
+        "address": "Zhongying Street, Shatoujiao Subdistrict, Yantian District",
+        "description": "National Key Cultural Relics Protection Unit | District: Yantian District | Category: Important Modern and Contemporary Historical Sites | Batch: 8th Batch | Period: 1905"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Former Site of the East River Column Headquarters in Tuyang Village",
+      "item": {
+        "@type": "Place",
+        "name": "Former Site of the East River Column Headquarters in Tuyang Village",
+        "address": "Tuyang Residents' Group, Tuyang Community, Kuichong Subdistrict, Dapeng New District, Shenzhen",
+        "description": "National Key Cultural Relics Protection Unit | District: Dapeng New District | Category: Important Modern and Contemporary Historical Sites | Batch: 8th Batch | Period: 1943-1945"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Dawan Shiju (Dawan Ancestral Residence)",
+      "item": {
+        "@type": "Place",
+        "name": "Dawan Shiju (Dawan Ancestral Residence)",
+        "address": "No. 33, Dawan Road, Pinghuan Community, Malan Subdistrict, Pingshan District",
+        "description": "Provincial Cultural Relics Protection Unit | District: Pingshan District | Category: Ancient Architecture | Batch: 4th Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Hehu Xinju (Hehu New Residence)",
+      "item": {
+        "@type": "Place",
+        "name": "Hehu Xinju (Hehu New Residence)",
+        "address": "Luoruihe Community, Longgang Subdistrict, Longgang District",
+        "description": "Provincial Cultural Relics Protection Unit | District: Longgang District | Category: Ancient Architecture | Batch: 4th Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Longtian Shiju (Longtian Ancestral Residence)",
+      "item": {
+        "@type": "Place",
+        "name": "Longtian Shiju (Longtian Ancestral Residence)",
+        "address": "Tianxin Community, Longtian Subdistrict, Pingshan District",
+        "description": "Provincial Cultural Relics Protection Unit | District: Pingshan District | Category: Ancient Architecture | Batch: 4th Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Maosheng Shiju (Maosheng Ancestral Residence)",
+      "item": {
+        "@type": "Place",
+        "name": "Maosheng Shiju (Maosheng Ancestral Residence)",
+        "address": "Silian Community, Henggang Subdistrict, Longgang District",
+        "description": "Provincial Cultural Relics Protection Unit | District: Longgang District | Category: Ancient Architecture | Batch: 4th Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Zeng Clan Ancestral Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Zeng Clan Ancestral Hall",
+        "address": "Xinqiao Community, Shajing Subdistrict, Bao'an District",
+        "description": "Provincial Cultural Relics Protection Unit | District: Bao'an District | Category: Ancient Architecture | Batch: 4th Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Nantou Ancient City Wall",
+      "item": {
+        "@type": "Place",
+        "name": "Nantou Ancient City Wall",
+        "address": "Nantou Ancient City, Nantou Subdistrict, Nanshan District",
+        "description": "Provincial Cultural Relics Protection Unit | District: Nanshan District | Category: Ancient City Site | Batch: 4th Batch | Period: Ming"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Former Site of Yuanxun",
+      "item": {
+        "@type": "Place",
+        "name": "Former Site of Yuanxun",
+        "address": "Sungang Community, Sungang Subdistrict, Luohu District",
+        "description": "Provincial Cultural Relics Protection Unit | District: Luohu District | Category: Ancient Architecture | Batch: 4th Batch | Period: Ming"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Tomb of Huang Motang",
+      "item": {
+        "@type": "Place",
+        "name": "Tomb of Huang Motang",
+        "address": "Northwest Slope of Lianhua Hill, Lianhua Subdistrict, Futian District",
+        "description": "Provincial Cultural Relics Protection Unit | District: Futian District | Category: Ancient Tombs | Batch: 4th Batch | Period: Song"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Tiezaishan Ancient Tomb Cluster",
+      "item": {
+        "@type": "Place",
+        "name": "Tiezaishan Ancient Tomb Cluster",
+        "address": "Tiezai Hill, Chentian Village, Xixiang Subdistrict, Bao'an District",
+        "description": "Provincial Cultural Relics Protection Unit | District: Bao'an District | Category: Ancient Tombs | Batch: 5th Batch | Period: Warring States to Ming-Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Qiyun Study Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Qiyun Study Hall",
+        "address": "Xixiang No. 2 Primary School, Lequn Community, Xixiang Subdistrict, Bao'an District",
+        "description": "Provincial Cultural Relics Protection Unit | District: Bao'an District | Category: Ancient Architecture | Batch: 8th Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Longjin Stone Pagoda",
+      "item": {
+        "@type": "Place",
+        "name": "Longjin Stone Pagoda",
+        "address": "Opposite No. 19, Lane 1, Shasi Village, Shajing Subdistrict, Bao'an District",
+        "description": "Provincial Cultural Relics Protection Unit | District: Bao'an District | Category: Ancient Architecture | Batch: 8th Batch | Period: Song"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Wubeiling Site",
+      "item": {
+        "@type": "Place",
+        "name": "Wubeiling Site",
+        "address": "Southern University of Science and Technology Campus, Taoyuan Subdistrict, Nanshan District",
+        "description": "Provincial Cultural Relics Protection Unit | District: Nanshan District | Category: Ancient Sites | Batch: 10th Batch | Period: Shang and Zhou"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Xiantouling Site",
+      "item": {
+        "@type": "Place",
+        "name": "Xiantouling Site",
+        "address": "Wangmu Community, Dapeng Subdistrict, Dapeng New District",
+        "description": "Provincial Cultural Relics Protection Unit | District: Dapeng New District | Category: Ancient Sites | Batch: 10th Batch | Period: Neolithic"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Deng Xiaoping Bronze Statue on Lianhua Mountain",
+      "item": {
+        "@type": "Place",
+        "name": "Deng Xiaoping Bronze Statue on Lianhua Mountain",
+        "address": "No. 6030, Hongli Road, Futian District",
+        "description": "Provincial Cultural Relics Protection Unit | District: Futian District | Category: Important Modern and Contemporary Historical Sites | Batch: 10th Batch | Period: 2000"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Ruziniu (Willing Ox) Sculpture",
+      "item": {
+        "@type": "Place",
+        "name": "Ruziniu (Willing Ox) Sculpture",
+        "address": "Front of the Municipal Party Committee Compound, Shennan Boulevard, Futian District",
+        "description": "Provincial Cultural Relics Protection Unit | District: Futian District | Category: Important Modern and Contemporary Historical Sites | Batch: 10th Batch | Period: 1984"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Tomb of Liu Qilong",
+      "item": {
+        "@type": "Place",
+        "name": "Tomb of Liu Qilong",
+        "address": "Dongjiaochang, Pengcheng Community, Dapeng Subdistrict, Dapeng New District, Shenzhen",
+        "description": "Municipal Cultural Relics Protection Unit | District: Dapeng New District | Category: Ancient Tombs | Batch: 1st Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Chiwan Left Fort",
+      "item": {
+        "@type": "Place",
+        "name": "Chiwan Left Fort",
+        "address": "Chiwan Port Bay, Nanshan District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Nanshan District | Category: Ancient Architecture | Batch: 1st Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "Mausoleum of the Last Emperor of the Song Dynasty",
+      "item": {
+        "@type": "Place",
+        "name": "Mausoleum of the Last Emperor of the Song Dynasty",
+        "address": "Chiwan Port Bay, Nanshan District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Nanshan District | Category: Ancient Tombs | Batch: 1st Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "Dameisha Ancient Site",
+      "item": {
+        "@type": "Place",
+        "name": "Dameisha Ancient Site",
+        "address": "Dameisha Bay, Yantian District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Yantian District | Category: Ancient Sites | Batch: 1st Batch | Period: Prehistoric"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "Former Site of the East River Guerrilla Headquarters",
+      "item": {
+        "@type": "Place",
+        "name": "Former Site of the East River Guerrilla Headquarters",
+        "address": "Lao Dongmen, Luohu District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Luohu District | Category: Important Modern and Contemporary Historical Sites | Batch: 1st Batch | Period: War of Resistance Against Japanese Aggression period"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "Stone Archway of Dongshan Temple",
+      "item": {
+        "@type": "Place",
+        "name": "Stone Archway of Dongshan Temple",
+        "address": "In front of Dongshan Temple, East Gate of Dapeng Ancient City, Pengcheng Community, Dapeng Subdistrict, Dapeng New District, Shenzhen",
+        "description": "Municipal Cultural Relics Protection Unit | District: Dapeng New District | Category: Important Modern and Contemporary Historical Sites | Batch: 2nd Batch | Period: War of Resistance Against Japanese Aggression period"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "Tomb of Zhenwei General Lai Enjue",
+      "item": {
+        "@type": "Place",
+        "name": "Tomb of Zhenwei General Lai Enjue",
+        "address": "Dakeng Hill, Huangqitang, Wangmu Community, Dapeng Subdistrict, Dapeng New District, Shenzhen",
+        "description": "Municipal Cultural Relics Protection Unit | District: Dapeng New District | Category: Ancient Tombs | Batch: 2nd Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "name": "Tomb of Madam Lai",
+      "item": {
+        "@type": "Place",
+        "name": "Tomb of Madam Lai",
+        "address": "East Side of Dapeng Ancient City, Pengcheng Community, Dapeng Subdistrict, Dapeng New District, Shenzhen",
+        "description": "Municipal Cultural Relics Protection Unit | District: Dapeng New District | Category: Ancient Tombs | Batch: 2nd Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "name": "Dakeng Beacon Tower",
+      "item": {
+        "@type": "Place",
+        "name": "Dakeng Beacon Tower",
+        "address": "Registered as a lost cultural relic",
+        "description": "Municipal Cultural Relics Protection Unit | District: Dapeng New District | Category: Structures | Batch: 2nd Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "name": "Former Site of the Qianjin News Agency of the East River Column",
+      "item": {
+        "@type": "Place",
+        "name": "Former Site of the Qianjin News Agency of the East River Column",
+        "address": "Jiangling Community, Malan Subdistrict, Pingshan District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Pingshan District | Category: Important Modern and Contemporary Historical Sites | Batch: 2nd Batch | Period: War of Resistance Against Japanese Aggression period"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "name": "Yongxing Bridge",
+      "item": {
+        "@type": "Place",
+        "name": "Yongxing Bridge",
+        "address": "Qiaotou Village, Xinqiao Community, Xinqiao Subdistrict, Bao'an District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Bao'an District | Category: Ancient Architecture | Batch: 2nd Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "name": "Fenghuang Pagoda",
+      "item": {
+        "@type": "Place",
+        "name": "Fenghuang Pagoda",
+        "address": "Entrance of Fenghuang Ancient Village Road, Fenghuang Community, Fuyong Subdistrict, Bao'an District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Bao'an District | Category: Ancient Architecture | Batch: 2nd Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "name": "Wenchang Pavilion",
+      "item": {
+        "@type": "Place",
+        "name": "Wenchang Pavilion",
+        "address": "Gushu Community, Xixiang Subdistrict, Bao'an District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Bao'an District | Category: Ancient Architecture | Batch: 2nd Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "name": "Wen Tianxiang (Lord Xingguo) Ancestral Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Wen Tianxiang (Lord Xingguo) Ancestral Hall",
+        "address": "Inside Nantou Ancient City, Nantou Subdistrict, Nanshan District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Nanshan District | Category: Ancient Architecture | Batch: 2nd Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "name": "Foundling Hospital",
+      "item": {
+        "@type": "Place",
+        "name": "Foundling Hospital",
+        "address": "Inside Nantou Ancient City, Nantou Subdistrict, Nanshan District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Nanshan District | Category: Important Modern and Contemporary Historical Sites | Batch: 2nd Batch | Period: Late Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "name": "Shatoujiao Chung Ying Street",
+      "item": {
+        "@type": "Place",
+        "name": "Shatoujiao Chung Ying Street",
+        "address": "Zhongying Street, Shatoujiao Subdistrict, Yantian District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Yantian District | Category: Important Modern and Contemporary Historical Sites | Batch: 2nd Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "name": "Monument to the Liberation of Neilingding",
+      "item": {
+        "@type": "Place",
+        "name": "Monument to the Liberation of Neilingding",
+        "address": "Inside Zhongshan Park, Nanshan District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Nanshan District | Category: Contemporary Cultural Relics | Batch: 2nd Batch | Period: 1950"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "name": "Former Residence of Chen Yu",
+      "item": {
+        "@type": "Place",
+        "name": "Former Residence of Chen Yu",
+        "address": "Nanyuan Community, Nanyuan Subdistrict, Nanshan District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Nanshan District | Category: Important Modern and Contemporary Historical Sites | Batch: 2nd Batch | Period: Contemporary"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "name": "Dongguan Guild Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Dongguan Guild Hall",
+        "address": "Inside Nantou Ancient City, Nantou Subdistrict, Nanshan District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Nanshan District | Category: Ancient Architecture | Batch: 2nd Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "name": "Site of Chiwan Tin Hau Temple",
+      "item": {
+        "@type": "Place",
+        "name": "Site of Chiwan Tin Hau Temple",
+        "address": "Chiwan Port Bay, Nanshan District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Nanshan District | Category: Ancient Architecture | Batch: 3rd Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 39,
+      "name": "Ancestral Hall of the Two Lords Wang and Liu",
+      "item": {
+        "@type": "Place",
+        "name": "Ancestral Hall of the Two Lords Wang and Liu",
+        "address": "Yijia Community, Nantou Subdistrict, Nanshan District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Nanshan District | Category: Ancient Architecture | Batch: 3rd Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 40,
+      "name": "Shalanxia Tin Hau Temple",
+      "item": {
+        "@type": "Place",
+        "name": "Shalanxia Tin Hau Temple",
+        "address": "Zhongying Street, Shatoujiao Subdistrict, Yantian District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Yantian District | Category: Ancient Architecture | Batch: 3rd Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 41,
+      "name": "Shalanxia Wu Clan Ancestral Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Shalanxia Wu Clan Ancestral Hall",
+        "address": "Zhongying Street, Shatoujiao Subdistrict, Yantian District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Yantian District | Category: Ancient Architecture | Batch: 3rd Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
+      "name": "Chiwan Beacon Tower",
+      "item": {
+        "@type": "Place",
+        "name": "Chiwan Beacon Tower",
+        "address": "Chiwan Port Bay, Nanshan District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Nanshan District | Category: Ancient Architecture | Batch: 3rd Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 43,
+      "name": "Former Site of the Reception Station of the Guangzhou-Hong Kong Strike Committee",
+      "item": {
+        "@type": "Place",
+        "name": "Former Site of the Reception Station of the Guangzhou-Hong Kong Strike Committee",
+        "address": "Lao Dongmen, Luohu District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Luohu District | Category: Important Modern and Contemporary Historical Sites | Batch: 3rd Batch | Period: 1927"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 44,
+      "name": "Shenzhen Revolutionary Martyrs Monument",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Revolutionary Martyrs Monument",
+        "address": "Martyrs' Cemetery, Futian District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Futian District | Category: Contemporary Cultural Relics | Batch: 3rd Batch | Period: Modern"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 45,
+      "name": "Nantou Ancient City Site",
+      "item": {
+        "@type": "Place",
+        "name": "Nantou Ancient City Site",
+        "address": "Nantou Ancient City, Nantou Subdistrict, Nanshan District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Nanshan District | Category: Ancient Architecture | Batch: 3rd Batch | Period: Ming"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 46,
+      "name": "Ancestral Hall of Lord Huang Siming",
+      "item": {
+        "@type": "Place",
+        "name": "Ancestral Hall of Lord Huang Siming",
+        "address": "Xiasha Community, Shatou Subdistrict, Futian District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Futian District | Category: Ancient Architecture | Batch: 4th Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 47,
+      "name": "Palace of the Civil and Martial Deities",
+      "item": {
+        "@type": "Place",
+        "name": "Palace of the Civil and Martial Deities",
+        "address": "Pingshan Xu Cultural Street, Pingshan Community, Pingshan Subdistrict, Pingshan District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Pingshan District | Category: Ancient Architecture | Batch: 4th Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 48,
+      "name": "Huang Clan Ancestral Hall Ancient Building Complex",
+      "item": {
+        "@type": "Place",
+        "name": "Huang Clan Ancestral Hall Ancient Building Complex",
+        "address": "Shanghe Community, Xin'an Subdistrict, Bao'an District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Bao'an District | Category: Ancient Architecture | Batch: 4th Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 49,
+      "name": "Ancestral Hall of Grand Censor Wang",
+      "item": {
+        "@type": "Place",
+        "name": "Ancestral Hall of Grand Censor Wang",
+        "address": "Xunfu Avenue, Xixiang Community, Xixiang Subdistrict, Bao'an District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Bao'an District | Category: Ancient Architecture | Batch: 6th Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 50,
+      "name": "Shajing Zhixi Family School",
+      "item": {
+        "@type": "Place",
+        "name": "Shajing Zhixi Family School",
+        "address": "Intersection of Beidi Road and Cunqian Road, Tanggang Community, Shajing Subdistrict, Bao'an District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Bao'an District | Category: Ancient Architecture | Batch: 6th Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 51,
+      "name": "Jinting Study Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Jinting Study Hall",
+        "address": "Xixiang Primary School, Lequn Community, Xixiang Subdistrict, Bao'an District",
+        "description": "Municipal Cultural Relics Protection Unit | District: Bao'an District | Category: Ancient Architecture | Batch: 6th Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 52,
+      "name": "Mai Clan Ancestral Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Mai Clan Ancestral Hall",
+        "address": "Heshuikou Neighborhood Committee, Matian Subdistrict",
+        "description": "Municipal Cultural Relics Protection Unit | District: Guangming District | Category: Ancient Architecture | Batch: 7th Batch | Period: Ming-Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 53,
+      "name": "Site of the First CPC Bao'an County Party Congress (Subai Chen Ancestral Hall)",
+      "item": {
+        "@type": "Place",
+        "name": "Site of the First CPC Bao'an County Party Congress (Subai Chen Ancestral Hall)",
+        "address": "Between Nos. 107-108, Yanchuan Community, Yanluo Subdistrict",
+        "description": "Municipal Cultural Relics Protection Unit | District: Bao'an District | Category: Important Modern and Contemporary Historical Sites and Representative Buildings | Batch: 7th Batch | Period: Qing"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 54,
+      "name": "Site of the Rescue of Cultural Celebrities (Baishilong Village Catholic Church)",
+      "item": {
+        "@type": "Place",
+        "name": "Site of the Rescue of Cultural Celebrities (Baishilong Village Catholic Church)",
+        "address": "No. 1, Baishilong Old Village, Minzhi Subdistrict",
+        "description": "Municipal Cultural Relics Protection Unit | District: Longhua District | Category: Important Modern and Contemporary Historical Sites and Representative Buildings | Batch: 7th Batch | Period: Republic of China period"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 55,
+      "name": "\"Time Is Money, Efficiency Is Life\" Slogan Board",
+      "item": {
+        "@type": "Place",
+        "name": "\"Time Is Money, Efficiency Is Life\" Slogan Board",
+        "address": "Intersection of Gongye 1st Road and Nanhai Boulevard",
+        "description": "Municipal Cultural Relics Protection Unit | District: Nanshan District | Category: Important Modern and Contemporary Historical Sites and Representative Buildings | Batch: 7th Batch | Period: 1984"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 56,
+      "name": "Qianhai Stone",
+      "item": {
+        "@type": "Place",
+        "name": "Qianhai Stone",
+        "address": "Qianhai Stone Park, Qianwan 1st Road, Nanshan Subdistrict",
+        "description": "Municipal Cultural Relics Protection Unit | District: Nanshan District | Category: Important Modern and Contemporary Historical Sites and Representative Buildings | Batch: 7th Batch | Period: 2010"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/whl/shwhttylb/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/whl/shwhttylb/index.html",
+  "documentTitle": "市级以上文物保护单位名录一览表",
+  "documentTitleEn": "List of Cultural Heritage Protection Units at or Above Municipal Level in Shenzhen",
+  "alternateName": "市级以上文物保护单位名录一览表",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. The official directory page (2025-01-02) arranges the sites in three groups — national (3), provincial (15) and municipal (38), 56 in total; this record renders each site as a ListItem and keeps its level group in the description."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"市级以上文物保护单位名录一览表\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/whl/shwhttylb/index.html",
+  "datePublishedBasis": "not-stated"
+}

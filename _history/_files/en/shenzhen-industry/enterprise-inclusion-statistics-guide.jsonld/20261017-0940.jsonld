@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "en",
+  "identifier": "howto:en:shenzhen-industry:enterprise-inclusion-statistics-guide",
+  "name": "2025 Guide for Enterprise Inclusion in Statistical Reporting (Shenzhen Municipal Bureau of Statistics)",
+  "description": "The \"2025 Guide for Enterprise Inclusion in Statistical Reporting\" issued by the Shenzhen Municipal Bureau of Statistics. An above-designated-size enterprise is a collective term for legal-person units that reach a certain scale,qualification or threshold,specifically including:industrial enterprises above designated size,qualified construction enterprises,wholesale and retail enterprises above designated size,accommodation and catering enterprises above designated size.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Determine the industry and inclusion conditions: industry means industrial legal-person units or individual businesses with annual main business revenue of RMB 20 million or more; construction means construction legal-person units with general contracting and professional contracting qualifications; wholesale means annual main business revenue of RMB 20 million or more; retail means annual main business revenue of RMB 5 million or more; accommodation and catering mean annual main business revenue of RMB 2 million or more."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Prepare common materials: business licence (certificate)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Prepare industry-specific materials: for industry, a copy of the income statement stamped with the entity's official seal (or financial seal) for the latest month before the reporting period, the VAT return and its Schedule (Table 1) stamped with the tax authority's and entity's seals, on-site photos of the enterprise's production/operation site entrance (with the enterprise name signage) and photos of production and processing equipment."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Provide supplementary materials as required by the statistical agency: beyond the listed materials, the statistical agency may require other supplementary materials according to the specific situation."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Business licence (certificate)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Income statement"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "VAT return and Schedule (Table 1)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Production/operation site and equipment photos"
+    }
+  ],
+  "totalTime": "Not specified in the official source; refer to the official platform for current information",
+  "estimatedCost": "Not specified in the official source; refer to the official platform for current information",
+  "source": "https://tjj.sz.gov.cn/ztzl/zt/2025nqyrkntzn/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "dataYear": 2025,
+  "sourceEn": "https://tjj.sz.gov.cn/ztzl/zt/2025nqyrkntzn/index.html",
+  "documentTitle": "2025年企业入库纳统指南 - 深圳市统计局网站",
+  "documentTitleEn": "2025 Guide for Enterprise Inclusion in Statistical Reporting - Website of the Shenzhen Municipal Bureau of Statistics",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Statistics"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Statistics (\"2025 Guide for Enterprise Inclusion in Statistical Reporting - Website of the Shenzhen Municipal Bureau of Statistics\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The source page is a special topic page of the Municipal Bureau of Statistics (\"What is an above-designated-size enterprise?\", \"What is the significance of inclusion?\", \"Inclusion conditions and materials\").",
+    "The source page lists no totalTime / estimatedCost, so neither is filled in.",
+    "The steps follow the source page's \"inclusion conditions and materials\" table (industry/construction/wholesale/retail/accommodation/catering), adding nothing beyond the source."
+  ],
+  "isBasedOn": "https://tjj.sz.gov.cn/ztzl/zt/2025nqyrkntzn/index.html",
+  "datePublishedBasis": "not-stated"
+}

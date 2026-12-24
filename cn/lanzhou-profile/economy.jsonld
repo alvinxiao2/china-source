@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:lanzhou-profile:economy",
+  "name": "兰州经济概况",
+  "alternateName": "Lanzhou Economy",
+  "description": "兰州市人民政府工作报告回顾：全市构建“3+2”现代化产业体系，石化产业产值突破千亿，有色冶金、新材料等产业营收均超过500亿元，规上工业总产值迈上3000亿元台阶；社会物流总额达到1.17万亿元，年均增长5.2%；兰州牛肉拉面全国门店超过7万家，全产业链营业收入达到800亿元。（数字口径：100000000000）",
+  "text": [
+    "因地制宜构建“3+2”现代化产业体系，石化产业产值突破千亿，有色冶金、新材料产业产值和生物医药、数据信息产业营收均超过500亿元，规上工业总产值迈上3000亿元台阶，对全省的贡献率第一。",
+    "社会物流总额年均增长5.2%，规模达到1.17万亿元，兰州牛肉拉面全国门店超过7万家，全产业链营业收入达到800亿元。"
+  ],
+  "datePublished": "2026-01-30",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://tzcjj.lanzhou.gov.cn/art/2026/1/30/art_264_1677058.html",
+  "sourceEn": "https://tzcjj.lanzhou.gov.cn/art/2026/1/30/art_264_1677058.html",
+  "isBasedOn": "https://tzcjj.lanzhou.gov.cn/art/2026/1/30/art_264_1677058.html",
+  "documentTitle": "兰州市人民政府工作报告（2025）",
+  "documentTitleEn": "Lanzhou Government Work Report (2025)",
+  "documentIssuers": [
+    "兰州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：兰州市人民政府（《兰州市人民政府工作报告（2025）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tzcjj.lanzhou.gov.cn/art/2026/1/30/art_264_1677058.html",
+      "name": "兰州市人民政府工作报告（2025）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lanzhou-profile/economy.jsonld",
+      "name": "兰州经济概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

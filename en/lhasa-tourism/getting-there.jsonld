@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:lhasa-tourism:getting-there",
+  "name": "Lhasa Transport Network Development",
+  "alternateName": "拉萨通达路网建设",
+  "description": "At present, Lhasa has formed a trunk highway pattern of \"three verticals, two horizontals and two links\". The airport expressway, the Lhasa-Nyingchi high-grade highway, the G6 Nagqu-Lhasa high-grade highway and the ring-city rapid route have been completed and opened to traffic one after another. A three-hour comprehensive transport circle centred on Lhasa has basically taken shape, and one-hour access from Chengguan District to all counties (districts) has been achieved. All townships (towns) and administrative villages in the city have access to roads and buses; a project to improve road access for natural villages with a relatively large population is being advanced, and rural transport conditions are being continuously improved. On 15 March 2025, as a key node in the optimisation of Lhasa's transport hub, construction began on the Qinghai-Tibet Highway — Beijing-Tibet Expressway composite grade-separation interchange project.",
+  "text": [
+    "At present, Lhasa has formed a trunk highway pattern of \"three verticals, two horizontals and two links\". The airport expressway, the Lhasa-Nyingchi high-grade highway, the G6 Nagqu-Lhasa high-grade highway and the ring-city rapid route have been completed and opened to traffic one after another.",
+    "A three-hour comprehensive transport circle centred on Lhasa has basically taken shape, and one-hour access from Chengguan District to all counties (districts) has been achieved.",
+    "All townships (towns) and administrative villages in the city have access to roads and buses. A project to improve road access for natural villages with a relatively large population is being advanced, and rural transport conditions are being continuously improved.",
+    "On 15 March 2025, as a key node in the optimisation of Lhasa's transport hub, construction began on the Qinghai-Tibet Highway — Beijing-Tibet Expressway composite grade-separation interchange project."
+  ],
+  "datePublished": "2026-06-23",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://lasa.gov.cn/lasa/bmxw/202606/865943a078084821bc8369c38af4c55b.shtml",
+  "sourceEn": "https://lasa.gov.cn/lasa/bmxw/202606/865943a078084821bc8369c38af4c55b.shtml",
+  "isBasedOn": "https://lasa.gov.cn/lasa/bmxw/202606/865943a078084821bc8369c38af4c55b.shtml",
+  "documentTitle": "75载路通万家通达路网铺就各族群众幸福路_部门动态_拉萨市人民政府",
+  "documentTitleEn": "75 Years of Roads Connecting Every Household: An Access Network Paves a Happy Road for People of All Ethnic Groups — Departmental News — Lhasa Municipal People's Government",
+  "documentIssuers": [
+    "拉萨市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：拉萨市人民政府（《75载路通万家通达路网铺就各族群众幸福路_部门动态_拉萨市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "拉萨市政府部门动态，列“三纵两横两联”干线公路格局、机场高速/拉林高等级公路/G6那拉高等级公路/绕城快速干线、三小时综合交通圈与城关区到各县（区）1小时通达。该页未列具体航班号与列车车次。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://lasa.gov.cn/lasa/bmxw/202606/865943a078084821bc8369c38af4c55b.shtml",
+      "name": "75载路通万家通达路网铺就各族群众幸福路_部门动态_拉萨市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-tourism/getting-there.jsonld",
+      "name": "Lhasa Transport Network Development"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

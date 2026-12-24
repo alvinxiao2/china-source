@@ -1,0 +1,106 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:apec:business-travel-card",
+  "name": "深圳市企业人员申办APEC商务旅行卡（初审）",
+  "description": "APEC商务旅行卡是亚太经合组织为促进亚太地区贸易投资便利化所作的一项多边签证便利政策。持卡者可凭旅行卡及背面注明的对应有效护照，享有签证和通关两大便利，5 年内多次出入获批经济体，最多可前往 16 个 APEC 经济体，各经济体允许最长停留期为 60 天或 90 天不等。",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "企业备案：深圳市外办对申办企业实行“先建档、后申请”和“一次建档、长期有效、定期复审”，建立企业备案制度；企业通过“深圳·智慧外事”管理服务系统线上提交备案申请，材料齐全后 7 个工作日内完成审核（深圳市外办定期对企业资质复审，一般为 1 年）。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "提交申请人材料：申请人通过“深圳·智慧外事”平台线上申请，提交《APEC商务旅行卡申请表》1 份、申请人护照（建议有效期不少于 2 年）复印件 1 份（验原件）、申请人身份证复印件 1 份、公安机关出具的无犯罪记录证明，以及申请人近 3 个月内护照白底照片（大一寸）1 张等材料。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "材料审核：深圳市外办 7 个工作日内完成材料审核，申办主体完成缴费后上报外交部领事司。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "颁卡：外交部领事司审核合格并获其他经济体批准后为申请人颁卡；外交部领事司审核及申办各经济体签证大约 3-6 个月，APEC 卡制作以实际时间为准。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "《APEC商务旅行卡申请表》"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "申请人护照（建议有效期不少于 2 年）"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "公安机关出具的无犯罪记录证明"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "申请人近 3 个月内护照白底照片（大一寸）1 张"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "《营业执照》复印件（加盖企业公章）"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "税务部门出具的上年度纳税情况证明复印件（加盖企业公章）"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "深圳·智慧外事管理服务系统"
+    }
+  ],
+  "totalTime": "企业备案初审 7 个工作日；已备案企业提交个人旅行卡申请初审 7 个工作日；外交部领事司审核及申办各经济体签证大约 3-6 个月；APEC 卡制作以实际时间为准。",
+  "estimatedCost": "新办、续办、换卡、补卡制卡费 720 元/卡（收费主体：外交部机关及驻外机构服务中心；依据：领发[2009]279 号）；代办费 1200 元/卡，暂不收取（收费主体：深圳市财政局；依据：粤价函[2001]41 号）。",
+  "source": "https://fao.sz.gov.cn/xxgk/zyxw/content/post_758915.html",
+  "datePublished": "2025-09-26",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://fao.sz.gov.cn/xxgk/zyxw/content/post_758915.html",
+  "documentTitle": "深圳市企业人员申办APEC商务旅行卡（初审）",
+  "documentTitleEn": "Application for the APEC Business Travel Card by Enterprise Personnel in Shenzhen (Preliminary Review)",
+  "documentIssuers": [
+    "深圳市人民政府外事办公室"
+  ],
+  "documentSection": "一、APEC商务旅行卡简介 / 二、申办条件 / 三、申办流程 / 六、办理时限 / 七、收费标准 / 八、受理及咨询",
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府外事办公室（《深圳市企业人员申办APEC商务旅行卡（初审）》，https://fao.sz.gov.cn/xxgk/zyxw/content/post_758915.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "申办主体资质量化标准：员工人数一般情况下不少于（含）10 人；与 APEC 经济体业务往来金额原则上 ≥30 万元人民币（若暂无实际业务往来，可提交项目计划书、申请人过去一年曾获发的相关经济体商务类签证，或企业参加国内、海外展览的证明作为业务往来证明）；上年度纳税额 10 万元人民币以上且依法完成纳税。",
+    "量化指标未达到标准但可酌情接受申办的情形：1. 高端人才、高层次人才所在企业；2. 高新技术企业（包括我市高新技术企业百强、独角兽入库企业等）以及科研机构（含新型研发机构、各级重点实验室等）；3. 新引进新落户重点项目；4. 曾前往 16 个 APEC 经济体参展的企业；5. 市、区（新区）经济部门推荐的企业；6. 我市企业海外分支机构、律师事务所均纳入受理范围。",
+    "申办人员资格量化标准：1. 所属企业通过旅行卡申办资质备案的须前往经济体开展商务活动的中国籍正式工作人员；2. 在所属企业连续工作六个月及以上；3. 无刑事犯罪记录者；4. 一般无被经济体拒签记录者（有拒签记录的应说明情况，酌情受理）。",
+    "其他情况补充说明：1. 对异地子公司、分公司缴纳社保等情况，在申办企业提供相关佐证并做出书面承诺后，可予采纳；2. 允许企业总部集中办卡，在对股权结构或隶属关系进行证明的基础上，允许总公司为下属分公司、子公司人员统一按规定申办旅行卡；3. 对企业派驻海外机构的中国籍员工，在提交驻在国（地区）工作签证、居留许可的基础上，可按内地企业员工标准受理申请；4. 国有企业人员已持有因公护照，无需将因公出国任务批件作为办理旅行卡先决条件。",
+    "中国公民持卡可前往的 16 个经济体：日本、韩国、马来西亚、印度尼西亚、文莱、菲律宾、新加坡、泰国、越南、澳大利亚、新西兰、巴布亚新几内亚、智利、秘鲁、墨西哥和俄罗斯。",
+    "受理及咨询方式：办公地点为深圳市福田区市民中心 B 区（南门）B1036 室；受理时间为国家法定工作日上午 9:00-12:00，下午 2:00-5:45；咨询电话 0755-88125984。"
+  ],
+  "isBasedOn": "https://fao.sz.gov.cn/xxgk/zyxw/content/post_758915.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "unverified",
+  "evidence": [
+    {
+      "fact": "各经济体允许的最长停留期为 60 天或 90 天不等（覆盖约 16 个 APEC 经济体）",
+      "anchor": "各经济体允许最长停留期为60天或90天不等。"
+    }
+  ],
+  "keywords": [
+    "карта деловых поездок АТЭС",
+    "tarjeta de viaje de negocios APEC",
+    "بطاقة سفر الأعمال أبيك",
+    "别名：APEC Business Travel Card application (Shenzhen, preliminary review)"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:yinchuan-tourism:festivals-events",
+  "name": "银川节庆活动",
+  "alternateName": "Yinchuan Festivals and Events",
+  "description": "银川市政府报道，今年“五一”假期以“贺兰山下，潮玩银川”为主题，策划5大活动板块、30余项特色文旅活动，并设计3条精品旅游线路，涵盖“潮玩出片游”“微醺松弛游”“烟火欢聚游”，覆盖年轻客群、品质休闲与家庭出游需求。",
+  "text": [
+    "今年“五一”假期，银川市以“贺兰山下，潮玩银川”为主题，精心策划5大活动板块、30余项特色文旅活动及多项惠民举措",
+    "为方便游客畅玩，银川市设计三条精品旅游线路：“潮玩出片游”串联镇北堡西部影城、览山公园等点位，主打艺术体验与打卡，面向年轻客群；“微醺松弛游”涵盖贺兰山宿集、精品酒庄等，侧重品质休闲；“烟火欢聚游”整合美食市集、夜市等场景，适合家庭结伴出游。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.yinchuan.gov.cn/xwzx/mrdt/202604/t20260422_5222911.html",
+  "sourceEn": "https://www.yinchuan.gov.cn/xwzx/mrdt/202604/t20260422_5222911.html",
+  "isBasedOn": "https://www.yinchuan.gov.cn/xwzx/mrdt/202604/t20260422_5222911.html",
+  "documentTitle": "银川“五一”30余项文旅活动邀你畅游",
+  "documentTitleEn": "Yinchuan Invites Visitors with Over 30 Cultural and Tourism Events for May Day",
+  "documentIssuers": [
+    "银川市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：银川市人民政府（《银川“五一”30余项文旅活动邀你畅游》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.yinchuan.gov.cn/xwzx/mrdt/202604/t20260422_5222911.html",
+      "name": "银川“五一”30余项文旅活动邀你畅游"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/yinchuan-tourism/festivals-events.jsonld",
+      "name": "银川节庆活动"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

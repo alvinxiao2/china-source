@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:psq-zoujin",
+  "name": "Pingshan District, Shenzhen (About Pingshan - District Profile)",
+  "alternateName": "深圳市坪山区（走进坪山·坪山概况）",
+  "description": "Pingshan District is located in the north-east of Shenzhen, Guangdong Province, bordering Huiyang District and the Daya Bay Economic and Technological Development Zone of Huizhou to the east, Yantian District and Dapeng New District to the south, and Longgang District to the west and north.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Pingshan District, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Total area",
+      "value": "166.31 sq km (2024)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Subdistricts",
+      "value": "Pingshan, Kengzi, Longtian, Shijing, Maluan, Biling (6)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Communities",
+      "value": "24 communities, 24 community residents' committees, 171 residents' groups"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Established",
+      "value": "Approved by the State Council on 14 September 2016; inaugurated as an administrative district on 7 January 2017"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Permanent population",
+      "value": "616,100 (2023)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Scenic spots",
+      "value": "Maluan Mountain Waterfall, Jinguai Camping Town, Dawan Shiju, Longtian Shiju, Former Residence of Zeng Sheng, Dongjiang Column Memorial Hall"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Intangible cultural heritage",
+      "value": "Shenzhen Qilin Dance; Dawan Ancestor Worship (provincial and municipal)"
+    }
+  ],
+  "source": "https://www.szpsq.gov.cn/zjps/psgk/content/post_12839544.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szpsq.gov.cn/zjps/psgk/content/post_12839544.html",
+  "documentTitle": "坪山概况",
+  "documentTitleEn": "Pingshan Overview",
+  "documentIssuers": [
+    "General Office of the CPC Pingshan District Committee (Office of the People's Government of Pingshan District, Shenzhen; Foreign Affairs Office of Pingshan District; Archives Bureau of Pingshan District)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the CPC Pingshan District Committee (Office of the People's Government of Pingshan District, Shenzhen; Foreign Affairs Office of Pingshan District; Archives Bureau of Pingshan District) ('坪山概况' https://www.szpsq.gov.cn/zjps/psgk/content/post_12839544.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Location, area, administrative divisions, history, scenic spots and parks are rendered verbatim from the official Pingshan overview page (excerpted from Pingshan Yearbook 2025); the permanent population figure is from 2023 district fiscal disclosure."
+  ],
+  "isBasedOn": "https://www.szpsq.gov.cn/zjps/psgk/content/post_12839544.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szpsq.gov.cn/zjps/psgk/content/post_12839544.html",
+      "name": "坪山概况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/psq-zoujin.jsonld",
+      "name": "Pingshan District, Shenzhen (About Pingshan - District Profile)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

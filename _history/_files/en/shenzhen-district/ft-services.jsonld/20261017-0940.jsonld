@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:ft-services",
+  "name": "Government Services of Futian District",
+  "alternateName": "福田区政务服务（办事服务）",
+  "description": "The government-service portal of Futian District, Shenzhen, organized by personal services, corporate services, thematic services and 'One Thing' (yijianshi) scenarios.Personal services cover household registration, social insurance, taxation, marriage, housing provident fund, driving, vehicles, employment and entrepreneurship, and professional qualifications.Thematic services cover education, social security, elderly care, employment, medical services, document handling and investment promotion.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "People's Government of Futian District, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Personal services",
+      "value": "household registration, social insurance, taxation, marriage, housing provident fund, driving, vehicles, employment and entrepreneurship, professional qualifications"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Thematic services",
+      "value": "education, social security, elderly care, employment, medical services, document handling, investment promotion"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "'One Thing' personal items",
+      "value": "birth, schooling, daily life, employment, marriage & childbirth, housing, retirement, after-death matters"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "'One Thing' corporate items",
+      "value": "business start-up, market entry, business development, corporate real estate, tax payment, employment, construction, deregistration"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "'Credit + video' items",
+      "value": "335"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "On-the-spot services",
+      "value": "445"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Cross-region service guides",
+      "value": "92"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Full English-guidance items",
+      "value": "848"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/msfw/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szft.gov.cn/msfw/",
+  "documentTitle": "Government Services - Futian Government Online",
+  "documentTitleEn": "Government Services - Futian Government Online",
+  "documentIssuers": [
+    "General Office of the People's Government of Futian District, Shenzhen",
+    "Futian District Government Service and Data Administration"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the People's Government of Futian District, Shenzhen; Futian District Government Service and Data Administration (\"Government Services - Futian Government Online\" https://www.szft.gov.cn/msfw/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "Service categories and 'One Thing' items come from the Futian District Government 'Government Services' page; service figures are transcribed verbatim from the 'Futian Overview'."
+  ],
+  "isBasedOn": "https://www.szft.gov.cn/msfw/",
+  "datePublishedBasis": "not-stated"
+}

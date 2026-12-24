@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:haikou-tourism:getting-there",
+  "name": "交通抵达",
+  "alternateName": "Getting There",
+  "description": "海口市政府门户投资大会报道显示，紧扣自贸港产业布局，大会靶向策划12场产业专场对接会，聚焦生物医药、低空经济、数字经济、航天、深海科技与未来产业等12大重点领域；本届大会发布比较优势清单、应用场景清单及典型落地案例，明确28个细分产业优势、138个招商方向、88项应用场景。本地门户未披露机场车站接驳细节，本条依据原文呈现会议与产业政策信息。",
+  "text": [
+    "紧扣自贸港产业布局，大会靶向策划了12场产业专场对接会，聚焦生物医药、低空经济、数字经济、航天、深海科技与未来产业等12大重点领域，由省直部门、市县、园区联合推介，实现产业需求与投资意向精准匹配。",
+    "本届大会坚持实效化招商，发布比较优势清单、应用场景清单及典型落地案例，明确28个细分产业优势、138个招商方向、88项应用场景，以及263个优质项目，总投资超3500亿元。"
+  ],
+  "datePublished": "2026-04-15",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.haikou.gov.cn/tzhk/tzhj/cyys/202604/t1520521.shtml",
+  "sourceEn": "https://www.haikou.gov.cn/tzhk/tzhj/cyys/202604/t1520521.shtml",
+  "isBasedOn": "https://www.haikou.gov.cn/tzhk/tzhj/cyys/202604/t1520521.shtml",
+  "documentTitle": "海南自贸港投资大会报道",
+  "documentTitleEn": "Report on the Hainan Free Trade Port Investment Conference",
+  "documentIssuers": [
+    "海口市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：海口市人民政府（《海南自贸港投资大会报道》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.haikou.gov.cn/tzhk/tzhj/cyys/202604/t1520521.shtml",
+      "name": "海南自贸港投资大会报道"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/haikou-tourism/getting-there.jsonld",
+      "name": "交通抵达"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

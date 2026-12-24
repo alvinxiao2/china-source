@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:hefei-tourism:festivals-events",
+  "name": "Hefei Festivals and Events",
+  "alternateName": "合肥节庆活动",
+  "description": "Hefei's 2026 National Day guide on the municipal government site offers everything from free music festivals and traditional-costume parades to natural scenery and avant-garde theatre. Sanhe Ancient Town held a National Day gathering from 1 to 6 October, with daytime 'Youyuan Miaohui' activities and night-time fish-lantern parades, drone light shows and intangible-heritage water fire-pot performances.",
+  "text": [
+    "Still wondering where to go for National Day? Here is Hefei's holiday guide: from free music festivals to traditional-costume parades, from natural scenery to avant-garde theatre, it has food, drink and fun for all.",
+    "Ancient town adventure: Sanhe Ancient Town National Day gathering. At Sanhe Ancient Town from 1 to 6 October, daytime 'Youyuan Miaohui' and night-time fish-lantern parades, drone light shows and intangible-heritage water fire-pot performances."
+  ],
+  "datePublished": "2026-10-01",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.hefei.gov.cn/ssxw/ztzl/zt/hdgq2026/hljq/wzhf/112750046.html",
+  "sourceEn": "https://www.hefei.gov.cn/ssxw/ztzl/zt/hdgq2026/hljq/wzhf/112750046.html",
+  "isBasedOn": "https://www.hefei.gov.cn/ssxw/ztzl/zt/hdgq2026/hljq/wzhf/112750046.html",
+  "documentTitle": "合肥2026国庆漫游指南",
+  "documentTitleEn": "Hefei 2026 National Day Travel Guide",
+  "documentIssuers": [
+    "合肥市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：合肥市人民政府（《合肥2026国庆漫游指南》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.hefei.gov.cn/ssxw/ztzl/zt/hdgq2026/hljq/wzhf/112750046.html",
+      "name": "合肥2026国庆漫游指南"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/hefei-tourism/festivals-events.jsonld",
+      "name": "Hefei Festivals and Events"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

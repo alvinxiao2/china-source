@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-industry:investment-shangdu",
+  "name": "Invest in Ulanqab - Shangdu County",
+  "alternateName": "投资乌兰察布•商都县",
+  "description": "A county-level investment introduction (Shangdu County) released by the Investment Promotion Bureau of Ulanqab on March 26,2026. It states that Shangdu County is located in the central part of the Inner Mongolia Autonomous Region and the northeast of Ulanqab,with an area of 4,353 square kilometers,administering 6 towns and 4 townships and with a total population of 319,400.",
+  "text": [
+    "Shangdu County is located in the central part of the Inner Mongolia Autonomous Region and the northeast of Ulanqab City, with an area of 4,353 square kilometers. It administers 6 towns and 4 townships, with a total population of 319,400, making it a populous county in Ulanqab City.",
+    "In recent years, based on its resource endowments and industrial foundation, Shangdu County has precisely strengthened, supplemented and extended its industrial chains, accelerated the building of a \"4+2\" modern industrial system, strengthened and optimized four leading industries—potatoes, new materials, new energy and tourism—and cultivated and expanded two potential industries—ferroalloys and big data."
+  ],
+  "datePublished": "2026-03-26",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/cyyq/1893155.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/cyyq/1893155.html",
+  "documentTitle": "投资乌兰察布•商都县",
+  "documentTitleEn": "Invest in Ulanqab - Shangdu County",
+  "documentIssuers": [
+    "市投资促进局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 市投资促进局 (\"投资乌兰察布•商都县\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "源页含招商联系人及联系电话，本件不予收录；完整商都县投资指南以附件形式提供下载。"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/cyyq/1893155.html"
+}

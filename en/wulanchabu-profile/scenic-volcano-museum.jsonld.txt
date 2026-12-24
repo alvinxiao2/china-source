@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:scenic-volcano-museum",
+  "name": "Natural Volcano Museum",
+  "alternateName": "天然火山博物馆",
+  "description": "The Ulanqab volcano cluster is the youngest volcanic cluster on the southern edge of the Inner Mongolia Plateau, with eruptions dating back about 10,000 years.There are more than 30 volcanoes, distributed like a string of beads along crustal fissures; the large, varied pillow structures they formed are important volcanic geological relics.",
+  "text": [
+    "Recent eruptions (about 10,000 years ago)",
+    "It is the youngest volcanic cluster on the southern edge of the Inner Mongolia Plateau"
+  ],
+  "datePublished": "2025-06-02",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/jqjd/1557365.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/jqjd/1557365.html",
+  "documentTitle": "天然火山博物馆",
+  "documentTitleEn": "Natural Volcano Museum",
+  "documentIssuers": [
+    "Ulan Hada Grassland Volcano WeChat Official Account"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Ulan Hada Grassland Volcano WeChat Official Account (\"天然火山博物馆\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "形成的枕状构造规模庞大",
+      "anchor": "形成的枕状构造规模庞大"
+    },
+    {
+      "fact": "是重要的火山地质遗迹",
+      "anchor": "是重要的火山地质遗迹"
+    }
+  ],
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/jqjd/1557365.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/jqjd/1557365.html",
+      "name": "天然火山博物馆"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/scenic-volcano-museum.jsonld",
+      "name": "Natural Volcano Museum"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

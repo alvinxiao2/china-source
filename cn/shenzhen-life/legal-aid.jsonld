@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-life:legal-aid",
+  "name": "法律援助（深圳市司法局）",
+  "alternateName": "Legal Aid",
+  "description": "深圳市法律援助由深圳市司法局直属事业单位深圳市法律援助处组织实施（参照公务员法管理）；深圳市法律援助处简介与职能：深圳市法律援助处为深圳市司法局直属事业单位，参照公务员法管理，主要职能：受理、审查法律援助申请；指派律师等法律援助人员提供法律援助服务；支付法律援助补贴；设置法律援助工作站或联络点；在人民法院、人民检察院和看守所等场所派驻值班律师，依法为没有辩护人的犯罪嫌疑人、被告人提供法律帮助；通过服务窗口、电话、网络等方式提供法律咨询；综合运用庭审旁听、案卷检查和回访受援人等措施督促提升服务质量；建立法律援助信息公开制度。；法律援助机构名录（13条）：深圳市法律援助处（市处，深圳市福田区景田路72号天平大厦一楼，12348）；深圳市福田区法律援助处（北环大道7008号通业大厦北座福田区公共法律服务中心一楼，0755-83340148）；深圳市罗湖区法律援助处（翠竹街道新村社区爱国路3013号泰宁小区5栋1楼，0755-25541449）；深圳市南山区法律援助处（南头街道桃园路165号田厦商业大厦公共法律服务中心一楼，0755-26411958）；深圳市盐田区法律援助处（海山街道海景二路1018号精茂城一楼114、115和六楼631、632、634-637，0755-25350148）；深圳市宝安区公共法律服务中心（宝安区法律援助处，前进一路86号深信泰丰大厦1楼，0755-27786696）；深圳市龙岗区法律援助处（龙城街道吉祥路676号龙岗区公共法律服务中心，0755-28917148）；深圳市龙华区法律援助中心（广场沿河路10号龙华区社会治安综合治理中心，0755-23778294）；深圳市坪山区法律援助中心（马峦街道坪环工业城90栋1楼法律援助服务大厅，0755-85211551）；深圳市光明区法律服务中心（凤凰街道科裕新村7栋1层16-25号，0755-23420161）；深圳市大鹏新区法律援助中心（金岭路1号大鹏新区管理委员会五号楼，0755-85213237）；深圳市深汕特别合作区公共法律服务中心（大百汇科技园A4栋4楼，0755-22100504）；深圳市法律援助处劳动人事争议仲裁院工作站（深南大道8005号深圳人才园一楼西厅市劳动人事争议仲裁院服务大厅，12348）。；法律援助律师名单：按姓氏拼音排列的法律援助律师名单（源页为长名单，本件未逐条转抄）。；办事材料与常见问题：“文件下载”提供法律援助申请套表；“常见问题”提供申请法律援助的地点、方式等问答；“法律援助业务办理流程图”以图片形式给出业务流程。；信访咨询投诉渠道：信访咨询投诉邮箱 sfjxfb@sf.sz.gov.cn、电话 0755-82019898，接待地址 深圳市福田区景田路72号天平大厦A417，接待时间 工作日（9:00-12:00、14:00-18:00）。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市法律援助处",
+    "telephone": "12348",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "广东省深圳市福田区景田路72号天平大厦一楼",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "咨询电话",
+      "value": "12348"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公时间",
+      "value": "工作日上午 8:30-12:00、下午 14:00-17:30"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公地址",
+      "value": "广东省深圳市福田区景田路72号天平大厦一楼"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "上级单位",
+      "value": "深圳市司法局"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "机构性质",
+      "value": "参照公务员法管理的事业单位"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "机构名录条数",
+      "value": "13 条"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "信访咨询投诉",
+      "value": "sfjxfb@sf.sz.gov.cn、0755-82019898"
+    }
+  ],
+  "numberOfItems": 0,
+  "hasPart": [],
+  "source": "https://sf.sz.gov.cn/ztzl/mssszt/flyz/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://sf.sz.gov.cn/ztzl/mssszt/flyz/index.html",
+  "documentTitle": "法律援助",
+  "documentTitleEn": "Legal Aid",
+  "documentIssuers": [
+    "深圳市司法局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市司法局（《法律援助》 https://sf.sz.gov.cn/ztzl/mssszt/flyz/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "机构简介、办公地址、办公时间、咨询电话与 13 条机构名录均取自深圳市司法局《法律援助》页（https://sf.sz.gov.cn/ztzl/mssszt/flyz/index.html），逐字转写。",
+    "源页未标注发布/更新日期；法律援助申请条件与办理时限未在源页列出。"
+  ],
+  "isBasedOn": "https://sf.sz.gov.cn/ztzl/mssszt/flyz/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://sf.sz.gov.cn/ztzl/mssszt/flyz/index.html",
+      "name": "法律援助"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-life/legal-aid.jsonld",
+      "name": "法律援助（深圳市司法局）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

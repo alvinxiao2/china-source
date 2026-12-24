@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:visa:visa-extension",
+  "name": "办理签证延期",
+  "description": "持签证入境的外国人，因原入境事由尚未终止或有其他正当事由需在签证停留期限届满后继续停留、且无需变更签证种类的，可以延长停留期限。",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "确认适用情形：对持签证入境的外国人，因原入境事由尚未终止或者因其他正当事由需要在签证停留期限届满后继续停留且无需变更签证种类的，可以延长停留期限。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "准备材料：有效护照或者其他国际旅行证件；填写外国人签证证件申请表，交一张近期小二寸（33×48mm）白底彩色免冠证件照片（可现场免费拍照）；与申请事由相关的证明材料；其他手续所需的证明材料。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "向停留地公安机关出入境管理部门提出申请，并按《外国人签证延期、换发、补发审批服务指南》办理。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "咨询渠道：可通过热线或网络端向 12367 服务平台咨询。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "有效护照或其他国际旅行证件"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "外国人签证证件申请表"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "近期小二寸（33×48mm）白底彩色免冠证件照片"
+    }
+  ],
+  "totalTime": "官方原文未列明，建议以当地办理机构实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以当地办理机构实时信息为准",
+  "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/rencairenshi/zcwj/wzgz/202607/P020260703609640260245.pdf",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "candidateDate": "2026-07-03",
+  "candidateDateNote": "由 source URL 推得；来源页正文未核到该日期（未核验）",
+  "sourceEn": "https://www.mohrss.gov.cn/SYrlzyhshbzb/rencairenshi/zcwj/wzgz/202607/P020260703609640370529.pdf",
+  "documentTitle": "外国商务人士在华工作生活指引（2026年版）",
+  "documentTitleEn": "A Guide to Working and Living in China for Business Expatriates (2026 Edition)",
+  "documentIssuers": [
+    "商务部",
+    "外交部",
+    "工业和信息化部",
+    "人力资源和社会保障部",
+    "文化和旅游部",
+    "中国人民银行",
+    "国家税务总局",
+    "国家金融监督管理总局",
+    "国家移民管理局",
+    "中国民用航空局",
+    "国家外汇管理局",
+    "国家铁路集团"
+  ],
+  "documentSection": "入境和停居留服务 十、办理签证延期",
+  "documentPage": "10-11",
+  "documentVersion": "2026年版",
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-11",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中华人民共和国商务部等 12 部门（《外国商务人士在华工作生活指引（2026年版）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "keywords": [
+    "продление визы в Китае",
+    "extensión de visa en China",
+    "تمديد التأشيرة في الصين",
+    "Applying for a Visa Extension"
+  ]
+}

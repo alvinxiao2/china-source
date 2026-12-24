@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xining-tourism:scenic-representative",
+  "name": "西宁代表性景区",
+  "alternateName": "Xining — Representative Scenic Spots",
+  "description": "西宁市文化旅游广电局策划推出12条冬春季精品旅游线路，涵盖非遗研学、民俗访古、美食寻味、冰雪运动、赛事观演、潮玩休闲等主题。线路串联塔尔寺、八瓣莲花非物质文化遗产传承体验中心、青海藏文化博物院、青海省博物馆、莫家街、湟源县大黑沟景区、丹噶尔古城、日月山景区、湟中区拉脊山、西宁野生动物园、北川河湿地公园等代表性景点。",
+  "text": [
+    "11月9日，记者从西宁市文化旅游广电局了解到，西宁市围绕冬春季游览特点，整合全省文旅资源，策划推出12条冬春季精品旅游线路，涵盖非遗研学、民俗访古、美食寻味、冰雪运动、赛事观演、潮玩休闲等不同主题。",
+    "线路行程：西宁市区—塔尔寺—八瓣莲花非物质文化遗产传承体验中心—青海藏文化博物院—西宁市区",
+    "线路行程：西宁市区—青海省博物馆—交通巷—西宁非遗馆—莫家街—西宁市区—同宝山—青海湖二郎剑景区—中下南关街—城东区手抓一条街",
+    "线路行程：西宁市区—湟源县大黑沟景区—丹噶尔古城—日月山景区—西宁市区",
+    "线路行程：西宁市区—湟中区拉脊山—日月山景区—青海湖二郎剑景区—同宝山—丹噶尔古城—西宁市区",
+    "线路行程：西宁野生动物园—青海省博物馆—昆仑仙宴—西宁市区—鹞子沟康乐滑雪场—流浪荒野营地—西宁市区",
+    "线路行程：北川河湿地公园—青唐城康养避暑小镇—西宁市区—湟源县丹噶尔古城—大黑沟景区—西宁市区"
+  ],
+  "datePublished": "2026-11-10",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://www.qinghai.gov.cn/dmqh/system/2026/11/10/030112234.shtml",
+  "sourceEn": "http://www.qinghai.gov.cn/dmqh/system/2026/11/10/030112234.shtml",
+  "isBasedOn": "http://www.qinghai.gov.cn/dmqh/system/2026/11/10/030112234.shtml",
+  "documentTitle": "12条精品旅游线路带您解锁西宁冬春多元体验-大美青海-青海省人民政府网",
+  "documentTitleEn": "Xining Representative Scenic Spots — Municipal Government Portal",
+  "documentIssuers": [
+    "青海省人民政府（来源：西海都市报）"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：青海省人民政府（来源：西海都市报）（《12条精品旅游线路带您解锁西宁冬春多元体验-大美青海-青海省人民政府网》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面标注发布日期：2026-11-10。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://www.qinghai.gov.cn/dmqh/system/2026/11/10/030112234.shtml",
+      "name": "12条精品旅游线路带您解锁西宁冬春多元体验-大美青海-青海省人民政府网"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xining-tourism/scenic-representative.jsonld",
+      "name": "西宁代表性景区"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

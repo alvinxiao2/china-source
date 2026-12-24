@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-district:lg-about",
+  "name": "深圳市龙岗区",
+  "alternateName": "Overview of Longgang District, Shenzhen",
+  "description": "龙岗区总面积388.21平方千米（不含大鹏新区），位于东经114°02'~114°21'、北纬22°35'~22°49'，地处深圳市东北部：东临坪山区，西连龙华区，南接盐田区、罗湖区，北靠惠州市、东莞市。龙岗地处珠江口东岸深莞惠城市圈几何中心，是深圳辐射粤东粤北地区的「桥头堡」，也是通往广东惠州、梅州、汕头等周边城市及福建、江西等省市的交通要道；",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市龙岗区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "总面积",
+      "value": "388.21 平方千米（不含大鹏新区）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "经纬度",
+      "value": "东经 114°02'~114°21'，北纬 22°35'~22°49'"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "四至",
+      "value": "东临坪山区，西连龙华区，南接盐田区、罗湖区，北靠惠州市、东莞市"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "高速公路",
+      "value": "深汕、机荷、惠盐、水官、清平、盐排、博深、深圳外环"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "铁路",
+      "value": "广深铁路、平南铁路、京九铁路、平盐疏港铁路、厦深高铁"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "区情亮点",
+      "value": "连续八年位居全国工业百强区榜首；「4+6+N」现代化产业体系；「All in AI」战略"
+    }
+  ],
+  "url": "https://www.lg.gov.cn/zjlg/index.html",
+  "source": "https://www.lg.gov.cn/zjlg/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.lg.gov.cn/zjlg/index.html",
+  "documentTitle": "走进龙岗-龙岗政府在线",
+  "documentTitleEn": "About Longgang - Longgang Government Online",
+  "documentIssuers": [
+    "深圳市龙岗区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市龙岗区人民政府办公室（《走进龙岗-龙岗政府在线》 https://www.lg.gov.cn/zjlg/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "面积、经纬度、四至、高速公路与铁路名取自龙岗区政府门户网站「走进龙岗」页，逐字转写。",
+    "非遗代表性项目与传承人数量未在源页列示，查不到。"
+  ],
+  "isBasedOn": "https://www.lg.gov.cn/zjlg/index.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:harbin-profile:administrative-divisions",
+  "name": "哈尔滨政府机构与信息公开",
+  "alternateName": "Harbin Government Bodies and Information Disclosure",
+  "description": "哈尔滨市文化广电和旅游局政府信息公开指南依据《中华人民共和国政府信息公开条例》（国务院令第711号）及《哈尔滨市政府信息公开办法》制定。属于主动公开范围的政府信息，应当自该政府信息形成或者变更之日起20个工作日内予以公开，法律法规另有规定的从其规定。",
+  "text": [
+    "哈尔滨市文化广电和旅游局政府信息公开指南 为方便社会公众依法获取哈尔滨市文化广电和旅游局政府信息，规范政府信息公开申请提交和接收行为，根据《中华人民共和国政府信息公开条例》(国务院令第711号)、《哈尔滨市政府信息公开办法》有关规定，制定本公开指南。",
+    "属于主动公开范围的政府信息，应当自该政府信息形成或者变更之日起20个工作日内予以公开。法律、法规对政府信息公开的期限另有规定的，从其规定。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.harbin.gov.cn/haerbin/c107683/bmzfxxgk_zn.shtml",
+  "sourceEn": "https://www.harbin.gov.cn/haerbin/c107683/bmzfxxgk_zn.shtml",
+  "isBasedOn": "https://www.harbin.gov.cn/haerbin/c107683/bmzfxxgk_zn.shtml",
+  "documentTitle": "哈尔滨市文化广电和旅游局政府信息公开指南",
+  "documentTitleEn": "Harbin Culture, Radio, Television and Tourism Bureau Government Information Disclosure Guide",
+  "documentIssuers": [
+    "哈尔滨市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：哈尔滨市人民政府（《哈尔滨市文化广电和旅游局政府信息公开指南》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.harbin.gov.cn/haerbin/c107683/bmzfxxgk_zn.shtml",
+      "name": "哈尔滨市文化广电和旅游局政府信息公开指南"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/harbin-profile/administrative-divisions.jsonld",
+      "name": "哈尔滨政府机构与信息公开"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

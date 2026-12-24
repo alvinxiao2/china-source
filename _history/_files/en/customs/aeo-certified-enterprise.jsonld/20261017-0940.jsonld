@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:customs:aeo-certified-enterprise",
+  "name": "Shenzhen Customs Enterprise Credit Management (AEO) — Entry-Level",
+  "description": "Shenzhen Customs' \"Service Guide > Enterprise Administration and Inspection\" is the entrance to enterprise credit management (AEO-related) matters, publishing the \"Voluntary Disclosure Online Declaration\" service guide and the \"Enterprise Credit Status Certificate\" service guide (both 2023-09-12). No dedicated page for AEO Advanced Certification measures was found on the Shenzhen Customs site; this item is entry-level and faithfully records \"not found\".",
+  "text": [
+    "The Enterprise Administration and Inspection column page measured two service guides: \"Voluntary Disclosure Online Declaration\" (2023-09-12) and \"Enterprise Credit Status Certificate\" (2023-09-12).",
+    "No dedicated page for **AEO Advanced Certification measures** was found on the Shenzhen Customs site (not found); this item gives only the column entrance."
+  ],
+  "source": "http://shenzhen.customs.gov.cn/shenzhen_customs/zwfw/511720/511727/index.html",
+  "scheme": "http-only",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "http://shenzhen.customs.gov.cn/shenzhen_customs/zwfw/511720/511727/index.html",
+  "documentTitle": "Enterprise Administration and Inspection (Shenzhen Customs of the PRC)",
+  "documentTitleEn": "Enterprise Administration and Inspection (Shenzhen Customs of the PRC)",
+  "documentIssuers": [
+    "中华人民共和国深圳海关"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 中华人民共和国深圳海关 (Enterprise Administration and Inspection (Shenzhen Customs of the PRC))\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "scheme:\"http-only\" — this government site is currently reachable over HTTP only (HTTPS unavailable), so source records the http address.",
+    "Recorded faithfully: no dedicated page for **AEO Advanced Certification measures** was found on the Shenzhen Customs site (the earlier reconnaissance recorded the \"Enterprise Administration and Inspection\" body as a JS shell; this batch measured that the column page has extractable text listing two guides, but there is no AEO dedicated page) — recorded as \"not found\", without fabricating a column URL.",
+    "The Enterprise Administration and Inspection column page has extractable text (not a shell) and lists two guides (2023-09-12).",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified"
+}

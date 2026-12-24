@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:lhq-zhengwu",
+  "name": "龙华区政务服务",
+  "alternateName": "Longhua District Government Services",
+  "description": "深圳市龙华区政府门户网站的政务服务频道。服务推荐含补领居民身份证、换领居民身份证、就业补贴、高层次人才奖励补贴、失业保险金申领、无犯罪记录证明；便民查询含违章查询、学历查询、公积金查询、社保查询、电费查缴。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市龙华区人民政府"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "服务推荐",
+      "value": "补领居民身份证、换领居民身份证、就业补贴、高层次人才奖励补贴、失业保险金申领、无犯罪记录证明"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "便民查询",
+      "value": "违章查询、学历查询、公积金查询、社保查询、电费查缴"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "特色服务专区",
+      "value": "民生服务、港澳服务专区、涉外服务事项清单、免申即享、“一件事”主题服务、无感申办、政策 AI 计算器、秒批服务、“视频办”专区（云上政务大厅）、“涉企许可告知承诺”服务专区、容缺办理专题服务、全市域通办服务专区、在线审批监管平台"
+    }
+  ],
+  "source": "https://www.szlhq.gov.cn/bsfw/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlhq.gov.cn/bsfw/index.html",
+  "documentTitle": "政务服务-龙华政府在线",
+  "documentTitleEn": "Government Services - Longhua Government Online",
+  "documentIssuers": [
+    "深圳市龙华区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市龙华区人民政府办公室（《政务服务-龙华政府在线》 https://www.szlhq.gov.cn/bsfw/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "服务推荐、便民查询、特色服务专区、个人/企业服务分组均取自龙华区政府门户「政务服务」频道首页，逐字转写。"
+  ],
+  "isBasedOn": "https://www.szlhq.gov.cn/bsfw/index.html",
+  "datePublishedBasis": "not-stated"
+}

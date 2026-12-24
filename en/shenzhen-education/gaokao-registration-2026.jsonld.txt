@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "en",
+  "identifier": "howto:en:shenzhen-education:gaokao-registration-2026",
+  "name": "Registration for the 2026 Unified National College Entrance Examination in Shenzhen (Including Eligibility for Hong Kong, Macao, Taiwan Residents and Foreign Nationals of Chinese Origin)",
+  "description": "Notice of the Shenzhen Municipal Admissions Examination Committee. Eligibility includes:Hong Kong/Macao students holding a Hong Kong or Macao identity card and at the same time the Mainland Travel Permit for Hong Kong and Macao Residents or the Residence Permit for Hong Kong and Macao Residents,and actually studying at a senior high school in Guangdong Province;.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Candidate registration; preliminary verification of registration eligibility (the candidate shall prepare in advance the ID card, household register, student status and academic credentials and other materials proving eligibility, for preliminary verification at the school or social registration point); online registration; registration confirmation."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Hong Kong/Macao students: Hong Kong or Macao identity card and the Mainland Travel Permit for Hong Kong and Macao Residents or the Residence Permit for Hong Kong and Macao Residents"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Taiwan-province students: valid identity documents for residence in Taiwan and the Mainland Travel Permit for Taiwan Residents or the Residence Permit for Taiwan Residents"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Foreign nationals of Chinese origin: the Foreigner's Permanent Residence Permit of the PRC issued by a public security organ or the National Immigration Administration"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Student status and other materials showing actual study at a senior high school in Guangdong Province"
+    }
+  ],
+  "totalTime": "Not specified in the official source; refer to the handling authority for current information",
+  "estimatedCost": "Not specified in the official source; refer to the handling authority for current information",
+  "source": "https://szeb.sz.gov.cn/szzkw/qt/tzgg/content/post_12429051.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://szeb.sz.gov.cn/szzkw/qt/tzgg/content/post_12429051.html",
+  "documentTitle": "深圳市招生考试委员会关于做好我市2026年普通高校招生统一考试报名工作的通知（深圳市招生考试办公室）",
+  "documentTitleEn": "Notice of the Shenzhen Municipal Admissions Examination Committee on Doing a Good Job in the Registration for the 2026 Unified National College Entrance Examination (Shenzhen Municipal Admissions Examination Office)",
+  "documentIssuers": [
+    "深圳市招生考试办公室"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市招生考试办公室 (深圳市招生考试委员会关于做好我市2026年普通高校招生统一考试报名工作的通知（深圳市招生考试办公室）)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "同时持有《港澳居民来往内地通行证》或《港澳居民居住证》",
+      "anchor": "同时持有《港澳居民来往内地通行证》或《港澳居民居住证》"
+    },
+    {
+      "fact": "并在我省高中阶段学校实际就读的香港",
+      "anchor": "并在我省高中阶段学校实际就读的香港"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "All reachable .gov.cn endpoints in this direction are **HTTPS** (no http-only found), so no scheme field is set. *.sz.gov.cn uses wildcard DNS (a successful DNS lookup does NOT prove a site exists).",
+    "Source section \"Notices\"; publisher Shenzhen Municipal Admissions Examination Office; organiser Shenzhen Municipal Education Bureau (footer).",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/szzkw/qt/tzgg/content/post_12429051.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://szeb.sz.gov.cn/szzkw/qt/tzgg/content/post_12429051.html",
+      "name": "深圳市招生考试委员会关于做好我市2026年普通高校招生统一考试报名工作的通知（深圳市招生考试办公室）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-education/gaokao-registration-2026.jsonld",
+      "name": "Registration for the 2026 Unified National College Entrance Examination in Shenzhen (Including Eligibility for Hong Kong, Macao, Taiwan Residents and Foreign Nationals of Chinese Origin)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

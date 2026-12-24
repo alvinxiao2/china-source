@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-emergency:production-safety-accident-emergency-plan",
+  "name": "深圳市生产安全事故应急预案（深府办函〔2017〕63号）",
+  "description": "《深圳市生产安全事故应急预案》（经市政府同意印发，深府办函〔2017〕63号）。预案将生产安全事故分为四级：特别重大事故、重大事故、较大事故和一般事故。适用情形：发生在本市行政区域内，需要由市人民政府负责协助处置的重大、特别重大生产安全事故，及负责处置的较大生产安全事故。",
+  "source": "https://www.sz.gov.cn/zfgb/2017/gb1003/content/post_4987803.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.sz.gov.cn/zfgb/2017/gb1003/content/post_4987803.html",
+  "documentTitle": "深圳市生产安全事故应急预案",
+  "documentTitleEn": "Emergency Response Plan for Work Safety Accidents of Shenzhen Municipality",
+  "documentIssuers": [
+    "深圳市人民政府办公厅"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府办公厅（《深圳市生产安全事故应急预案》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页信息来源：深圳市人民政府办公厅；信息提供日期 2017-05-02；文号 深府办函〔2017〕63号（载《深圳市人民政府公报》2017年第18期，总第1003期）。",
+    "预案为《深圳市突发事件总体应急预案》的子预案；本件 description 为源页要点的忠实转写，未逐条摘录全文。"
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/zfgb/2017/gb1003/content/post_4987803.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:lhasa-profile:geography-transport",
+  "name": "Lhasa Comprehensive Transport Plan",
+  "alternateName": "拉萨综合交通运输规划",
+  "description": "The policy interpretation of the Lhasa 14th Five-Year Plan for Comprehensive Transportation Development sets out the goal of basically completing a comprehensive, multi-dimensional transport network with multiple fast links between Lhasa and other prefecture-level cities, convenient access from the urban area to county seats and extensive coverage of rural areas. It calls for accelerating the building of an inter-regional comprehensive transport system with railways and expressways as the backbone, ordinary national and provincial highways as the main body and county and township roads as supplements, planning and building a number of modern comprehensive transport hubs, completing a number of \"unity lines\" and \"happiness roads\", and giving priority to preliminary research on the military-civilian use of Damxung Airport and the development of the general aviation industry. By 2025, high-quality development of transport will reach a new level, a safe, convenient, efficient, green and economical modern comprehensive transport system will be initially established, and a \"331\" transport circle will be basically formed, implementing the goal set out in the Tibet Autonomous Region 14th Five-Year Plan for Comprehensive Transportation Development.",
+  "text": [
+    "Basically complete a comprehensive, multi-dimensional transport network featuring multiple fast links between Lhasa and other prefecture-level cities, convenient access from the urban area to county seats and extensive coverage of rural areas.",
+    "Accelerate the building of an inter-regional comprehensive transport system with railways and expressways as the backbone, ordinary national and provincial highways as the main body and county and township roads as supplements; plan and build a number of modern comprehensive transport hubs, and complete a number of \"unity lines\" and \"happiness roads\".",
+    "Give priority to advancing preliminary research on the military-civilian use of Damxung Airport and the development of the general aviation industry.",
+    "In 2025, high-quality development of transport will reach a new level, and a safe, convenient, efficient, green and economical modern comprehensive transport system will be initially established. A comprehensive transport network will be basically completed, with multiple fast links between Lhasa and other prefecture-level cities, convenient access from the urban area to county seats and extensive coverage of rural areas. A \"331\" transport circle will be basically formed."
+  ],
+  "datePublished": "2024-01-11",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.lasa.gov.cn/lasa/zcjd/202401/2088e58b11b94aefbe84ec9f49182aa7.shtml",
+  "sourceEn": "https://www.lasa.gov.cn/lasa/zcjd/202401/2088e58b11b94aefbe84ec9f49182aa7.shtml",
+  "isBasedOn": "https://www.lasa.gov.cn/lasa/zcjd/202401/2088e58b11b94aefbe84ec9f49182aa7.shtml",
+  "documentTitle": "《拉萨市“十四五”综合交通运输发展规划》政策解读_政策解读_拉萨市人民政府",
+  "documentTitleEn": "Policy Interpretation of the Lhasa \"14th Five-Year Plan\" for Comprehensive Transportation Development — Policy Interpretation — Lhasa Municipal People's Government",
+  "documentIssuers": [
+    "拉萨市交通运输局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：拉萨市交通运输局（《《拉萨市“十四五”综合交通运输发展规划》政策解读_政策解读_拉萨市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "拉萨市交通运输局政策解读，列铁路（川藏铁路林芝至拉萨段、青藏铁路电气化改造）、高速公路（G6 那曲至拉萨段、G4218 拉萨至日喀则机场段）、普通国省道（S5 线、G318）、机场与枢纽规划。“331”交通圈指以拉萨为中心全区主要城市三小时综合交通圈、以拉萨为中心五地市三小时陆路快速交通圈、拉萨山南一小时通勤圈。670公里＝670公里；612公里＝612公里；3000公里＝3,000公里。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.lasa.gov.cn/lasa/zcjd/202401/2088e58b11b94aefbe84ec9f49182aa7.shtml",
+      "name": "《拉萨市“十四五”综合交通运输发展规划》政策解读_政策解读_拉萨市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-profile/geography-transport.jsonld",
+      "name": "Lhasa Comprehensive Transport Plan"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

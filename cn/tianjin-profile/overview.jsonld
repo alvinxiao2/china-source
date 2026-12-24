@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:tianjin-profile:overview",
+  "name": "天津市情与文旅总览",
+  "description": "天津（天津市）的结构化总览：市情概况、行政区划、经济、地理交通、文化遗产、代表性景区、节庆活动与交通抵达，以及外籍人士办事的本地落地信息。",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.tj.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/tianjin-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:cn:tianjin-profile:administrative-divisions",
+      "name": "天津行政区划",
+      "sourceType": "official",
+      "entityPath": "tianjin-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/tianjin-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:cn:tianjin-profile:city-profile-intro",
+      "name": "天津市情概况",
+      "sourceType": "official",
+      "entityPath": "tianjin-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/tianjin-profile/economy.jsonld",
+      "identifier": "creativework:cn:tianjin-profile:economy",
+      "name": "天津经济政策",
+      "sourceType": "official",
+      "entityPath": "tianjin-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/tianjin-profile/geography-transport.jsonld",
+      "identifier": "creativework:cn:tianjin-profile:geography-transport",
+      "name": "天津地理与旅游线路",
+      "sourceType": "official",
+      "entityPath": "tianjin-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/tianjin-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:cn:tianjin-tourism:culture-heritage",
+      "name": "天津文化遗产与民俗",
+      "sourceType": "official",
+      "entityPath": "tianjin-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/tianjin-tourism/festivals-events.jsonld",
+      "identifier": "creativework:cn:tianjin-tourism:festivals-events",
+      "name": "天津文化影视图谱",
+      "sourceType": "official",
+      "entityPath": "tianjin-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/tianjin-tourism/getting-there.jsonld",
+      "identifier": "creativework:cn:tianjin-tourism:getting-there",
+      "name": "天津游览线路与景点",
+      "sourceType": "official",
+      "entityPath": "tianjin-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/tianjin-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:cn:tianjin-tourism:scenic-representative",
+      "name": "天津代表性景区",
+      "sourceType": "official",
+      "entityPath": "tianjin-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

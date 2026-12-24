@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wuhan-tourism:scenic-representative",
+  "name": "武汉代表性景区",
+  "alternateName": "Wuhan — Representative Scenic Spots",
+  "description": "武汉是国家历史文化名城，2024年全市有321处国家级、省级、市级重点文物保护单位，其中国家重点文物保护单位33处。黄鹤楼公园、东湖景区（含湖北省博物馆）、黄陂木兰文化生态旅游区（含木兰山、木兰天池、云雾山、木兰草原）为国家5A级旅游景区，另有26个4A级、33个3A级旅游景区。",
+  "text": [
+    "武汉市是国家历史文化名城。",
+    "2024年，全市有321处国家级、省级、市级重点文物保护单位。",
+    "其中，国家重点文物保护单位有武昌起义军政府旧址、中共“八七会议”旧址和武汉国民政府旧址等33处。",
+    "武汉市黄鹤楼公园、湖北省武汉市东湖景区（含湖北省博物馆）、湖北省武汉市黄陂木兰文化生态旅游区（含木兰山、木兰天池、云雾山、木兰草原）为国家5A级旅游景区，武昌首义文化旅游区、武汉市博物馆、武汉市革命博物馆、中国科学院武汉植物园等26个景区为国家4A级旅游景区，3A级旅游景区33个。"
+  ],
+  "datePublished": "2025-11-17",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "sourceEn": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "isBasedOn": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "documentTitle": "武汉市概况 - 武汉市人民政府门户网站",
+  "documentTitleEn": "Wuhan Representative Scenic Spots — Municipal Government Portal",
+  "documentIssuers": [
+    "武汉市人民政府门户网站（来源：武汉年鉴）"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：武汉市人民政府门户网站（来源：武汉年鉴）（《武汉市概况 - 武汉市人民政府门户网站》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面标注发布日期：2025-11-17。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+      "name": "武汉市概况 - 武汉市人民政府门户网站"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wuhan-tourism/scenic-representative.jsonld",
+      "name": "武汉代表性景区"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,334 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:gansu-massacres-list",
+  "name": "Massacres Caused by Japanese Bombing in Gansu (Partial List)",
+  "description": "Massacres caused by Japanese bombing in Gansu listed in the article \"A Verbatim Record of Japanese Air Raids on Lanzhou and Other Parts of Gansu\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 14 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Gansu Province.",
+  "numberOfItems": 14,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Bombing of Lanzhou Gongxingdun Airfield",
+      "item": {
+        "@type": "Event",
+        "name": "Bombing of Lanzhou Gongxingdun Airfield",
+        "startDate": "1937年12月4日",
+        "location": {
+          "@type": "Place",
+          "name": "Gongxingdun Airfield and its vicinity, Lanzhou"
+        },
+        "description": "Between 10:50 and 12:00 on 4 December 1937, 11 Japanese aircraft raided Gongxingdun Airfield and its vicinity in Lanzhou, dropping 12 bombs, killing 3 people, wounding 2 and destroying 3 houses.",
+        "casualtiesEn": "炸死3人，炸伤2人，炸毁房屋3间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Second Bombing of Lanzhou Gongxingdun Airfield",
+      "item": {
+        "@type": "Event",
+        "name": "Second Bombing of Lanzhou Gongxingdun Airfield",
+        "startDate": "1937年12月21日",
+        "location": {
+          "@type": "Place",
+          "name": "Gongxingdun Airfield and its vicinity, Lanzhou"
+        },
+        "description": "Between 11:00 and 12:45 on 21 December 1937, 9 Japanese aircraft raided Gongxingdun Airfield and its vicinity again, dropping 14 bombs, killing 3 people, wounding 4 and shaking down 30 houses.",
+        "casualtiesEn": "炸死3人，炸伤4人，震倒房屋30间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Bombing of Pingliang County Town",
+      "item": {
+        "@type": "Event",
+        "name": "Bombing of Pingliang County Town",
+        "startDate": "1939年2月9日",
+        "location": {
+          "@type": "Place",
+          "name": "Pingliang County Town, Gansu"
+        },
+        "description": "On 9 February 1939, Pingliang was raided twice by 11 Japanese aircraft in total; 73 bombs were dropped, 126 people were killed, 51 wounded, 156 houses destroyed, and many camels, cattle and horses killed or injured.",
+        "casualtiesEn": "炸死126人，炸伤51人，炸毁房屋156间，骆驼牛马死伤甚多"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Bombing of Jingyuan County Town",
+      "item": {
+        "@type": "Event",
+        "name": "Bombing of Jingyuan County Town",
+        "startDate": "1939年2月12日",
+        "location": {
+          "@type": "Place",
+          "name": "Inside Jingyuan County Town, Gansu"
+        },
+        "description": "On 12 February 1939, 9 Japanese aircraft raided the town of Jingyuan, dropping 44 bombs, killing 3 people, wounding 30 and destroying 25 houses.",
+        "casualtiesEn": "投弹44枚，炸死3人，炸伤30人，炸毁房屋25间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Bombing of Lanzhou Airfields and City Districts",
+      "item": {
+        "@type": "Event",
+        "name": "Bombing of Lanzhou Airfields and City Districts",
+        "startDate": "1939年2月20日",
+        "location": {
+          "@type": "Place",
+          "name": "Gongxingdun and Xigucheng airfields and the city districts of Lanzhou"
+        },
+        "description": "On 20 February 1939, 30 Japanese aircraft raided Gongxingdun and Xigucheng airfields and the city districts of Lanzhou three times, dropping 100 bombs, killing 25 people, wounding 17, destroying 100 houses, shaking down 57 houses and destroying 3 aircraft awaiting repair at the airfield.",
+        "casualtiesEn": "炸死25人，炸伤17人，炸毁房屋100间，震倒房屋57间，炸毁机场待修理的飞机3架"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Bombing Inside and Outside Lanzhou City",
+      "item": {
+        "@type": "Event",
+        "name": "Bombing Inside and Outside Lanzhou City",
+        "startDate": "1939年2月23日",
+        "location": {
+          "@type": "Place",
+          "name": "Inside and outside the city of Lanzhou"
+        },
+        "description": "On 23 February 1939, 20 Japanese aircraft raided the city of Lanzhou inside and outside, dropping 58 bombs, killing 4 people, wounding 26 and destroying 780 houses.",
+        "casualtiesEn": "炸死4人，炸伤26人，炸毁房屋780间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Bombing of Pingliang County Town and Dongguan",
+      "item": {
+        "@type": "Event",
+        "name": "Bombing of Pingliang County Town and Dongguan",
+        "startDate": "1939年2月23日",
+        "location": {
+          "@type": "Place",
+          "name": "Pingliang County Town and Dongguan, Gansu"
+        },
+        "description": "On 23 February 1939, 35 Japanese aircraft raided Pingliang County Town and Dongguan three times, dropping 30 bombs, killing 1 person, wounding 10 and destroying 10 houses.",
+        "casualtiesEn": "炸死1人，炸伤10人，炸毁房屋10间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Second Bombing of Pingliang County Town",
+      "item": {
+        "@type": "Event",
+        "name": "Second Bombing of Pingliang County Town",
+        "startDate": "1939年3月7日",
+        "location": {
+          "@type": "Place",
+          "name": "Inside and outside Pingliang County Town, Gansu"
+        },
+        "description": "On 7 March 1939, 15 Japanese aircraft raided Pingliang County Town twice, dropping 60 bombs, killing 7 people, wounding 1, destroying 300 houses, shaking down 40 more, and scattering leaflets.",
+        "casualtiesEn": "炸死7人，炸伤1人，炸毁房屋300间，震倒40间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Bombing of Yongchang County Town",
+      "item": {
+        "@type": "Event",
+        "name": "Bombing of Yongchang County Town",
+        "startDate": "1939年3月7日",
+        "location": {
+          "@type": "Place",
+          "name": "Inside Yongchang County Town, Gansu"
+        },
+        "description": "On 7 March 1939, 12 Japanese aircraft raided the town of Yongchang, dropping 40 bombs, killing 22 people, wounding 11, destroying 35 houses and killing 17 livestock.",
+        "casualtiesEn": "炸死22人，炸伤11人，炸毁房屋35间，炸死牲畜17头"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Bombing of the First District of Jingchuan County",
+      "item": {
+        "@type": "Event",
+        "name": "Bombing of the First District of Jingchuan County",
+        "startDate": "1939年3月15日",
+        "location": {
+          "@type": "Place",
+          "name": "First District, Jingchuan County, Gansu"
+        },
+        "description": "On 15 March 1939, 26 Japanese aircraft raided the First District of Jingchuan County, dropping 4 bombs, killing 6 people, wounding 2 and destroying 2 houses (cave dwellings).",
+        "casualtiesEn": "炸死6人，炸伤2人，炸毁房屋(窑洞)2间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Sustained Bombing of Lanzhou from Late November to Early December",
+      "item": {
+        "@type": "Event",
+        "name": "Sustained Bombing of Lanzhou from Late November to Early December",
+        "startDate": "1939年11月27日、29日、12月1日",
+        "location": {
+          "@type": "Place",
+          "name": "Hongshangen, Gongxingdun Airfield and the districts of the provincial air-defence corps in Lanzhou"
+        },
+        "description": "On 27 and 29 November and 1 December 1939, Japanese aircraft dropped 308 bombs on the districts of the provincial air-defence corps and on Hongshangen and Gongxingdun Airfield, killing 63 men and 19 women, wounding 34 men and 21 women, and damaging 1756 houses.",
+        "casualtiesEn": "共投弹308枚，炸死男63人、女19人，伤男34人、女21人，损毁房屋1756间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "The Great Bombing of Lanzhou, 26-28 December 1939",
+      "item": {
+        "@type": "Event",
+        "name": "The Great Bombing of Lanzhou, 26-28 December 1939",
+        "startDate": "1939年12月26日—28日",
+        "location": {
+          "@type": "Place",
+          "name": "The city of Lanzhou, its airfield and the central districts"
+        },
+        "description": "On 26, 27 and 28 December 1939, Japanese aircraft bombed Lanzhou, killing 75 civilians (men and women) and wounding 45, damaging 7053 houses (excluding those slightly shaken), and leaving 517 poor households, 1835 people in total, homeless.",
+        "casualtiesEn": "炸死市民男女共75名，伤市民男女共45名，损毁房屋7053间，无家可归市民517户计1835名"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Bombing of Lanzhou on 31 August",
+      "item": {
+        "@type": "Event",
+        "name": "Bombing of Lanzhou on 31 August",
+        "startDate": "1941年8月31日",
+        "location": {
+          "@type": "Place",
+          "name": "Lanzhou city, including schools and offices inside Cuiying Gate and the Zhongshan Market area"
+        },
+        "description": "At 10:30 on 31 August 1941, 10 Japanese aircraft entered Lanzhou airspace in 3 waves and dropped 65 bombs, killing 7 men, wounding 8 men and 2 women, and destroying 400 houses.",
+        "casualtiesEn": "投弹65枚，炸死男7人，炸伤男8人、女2人，炸毁房屋400间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Bombing of Wuwei County Town",
+      "item": {
+        "@type": "Event",
+        "name": "Bombing of Wuwei County Town",
+        "startDate": "1941年6月22日、8月31日",
+        "location": {
+          "@type": "Place",
+          "name": "Wuwei County, Gansu"
+        },
+        "description": "On 22 June and 31 August 1941, Wuwei County was bombed twice by 52 aircraft in total (26 each time); 300 bombs were dropped, 243 people were killed and 187 wounded.",
+        "casualtiesEn": "2次共52架（每次26架），投弹300枚，炸死243人，炸伤187人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-2905-146126.html",
+  "datePublished": "2025-05-25",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-2905-146126.html",
+  "documentTitle": "日军轰炸兰州及甘肃各地实录",
+  "documentTitleEn": "A Verbatim Record of Japanese Air Raids on Lanzhou and Other Parts of Gansu",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "Source: 'A Verbatim Record of Japanese Air Raids on Lanzhou and Other Parts of Gansu', compiled by the Gansu Provincial Archives (in the collection 'Impressions of Gansu since the Late Qing'), reposted by the War of Resistance Memorial website under Gansu cases (25 May 2025).",
+    "No Japanese ground forces occupied Gansu; every entry here is an air-raid case. Entries follow the source's raid-by-raid record, with dates, places and casualty figures transcribed as written, without conversion or summation.",
+    "Province-wide and per-county aggregates in the source (e.g. 71 raids, 821 dead and 605 wounded across Gansu in 1937-1941) are not separate entries, nor are cases giving only a year or a raid with no casualties (e.g. Longxi county's 67 dead with no date, or Xihe county where no bombs were dropped).",
+    "For 26-28 December 1939 the source preserves two sets of figures (75 dead and 45 wounded in the police report; 41 men and 14 women dead in another file of the same volume). This entry uses the set with itemised categories and housing figures; the two are not merged."
+  ],
+  "evidence": [
+    {
+      "anchor": "1937年12月4日10点50分至12点之间，兰州拱星墩飞机场及其附近地区遭受11架日机的空袭，共投弹12枚，炸死3人，炸伤2人，炸毁房屋3间"
+    },
+    {
+      "anchor": "同年12月21日11点至12点45分之间，兰州拱星墩飞机场及其附近地区又遭受9架日机的空袭，共投弹14枚，炸死3人，炸伤4人，震倒房屋30间"
+    },
+    {
+      "anchor": "1939年2月9日10点50分至15点之间，平凉2次遭受日机共11架的空袭，共投弹73枚，炸死126人，炸伤51人，炸毁房屋156间"
+    },
+    {
+      "anchor": "同年2月12日11点55分至14点40分之间，靖远县城内遭受9架日机的空袭，投弹44枚，炸死3人，炸伤30人，炸毁房屋25间"
+    },
+    {
+      "anchor": "同年2月20日13点20分至16点04分之间，兰州拱星墩及西固城飞机场、城内市区3次遭受日机共30架的空袭，投弹100枚，炸死25人，炸伤17人"
+    },
+    {
+      "anchor": "同年2月23日11点04分至14点49分之间，兰州城内外市区遭受20架日机的空袭，投弹58枚，炸死4人，炸伤26人，炸毁房屋780间"
+    },
+    {
+      "anchor": "同年2月23日11点04分至14点49分之间，平凉县城内及东关3次遭受日机共35架的空袭，投弹30枚，炸死1人，炸伤10人，炸毁房屋10间"
+    },
+    {
+      "anchor": "同年3月7日10点50分至15点30分之间，平凉县城内外2次遭受日机共15架的空袭，投弹60枚，炸死7人，炸伤1人，炸毁房屋300间"
+    },
+    {
+      "anchor": "同年3月7日10点50分至15点30分之间，永昌县城内遭受12架日机的空袭，共投弹40枚，炸死22人，炸伤11人，炸毁房屋35间"
+    },
+    {
+      "anchor": "同年3月15日8点39分之后，泾川县属第一区遭受26架日机的空袭，共投弹4枚，炸死6人，炸伤2人"
+    },
+    {
+      "anchor": "共投弹308枚，炸死男63人、女19人，伤男34人、女21人，损毁房屋1756间"
+    },
+    {
+      "anchor": "炸死市民男女共75名，伤市民男女共45名"
+    },
+    {
+      "anchor": "损毁房屋7053间(略被震损者，未在其内)"
+    },
+    {
+      "anchor": "计517户，合计1835名"
+    },
+    {
+      "anchor": "投弹65枚，共炸死男7人炸伤男8人女2人炸毁房层400间"
+    },
+    {
+      "anchor": "1941年6月22日和8月31日，该县2次遭受共52架(每次26架)日机的轰炸，投弹300枚，共炸死243人，炸伤187人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"A Verbatim Record of Japanese Air Raids on Lanzhou and Other Parts of Gansu\" (2025-05-25)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-2905-146126.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-2905-146126.html",
+      "name": "日军轰炸兰州及甘肃各地实录"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/gansu-massacres-list.jsonld",
+      "name": "Massacres Caused by Japanese Bombing in Gansu (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

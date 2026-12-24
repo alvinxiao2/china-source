@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:customs:hetao-duty-free-policy",
+  "name": "深圳海关关于河套深港科技创新合作区深圳园区免税政策实施有关事宜的通告",
+  "description": "为落实河套深港科技创新合作区深圳园区免税政策，依据《财政部 海关总署 税务总局关于河套深港科技创新合作区深圳园区货物进出口有关税收政策的通知》（财关税〔2026〕1号）、《中华人民共和国海关对河套深港科技创新合作区深圳园区进口货物免税管理办法》（海关总署公告 2026 年第 19 号）。",
+  "text": [
+    "为落实河套深港科技创新合作区深圳园区（以下简称河套深圳园区）免税政策，根据《财政部 海关总署 税务总局关于河套深港科技创新合作区深圳园区货物进出口有关税收政策的通知》（财关税〔2026〕1号）、《中华人民共和国海关对河套深港科技创新合作区深圳园区进口货物免税管理办法》（海关总署公告 2026 年第 19 号）、《海关总署关于发布〈中华人民共和国海关对河套深港科技创新合作区深圳园区监管办法〉的公告》（海关总署公告 2026 年第 20 号）相关政策规定，现就有关事宜通告如下：",
+    "一、享受免税政策的科研机构及企业（以下简称享惠主体），应同时符合深圳市对享惠主体的认定标准及科研活动的认定标准，并经河套深港科技创新合作区深圳园区发展署完成认定程序后列入享惠主体“白名单”。",
+    "二、免税科研货物经香港特别行政区进入海关监管区域（以下简称“一线”进口），享惠主体或其委托单位应向主管海关申报进口报关单，并按要求填报：（一）“申报地海关”和“进境关别”均填报“河套深圳园区”（代码：5321）；（二）“消费使用单位”填报享惠主体名称；（四）免税进口设备、器具、文献、标本的“征免性质”应填报为“河套科研设备”（代码：508），免税进口耗材、动物及其产品的“征免性质”应填报为“河套科研耗材”（代码：509）。",
+    "四、海关对免税科研货物以享惠主体为单元实施电子台账管理，享惠主体首次申报免税进口科研货物时，河套公共 ERP 系统台账管理系统依据报关信息为该享惠主体建立电子台账。",
+    "五、征免性质代码 508 的免税科研货物海关监管年限为 3 年，自货物进口放行之日起计算。",
+    "六、征免性质代码 509 的免税科研货物不设监管年限，其研发成品一并接受海关监管。",
+    "八、享惠主体在每月第 5 个工作日前通过台账系统向主管海关填报免税进口科研货物使用情况报告单并随附研发使用记录等证明材料。",
+    "九、享惠主体需要将免税科研货物或研发成品经海关监管区域运往境外（“一线”出口）、经海关监管区域进入中华人民共和国关境内其他地区（“二线”出区）、流通至海关监管区域内其他单位或个人、要求提前解除监管，以及将征免性质代码 509 的免税科研货物在海关监管区域内移作他用的，应事先通过台账系统报送核减清单。"
+  ],
+  "evidence": [
+    {
+      "fact": "对符合条件的享惠主体进口自用科研货物免征进口关税、进口环节增值税和消费税，自2月10日起实施",
+      "anchor": "对符合条件的享惠主体进口自用科研货物免征进口关税、进口环节增值税和消费税，自2月10日起实施。"
+    },
+    {
+      "fact": "2月9日，海关总署发布《中华人民共和国海关对河套深港科技创新合作区深圳园区进口货物免税管理办法》（海关总署公告2026年第19号）",
+      "anchor": "2月9日，海关总署发布《中华人民共和国海关对河套深港科技创新合作区深圳园区进口货物免税管理办法》（海关总署公告2026年第19号）"
+    },
+    {
+      "fact": "本办法自2026年2月10日起施行",
+      "anchor": "本办法自2026年2月10日起施行。"
+    }
+  ],
+  "source": "http://htcz.sz.gov.cn/hdjl/cjwt/content/post_12653045.html",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "datePublished": "2026-02-25",
+  "datePublishedBasis": "not-stated",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "candidateDate": "2026-04-02",
+  "candidateDateNote": "由 source URL 推得；来源页正文未核到该日期（未核验）",
+  "sourceEn": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-04/02/article_2026060506242841350.html",
+  "documentTitle": "深圳海关关于河套深港科技创新合作区深圳园区免税政策实施有关事宜的通告",
+  "documentTitleEn": "Notice of Shenzhen Customs on Matters Concerning the Implementation of the Duty-Free Policy for the Shenzhen Park of the Hetao Shenzhen-Hong Kong Science and Technology Innovation Cooperation Zone",
+  "documentIssuers": [
+    "中华人民共和国深圳海关"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-11",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中华人民共和国深圳海关（《深圳海关关于河套深港科技创新合作区深圳园区免税政策实施有关事宜的通告》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "该政府站点当前仅支持 HTTP 访问（HTTPS 不可用），source 按 http 地址记录。",
+    "通告共十六条；本件正文为节选（逐字取自源页），完整以源页为准。",
+    "关联栏目：本通告同列于“通知通告” http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/tzgg23/tztg79/index.html 。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。",
+    "2026-10-17 换源：原站点响应不稳定（10 次请求 5 次成功），已改用更稳定的官方问答页；3 条 evidence 逐字取自该页。"
+  ],
+  "verificationStatus": "unverified",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://htcz.sz.gov.cn/hdjl/cjwt/content/post_12653045.html",
+      "name": "深圳海关关于河套深港科技创新合作区深圳园区免税政策实施有关事宜的通告"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/customs/hetao-duty-free-policy.jsonld",
+      "name": "深圳海关关于河套深港科技创新合作区深圳园区免税政策实施有关事宜的通告"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

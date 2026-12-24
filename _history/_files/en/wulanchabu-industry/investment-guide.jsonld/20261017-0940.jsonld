@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-industry:investment-guide",
+  "name": "Ulanqab Investment Guide",
+  "alternateName": "《乌兰察布投资指南》",
+  "description": "An introductory page of the investment guide released by the Investment Promotion Bureau of Ulanqab on September 8,2026. The text states that 2026 is the opening year of the \"15th Five-Year Plan\";Ulanqab anchors its development goals and seizes strategic opportunities,focusing on developing characteristic advantageous industries such as new energy,green alloys,green computing power and new materials,and that.",
+  "text": [
+    "Introduction: As spring tides surge and business opportunities converge, 2026 marks the opening year of the 15th Five-Year Plan. Ulanqab City is anchoring its development goals and seizing strategic opportunities, focusing on developing new energy, green alloys, green computing power, new materials and other distinctive advantageous industries, with a high-quality development momentum continuing to improve.",
+    "To precisely serve investors and fully present Ulanqab's investment environment, industrial directions and factor costs, we sincerely invite merchants from all over to gather in Ulanqab, invest and start businesses, and create brilliance together!"
+  ],
+  "datePublished": "2026-09-08",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/cyyq/1936229.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/cyyq/1936229.html",
+  "documentTitle": "《乌兰察布投资指南》",
+  "documentTitleEn": "Ulanqab Investment Guide",
+  "documentIssuers": [
+    "市投资促进局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 市投资促进局 (\"《乌兰察布投资指南》\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "本页正文为导语页，完整《乌兰察布投资指南》以附件形式提供下载；本件不含附件内容。"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/cyyq/1936229.html"
+}

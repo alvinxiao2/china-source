@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:hefei-tourism:culture-heritage",
+  "name": "Hefei Cultural Heritage",
+  "alternateName": "合肥文化遗产",
+  "description": "The Hefei Culture and Tourism Bureau's Bao Gong Park page describes the park on the banks of the Bao River as comprising the Bao Gong Shrine, Bao Gong Tomb, Qingfeng Pavilion and Fuzhuang, and classified as a national AAAA-level scenic area. Following the theme of 'historical Bao Gong, cultural Bao Gong, relic Bao Gong', it presents Bao Zheng's life of loyalty, filial piety, integrity and cleanliness. Bao Zheng was born in Hefei, Anhui in 999 AD.",
+  "text": [
+    "Bao Gong Park comprises the Bao Gong Shrine, Bao Gong Tomb, Qingfeng Pavilion and Fuzhuang, and is a national AAAA-level tourist attraction.",
+    "Centred on the theme of 'historical Bao Gong, cultural Bao Gong, relic Bao Gong', the park presents from different angles and in different forms the life of Bao Gong, marked by loyalty, filial piety, integrity and cleanliness."
+  ],
+  "datePublished": "2018-12-01",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://wlj.hefei.gov.cn/wlfw/cyhf/lyjd/14778921.html",
+  "sourceEn": "https://wlj.hefei.gov.cn/wlfw/cyhf/lyjd/14778921.html",
+  "isBasedOn": "https://wlj.hefei.gov.cn/wlfw/cyhf/lyjd/14778921.html",
+  "documentTitle": "合肥市包公园",
+  "documentTitleEn": "Hefei Bao Gong Park (Hefei Culture and Tourism Bureau)",
+  "documentIssuers": [
+    "合肥市文化和旅游局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：合肥市文化和旅游局（《合肥市包公园》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wlj.hefei.gov.cn/wlfw/cyhf/lyjd/14778921.html",
+      "name": "合肥市包公园"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/hefei-tourism/culture-heritage.jsonld",
+      "name": "Hefei Cultural Heritage"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

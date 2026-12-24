@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "inLanguage": "en",
+  "identifier": "creativework:en:apec:mobile-payment",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "source": "https://www.safe.gov.cn/shenzhen/2026/0827/2544.html",
+  "sourceEn": "https://www.safe.gov.cn/shenzhen/2026/0827/2544.html",
+  "documentTitle": "提升境外人士支付便利度 全力保障APEC涉外服务需求",
+  "documentTitleEn": "Enhancing Payment Convenience for Overseas Visitors in Support of APEC-related Services",
+  "documentIssuers": [
+    "中国人民银行深圳市分行",
+    "国家外汇管理局深圳市分局"
+  ],
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "retrievedAt": "2026-10-10",
+  "dateChecked": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "datePublished": "2026-08-27",
+  "@type": "CreativeWork",
+  "name": "Payment Convenience for Overseas Visitors in Shenzhen (APEC-related, H1 2026)",
+  "alternateName": "Payment Convenience for Overseas Visitors in Shenzhen (APEC-related, H1 2026)",
+  "description": "The PBOC Shenzhen Branch has built a multi-tool payment ecosystem: 41,000 merchants accept foreign cards (51,000 POS terminals); 40+ overseas e-wallets (Paypal, Liquidpay, etc.) scan-to-pay in Shenzhen; 3,600+ ATMs support foreign-card cash withdrawal; 1,600+ bank outlets and 63 exchange points cover all currencies of the 21 APEC economies.",
+  "text": [
+    "The environment for accepting foreign cards has continued to improve. The city now has 41,000 merchants that accept foreign cards and 51,000 POS terminals, fully covering airports, ports, key commercial districts, foreign-related hotels, cultural and tourism attractions and other areas where overseas visitors gather.",
+    "More than 40 overseas e-wallets, including mainstream European and American e-wallets such as Paypal and Singapore's Liquidpay, are supported for QR-code payments in Shenzhen... In the first half of the year, the number of foreign-card transactions rose 68% year on year.",
+    "More than 3,600 ATMs citywide support cash withdrawals with foreign cards; over 1,600 bank branches, 40 licensed exchange institutions and 23 authorized exchange counters support foreign-currency exchange, covering all currencies of the 21 APEC member economies.",
+    "In the first half of 2026, non-cash payment transactions by overseas visitors in Shenzhen reached 106 million transactions worth 15.616 billion yuan, up 20.62% and 29.42% year on year respectively."
+  ],
+  "attribution": "数据来源：PBOC Shenzhen Branch via SAFE Shenzhen (source text in Chinese; this is a non-official translation)\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "evidence": [
+    {
+      "fact": "外卡商户4.1万户 / POS 5.1万台",
+      "anchor": "全市可受理外卡商户达4.1万户，POS机达5.1万台。"
+    },
+    {
+      "fact": "40余个境外电子钱包在深扫码",
+      "anchor": "支持欧美主流电子钱包Paypal、新加坡Liquidpay等40余个境外电子钱包在深扫码支付。"
+    },
+    {
+      "fact": "H1 2026 非现金支付 1.06亿笔 / 156.16亿元",
+      "anchor": "2026年上半年，境外人士在深非现金支付交易1.06亿笔、156.16亿元，同比分别增长20.62%、29.42%。"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Basis of the policy plan",
+      "value": "Article 5 of the Shenzhen Development and Reform Commission's Work Plan for Shenzhen to Seize APEC Opportunities and Accelerate the Building of a First-Class Business Environment: launch the APEC-themed digital RMB hardware wallet card and promote full coverage of acceptance in specific sectors (https://fgw.sz.gov.cn/gkmlpt/content/12/12695/post_12695900.html)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Supplementary leads (media paraphrase, for reference only)",
+      "value": "Reposted by the website of the Shenzhen Port Office on 2026-07-28 from Hong Kong Commercial Daily, \"One Mobile Phone to Travel Freely in Shenzhen\" (https://ka.sz.gov.cn/xxgk/qt/zyts/content/post_12913072.html); the content comes from the media and is not used as a source"
+    }
+  ],
+  "notes": [
+    "本件以人民银行深圳市分行（外汇局深圳市分局网站）发布为信源；口岸办网站转载稿内容来源标注为媒体（香港商报），仅作线索。",
+    "数字随季度更新，以官方最新发布为准。"
+  ],
+  "isBasedOn": "https://www.safe.gov.cn/shenzhen/2026/0827/2544.html",
+  "verificationStatus": "unverified",
+  "isRelatedTo": [
+    {
+      "@id": "creativework:cn:apec:payment-convenience"
+    }
+  ]
+}

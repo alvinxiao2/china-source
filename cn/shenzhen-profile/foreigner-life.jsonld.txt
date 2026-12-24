@@ -1,0 +1,241 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-profile:foreigner-life",
+  "name": "外国人深圳生活指南",
+  "alternateName": "Foreigner Life Guide in Shenzhen",
+  "description": "外国人深圳生活指南，汇集外国人在深圳的支付（银行卡、外汇兑换、人民币零钞兑换、境外银行卡绑定移动支付）、通信（手机 SIM 卡 / eSIM、移动通信套餐）、住宿（酒店预订与入住登记）、交通（地铁、公交、网约车）、医疗（社区健康服务中心、医院名录与涉外医疗）、居留与工作合规，以及应急求助（110/119/120、移民事务 12367）等信息。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "支付",
+      "value": "银行卡、外汇兑换、人民币零钞兑换、境外银行卡绑定移动支付"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "通信",
+      "value": "手机 SIM 卡 / eSIM、移动通信套餐"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "住宿与入境登记",
+      "value": "酒店预订与入住登记；入住其他住所在 24 小时内向公安派出所申报"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "交通",
+      "value": "地铁、公交、网约车"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "医疗",
+      "value": "社区健康服务中心（全市 945 家）、医院名录与涉外医疗"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "合规",
+      "value": "居留许可自入境之日起 30 日内申办；工作许可延期应在届满 30 日前提出"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "应急与咨询",
+      "value": "110 / 119 / 120；移民与出入境咨询 12367"
+    }
+  ],
+  "numberOfItems": 18,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/payment/bank-card.jsonld",
+      "identifier": "creativework:cn:payment:bank-card",
+      "name": "办理银行卡",
+      "sourceType": "official",
+      "entityPath": "payment/bank-card"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/payment/currency-exchange.jsonld",
+      "identifier": "creativework:cn:payment:currency-exchange",
+      "name": "办理外汇兑换",
+      "sourceType": "official",
+      "entityPath": "payment/currency-exchange"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/payment/foreign-card-binding.jsonld",
+      "identifier": "creativework:cn:payment:foreign-card-binding",
+      "name": "境外银行卡绑定移动支付",
+      "sourceType": "official",
+      "entityPath": "payment/foreign-card-binding"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/payment/small-denomination-exchange.jsonld",
+      "identifier": "creativework:cn:payment:small-denomination-exchange",
+      "name": "办理人民币零钞兑换",
+      "sourceType": "official",
+      "entityPath": "payment/small-denomination-exchange"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/connectivity/sim-card.jsonld",
+      "identifier": "creativework:cn:connectivity:sim-card",
+      "name": "办理通信卡（手机 SIM 卡 / eSIM）",
+      "sourceType": "official",
+      "entityPath": "connectivity/sim-card"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/connectivity/mobile-data-plan.jsonld",
+      "identifier": "creativework:cn:connectivity:mobile-data-plan",
+      "name": "选择移动通信服务套餐",
+      "sourceType": "official",
+      "entityPath": "connectivity/mobile-data-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/stay/accommodation-registration.jsonld",
+      "identifier": "creativework:cn:stay:accommodation-registration",
+      "name": "来华入境后办理住宿登记",
+      "sourceType": "official",
+      "entityPath": "stay/accommodation-registration"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/stay/hotel-booking.jsonld",
+      "identifier": "creativework:cn:stay:hotel-booking",
+      "name": "酒店预订与入住登记",
+      "sourceType": "official",
+      "entityPath": "stay/hotel-booking"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/metro.jsonld",
+      "identifier": "creativework:cn:transport:metro",
+      "name": "乘坐地铁",
+      "sourceType": "official",
+      "entityPath": "transport/metro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/bus.jsonld",
+      "identifier": "creativework:cn:transport:bus",
+      "name": "乘坐公交",
+      "sourceType": "official",
+      "entityPath": "transport/bus"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/ride-hailing.jsonld",
+      "identifier": "creativework:cn:transport:ride-hailing",
+      "name": "预约网约车",
+      "sourceType": "official",
+      "entityPath": "transport/ride-hailing"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/community-health.jsonld",
+      "identifier": "creativework:cn:health:community-health",
+      "name": "深圳社区健康服务中心与公共卫生服务",
+      "sourceType": "official",
+      "entityPath": "health/community-health"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/hospitals.jsonld",
+      "identifier": "creativework:cn:health:hospitals",
+      "name": "深圳医院名录与医疗机构查询（含涉外医疗）",
+      "sourceType": "official",
+      "entityPath": "health/hospitals"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/compliance/stay-and-work-validity.jsonld",
+      "identifier": "creativework:cn:compliance:stay-and-work-validity",
+      "name": "在华工作生活需关注的有效期与合规事项",
+      "sourceType": "official",
+      "entityPath": "compliance/stay-and-work-validity"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/safety/emergency-hotlines.jsonld",
+      "identifier": "creativework:cn:safety:emergency-hotlines",
+      "name": "在华工作生活快速获取帮助事项（应急电话）",
+      "sourceType": "official",
+      "entityPath": "safety/emergency-hotlines"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/shenzhen-police-contact-directory.jsonld",
+      "identifier": "creativework:cn:shenzhen-immigration:shenzhen-police-contact-directory",
+      "name": "深圳市公安局各机关单位对外电话及详细地址（含出入境管理支队）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/shenzhen-police-contact-directory"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/shenzhen-foreigner-services.jsonld",
+      "identifier": "creativework:cn:shenzhen-immigration:shenzhen-foreigner-services",
+      "name": "深圳外国人业务入口（网上预约 / 护照报失 / 出生登记 / 临时住宿登记）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/shenzhen-foreigner-services"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/foreigners-multilingual-service-guide.jsonld",
+      "identifier": "creativework:cn:shenzhen-emergency:foreigners-multilingual-service-guide",
+      "name": "深圳发布外籍人士便利化服务全媒体指引",
+      "sourceType": "official",
+      "entityPath": "shenzhen-emergency/foreigners-multilingual-service-guide"
+    }
+  ],
+  "source": "https://www.sz.gov.cn/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.sz.gov.cn/",
+  "documentTitle": "深圳政府在线（外籍人士服务）",
+  "documentTitleEn": "Shenzhen Government Online (Foreigner Services)",
+  "documentIssuers": [
+    "深圳市人民政府办公厅"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府办公厅（《深圳政府在线（外籍人士服务）》 https://www.sz.gov.cn/）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "外国人生活相关条目（支付/通信/住宿/交通/医疗/合规/应急与涉外服务）取自深圳政府在线（https://www.sz.gov.cn/）及各主管部门公开页，逐字转写。"
+  ],
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/",
+      "name": "深圳政府在线（外籍人士服务）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/foreigner-life.jsonld",
+      "name": "外国人深圳生活指南"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

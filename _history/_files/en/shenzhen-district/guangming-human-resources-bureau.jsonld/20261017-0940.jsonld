@@ -1,0 +1,227 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:guangming-human-resources-bureau",
+  "name": "Human Resources Bureau of Guangming District, Shenzhen",
+  "description": "The Human Resources Bureau of Guangming District,Shenzhen is the department of the Guangming District Government in charge of human resources. It comprehensively manages human resources and the human-resources market,promotes the rational flow and effective allocation of human resources,improves the labour-relations coordination mechanism and implements labour inspection and labour and personnel dispute arbitration.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Human Resources Bureau of Guangming District, Shenzhen",
+    "telephone": "0755-88211835",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 408 Guangming Avenue, Guangming Subdistrict, Guangming District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "No. 408 Guangming Avenue, Guangming Subdistrict, Guangming District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "Monday to Friday 9:00-12:00 and 14:00-18:00 (excluding national statutory holidays)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Labour advisory hotline",
+      "value": "0755-88211835; rzjbgs@szgm.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Employment and entrepreneurship policy enquiry",
+      "value": "0755-21389050"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Special hotline for reporting irregularities in employment and entrepreneurship subsidy funds",
+      "value": "0755-88211348; rzjjyk@szgm.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Arbitration filing window",
+      "value": "0755-23421880"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Leadership",
+      "value": "Chen Sikai (Director), Mai Jiongguang (Deputy Director), Liu Xiaoqiang (Deputy Director), Huang Li’e (Deputy Director), Peng Songhua (second-level researcher), Wu Haizhong (Director of the Human Resources Service Centre), Lian Xiuyan (fourth-level researcher)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Internal units",
+      "value": "Office (Legal Affairs Division); Employment Promotion Division; Human Resources Allocation Division; Human Resources Market Division; Labour Management Division; Labour and Personnel Dispute Arbitration Institute; Human Resources Service Centre"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/index",
+  "source": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12275/post_12275169.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12275/post_12275169.html",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Human Resources Bureau of Guangming District, Shenzhen (\"Organisational Information of the Human Resources Bureau of Guangming District\", https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12275/post_12275169.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official original text.",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Notice on the Release of the Work Plan for the Instrument and Meter Manufacturing Worker (General Sensor Assembly, Commissioning and Comprehensive Performance Testing) Event of the 6th Guangming District Vocational Skills Competition of the 2026 Shenzhen Skills Competition",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/13/13010/post_13010268.html",
+      "datePublished": "2026-10-08"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Public Notice of the Human Resources Bureau of Guangming District on Units That Have Lawfully Obtained Labour Dispatch Business Licences (Including Filings)",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/13/13006/post_13006021.html",
+      "datePublished": "2026-09-30"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Public Notice of the Human Resources Bureau of Guangming District on Units That Have Lawfully Obtained Human Resources Service Licences (Including Filings)",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/13/13006/post_13006030.html",
+      "datePublished": "2026-09-30"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Public Notice of the Human Resources Bureau of Guangming District on the List of Private Vocational Training Institutions That Have Lawfully Registered and Filed and Those Included in the Business Anomaly List",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/13/13006/post_13006047.html",
+      "datePublished": "2026-09-30"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Notice on Registration for and Postponement of the Additive Manufacturing Equipment Operator (Precision 3D Printing and Moulding Equipment Operation) Event of the 6th Guangming District Vocational Skills Competition of the 2026 Shenzhen Skills Competition",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/13/13003/post_13003374.html",
+      "datePublished": "2026-09-29"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Notice of the Human Resources Bureau of Guangming District, Shenzhen, on the Application and Selection of \"Outstanding Engineers\" of Guangming District in 2026",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12997/post_12997053.html",
+      "datePublished": "2026-09-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Announcement on the Response and Hearing of Case No. 730 [2026] of the Shenguang Labour and Personnel Arbitration (Fenghuang): Lai Zeqin v. Shenzhen Jiaxing Clean Technology Co., Ltd.",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994196.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Announcement on the Response and Hearing of Case No. 750 [2026] of the Shenguang Labour and Personnel Arbitration (Fenghuang): He Qi v. Shenzhen Yongsheng Car Rental Co., Ltd.",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994206.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Announcement on the Response and Hearing of Case No. 752 [2026] of the Shenguang Labour and Personnel Arbitration (Fenghuang): Deng Xiaoping v. Shenzhen Shuoshi Technology Co., Ltd.",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994208.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Announcement of the Arbitral Award of Case No. 918 [2025] of the Shenguang Labour and Personnel Arbitration (Gongming): Xia Qikun v. Shenzhen Yifengxin Technology Co., Ltd.",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994210.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Announcement on the Response and Hearing of Case No. 529 [2026] of the Shenguang Labour and Personnel Arbitration (Gongming): Zhi Dandan v. Shenzhen Qiyue Education and Culture Development Co., Ltd.",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994214.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Announcement of the Arbitral Award of Case No. 273 [2026] of the Shenguang Labour and Personnel Arbitration (Guangming): Chang Chen v. Huizhou Yunlu Technology Co., Ltd.",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994218.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Announcement of the Arbitration Decision of Case No. 550 [2026] of the Shenguang Labour and Personnel Arbitration (Matian): Yi Daping v. Shenzhen Aidexi Technology Co., Ltd.",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994220.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Announcement of the Arbitral Award of Case No. 642 [2026] of the Shenguang Labour and Personnel Arbitration (Matian): Zhao Zelong v. Shenzhen Zhengde Warehousing and Logistics Co., Ltd.",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994248.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Announcement of the Arbitral Award of Case No. 648 [2026] of the Shenguang Labour and Personnel Arbitration (Matian): Hu Shuiqiang v. Shenzhen Putesi Technology Co., Ltd.",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994250.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Announcement of the Arbitral Award of Case No. 668 [2026] of the Shenguang Labour and Personnel Arbitration (Matian): Liao Te v. Jingchu Yuxia Restaurant of Guangming District, Shenzhen (sole proprietorship)",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994253.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Announcement of the Arbitral Award of Case No. 669 [2026] of the Shenguang Labour and Personnel Arbitration (Matian): Wu Jin v. Jingchu Yuxia Restaurant of Guangming District, Shenzhen (sole proprietorship)",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994255.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Announcement of the Arbitral Award of Case No. 670 [2026] of the Shenguang Labour and Personnel Arbitration (Matian): Liu Haiyan v. Jingchu Yuxia Restaurant of Guangming District, Shenzhen (sole proprietorship)",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994259.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Announcement of the Arbitral Award of Case No. 671 [2026] of the Shenguang Labour and Personnel Arbitration (Matian): Wang Yanqing v. Shenzhen Danderui Electric Co., Ltd.",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994263.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Announcement on the Response and Hearing of Case No. 824 [2026] of the Shenguang Labour and Personnel Arbitration (Matian): Dai Dongyun v. Shenzhen Hongya Decoration Engineering Co., Ltd.",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994267.html",
+      "datePublished": "2026-09-22"
+    }
+  ],
+  "notes": [
+    "Organisational name, office address, office hours, contact details, functions, internal units and leadership are taken verbatim from the bureau’s official organisation pages (including its internal-units and leadership pages) and organisation-information page."
+  ],
+  "alternateName": "深圳市光明区人力资源局",
+  "documentTitle": "Organisational Information of the Human Resources Bureau of Guangming District",
+  "documentTitleEn": "Organisational Information of the Human Resources Bureau of Guangming District",
+  "isBasedOn": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12275/post_12275169.html",
+  "datePublishedBasis": "not-stated"
+}

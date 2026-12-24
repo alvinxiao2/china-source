@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:psq-zwgk",
+  "name": "深圳市坪山区政务公开",
+  "alternateName": "Government Information Disclosure of Pingshan District, Shenzhen",
+  "description": "深圳市坪山区政务公开涵盖政府信息公开、政务“五公开”与重点领域信息公开。政府信息公开包括领导成员、政府信息公开目录、政府信息公开指南、主动公开基本目录、政府信息公开制度文件、政府信息公开年报、政府信息依申请公开、政府工作报告、政府采购、常务会议等。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市坪山区人民政府"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "公开专栏",
+      "value": "政府公报、坪山区政务公开事项标准目录、政策解读、“双随机、一公开”、数据开放、数据发布"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "政府信息公开",
+      "value": "领导成员、政府信息公开目录、指南、主动公开基本目录、制度文件、年报、依申请公开、政府工作报告、政府采购、常务会议"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "政务五公开",
+      "value": "决策公开、执行公开、管理公开、服务公开、结果公开"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "重点领域信息公开",
+      "value": "财政资金、环境保护、保障性住房、公共企事业单位、安全生产、价格和收费、就业创业信息、民政信息、乡村振兴、食品药品安全、审批改革、重大建设项目、审计信息、应急管理、公安服务信息、城市更新和土地整备、助企纾困、养老服务、义务教育"
+    }
+  ],
+  "source": "https://www.szpsq.gov.cn/zwgk/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szpsq.gov.cn/zwgk/index.html",
+  "documentTitle": "政务公开-坪山区人民政府",
+  "documentTitleEn": "Government Information Disclosure - Pingshan District People's Government",
+  "documentIssuers": [
+    "中共深圳市坪山区委办公室（深圳市坪山区人民政府办公室、深圳市坪山区外事局、深圳市坪山区档案局）"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中共深圳市坪山区委办公室（深圳市坪山区人民政府办公室、深圳市坪山区外事局、深圳市坪山区档案局）（《政务公开-坪山区人民政府》 https://www.szpsq.gov.cn/zwgk/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "公开专栏、政府信息公开、政务五公开与重点领域信息公开事项名称取自坪山区政府「政务公开」页，逐字转写。"
+  ],
+  "isBasedOn": "https://www.szpsq.gov.cn/zwgk/index.html",
+  "datePublishedBasis": "not-stated"
+}

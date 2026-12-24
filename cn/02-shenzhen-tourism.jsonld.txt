@@ -1,0 +1,556 @@
+{
+  "@context": "https://schema.org",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "sourceLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:scene:02-shenzhen-tourism",
+  "name": "深圳旅游",
+  "documentTitle": "深圳旅游",
+  "alternateName": "Shenzhen Tourism",
+  "description": "深圳旅游以「山海连城」为底色：A 级景区、博物馆/美术馆/图书馆/文化馆等公共文化场馆、非遗与文物保护单位、主题公园与滨海绿道、工业旅游与特色线路构成本地文旅供给；交通（地铁/口岸）与住宿支付是入境游客的配套。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市"
+  },
+  "aggregationNote": "本页为场景聚合层草案：只引用既有实体（hasPart / @id 指向实体 URL），不重写实体内容；实体原文以官方来源为准。",
+  "sourceTypeDefinition": {
+    "official": "政府/官方机构（.gov.cn 及党宣指导的官方门户）发布",
+    "corporate": "企业自行发布（引用时须写「该企业称……」）",
+    "thirdParty": "第三方非官方来源（默认不收）"
+  },
+  "sourceTypeSummary": {
+    "official": 60,
+    "corporate": 0,
+    "thirdParty": 0
+  },
+  "numberOfItems": 60,
+  "hasPart": [
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/a-level-scenic-spots.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:a-level-scenic-spots",
+      "name": "深圳市 A 级旅游景区一览表",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/a-level-scenic-spots"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/antoushan-culture-center.jsonld",
+      "identifier": "place:cn:culture-tourism:antoushan-culture-center",
+      "name": "安托山公共文化中心",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/antoushan-culture-center"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/art-galleries-shenzhen.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:art-galleries-shenzhen",
+      "name": "深圳市美术馆一览表",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/art-galleries-shenzhen"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/autumn-tours-24.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:autumn-tours-24",
+      "name": "“深圳秋日心动”六大主题 24 条城市文旅参访线路",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/autumn-tours-24"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/cultural-industry-parks-shenzhen.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:cultural-industry-parks-shenzhen",
+      "name": "深圳市市级文化产业园区一览表",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/cultural-industry-parks-shenzhen"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/culture-centers-shenzhen.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:culture-centers-shenzhen",
+      "name": "深圳市文化馆一览表",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/culture-centers-shenzhen"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/dameisha-xiaomeisha-eco-tourism-guide.jsonld",
+      "identifier": "creativework:cn:culture-tourism:dameisha-xiaomeisha-eco-tourism-guide",
+      "name": "《大小梅沙生态旅游导引手册》",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/dameisha-xiaomeisha-eco-tourism-guide"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/dananshan-park.jsonld",
+      "identifier": "place:cn:culture-tourism:dananshan-park",
+      "name": "大南山公园",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/dananshan-park"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/dashahe-eco-corridor.jsonld",
+      "identifier": "place:cn:culture-tourism:dashahe-eco-corridor",
+      "name": "大沙河生态长廊",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/dashahe-eco-corridor"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/dongshan-luzui-tourism-area.jsonld",
+      "identifier": "place:cn:culture-tourism:dongshan-luzui-tourism-area",
+      "name": "东山鹿嘴旅游区",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/dongshan-luzui-tourism-area"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/foreign-invested-travel-agencies.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:foreign-invested-travel-agencies",
+      "name": "深圳市外资旅行社一览表",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/foreign-invested-travel-agencies"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/foreign-visitor-service-center.jsonld",
+      "identifier": "howto:cn:culture-tourism:foreign-visitor-service-center",
+      "name": "境外来宾一站式综合服务中心（深圳机场 / 深圳湾口岸）",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/foreign-visitor-service-center"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/foreigner-guide-shenzhen.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:foreigner-guide-shenzhen",
+      "name": "《外籍人士服务手册》Foreigner's Guide to Shenzhen",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/foreigner-guide-shenzhen"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/futian-cbd-noon-concerts.jsonld",
+      "identifier": "creativework:cn:culture-tourism:futian-cbd-noon-concerts",
+      "name": "福田CBD午间音乐会",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/futian-cbd-noon-concerts"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/futian-cultural-venues-list.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:futian-cultural-venues-list",
+      "name": "福田区主要文化场馆名录",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/futian-cultural-venues-list"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/futian-embedded-cultural-spaces.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:futian-embedded-cultural-spaces",
+      "name": "福田区嵌入式新型公共文体空间名单（2025年新增30个）",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/futian-embedded-cultural-spaces"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/futian-heritage-themed-hall.jsonld",
+      "identifier": "place:cn:culture-tourism:futian-heritage-themed-hall",
+      "name": "福田文体中心·非遗主题馆",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/futian-heritage-themed-hall"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/futian-music-themed-hall.jsonld",
+      "identifier": "place:cn:culture-tourism:futian-music-themed-hall",
+      "name": "福田文体中心·音乐主题馆",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/futian-music-themed-hall"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/futian-shared-spaces.jsonld",
+      "identifier": "howto:cn:culture-tourism:futian-shared-spaces",
+      "name": "福田“市民共享空间”申请指南",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/futian-shared-spaces"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/futian-swimming-pool.jsonld",
+      "identifier": "place:cn:culture-tourism:futian-swimming-pool",
+      "name": "福田机关游泳场",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/futian-swimming-pool"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/global-tourism-destination-city.jsonld",
+      "identifier": "creativework:cn:culture-tourism:global-tourism-destination-city",
+      "name": "深圳加快打造世界级观光旅游和休闲度假目的地城市",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/global-tourism-destination-city"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/heritage-sites-shenzhen.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:heritage-sites-shenzhen",
+      "name": "深圳市市级以上文物保护单位名录一览表",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/heritage-sites-shenzhen"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/hotel-departure-tax-refund.jsonld",
+      "identifier": "howto:cn:culture-tourism:hotel-departure-tax-refund",
+      "name": "境外旅客酒店场景离境退税（即买即退）",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/hotel-departure-tax-refund"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/huaqiangbei-shopping-guide.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:huaqiangbei-shopping-guide",
+      "name": "华强北购物指南：中国电子第一街淘货攻略",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/huaqiangbei-shopping-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/industrial-tourism-resource-points.jsonld",
+      "identifier": "creativework:cn:culture-tourism:industrial-tourism-resource-points",
+      "name": "深圳市工业旅游资源点（省级 39 家、市级示范点 8 家）",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/industrial-tourism-resource-points"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/intangible-heritage-shenzhen.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:intangible-heritage-shenzhen",
+      "name": "深圳市非物质文化遗产一览表",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/intangible-heritage-shenzhen"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/lianhuashan-grass-music-festival.jsonld",
+      "identifier": "howto:cn:culture-tourism:lianhuashan-grass-music-festival",
+      "name": "莲花山草地音乐节门票预约",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/lianhuashan-grass-music-festival"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/libraries-shenzhen.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:libraries-shenzhen",
+      "name": "深圳市图书馆一览表",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/libraries-shenzhen"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/lixiang-park.jsonld",
+      "identifier": "place:cn:culture-tourism:lixiang-park",
+      "name": "荔香公园",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/lixiang-park"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/miracles-shenzhen-routes.jsonld",
+      "identifier": "creativework:cn:culture-tourism:miracles-shenzhen-routes",
+      "name": "“奇迹深圳”参访线平台",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/miracles-shenzhen-routes"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/museums-shenzhen.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:museums-shenzhen",
+      "name": "深圳市博物馆一览表",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/museums-shenzhen"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/nanshan-camping-sites.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:nanshan-camping-sites",
+      "name": "南山区免费露营地",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/nanshan-camping-sites"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/nanshan-coastal-cycling-routes.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:nanshan-coastal-cycling-routes",
+      "name": "南山区（蛇口）3条滨海骑行路线",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/nanshan-coastal-cycling-routes"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/national-fitness-day.jsonld",
+      "identifier": "howto:cn:culture-tourism:national-fitness-day",
+      "name": "深圳市“全民健身日”系列活动与场馆惠民开放",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/national-fitness-day"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/outbound-travel-agencies.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:outbound-travel-agencies",
+      "name": "深圳市出境旅游旅行社一览表",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/outbound-travel-agencies"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/park-parking-reservation.jsonld",
+      "identifier": "howto:cn:culture-tourism:park-parking-reservation",
+      "name": "深圳公园线上预约停车服务指引",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/park-parking-reservation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/play-pengcheng-inbound-routes.jsonld",
+      "identifier": "creativework:cn:culture-tourism:play-pengcheng-inbound-routes",
+      "name": "《“玩转鹏城”入境游深精品线路》",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/play-pengcheng-inbound-routes"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/public-sports-venues.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:public-sports-venues",
+      "name": "深圳市公共体育场馆与健身场地设施名录",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/public-sports-venues"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/qianhai-snow-world.jsonld",
+      "identifier": "place:cn:culture-tourism:qianhai-snow-world",
+      "name": "前海冰雪世界",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/qianhai-snow-world"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/qianhai-stone-park.jsonld",
+      "identifier": "place:cn:culture-tourism:qianhai-stone-park",
+      "name": "前海石公园",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/qianhai-stone-park"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/shenzhen-bay-park.jsonld",
+      "identifier": "place:cn:culture-tourism:shenzhen-bay-park",
+      "name": "深圳湾公园",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/shenzhen-bay-park"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/shenzhen-talent-park.jsonld",
+      "identifier": "place:cn:culture-tourism:shenzhen-talent-park",
+      "name": "深圳人才公园",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/shenzhen-talent-park"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/star-hotels-shenzhen.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:star-hotels-shenzhen",
+      "name": "深圳市星级酒店一览表",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/star-hotels-shenzhen"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/taizi-bay-coastline-park.jsonld",
+      "identifier": "place:cn:culture-tourism:taizi-bay-coastline-park",
+      "name": "太子湾滨海岸线公园",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/taizi-bay-coastline-park"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/tanglangshan-park.jsonld",
+      "identifier": "place:cn:culture-tourism:tanglangshan-park",
+      "name": "塘朗山郊野公园",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/tanglangshan-park"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/travel-agencies-shenzhen.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:travel-agencies-shenzhen",
+      "name": "深圳市旅行社一览表",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/travel-agencies-shenzhen"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/travel-agency-approval.jsonld",
+      "identifier": "howto:cn:culture-tourism:travel-agency-approval",
+      "name": "办理经营境内和入境旅游业务旅行社设立审批",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/travel-agency-approval"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/visitor-centers-shenzhen.jsonld",
+      "identifier": "itemlist:cn:culture-tourism:visitor-centers-shenzhen",
+      "name": "深圳游客中心一览表",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/visitor-centers-shenzhen"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/wtl-2025-work-priorities.jsonld",
+      "identifier": "creativework:cn:culture-tourism:wtl-2025-work-priorities",
+      "name": "深圳市文化广电旅游体育局2025年工作要点",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/wtl-2025-work-priorities"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/xiaonanshan-park.jsonld",
+      "identifier": "place:cn:culture-tourism:xiaonanshan-park",
+      "name": "小南山公园",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/xiaonanshan-park"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/xichong-international-dark-sky-community.jsonld",
+      "identifier": "place:cn:culture-tourism:xichong-international-dark-sky-community",
+      "name": "西涌国际暗夜社区",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/xichong-international-dark-sky-community"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/xili-lake-greenway.jsonld",
+      "identifier": "place:cn:culture-tourism:xili-lake-greenway",
+      "name": "环西丽湖绿道（碧道）",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/xili-lake-greenway"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/yangtaishan-forest-park.jsonld",
+      "identifier": "place:cn:culture-tourism:yangtaishan-forest-park",
+      "name": "阳台山森林公园",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/yangtaishan-forest-park"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/yue-style-new-trends-shenzhen-17.jsonld",
+      "identifier": "creativework:cn:culture-tourism:yue-style-new-trends-shenzhen-17",
+      "name": "第四批“粤式新潮流”广东文旅消费新业态热门场景（深圳入选 17 个）",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/yue-style-new-trends-shenzhen-17"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/zhongshan-park-nanshan.jsonld",
+      "identifier": "place:cn:culture-tourism:zhongshan-park-nanshan",
+      "name": "中山公园（南山）",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/zhongshan-park-nanshan"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/zijingshequ-library.jsonld",
+      "identifier": "place:cn:culture-tourism:zijingshequ-library",
+      "name": "紫荆社区图书馆",
+      "sourceType": "official",
+      "entityPath": "culture-tourism/zijingshequ-library"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/metro.jsonld",
+      "identifier": "howto:cn:transport:metro",
+      "name": "乘坐地铁",
+      "sourceType": "official",
+      "entityPath": "transport/metro"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/port-crossing.jsonld",
+      "identifier": "itemlist:cn:transport:port-crossing",
+      "name": "深圳口岸通关",
+      "sourceType": "official",
+      "entityPath": "transport/port-crossing"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/stay/hotel-booking.jsonld",
+      "identifier": "howto:cn:stay:hotel-booking",
+      "name": "酒店预订与入住登记",
+      "sourceType": "official",
+      "entityPath": "stay/hotel-booking"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/payment/foreign-card-binding.jsonld",
+      "identifier": "howto:cn:payment:foreign-card-binding",
+      "name": "境外银行卡绑定移动支付",
+      "sourceType": "official",
+      "entityPath": "payment/foreign-card-binding"
+    }
+  ],
+  "hasPartOf": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市"
+  },
+  "isBasedOn": "https://alvinxiao2.github.io/china-source/cn/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "attribution": "数据来源：各实体条目的官方来源（见各实体 @id 页面的 source 字段）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n本页为聚合草案，非官方发布，以官方原文为准。\n\n本项目自产内容（结构化、整理、翻译）依 CC BY 4.0 授权；所引官方原文与摘录不纳入本授权，版权归原发布方。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "本聚合层为 T16 草案，不落生产、不生成 HTML。",
+    "引用实体 60 条；sourceType 均来自实体 source 域名判定。"
+  ],
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "keywords": [
+    "туризм в Шэньчжэне",
+    "turismo en Shenzhen",
+    "السياحة في شنتشن",
+    "Shenzhen Tourism"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "itemlist:cn:culture-tourism:a-level-scenic-spots"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/02-shenzhen-tourism.jsonld",
+      "name": "深圳旅游"
+    }
+  ],
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

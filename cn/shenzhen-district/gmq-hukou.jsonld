@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:gmq-hukou",
+  "name": "光明区户口办理",
+  "alternateName": "Household registration processing in Guangming District",
+  "description": "深圳市光明区户政（户口）业务办事指引。办理须知涵盖刑满释放、随军家属、户籍人口信息查询、应届毕业生接收（个人申办）、外地户口居民，以及港澳台/华侨人士/外国人等情形；并提供政策法规与常见问题。户政电话：0755-84465000（户政咨询请拨 0755-84465000）；投诉电话：0755-12345。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市公安局光明分局",
+    "telephone": "0755-84465000"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "户政电话",
+      "value": "0755-84465000"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办理须知",
+      "value": "刑满释放、随军家属、户籍人口信息查询、应届毕业生接收（个人申办）、外地户口居民、港澳台/华侨人士/外国人"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "相关服务",
+      "value": "深圳市公安局网上服务窗口、光明公安分局户政业务窗口、办理户政业务全流程"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "投诉电话",
+      "value": "0755-12345"
+    }
+  ],
+  "source": "https://www.szgm.gov.cn/132100/135232/544144/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szgm.gov.cn/132100/135232/544144/index.html",
+  "documentTitle": "户口办理",
+  "documentTitleEn": "Household Registration (Hukou) Processing",
+  "documentIssuers": [
+    "深圳市光明区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市光明区人民政府办公室（《户口办理》 https://www.szgm.gov.cn/132100/135232/544144/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "办理须知事项、户政电话与相关服务取自官方「户口办理」专题页，逐字转写。"
+  ],
+  "isBasedOn": "https://www.szgm.gov.cn/132100/135232/544144/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szgm.gov.cn/132100/135232/544144/index.html",
+      "name": "户口办理"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/gmq-hukou.jsonld",
+      "name": "光明区户口办理"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

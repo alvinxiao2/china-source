@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:scenic-hongzhao-jiulongwan",
+  "name": "Hongzhao Jiulongwan Eco-Tourism Area (AAAA)",
+  "alternateName": "红召九龙湾生态旅游区(AAAA)",
+  "description": "The national 4A-level Hongzhao Jiulongwan Eco-Tourism Area is located in the northwest of Zhuozi County, Ulanqab, on a branch range of the Daqing Mountains and in the hinterland of the Daqing Mountain National Nature Reserve.The area is 15 km long, about 7 km wide and about 100 square kilometres in total, with vegetation coverage of over 80%.",
+  "text": [
+    "In the northwest of Zhuozi County, Ulanqab, there is a fine place set against dense forests and screened by cliffs, dotted with clear pools and shallow streams, flowing springs and waterfalls and rare flowers and grasses: this is the national 4A-level Hongzhao Jiulongwan Eco-Tourism Area.",
+    "The Jiulongwan scenic area, 30 km west of Hohhot, is 15 km long, about 7 km wide and about 100 square kilometres in total; it belongs to a branch range of the Daqing Mountains and gets its name because its magnificent, perilous, winding terrain looks from the air like nine giant dragons lying across the Daqing Mountains."
+  ],
+  "datePublished": "2025-09-08",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/jqjd/1909937.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/jqjd/1909937.html",
+  "documentTitle": "红召九龙湾生态旅游区(AAAA)",
+  "documentTitleEn": "Hongzhao Jiulongwan Eco-Tourism Area (AAAA)",
+  "documentIssuers": [
+    "Zhuozi County Government Website"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Zhuozi County Government Website (\"红召九龙湾生态旅游区(AAAA)\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "地处大青山国家级自然保护区腹地",
+      "anchor": "地处大青山国家级自然保护区腹地"
+    },
+    {
+      "fact": "总面积约100平方公里",
+      "anchor": "总面积约100平方公里"
+    },
+    {
+      "fact": "被誉为“塞外小桂林”",
+      "anchor": "被誉为“塞外小桂林”"
+    }
+  ],
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/jqjd/1909937.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/jqjd/1909937.html",
+      "name": "红召九龙湾生态旅游区(AAAA)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/scenic-hongzhao-jiulongwan.jsonld",
+      "name": "Hongzhao Jiulongwan Eco-Tourism Area (AAAA)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

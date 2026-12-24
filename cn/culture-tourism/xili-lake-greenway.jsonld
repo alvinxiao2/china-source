@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:xili-lake-greenway",
+  "name": "环西丽湖绿道（碧道）",
+  "description": "环西丽湖绿道（碧道）于2025年2月22日全线贯通开放，主线总长约16.2公里，平缓环绕西丽湖，以湖为心、以环串点，形成“一环九景”的空间格局，融合“山、水、林、田、村”多样景观。作为深圳首条“绿道+碧道”合一的生态廊道，“九景”分别为：问山叠水、水漾起笔、书卷丽川、白芒拓印、萤灯碧苑、稻香尺案、写意三河、横塘垂砚、悦动大磡。",
+  "address": "南山区西丽街道环西丽湖绿道（碧道）",
+  "openingHours": "每日6:00-22:00",
+  "source": "https://www.szns.gov.cn/mlns/stns/lc/ldbd/content/post_12599272.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/lc/ldbd/content/post_12599272.html",
+  "documentTitle": "环西丽湖绿道（碧道）",
+  "documentTitleEn": "Xili Lake Greenway (Blueway)",
+  "documentIssuers": [
+    "创新南山",
+    "打卡深圳湾",
+    "蛇口消息报"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "交通指引：深圳野生动物园旁西丽湖站B口；或导航至“白芒拓印”驿站。门票信息：免费，免预约。注意事项：周末及节假日，共享单车谢绝进入。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：创新南山、打卡深圳湾、蛇口消息报（《环西丽湖绿道（碧道）》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/lc/ldbd/content/post_12599272.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szns.gov.cn/mlns/stns/lc/ldbd/content/post_12599272.html",
+      "name": "环西丽湖绿道（碧道）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/xili-lake-greenway.jsonld",
+      "name": "环西丽湖绿道（碧道）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

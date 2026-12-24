@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenyang-profile:economy",
+  "name": "Shenyang Economy and Industries",
+  "alternateName": "沈阳经济与产业",
+  "description": "The Shenyang government portal home page reports county economy and cross-border trade. Xinmin City ranked second among the top 20 in the 2026 Northeast Revitalisation City (District and County) Business Environment Evaluation, and the cross-border e-commerce transaction volume of Hunnan District exceeded 0.5 billion yuan. The portal also published policy documents including the Measures for the Administration of Whole-Region Land Comprehensive Improvement in Shenyang and the decision to amend the Measures for the Administration of Outdoor Advertising Settings in Shenyang.",
+  "text": [
+    "Xinmin City ranked second among the top 20 in the 2026 Northeast Revitalisation City (District and County) Business Environment Evaluation; Hunnan District's cross-border e-commerce transaction volume exceeded 0.5 billion yuan.",
+    "Notice of the Shenyang Municipal People's Government Office on issuing the Measures for the Administration of Whole-Region Land Comprehensive Improvement in Shenyang; decision of the Shenyang Municipal People's Government on amending the Measures for the Administration of Outdoor Advertising Settings in Shenyang."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.shenyang.gov.cn/",
+  "sourceEn": "https://www.shenyang.gov.cn/",
+  "isBasedOn": "https://www.shenyang.gov.cn/",
+  "documentTitle": "沈阳市人民政府网 首页 百姓关注",
+  "documentTitleEn": "Shenyang Municipal Government Portal Home — Public Focus",
+  "documentIssuers": [
+    "沈阳市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：沈阳市人民政府（《沈阳市人民政府网 首页 百姓关注》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.shenyang.gov.cn/",
+      "name": "沈阳市人民政府网 首页 百姓关注"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenyang-profile/economy.jsonld",
+      "name": "Shenyang Economy and Industries"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

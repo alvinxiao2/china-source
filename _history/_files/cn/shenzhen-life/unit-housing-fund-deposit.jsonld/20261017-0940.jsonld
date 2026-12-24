@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:shenzhen-life:unit-housing-fund-deposit",
+  "name": "单位如何缴存住房公积金（深圳市住房和建设局）",
+  "alternateName": "How Units Deposit Housing Provident Fund",
+  "description": "深圳市住房和建设局“专题—单位缴存”栏目页，面向单位办理住房公积金缴存业务，梳理九大高频单位缴存业务：单位缴存登记、新增专办员注册登记、专办员解除关联、个人账户设立、同城转移、缴存基数调整、缴存比例调整、少缴补缴、降低缴存比例、缓缴。",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "单位缴存登记：依据国务院《住房公积金管理条例》，以及《深圳市住房公积金管理办法》《深圳市住房公积金缴存管理规定》，国家机关、事业单位、企业、社会服务机构（原民办非企业单位）和社会团体应当自设立之日起30日内办理住房公积金缴存登记，即开设住房公积金单位账户。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "新增专办员注册登记：单位应指定专人担任单位住房公积金专办员，专办员通过办理本业务关联单位住房公积金账户。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "专办员解除关联：单位专办员若离职或转岗的，须及时解除与单位住房公积金账户的关联。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "个人账户设立：单位须依法依规，及时为在职职工办理个人账户设立业务，合规缴存住房公积金。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "同城转移：将职工个人账户从本市其他单位账户或集中封存户转移到本单位账户下。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "缴存基数调整：每个住房公积金年度内（每年7月1日至次年6月30日），单位应按规定为职工调整一次缴存基数；住房公积金缴存基数为职工上一年度的月平均工资。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "缴存比例调整：单位缴存比例在5%至12%之间确定；职工可在单位缴存比例的基础上自愿申请提高个人缴存比例，调整后的个人缴存比例最高不超过12%；缴存比例取1%的整数倍。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "少缴补缴：单位按规定为职工个人账户补缴欠缴、少缴的住房公积金。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "降低缴存比例、缓缴：单位亏损满一年，缴存住房公积金确有困难的，经本单位职工代表大会或者工会讨论通过，并形成决议在单位内部公示后，经公积金中心审批同意，可以降低缴存比例至1%-4%或缓缴住房公积金；一次申请期限不超过24个月。"
+    }
+  ],
+  "supply": [
+    {
+      "@type": "HowToSupply",
+      "name": "住房公积金单位缴存登记及专办员注册确认表；住房公积金委托收款协议；法定代表人（负责人）有效身份证明文件；单位设立证明材料等。"
+    },
+    {
+      "@type": "HowToSupply",
+      "name": "各业务对应的确认表（如住房公积金个人账户设立确认表、同城转移确认表、缴存比例或基数调整确认表等）及申请人身份证件。"
+    }
+  ],
+  "totalTime": "官方原文未列明，建议以官方平台实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以官方平台实时信息为准",
+  "source": "https://zjj.sz.gov.cn/xxgk/ztzl/dwjc/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://zjj.sz.gov.cn/xxgk/ztzl/dwjc/",
+  "documentTitle": "单位如何缴存住房公积金",
+  "documentTitleEn": "How Units Deposit Housing Provident Fund",
+  "documentIssuers": [
+    "深圳市住房和建设局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市住房和建设局（《单位如何缴存住房公积金》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页为深圳市住房和建设局“专题—单位缴存”栏目页；页面未标注发布/更新日期。",
+    "九大高频业务及其业务说明照源页转写；各业务线上/线下办理渠道与材料清单详见源页。",
+    "服务热线 0755-12329（照源页逐字）。"
+  ],
+  "isBasedOn": "https://zjj.sz.gov.cn/xxgk/ztzl/dwjc/",
+  "datePublishedBasis": "not-stated"
+}

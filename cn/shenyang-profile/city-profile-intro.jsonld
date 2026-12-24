@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenyang-profile:city-profile-intro",
+  "name": "沈阳市情概况",
+  "alternateName": "Shenyang Overview",
+  "description": "沈阳市政府门户首页展示城市治理与政务信息。沈阳持续擦亮“放心消费在沈阳”城市品牌，沈阳市城管执法局环境体验官专班以民智赋能城市精细化治理。门户发布2026年第14号、第13号干部任前公示，并公布沈阳市人大常委会决定任免名单等政府信息。",
+  "text": [
+    "深耕权益保护 优化消费环境——持续擦亮“放心消费在沈阳”城市品牌 沈阳市城管执法局环境体验官专班以民智赋能城市精细化治理",
+    "干部任前公示（2026年 第14号） 干部任前公示（2026年 第13号） 沈阳市人民代表大会常务委员会决定任免名单"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.shenyang.gov.cn/",
+  "sourceEn": "https://www.shenyang.gov.cn/",
+  "isBasedOn": "https://www.shenyang.gov.cn/",
+  "documentTitle": "沈阳市人民政府网 首页",
+  "documentTitleEn": "Shenyang Municipal People's Government Portal Home",
+  "documentIssuers": [
+    "沈阳市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：沈阳市人民政府（《沈阳市人民政府网 首页》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.shenyang.gov.cn/",
+      "name": "沈阳市人民政府网 首页"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenyang-profile/city-profile-intro.jsonld",
+      "name": "沈阳市情概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

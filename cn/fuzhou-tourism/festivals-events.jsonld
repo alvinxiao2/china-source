@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:fuzhou-tourism:festivals-events",
+  "name": "福州节庆活动",
+  "alternateName": "Fuzhou Festivals and Events",
+  "description": "福州市政府报道，“有福之州·全民惠游”2025福州文旅消费季启动，主题活动于4月24日至26日在上下杭历史文化街区举行；2024年全市旅游接待人数超1.28亿人次，游客旅游总花费达1186.25亿元，分别增长13.6%和20.6%。",
+  "text": [
+    "由福州市文旅局、台江区人民政府主办的主题活动4月24日至26日在上下杭历史文化街区举行。",
+    "全年旅游接待人数超1.28亿人次，游客旅游总花费达1186.25亿元，分别比上年同期增长13.6%、20.6%，成为拉动全市经济增长、促进就业、刺激消费市场的新动能、新引擎。"
+  ],
+  "datePublished": "2025-04-25",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202504/t20250425_5009940.htm",
+  "sourceEn": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202504/t20250425_5009940.htm",
+  "isBasedOn": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202504/t20250425_5009940.htm",
+  "documentTitle": "来有福之州 享全民“惠”游",
+  "documentTitleEn": "Come to Fuzhou and Enjoy a 'Beneficial' Tour for All",
+  "documentIssuers": [
+    "福州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：福州市人民政府（《来有福之州 享全民“惠”游》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.fuzhou.gov.cn/zwgk/gzdt/rcyw/202504/t20250425_5009940.htm",
+      "name": "来有福之州 享全民“惠”游"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/fuzhou-tourism/festivals-events.jsonld",
+      "name": "福州节庆活动"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

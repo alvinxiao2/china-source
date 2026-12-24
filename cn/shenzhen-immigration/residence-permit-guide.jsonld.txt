@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:shenzhen-immigration:residence-permit-guide",
+  "name": "外国人居留证件签发、延期、换发、补发服务指南",
+  "description": "国家移民管理局《外国人居留证件签发、延期、换发、补发服务指南》。适用范围：申请外国人居留证件。审批依据：《中华人民共和国出境入境管理法》《中华人民共和国外国人入境出境管理条例》。申请条件：外国人入境后因非外交、公务事由需要在中国境内居留的，可申请居留证件签发、延期、换发、补发；",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "申请：外国人申请居留证件以及延期、换发、补发，应当由本人到公安机关出入境管理机构办理；属国家需要的高层次人才和急需紧缺专门人才，以及未满 16 周岁或已满 60 周岁、因疾病等行动不便的，可由邀请单位或者个人、申请人的亲属、有关专门服务机构代为申请。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "受理：应做到材料一次收清、内容一次审清；符合受理条件的受理并出具受理回执，受理回执有效期自受理之日起不超过 15 个工作日；材料不完备的一次性告知需履行的手续和补正材料。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "审核：通过面谈、电话询问、实地调查等方式核实申请事由真实性，审核确认申请人为外国国籍；无正当理由未在约定时间内接受面谈的，可依法不予签发。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "决定：符合条件、标准的，决定机构作出准予行政许可决定，签发相应类别的居留证件。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "办结时限：受理回执有效期自受理之日起不超过 15 个工作日。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "结果送达：批准签发的外国人居留证件，需由申请人本人持受理回执前往公安机关出入境管理机构现场领取。"
+    }
+  ],
+  "evidence": [
+    {
+      "fact": "适用范围为申请外国人居留证件",
+      "anchor": "本指南适用于申请外国人居留证件。"
+    },
+    {
+      "fact": "受理机构为国家移民管理局委托的地级市（含直辖市所辖区县）以上公安机关出入境管理机构",
+      "anchor": "国家移民管理局委托地级市（含直辖市所辖区县）以上公安机关出入境管理机构受理外国人居留证件。"
+    },
+    {
+      "fact": "外国人入境后因非外交、公务事由需要在中国境内居留的，可申请居留证件签发、延期、换发和补发",
+      "anchor": "外国人入境后，因非外交、公务事由需要在中国境内居留的，可以按照规定向公安机关出入境管理机构申请居留证件的签发、延期、换发和补发。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "有效护照或者其他国际旅行证件"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "填写完整的外国人签证证件申请表"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "符合《出入境证件相片照相指引》标准的照片一张"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "与申请事由相关的证明材料"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "有效期 1 年以上居留证件：当地卫生检疫部门或县级以上卫生医疗部门出具的身体健康证明"
+    }
+  ],
+  "totalTime": "官方原文未列明（受理回执有效期见各指南），建议以办理机构实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以办理机构实时信息为准",
+  "source": "https://www.nia.gov.cn/n741445/n741604/n1787224/n1795789/c1792630/content.html",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "candidateDate": "2019-03",
+  "candidateDateNote": "由 source URL 推得；来源页正文未核到该日期（未核验）",
+  "sourceEn": "https://s.nia.gov.cn/mps/bszy/wgrcrj/sqwgrjlzj/201903/t20190313_1007.html",
+  "documentTitle": "外国人居留证件签发、延期、换发、补发服务指南（国家移民管理局）",
+  "documentTitleEn": "Service Guide on Issuance, Extension, Change and Reissuance of Residence Permits for Foreigners (National Immigration Administration)",
+  "documentIssuers": [
+    "国家移民管理局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-11",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：国家移民管理局（《外国人居留证件签发、延期、换发、补发服务指南（国家移民管理局）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "签发期限（原文逐字）：工作类 —— 外国高层次人才、急需紧缺专门人才和投资者可签发居留期不超过 5 年；在信誉良好的备案单位工作的人员不超过 2 年；其他人员不超过 1 年。学习类 —— 可签发与学校注明学习期限一致的居留证件。记者类 —— 不超过 1 年。团聚类 —— 未满 18 周岁和已满 60 周岁的不超过 3 年，其他人员不超过 2 年。私人事务类 —— 不超过 1 年（寄养外籍子女、已满 60 周岁在境内购置房产的外籍华人可不超过 3 年）。",
+    "外国人申请有效期 1 年以上的居留证件，应当按规定提交当地卫生检疫部门或者县级以上卫生医疗部门出具的身体健康证明。",
+    "附件下载：外国人签证证件申请表（源页提供）；附录含「外国人居留证件签发流程图」。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。",
+    "2026-10-17 换源：旧源 s.nia.gov.cn 已整站 SPA 化、原指南 404×3；改取 www.nia.gov.cn「外国人签证证件服务指南」栏目下同题指南（静态 200，归一化页长居留 3,996 / 停留 2,592 字）。"
+  ],
+  "isBasedOn": "https://www.nia.gov.cn/n741445/n741604/n1787224/n1795789/c1792630/content.html",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nia.gov.cn/n741445/n741604/n1787224/n1795789/c1792630/content.html",
+      "name": "外国人居留证件签发、延期、换发、补发服务指南（国家移民管理局）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/residence-permit-guide.jsonld",
+      "name": "外国人居留证件签发、延期、换发、补发服务指南"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

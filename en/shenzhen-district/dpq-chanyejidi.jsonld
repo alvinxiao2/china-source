@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-district:dpq-chanyejidi",
+  "name": "Industrial Bases in Dapeng New District",
+  "alternateName": "大鹏新区产业基地",
+  "description": "Dapeng New District has three industrial parks (industrial bases),all located within the district. The Shenzhen International Bio-Valley Dapeng New District Life Science Industrial Park,in Kuichong Office,was upgraded from the former Kuichong Benkang Industrial Zone;it covers 168,000 square meters with a floor area of about 255,000 square meters.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Dapeng New District, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Life Science Industrial Park",
+      "value": "Kuichong Office; 168,000 sq m site, about 255,000 sq m floor area; more than 80 biomedical enterprises and research institutions; address: 140 Jinye Avenue, Dapeng New District, Shenzhen; contact: Mr. Chen, 0755-28333276"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Marine Bio-Industry Park",
+      "value": "established October 2009; one of the first national bio-industry bases; planned 205,000 sq m site, 433,000 sq m floor area; 50 settled projects as of February 2024; address: 2 Gongye Avenue, Dapeng New District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Bio Home (Shengwu Jiayuan)",
+      "value": "first industrial carrier project in the Baguang core start-up area; total investment 960 million yuan; 44,000 sq m land, about 139,000 sq m floor area; address: Haichao Road, Kuichong Subdistrict, Dapeng New District; contact: Qiu Yi, 0755-89776979"
+    }
+  ],
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shenzhen International Bio-Valley Dapeng New District Life Science Industrial Park",
+      "description": "2026-03-18"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Shenzhen International Bio-Valley Dapeng New District Marine Bio-Industry Park",
+      "description": "2025-03-07"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Bio Home (Shengwu Jiayuan)",
+      "description": "2025-03-10"
+    }
+  ],
+  "source": "https://www.dpxq.gov.cn/zjdp/yshj/cyjd/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.dpxq.gov.cn/zjdp/yshj/cyjd/index.html",
+  "documentTitle": "产业基地-大鹏新区政府在线",
+  "documentTitleEn": "Industrial Bases - Dapeng New District Government Online",
+  "documentIssuers": [
+    "General Office of the Dapeng New District, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Dapeng New District, Shenzhen (\"Industrial Bases - Dapeng New District Government Online\", https://www.dpxq.gov.cn/zjdp/yshj/cyjd/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（无官方英文版）",
+    "Park names and dates are taken from the \"About Dapeng > Investment Promotion > Industrial Bases\" section (1 page) and rendered verbatim.",
+    "Park scale, addresses and contacts are taken from the respective detail pages: Life Science Industrial Park post_12689194, Marine Bio-Industry Park post_12060991, Bio Home post_12060962."
+  ],
+  "isBasedOn": "https://www.dpxq.gov.cn/zjdp/yshj/cyjd/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.dpxq.gov.cn/zjdp/yshj/cyjd/index.html",
+      "name": "产业基地-大鹏新区政府在线"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/dpq-chanyejidi.jsonld",
+      "name": "Industrial Bases in Dapeng New District"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

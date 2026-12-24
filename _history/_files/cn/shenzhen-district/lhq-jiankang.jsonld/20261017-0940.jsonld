@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:lhq-jiankang",
+  "name": "深圳市龙华区卫生健康局",
+  "alternateName": "Health Commission of Longhua District, Shenzhen",
+  "description": "深圳市龙华区卫生健康局部门信息公开页，主办单位为深圳市龙华区卫生健康局，联系方式 0755-23336203。页面为龙华区卫生健康局的政府信息公开入口，源页以站点导航与部门目录框架为主，机构职责等独立正文以平台栏目为准。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市龙华区卫生健康局",
+    "telephone": "0755-23336203"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "主办单位",
+      "value": "深圳市龙华区卫生健康局"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系方式",
+      "value": "0755-23336203"
+    }
+  ],
+  "source": "https://www.szlhq.gov.cn/bmxxgk/wshjhsyj/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlhq.gov.cn/bmxxgk/wshjhsyj/index.html",
+  "documentTitle": "深圳市龙华区卫生健康局",
+  "documentTitleEn": "Health Commission of Longhua District, Shenzhen",
+  "documentIssuers": [
+    "深圳市龙华区卫生健康局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市龙华区卫生健康局（《深圳市龙华区卫生健康局》 https://www.szlhq.gov.cn/bmxxgk/wshjhsyj/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "主办单位与联系方式取自该部门页，逐字转写。",
+    "页面为龙华区卫生健康局的政府信息公开入口，源页以站点导航与部门目录框架为主，机构职责等独立正文以平台栏目为准。"
+  ],
+  "isBasedOn": "https://www.szlhq.gov.cn/bmxxgk/wshjhsyj/index.html",
+  "datePublishedBasis": "not-stated"
+}

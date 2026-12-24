@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shijiazhuang-tourism:scenic-representative",
+  "name": "石家庄代表性景点与生态",
+  "alternateName": "Shijiazhuang Representative Attractions and Ecology",
+  "description": "石家庄市政府门户“美丽石家庄”栏目报道城市生态与民生。市园林部门着力打造优美舒适滨水环境；市动物园在冬季为火烈鸟搬进“暖房”，为河马泡上“温水澡”，帮助动物温暖过冬。这些报道展现城市公共休闲空间与动物展示场景。",
+  "text": [
+    "石家庄市园林部门着力打造优美舒适滨水环境 11-24 2026生物医药创新发展大会在石家庄召开 11-24",
+    "火烈鸟搬进“暖房”，河马泡上“温水澡”——市动物园动物温暖过冬"
+  ],
+  "datePublished": "2026-09-19",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.sjz.gov.cn/",
+  "sourceEn": "https://www.sjz.gov.cn/",
+  "isBasedOn": "https://www.sjz.gov.cn/",
+  "documentTitle": "石家庄市人民政府网 首页",
+  "documentTitleEn": "Shijiazhuang Municipal Government Portal Home",
+  "documentIssuers": [
+    "石家庄市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：石家庄市人民政府（《石家庄市人民政府网 首页》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sjz.gov.cn/",
+      "name": "石家庄市人民政府网 首页"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shijiazhuang-tourism/scenic-representative.jsonld",
+      "name": "石家庄代表性景点与生态"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

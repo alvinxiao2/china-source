@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-district:overview",
+  "name": "Shenzhen Districts Overview",
+  "description": "Shenzhen administers nine districts -- Futian, Luohu, Nanshan, Yantian, Bao'an, Longgang, Longhua, Pingshan and Guangming -- plus Dapeng New District, with 74 subdistrict offices in total. This entry lists each district's subdistricts and functional positioning.",
+  "alternateName": "深圳各区介绍",
+  "source": "https://mzj.sz.gov.cn/szmz/pc/bmxx/mzfwzy/xzqh/bmxx/content/post_2925240.html",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "datePublished": "2026-05-06",
+  "datePublishedBasis": "page",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2027-01-16",
+  "verificationStatus": "machine-checked",
+  "sourceEn": "https://mzj.sz.gov.cn/szmz/pc/bmxx/mzfwzy/xzqh/bmxx/content/post_2925240.html",
+  "translationType": "machine",
+  "documentTitle": "行政区划信息概况（深圳市民政局）",
+  "documentTitleEn": "Overview of Administrative Divisions (Shenzhen Civil Affairs Bureau)",
+  "documentIssuers": [
+    "深圳市民政局"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source (中国信源)",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市民政局 (Overview of Administrative Divisions (Shenzhen Civil Affairs Bureau))\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-10-18\nNot an official publication; the official text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Subdistrict names and counts are transcribed verbatim from the Shenzhen Civil Affairs Bureau's Overview of Administrative Divisions (6 May 2026).",
+    "Functional positioning is a compiler's summary, not wording from the source page.",
+    "The Shenzhen-Shanwei Special Cooperation Zone is administered by Shenzhen but falls outside the source page's nine-district-plus-Dapeng scope, so it is not listed here.",
+    "For Dapeng New District, people's congress, CPPCC, court and procuratorate matters still belong to Longgang District, and its economic output is counted under Longgang."
+  ],
+  "evidence": [
+    {
+      "fact": "Nine districts plus Dapeng New District, 74 subdistrict offices",
+      "anchor": "全市下辖福田、罗湖、南山、盐田、宝安、龙岗、龙华、坪山、光明9个行政区和大鹏新区1个功能区，共有74个街道办事处"
+    }
+  ],
+  "numberOfItems": 10,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Futian District",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "Futian District",
+        "description": "10 subdistricts: Nanyuan, Yuanling, Futian, Shatou, Xiangmihu, Meilin, Lianhua, Huafu, Huaqiangbei, Fubao. Seat of the Shenzhen municipal government."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Luohu District",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "Luohu District",
+        "description": "10 subdistricts: Guiyuan, Huangbei, Dongmen, Cuizhu, Nanhu, Sungang, Donghu, Liantang, Dongxiao, Qingshuihe. Shenzhen's earliest built-up area."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Nanshan District",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "Nanshan District",
+        "description": "8 subdistricts: Nantou, Nanshan, Shahe, Shekou, Zhaoshang, Yuehai, Taoyuan, Xili. Hub of technology innovation and higher education."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Yantian District",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "Yantian District",
+        "description": "4 subdistricts: Meisha, Yantian, Shatoujiao, Haishan. Port and coastal tourism area."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Bao'an District",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "Bao'an District",
+        "description": "10 subdistricts: Xin'an, Xixiang, Fuyong, Shajing, Songgang, Shiyan, Hangcheng, Fuhai, Xinqiao, Yanluo. Home of the airport; major manufacturing and exhibition area."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Longgang District",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "Longgang District",
+        "description": "11 subdistricts: Henggang, Buji, Pinghu, Pingdi, Longgang, Longcheng, Bantian, Nanwan, Jihua, Yuanshan, Baolong. Eastern centre of Shenzhen."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Longhua District",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "Longhua District",
+        "description": "6 subdistricts: Longhua, Dalang, Minzhi, Guanlan, Guanhu, Fucheng. Geographic centre of Shenzhen; home of Shenzhen North Railway Station."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Pingshan District",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "Pingshan District",
+        "description": "6 subdistricts: Pingshan, Kengzi, Maluan, Biling, Shijing, Longtian. Advanced manufacturing base in eastern Shenzhen."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Guangming District",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "Guangming District",
+        "description": "6 subdistricts: Gongming, Guangming, Xinhu, Fenghuang, Yutang, Matian. Science city and ecological agriculture area."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Dapeng New District",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "Dapeng New District",
+        "description": "3 subdistricts: Kuichong, Dapeng, Nan'ao. Ecological protection and coastal tourism area."
+      }
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://mzj.sz.gov.cn/szmz/pc/bmxx/mzfwzy/xzqh/bmxx/content/post_2925240.html",
+      "name": "行政区划信息概况（深圳市民政局）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/overview.jsonld",
+      "name": "Shenzhen Districts Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-education:intl-student-faq",
+  "name": "FAQs About International Students Studying at Universities in Shenzhen",
+  "alternateName": "深圳高校留学生常见问题",
+  "description": "This item aggregates three Q&As from the eyeshenzhen.com column \"FAQs About International Students Studying at Universities in Shenzhen,\" reproducing the source English answers: (1) whether Shenzhen universities provide accommodation for international students; (2) the cost of living in Shenzhen for international students; (3) the tuition fee for Shenzhen higher education colleges.",
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Will universities in Shenzhen provide accommodation for international students?",
+      "description": "Yes, most universities in Shenzhen offer accommodation for international students. The on-campus dormitories are typically well-equipped and affordable, providing a convenient option for students. Depending on the university, there may be shared or private rooms available, and amenities like internet, laundry facilities, and common areas are often included. It's recommended to check with the specific university for details on availability and costs."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "What is the cost of living in Shenzhen for international students?",
+      "description": "The cost of living in Shenzhen for international students can vary depending on lifestyle and accommodation choices. On average, students might expect to spend between 3,000 to 6,000 RMB per month, which includes housing, food, transportation, and other daily expenses. Shenzhen is a major city, so prices can be higher than in other parts of China, but it's still affordable compared to many Western cities."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "What is normally the tuition fee for Shenzhen higher education colleges?",
+      "description": "The tuition fees for international students study in Shenzhencan vary widely depending on the institution and the program. On average, the tuition for undergraduate programs ranges from RMB 20,000 to RMB 50,000 per year."
+    }
+  ],
+  "source": "https://www.eyeshenzhen.com/content/2024-09/18/content_31221081.htm",
+  "datePublished": "2024-09-18",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished source",
+      "value": "Stated on the source page: 2024-09-18 (https://www.eyeshenzhen.com/content/2024-09/18/content_31221081.htm)"
+    }
+  ],
+  "sourceEn": "https://www.eyeshenzhen.com/content/2024-09/18/content_31221081.htm",
+  "sourceType": "official",
+  "documentTitle": "Will universities in Shenzhen provide accommodation for international students?",
+  "documentTitleEn": "Will universities in Shenzhen provide accommodation for international students?",
+  "documentIssuers": [
+    "Shenzhen Daily",
+    "EYESHENZHEN (eyeshenzhen.com English portal)"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Daily; EYESHENZHEN (eyeshenzhen.com English portal) (\"Will universities in Shenzhen provide accommodation for international students?\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original source.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Aggregate FAQ index; specific content is governed by each entity. The source field carries the main source URL; the remaining sources are listed below.",
+    "Aggregated sources (3, all eyeshenzhen.com, HTTP 200):",
+    "  ① main https://www.eyeshenzhen.com/content/2024-09/18/content_31221081.htm \"Will universities in Shenzhen provide accommodation for international students?\" published 2024-09-18 17:33:26",
+    "  ② https://www.eyeshenzhen.com/content/2024-09/18/content_31221080.htm \"What is the cost of living in Shenzhen for international students?\" published 2024-09-18 17:33:05",
+    "  ③ https://www.eyeshenzhen.com/content/2024-09/18/content_31221078.htm \"What is normally the tuition fee for Shenzhen higher education colleges?\" published 2024-09-18 17:32:40",
+    "Source note: eyeshenzhen.com English portal, column \"FAQs About International Students Studying at Universities in Shenzhen\" (column name as shown at the end of the source pages).",
+    "Source publish time: main source 2024-09-18 17:33:26; others per list above (verbatim).",
+    "The source English contains a run-together spelling \"study in Shenzhencan\"; preserved verbatim on the EN side.",
+    "Figures (3,000–6,000 RMB per month; 20,000–50,000 RMB per year) are reproduced verbatim from the source pages.",
+    "sourceType = official-portal: eyeshenzhen.com is the official English portal guided by the Publicity Department of the CPC Shenzhen Municipal Committee and operated by Shenzhen Daily; not .gov.cn, collected under the apec2026.cn-style exception rule."
+  ],
+  "isBasedOn": "https://www.eyeshenzhen.com/content/2024-09/18/content_31221081.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.eyeshenzhen.com/content/2024-09/18/content_31221081.htm",
+      "name": "Will universities in Shenzhen provide accommodation for international students?"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-education/intl-student-faq.jsonld",
+      "name": "FAQs About International Students Studying at Universities in Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

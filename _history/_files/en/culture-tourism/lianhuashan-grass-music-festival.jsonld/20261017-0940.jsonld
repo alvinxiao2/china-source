@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "identifier": "howto:en:culture-tourism:lianhuashan-grass-music-festival",
+  "inLanguage": "en",
+  "name": "Lianhuashan Grass Music Festival Ticket Reservation",
+  "description": "The Lianhuashan Grass Music Festival is an annual art date for Shenzhen citizens; the 11th edition in 2025 was held from 21 to 23 November. Tickets are public-benefit welfare tickets, free of charge, requiring real-name reservation and use after winning the lottery; they may not be resold or exchanged for cash.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Reservation method: open the \"Happy Futian\" official account menu [Culture & Sports Express] - [Futian Culture & Sports Express] and reserve on the Lianhuashan Grass Music Festival page."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Reservation rules: each account can only win tickets for one of the five performances (2 tickets); accounts that have already won in the first round cannot take part in later rounds, while those who have not won may continue to reserve for subsequent performances; one ticket per person, and only audiences aged 3 and above may reserve."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Winning and cancellation: after winning, if unable to attend, cancel in the personal centre [My Orders] at least 24 hours before the performance starts; failing to cancel or verify in time will create a bad record affecting future reservations. Winners receive an SMS notification, and the entry code can be viewed in [My Orders]; those who do not win receive no SMS."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Admission: the venue opens 40 minutes before the performance and closes to entry 30 minutes after it starts; on the day, the electronic entry code is verified at the event entrance (it becomes invalid after scanning); one ticket per person, children aged 3 and above enter with a ticket, children under 3 are not admitted, and each adult may bring only one child."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Green initiative: the festival upholds the \"green and eco-friendly\" concept, advocating green travel and no littering; please watch the performance in a civilised manner."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "\"Happy Futian\" WeChat official account"
+    }
+  ],
+  "totalTime": "11th edition: 21-23 November 2025",
+  "estimatedCost": "Free (public-benefit welfare tickets, requiring real-name reservation and use after winning the lottery)",
+  "source": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12488590.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12488590.html",
+  "documentTitle": "How to Reserve Tickets for the 11th Lianhuashan Grass Music Festival?",
+  "documentTitleEn": "How to Reserve Tickets for the 11th Lianhuashan Grass Music Festival?",
+  "alternateName": "第十一届莲花山草地音乐节门票如何预约？",
+  "documentIssuers": [
+    "District Public Culture and Sports Development Center"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: District Public Culture and Sports Development Center (\"How to Reserve Tickets for the 11th Lianhuashan Grass Music Festival?\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12488590.html",
+  "datePublishedBasis": "not-stated"
+}

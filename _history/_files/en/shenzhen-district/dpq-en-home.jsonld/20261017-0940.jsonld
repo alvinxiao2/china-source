@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:dpq-en-home",
+  "name": "Dapeng New District (English City Portal)",
+  "alternateName": "English portal of the Dapeng New District Government",
+  "description": "The English-language edition (English-DAPENG) of the official portal of the Dapeng New District Government, providing English-language information and practical guides for overseas visitors.The navigation reads HOME / About Dapeng / Government / What's New / Services / Business / Travel / Contact Us.Services covers Transportation, Hospitals, Schools, Hotlines, Hotels, Visa, Checkpoints, Intl.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Dapeng New District, Shenzhen"
+  },
+  "source": "https://www.dpxq.gov.cn/english/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.dpxq.gov.cn/zjdp/dpgl/content/post_12828393.html",
+  "documentTitle": "English-DAPENG",
+  "documentTitleEn": "English - Dapeng",
+  "documentIssuers": [
+    "General Office of the Dapeng New District, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Dapeng New District, Shenzhen (\"English - Dapeng\", https://www.dpxq.gov.cn/english/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.",
+  "notes": [
+    "自译（无官方英文版）",
+    "Service sections and page structure are rendered verbatim from https://www.dpxq.gov.cn/english/; the district overview is taken from the official Chinese \"Overview of Dapeng\" page (https://www.dpxq.gov.cn/zjdp/dpgl/content/post_12828393.html)."
+  ],
+  "isBasedOn": "https://www.dpxq.gov.cn/english/",
+  "datePublishedBasis": "not-stated"
+}

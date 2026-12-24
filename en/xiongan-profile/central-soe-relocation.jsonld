@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-profile:central-soe-relocation",
+  "name": "Central SOE Relocation (Xiongan)",
+  "alternateName": "央企疏解（雄安）",
+  "description": "The State-owned Assets Supervision and Administration Commission (SASAC) of the State Council has urged central SOEs to step up relocation to and investment in the Xiongan New Area.According to SASAC, central SOEs have set up more than 140 institutions or departments in Xiongan; three SOEs, including Sinochem Holdings and China Huaneng Group, are building their headquarters in the area.",
+  "text": [
+    "BEIJING, March 24 -- China's state-owned enterprises (SOEs) directly administered by the central government are urged to intensify relocation to and investment in the Xiong'an New Area in north China's Hebei Province, as part of broader efforts to support the area's high-quality development.",
+    "State-owned enterprises have set up more than 140 institutions or departments in Xiong'an. Three State-owned enterprises, including Sinochem Holdings and China Huaneng Group, are building their headquarters in the area.",
+    "Sinochem Holdings, a chemical conglomerate, and China Huaneng Group Co, a major power company, have completed their main headquarters buildings in Xiong'an."
+  ],
+  "source": "https://english.www.gov.cn/news/202603/25/content_WS69c33f47c6d00ca5f9a0a153.html",
+  "datePublished": "2026-03",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished source",
+      "value": "Stated on the source page: 2026-03 (https://english.www.gov.cn/news/202603/25/content_WS69c33f47c6d00ca5f9a0a153.html)"
+    }
+  ],
+  "sourceEn": "https://english.www.gov.cn/news/202603/25/content_WS69c33f47c6d00ca5f9a0a153.html",
+  "sourceList": [
+    "https://english.www.gov.cn/news/202603/25/content_WS69c33f47c6d00ca5f9a0a153.html",
+    "https://english.www.gov.cn/statecouncil/ministries/202105/15/content_WS609fc919c6d0df57f98d990a.html",
+    "https://www.chinadaily.com.cn/a/202410/25/WS671af0ffa310f1265a1c98ab.html"
+  ],
+  "documentTitle": "China's central SOEs urged to step up investment in Xiong'an New Area",
+  "documentTitleEn": "China's central SOEs urged to step up investment in Xiong'an New Area",
+  "documentIssuers": [
+    "State-owned Assets Supervision and Administration Commission of the State Council (SASAC)"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "sourceType": "official",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: State-owned Assets Supervision and Administration Commission of the State Council (SASAC) (\"China's central SOEs urged to step up investment in Xiong'an New Area\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "事件驱动，非长期内容"
+  ],
+  "isBasedOn": "https://english.www.gov.cn/news/202603/25/content_WS69c33f47c6d00ca5f9a0a153.html",
+  "datePublishedBasis": "not-stated",
+  "evidence": [
+    {
+      "fact": "China's central SOEs urged to step up investment in Xiong'an New Area",
+      "anchor": "China's central SOEs urged to step up investment in Xiong'an New Area"
+    },
+    {
+      "fact": "INSTITUTIONS",
+      "anchor": "INSTITUTIONS"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://english.www.gov.cn/news/202603/25/content_WS69c33f47c6d00ca5f9a0a153.html",
+      "name": "China's central SOEs urged to step up investment in Xiong'an New Area"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/central-soe-relocation.jsonld",
+      "name": "Central SOE Relocation (Xiongan)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

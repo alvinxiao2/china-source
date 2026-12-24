@@ -1,0 +1,1093 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:jiangsu-massacres-list",
+  "name": "侵华日军在江苏制造的惨案名录（部分统计）",
+  "description": "《血债累累 铁证如山——侵华日军在江苏犯下滔天罪行（部分统计）》所列名录，按南京、无锡、徐州、常州、苏州、南通、连云港、淮安、盐城、扬州、镇江、泰州、宿迁 13 个地级市分组，共 68 项，逐项记载时间、名称与死伤人数。该名录为原报道自注的“部分统计”；江苏省委党史工作办公室口径为：除南京大屠杀外，伤亡 800 人以上的惨案达 14 起，伤亡 100 人左右的有 45 起；全省直接人口伤亡近 66 万，间接人口伤亡超过 322 万。",
+  "numberOfItems": 68,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "溧水惨案",
+      "item": {
+        "@type": "Event",
+        "name": "溧水惨案",
+        "startDate": "1937年11月29日",
+        "location": {
+          "@type": "Place",
+          "name": "南京市"
+        },
+        "description": "1937年11月29日，日军在南京市制造溧水惨案，死难1500多人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "孟家场周边的屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "孟家场周边的屠杀",
+        "startDate": "1937年12月9日",
+        "location": {
+          "@type": "Place",
+          "name": "南京市"
+        },
+        "description": "1937年12月9日，日军在南京市制造孟家场周边的屠杀，死伤难以统计。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "南京大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "南京大屠杀",
+        "startDate": "1937年12月-1938年1月",
+        "location": {
+          "@type": "Place",
+          "name": "南京市"
+        },
+        "description": "1937年12月-1938年1月，日军在南京市制造南京大屠杀，死难300000余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "陆郎惨案",
+      "item": {
+        "@type": "Event",
+        "name": "陆郎惨案",
+        "startDate": "1938年1月-2月",
+        "location": {
+          "@type": "Place",
+          "name": "南京市"
+        },
+        "description": "1938年1月-2月，日军在南京市制造陆郎惨案，死难130多人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "九炸竹镇",
+      "item": {
+        "@type": "Event",
+        "name": "九炸竹镇",
+        "startDate": "1938年5月-8月",
+        "location": {
+          "@type": "Place",
+          "name": "南京市"
+        },
+        "description": "1938年5月-8月，日军在南京市制造九炸竹镇，死伤2000多人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "无锡轰炸",
+      "item": {
+        "@type": "Event",
+        "name": "无锡轰炸",
+        "startDate": "1937年8月-11月",
+        "location": {
+          "@type": "Place",
+          "name": "无锡市"
+        },
+        "description": "1937年8月-11月，日军在无锡市制造无锡轰炸，死伤数百人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "顾山惨案",
+      "item": {
+        "@type": "Event",
+        "name": "顾山惨案",
+        "startDate": "1937年11月",
+        "location": {
+          "@type": "Place",
+          "name": "无锡市"
+        },
+        "description": "1937年11月，日军在无锡市制造顾山惨案，死难125人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "许巷惨案",
+      "item": {
+        "@type": "Event",
+        "name": "许巷惨案",
+        "startDate": "1937年11月24日",
+        "location": {
+          "@type": "Place",
+          "name": "无锡市"
+        },
+        "description": "1937年11月24日，日军在无锡市制造许巷惨案，死难222人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "寺头惨案",
+      "item": {
+        "@type": "Event",
+        "name": "寺头惨案",
+        "startDate": "1937年11月25日-27日",
+        "location": {
+          "@type": "Place",
+          "name": "无锡市"
+        },
+        "description": "1937年11月25日-27日，日军在无锡市制造寺头惨案，死难百余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "无锡城乡纵火",
+      "item": {
+        "@type": "Event",
+        "name": "无锡城乡纵火",
+        "startDate": "1937年11月-12月",
+        "location": {
+          "@type": "Place",
+          "name": "无锡市"
+        },
+        "description": "1937年11月-12月，日军在无锡市制造无锡城乡纵火，死难14150余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "曹鲍村惨案",
+      "item": {
+        "@type": "Event",
+        "name": "曹鲍村惨案",
+        "startDate": "1937年12月3日-4日",
+        "location": {
+          "@type": "Place",
+          "name": "无锡市"
+        },
+        "description": "1937年12月3日-4日，日军在无锡市制造曹鲍村惨案，死难70人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "卢家村惨案",
+      "item": {
+        "@type": "Event",
+        "name": "卢家村惨案",
+        "startDate": "1937年12月5日",
+        "location": {
+          "@type": "Place",
+          "name": "无锡市"
+        },
+        "description": "1937年12月5日，日军在无锡市制造卢家村惨案，死难100余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "马山惨案",
+      "item": {
+        "@type": "Event",
+        "name": "马山惨案",
+        "startDate": "1938年3月12日-13日",
+        "location": {
+          "@type": "Place",
+          "name": "无锡市"
+        },
+        "description": "1938年3月12日-13日，日军在无锡市制造马山惨案，死难1500余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "汉王惨案",
+      "item": {
+        "@type": "Event",
+        "name": "汉王惨案",
+        "startDate": "1938年5月20日",
+        "location": {
+          "@type": "Place",
+          "name": "徐州市"
+        },
+        "description": "1938年5月20日，日军在徐州市制造汉王惨案，死难2000多人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "闫窝惨案",
+      "item": {
+        "@type": "Event",
+        "name": "闫窝惨案",
+        "startDate": "1938年5月20日",
+        "location": {
+          "@type": "Place",
+          "name": "徐州市"
+        },
+        "description": "1938年5月20日，日军在徐州市制造闫窝惨案，死难近千人。仅滕家院子里遇难同胞就达670人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "常州惨案",
+      "item": {
+        "@type": "Event",
+        "name": "常州惨案",
+        "startDate": "1937年10月-1938年",
+        "location": {
+          "@type": "Place",
+          "name": "常州市"
+        },
+        "description": "1937年10月-1938年，日军在常州市制造常州惨案，掩埋尸体4000余具。未经处理的无法统计。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "武进奔牛惨案",
+      "item": {
+        "@type": "Event",
+        "name": "武进奔牛惨案",
+        "startDate": "1937年11月30日",
+        "location": {
+          "@type": "Place",
+          "name": "常州市"
+        },
+        "description": "1937年11月30日，日军在常州市制造武进奔牛惨案，死难401人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "武进郑陆桥惨案",
+      "item": {
+        "@type": "Event",
+        "name": "武进郑陆桥惨案",
+        "startDate": "1937年12月26日",
+        "location": {
+          "@type": "Place",
+          "name": "常州市"
+        },
+        "description": "1937年12月26日，日军在常州市制造武进郑陆桥惨案，死难123人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "七十二家村惨案",
+      "item": {
+        "@type": "Event",
+        "name": "七十二家村惨案",
+        "startDate": "1937年8月-11月",
+        "location": {
+          "@type": "Place",
+          "name": "苏州市"
+        },
+        "description": "1937年8月-11月，日军在苏州市制造七十二家村惨案，死难78人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "苏州惨案",
+      "item": {
+        "@type": "Event",
+        "name": "苏州惨案",
+        "startDate": "1937年8月-11月",
+        "location": {
+          "@type": "Place",
+          "name": "苏州市"
+        },
+        "description": "1937年8月-11月，日军在苏州市制造苏州惨案，伤亡至少9550人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "常熟惨案",
+      "item": {
+        "@type": "Event",
+        "name": "常熟惨案",
+        "startDate": "1937年8月-11月",
+        "location": {
+          "@type": "Place",
+          "name": "苏州市"
+        },
+        "description": "1937年8月-11月，日军在苏州市制造常熟惨案，伤亡8331人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "恬庄惨案",
+      "item": {
+        "@type": "Event",
+        "name": "恬庄惨案",
+        "startDate": "1937年11月20日",
+        "location": {
+          "@type": "Place",
+          "name": "苏州市"
+        },
+        "description": "1937年11月20日，日军在苏州市制造恬庄惨案，死难100余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "马援庄惨案",
+      "item": {
+        "@type": "Event",
+        "name": "马援庄惨案",
+        "startDate": "1938年1月26日",
+        "location": {
+          "@type": "Place",
+          "name": "苏州市"
+        },
+        "description": "1938年1月26日，日军在苏州市制造马援庄惨案，死难108人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "芦莘厍周大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "芦莘厍周大屠杀",
+        "startDate": "1942年2月-3月",
+        "location": {
+          "@type": "Place",
+          "name": "苏州市"
+        },
+        "description": "1942年2月-3月，日军在苏州市制造芦莘厍周大屠杀，死难不少于1700人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "空袭南通基督医院",
+      "item": {
+        "@type": "Event",
+        "name": "空袭南通基督医院",
+        "startDate": "1937年8月17日",
+        "location": {
+          "@type": "Place",
+          "name": "南通市"
+        },
+        "description": "1937年8月17日，日军在南通市制造空袭南通基督医院，死难19人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "name": "川猫儿河滩惨案",
+      "item": {
+        "@type": "Event",
+        "name": "川猫儿河滩惨案",
+        "startDate": "1938年5月8日",
+        "location": {
+          "@type": "Place",
+          "name": "南通市"
+        },
+        "description": "1938年5月8日，日军在南通市制造川猫儿河滩惨案，死难108人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "name": "蚕豆血案",
+      "item": {
+        "@type": "Event",
+        "name": "蚕豆血案",
+        "startDate": "1938年6月",
+        "location": {
+          "@type": "Place",
+          "name": "南通市"
+        },
+        "description": "1938年6月，日军在南通市制造蚕豆血案，死难25人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "name": "十总店大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "十总店大屠杀",
+        "startDate": "1943年7月24日-26日",
+        "location": {
+          "@type": "Place",
+          "name": "南通市"
+        },
+        "description": "1943年7月24日-26日，日军在南通市制造十总店大屠杀，死难53人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "name": "石文港惨案",
+      "item": {
+        "@type": "Event",
+        "name": "石文港惨案",
+        "startDate": "1942年8月13日",
+        "location": {
+          "@type": "Place",
+          "name": "连云港市"
+        },
+        "description": "1942年8月13日，日军在连云港市制造石文港惨案，被捕100多人 被杀13人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "name": "盱眙惨案",
+      "item": {
+        "@type": "Event",
+        "name": "盱眙惨案",
+        "startDate": "1938年1月2日-14日",
+        "location": {
+          "@type": "Place",
+          "name": "淮安市"
+        },
+        "description": "1938年1月2日-14日，日军在淮安市制造盱眙惨案，死难2000余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "name": "淮城惨案",
+      "item": {
+        "@type": "Event",
+        "name": "淮城惨案",
+        "startDate": "1938年5月23日-24日，6月15日",
+        "location": {
+          "@type": "Place",
+          "name": "淮安市"
+        },
+        "description": "1938年5月23日-24日，6月15日，日军在淮安市制造淮城惨案，死伤320多人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "name": "黄土桥惨案",
+      "item": {
+        "@type": "Event",
+        "name": "黄土桥惨案",
+        "startDate": "1940年2月22日",
+        "location": {
+          "@type": "Place",
+          "name": "淮安市"
+        },
+        "description": "1940年2月22日，日军在淮安市制造黄土桥惨案，死难570多人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "name": "赵庄惨案",
+      "item": {
+        "@type": "Event",
+        "name": "赵庄惨案",
+        "startDate": "1940年9月16日",
+        "location": {
+          "@type": "Place",
+          "name": "淮安市"
+        },
+        "description": "1940年9月16日，日军在淮安市制造赵庄惨案，死难200余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "name": "盐西大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "盐西大屠杀",
+        "startDate": "1943年3月1日",
+        "location": {
+          "@type": "Place",
+          "name": "淮安市"
+        },
+        "description": "1943年3月1日，日军在淮安市制造盐西大屠杀，死难361人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "name": "十炸瓢城",
+      "item": {
+        "@type": "Event",
+        "name": "十炸瓢城",
+        "startDate": "1938年8月-1941年7月",
+        "location": {
+          "@type": "Place",
+          "name": "盐城市"
+        },
+        "description": "1938年8月-1941年7月，日军在盐城市制造十炸瓢城，死伤数以千计。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "name": "阜宁惨案",
+      "item": {
+        "@type": "Event",
+        "name": "阜宁惨案",
+        "startDate": "1938年3月-1943年4月",
+        "location": {
+          "@type": "Place",
+          "name": "盐城市"
+        },
+        "description": "1938年3月-1943年4月，日军在盐城市制造阜宁惨案，轰炸29次，死伤难以统计。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "name": "便仓惨案",
+      "item": {
+        "@type": "Event",
+        "name": "便仓惨案",
+        "startDate": "1938年3月30日-6月6日",
+        "location": {
+          "@type": "Place",
+          "name": "盐城市"
+        },
+        "description": "1938年3月30日-6月6日，日军在盐城市制造便仓惨案，死难70人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "name": "丁溪惨案",
+      "item": {
+        "@type": "Event",
+        "name": "丁溪惨案",
+        "startDate": "1938年4月18日-19日",
+        "location": {
+          "@type": "Place",
+          "name": "盐城市"
+        },
+        "description": "1938年4月18日-19日，日军在盐城市制造丁溪惨案，死难至少64人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 39,
+      "name": "刘庄惨案",
+      "item": {
+        "@type": "Event",
+        "name": "刘庄惨案",
+        "startDate": "1938年4月25日",
+        "location": {
+          "@type": "Place",
+          "name": "盐城市"
+        },
+        "description": "1938年4月25日，日军在盐城市制造刘庄惨案，死伤难以统计。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 40,
+      "name": "建湖惨案",
+      "item": {
+        "@type": "Event",
+        "name": "建湖惨案",
+        "startDate": "1938年4月-9月",
+        "location": {
+          "@type": "Place",
+          "name": "盐城市"
+        },
+        "description": "1938年4月-9月，日军在盐城市制造建湖惨案，死伤难以统计。找到尸体123具。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 41,
+      "name": "白驹惨案",
+      "item": {
+        "@type": "Event",
+        "name": "白驹惨案",
+        "startDate": "1938年4月-5月",
+        "location": {
+          "@type": "Place",
+          "name": "盐城市"
+        },
+        "description": "1938年4月-5月，日军在盐城市制造白驹惨案，死难50余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
+      "name": "小虹桥惨案",
+      "item": {
+        "@type": "Event",
+        "name": "小虹桥惨案",
+        "startDate": "1938年5月7日",
+        "location": {
+          "@type": "Place",
+          "name": "盐城市"
+        },
+        "description": "1938年5月7日，日军在盐城市制造小虹桥惨案，死难近100人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 43,
+      "name": "朦胧惨案",
+      "item": {
+        "@type": "Event",
+        "name": "朦胧惨案",
+        "startDate": "1938年5月29日",
+        "location": {
+          "@type": "Place",
+          "name": "盐城市"
+        },
+        "description": "1938年5月29日，日军在盐城市制造朦胧惨案，死难200余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 44,
+      "name": "六套惨案",
+      "item": {
+        "@type": "Event",
+        "name": "六套惨案",
+        "startDate": "1939年3月26日",
+        "location": {
+          "@type": "Place",
+          "name": "盐城市"
+        },
+        "description": "1939年3月26日，日军在盐城市制造六套惨案，死难108人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 45,
+      "name": "大冈惨案",
+      "item": {
+        "@type": "Event",
+        "name": "大冈惨案",
+        "startDate": "1941年4月18日",
+        "location": {
+          "@type": "Place",
+          "name": "盐城市"
+        },
+        "description": "1941年4月18日，日军在盐城市制造大冈惨案，死伤200多人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 46,
+      "name": "北秦庄惨案",
+      "item": {
+        "@type": "Event",
+        "name": "北秦庄惨案",
+        "startDate": "1941年7月24日",
+        "location": {
+          "@type": "Place",
+          "name": "盐城市"
+        },
+        "description": "1941年7月24日，日军在盐城市制造北秦庄惨案，死难38人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 47,
+      "name": "扬州惨案、天宁寺惨案",
+      "item": {
+        "@type": "Event",
+        "name": "扬州惨案、天宁寺惨案",
+        "startDate": "1937年12月14日-17日",
+        "location": {
+          "@type": "Place",
+          "name": "扬州市"
+        },
+        "description": "1937年12月14日-17日，日军在扬州市制造扬州惨案、天宁寺惨案，死伤难以统计。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 48,
+      "name": "万福桥惨案",
+      "item": {
+        "@type": "Event",
+        "name": "万福桥惨案",
+        "startDate": "1937年12月14日-17日",
+        "location": {
+          "@type": "Place",
+          "name": "扬州市"
+        },
+        "description": "1937年12月14日-17日，日军在扬州市制造万福桥惨案，死难400余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 49,
+      "name": "火烧仙女庙",
+      "item": {
+        "@type": "Event",
+        "name": "火烧仙女庙",
+        "startDate": "1937年12月14日-17日",
+        "location": {
+          "@type": "Place",
+          "name": "扬州市"
+        },
+        "description": "1937年12月14日-17日，日军在扬州市制造火烧仙女庙，掩埋尸体400多具。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 50,
+      "name": "高邮惨案",
+      "item": {
+        "@type": "Event",
+        "name": "高邮惨案",
+        "startDate": "1939年10月-11月",
+        "location": {
+          "@type": "Place",
+          "name": "扬州市"
+        },
+        "description": "1939年10月-11月，日军在扬州市制造高邮惨案，死难1200多人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 51,
+      "name": "“寡妇圩”惨案",
+      "item": {
+        "@type": "Event",
+        "name": "“寡妇圩”惨案",
+        "startDate": "1940年5月1日",
+        "location": {
+          "@type": "Place",
+          "name": "扬州市"
+        },
+        "description": "1940年5月1日，日军在扬州市制造“寡妇圩”惨案，死难32人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 52,
+      "name": "魏家村大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "魏家村大屠杀",
+        "startDate": "1937年12月3日",
+        "location": {
+          "@type": "Place",
+          "name": "镇江市"
+        },
+        "description": "1937年12月3日，日军在镇江市制造魏家村大屠杀，死难120人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 53,
+      "name": "镇江惨案",
+      "item": {
+        "@type": "Event",
+        "name": "镇江惨案",
+        "startDate": "1937年12月8日到月底",
+        "location": {
+          "@type": "Place",
+          "name": "镇江市"
+        },
+        "description": "1937年12月8日到月底，日军在镇江市制造镇江惨案，死难万人以上。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 54,
+      "name": "马场惨案",
+      "item": {
+        "@type": "Event",
+        "name": "马场惨案",
+        "startDate": "1938年4月",
+        "location": {
+          "@type": "Place",
+          "name": "镇江市"
+        },
+        "description": "1938年4月，日军在镇江市制造马场惨案，死难300多人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 55,
+      "name": "延陵大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "延陵大屠杀",
+        "startDate": "1938年8月4日，1939年6月7日",
+        "location": {
+          "@type": "Place",
+          "name": "镇江市"
+        },
+        "description": "1938年8月4日，1939年6月7日，日军在镇江市制造延陵大屠杀，死难百余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 56,
+      "name": "访仙镇近月轩惨案",
+      "item": {
+        "@type": "Event",
+        "name": "访仙镇近月轩惨案",
+        "startDate": "1940年6月24日",
+        "location": {
+          "@type": "Place",
+          "name": "镇江市"
+        },
+        "description": "1940年6月24日，日军在镇江市制造访仙镇近月轩惨案，死难112人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 57,
+      "name": "靖江惨案",
+      "item": {
+        "@type": "Event",
+        "name": "靖江惨案",
+        "startDate": "1937年9月-1943年5月",
+        "location": {
+          "@type": "Place",
+          "name": "泰州市"
+        },
+        "description": "1937年9月-1943年5月，日军在泰州市制造靖江惨案，死伤难以统计。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 58,
+      "name": "泰州惨案",
+      "item": {
+        "@type": "Event",
+        "name": "泰州惨案",
+        "startDate": "1937年11月-1945年8月",
+        "location": {
+          "@type": "Place",
+          "name": "泰州市"
+        },
+        "description": "1937年11月-1945年8月，日军在泰州市制造泰州惨案，轰炸41次，死难485人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 59,
+      "name": "兴化惨案",
+      "item": {
+        "@type": "Event",
+        "name": "兴化惨案",
+        "startDate": "1941年2月18日-20日，1943年9月13日",
+        "location": {
+          "@type": "Place",
+          "name": "泰州市"
+        },
+        "description": "1941年2月18日-20日，1943年9月13日，日军在泰州市制造兴化惨案，死难600余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 60,
+      "name": "俞九舍惨案",
+      "item": {
+        "@type": "Event",
+        "name": "俞九舍惨案",
+        "startDate": "1942年1月",
+        "location": {
+          "@type": "Place",
+          "name": "泰州市"
+        },
+        "description": "1942年1月，日军在泰州市制造俞九舍惨案，死难200多人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 61,
+      "name": "轰炸宿城",
+      "item": {
+        "@type": "Event",
+        "name": "轰炸宿城",
+        "startDate": "1938年5月19日，1939年2月27日",
+        "location": {
+          "@type": "Place",
+          "name": "宿迁市"
+        },
+        "description": "1938年5月19日，1939年2月27日，日军在宿迁市制造轰炸宿城，死难50余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 62,
+      "name": "轰炸张圩",
+      "item": {
+        "@type": "Event",
+        "name": "轰炸张圩",
+        "startDate": "1938年5月19日，1939年2月27日",
+        "location": {
+          "@type": "Place",
+          "name": "宿迁市"
+        },
+        "description": "1938年5月19日，1939年2月27日，日军在宿迁市制造轰炸张圩，死伤7人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 63,
+      "name": "宿城惨案",
+      "item": {
+        "@type": "Event",
+        "name": "宿城惨案",
+        "startDate": "1938年11月-12月",
+        "location": {
+          "@type": "Place",
+          "name": "宿迁市"
+        },
+        "description": "1938年11月-12月，日军在宿迁市制造宿城惨案，清理尸体4000余具。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 64,
+      "name": "火烧宿城",
+      "item": {
+        "@type": "Event",
+        "name": "火烧宿城",
+        "startDate": "1938年11月26日，12月2日-4日，1939年1月22日",
+        "location": {
+          "@type": "Place",
+          "name": "宿迁市"
+        },
+        "description": "1938年11月26日，12月2日-4日，1939年1月22日，日军在宿迁市制造火烧宿城，死伤难以统计。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 65,
+      "name": "火烧洋河",
+      "item": {
+        "@type": "Event",
+        "name": "火烧洋河",
+        "startDate": "1938年11月26日，12月2日-4日，1939年1月22日",
+        "location": {
+          "@type": "Place",
+          "name": "宿迁市"
+        },
+        "description": "1938年11月26日，12月2日-4日，1939年1月22日，日军在宿迁市制造火烧洋河，死伤百余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 66,
+      "name": "火烧卓圩",
+      "item": {
+        "@type": "Event",
+        "name": "火烧卓圩",
+        "startDate": "1938年11月26日，12月2日-4日，1939年1月22日",
+        "location": {
+          "@type": "Place",
+          "name": "宿迁市"
+        },
+        "description": "1938年11月26日，12月2日-4日，1939年1月22日，日军在宿迁市制造火烧卓圩，死难20余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 67,
+      "name": "刘圩惨案",
+      "item": {
+        "@type": "Event",
+        "name": "刘圩惨案",
+        "startDate": "1939年2月25日",
+        "location": {
+          "@type": "Place",
+          "name": "宿迁市"
+        },
+        "description": "1939年2月25日，日军在宿迁市制造刘圩惨案，死难70余人。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 68,
+      "name": "双沟惨案",
+      "item": {
+        "@type": "Event",
+        "name": "双沟惨案",
+        "startDate": "1940年9月16日",
+        "location": {
+          "@type": "Place",
+          "name": "宿迁市"
+        },
+        "description": "1940年9月16日，日军在宿迁市制造双沟惨案，死难550多人。"
+      }
+    }
+  ],
+  "source": "https://jsnews.jschina.com.cn/jsyw/202512/t20251213_s693cb1cbe4b0819db6b36ce3.shtml",
+  "datePublished": "2025-12-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official-portal",
+  "dateChecked": "2026-11-05",
+  "reviewByDate": "2027-05-04",
+  "sourceEn": "https://jsnews.jschina.com.cn/jsyw/202512/t20251213_s693cb1cbe4b0819db6b36ce3.shtml",
+  "documentTitle": "血债累累 铁证如山——侵华日军在江苏犯下滔天罪行（部分统计）",
+  "documentTitleEn": "Blood Debt Beyond Counting, Iron Evidence Firm as a Mountain: Atrocities Committed by the Japanese Invading Army in Jiangsu (Partial Statistics)",
+  "documentIssuers": [
+    "新华日报·交汇点",
+    "中国江苏网"
+  ],
+  "retrievedAt": "2026-11-05",
+  "dateModified": "2026-11-05",
+  "notes": [
+    "本件按原报道所列顺序逐条落库，未作合并、折算或归一；原报道自注为“部分统计”，不代表江苏全部惨案。同一时间并列的条目（如徐州汉王与闫窝、扬州三案、宿迁数案）分列为独立条目并在名称中区分。",
+    "原报道另载江苏省域口径：除南京大屠杀外，伤亡 800 人以上惨案 14 起，伤亡 100 人左右 45 起；全省直接人口伤亡近 66 万，间接人口伤亡超过 322 万。此口径与本名录条数不是同一统计方式，不应据条数反推总数。"
+  ],
+  "evidence": [
+    {
+      "anchor": "血债累累 铁证如山"
+    },
+    {
+      "anchor": "侵华日军在江苏犯下滔天罪行(部分统计)"
+    },
+    {
+      "anchor": "伤亡在800人以上的惨案达14起，伤亡100人左右的有45起"
+    },
+    {
+      "anchor": "全省直接人口伤亡近66万，间接人口伤亡更是超过322万"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：新华日报·交汇点、中国江苏网《血债累累 铁证如山——侵华日军在江苏犯下滔天罪行（部分统计）》（2025-12-13）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-05\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://jsnews.jschina.com.cn/jsyw/202512/t20251213_s693cb1cbe4b0819db6b36ce3.shtml",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://jsnews.jschina.com.cn/jsyw/202512/t20251213_s693cb1cbe4b0819db6b36ce3.shtml",
+      "name": "血债累累 铁证如山——侵华日军在江苏犯下滔天罪行（部分统计）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/jiangsu-massacres-list.jsonld",
+      "name": "侵华日军在江苏制造的惨案名录（部分统计）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

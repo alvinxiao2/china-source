@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:nanchang-profile:economy",
+  "name": "南昌经济概况",
+  "alternateName": "Nanchang Economy",
+  "description": "据南昌市统计局2025年经济运行分析，2025年全市地区生产总值8141.69亿元，按不变价格计算，比上年增长4.7%；其中第一产业增加值261.68亿元，第二产业增加值3381.13亿元，第三产业增加值4498.88亿元。全年全市规模以上工业增加值比上年增长7.0%，社会消费品零售总额2921.78亿元，同比增长2.6%。",
+  "text": [
+    "根据地区生产总值统一核算结果，2025年，全市地区生产总值8141.69亿元，跨越八千亿新台阶，按不变价格计算，比上年增长4.7%。其中，第一产业增加值261.68亿元，增长3.2%；第二产业增加值3381.13亿元，增长5.5%；第三产业增加值4498.88亿元，增长4.2%。",
+    "全年全市规模以上工业增加值比上年增长7.0%。分经济类型看，股份制企业增长6.9%，外商及港澳台商投资企业增长8.5%，私营企业增长14.3%。"
+  ],
+  "datePublished": "2026-01-26",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nc.gov.cn/ncszf/tjfx1/202601/05e40bffc5dd429aac122f372223620f.shtml",
+  "sourceEn": "https://www.nc.gov.cn/ncszf/tjfx1/202601/05e40bffc5dd429aac122f372223620f.shtml",
+  "isBasedOn": "https://www.nc.gov.cn/ncszf/tjfx1/202601/05e40bffc5dd429aac122f372223620f.shtml",
+  "documentTitle": "2025年全市经济总量实现新突破 高质量发展取得新成效",
+  "documentTitleEn": "Nanchang's Economic Aggregate Breaks New Ground in 2025",
+  "documentIssuers": [
+    "南昌市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南昌市统计局（《2025年全市经济总量实现新突破 高质量发展取得新成效》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nc.gov.cn/ncszf/tjfx1/202601/05e40bffc5dd429aac122f372223620f.shtml",
+      "name": "2025年全市经济总量实现新突破 高质量发展取得新成效"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/nanchang-profile/economy.jsonld",
+      "name": "南昌经济概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

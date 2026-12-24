@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-profile:central-soe-relocation",
+  "name": "央企疏解（雄安）",
+  "alternateName": "Central SOE Relocation (Xiongan)",
+  "description": "国务院国有资产监督管理委员会推动中央企业加大向雄安新区的疏解与投资力度。据国资委，中央企业在雄安已设立140余家机构或部门；中国中化控股有限责任公司、中国华能集团有限公司等3家央企正在雄安建设总部。雄安新区承接北京非首都功能，包括部分企业总部、高校、金融机构等。",
+  "text": [
+    "北京3月24日电——作为支持雄安新区高质量发展的更广泛努力的一部分，由中央政府直接管理的国有企业（央企）被要求加大向中国北方河北省雄安新区的疏解与投资力度。",
+    "国有企业已在雄安设立140余家机构或部门。中国中化控股有限责任公司、中国华能集团有限公司等3家国有企业正在雄安建设总部。",
+    "中国中化控股有限责任公司（一家化工集团）与中国华能集团有限公司（一家大型电力公司）已完成其在雄安的总部大楼主体建设。"
+  ],
+  "source": "https://english.www.gov.cn/news/202603/25/content_WS69c33f47c6d00ca5f9a0a153.html",
+  "datePublished": "2026-03",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished 来源",
+      "value": "来源页原文标注：2026-03（https://english.www.gov.cn/news/202603/25/content_WS69c33f47c6d00ca5f9a0a153.html）"
+    }
+  ],
+  "sourceEn": "https://english.www.gov.cn/news/202603/25/content_WS69c33f47c6d00ca5f9a0a153.html",
+  "sourceList": [
+    "https://english.www.gov.cn/news/202603/25/content_WS69c33f47c6d00ca5f9a0a153.html",
+    "https://english.www.gov.cn/statecouncil/ministries/202105/15/content_WS609fc919c6d0df57f98d990a.html",
+    "https://www.chinadaily.com.cn/a/202410/25/WS671af0ffa310f1265a1c98ab.html"
+  ],
+  "documentTitle": "China's central SOEs urged to step up investment in Xiong'an New Area",
+  "documentTitleEn": "China's central SOEs urged to step up investment in Xiong'an New Area",
+  "documentIssuers": [
+    "国务院国有资产监督管理委员会"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "sourceType": "official",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：国务院国有资产监督管理委员会（《China's central SOEs urged to step up investment in Xiong'an New Area》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（雄安无官方英文源）",
+    "事件驱动，非长期内容"
+  ],
+  "isBasedOn": "https://english.www.gov.cn/news/202603/25/content_WS69c33f47c6d00ca5f9a0a153.html",
+  "datePublishedBasis": "not-stated",
+  "evidence": [
+    {
+      "fact": "China's state-owned enterprises (SOEs) directly administered by the central government are urged to intensify relocation to and investment in the Xiong'an New Area in north China's Hebei Province",
+      "anchor": "China's state-owned enterprises (SOEs) directly administered by the central government are urged to intensify relocation to and investment in the Xiong'an New Area in north China's Hebei Province, as part of broader efforts to support the area's high-quality development."
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://english.www.gov.cn/news/202603/25/content_WS69c33f47c6d00ca5f9a0a153.html",
+      "name": "China's central SOEs urged to step up investment in Xiong'an New Area"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/central-soe-relocation.jsonld",
+      "name": "央企疏解（雄安）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

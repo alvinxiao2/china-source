@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-policy:gas-station-vapor-recovery-interpretation",
+  "name": "Interpretation of the Technical Specification for the Online Monitoring System for Vapor Recovery at Gas Stations in Xiongan New Area (Trial)",
+  "alternateName": "《雄安新区加油站油气回收在线监控系统技术规范（试行）》解读",
+  "description": "Released by the Ecology and Environment Bureau of Xiongan New Area on February 16,2026. The interpretation states that the Technical Specification for the Online Monitoring System for Vapor Recovery at Gas Stations in Xiongan New Area (Trial) includes nine parts:scope of application;normative references;terms and definitions;construction requirements for the online monitoring system for vapor recovery;.",
+  "text": [
+    "Interpretation of the Technical Specification for the Online Monitoring System for Vapor Recovery at Gas Stations in Xiongan New Area (Trial) (Ecology and Environment Bureau of Xiongan New Area, 2026-02-16)",
+    "The Technical Specification includes nine parts: scope of application; normative references; terms and definitions; construction requirements; data transmission; functional testing; acceptance requirements; operation and management requirements; and appendices."
+  ],
+  "datePublished": "2026-02-16",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.xiongan.gov.cn/20260216/29dbeacc2a6a4493a4d2102ebe944789/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260216/29dbeacc2a6a4493a4d2102ebe944789/c.html",
+  "documentTitle": "《雄安新区加油站油气回收在线监控系统技术规范（试行）》解读",
+  "documentTitleEn": "Interpretation of the Technical Specification for the Online Monitoring System for Vapor Recovery at Gas Stations in Xiongan New Area (Trial)",
+  "documentIssuers": [
+    "Ecology and Environment Bureau of Hebei Xiongan New Area"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Ecology and Environment Bureau of Hebei Xiongan New Area (\"《雄安新区加油站油气回收在线监控系统技术规范（试行）》解读\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "油气回收在线监控系统建设要求",
+      "anchor": "油气回收在线监控系统建设要求"
+    },
+    {
+      "fact": "油气回收在线系统数据传输",
+      "anchor": "油气回收在线系统数据传输"
+    },
+    {
+      "fact": "加油站油气回收在线监控系统功能检测",
+      "anchor": "加油站油气回收在线监控系统功能检测"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260216/29dbeacc2a6a4493a4d2102ebe944789/c.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/20260216/29dbeacc2a6a4493a4d2102ebe944789/c.html",
+      "name": "《雄安新区加油站油气回收在线监控系统技术规范（试行）》解读"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/gas-station-vapor-recovery-interpretation.jsonld",
+      "name": "Interpretation of the Technical Specification for the Online Monitoring System for Vapor Recovery at Gas Stations in Xiongan New Area (Trial)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

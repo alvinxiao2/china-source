@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "identifier": "place:en:culture-tourism:xichong-international-dark-sky-community",
+  "inLanguage": "en",
+  "name": "Xichong International Dark Sky Community",
+  "address": "Xichong, Nan'ao Subdistrict, Dapeng New District, Shenzhen",
+  "description": "Located in Xichong, Nan'ao Subdistrict, Dapeng New District, Shenzhen.In the \"2026 Summer Stargazing Guide\" officially released by the China Meteorological Administration, the Xichong International Dark Sky Community in Nan'ao on the Dapeng Peninsula stood out as one of only two representative stargazing destinations in Guangdong Province.",
+  "source": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12895978.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12895978.html",
+  "documentTitle": "西涌入选全国官方暑期观星指南",
+  "documentTitleEn": "Xichong Selected for the National Official Summer Stargazing Guide",
+  "alternateName": "西涌国际暗夜社区",
+  "documentIssuers": [
+    "Shenzhen Evening News"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. This record is a Place (tourism point). The information comes from the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports travel news (source: Shenzhen Evening News). The source does not specify the fixed service information, so please refer to the latest official information."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Evening News (\"西涌入选全国官方暑期观星指南\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12895978.html",
+  "datePublishedBasis": "not-stated"
+}

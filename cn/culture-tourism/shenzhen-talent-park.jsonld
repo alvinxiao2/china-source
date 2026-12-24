@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:shenzhen-talent-park",
+  "name": "深圳人才公园",
+  "description": "深圳人才公园地处南山区后海片区，毗邻粤港澳大湾区和深圳湾超级总部基地“双核心区”，是全国首个以“人才”为主题的市政公园，占地面积77万平方米，其中水体面积30万平方米，于2017年11月1日建成开放。",
+  "address": "深圳市南山区粤海街道蔚蓝海岸社区科苑南路3329号",
+  "telephone": "0755-86571987",
+  "source": "https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12595660.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12595660.html",
+  "documentTitle": "深圳人才公园",
+  "documentTitleEn": "Shenzhen Talent Park",
+  "documentIssuers": [
+    "深圳市城市管理和综合执法局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "交通指引：距离登良地铁站-C口580米，步行约10分钟。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市城市管理和综合执法局（《深圳人才公园》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12595660.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12595660.html",
+      "name": "深圳人才公园"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/shenzhen-talent-park.jsonld",
+      "name": "深圳人才公园"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

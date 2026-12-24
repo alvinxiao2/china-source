@@ -1,0 +1,236 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:culture-tourism:travel-agencies-shenzhen",
+  "name": "深圳市旅行社一览表",
+  "description": "深圳市文化广电旅游体育局公布的旅行社一览表（日期：2026-06-09）第一页，列出 20 家旅行社的名称与经营地址，含深圳招商蛇口国际邮轮母港有限公司等。",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "广东悦中旅游有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "广东悦中旅游有限公司",
+        "address": "深圳市罗湖区南湖街道嘉北社区建设路2016号南方证券大厦AB栋20B4、20B5单位"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "深圳市环旅通国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市环旅通国际旅行社有限公司",
+        "address": "深圳市罗湖区黄贝街道新谊社区凤凰路10号凤山大厦中座兼东座711"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "深圳市悦青国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市悦青国际旅行社有限公司",
+        "address": "深圳市福田区南园街道玉田社区上步南路1001号、1005号锦峰大厦A座12D"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "深圳兴洲国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳兴洲国际旅行社有限公司",
+        "address": "园岭街道华林社区八卦四路52号安吉尔大厦2008"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "深圳约游国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳约游国际旅行社有限公司",
+        "address": "深圳市罗湖区南湖街道和平社区嘉宾路4028号太平洋商贸大厦1717"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "深圳广之旅假日国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳广之旅假日国际旅行社有限公司",
+        "address": "深圳市罗湖区南湖街道渔邨社区嘉宾路4051号金威大厦1012"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "广东爱游环球国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "广东爱游环球国际旅行社有限公司",
+        "address": "深圳市罗湖区南湖街道和平社区深南东路4003号世界金融中心A7D"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "深圳市澳梦假期国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市澳梦假期国际旅行社有限公司",
+        "address": "深圳市南山区粤海街道麻岭社区高新中四道30号龙泰利科技大厦(海关大厦)509-1"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "广东旅橙国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "广东旅橙国际旅行社有限公司",
+        "address": "深圳市龙岗区坂田街道南坑社区雅宝路1号星河WORLDA1005-2"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "深圳招商蛇口国际邮轮母港有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳招商蛇口国际邮轮母港有限公司",
+        "address": "深圳市南山区蛇口海运路1号蛇口邮轮中心三楼"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "深圳汇锦国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳汇锦国际旅行社有限公司",
+        "address": "深圳市罗湖区南湖街道和平社区嘉宾路4028号太平洋商贸大厦24L"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "深圳市君悦之旅国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市君悦之旅国际旅行社有限公司",
+        "address": "深圳市南山区南山街道月亮湾社区月亮湾大道与棉山路交汇处南侧诚盈商务中心B、C栋C227"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "深圳市享行国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市享行国际旅行社有限公司",
+        "address": "深圳市福田区园岭街道华林社区八卦五街4号八卦岭工业区544栋606"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "幻美（深圳）国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "幻美（深圳）国际旅行社有限公司",
+        "address": "深圳市罗湖区南湖街道新南社区深南东路2011号万科深南广场T1座，T2座508-1"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "深圳市蔚蓝国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市蔚蓝国际旅行社有限公司",
+        "address": "深圳市罗湖区笋岗街道宝岗路269号大华商务大厦415"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "深圳市享游国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市享游国际旅行社有限公司",
+        "address": "深圳市福田区莲花街道福中社区彩田路5015号中银大厦A、B座B座18层1821"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "深圳常辉国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳常辉国际旅行社有限公司",
+        "address": "深圳市龙华区龙华街道清华社区清湖新碑村12-16号201"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "深圳市琥珀国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市琥珀国际旅行社有限公司",
+        "address": "深圳市罗湖区南湖街道嘉北社区东门南路3005号寸金大厦2425"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "深圳市天下风情国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市天下风情国际旅行社有限公司",
+        "address": "深圳市龙华区民治街道民泰社区星河盛世A1-A6栋A3栋2单元1707"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "深圳爱之旅国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳爱之旅国际旅行社有限公司",
+        "address": "深圳市盐田区海山街道田东社区深盐路2028号大百汇生命健康产业园1栋二单元1301"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/lyl/lxs/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/lyl/lxs/index.html",
+  "documentTitle": "旅行社一览表",
+  "documentTitleEn": "List of Travel Agencies in Shenzhen",
+  "documentIssuers": [
+    "深圳市文化广电旅游体育局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "官方名录页（深圳市文化广电旅游体育局，2026-06-09）为分页表，本件收录第一页 20 条；完整名单以官方页面实时信息为准。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市文化广电旅游体育局（《旅行社一览表》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/lyl/lxs/index.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-industry:computing-hub-energy",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "source": "https://www.wulanchabu.gov.cn/tpxw/1971611.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/tpxw/1971611.html",
+  "documentTitle": "从“草原云谷”到“Token之都”——乌兰察布市加快构建全链条数智产业新生态",
+  "documentTitleEn": "From \"Grassland Cloud Valley\" to \"Token Capital\" – Ulanqab Builds a Full-Chain Digital-Intelligence Industry Ecosystem",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "retrievedAt": "2026-10-10",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "dateModified": "2026-10-17",
+  "datePublished": "2026-06-03",
+  "@type": "CreativeWork",
+  "name": "乌兰察布算力能源与绿电供给",
+  "alternateName": "Ulanqab Computing Power Energy and Green Electricity Supply",
+  "description": "乌兰察布依托风光资源为算力供能：全市新能源装机规模2028.8万千瓦，绿电占比67%，位居全国前列；中金数据建成全国首个数据中心绿电直连源网荷储一体化项目，配套30万千瓦绿电及4.5万千瓦储能，年自发自用绿电8.48亿千瓦时，可再生能源替代率38.74%。",
+  "dataYear": 2026,
+  "text": [
+    "全市新能源装机规模达2028.8万千瓦，绿电占比达到67%，位居全国前列。",
+    "中金数据建成全国首个源网荷储一体化项目并稳定运行，项目配套30万千瓦绿电及4.5万千瓦储能，全容量投产后，年可产出自发自用绿电8.48亿千瓦时，可再生能源替代率38.74%。"
+  ],
+  "attribution": "数据来源：乌兰察布市人民政府（《从“草原云谷”到“Token之都”》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "新能源装机2028.8万千瓦 / 绿电占比67%",
+      "anchor": "全市新能源装机规模达2028.8万千瓦，绿电占比达到67%，位居全国前列。"
+    },
+    {
+      "fact": "中金数据项目年绿电8.48亿千瓦时 / 替代率38.74%",
+      "anchor": "年可产出自发自用绿电8.48亿千瓦时，可再生能源替代率38.74%，有效降低数据中心用电成本、减少碳排放。"
+    }
+  ],
+  "notes": [
+    "‘全国首个’为发布方本地表述，本件按原文照录。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/tpxw/1971611.html",
+      "name": "从“草原云谷”到“Token之都”——乌兰察布市加快构建全链条数智产业新生态"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/computing-hub-energy.jsonld",
+      "name": "乌兰察布算力能源与绿电供给"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

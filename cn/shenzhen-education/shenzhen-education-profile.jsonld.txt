@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-education:shenzhen-education-profile",
+  "name": "深圳市教育局——机构设置、承载域名与教育涉外职能",
+  "description": "深圳市教育局门户网站（szeb.sz.gov.cn，首页题「深圳市教育局门户网站」）是深圳本级教育行政信息与服务的主要权威 .gov.cn 承载站点，栏目设信息公开、教育新闻、教育服务、政务服务、公众参与、重点业务；重点业务含教师资格认定、学生资助、教育培训机构设立变更、学位申请。",
+  "text": [
+    "承载域名：szeb.sz.gov.cn（深圳市教育局门户网站）；本站另有「深圳市招生考试办公室」子站（szeb.sz.gov.cn/szzkw）。",
+    "内设机构（本页逐字列出 14 个）：市委教育工委办公室（市委教育工作领导小组办公室秘书处）；办公室（审批服务处）；机关党委（人事处）；发展规划和政策法规处（综合改革处）；基建财务处；教师工作处；高等教育处；基础教育一处；基础教育二处（职业教育处）；校外教育和培训监管处；社会力量办学管理处（教育国际交流处）；体育卫生和艺术教育处；学校安全管理处；教育督导处（市政府教育督导室）。",
+    "重点业务栏目：教师资格认定、学生资助、教育培训机构设立变更、学位申请。",
+    "联系方式（页脚逐字）：主办单位 深圳市教育局；地址 深圳市福田区市民中心C区二层；邮编 518035；电话 12345；传真 0755-88101500；网站标识码 4403000007；技术维护 深圳市教育信息技术中心。"
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "权威主体",
+      "value": "深圳市教育局"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "承载域名",
+      "value": "szeb.sz.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "教育涉外职能处室",
+      "value": "社会力量办学管理处（教育国际交流处）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公开电话",
+      "value": "12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "传真",
+      "value": "0755-88101500"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "地址",
+      "value": "深圳市福田区市民中心C区二层；邮编 518035"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "网站标识码",
+      "value": "4403000007"
+    }
+  ],
+  "source": "https://szeb.sz.gov.cn/home/xxgk/flzy/jgzn2/nsjg2/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://szeb.sz.gov.cn/home/xxgk/flzy/jgzn2/nsjg2/index.html",
+  "documentTitle": "内设机构（深圳市教育局）",
+  "documentTitleEn": "Internal Offices (Shenzhen Municipal Education Bureau)",
+  "documentIssuers": [
+    "深圳市教育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市教育局（《内设机构（深圳市教育局）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "教育培训机构设立变更",
+      "anchor": "教育培训机构设立变更"
+    }
+  ],
+  "notes": [
+    "本方向实测可达的 .gov.cn 落点均为 **HTTPS**（未发现 http-only），故本批不设 scheme 字段。*.sz.gov.cn 为**泛解析**（DNS 解析成功 ≠ 站点存在）。",
+    "本件 source 为深圳市教育局「信息公开 > 机构职能 > 内设机构」索引页。",
+    "如实记（查不到）：深圳本级未检索到独立的教育涉外/国际学校专门域名（www.szeb.sz.gov.cn 无 DNS 记录；jyj.sz.gov.cn 解析到泛解析地址但站点不存在（不可达）。",
+    "深圳市人民政府外事办公室（市外办）站点为 https://fao.sz.gov.cn/ （题「深圳市人民政府外事办公室」）；wsb.sz.gov.cn、wqb.sz.gov.cn 均无响应。本批未在市外办站内检索到教育涉外专栏，故未建件。",
+    "需登录页面不收录；非 .gov.cn 入口只在 notes 标注。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/home/xxgk/flzy/jgzn2/nsjg2/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://szeb.sz.gov.cn/home/xxgk/flzy/jgzn2/nsjg2/index.html",
+      "name": "内设机构（深圳市教育局）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-education/shenzhen-education-profile.jsonld",
+      "name": "深圳市教育局——机构设置、承载域名与教育涉外职能"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

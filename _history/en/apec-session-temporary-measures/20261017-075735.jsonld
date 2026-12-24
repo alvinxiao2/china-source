@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "inLanguage": "en",
+  "identifier": "creativework:en:apec:apec-session-temporary-measures",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13008811.html",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13008811.html",
+  "documentTitle": "市七届人大常委会第五十二次会议通过决定 为APEC会议筹备和举办工作提供法治保障",
+  "documentTitleEn": "Decision of the 52nd Session of the Standing Committee of the 7th Shenzhen Municipal People's Congress Providing Legal Safeguards for APEC Preparation and Hosting",
+  "documentIssuers": [
+    "深圳市人民代表大会常务委员会"
+  ],
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "retrievedAt": "2026-10-10",
+  "dateChecked": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "datePublished": "2026-10-01",
+  "@type": "CreativeWork",
+  "name": "Decision Authorizing the Shenzhen Municipal Government to Adopt Temporary Administrative Measures for APEC 2026",
+  "alternateName": "Decision Authorizing the Shenzhen Municipal Government to Adopt Temporary Administrative Measures for APEC 2026",
+  "description": "Adopted on 2026-09-30 by the 52nd session of the 7th Shenzhen Municipal People's Congress. It authorizes the municipal government to set temporary administrative measures in public security, urban management and transport during the APEC 33rd Economic Leaders' Meeting, in force until 2026-11-30. The meeting is held in Shenzhen on 2026-11-18/19.",
+  "text": [
+    "The 33rd APEC Economic Leaders' Meeting will be held in Shenzhen, Guangdong Province, from November 18 to November 19, 2026. To guarantee the preparatory and hosting work and ensure the smooth holding of the meeting, the following decision is hereby made:",
+    "During the preparation and holding of the meeting, the Municipal People's Government may, in accordance with the principles of lawfulness, necessity, moderation, precision and scientificity, and on the premise of not conflicting with the basic principles of the city's regulations, prescribe temporary administrative measures in areas such as public security, urban management and transportation by issuing decisions or orders. The relevant decisions or orders shall specify the specific implementation period, be announced to the public in a timely manner, and be reported to the Standing Committee of the Municipal People's Congress for the record in accordance with relevant provisions.",
+    "This decision shall take effect on the date of promulgation and remain in force until November 30, 2026."
+  ],
+  "validFrom": "2026-09-30",
+  "validUntil": "2026-11-30",
+  "documentSection": "深圳市第七届人民代表大会常务委员会公告 第二四八号",
+  "attribution": "数据来源：Standing Committee of the Shenzhen Municipal People's Congress (source text in Chinese; this is a non-official translation)\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "evidence": [
+    {
+      "fact": "会议日期 2026-11-18 至 11-19",
+      "anchor": "亚太经合组织第三十三次领导人非正式会议将于2026年11月18日至11月19日在广东省深圳市举行。"
+    },
+    {
+      "fact": "授权范围含交通运输临时性行政措施",
+      "anchor": "在公共安全、城市管理、交通运输等方面规定临时性行政措施。"
+    },
+    {
+      "fact": "实施期限至 2026-11-30",
+      "anchor": "本决定自公布之日起施行，实施期限至2026年11月30日。"
+    }
+  ],
+  "notes": [
+    "本件为法定授权文件，非具体管制措施；具体管制路段、时间由市政府另行发布决定或命令。",
+    "网页 信息提供日期 2026-10-01；人大常委会会议通过日 2026-09-30。"
+  ],
+  "datePublishedBasis": "page",
+  "verificationStatus": "unverified",
+  "isRelatedTo": [
+    {
+      "@id": "creativework:cn:apec:apec-session-traffic-control"
+    }
+  ]
+}

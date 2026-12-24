@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:beijing-tourism:festivals-events",
+  "name": "2025年北京消费季活动",
+  "alternateName": "Beijing Consumption Season 2025 Events",
+  "description": "2025年全国消费促进月暨京津冀消费季于2月22日开启，由商务部与北京市、天津市、河北省人民政府共同主办。北京市2025年全年搭建“1+12+17+N”活动体系，以“京彩四季 精彩消费”为总主题，聚焦12大主题场景，打造北京国际文旅消费博览会、体育消费节、全球首发节、国际美食荟等17项精品活动，并引导各类市场主体举办N项促消费活动。其中北京国际文旅消费博览会于6月举办，第十六届北京奥运城市体育文化节于8月至12月开展系列赛事。",
+  "text": [
+    "由商务部、北京市人民政府、天津市人民政府、河北省人民政府共同主办“2025年全国消费促进月暨京津冀消费季”于2月22日盛大开启。",
+    "北京市2025年将坚持市区联动、部门协同、政企合力，突出消费惠民利民，全年搭建“1+12+17+N”活动体系，以“京彩四季 精彩消费”为总主题，聚焦“时尚·首秀京城”“漫步·游览京城”“冰雪·炫动京城”等“京彩四季”12大主题场景，打造北京国际文旅消费博览会、体育消费节、全球首发节、国际美食荟等17项精品活动，引导各类市场主体举办N项覆盖商文旅体多元领域的促消费活动，激发消费市场活力，满足多元化消费需求。",
+    "9.北京国际文旅消费博览会。6月，邀请全国各地文旅部门、文旅相关企事业单位以及外国旅游部门和团体、在华文旅机构参展，全方位展示国内文旅促消费和国际文旅交流合作新成果。",
+    "12.第十六届北京奥运城市体育文化节。8月-12月，开展北京奥运城市体育文化节系列赛事活动。"
+  ],
+  "datePublished": "2025-02-24",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.beijing.gov.cn/ywdt/gzdt/202502/t20250224_4018214.html",
+  "sourceEn": "https://www.beijing.gov.cn/ywdt/gzdt/202502/t20250224_4018214.html",
+  "isBasedOn": "https://www.beijing.gov.cn/ywdt/gzdt/202502/t20250224_4018214.html",
+  "documentTitle": "京彩四季 精彩消费——2025年北京消费季全年活动指南来了_部门动态_首都之窗_北京市人民政府门户网站",
+  "documentTitleEn": "Colourful Seasons, Wonderful Consumption (京彩四季 精彩消费) - 2025 Beijing Consumption Season Annual Event Guide - Department News - Capital Window - Beijing Municipal People's Government Portal",
+  "documentIssuers": [
+    "北京市商务局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：北京市商务局（《京彩四季 精彩消费——2025年北京消费季全年活动指南来了_部门动态_首都之窗_北京市人民政府门户网站》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "年度活动体系“1+12+17+N”：12大主题场景、17项精品活动；页面按序号列出全年月度节庆活动安排。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.beijing.gov.cn/ywdt/gzdt/202502/t20250224_4018214.html",
+      "name": "京彩四季 精彩消费——2025年北京消费季全年活动指南来了_部门动态_首都之窗_北京市人民政府门户网站"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/beijing-tourism/festivals-events.jsonld",
+      "name": "2025年北京消费季活动"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

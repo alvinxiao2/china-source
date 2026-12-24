@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:urumqi-tourism:culture-heritage",
+  "name": "Urumqi Cultural Heritage",
+  "alternateName": "乌鲁木齐文化遗产",
+  "description": "A tourism-route page of the Urumqi municipal government features a Silk Road heritage route linking cultural landmarks such as the Regional Museum, the International Grand Bazaar and intangible-heritage exhibition halls, allowing visitors to savour the Silk Road legacy and intangible-heritage craftsmanship. A 'red heart' route visits revolutionary sites, memorial halls and patriotic education venues to relive turbulent years and carry forward the revolutionary spirit.",
+  "text": [
+    "I. Silk Road Heritage Walk: Immerse yourself in the millennia-old Silk Road legacy, visiting cultural landmarks such as the Regional Museum, the International Grand Bazaar and intangible-heritage exhibition halls, savouring the ancient cultural thread and encountering intangible-heritage craftsmanship.",
+    "X. Red Heart Walk: Seek out revolutionary sites, memorial halls and patriotic-education venues, reliving the turbulent years, carrying forward the revolutionary spirit and drawing strength to press ahead."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.wlmq.gov.cn/wlmqs/c119055/202604/326477e0e6394fa78fd4fa2d85bb525e.shtml",
+  "sourceEn": "https://www.wlmq.gov.cn/wlmqs/c119055/202604/326477e0e6394fa78fd4fa2d85bb525e.shtml",
+  "isBasedOn": "https://www.wlmq.gov.cn/wlmqs/c119055/202604/326477e0e6394fa78fd4fa2d85bb525e.shtml",
+  "documentTitle": "十大线路：“嗨玩乌鲁木齐”畅游线路推荐",
+  "documentTitleEn": "Ten Routes: Recommended Tours of Urumqi",
+  "documentIssuers": [
+    "乌鲁木齐市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌鲁木齐市人民政府（《十大线路：“嗨玩乌鲁木齐”畅游线路推荐》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wlmq.gov.cn/wlmqs/c119055/202604/326477e0e6394fa78fd4fa2d85bb525e.shtml",
+      "name": "十大线路：“嗨玩乌鲁木齐”畅游线路推荐"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/urumqi-tourism/culture-heritage.jsonld",
+      "name": "Urumqi Cultural Heritage"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

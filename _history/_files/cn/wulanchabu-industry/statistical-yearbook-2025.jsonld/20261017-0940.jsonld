@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-industry:statistical-yearbook-2025",
+  "name": "乌兰察布统计年鉴2025卷（2024年数据）",
+  "alternateName": "Ulanqab Statistical Yearbook 2025 (2024 Data)",
+  "description": "乌兰察布市统计局2025年12月19日发布的《乌兰察布统计年鉴2025卷（2024年数据）》。该页正文仅提供附件下载入口，未见正文文字；具体数据以附件为准。本件如实记录：统计年鉴为汇总口径的数据汇编，非企业名册。",
+  "source": "https://www.wulanchabu.gov.cn/tjnj/1912019.html",
+  "datePublished": "未标注",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "dataYear": 2024,
+  "sourceLanguage": "zh-Hans",
+  "sourceEn": "https://www.wulanchabu.gov.cn/tjnj/1912019.html",
+  "documentTitle": "乌兰察布统计年鉴2025卷（2024年数据）",
+  "documentTitleEn": "Ulanqab Statistical Yearbook 2025 (2024 Data)",
+  "documentIssuers": [
+    "乌兰察布市统计局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市统计局（《乌兰察布统计年鉴2025卷（2024年数据）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "汇总口径，非企业名册 —— 年鉴为汇总口径的数据汇编，不含企业名称。",
+    "本页正文为附件下载页，未见正文文字；具体数据以附件为准。"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/tjnj/1912019.html",
+  "datePublishedBasis": "not-stated"
+}

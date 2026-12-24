@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-policy:fire-emergency-plan-interpretation",
+  "name": "《乌兰察布市火灾事故应急预案》政策解读",
+  "alternateName": "Policy Interpretation of the \"Fire Accident Emergency Plan of Ulanqab City\"",
+  "description": "乌兰察布市消防救援支队2026年8月发布，为《乌兰察布市火灾事故应急预案》的政策解读。解读说明预案依据消防法、突发事件应对法等制定；根据人员伤亡、受灾户数和直接财产损失，火灾事故分为特别重大、重大、较大、一般4个等级，火警分为五级（绿、蓝、黄、橙、红），应急响应由低到高划分为Ⅰ级、Ⅱ级、Ⅲ级三个等级。",
+  "text": [
+    "《乌兰察布市火灾事故应急预案》政策解读（乌兰察布市消防救援支队 2026年8月28日）",
+    "根据火灾造成的人员伤亡、受灾户数和直接财产损失，火灾事故分为4个等级：特别重大火灾、重大火灾、较大火灾、一般火灾。"
+  ],
+  "datePublished": "2026-08-28",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/zcjd/2022797.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zcjd/2022797.html",
+  "documentTitle": "《乌兰察布市火灾事故应急预案》政策解读",
+  "documentTitleEn": "Policy Interpretation of the \"Fire Accident Emergency Plan of Ulanqab City\"",
+  "documentIssuers": [
+    "乌兰察布市消防救援支队"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市消防救援支队（《《乌兰察布市火灾事故应急预案》政策解读》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "受灾户数和直接财产损失",
+      "anchor": "受灾户数和直接财产损失"
+    },
+    {
+      "fact": "应急响应由低到高划分为Ⅰ级",
+      "anchor": "应急响应由低到高划分为Ⅰ级"
+    }
+  ],
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/zcjd/2022797.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/zcjd/2022797.html",
+      "name": "《乌兰察布市火灾事故应急预案》政策解读"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/fire-emergency-plan-interpretation.jsonld",
+      "name": "《乌兰察布市火灾事故应急预案》政策解读"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

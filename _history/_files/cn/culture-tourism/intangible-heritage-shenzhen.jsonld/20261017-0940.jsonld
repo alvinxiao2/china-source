@@ -1,0 +1,236 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:culture-tourism:intangible-heritage-shenzhen",
+  "name": "深圳市非物质文化遗产一览表",
+  "description": "深圳市文化广电旅游体育局公布的非物质文化遗产一览表（日期：2026-07-06）第一页，列出 20 个非遗项目的名称、级别、类别与保护区域，级别涵盖国家级、省级、市级，类别含民间文学、传统音乐、传统舞蹈等，如灯舞（沙头角鱼灯舞）、麒麟舞（大船坑舞麒麟）、狮舞（松岗七星狮舞）等。",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "望烟楼的传说",
+      "item": {
+        "@type": "Place",
+        "name": "望烟楼的传说",
+        "description": "级别 省级｜类别 民间文学｜保护区域 宝安区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "陈仙姑的故事",
+      "item": {
+        "@type": "Place",
+        "name": "陈仙姑的故事",
+        "description": "级别 市级｜类别 民间文学｜保护区域 光明区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "应人石的传说",
+      "item": {
+        "@type": "Place",
+        "name": "应人石的传说",
+        "description": "级别 省级｜类别 民间文学｜保护区域 宝安区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "观澜客家山歌",
+      "item": {
+        "@type": "Place",
+        "name": "观澜客家山歌",
+        "description": "级别 市级｜类别 传统音乐｜保护区域 龙华区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "客家山歌（石岩客家山歌）",
+      "item": {
+        "@type": "Place",
+        "name": "客家山歌（石岩客家山歌）",
+        "description": "级别 省级｜类别 传统音乐｜保护区域 宝安区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "大鹏山歌",
+      "item": {
+        "@type": "Place",
+        "name": "大鹏山歌",
+        "description": "级别 省级｜类别 传统音乐｜保护区域 大鹏新区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "龙岗皆歌",
+      "item": {
+        "@type": "Place",
+        "name": "龙岗皆歌",
+        "description": "级别 市级｜类别 传统音乐｜保护区域 龙岗区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "盐田山歌",
+      "item": {
+        "@type": "Place",
+        "name": "盐田山歌",
+        "description": "级别 市级｜类别 传统音乐｜保护区域 盐田区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "东山渔歌",
+      "item": {
+        "@type": "Place",
+        "name": "东山渔歌",
+        "description": "级别 市级｜类别 传统音乐｜保护区域 大鹏新区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "古琴艺术（岭南派·深圳）",
+      "item": {
+        "@type": "Place",
+        "name": "古琴艺术（岭南派·深圳）",
+        "description": "级别 市级｜类别 传统音乐｜保护区域 南山区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "古琴艺术（虞山琴派·深圳）",
+      "item": {
+        "@type": "Place",
+        "name": "古琴艺术（虞山琴派·深圳）",
+        "description": "级别 市级｜类别 传统音乐｜保护区域 福田区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "灯舞（沙头角鱼灯舞）",
+      "item": {
+        "@type": "Place",
+        "name": "灯舞（沙头角鱼灯舞）",
+        "description": "级别 国家级｜类别 传统舞蹈｜保护区域 盐田区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "麒麟舞（大船坑舞麒麟）",
+      "item": {
+        "@type": "Place",
+        "name": "麒麟舞（大船坑舞麒麟）",
+        "description": "级别 国家级｜类别 传统舞蹈｜保护区域 龙华区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "麒麟舞（坂田永胜堂舞麒麟）",
+      "item": {
+        "@type": "Place",
+        "name": "麒麟舞（坂田永胜堂舞麒麟）",
+        "description": "级别 国家级｜类别 传统舞蹈｜保护区域 龙岗区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "狮舞（松岗七星狮舞）",
+      "item": {
+        "@type": "Place",
+        "name": "狮舞（松岗七星狮舞）",
+        "description": "级别 国家级｜类别 传统舞蹈｜保护区域 宝安区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "龙舞（龙岗舞龙）",
+      "item": {
+        "@type": "Place",
+        "name": "龙舞（龙岗舞龙）",
+        "description": "级别 省级｜类别 传统舞蹈｜保护区域 龙岗区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "狮舞（福永醒狮）",
+      "item": {
+        "@type": "Place",
+        "name": "狮舞（福永醒狮）",
+        "description": "级别 省级｜类别 传统舞蹈｜保护区域 宝安区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "龙城舞麒麟",
+      "item": {
+        "@type": "Place",
+        "name": "龙城舞麒麟",
+        "description": "级别 省级｜类别 传统舞蹈｜保护区域 龙岗区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "黎围舞麒麟",
+      "item": {
+        "@type": "Place",
+        "name": "黎围舞麒麟",
+        "description": "级别 省级｜类别 传统舞蹈｜保护区域 罗湖区"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "观澜舞麒麟",
+      "item": {
+        "@type": "Place",
+        "name": "观澜舞麒麟",
+        "description": "级别 省级｜类别 传统舞蹈｜保护区域 龙华区"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/whl/whycb/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/whl/whycb/index.html",
+  "documentTitle": "非物质文化遗产一览表",
+  "documentTitleEn": "List of Intangible Cultural Heritage Items in Shenzhen",
+  "documentIssuers": [
+    "深圳市文化广电旅游体育局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "官方名录页（深圳市文化广电旅游体育局，2026-07-06）为分页表，本件收录第一页 20 条；该表不含项目地址，仅列级别/类别/保护区域。完整名单以官方页面实时信息为准。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市文化广电旅游体育局（《非物质文化遗产一览表》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/whl/whycb/index.html",
+  "datePublishedBasis": "not-stated"
+}

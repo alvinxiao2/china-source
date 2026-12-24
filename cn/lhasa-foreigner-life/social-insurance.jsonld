@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:lhasa-foreigner-life:social-insurance",
+  "name": "在华就业外国人社会保险",
+  "alternateName": "Social Insurance for Foreigners Employed in China",
+  "description": "在中国境内依法注册或者登记的企业、事业单位、社会团体、民办非企业单位、基金会、律师事务所、会计师事务所等组织招用的外国人，应当依法参加职工基本养老保险、职工基本医疗保险、工伤保险、失业保险和生育保险，由用人单位和本人按照规定缴纳社会保险费。用人单位招用外国人的，应当自办理就业证件之日起30日内为其办理社会保险登记。社会保险经办机构应当根据《外国人社会保障号码编制规则》为外国人建立社会保障号码，并发放中华人民共和国社会保障卡。外国人死亡的，其社会保险个人账户余额可以依法继承。",
+  "text": [
+    "在中国境内依法注册或者登记的企业、事业单位、社会团体、民办非企业单位、基金会、律师事务所、会计师事务所等组织（以下称用人单位）依法招用的外国人，应当依法参加职工基本养老保险、职工基本医疗保险、工伤保险、失业保险和生育保险，由用人单位和本人按照规定缴纳社会保险费。",
+    "用人单位招用外国人的，应当自办理就业证件之日起30日内为其办理社会保险登记。",
+    "社会保险经办机构应当根据《外国人社会保障号码编制规则》，为外国人建立社会保障号码，并发放中华人民共和国社会保障卡。",
+    "外国人死亡的，其社会保险个人账户余额可以依法继承。"
+  ],
+  "datePublished": "2024-12-24",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://hrss.lasa.gov.cn/rsj/wjzl/202412/05250c4b53ee4daa92e193588a56d5ca.shtml",
+  "sourceEn": "https://hrss.lasa.gov.cn/rsj/wjzl/202412/05250c4b53ee4daa92e193588a56d5ca.shtml",
+  "isBasedOn": "https://hrss.lasa.gov.cn/rsj/wjzl/202412/05250c4b53ee4daa92e193588a56d5ca.shtml",
+  "documentTitle": "在中国境内就业的外国人参加社会保险暂行办法_政策文件_拉萨市人力资源和社会保障局",
+  "documentTitleEn": "Interim Measures for the Participation of Foreigners Employed in China in Social Insurance — Policy Document — Lhasa Municipal Human Resources and Social Security Bureau",
+  "documentIssuers": [
+    "拉萨市人力资源和社会保障局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：拉萨市人力资源和社会保障局（《在中国境内就业的外国人参加社会保险暂行办法_政策文件_拉萨市人力资源和社会保障局》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "拉萨市人社局转载的国家办法（2024年修订版），含参保范围、30日登记时限、社保号码与社保卡。30日＝30日；2011年10月15日＝2011-10-15。该页未列拉萨本地社保经办窗口地址与电话。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://hrss.lasa.gov.cn/rsj/wjzl/202412/05250c4b53ee4daa92e193588a56d5ca.shtml",
+      "name": "在中国境内就业的外国人参加社会保险暂行办法_政策文件_拉萨市人力资源和社会保障局"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lhasa-foreigner-life/social-insurance.jsonld",
+      "name": "在华就业外国人社会保险"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "verificationStatus": "unverified"
+}

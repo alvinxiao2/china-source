@@ -1,0 +1,521 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:zhejiang-massacres-list",
+  "name": "侵华日军在浙江制造的惨案名录（部分）",
+  "description": "抗日战争纪念网《日寇暴行录:1937年8月—1944年12月日军在浙江省的暴行(2)》与《日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)》两文所列日军在浙江制造的惨案，按两文小标题逐案收录，共 23 项，逐项记载时间、地点、死难人数与原文记述。两文均为转载综述，所列惨案为举例性质，不是全省的完整统计。",
+  "numberOfItems": 23,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "西塘镇惨案",
+      "item": {
+        "@type": "Event",
+        "name": "西塘镇惨案",
+        "startDate": "1937年11月11日",
+        "location": {
+          "@type": "Place",
+          "name": "嘉善县西塘镇"
+        },
+        "description": "1937年11月11日，日军“冲锋队”从祥符荡方向冲进嘉善县西塘镇，见人便杀，有的被刺刀乱刺而死，有的被机枪打死，一日之间被杀死居民56人之多。",
+        "casualties": "被杀死居民56人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "天凝镇惨案",
+      "item": {
+        "@type": "Event",
+        "name": "天凝镇惨案",
+        "startDate": "1938年5月1日",
+        "location": {
+          "@type": "Place",
+          "name": "嘉善县天凝镇"
+        },
+        "description": "1938年5月1日晨，数十名日军乘3艘汽艇从嘉兴王江泾来天凝镇“扫荡”，先用掷弹筒、机枪密集扫射，冲进镇上见人便杀、见房屋就焚烧，大火连烧两天两夜，被烧房屋达2000余间；费家厅茶店店主吴家寿等6人被枪杀或烧死。",
+        "casualties": "6人被枪杀或烧死，烧毁房屋2000余间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "黄泥褛村惨案",
+      "item": {
+        "@type": "Event",
+        "name": "黄泥褛村惨案",
+        "startDate": "1939年农历三月十八日",
+        "location": {
+          "@type": "Place",
+          "name": "嘉善县大通乡黄泥褛村"
+        },
+        "description": "1939年农历三月十八日，黄泥褛一村就被杀17人，受伤3人，有8户人家房屋被烧；村民乔阿七被日军在胸口猛刺两刀后连连惨叫而亡。",
+        "casualties": "被杀17人，受伤3人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "丁栅乡惨案",
+      "item": {
+        "@type": "Event",
+        "name": "丁栅乡惨案",
+        "startDate": "1942年农历正月二十六日-二十七日",
+        "location": {
+          "@type": "Place",
+          "name": "嘉善县丁栅乡"
+        },
+        "description": "1942年农历正月二十六日，日军冲进丁栅乡，抓来农民20多人关在小屋内严刑拷打，折磨到二十七日傍晚，将费金生、费福生、江大观等人一个个拖出去杀害，日军接连杀了9人，屋外尸横一地，血水淌满场地。",
+        "casualties": "接连杀害9人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "龙家港惨案",
+      "item": {
+        "@type": "Event",
+        "name": "龙家港惨案",
+        "startDate": "1942年农历正月十七日",
+        "location": {
+          "@type": "Place",
+          "name": "嘉善县汾玉乡龙家港村"
+        },
+        "description": "1942年农历正月十七日，日军在嘉善县汾玉乡龙家港村进行八天八夜烧杀抢掠，全村70户农家的284间住房被烧去245间，并在浦家埭、北库、施家港三处设临时监狱、挖“杀人坑”；单是浦家埭的杀人坑中被杀害的男女就达百余人。",
+        "casualties": "浦家埭杀人坑中被杀害的男女百余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "朱家浜惨案",
+      "item": {
+        "@type": "Event",
+        "name": "朱家浜惨案",
+        "startDate": "1942年农历五月十二日",
+        "location": {
+          "@type": "Place",
+          "name": "嘉善县大云乡朱家浜村"
+        },
+        "description": "1942年农历五月十二日下午，日军窜到大云乡朱家浜村一带“扫荡”，屠杀平民70多人，仅朱家浜一村就杀害15人；沈阿知全家7个人被枪杀6人。",
+        "casualties": "屠杀平民70多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "嘉善全县战时损失",
+      "item": {
+        "@type": "Event",
+        "name": "嘉善全县战时损失",
+        "startDate": "1937年11月15日",
+        "location": {
+          "@type": "Place",
+          "name": "嘉善县"
+        },
+        "description": "1937年11月15日，日军“冲锋队”自平湖金山卫方向袭侵嘉善县境内，全县沦陷；抗日战争期间，日军暴行所致，嘉善全县死亡平民22511人，毁房80580间。",
+        "casualties": "死亡平民22511人，毁房80580间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "王江泾惨案",
+      "item": {
+        "@type": "Event",
+        "name": "王江泾惨案",
+        "startDate": "1937年11月17日",
+        "location": {
+          "@type": "Place",
+          "name": "嘉兴县王江泾镇"
+        },
+        "description": "1937年11月17日，日军第六师团(一说是第十八师团)一部从杭州湾登陆，在王江泾镇烧毁民房1300余间，杀死平民20人。",
+        "casualties": "杀死平民20人，烧毁民房1300余间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "南浔镇惨案",
+      "item": {
+        "@type": "Event",
+        "name": "南浔镇惨案",
+        "startDate": "1937年11月29日",
+        "location": {
+          "@type": "Place",
+          "name": "吴兴县南浔镇"
+        },
+        "description": "1937年11月29日下午4时，日军分两路侵入南浔镇，大肆烧杀，全镇被焚烧民屋4993间，被杀害居民400余人，被毁学校有南浔中学、浔溪小学和贫儿院等7所。",
+        "casualties": "被杀害居民400余人，烧房4993间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "获港惨案",
+      "item": {
+        "@type": "Event",
+        "name": "获港惨案",
+        "startDate": "1937年11月22日",
+        "location": {
+          "@type": "Place",
+          "name": "吴兴县获港镇"
+        },
+        "description": "1937年11月22日，日军从嘉兴分水陆两路入侵吴兴县，首先在获港登陆，居民事先毫无所知，日军大肆屠杀，居民横尸遍地；敌军走后，目击者凌以安和获港镇负责人章苍林检点尸体，共41具。",
+        "casualties": "检点尸体共41具"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "吴兴城惨案",
+      "item": {
+        "@type": "Event",
+        "name": "吴兴城惨案",
+        "startDate": "1937年11月24日",
+        "location": {
+          "@type": "Place",
+          "name": "吴兴县城"
+        },
+        "description": "1937年11月24日，日军攻陷吴兴，当时城内无法撤走的居民有六七千人，日军杀人放火、奸淫掳掠；据当时红十字会及“维持会”收尸估计，街上被害人尸体约有300余具。",
+        "casualties": "街上被害人尸体约有300余具"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "潘公桥惨案",
+      "item": {
+        "@type": "Event",
+        "name": "潘公桥惨案",
+        "startDate": "1937年11月24日后半年内",
+        "location": {
+          "@type": "Place",
+          "name": "吴兴县潘公桥"
+        },
+        "description": "1937年11月24日日军占领吴兴后，通衢隘口均设岗哨；驻守潘公桥的日军下田以枪托击打过往青年并将其推入河中淹死，又将米行送货人掷入河中开枪射击；据群众估计，半年中被日本兵下田杀死的不下40人。",
+        "casualties": "杀死的不下40人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "日舰肆虐宁波各地",
+      "item": {
+        "@type": "Event",
+        "name": "日舰肆虐宁波各地",
+        "startDate": "1941年4月19日",
+        "location": {
+          "@type": "Place",
+          "name": "浙江省宁波市镇海、象山县"
+        },
+        "description": "据不完全统计，象山境内被日舰击沉渔船64艘，死难渔民、商人56人。",
+        "casualties": "死难渔民、商人56人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "象山县茅洋砩矿惨案",
+      "item": {
+        "@type": "Event",
+        "name": "象山县茅洋砩矿惨案",
+        "startDate": "1941年4月",
+        "location": {
+          "@type": "Place",
+          "name": "浙江省宁波市象山县茅洋砩矿"
+        },
+        "description": "在茅洋砩矿中丧生的劳工大约有2700多人。",
+        "casualties": "在茅洋砩矿中丧生的劳工大约有2700多人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "日机轰炸玉环县坎门镇",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸玉环县坎门镇",
+        "startDate": "1941年4月25日凌晨",
+        "location": {
+          "@type": "Place",
+          "name": "浙江省台州市玉环县坎门镇"
+        },
+        "description": "这次日机轰炸坎门，共炸毁房屋约500间，烧死4人，伤10余人。",
+        "casualties": "烧死4人，伤10余人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "日机滥炸永嘉县城",
+      "item": {
+        "@type": "Event",
+        "name": "日机滥炸永嘉县城",
+        "startDate": "1941年5月1日",
+        "location": {
+          "@type": "Place",
+          "name": "浙江省温州市永嘉县城"
+        },
+        "description": "当即炸死周南的妻、子、女佣3人",
+        "casualties": "炸死周南的妻、子、女佣3人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "永康县古山镇惨案",
+      "item": {
+        "@type": "Event",
+        "name": "永康县古山镇惨案",
+        "startDate": "1941年5月13日",
+        "location": {
+          "@type": "Place",
+          "name": "浙江省金华市永康县古山镇"
+        },
+        "description": "1941年5月13日，日机轰炸永康县古山镇，炸毁民房5户，炸死平民12人，炸伤9人。",
+        "casualties": "炸死平民12人，炸伤9人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "日机滥炸兰溪县女埠镇",
+      "item": {
+        "@type": "Event",
+        "name": "日机滥炸兰溪县女埠镇",
+        "startDate": "1941年5月的一天早晨",
+        "location": {
+          "@type": "Place",
+          "name": "浙江省金华市兰溪县女埠镇"
+        },
+        "description": "居民被炸死2人。",
+        "casualties": "居民被炸死2人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "平湖县“百人坑”惨案",
+      "item": {
+        "@type": "Event",
+        "name": "平湖县“百人坑”惨案",
+        "startDate": "1941年农历五月十三日",
+        "location": {
+          "@type": "Place",
+          "name": "浙江省嘉兴市平湖县衙前镇"
+        },
+        "description": "据统计，“百人坑”共埋葬了136位被害者。",
+        "casualties": "“百人坑”共埋葬了136位被害者",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "日军在浦江县的暴行",
+      "item": {
+        "@type": "Event",
+        "name": "日军在浦江县的暴行",
+        "startDate": "1941年6月20日",
+        "location": {
+          "@type": "Place",
+          "name": "浙江省金华市浦江县"
+        },
+        "description": "1941年6月20日，浦江县城再度沦陷。直至月底，日军铁蹄所及，大肆烧杀，共烧毁城乡民房14万余间，杀死杀伤平民1200余人，抢掠粮食10万余担，抢掠家畜家禽和其他财物不计其数。",
+        "casualties": "杀死杀伤平民1200余人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "德清县后村惨案",
+      "item": {
+        "@type": "Event",
+        "name": "德清县后村惨案",
+        "startDate": "1941年",
+        "location": {
+          "@type": "Place",
+          "name": "浙江省湖州市德清县后村"
+        },
+        "description": "据调査，当时被杀害的农民有：吕祥元、夏和尚、邱四富、钱采生、柳九卿、邱正法、杨发财、杨宝卿、俞东甫、夏杏芝(女)等20余人。",
+        "casualties": "被杀害的农民等20余人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "日机在义乌县散布鼠疫菌的罪行",
+      "item": {
+        "@type": "Event",
+        "name": "日机在义乌县散布鼠疫菌的罪行",
+        "startDate": "1941年8月",
+        "location": {
+          "@type": "Place",
+          "name": "浙江省金华市义乌县城"
+        },
+        "description": "1941年8月，日机在义乌县城投下鼠疫苗，随后“腺鼠疫”和“肺鼠疫”流行，时间延续达半年之久，先后罹病致死者共100余人，整个县城成了恐怖世界，浙赣铁路客车也不在义乌车站停靠。",
+        "casualties": "先后罹病致死者共100余人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "日机在东阳县散布鼠疫菌的罪行",
+      "item": {
+        "@type": "Event",
+        "name": "日机在东阳县散布鼠疫菌的罪行",
+        "startDate": "1942年3月间",
+        "location": {
+          "@type": "Place",
+          "name": "浙江省金华市东阳县"
+        },
+        "description": "1942年3月间，西宅竹云村居民俞树火之妻和儿媳染疫而死，其亲邻10余人也先后染疫而死。鼠疫蔓延东阳历时4个月，相继染疫而死者达120余人。",
+        "casualties": "相继染疫而死者达120余人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-670-139243.html",
+  "datePublished": "2024-03-24",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-14",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-670-139243.html",
+  "documentTitle": "日寇暴行录:1937年8月—1944年12月日军在浙江省的暴行(2)",
+  "documentTitleEn": "Record of Japanese Atrocities: Japanese Atrocities in Zhejiang Province, August 1937 - December 1944 (Part 2)",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-14",
+  "notes": [
+    "本篇为《侵华日军暴行录》浙江部分之(2)，仅采用本页一文，未跨源拼接。",
+    "“嘉善全县战时损失”一条的日期取全县沦陷日1937年11月15日，伤亡数字为源文所记抗战期间全县累计数，非单次事件。",
+    "原文有OCR讹误（如“南得镇”“库济”），照录未改；农历日期照原文串写，未换算为公历。",
+    "第 13-23 项取自同系列《日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)》（https://m.krzzjn.com/show-670-139384.html，2024-04-20），与前面各项非同篇；每项 isBasedOn 标明其来源篇目。"
+  ],
+  "evidence": [
+    {
+      "anchor": "被杀死居民56人之多"
+    },
+    {
+      "anchor": "费家厅茶店店主吴家寿等6人被枪杀或烧死"
+    },
+    {
+      "anchor": "黄泥褛一村就被杀17人，受伤3人"
+    },
+    {
+      "anchor": "日军接连杀了9人"
+    },
+    {
+      "anchor": "单是浦家埭的杀人坑中被杀害的男女就达百余人"
+    },
+    {
+      "anchor": "屠杀平民70多人"
+    },
+    {
+      "anchor": "嘉善全县死亡平民22511人，毁房80580间"
+    },
+    {
+      "anchor": "杀死平民20人"
+    },
+    {
+      "anchor": "被杀害居民400余人"
+    },
+    {
+      "anchor": "检点尸体，共41具"
+    },
+    {
+      "anchor": "街上被害人尸体约有300余具"
+    },
+    {
+      "anchor": "杀死的不下40人"
+    },
+    {
+      "anchor": "据不完全统计，象山境内被日舰击沉渔船64艘，死难渔民、商人56人。"
+    },
+    {
+      "anchor": "在茅洋砩矿中丧生的劳工大约有2700多人。"
+    },
+    {
+      "anchor": "这次日机轰炸坎门，共炸毁房屋约500间，烧死4人，伤10余人。"
+    },
+    {
+      "anchor": "当即炸死周南的妻、子、女佣3人"
+    },
+    {
+      "anchor": "1941年5月13日，日机轰炸永康县古山镇，炸毁民房5户，炸死平民12人，炸伤9人。"
+    },
+    {
+      "anchor": "居民被炸死2人。"
+    },
+    {
+      "anchor": "据统计，“百人坑”共埋葬了136位被害者。"
+    },
+    {
+      "anchor": "1941年6月20日，浦江县城再度沦陷。直至月底，日军铁蹄所及，大肆烧杀，共烧毁城乡民房14万余间，杀死杀伤平民1200余人，抢掠粮食10万余担，抢掠家畜家禽和其他财物不计其数。"
+    },
+    {
+      "anchor": "据调査，当时被杀害的农民有：吕祥元、夏和尚、邱四富、钱采生、柳九卿、邱正法、杨发财、杨宝卿、俞东甫、夏杏芝(女)等20余人。"
+    },
+    {
+      "anchor": "1941年8月，日机在义乌县城投下鼠疫苗，随后“腺鼠疫”和“肺鼠疫”流行，时间延续达半年之久，先后罹病致死者共100余人，整个县城成了恐怖世界，浙赣铁路客车也不在义乌车站停靠。"
+    },
+    {
+      "anchor": "1942年3月间，西宅竹云村居民俞树火之妻和儿媳染疫而死，其亲邻10余人也先后染疫而死。鼠疫蔓延东阳历时4个月，相继染疫而死者达120余人。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《日寇暴行录:1937年8月—1944年12月日军在浙江省的暴行(2)》（2024-03-24）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-670-139243.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-670-139243.html",
+      "name": "日寇暴行录:1937年8月—1944年12月日军在浙江省的暴行(2)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/zhejiang-massacres-list.jsonld",
+      "name": "侵华日军在浙江制造的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

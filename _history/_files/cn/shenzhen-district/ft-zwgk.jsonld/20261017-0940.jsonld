@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:ft-zwgk",
+  "name": "福田区政务公开",
+  "alternateName": "Government Information Disclosure of Futian District",
+  "description": "深圳市福田区政务公开入口，设决策预公开、决策后公开、执行过程公开、督查审计公开、监管信息公开、权责清单公开、民生实事信息公开、教育服务信息公开、医疗卫生服务信息公开、文化服务信息公开、落实情况公开、跟踪反馈公开、建议提案办结公开等公开专栏，并提供福田区政策一键查询。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市福田区人民政府",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市福田区福民路123号1409室",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "公开专栏",
+      "value": "决策预公开、决策后公开、执行过程公开、督查审计公开、监管信息公开、权责清单公开、民生实事信息公开、教育服务信息公开、医疗卫生服务信息公开、文化服务信息公开、落实情况公开、跟踪反馈公开、建议提案办结公开"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办事入口",
+      "value": "福田区政策一键查询、政府信息公开指南/制度/目录、依申请公开系统、政府信息公开年度报告"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "主办单位",
+      "value": "深圳市福田区人民政府办公室"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "地址",
+      "value": "深圳市福田区福民路123号1409室"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "网站标识码",
+      "value": "4403040003"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/xxgk/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szft.gov.cn/xxgk/",
+  "documentTitle": "政务公开-福田政府在线",
+  "documentTitleEn": "Government Information Disclosure - Futian Government Online",
+  "documentIssuers": [
+    "深圳市福田区人民政府办公室",
+    "深圳市福田区政务服务和数据管理局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市福田区人民政府办公室、深圳市福田区政务服务和数据管理局（《政务公开-福田政府在线》 https://www.szft.gov.cn/xxgk/）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "公开专栏与办事入口取自福田区政府「政务公开」栏目页；主办单位、地址与网站标识码取自页面页脚，逐字转写。"
+  ],
+  "isBasedOn": "https://www.szft.gov.cn/xxgk/",
+  "datePublishedBasis": "not-stated"
+}

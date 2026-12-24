@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:hongkong-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Hong Kong (Partial List)",
+  "description": "Massacres committed by the Japanese invading army in Hong Kong listed in the article \"The Three Years and Eight Months of Suffering\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 2 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Hong Kong.",
+  "numberOfItems": 2,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Massacre during the Hong Kong Occupied Territory Census",
+      "item": {
+        "@type": "Event",
+        "name": "Massacre during the Hong Kong Occupied Territory Census",
+        "startDate": "1942年9月",
+        "location": {
+          "@type": "Place",
+          "name": "Hong Kong"
+        },
+        "description": "In September 1942 the Hong Kong Occupied Territory government conducted its first census; Japanese troops killed large numbers of civilians during the checks, with more than 2000 people killed or missing after arrest.",
+        "casualtiesEn": "遇害及被捕后失踪者2千余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Silver Mine Bay Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Silver Mine Bay Massacre",
+        "startDate": "1945年8月15日后",
+        "location": {
+          "@type": "Place",
+          "name": "Silver Mine Bay, Lantau Island (present-day Lantau, Hong Kong)"
+        },
+        "description": "After Japan announced its unconditional surrender on 15 August 1945, Japanese troops hunted for guerrillas at Silver Mine Bay and elsewhere on Lantau Island, arresting 300 village heads and villagers in total, killing 11 villagers, wounding many others and burning down several houses.",
+        "casualtiesEn": "逮捕村长和村民共300人，11名村民遇害，多人受伤，多间房屋被纵火焚毁"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-923-122866.html",
+  "datePublished": "2022-07-27",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-923-122866.html",
+  "documentTitle": "苦难的三年零八个月",
+  "documentTitleEn": "The Three Years and Eight Months of Suffering",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "Two entries, both from the source section “the Japanese committed countless war crimes during the occupation of Hong Kong, examples being”, each with explicit death figures.",
+    "The same section also lists “Hainan Island forced labour” (about 20000 Hong Kong people and 20000 mainlanders forcibly taken to Hainan; of 40000 Chinese labourers only about 5000 survived); it is excluded because the location is Hainan Island, not Hong Kong.",
+    "The rest of the source (military police torture, military yen, food rationing, deforestation) is general narrative without per-case death tolls and is not made into entries.",
+    "Scope is the Japanese occupation of Hong Kong and only the 2 cases cited in this article, not a complete list of Hong Kong massacres."
+  ],
+  "evidence": [
+    {
+      "anchor": "人口普查杀害无辜：1942年9月，香港占领地政府举行首次人口普查，日军在清查中杀害大量平民，遇害及被捕后失踪者2千余人。"
+    },
+    {
+      "anchor": "银矿湾惨案：1945年8月15日日本宣布无条件投降后，日军在大屿山银矿湾等地搜捕游击队，逮捕村长和村民共300人，造成11名村民遇害，多人受伤，多间房屋被纵火焚毁。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"The Three Years and Eight Months of Suffering\" (2022-07-27)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-923-122866.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-923-122866.html",
+      "name": "苦难的三年零八个月"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/hongkong-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Hong Kong (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

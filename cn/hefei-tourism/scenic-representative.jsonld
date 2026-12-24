@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:hefei-tourism:scenic-representative",
+  "name": "合肥代表景区",
+  "alternateName": "Hefei Representative Scenic Areas",
+  "description": "合肥市文化和旅游局《2026年合肥市A级旅游景区名录》载：全市共有A级景区64家，其中5A级1家、4A级30家、3A级33家；名录列有肥西三河古镇（5A）、合肥野生动物园、合肥包公园、安徽徽园、安徽博物院（均为4A）等代表性景区。",
+  "text": [
+    "截至2026年7月15日，合肥市共有A级景区64家，5A级1家，4A级30家，3A级33家。",
+    "1 肥西县 肥西三河古镇 5A 2 高新区 合肥野生动物园 4A 3 包河区 合肥包公园 4A 4 经开区 安徽徽园 4A 5 庐阳区 安徽博物院 4A"
+  ],
+  "datePublished": "2026-07-15",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://wlj.hefei.gov.cn/public/20261/112584191.html",
+  "sourceEn": "https://wlj.hefei.gov.cn/public/20261/112584191.html",
+  "isBasedOn": "https://wlj.hefei.gov.cn/public/20261/112584191.html",
+  "documentTitle": "2026年合肥市A级旅游景区名录",
+  "documentTitleEn": "2026 List of A-Level Tourist Attractions in Hefei",
+  "documentIssuers": [
+    "合肥市文化和旅游局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：合肥市文化和旅游局（《2026年合肥市A级旅游景区名录》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wlj.hefei.gov.cn/public/20261/112584191.html",
+      "name": "2026年合肥市A级旅游景区名录"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/hefei-tourism/scenic-representative.jsonld",
+      "name": "合肥代表景区"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

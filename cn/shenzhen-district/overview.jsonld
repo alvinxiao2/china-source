@@ -1,0 +1,166 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-district:overview",
+  "name": "深圳各区介绍",
+  "description": "深圳市下辖福田、罗湖、南山、盐田、宝安、龙岗、龙华、坪山、光明 9 个行政区和大鹏新区 1 个功能区，共 74 个街道办事处；本件按区列出街道名单与功能定位。",
+  "alternateName": "Shenzhen Districts Overview",
+  "source": "https://mzj.sz.gov.cn/szmz/pc/bmxx/mzfwzy/xzqh/bmxx/content/post_2925240.html",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "datePublished": "2026-05-06",
+  "datePublishedBasis": "page",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2027-01-16",
+  "verificationStatus": "machine-checked",
+  "sourceEn": "https://mzj.sz.gov.cn/szmz/pc/bmxx/mzfwzy/xzqh/bmxx/content/post_2925240.html",
+  "documentTitle": "行政区划信息概况（深圳市民政局）",
+  "documentTitleEn": "Overview of Administrative Divisions (Shenzhen Civil Affairs Bureau)",
+  "documentIssuers": [
+    "深圳市民政局"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市民政局（《行政区划信息概况（深圳市民政局）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "街道名单与数量逐字取自深圳市民政局《行政区划信息概况》（2026-05-06）。",
+    "功能定位为整理者概括，非源页原文。",
+    "深汕特别合作区由深圳管理，但不在该页所列 9 区 + 大鹏新区口径内，故本件未列入。",
+    "大鹏新区人大、政协、法院、检察院等仍归属龙岗区，经济总量统计在龙岗区内。"
+  ],
+  "evidence": [
+    {
+      "fact": "9 个行政区 + 大鹏新区 1 个功能区，共 74 个街道",
+      "anchor": "全市下辖福田、罗湖、南山、盐田、宝安、龙岗、龙华、坪山、光明9个行政区和大鹏新区1个功能区，共有74个街道办事处"
+    }
+  ],
+  "numberOfItems": 10,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "福田区",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "福田区",
+        "description": "下辖10个街道：南园、园岭、福田、沙头、香蜜湖、梅林、莲花、华富、华强北、福保。市政府驻地。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "罗湖区",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "罗湖区",
+        "description": "下辖10个街道：桂园、黄贝、东门、翠竹、南湖、笋岗、东湖、莲塘、东晓、清水河。深圳最早建成区。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "南山区",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "南山区",
+        "description": "下辖8个街道：南头、南山、沙河、蛇口、招商、粤海、桃源、西丽。科技创新与高等教育集聚区。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "盐田区",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "盐田区",
+        "description": "下辖4个街道：梅沙、盐田、沙头角、海山。港口与滨海旅游区。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "宝安区",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "宝安区",
+        "description": "下辖10个街道：新安、西乡、福永、沙井、松岗、石岩、航城、福海、新桥、燕罗。机场所在地，制造业与会展业大区。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "龙岗区",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "龙岗区",
+        "description": "下辖11个街道：横岗、布吉、平湖、坪地、龙岗、龙城、坂田、南湾、吉华、园山、宝龙。深圳东部中心。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "龙华区",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "龙华区",
+        "description": "下辖6个街道：龙华、大浪、民治、观澜、观湖、福城。深圳地理中心，深圳北站所在地。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "坪山区",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "坪山区",
+        "description": "下辖6个街道：坪山、坑梓、马峦、碧岭、石井、龙田。东部先进制造业基地。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "光明区",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "光明区",
+        "description": "下辖6个街道：公明、光明、新湖、凤凰、玉塘、马田。科学城与生态农业区。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "大鹏新区",
+      "item": {
+        "@type": "AdministrativeArea",
+        "name": "大鹏新区",
+        "description": "下辖3个街道：葵涌、大鹏、南澳。生态保护与滨海旅游区。"
+      }
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://mzj.sz.gov.cn/szmz/pc/bmxx/mzfwzy/xzqh/bmxx/content/post_2925240.html",
+      "name": "行政区划信息概况（深圳市民政局）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/overview.jsonld",
+      "name": "深圳各区介绍"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

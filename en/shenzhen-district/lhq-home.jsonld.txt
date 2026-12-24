@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:lhq-home",
+  "name": "Longhua District, Shenzhen",
+  "alternateName": "深圳市龙华区",
+  "description": "Longhua District lies on Shenzhen's central axis.Longhua New Area was set up on Dec 30, 2011 on the basis of the former Longhua and Guanlan towns of Bao'an District, and it was officially established as an administrative district on Jan 7, 2017.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Longhua District, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Establishment",
+      "value": "Longhua New Area set up on Dec 30, 2011 (on the basis of the former Longhua and Guanlan towns of Bao'an District); administrative district officially established on Jan 7, 2017"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Total area",
+      "value": "175.6 sq km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Subdistricts",
+      "value": "Guanhu, Minzhi, Longhua, Dalang, Fucheng and Guanlan (6)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Community work stations",
+      "value": "69"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Neighborhood committees",
+      "value": "113"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Resident population",
+      "value": "2.4 million"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2025 GDP",
+      "value": "331.1 billion yuan, up 6.1%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Above-scale industrial output",
+      "value": "724.1 billion yuan (4th in Shenzhen)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Retail sales of consumer goods",
+      "value": "over 140 billion yuan"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "General public budget revenue",
+      "value": "17.69 billion yuan, up 7.4%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Core digital-economy output",
+      "value": "over 610 billion yuan; value added equals 35% of GDP"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Above-scale industrial enterprises",
+      "value": "2,008"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "National high-tech enterprises",
+      "value": "4,140"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Listed companies",
+      "value": "42"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Website ID",
+      "value": "4403920006"
+    }
+  ],
+  "url": "https://www.szlhq.gov.cn/",
+  "source": "https://www.szlhq.gov.cn/zjlh/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szlhq.gov.cn/zjlh/index.html",
+  "documentTitle": "Digital Longhua - Longhua Government Online",
+  "documentTitleEn": "Digital Longhua - Longhua Government Online",
+  "documentIssuers": [
+    "General Office of the People's Government of Longhua District, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the People's Government of Longhua District, Shenzhen (\"Digital Longhua - Longhua Government Online\" https://www.szlhq.gov.cn/zjlh/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "District figures are transcribed verbatim from the 'Digital Longhua' district profile page of the Longhua Government Online portal (https://www.szlhq.gov.cn/zjlh/index.html)."
+  ],
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szlhq.gov.cn/zjlh/index.html",
+      "name": "Digital Longhua - Longhua Government Online"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/lhq-home.jsonld",
+      "name": "Longhua District, Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

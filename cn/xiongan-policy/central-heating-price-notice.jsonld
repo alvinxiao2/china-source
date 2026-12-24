@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-policy:central-heating-price-notice",
+  "name": "河北雄安新区改革发展局关于制定雄安新区集中供热价格的通知",
+  "alternateName": "Notice of the Reform and Development Bureau of Hebei Xiongan New Area on Setting the Central Heating Price of Xiongan New Area",
+  "description": "文号雄安改发字〔2026〕17号，雄安新区改革发展局2026年9月1日发布。通知公布雄安新区集中供热价格标准：居民供热价格按建筑面积计费标准为22元/平方米（幼儿园、中小学、社会福利场所用热纳入居民用热范围，执行居民用热价格），非居民供热价格按建筑面积计费标准为35元/平方米。",
+  "text": [
+    "雄安改发字〔2026〕17号（雄安新区改革发展局 2026-09-01）",
+    "一、按建筑面积计费价格标准。雄安新区居民供热价格按建筑面积计费标准为22元/平方米，非居民供热价格按建筑面积计费标准为35元/平方米。"
+  ],
+  "datePublished": "2026-09-01",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.xiongan.gov.cn/20260901/021b5720927d4cccb4aaca8a2f06c2f4/c.html",
+  "validFrom": "2026-09-01",
+  "sourceLanguage": "zh-Hans",
+  "sourceEn": "https://www.xiongan.gov.cn/20260901/021b5720927d4cccb4aaca8a2f06c2f4/c.html",
+  "documentTitle": "河北雄安新区改革发展局关于制定雄安新区集中供热价格的通知",
+  "documentTitleEn": "Notice of the Reform and Development Bureau of Hebei Xiongan New Area on Setting the Central Heating Price of Xiongan New Area",
+  "documentIssuers": [
+    "河北雄安新区改革发展局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：河北雄安新区改革发展局（《河北雄安新区改革发展局关于制定雄安新区集中供热价格的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "居民供热价格按建筑面积计费标准为22元/平方米（幼儿园",
+      "anchor": "居民供热价格按建筑面积计费标准为22元/平方米（幼儿园"
+    },
+    {
+      "fact": "社会福利场所用热纳入居民用热范围",
+      "anchor": "社会福利场所用热纳入居民用热范围"
+    }
+  ],
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260901/021b5720927d4cccb4aaca8a2f06c2f4/c.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/20260901/021b5720927d4cccb4aaca8a2f06c2f4/c.html",
+      "name": "河北雄安新区改革发展局关于制定雄安新区集中供热价格的通知"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-policy/central-heating-price-notice.jsonld",
+      "name": "河北雄安新区改革发展局关于制定雄安新区集中供热价格的通知"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

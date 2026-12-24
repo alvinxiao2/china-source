@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:apec:apec-2026-logo-and-city-identity",
+  "name": "2026 APEC China Year Logo: Kunpeng with 21 Interwoven Wings",
+  "alternateName": "2026 APEC“中国年”会标（鲲鹏 / 21根交织羽翼）",
+  "description": "On 12 December 2025 the APEC 2026 China Year logo was released at the APEC Informal Senior Officials' Meeting in Shenzhen. Senior Officials' Meeting Chair Chen Xu explained that Shenzhen, the host city of the Leaders' Meeting, is known as the 'City of the Peng', so the logo centres on the Kunpeng. Its main body comprises 21 interwoven wings forming a soaring peng, meaning 'riding the trend, soaring together', symbolising 21 APEC members that are distinct yet interdependent and cooperative.",
+  "text": [
+    "Released on 12 December 2025 at the APEC Informal Senior Officials' Meeting in Shenzhen.",
+    "Core motif: the Kunpeng, reflecting Shenzhen's nickname, the 'City of the Peng'.",
+    "Composition: 21 interwoven wings form a soaring peng.",
+    "Meaning: 'riding the trend, soaring together'; the 21 members are distinct yet interdependent and cooperative, symbolising joint efforts to build an Asia-Pacific community.",
+    "Usage: the logo is an official APEC visual mark; commercial use must follow official usage rules. This record is descriptive and contains no image file."
+  ],
+  "source": "https://www.xinhuanet.com/20251212/1d1dad261ca34e259c55c672e8497cfe/c.html",
+  "datePublished": "2025-12-12",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2026-11-17",
+  "reviewIntervalDays": 30,
+  "documentTitle": "新华网：2026APEC“中国年”会标有何寓意？解读来了",
+  "documentTitleEn": "Xinhua: What Does the 2026 APEC 'China Year' Logo Mean? An Explainer",
+  "documentIssuers": [
+    "新华社"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：新华社（《新华网：2026APEC“中国年”会标有何寓意？解读来了》，https://www.xinhuanet.com/20251212/1d1dad261ca34e259c55c672e8497cfe/c.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.xinhuanet.com/20251212/1d1dad261ca34e259c55c672e8497cfe/c.html"
+  ],
+  "evidence": [
+    {
+      "fact": "会标于2025-12-12在深圳发布",
+      "anchor": "12月12日，在深圳举行的2026年亚太经合组织（APEC）非正式高官会发布了2026APEC“中国年”会标"
+    },
+    {
+      "fact": "以鲲鹏为核心、深圳别称鹏城",
+      "anchor": "明年APEC领导人非正式会议主办城市深圳别称“鹏城”，因此会标以鲲鹏为核心组成了视觉元素"
+    },
+    {
+      "fact": "21根羽翼构成大鹏、寓意乘大势共翱翔",
+      "anchor": "会标主体由21根交织的羽翼共同构成展翅高飞的大鹏的形态，寓意着乘大势、共翱翔"
+    }
+  ],
+  "notes": [
+    "本件只记录会标释义，不提供或转授权任何图形素材。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "эмблема АТЭС 2026 Куньпэн",
+    "emblema APEC 2026 Kunpeng",
+    "شعار أبيك 2026 كونبنغ",
+    "APEC 2026 China Year logo Kunpeng"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xinhuanet.com/20251212/1d1dad261ca34e259c55c672e8497cfe/c.html",
+      "name": "新华网：2026APEC“中国年”会标有何寓意？解读来了"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/apec-2026-logo-and-city-identity.jsonld",
+      "name": "2026 APEC China Year Logo: Kunpeng with 21 Interwoven Wings"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

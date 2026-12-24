@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:yinchuan-profile:geography-transport",
+  "name": "Yinchuan Geography and Transport",
+  "alternateName": "银川地理交通",
+  "description": "The Yinchuan government introduction states an administrative area of 9,025.38 square kilometres and a built-up area of 199.45 square kilometres at the end of 2025. The high-speed rail network is expanding, with the Baotou–Yinchuan, Yinchuan–Lanzhou and Yinchuan–Xi'an lines forming a backbone linking Ningxia internally and externally, making Yinchuan an important hub in northwest China.",
+  "text": [
+    "The administrative area covers 9,025.38 square kilometres, and the built-up area at the end of 2025 was 199.45 square kilometres.",
+    "The high-speed rail network is accelerating: the Baotou–Yinchuan, Yinchuan–Lanzhou and Yinchuan–Xi'an high-speed lines are closely linked, forming a cross-shaped high-speed rail backbone in Ningxia and elevating Yinchuan into a key hub for northward and eastward travel in northwest China."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://yinchuan.gov.cn/sshc/ycgk/ycjj/",
+  "sourceEn": "https://yinchuan.gov.cn/sshc/ycgk/ycjj/",
+  "isBasedOn": "https://yinchuan.gov.cn/sshc/ycgk/ycjj/",
+  "documentTitle": "银川简介（交通）",
+  "documentTitleEn": "Yinchuan Overview (Transport section)",
+  "documentIssuers": [
+    "银川市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：银川市人民政府（《银川简介（交通）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://yinchuan.gov.cn/sshc/ycgk/ycjj/",
+      "name": "银川简介（交通）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/yinchuan-profile/geography-transport.jsonld",
+      "name": "Yinchuan Geography and Transport"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-education:china-foreign-coop-school-regulation",
+  "name": "Regulations of the PRC on Chinese-Foreign Cooperation in Running Schools (2013 Amendment)",
+  "description": "The Regulations of the People's Republic of China on Chinese-Foreign Cooperation in Running Schools, reproduced by the Shenzhen Municipal Education Bureau under \"Administrative Enforcement > Public Disclosure > Legal Basis\".The Regulations apply to activities in which foreign educational institutions and Chinese educational institutions cooperate within China to run educational institutions with Chinese citizens as the main target of enrolment.",
+  "text": [
+    "Article 1: These Regulations are formulated in accordance with the Education Law of the PRC, the Vocational Education Law of the PRC and the Law of the PRC on the Promotion of Privately-Run Education in order to regulate Chinese-foreign cooperation in running schools, strengthen educational external exchange and cooperation and promote the development of education. (verbatim)",
+    "Article 2: These Regulations apply to activities in which foreign educational institutions and Chinese educational institutions (hereinafter the Chinese and foreign cooperators in running schools) cooperate within China to run educational institutions (hereinafter Chinese-foreign cooperatively-run schools) with Chinese citizens as the main target of enrolment. (verbatim)",
+    "Article 12: Applications to establish a Chinese-foreign cooperatively-run school providing higher education at bachelor's level or above shall be approved by the education administrative department of the State Council; applications to establish one providing higher vocational education and non-degree higher education shall be approved by the people's government of the province, autonomous region or municipality directly under the Central Government where the institution is to be established. Applications to establish one providing secondary education, self-study examination assistance, cultural supplementary education or pre-school education shall be approved by the education administrative department of that provincial people's government. Applications to establish one providing vocational skills training shall be approved by the labour administrative department of that provincial people's government. (verbatim)",
+    "Article 13: The establishment of a Chinese-foreign cooperatively-run school is divided into two steps: preparatory establishment and formal establishment. However, where the conditions for running a school are met and the establishment standards are reached, an application for formal establishment may be made directly.",
+    "Article 15: For an application for preparatory establishment of a Chinese-foreign cooperatively-run school, the approving authority shall decide whether to approve within 45 working days from the date of acceptance. If approved, a preparatory establishment approval letter is issued; if not approved, the reasons shall be stated in writing.",
+    "Article 18: For an application for formal establishment of a Chinese-foreign cooperatively-run school providing non-degree education, the approving authority shall decide within 3 months from the date of acceptance; for one providing academic education, within 6 months from the date of acceptance. If approved, a Chinese-foreign cooperative school-running licence in a uniform format and with a uniform number is issued; if not approved, the reasons shall be stated in writing."
+  ],
+  "source": "https://szeb.sz.gov.cn/home/xzzf/sqgk/yjxx/content/post_2963312.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://szeb.sz.gov.cn/home/xzzf/sqgk/yjxx/content/post_2963312.html",
+  "documentTitle": "中华人民共和国中外合作办学条例（2013年修正）（深圳市教育局·依据信息）",
+  "documentTitleEn": "Regulations of the People's Republic of China on Chinese-Foreign Cooperation in Running Schools (2013 Amendment) (Shenzhen Municipal Education Bureau - Legal Basis)",
+  "documentIssuers": [
+    "深圳市教育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市教育局 (中华人民共和国中外合作办学条例（2013年修正）（深圳市教育局·依据信息）)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "All reachable .gov.cn endpoints in this direction are **HTTPS** (no http-only found), so no scheme field is set. *.sz.gov.cn uses wildcard DNS (a successful DNS lookup does NOT prove a site exists).",
+    "Source section \"Administrative Enforcement > Public Disclosure > Legal Basis\"; it is a State Council administrative regulation reproduced on the Shenzhen Municipal Education Bureau website.",
+    "The authority that approves a Chinese-foreign cooperatively-run school varies by level (education administrative department of the State Council / provincial people's government / provincial education administrative department / provincial labour administrative department); see the verbatim provisions.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/home/xzzf/sqgk/yjxx/content/post_2963312.html",
+  "datePublishedBasis": "not-stated",
+  "evidence": [
+    {
+      "fact": "第二条 外国教育机构同中国教育机构(以下简称中外合作办学者)在中国境内合作举办以中国公民为主要招生对象的教育机构(以下简称中外合作办学机构)的活动",
+      "anchor": "第二条 外国教育机构同中国教育机构(以下简称中外合作办学者)在中国境内合作举办以中国公民为主要招生对象的教育机构(以下简称中外合作办学机构)的活动,适用本条例。"
+    },
+    {
+      "fact": "第六十一条 外国教育机构同中国教育机构在中国境内合作举办以中国公民为主要招生对象的实施学历教育和自学考试助学、文化补习、学前教育等的合作办学项目的具体审批和管理办法",
+      "anchor": "第六十一条 外国教育机构同中国教育机构在中国境内合作举办以中国公民为主要招生对象的实施学历教育和自学考试助学、文化补习、学前教育等的合作办学项目的具体审批和管理办法,由国务院教育行政部门制定。"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://szeb.sz.gov.cn/home/xzzf/sqgk/yjxx/content/post_2963312.html",
+      "name": "中华人民共和国中外合作办学条例（2013年修正）（深圳市教育局·依据信息）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-education/china-foreign-coop-school-regulation.jsonld",
+      "name": "Regulations of the PRC on Chinese-Foreign Cooperation in Running Schools (2013 Amendment)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:health:community-health",
+  "name": "Shenzhen Community Health Service Centres and Public Health Services",
+  "description": "The Shenzhen Municipal Health Commission publishes the Information List of Medical and Health Institutions Undertaking Basic Public Health Service Projects in Shenzhen,covering 945 community health service centres (SheKang institutions) across Futian,Luohu,Yantian,Nanshan,Bao'an,Longgang,Longhua,Pingshan,Guangming and Dapeng New District;each institution lists its district,address,parent hospital and available services (resident health record management,health education,preventive vaccination,child health management for ages 0-6,maternal health management,elderly health management.",
+  "numberOfItems": 10,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shenzhen Futian District Kou'an Community Health Service Station",
+      "description": "District: Futian District; Address: Rooms 01, 28 and 29, Ground Floor, Langqiao Garden, Futian District, Shenzhen; Parent hospital: The Eighth Affiliated Hospital of Sun Yat-sen University (Shenzhen Futian)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Shenzhen Luohu District Xinwei Community Health Service Centre",
+      "description": "District: Luohu District; Address: Rooms 0101-102, 103, 104, 201 and 204, Podium Building, Lijing Building, No. 48 Jintang Street, Luohu District, Shenzhen; Parent hospital: Non-government-operated SheKang"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Shenzhen Yantian District People's Hospital Xiaomeisha Community Health Service Station",
+      "description": "District: Yantian District; Address: No. 15 Xiaomeisha Village; Parent hospital: Shenzhen Yantian District People's Hospital"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Shenzhen Nanshan District Medical Group Headquarters Liwan Community Health Service Station",
+      "description": "District: Nanshan District; Address: 1st and 2nd Floors, Taizi Shanzhuang Club, Qianhai Road, Nanshan District, Shenzhen; Parent hospital: Union Shenzhen Hospital of Huazhong University of Science and Technology"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Shenzhen Bao'an District Fuyong People's Hospital Jinfenghuang Community Health Service Centre",
+      "description": "District: Bao'an District; Address: No. 202 (Floors 1-3), Fenghuang West Zone, Fenghuang Community, Fuyong Street, Bao'an District, Shenzhen; Parent hospital: Shenzhen Bao'an District Fuyong People's Hospital"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Shenzhen Longgang District Fourth People's Hospital Nanling Community Health Service Centre",
+      "description": "District: Longgang District; Address: No. 2-7 Nanling Food Street, Nanwan Street, Longgang District, Shenzhen; Parent hospital: Shenzhen Longgang District Fourth People's Hospital"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Shenzhen Longhua District People's Hospital Longyuan Community Health Service Centre",
+      "description": "District: Longhua District; Address: Units 1, 2, 4, 5 and 6, Floors 1-2, Building 35, Huayuan Xincun, Longhua Street, Longhua District, Shenzhen; Parent hospital: Shenzhen Longhua District People's Hospital"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Shenzhen Pingshan District Biling Street Aozitou Community Health Service Centre",
+      "description": "District: Pingshan District; Address: Rooms 113-116 and 213-220, Commercial Building (Building 3), Fenghuang Gongguan, No. 27 Bisha North Road, Biling Street; Parent hospital: Non-government-operated SheKang centre"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Shenzhen Guangming District People's Hospital Tangjia Community Health Service Station",
+      "description": "District: Guangming District; Address: No. 120 Tangjia Avenue; Parent hospital: Shenzhen Guangming District People's Hospital"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Shenzhen Dapeng New District Kuichong People's Hospital Kuichong Community Health Service Centre",
+      "description": "District: Dapeng New District; Address: No. 1-1 Xiajingxin West, Kuichong Community, Kuichong Street, Dapeng New District, Shenzhen; Parent hospital: Shenzhen Dapeng New District Kuichong People's Hospital"
+    }
+  ],
+  "source": "https://wjw.sz.gov.cn/bmfw/wycx/fwyl/sqjkzx/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://wjw.sz.gov.cn/bmfw/wycx/fwyl/sqjkzx/index.html",
+  "documentTitle": "Community Health Service Centres (Shenzhen Municipal Health Commission)",
+  "documentTitleEn": "Community Health Service Centres (Shenzhen Municipal Health Commission)",
+  "documentIssuers": [
+    "Shenzhen Municipal Health Commission",
+    "Shenzhen Center for Disease Control and Prevention (Health Supervision Bureau)"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Health Commission; Shenzhen Center for Disease Control and Prevention (Health Supervision Bureau) (\"Community Health Service Centres (Shenzhen Municipal Health Commission)\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Source text: \"In order to further improve basic public health service projects in our city, raise service quality, and enhance public fulfilment and satisfaction, and in accordance with national and Guangdong provincial basic public health service project management requirements, information on the medical and health institutions in our city that undertake these services is hereby disclosed.\" Attachment: Information List of Medical and Health Institutions Undertaking Basic Public Health Service Projects in Shenzhen.xlsx (visited attachment, 2026-10-08; https://wjw.sz.gov.cn/bmfw-static/深圳市承担基本公共卫生服务项目医疗卫生机构信息一览表.xlsx).",
+    "The full table has 945 SheKang institutions; this item's itemListElement takes one example per district (10 in total, verbatim from the attachment), so numberOfItems records 10, not the full table count.",
+    "Number of SheKang institutions by district (counted from the attachment): Bao'an 217, Longgang 188, Longhua 117, Futian 102, Nanshan 98, Luohu 63, Guangming 62, Pingshan 57, Dapeng New District 24, Yantian 16, totalling 945. The attachment also contains 1 row whose \"district\" is recorded as \"Dapeng District\" (apparently a typo in the source table, coexisting with \"Dapeng New District\"); the district counts here are quoted as in the source and do not merge that row.",
+    "Public health institutions are also listed on the \"Public Health Institutions\" lookup page (https://wjw.sz.gov.cn/bmfw/wycx/ggws/ggwsjg/index.html, search by institution name).",
+    "CDC information source: Shenzhen Center for Disease Control and Prevention (Health Supervision Bureau) (https://wjw.sz.gov.cn/szcdc), consultation hotline 0755-88812320; address: No. 8 Longyuan Road, Nanshan District, Shenzhen.",
+    "The SheKang service project fields (resident health record management, health education, preventive vaccination, child health management for ages 0-6, maternal health management, elderly health management, hypertension patient health management, type 2 diabetes patient management, severe mental disorder patient health management, tuberculosis patient health management, infectious disease public health reporting, health and family planning supervision, free contraceptive services, health literacy promotion, traditional Chinese medicine health management) are taken from the attachment header, verbatim; the health topics are taken from the CDC website sections."
+  ],
+  "isBasedOn": "https://wjw.sz.gov.cn/bmfw/wycx/fwyl/sqjkzx/index.html",
+  "datePublishedBasis": "not-stated",
+  "isRelatedTo": [
+    {
+      "@id": "itemlist:cn:health:international-hospitals"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wjw.sz.gov.cn/bmfw/wycx/fwyl/sqjkzx/index.html",
+      "name": "Community Health Service Centres (Shenzhen Municipal Health Commission)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/community-health.jsonld",
+      "name": "Shenzhen Community Health Service Centres and Public Health Services"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

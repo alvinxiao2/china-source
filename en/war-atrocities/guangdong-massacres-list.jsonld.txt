@@ -1,0 +1,258 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:guangdong-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Guangdong (Partial List)",
+  "description": "Massacres committed by the Japanese invading army in Guangdong listed in the article \"Japanese Atrocities in Guangdong Province, January 1938 - April 1944\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 10 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Guangdong Province.",
+  "numberOfItems": 10,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Air Raids on Guangzhou",
+      "item": {
+        "@type": "Event",
+        "name": "Air Raids on Guangzhou",
+        "startDate": "1938年初",
+        "location": {
+          "@type": "Place",
+          "name": "Guangzhou, Guangdong Province"
+        },
+        "description": "Before the Japanese army entered Guangzhou in October 1938, Japanese aircraft bombed the city 56 times; in early 1938 alone, more than 10 consecutive days of raids killed more than 7000 people and destroyed large numbers of shops and homes.",
+        "casualtiesEn": "炸死7000多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Sanzao Island Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Sanzao Island Massacre",
+        "startDate": "1938年1月17日",
+        "location": {
+          "@type": "Place",
+          "name": "Sanzao Island, Zhuhai, Guangdong Province"
+        },
+        "description": "On 17 January 1938 more than 6000 Japanese troops landed at Liantang Bay on Sanzao Island and razed villages to build an airfield. On the 12th day of the third lunar month they sacked Yunong village, shooting 386 people; on the 13th they burned 36 villages including Shangbiao and Dingjiawan and 164 fishing boats; on the 14th they beat and machine-gunned more than 2000 men, women and children rounded up at several sites. In 8 years of occupation 2891 people were killed and more than 3500 starved to death; over 3000 labourers brought from Korea, Taiwan, Wanshan and Hengqin to build the airfield were secretly executed.",
+        "casualtiesEn": "死难2891人，饿死3500多人；另有建机场民工3000多人被秘密处死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Huanghuatang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Huanghuatang Massacre",
+        "startDate": "1938年5月",
+        "location": {
+          "@type": "Place",
+          "name": "Huanghuatang, Dongshan District, Guangzhou, Guangdong Province"
+        },
+        "description": "On a night in May 1938 Japanese aircraft raided Huanghuatang and flattened the village, killing more than 100 residents; in one Xu family of 8, seven were killed. In 1946 survivors erected a stone inscription reading “Blood and tears shed at Huanghua”.",
+        "casualtiesEn": "炸死100多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Nan'ao Island Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Nan'ao Island Massacre",
+        "startDate": "1938年夏",
+        "location": {
+          "@type": "Place",
+          "name": "Nan'ao Island, Guangdong Province"
+        },
+        "description": "In the summer of 1938 Japanese forces landed on Nan'ao Island under air and naval cover and imposed a “three-alls” and sea-blockade policy; in Longdong and Longxi townships alone 3900-plus houses and 462 bamboo rafts and fishing boats were burned. A single massacre at Qianjiang killed 334 people, 86 of them women mostly raped or killed for resisting; 7 other women were bayoneted at Houjiang. More than 2000 fishermen were killed and over 1000 boats destroyed, leaving more than 6700 destitute refugees and 800-plus orphans on an island of only about 20000 people.",
+        "casualtiesEn": "前江大屠杀杀害334人；全岛渔民被杀2000人以上"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Air Raid on Dianbai",
+      "item": {
+        "@type": "Event",
+        "name": "Air Raid on Dianbai",
+        "startDate": "1939年农历九月二十八日",
+        "location": {
+          "@type": "Place",
+          "name": "Dianbai County Town, Guangdong Province"
+        },
+        "description": "At noon on the 28th day of the ninth lunar month of 1939, Japanese aircraft circled low over Dianbai county town, strafing and bombing; many houses were destroyed and more than 100 residents killed or wounded.",
+        "casualtiesEn": "100多居民被炸死炸伤"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Huizhou Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Huizhou Massacre",
+        "startDate": "1938年10月12日-1945年1月14日",
+        "location": {
+          "@type": "Place",
+          "name": "Huizhou, Guangdong Province"
+        },
+        "description": "Landing at Daya Bay on 12 October 1938, Japanese troops entered Huizhou the next day and burned the Shuidong and Fangxia commercial streets. On 3 May 1941 a second invasion killed more than 400 villagers and refugees at Pengying village and burned eight or nine tenths of the city's shops and homes. A third invasion in 1942 brought a three-day massacre in which men were buried alive, children bayoneted and people tied and drowned in the Dong River, killing more than 3000. A fourth invasion on 14 January 1945 killed another four to five hundred residents.",
+        "casualtiesEn": "1941年屠杀400多人；1942年杀害3000多人；1945年四五百人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Jinsha Village Massacre, Shantou",
+      "item": {
+        "@type": "Event",
+        "name": "Jinsha Village Massacre, Shantou",
+        "startDate": "1939年",
+        "location": {
+          "@type": "Place",
+          "name": "Jinsha Village, suburbs of Shantou, Guangdong Province"
+        },
+        "description": "In 1939 Japanese troops occupied Jinsha village outside Shantou, threading wire through the palms of more than 50 farmers and hacking them to death in a line; 300 villagers died that day. More than 700 young men were press-ganged as labourers to Hainan Island, the Philippines and elsewhere. Of a large village of more than 7000 people, over 800 were killed and over 900 taken or driven away, leaving only 3500-plus by 1945.",
+        "casualtiesEn": "当天300名村民被杀；抗战期间屠杀800多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Atrocities at Haimen Town, Chaoyang",
+      "item": {
+        "@type": "Event",
+        "name": "Atrocities at Haimen Town, Chaoyang",
+        "startDate": "1939年农历七月初七",
+        "location": {
+          "@type": "Place",
+          "name": "Haimen Town, Chaoyang County, Guangdong Province"
+        },
+        "description": "On the 7th day of the seventh lunar month of 1939 Japanese troops entered Haimen town in Chaoyang county and stayed three and a half years. More than 1400 houses and 467 fishing boats were burned; more than 140 people were beheaded, more than 570 buried alive and more than 17000 starved to death, with 15000-plus driven away. The port was blockaded so boats could not fish, and corpses of the starved lay in the streets.",
+        "casualtiesEn": "被砍头140多人，被活埋570多人，饿死17000多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Atrocities at Lingtou Village, Suixi",
+      "item": {
+        "@type": "Event",
+        "name": "Atrocities at Lingtou Village, Suixi",
+        "startDate": "1943年3月",
+        "location": {
+          "@type": "Place",
+          "name": "Lingtou Village, Suixi County, Guangdong Province"
+        },
+        "description": "In the winter of 1942 Japan began building an airfield near Lingtou village in Suixi county, applying a “three-alls” policy in nearby villages: more than 800 houses were burned and more than 1000 young men conscripted for the work, with a “ten-thousand-person pit” dug in a gully at Lingtou where batches of labourers were killed as each stage was finished. In March 1943 more than 80 farmers from Pingtang and neighbouring villages were seized for the airfield and that evening machine-gunned into the pit.",
+        "casualtiesEn": "80多人被机枪扫射杀害"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Niushan Mass Grave, Guangzhou",
+      "item": {
+        "@type": "Event",
+        "name": "Niushan Mass Grave, Guangzhou",
+        "startDate": "1938年-1945年",
+        "location": {
+          "@type": "Place",
+          "name": "Niushan, Wenchong Township, Huangpu District, Guangzhou, Guangdong Province"
+        },
+        "description": "Niushan, formerly a gun emplacement pit of the Qing-era Niushan fort, was the execution ground used by Japanese forces during the occupation of Guangzhou. Between 1938 and 1945 more than 10000 Chinese were killed there, hence the name “ten-thousand-person pit”. On the first day of the first lunar month of 1939, more than 280 civilians were killed in a single action.",
+        "casualtiesEn": "杀害1万多人；1939年农历正月初一一次杀害280多人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-676-137993.html",
+  "datePublished": "2023-10-06",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-676-137993.html",
+  "documentTitle": "日寇暴行：1938年1月—1944年4月日军在广东省的暴行",
+  "documentTitleEn": "Japanese Atrocities in Guangdong Province, January 1938 - April 1944",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "Compiled entry by entry from the source's subheadings, 10 entries in total; the source is the Guangdong section of a reprinted atrocity compendium and is not a complete count of massacres in the province.",
+    "Figures are transcribed exactly as published, with no conversion or summation; the source describes Huizhou as four separate invasions, combined here into one entry retaining each figure.",
+    "The opening air-raid passage and the Sanzao Island passage have no subheading but give time, place and death toll, so each is entered separately.",
+    "Passages without a death toll (for example the fall in Guangzhou's population from 1.3 million to about 400000) are not separate entries."
+  ],
+  "evidence": [
+    {
+      "anchor": "广州人民被炸死7000多人"
+    },
+    {
+      "anchor": "386人遭枪杀"
+    },
+    {
+      "anchor": "被日军杀害的我国同胞2891人，饿死3500多人"
+    },
+    {
+      "anchor": "居民被炸死100多人"
+    },
+    {
+      "anchor": "前江的一次大屠杀中就杀害民众334人"
+    },
+    {
+      "anchor": "100多居民被炸死炸伤"
+    },
+    {
+      "anchor": "蓬瀛村屠杀村民和城内的避难者400多人"
+    },
+    {
+      "anchor": "这次杀害的就有3000多人"
+    },
+    {
+      "anchor": "当天，就有300名村民惨死在日军屠刀之下"
+    },
+    {
+      "anchor": "被砍头的有140多人，被活埋的有570多人，活活饿死的有17000多人"
+    },
+    {
+      "anchor": "80多人全被押至万人坑"
+    },
+    {
+      "anchor": "日军在此杀害中国同胞1万多人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Japanese Atrocities in Guangdong Province, January 1938 - April 1944\" (2023-10-06)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-676-137993.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-676-137993.html",
+      "name": "日寇暴行：1938年1月—1944年4月日军在广东省的暴行"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/guangdong-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Guangdong (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

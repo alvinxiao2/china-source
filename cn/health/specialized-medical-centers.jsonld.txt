@@ -1,0 +1,114 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:health:specialized-medical-centers",
+  "name": "深圳专科与特色医疗机构名录",
+  "alternateName": "Specialized and featured medical institutions in Shenzhen",
+  "description": "聚合 7 篇报道，收录深圳专科与特色医疗机构：深圳市儿童医院龙华院区、宝安区社区腹膜透析中心、深圳CM力宝太子湾医院、抗蛇毒血清配备医院名录、深圳技术大学总医院、深圳市皮肤病医院，以及中山大学附属第八医院国际医疗中心。",
+  "numberOfItems": 7,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "深圳市儿童医院龙华院区（Shenzhen Children's Hospital Longhua Campus）",
+      "description": "深圳规模最大的综合性儿科医疗设施，设计日门诊量可达 1 万人次；位于民治大道与民康路交汇处，总建筑面积约 31 万平方米，设 1,500 张床位。项目投资 26.8 亿元人民币（约 3.76 亿美元），含 16 层建筑综合体与 3 个地下停车场（1,500 个车位），地库与地铁 5 号线民治站（Minzhi Station）直连。2024 年 10 月 31 日启用；2026 年 7 月获欧洲医疗设计奖（European Healthcare Design Awards）“高度赞扬（Highly Commended）”，为 2026 年度获奖项目中唯一来自中国的项目，奖项类别为“大型医疗基础设施设计”。设计以庭院与采光井组织六层裙楼与九层塔楼，7.2 米高的空中花园提供逾 5,000 平方米绿化；设儿童阅读游乐区、疗愈花园与动物主题走廊；儿童可及处边角与服务台采用圆角软包，洗手台、扶手等按儿童尺度设计；利用地形高差分离人流车流，并设内部“医疗街”串联主要科室。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "宝安区社区腹膜透析中心（Community peritoneal dialysis center in Bao'an）",
+      "description": "深圳首个智慧社区腹膜透析中心，位于宝安区中粮创芯社区健康服务站（COFCO Chuangxin Community Health Service Station）。设患者评估与接诊、智慧平台、透析治疗、健康教育、急救、设备与耗材存储等功能区；配备自动化腹膜透析机、恒温箱、电子秤与应急设备。提供导管护理（出口处换药、封管与导管维护、导管感染处理）、用药管理、日常照护指导、并发症预防与处理、健康教育及转诊与照护协调；急症并发症可快速响应并及时转诊，并可经信息平台与专科医生远程会诊、实时监测患者信息并远程调整治疗参数。宝安区人民医院肾内科副主任医师付碧玲（Fu Biling）表示，此前腹膜透析资源高度集中于宝安区人民医院等少数医院，社区专科能力相对有限；该中心实现宝安区人民医院陈继红（Chen Jihong）教授团队“连接专家临床指导与社区实践”的目标。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "深圳CM力宝太子湾医院（Shenzhen CM Lippo Prince Bay Hospital）",
+      "description": "由中国招商局集团（China Merchants Group）与印尼力宝集团（Lippo Group）合作，总建筑面积约 4.2 万平方米，规划床位 230 余张，按二级（Grade B）综合医院标准设立。面向粤港澳大湾区居民与国际患者提供高标准精准医疗。设三大核心中心（国际医疗、微创外科、健康管理）与六大重点专科（疼痛医学、康复医学、妇科、中医、消化内科、呼吸内科）；与香港中文大学、暨南大学附属第一医院、广州市第一人民医院建立学术合作；引入国内专家（尤其微创外科）及香港、新加坡专家，集团在新加坡约 80–90 名专家经人员交流与远程会诊整合。实行双支付体系：全面接入中国医保，并与内地、香港、澳门主要商业保险公司（含 AIA Hong Kong (U CARE)、Parkway、Cigna & CMB）建立直付合作。提供多语种服务与港澳居民专属接待区，配备西门子、飞利浦、GE、奥林巴斯（Olympus）等国际品牌设备。力宝集团在亚洲有近 40 年医疗经验，运营约 300 家医疗机构、逾 9,000 张床位、18,000 名医务人员，多家机构获国际联合委员会（JCI）认证。OUE Healthcare Limited 首席执行官兼执行董事 Yet Kum Meng 表示，医院将与集团亚洲医疗网络紧密合作并延伸至东南亚。医院于源页所述“Friday”正式开业。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "抗蛇毒血清配备医院名录（List of hospitals offering antivenins in SZ）",
+      "description": "深圳气温升高、雨量充沛，蛇类户外活动增多，提醒居民保持警惕。常见毒蛇含金环蛇、银环蛇、五步蛇、眼镜蛇乃至眼镜王蛇，其中竹叶青（bamboo viper）与眼镜蛇最常见。建议避免黄昏与清晨进入公园，进入林区穿长袖、长裤、高帮鞋并戴帽；被咬后立即检查伤口周围肿胀、过度出血或坏死，迅速离开现场，包扎伤口并保持低于心脏水平，尽快送医。配备抗蛇毒血清的医院（照源页）：福田—深圳市中医院（抗蝮蛇、银环蛇、五步蛇、眼镜蛇）、香港大学深圳医院（抗蝮蛇、银环蛇、五步蛇、眼镜王蛇）；南山—深圳大学总医院（抗蝮蛇、银环蛇、五步蛇、眼镜蛇）；罗湖—罗湖区中医院（抗蝮蛇、银环蛇、五步蛇、眼镜蛇）；龙岗—北京中医药大学深圳医院（抗蝮蛇、银环蛇、五步蛇、眼镜蛇）；宝安—宝安区中医院（抗蝮蛇、银环蛇、五步蛇，并提供各类毒蛇口服药）；光明—中山大学附属第七医院（抗蝮蛇、银环蛇、五步蛇）；坪山—深圳平乐骨伤科医院（深圳市坪山区中医院）（抗蝮蛇、银环蛇、五步蛇、眼镜蛇）；大鹏新区—葵涌人民医院（抗蝮蛇、银环蛇、五步蛇）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "深圳技术大学总医院（Shenzhen University of Advanced Technology General Hospital）",
+      "description": "含主院区、东院区、西院区及 55 家社区健康服务中心；三院区总用地约 12 万平方米，总建筑面积约 46 万平方米，规划 3,100 张床位。未来将深化与深圳技术大学的合作，推动人工智能、大数据等前沿技术与临床诊疗融合，在智能诊断、医学影像分析、个性化精准医疗等领域取得突破，形成医工交叉、产学研医协同创新的特色发展路径，建设现代化高水平医院。地址：主院区—光明区公明北环大道1459号；东院区—光明区华夏路39号；西院区—光明区松白路4253号。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "深圳市皮肤病医院（Shenzhen Dermatology Hospital）",
+      "description": "深圳首家公立皮肤病专科医院，位于罗湖区布心路（Buxin Road），建筑面积 3.4 万平方米；已开设 13 个特色门诊，涵盖痤疮、玫瑰痤疮（rosacea）、毛发疾病、过敏性皮肤病与银屑病等；目标到 2030 年年门诊量达 60 万人次，并将 100 张规划住院床位全面投入使用；初步估计深圳皮肤病诊疗年需求高达 300 万人次；其开业契合深圳建设全国医美之都（national hub for medical aesthetics）的愿景。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "中山大学附属第八医院国际医疗中心（International Medical Center of the Eighth Affiliated Hospital, Sun Yat-sen University）",
+      "description": "中山大学附属第八医院国际医疗中心于源页所述“yesterday”正式启用（源页发布 2026-01-28），为外籍人士、跨境居民与国际访客（含出席 APEC 峰会等重大活动的代表）提供专科医疗服务。院长陈燕铭（Chen Yanming）表示，随着深圳成长为真正的国际化城市，其医疗体系须适应日益扩大的国际人口。中心为面向国际患者的一站式综合平台，整合国内外医疗资源，提供门诊、住院与健康管理一体化服务；位于福田中轴，邻近皇岗、福田口岸、福田高铁站与宝安国际机场。整合瑞典、法国、德国、美国、澳大利亚与香港等地医疗机构专长，采用“双轨”模式提供全科与专科服务，覆盖骨科、心血管与代谢疾病、肿瘤预防与肿瘤治疗。与国内外保险公司密切合作，可用商业或国际医疗保险支付；服务含个性化体检、先进诊断、疑难病例多学科团队（MDT）评估与国际远程会诊；可对接中山大学网络 10 家附属医院的顶尖专家，并有海外远程医疗支持；全部服务提供中英双语。未来将重点布局细胞与基因治疗（CGT）等领域，并加强粤港澳大湾区医疗协作。地址：福田区深南中路3025号（3025 Shennan Road Central, Futian District）。地铁：11 号线福星站（Fuxing Station）A 出口；1 号线华强路站（Huaqiang Road Station）C 出口。"
+    }
+  ],
+  "source": "https://www.amazingshenzhen.com.cn/content/2026-07/24/content_31310416.htm",
+  "datePublished": "2026-07-24",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished 来源",
+      "value": "来源页原文标注：2026-07-24（https://www.amazingshenzhen.com.cn/content/2026-07/24/content_31310416.htm）"
+    }
+  ],
+  "sourceEn": "https://www.amazingshenzhen.com.cn/content/2026-07/24/content_31310416.htm",
+  "sourceType": "official",
+  "documentTitle": "Shenzhen Children's Hospital Longhua Campus",
+  "documentTitleEn": "Shenzhen Children's Hospital Longhua Campus",
+  "documentIssuers": [
+    "Shenzhen Daily（深圳日报）",
+    "Amazing Shenzhen / EYESHENZHEN（eyeshenzhen.com 英文门户）"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Shenzhen Daily（深圳日报）、Amazing Shenzhen / EYESHENZHEN（eyeshenzhen.com 英文门户）（《Shenzhen Children's Hospital Longhua Campus》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "来源说明：Amazing Shenzhen（eyeshenzhen.com 英文门户的内容宿主 amazingshenzhen.com.cn）与 EYESHENZHEN（eyeshenzhen.com 英文门户），均由深圳日报运营；栏目 Work & Life > Hospitals（医院）。",
+    "本件为聚合件（7 条源）；主源为《Shenzhen Children's Hospital Longhua Campus》（https://www.amazingshenzhen.com.cn/content/2026-07/24/content_31310416.htm）。",
+    "其余源（逐条）：①《Community peritoneal dialysis center in Bao'an》https://www.amazingshenzhen.com.cn/content/2026-06/22/content_32097975.htm；②《Shenzhen CM Lippo Prince Bay Hospital》https://www.amazingshenzhen.com.cn/content/2026-07/25/content_32133545.htm；③《List of hospitals offering antivenins in SZ》https://www.eyeshenzhen.com/content/2024-06/20/content_31029979.htm；④《Shenzhen University of Advanced Technology General Hospital》https://www.amazingshenzhen.com.cn/content/2026-04/07/content_32009463.htm；⑤《Shenzhen Dermatology Hospital》https://www.amazingshenzhen.com.cn/content/2026-01/29/content_31921345.htm；⑥《New intl. medical center opens in Shenzhen》https://www.eyeshenzhen.com/content/2026-01/28/content_31920090.htm。",
+    "源页发布时间（逐条照源页逐字）：主源 2026-07-24 16:05:00；① 2026-06-22 09:25:00；② 2026-07-25 09:20:00；③ 2024-06-20 15:55:02；④ 2026-04-07 14:10:00；⑤ 2026-01-29 14:48:02；⑥ 2026-01-28 17:46:34。",
+    "sourceType = official-portal：eyeshenzhen.com 系深圳市委宣传部指导、深圳日报运营的官方英文门户，非 .gov.cn，比照 apec2026.cn 例外制收录。",
+    "源页为英文，多数源页未提供中文机构名；本件为中文转述，机构名括注英文原名照录，地址照录英文原文。",
+    "第 4 条《抗蛇毒血清配备医院名录》源页为医院名单（非单一机构），本件作为一条特色医疗名录收录，内列各区配备抗蛇毒血清的医院。",
+    "源页英文用词照录：抗蛇毒血清原文为 antivenins（源页另有拼写 antivenis 一处），蝮蛇原文为 Agkistrodon halys，竹叶青原文为 bamboo viper，本件中文为对应译名。",
+    "第 3 条源页称医院于“Friday”正式开业、第 7 条源页称于“yesterday”启用，均为相对日期，本件照录原词未换算，仅标注源页发布时间供读者推算。"
+  ],
+  "isBasedOn": "https://www.amazingshenzhen.com.cn/content/2026-07/24/content_31310416.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.amazingshenzhen.com.cn/content/2026-07/24/content_31310416.htm",
+      "name": "Shenzhen Children's Hospital Longhua Campus"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/specialized-medical-centers.jsonld",
+      "name": "深圳专科与特色医疗机构名录"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

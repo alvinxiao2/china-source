@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:fuzhou-profile:administrative-divisions",
+  "name": "福州行政区划",
+  "alternateName": "Fuzhou Administrative Divisions",
+  "description": "福州市政府“区划沿革”页载：全市辖鼓楼、台江、仓山、晋安、马尾、长乐6个区，闽侯、连江、罗源、闽清、永泰、平潭6个县及福清1个县级市；全市辖44个街道、94个镇、35个乡；市人民政府驻鼓楼区乌山路96号。",
+  "text": [
+    "【行政区划】福州市简称榕，辖鼓楼、台江、仓山、晋安、马尾、长乐6个区，闽侯、连江、罗源、闽清、永泰、平潭6个县及福清1个县级市。",
+    "全市辖44个街道、94个镇、35个乡（不含平潭县1街道3镇3乡和连江县马祖乡）。"
+  ],
+  "datePublished": "2025-08-12",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.fuzhou.gov.cn/zgfzzt/zjrc/qhyg/202508/t20250812_5060595.htm",
+  "sourceEn": "https://www.fuzhou.gov.cn/zgfzzt/zjrc/qhyg/202508/t20250812_5060595.htm",
+  "isBasedOn": "https://www.fuzhou.gov.cn/zgfzzt/zjrc/qhyg/202508/t20250812_5060595.htm",
+  "documentTitle": "2024年福州市行政区划情况",
+  "documentTitleEn": "Fuzhou Administrative Divisions in 2024",
+  "documentIssuers": [
+    "福州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：福州市人民政府（《2024年福州市行政区划情况》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.fuzhou.gov.cn/zgfzzt/zjrc/qhyg/202508/t20250812_5060595.htm",
+      "name": "2024年福州市行政区划情况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/fuzhou-profile/administrative-divisions.jsonld",
+      "name": "福州行政区划"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

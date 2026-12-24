@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:health:district-hospitals",
+  "name": "深圳区级医院名录（坪山·大鹏）",
+  "alternateName": "Hospitals in Pingshan & Dapeng, Shenzhen",
+  "description": "聚合坪山区与大鹏新区的区级医院名录：坪山区 6 家、大鹏新区 4 家，含医院性质、规模、特色、地址与地铁指引。坪山方面含区人民医院、区中心医院、深圳市第四人民医院（萨米）、平乐骨伤科医院、区妇幼保健院与深圳市康宁医院；",
+  "numberOfItems": 10,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "深圳市坪山区人民医院（Pingshan District People's Hospital of Shenzhen）",
+      "description": "始建于 1958 年，已发展为提供临床与急救、疾病预防与公共卫生、康复、教育、科研及社区健康项目的综合性医疗机构。地址：坪山区人民街19号（19 Renmin Street, Pingshan District）。地铁：16 号线坪环站（Pinghuan Station）D 出口。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "深圳市坪山区中心医院（Pingshan District Central Hospital）",
+      "description": "研究型综合医院，现设 800 张床位；依托湖南长沙中南大学湘雅二医院（the Second Xiangya Hospital of Central South University）的顶级医疗资源，为市民提供全面、个性化医疗服务；未来将在技术创新、人才培养与医疗服务等方面探索，目标是成为广东与深圳东部的优秀医院。地址：坪山区聚龙山路51号（51 Julongshan Road, Pingshan District）。地铁：14 号线沙田站（Shatian Station）A 出口。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "深圳市第四人民医院（深圳市萨米医疗中心）（The Fourth People's Hospital of Shenzhen / Shenzhen Samii Medical Center）",
+      "description": "由深圳市卫生健康委员会与国际神经外科联合会（WFNS）终身荣誉主席 Madjid Samii 教授团队共同运营的市属医院；作为公立医院，集医疗、科研、教学、疾病预防、公共卫生与康复于一体；员工含国际医师与专业人员；采用国际管理模式与服务标准，为国内外患者提供高质量医疗。地址：坪山区金牛西路1号（1 Jinniu West Road, Pingshan District）。地铁：16 号线石井站（Shijing Station）B 出口后打车。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "深圳平乐骨伤科医院（深圳市坪山区中医院）（Shenzhen Pingle Orthopedic Hospital / Shenzhen Pingshan Traditional Chinese Medicine Hospital）",
+      "description": "建于 1986 年，是政府举办的综合性中医院，集医疗、教育、科研、疾病预防与保健于一体；设骨伤、脊柱骨科、关节健康、疼痛治疗、针灸、康复、推拿、内科、外科、中医妇科、儿科、治未病、眼科、口腔、耳鼻喉、康复、医学影像、检验、心肺功能检查等科室及手术室、药房与行政部门。地址 1：坪山区平乐路9号；地址 2：坪山区坪山大道6100号；地址 3：福田区东园路30号。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "深圳市坪山区妇幼保健院（Shenzhen Pingshan Maternal and Child Health Hospital）",
+      "description": "始建于 1987 年，是区级出生缺陷综合干预中心与区级新生儿重症监护中心；现已发展为集预防、保健、医疗、教育、科研于一体的二级妇幼保健院，重点诊治妇女儿童常见病并提供妇幼保健服务。地址：坪山区龙田南路6号（6 Longtian South Road, Pingshan District）。地铁：14 号线坑梓站（Kengzi Station）D 出口。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "深圳市精神卫生中心／深圳市康宁医院（Shenzhen Mental Health Center / Shenzhen Kangning Hospital）",
+      "description": "始建于 1980 年，由深圳市公共卫生与健康委员会监管，是深圳唯一的三级甲等精神病专科医院；以预防、医疗、康复、科研、教育并举为特色。2007 年更名为深圳市精神卫生中心／深圳市康宁医院，承担精神疾病预防与康复技术指导、流浪精神障碍患者救助治疗及强制医疗等职责。医院含坪山总院与罗湖分院：坪山院区占地 9.6 万平方米、建筑面积 13.4 万平方米，主攻重性精神疾病的诊治与康复及强制医疗；罗湖分院专治轻性精神障碍、心理健康促进、危机干预、心理咨询与心理治疗。地址 1：坪山区振碧路77号；地址 2：罗湖区翠竹路1080号。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "深圳市第二人民医院大鹏医院（Dapeng Hospital of Shenzhen Second People's Hospital）",
+      "description": "深圳首家以康复专科为特色的综合性公立医院；承担康复医学研究、航空与海上紧急医疗救援、核与辐射事故应急、国际医疗服务与安宁疗护等多重职能。院区占地约 9.7 万平方米，总建筑面积 41.74 万平方米；由深圳市第二人民医院运营（该院为深圳最早的三级甲等医院之一），神经外科、骨科与烧伤治疗见长；配备康复机器人等先进技术，并计划全面应用脑机接口。地址（源页英文）：26 Kuixin Road North, Dapeng New Area；地址（源页中文）：大鹏新区 葵鹏路38号。（⚠️ 源页英文与中文地址不一致，照录源页、不代改。）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "葵涌人民医院（Kuichong People's Hospital）",
+      "description": "大鹏新区唯一的公立综合性医院。地址：大鹏新区葵新北路26号（26 Kuixin Road North, Dapeng New Area）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "大鹏新区妇幼保健院（Dapeng New Area Maternity and Child Health Hospital）",
+      "description": "位于大鹏半岛，是大鹏新区唯一的妇幼保健院（源页英文写作 Dapeng New Area Maternal and Child Care Service Center）。地址：大鹏新区布新路29号（29 Buxin Road, Dapeng New Area）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "南澳人民医院（Nan'ao People's Hospital）",
+      "description": "集医疗、急诊、教学、科研、疾病预防、保健与康复功能于一体的医院。地址：大鹏新区人民路6号（6 Renmin Road, Dapeng New Area）。"
+    }
+  ],
+  "source": "https://www.eyeshenzhen.com/content/2026-01/22/content_31911979.htm",
+  "datePublished": "2026-01-22",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished 来源",
+      "value": "来源页原文标注：2026-01-22（https://www.eyeshenzhen.com/content/2026-01/22/content_31911979.htm）"
+    }
+  ],
+  "sourceEn": "https://www.eyeshenzhen.com/content/2026-01/22/content_31911979.htm",
+  "sourceType": "official",
+  "documentTitle": "Hospitals in Pingshan",
+  "documentTitleEn": "Hospitals in Pingshan",
+  "documentIssuers": [
+    "Shenzhen Daily（深圳日报）",
+    "EYESHENZHEN（eyeshenzhen.com 英文门户）"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Shenzhen Daily（深圳日报）、EYESHENZHEN（eyeshenzhen.com 英文门户）（《Hospitals in Pingshan》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "来源说明：EYESHENZHEN（eyeshenzhen.com 英文门户，深圳日报运营），栏目 Work & Life > Hospitals（医院）。",
+    "本件为聚合件；主源为《Hospitals in Pingshan》（https://www.eyeshenzhen.com/content/2026-01/22/content_31911979.htm）。",
+    "其余源（逐条）：《Hospitals in Dapeng》https://www.eyeshenzhen.com/content/2026-01/22/content_31911943.htm。",
+    "源页发布时间：坪山 2026-01-22 10:49:19；大鹏 2026-01-22 10:24:20（照源页逐字）。",
+    "sourceType = official-portal：eyeshenzhen.com 系深圳市委宣传部指导、深圳日报运营的官方英文门户，非 .gov.cn，比照 apec2026.cn 例外制收录。",
+    "源页为英文，但两篇源页均在英文机构名后给出了中文机构名与地址（括号内），本件中文名与地址照录源页。",
+    "⚠️ 地址不一致（照录源页、不代改）：Dapeng Hospital of Shenzhen Second People's Hospital 的英文地址为「26 Kuixin Road North, Dapeng New Area」，中文地址为「大鹏新区 葵鹏路38号」——两者不一致，源页即如此。",
+    "深圳市第四人民医院（萨米医疗中心）同时出现在坪山名录与《International medical services in SZ hospitals》篇，两处内容一致（本件与 international-hospitals 件均收录，供不同索引使用）。",
+    "葵涌人民医院源页未标注地铁；大鹏新区妇幼保健院、南澳人民医院源页亦未标注地铁（仅给地址）。"
+  ],
+  "isBasedOn": "https://www.eyeshenzhen.com/content/2026-01/22/content_31911979.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.eyeshenzhen.com/content/2026-01/22/content_31911979.htm",
+      "name": "Hospitals in Pingshan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/district-hospitals.jsonld",
+      "name": "深圳区级医院名录（坪山·大鹏）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "inLanguage": "zh-Hans",
+  "identifier": "newsarticle:cn:apec:apec-2026-hrd-ministerial-meeting",
+  "name": "第8届APEC人力资源开发部长会议在南京举行（南京宣言）",
+  "alternateName": "The 8th APEC Human Resources Development Ministerial Meeting in Nanjing",
+  "description": "2026年9月21日，第8届APEC人力资源开发部长会议在江苏省南京市举行，国务委员谌贻琴出席开幕式并致辞，人力资源社会保障部部长王晓萍主持。会议主题为“推进人力资源开发现代化，共建亚太共同体”，围绕促进高质量充分就业、投资于人并加强职业技能培训、加强和优化社会保障体系三项议题交流，通过《第8届APEC人力资源开发部长会议联合声明》（南京宣言）。",
+  "text": [
+    "时间地点：2026年9月21日，江苏省南京市。",
+    "中方出席：国务委员谌贻琴出席开幕式并致辞；人力资源社会保障部部长王晓萍主持；江苏省委书记信长星致欢迎辞。",
+    "国际组织：国际劳工组织总干事洪博通过视频致辞。",
+    "主题：“推进人力资源开发现代化，共建亚太共同体”。",
+    "三项议题：促进高质量充分就业和就业友好型经济发展；投资于人、加强职业技能培训；加强和优化社会保障体系。",
+    "成果：通过《第8届APEC人力资源开发部长会议联合声明》（南京宣言）。",
+    "意义：为11月在深圳举行的第33次APEC领导人非正式会议作出贡献。"
+  ],
+  "source": "https://www.apec2026.cn/content/2026-09/21/content_1984.html",
+  "datePublished": "2026-09-21",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "en",
+  "sourceType": "official-portal",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2026-11-17",
+  "reviewIntervalDays": 30,
+  "documentTitle": "APEC CHINA 2026：8th APEC Human Resources Development Ministerial Meeting Held in Nanjing",
+  "documentTitleEn": "8th APEC Human Resources Development Ministerial Meeting Held in Nanjing",
+  "documentIssuers": [
+    "APEC 中国 2026 官方网站"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：APEC 中国 2026 官方网站（《APEC CHINA 2026：8th APEC Human Resources Development Ministerial Meeting Held in Nanjing》，https://www.apec2026.cn/content/2026-09/21/content_1984.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.apec2026.cn/content/2026-09/21/content_1984.html"
+  ],
+  "evidence": [
+    {
+      "fact": "9月21日在南京举行",
+      "anchor": "held in Nanjing"
+    },
+    {
+      "fact": "谌贻琴出席并致辞",
+      "anchor": "Shen Yiqin"
+    },
+    {
+      "fact": "通过南京宣言",
+      "anchor": "Nanjing Statement"
+    },
+    {
+      "fact": "为11月深圳领导人会议作贡献",
+      "anchor": "the statement makes important contribution to the 33rd APEC Economic Leaders"
+    }
+  ],
+  "notes": [
+    "中文为结构化翻译，原文为APEC中国2026官网英文稿。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "APEC 人力资源开发部长会议 南京",
+    "南京宣言 APEC"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.apec2026.cn/content/2026-09/21/content_1984.html",
+      "name": "APEC CHINA 2026：8th APEC Human Resources Development Ministerial Meeting Held in Nanjing"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/apec-2026-hrd-ministerial-meeting.jsonld",
+      "name": "第8届APEC人力资源开发部长会议在南京举行（南京宣言）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

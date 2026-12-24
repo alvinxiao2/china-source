@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "identifier": "howto:en:culture-tourism:futian-shared-spaces",
+  "inLanguage": "en",
+  "name": "Futian \"Citizens' Shared Space\" Application Guide",
+  "description": "In 2026 the Futian \"Citizens' Shared Space\" received a comprehensive upgrade,building a complete \"exhibition + exchange + creation\" culture chain through the sharing of exhibition halls,salon spaces and rehearsal rooms. This recruitment covers four exhibition halls (Music-Themed Hall 1F,Dream Works 1F,Drama-Themed Hall 2F,Intangible Cultural Heritage Hall 2F,total area 832.44 m2).",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Eligibility: applicants must meet one of the following — (1) enterprises, institutions or social organisations inside or outside the district that are registered in accordance with the law, have independent legal-person status and sound financial management, and have no record of illegal or non-compliant operations; (2) individuals with no criminal record and independent curatorial ability (having signed an exhibition cooperation agreement with a partner); (3) individuals with no criminal record and independent salon-planning ability (having signed a cooperation agreement with a partner); (4) individuals with no criminal record and the ability to organise and manage the rehearsing team."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Exhibition hall application: scan the application QR code to download and complete the form; submit an applicant profile (including introductions to past exhibitions, the planned exhibition project and the intended use plan for the shared hall) together with exhibit images and descriptions; send the material, compressed, to qzwhb@szft.gov.cn before 15 March 2026. A slot is 1-2 months (including installation and dismantling)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Salon space application: download and complete the application form and submit an applicant profile plus the planned salon activity proposal; submit the venue-use application 30 days before the intended date to the relevant venue manager's email (Music-Themed Hall 653053464@qq.com; Intangible Cultural Heritage Hall 404209709@qq.com; Drama-Themed Hall xijuguan@szft.gov.cn; Dance-Themed Hall 86016051@qq.com; Dream Works 1329451321@qq.com)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Rehearsal room application: download and complete the application form and submit an applicant profile, project description, team member information and past rehearsal information; submit the venue-use application 30 days before the intended date to the relevant venue manager's email. In principle, an applicant may use the shared rehearsal rooms of one venue only twice within one month."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Usage rules: shared exhibition halls must safeguard their public-benefit nature (free public-benefit use first); shared salon spaces open for free; shared rehearsal rooms may not be used for paid services, paid training, commercial promotion or other for-profit activities. If an activity performs poorly or affects the quality of the shared space, the Center has the right to require adjustments or terminate it early."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Application form (download via the QR code)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Shared exhibition hall email qzwhb@szft.gov.cn"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Venue manager emails (salon space / rehearsal room)"
+    }
+  ],
+  "totalTime": "Exhibition hall applications close 15 March 2026; salon spaces and rehearsal rooms require an application 30 days before the intended date",
+  "estimatedCost": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "source": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12629518.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12629518.html",
+  "documentTitle": "2026 Futian \"Citizens' Shared Space\" Is Recruiting for Free",
+  "documentTitleEn": "2026 Futian \"Citizens' Shared Space\" Is Recruiting for Free",
+  "alternateName": "2026福田“市民共享空间”免费招募中",
+  "documentIssuers": [
+    "Futian District Public Culture and Sports Development Center"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Futian District Public Culture and Sports Development Center (\"2026 Futian \"Citizens' Shared Space\" Is Recruiting for Free\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12629518.html",
+  "datePublishedBasis": "not-stated"
+}

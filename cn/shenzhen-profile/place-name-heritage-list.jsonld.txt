@@ -1,0 +1,319 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-profile:place-name-heritage-list",
+  "name": "深圳市地名保护名录（第一批）",
+  "description": "深圳市规划和自然资源局公示深圳市地名保护名录（第一批）。本次拟入选的共112个地名保护名录，根据《地名管理条例》（2022年），对历史悠久、文化内涵丰富、具有红色革命和改革开放特色的地名进行了评定，并经网络投票、征求意见、专家论证所形成，包括63个传统文化与历史地名、17个红色历史地名。",
+  "numberOfItems": 44,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "咸头岭遗址",
+      "description": "距今约6000-7000年，不仅是深圳古文化的源头，其I段的遗物更是目前珠江三角洲地区所发现的、有准确年代的新石器时代最早的遗物。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "宝安",
+      "description": "深圳地区最早的古县名，最早可追溯至东晋咸和六年（331）建县。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "深圳",
+      "description": "「深圳」为古代河流，据考断应为今布吉河，深圳墟、深圳墩台及之后的深圳站、深圳镇、深圳市均得名于此。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "深圳河",
+      "description": "古称罗溪、滘水，首见记载于1898年清政府与英国签署《展拓香港界址专条》的附加地图。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "龙岗",
+      "description": "被誉为“珠三角客家之都”，最早见于清乾隆四十八年（1783）《归善县志》记载神龙从梧桐山腾飞后降落于“龙冈墟”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "牛湖",
+      "description": "充满乡土气息，承载了村民开基立村又不忘先祖故地的深情，是民俗研究的“活化石”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "三洲田",
+      "description": "充满乡土气息，承载了村民开基立村又不忘先祖故地的深情，是民俗研究的“活化石”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "对面喊",
+      "description": "充满乡土气息，承载了村民开基立村又不忘先祖故地的深情，是民俗研究的“活化石”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "固戍",
+      "description": "充满乡土气息，承载了村民开基立村又不忘先祖故地的深情，是民俗研究的“活化石”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "湖贝",
+      "description": "充满乡土气息，承载了村民开基立村又不忘先祖故地的深情，是民俗研究的“活化石”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "甲岸",
+      "description": "充满乡土气息，承载了村民开基立村又不忘先祖故地的深情，是民俗研究的“活化石”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "兰水壆",
+      "description": "充满乡土气息，承载了村民开基立村又不忘先祖故地的深情，是民俗研究的“活化石”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "半天云",
+      "description": "充满乡土气息，承载了村民开基立村又不忘先祖故地的深情，是民俗研究的“活化石”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "西湖塘",
+      "description": "充满乡土气息，承载了村民开基立村又不忘先祖故地的深情，是民俗研究的“活化石”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "鹤湖新居",
+      "description": "充满乡土气息，承载了村民开基立村又不忘先祖故地的深情，是民俗研究的“活化石”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "大万世居",
+      "description": "充满乡土气息，承载了村民开基立村又不忘先祖故地的深情，是民俗研究的“活化石”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "龙田世居",
+      "description": "充满乡土气息，承载了村民开基立村又不忘先祖故地的深情，是民俗研究的“活化石”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "内伶仃岛",
+      "description": "留下的是一部荣辱兴衰、饱经风霜的画卷。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "宋少帝陵",
+      "description": "留下的是一部荣辱兴衰、饱经风霜的画卷。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "左炮台",
+      "description": "留下的是一部荣辱兴衰、饱经风霜的画卷。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "中英街",
+      "description": "留下的是一部荣辱兴衰、饱经风霜的画卷。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "罗湖桥",
+      "description": "留下的是一部荣辱兴衰、饱经风霜的画卷。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "白石龙",
+      "description": "中国文化名人大营救纪念馆，位于龙华区民治街道白石龙老村1号，是国内唯一以中国文化名人大营救事件为主题的红色文化纪念馆，是目前岭南地区收藏“大营救”史料及文物最多的主题性纪念馆。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "沙鱼涌",
+      "description": "留下了“黄埔军东征讨伐”“血战沙鱼涌”“中国文化名人大营救”“东江纵队土洋会议”等红色印记，是贯穿1921年至1949年的一曲曲“革命壮歌”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "坪山",
+      "description": "留下了“黄埔军东征讨伐”“血战沙鱼涌”“中国文化名人大营救”“东江纵队土洋会议”等红色印记，是贯穿1921年至1949年的一曲曲“革命壮歌”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "name": "新屋吓",
+      "description": "留下了“黄埔军东征讨伐”“血战沙鱼涌”“中国文化名人大营救”“东江纵队土洋会议”等红色印记，是贯穿1921年至1949年的一曲曲“革命壮歌”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "name": "山厦",
+      "description": "留下了“黄埔军东征讨伐”“血战沙鱼涌”“中国文化名人大营救”“东江纵队土洋会议”等红色印记，是贯穿1921年至1949年的一曲曲“革命壮歌”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "name": "王母围",
+      "description": "留下了“黄埔军东征讨伐”“血战沙鱼涌”“中国文化名人大营救”“东江纵队土洋会议”等红色印记，是贯穿1921年至1949年的一曲曲“革命壮歌”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "name": "阳台山",
+      "description": "留下了“黄埔军东征讨伐”“血战沙鱼涌”“中国文化名人大营救”“东江纵队土洋会议”等红色印记，是贯穿1921年至1949年的一曲曲“革命壮歌”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "name": "东江游击队指挥部旧址",
+      "description": "留下了“黄埔军东征讨伐”“血战沙鱼涌”“中国文化名人大营救”“东江纵队土洋会议”等红色印记，是贯穿1921年至1949年的一曲曲“革命壮歌”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "name": "土洋村东江纵队司令部旧址",
+      "description": "留下了“黄埔军东征讨伐”“血战沙鱼涌”“中国文化名人大营救”“东江纵队土洋会议”等红色印记，是贯穿1921年至1949年的一曲曲“革命壮歌”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "name": "曾生故居",
+      "description": "留下了“黄埔军东征讨伐”“血战沙鱼涌”“中国文化名人大营救”“东江纵队土洋会议”等红色印记，是贯穿1921年至1949年的一曲曲“革命壮歌”。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "name": "蛇口",
+      "description": "留下的改革开放地标、发生过改革开放重大历史事件或与改革开放重要人物相关联的地名。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "name": "蔡屋围",
+      "description": "留下的改革开放地标、发生过改革开放重大历史事件或与改革开放重要人物相关联的地名。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "name": "渔民村",
+      "description": "留下的改革开放地标、发生过改革开放重大历史事件或与改革开放重要人物相关联的地名。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "name": "南岭村",
+      "description": "留下的改革开放地标、发生过改革开放重大历史事件或与改革开放重要人物相关联的地名。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "name": "上海宾馆",
+      "description": "留下的改革开放地标、发生过改革开放重大历史事件或与改革开放重要人物相关联的地名。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "name": "国贸大厦",
+      "description": "留下的改革开放地标、发生过改革开放重大历史事件或与改革开放重要人物相关联的地名。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 39,
+      "name": "地王大厦",
+      "description": "留下的改革开放地标、发生过改革开放重大历史事件或与改革开放重要人物相关联的地名。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 40,
+      "name": "邓小平铜像",
+      "description": "留下的改革开放地标、发生过改革开放重大历史事件或与改革开放重要人物相关联的地名。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 41,
+      "name": "孺子牛雕像",
+      "description": "留下的改革开放地标、发生过改革开放重大历史事件或与改革开放重要人物相关联的地名。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
+      "name": "前海石",
+      "description": "留下的改革开放地标、发生过改革开放重大历史事件或与改革开放重要人物相关联的地名。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 43,
+      "name": "深南大道",
+      "description": "留下的改革开放地标、发生过改革开放重大历史事件或与改革开放重要人物相关联的地名。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 44,
+      "name": "深圳大学",
+      "description": "留下的改革开放地标、发生过改革开放重大历史事件或与改革开放重要人物相关联的地名。"
+    }
+  ],
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/mpost_10869208.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/mpost_10869208.html",
+  "documentTitle": "首批地名保护名录藏着一部“编年史”",
+  "documentTitleEn": "The First Batch of Protected Place Names Holds a \"Chronicle\"",
+  "documentIssuers": [
+    "深圳特区报"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳特区报（《首批地名保护名录藏着一部“编年史”》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "本件 itemListElement 仅枚举源页点名举例的地名；《深圳市地名保护名录（第一批）》合计112个地名（63个传统文化与历史地名、17个红色历史地名、32个改革开放地名），源页未逐一列出全部112项。"
+  ],
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/mpost_10869208.html",
+      "name": "首批地名保护名录藏着一部“编年史”"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/place-name-heritage-list.jsonld",
+      "name": "深圳市地名保护名录（第一批）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "identifier": "place:en:culture-tourism:dongshan-luzui-tourism-area",
+  "inLanguage": "en",
+  "name": "Dongshan Luzui Tourism Area",
+  "address": "Xindong Road, Dongshan Community, Nan'ao Subdistrict, Dapeng New District, Shenzhen",
+  "description": "Located in Dongshan Community,Nan'ao Subdistrict,Dapeng New District,Shenzhen,and an A-level tourist attraction of Shenzhen (rating 3A,year of rating 2024). During the Mid-Autumn and National Day holidays,Dongshan Luzui Tourism Area,drawing on its mountain-and-sea ecology and century-old fishing-family heritage and working with several high-end resort hotels,launched a series of distinctive activities such as folk performances,coastal night tours and trendy markets.",
+  "source": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12993810.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12993810.html",
+  "documentTitle": "鹿嘴旅游区打造沉浸式滨海度假盛宴",
+  "documentTitleEn": "Luzui Tourism Area Creates an Immersive Coastal-Vacation Feast",
+  "alternateName": "东山鹿嘴旅游区",
+  "documentIssuers": [
+    "Shenzhen Evening News"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. This record is a Place (tourism point). The activity information comes from the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports travel news (source: Shenzhen Evening News); the A-level rating information (3A, 2024) comes from the bureau's List of A-Level Tourist Attractions. The source does not specify the area's finer fixed service information, so please refer to the latest official information."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Evening News (\"鹿嘴旅游区打造沉浸式滨海度假盛宴\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_12993810.html",
+  "datePublishedBasis": "not-stated"
+}

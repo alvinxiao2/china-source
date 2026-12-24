@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:guiyang-profile:overview",
+  "name": "贵阳市情与文旅总览",
+  "description": "贵阳（贵州省）的结构化总览：市情概况、行政区划、经济、地理交通、文化遗产、代表性景区、节庆活动与交通抵达，以及外籍人士办事的本地落地信息。",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.guiyang.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/guiyang-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:cn:guiyang-profile:administrative-divisions",
+      "name": "贵阳行政区划",
+      "sourceType": "official",
+      "entityPath": "guiyang-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/guiyang-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:cn:guiyang-profile:city-profile-intro",
+      "name": "贵阳市情概况",
+      "sourceType": "official",
+      "entityPath": "guiyang-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/guiyang-profile/economy.jsonld",
+      "identifier": "creativework:cn:guiyang-profile:economy",
+      "name": "贵阳经济概况",
+      "sourceType": "official",
+      "entityPath": "guiyang-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/guiyang-profile/geography-transport.jsonld",
+      "identifier": "creativework:cn:guiyang-profile:geography-transport",
+      "name": "贵阳地理与交通",
+      "sourceType": "official",
+      "entityPath": "guiyang-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/guiyang-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:cn:guiyang-tourism:culture-heritage",
+      "name": "贵阳文化遗产",
+      "sourceType": "official",
+      "entityPath": "guiyang-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/guiyang-tourism/festivals-events.jsonld",
+      "identifier": "creativework:cn:guiyang-tourism:festivals-events",
+      "name": "贵阳节庆活动",
+      "sourceType": "official",
+      "entityPath": "guiyang-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/guiyang-tourism/getting-there.jsonld",
+      "identifier": "creativework:cn:guiyang-tourism:getting-there",
+      "name": "贵阳交通抵达",
+      "sourceType": "official",
+      "entityPath": "guiyang-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/guiyang-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:cn:guiyang-tourism:scenic-representative",
+      "name": "贵阳代表景区",
+      "sourceType": "official",
+      "entityPath": "guiyang-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

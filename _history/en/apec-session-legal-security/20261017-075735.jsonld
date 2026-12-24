@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:apec:apec-session-legal-security",
+  "name": "Legal, Security and Emergency Safeguards during the APEC Session",
+  "alternateName": "APEC 会期法治、安全与应急保障",
+  "description": "An aggregate entry on legal, security and emergency safeguards during the APEC session: the Shenzhen Justice Bureau issued an Action Plan for Legal Service Safeguards for the APEC Meeting; the Shenzhen Emergency Management Bureau released \"We Are Ready\"; the Shenzhen Meteorological Bureau conducted dedicated training on APEC meteorological support; and the Shenzhen Market Supervision Administration carried out related safeguards.",
+  "text": [
+    "Shenzhen Justice Bureau: issued an action plan for legal service safeguards for the APEC meeting.",
+    "Shenzhen Emergency Management Bureau: released \"We Are Ready\".",
+    "Shenzhen Meteorological Bureau: conducted dedicated training on APEC meteorological support."
+  ],
+  "source": "https://sf.sz.gov.cn/ztzl/zflf/",
+  "sourceEn": "https://sf.sz.gov.cn/ztzl/zflf/",
+  "sourceBasis": "portal",
+  "datePublished": "Not stated on the source page",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official-portal",
+  "dateChecked": "2026-10-16",
+  "documentTitle": "政府立法（深圳市司法局）· 聚焦APEC会议法治服务保障行动方案",
+  "documentTitleEn": "Legislation (Shenzhen Justice Bureau) - Action Plan for Legal Service Safeguards for the APEC Meeting",
+  "documentIssuers": [
+    "Shenzhen Justice Bureau (深圳市司法局)"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Shenzhen Justice Bureau (深圳市司法局)（《政府立法（深圳市司法局）· 聚焦APEC会议法治服务保障行动方案》，https://sf.sz.gov.cn/ztzl/zflf/）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。",
+  "isBasedOn": [
+    "https://sf.sz.gov.cn/ztzl/zflf/",
+    "https://yjgl.sz.gov.cn/zwgk/xxgkml/qt/gzdt/content/post_12931049.html",
+    "https://weather.sz.gov.cn/xingxigongkai/gongzuodongtai/content/post_12832821.html",
+    "https://amr.sz.gov.cn/xxgk/xwzx/tpxw/content/post_12711181.html"
+  ],
+  "evidence": [
+    {
+      "fact": "深圳市司法局出台 APEC 会议法治服务保障行动方案",
+      "anchor": "聚焦APEC会议法治服务保障,深圳市司法局出台行动方案"
+    },
+    {
+      "fact": "深圳市应急管理局《We Are Ready 我们准备好了》（2026-08-11）",
+      "anchor": "We Are Ready 我们准备好了……信息提供日期 :2026-08-11"
+    },
+    {
+      "fact": "深圳市气象局 APEC 气象保障专题培训（2026-06-09）",
+      "anchor": "开展专题学习培训 赋能APEC气象保障工作"
+    }
+  ],
+  "notes": [
+    "This entry aggregates legal/security/emergency/meteorological safeguards for the APEC session; the source is the \"Legislation\" section page of the municipal judicial administration department (a section page, not a single content page).",
+    "The source page is a section page with no single publication date, so datePublished is recorded as \"Not stated on the source page\"; see datePublishedBasis."
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "правовая защита АТЭС",
+    "seguridad jurídica APEC",
+    "الحماية القانونية خلال أبيك",
+    "APEC legal security safeguards"
+  ]
+}

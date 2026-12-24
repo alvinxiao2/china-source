@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:ba-investment",
+  "name": "宝安区招商引资",
+  "alternateName": "Bao'an Investment Promotion",
+  "description": "宝安区政府门户网站「政务服务 > 招商引资」栏目集中发布宝安的招商与投资服务信息，含招商资讯、营商环境、产业政策、投资服务等子栏目。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市宝安区投资推广署"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "栏目",
+      "value": "招商资讯、营商环境、产业政策、投资服务"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "投资服务",
+      "value": "宝安概况、优质企业奖励、重点企业补贴、常见问题、营商环境、营商视频、投资指南、主要投资服务部门、宝安综合规划、产业载体、投资意向、服务机构"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "相关链接",
+      "value": "宝安区投资推广署"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "招商资讯示例",
+      "value": "宝安专精特新企业 825 家入选、全市第一；礼鼎第二园区先进 IC 载板项目落地；2026 年三季度重点项目集中开工 20 个、展示 31 个；深圳空天产业孵化基地落地宝安"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "门户咨询热线",
+      "value": "0755-12345（政务服务）、0755-29998100（信访举报）、0755-29998309（行政复议）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "门户机构地址",
+      "value": "深圳市宝安区创业一路1号"
+    }
+  ],
+  "url": "https://www.baoan.gov.cn/zxbs/zsyz/index.html",
+  "source": "https://www.baoan.gov.cn/zxbs/zsyz/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.baoan.gov.cn/zxbs/zsyz/index.html",
+  "documentTitle": "招商引资-宝安区人民政府门户网站",
+  "documentTitleEn": "Investment Promotion - Bao'an District People's Government Portal",
+  "documentIssuers": [
+    "深圳市宝安区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市宝安区人民政府办公室（《招商引资-宝安区人民政府门户网站》 https://www.baoan.gov.cn/zxbs/zsyz/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "栏目、投资服务入口、相关链接与招商资讯示例取自宝安区政府门户网站「政务服务 > 招商引资」栏目页，逐字转写。",
+    "咨询热线与机构地址取自同页页脚。"
+  ],
+  "isBasedOn": "https://www.baoan.gov.cn/zxbs/zsyz/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.baoan.gov.cn/zxbs/zsyz/index.html",
+      "name": "招商引资-宝安区人民政府门户网站"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ba-investment.jsonld",
+      "name": "宝安区招商引资"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

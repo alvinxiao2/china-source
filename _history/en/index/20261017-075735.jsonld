@@ -1,0 +1,309 @@
+{
+  "@context": "https://schema.org",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "sourceLanguage": "zh-Hans",
+  "identifier": "collectionpage:en:apec:apec2026-visitor-qa-first10",
+  "name": "APEC 2026 Shenzhen - Visitor FAQ Collection (First Batch, 10 Questions)",
+  "documentTitle": "APEC 2026 Shenzhen - Visitor FAQ Collection (First Batch, 10 Questions)",
+  "alternateName": "APEC 2026 深圳 · 访客高频问答聚合页（第一批 10 问）",
+  "description": "An aggregated Q&A page for foreign visitors coming to China for APEC 2026 in Shenzhen. The first batch of 10 questions covers entry & the business travel card, payments, connectivity and transport; each carries a 2-3 sentence answer summary and applicable time range, and references existing entities by @id (without copying or rewriting entity content). JSON-LD only; no HTML.",
+  "about": {
+    "@type": "Event",
+    "name": "APEC 2026 Shenzhen (33rd APEC Economic Leaders' Meeting)"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "url": "https://alvinxiao2.github.io/china-source/",
+    "name": "QianYuan - China Source"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 10,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "(1) 240-Hour Visa-Free Transit",
+        "description": "China grants 240-hour (10-day) visa-free transit to 57 countries including the United States, Russia and the United Kingdom. Eligible travellers holding an ordinary passport and an interline ticket with confirmed dates and seats may transit to a third country or region through any of the 65 open ports across 24 provinces, staying in designated areas for up to 10 days. Tourism, business, visits and family visits are allowed during the stay, but activities requiring prior approval such as work, study and news reporting still require a visa.",
+        "dateChecked": "2026-10-10",
+        "applicability": "Ports nationwide; the 240-hour policy was fully relaxed on 2024-12-17, and the number of eligible countries rose to 57 from 2026-08-20.",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/visa/240h-transit.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "(2) Visa-Free Policies by Country (Unilateral Visa-Free List)",
+        "description": "China grants unilateral visa-free entry to 50 countries. Ordinary-passport holders from these countries may enter visa-free for business, tourism, family visits, exchange visits or transit, with stays of no more than 30 days counted from 00:00 the day after entry. The list includes France, Germany, Italy, Australia, New Zealand, South Korea, Japan, Brazil, Argentina, Canada, Russia and the United Kingdom.",
+        "dateChecked": "2026-10-10",
+        "applicability": "List compiled as of 2026-02-17; the policy may be adjusted at any time.",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/visa/visa-free-entry.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "(3) Applying for the APEC Business Travel Card",
+        "description": "The APEC Business Travel Card (ABTC) is administered by the Department of Consular Affairs of the Ministry of Foreign Affairs, with three-tier approval (enterprise preliminary review, local foreign affairs office review, and final approval by the Department of Consular Affairs). Applicants must hold a valid Chinese passport, travel frequently to APEC economies for business, and have no criminal record or visa-refusal record. One application is valid for five years with multiple entries and a stay of at least 60 days per entry. Chinese authorities do not accept applications from foreign nationals, who must apply to the competent authority of their own economy.",
+        "dateChecked": "2026-10-10",
+        "applicability": "China joined in 2002, began accepting applications in Dec 2003 and issuing cards in Mar 2004; 34 local foreign affairs offices adopted the new system on 2023-06-19.",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/apec/business-travel-card.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "(4) Using the Card and Dedicated Channels",
+        "description": "With the valid passport used at application and a valid card, holders may enter and leave the economies approved on their card (marked with abbreviations on the back). Major ports in each economy have APEC Business Travel Card dedicated channels, usually marked 'APEC Business Travel Card'. The card is in principle for business travel only; Australia, Thailand, South Korea and Papua New Guinea allow non-business purposes. At non-approved economies and the U.S./Canada transitional members, holders must present a visa and other documents as required when using dedicated channels.",
+        "dateChecked": "2026-10-10",
+        "applicability": "Currently valid long-term. Maximum stay: 60 days (Indonesia, Papua New Guinea, the Philippines, Singapore); 90 days (Australia, Brunei, Chile, Japan, Malaysia, New Zealand, Peru, Russia, South Korea, Thailand, Viet Nam); 180 days (Mexico); holders from other economies may stay up to 60 days per entry in China.",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/apec/business-travel-card-usage.jsonld"
+          },
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/apec/dedicated-channel.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "(5) Port Facilitation Measures (Shenzhen)",
+        "description": "Shenzhen's 2026 Measures for Optimizing the Port Business Environment set out 19 measures, expressly leveraging the hosting of the 33rd APEC Economic Leaders' Meeting in Shenzhen to open APEC green channels, standardise multilingual signage and upgrade the port comprehensive service centres for foreigners, and to deepen the all-area payment demonstration zone by building payment service centres for overseas travellers at ports (equipped with foreign-currency ATMs and exchange devices, plus multilingual guides), and to upgrade the Shenzhen AI City Travel Card.",
+        "dateChecked": "2026-10-10",
+        "applicability": "2026; the interpretation was published on 2026-08-07.",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/apec/port-business-environment-measures.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "(8) Adding an Overseas Bank Card to WeChat / Alipay",
+        "description": "Foreign visitors can download Alipay or WeChat and add an overseas bank card for mobile payments in China. The People's Bank of China's 'Guide to Payment Services in China' notes that foreign nationals may choose mobile payment, bank cards or cash; Alipay supports Visa, Mastercard, JCB, Diners Club and Discover, while WeChat Pay supports Visa, Mastercard and other major overseas cards.",
+        "dateChecked": "2026-10-10",
+        "applicability": "The guide is currently valid; WeChat and Alipay fully opened overseas-card binding on 2023-07-20/21.",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/payment/foreign-card-binding.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "(9) UnionPay and Apps such as Nihao China",
+        "description": "UnionPay has released Nihao China, a one-stop app for overseas visitors to China. UnionPay states the app supports top-ups with UnionPay foreign cards and major international cards such as Visa and Mastercard, covers metro QR-code rides in 43 key cities nationwide and bus rides with one code in over 1,760 county-level or higher cities, and offers navigation to nearby ATMs and currency-exchange points plus multilingual translation.",
+        "dateChecked": "2026-10-10",
+        "applicability": "Released 2025-12-19.",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/apec/payment-convenience.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "(10) Foreign-Currency Exchange and Payment Services at Ports and Service Points",
+        "description": "Shenzhen Bao'an International Airport's Terminal 3 has several currency-exchange points, including 24-hour counters, for foreign-currency exchange. Guided by the Shenzhen Branch of the State Administration of Foreign Exchange, Shenzhen has launched an electronic map of foreign-currency exchange outlets across the city.",
+        "dateChecked": "2026-10-10",
+        "applicability": "Currently valid; on-site service hours are subject to the official page.",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/payment/currency-exchange.jsonld"
+          },
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/payment/small-denomination-exchange.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "name": "(13) SIM Cards and eSIM",
+        "description": "Mobile phone cards in mainland China require real-name registration; foreign nationals must register in person with a valid passport at a telecom operator's service hall. Terminal 3 of Shenzhen Bao'an International Airport has a communications service point for foreign travellers (where a SIM card can be obtained or purchased on site). For eSIM, there is as yet no dedicated official explanation on mainland carriers' eSIM phone services for overseas travellers.",
+        "dateChecked": "2026-10-10",
+        "applicability": "Currently valid.",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/connectivity/sim-card.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "name": "(15) From the Airport to the City Centre",
+        "description": "From Shenzhen Bao'an International Airport (Bao'an District, Terminal 3) to the city centre, travellers can take Metro Line 11 (the Airport Line) from the Airport Station direct towards Futian and the city centre; taxis, ride-hailing and express airport buses are also available. The metro is the most commonly used and economical option.",
+        "dateChecked": "2026-10-10",
+        "applicability": "Currently valid.",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/transport/guide.jsonld"
+          },
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/transport/metro.jsonld"
+          },
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/en/transport/taxi.jsonld"
+          }
+        ]
+      }
+    ]
+  },
+  "hasPart": [
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/visa/240h-transit.jsonld",
+      "identifier": "policy:cn:visa:240h-transit",
+      "name": "240-Hour Visa-Free Transit",
+      "entityPath": "visa/240h-transit",
+      "sourceType": "official"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/visa/visa-free-entry.jsonld",
+      "identifier": "policy:cn:visa:visa-free-entry",
+      "name": "China's Visa-Free Policy for Foreign Travelers (Comprehensive Mutual / Unilateral / Regional)",
+      "entityPath": "visa/visa-free-entry",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/business-travel-card.jsonld",
+      "identifier": "howto:cn:apec:business-travel-card",
+      "name": "Application for the APEC Business Travel Card by Enterprise Personnel in Shenzhen (Preliminary Review)",
+      "entityPath": "apec/business-travel-card",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/business-travel-card-usage.jsonld",
+      "identifier": "howto:cn:apec:business-travel-card-usage",
+      "name": "Using the APEC Business Travel Card (Stay Duration / Visa Overriding / Scope of Application / Dedicated Channels)",
+      "entityPath": "apec/business-travel-card-usage",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/dedicated-channel.jsonld",
+      "identifier": "howto:cn:apec:dedicated-channel",
+      "name": "APEC Dedicated Channels (Setup at Shenzhen Ports and Requirements for Use)",
+      "entityPath": "apec/dedicated-channel",
+      "sourceType": "official"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/port-business-environment-measures.jsonld",
+      "identifier": "itemlist:cn:apec:port-business-environment-measures",
+      "name": "Shenzhen Municipality's 2026 Measures for Optimizing the Port Business Environment",
+      "entityPath": "apec/port-business-environment-measures",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/foreign-card-binding.jsonld",
+      "identifier": "howto:cn:payment:foreign-card-binding",
+      "name": "Adding an Overseas Bank Card to a Mobile Payment App",
+      "entityPath": "payment/foreign-card-binding",
+      "sourceType": "official"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/payment-convenience.jsonld",
+      "identifier": "creativework:cn:apec:payment-convenience",
+      "name": "Shenzhen Builds a Diversified Payment Ecosystem (Payment Facilitation for Overseas Visitors)",
+      "entityPath": "apec/payment-convenience",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/currency-exchange.jsonld",
+      "identifier": "howto:cn:payment:currency-exchange",
+      "name": "Foreign Currency Exchange",
+      "entityPath": "payment/currency-exchange",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/small-denomination-exchange.jsonld",
+      "identifier": "howto:cn:payment:small-denomination-exchange",
+      "name": "Small Denomination RMB Exchange",
+      "entityPath": "payment/small-denomination-exchange",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/connectivity/sim-card.jsonld",
+      "identifier": "howto:cn:connectivity:sim-card",
+      "name": "Applying for a SIM Card (Mobile / eSIM)",
+      "entityPath": "connectivity/sim-card",
+      "sourceType": "official"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/guide.jsonld",
+      "identifier": "collectionpage:en:transport:guide",
+      "name": "Shenzhen Transportation Guide",
+      "entityPath": "transport/guide",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/metro.jsonld",
+      "identifier": "howto:cn:transport:metro",
+      "name": "Taking the Metro",
+      "entityPath": "transport/metro",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/taxi.jsonld",
+      "identifier": "howto:cn:transport:taxi",
+      "name": "Taking a Cruising Taxi",
+      "entityPath": "transport/taxi",
+      "sourceType": "official"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "dateChecked": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "retrievedAt": "2026-10-10",
+  "attribution": "Sources: the official publishers of each referenced entity (see the source field of each entity @id page)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nAggregation page; not an official publication; defer to the official original.\n\nContent produced by this project (structuring, organization, and translation) is licensed under CC BY 4.0. Official source texts and excerpts are not covered by this license; copyright in them remains with their original publishers.",
+  "notes": [
+    "CollectionPage body of Task C / T4 first-batch 10-question answer blocks (created 2026-10-10).",
+    "Answer summaries taken from the T4 answer blocks (APEC/T4-第一批10问-20261010); hasPart references 14 existing entities: 5 under apec/ plus 9 cross-category.",
+    "References entities by @id only; entity content is neither copied nor rewritten.",
+    "Data gap: the referenced entity visa/240h-transit description records 55 countries, while this page follows the T4 answer block (57 countries from 2026-08-20) - to be reconciled on the entity side.",
+    "This page is a self-produced aggregation and has no single external source page; provenance is delegated to each referenced entity under hasPart[].@id (see each entity's own source field). It references entities by @id only and neither copies nor rewrites entity body text."
+  ],
+  "datePublished": "Not stated on the source page",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "keywords": [
+    "вопросы и ответы АТЭС 2026 Шэньчжэнь",
+    "preguntas frecuentes APEC 2026 Shenzhen",
+    "أسئلة وأجوبة أبيك 2026 شنتشن",
+    "APEC 2026 Shenzhen – Visitor FAQ Collection (First Batch, 10 Questions)"
+  ]
+}

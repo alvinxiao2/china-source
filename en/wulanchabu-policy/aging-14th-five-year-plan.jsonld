@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-policy:aging-14th-five-year-plan",
+  "name": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the \"14th Five-Year Plan\" for the Development of Undertakings for the Elderly of Ulanqab City",
+  "alternateName": "乌兰察布市人民政府办公室关于印发《乌兰察布市“十四五”老龄事业发展规划》的通知",
+  "description": "Issued by the General Office of Ulanqab Municipal People's Government in January 2023 (dated January 10, 2023); the Plan was reviewed and adopted at the 27th executive meeting of the Municipal People's Government in 2022. It is formulated in accordance with the Law of the People's Republic of China on the Protection of the Rights and Interests of the Elderly and the \"14th Five-Year Plan\" for Undertakings for the Elderly of Inner Mongolia Autonomous Region. According to the Seventh National Population Census, the city has 511,000 residents aged 60 and above (29.95%), of whom 355,000 are aged 65 and above (20.81%).",
+  "text": [
+    "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the \"14th Five-Year Plan\" for the Development of Undertakings for the Elderly of Ulanqab City (General Office of Ulanqab Municipal People's Government, January 10, 2023)",
+    "According to the Seventh National Population Census, the city has 511,000 residents aged 60 and above, accounting for 29.95% of the city's total population, of whom 355,000 are aged 65 and above, accounting for 20.81%."
+  ],
+  "datePublished": "2023-01-11",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "planPeriod": {
+    "start": "2021",
+    "end": "2025"
+  },
+  "source": "https://www.wulanchabu.gov.cn/gfxwj/1544819.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/gfxwj/1544819.html",
+  "documentTitle": "乌兰察布市人民政府办公室关于印发《乌兰察布市“十四五”老龄事业发展规划》的通知",
+  "documentTitleEn": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the \"14th Five-Year Plan\" for the Development of Undertakings for the Elderly of Ulanqab City",
+  "documentIssuers": [
+    "General Office of Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of Ulanqab Municipal People's Government (\"乌兰察布市人民政府办公室关于印发《乌兰察布市“十四五”老龄事业发展规划》的通知\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "根据第七次全国人口普查",
+      "anchor": "根据第七次全国人口普查"
+    }
+  ],
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "This document also appears at /zfwj/137263.html (duplicate address; only one item built for this batch)."
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/gfxwj/1544819.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/gfxwj/1544819.html",
+      "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市“十四五”老龄事业发展规划》的通知"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-policy/aging-14th-five-year-plan.jsonld",
+      "name": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the \"14th Five-Year Plan\" for the Development of Undertakings for the Elderly of Ulanqab City"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

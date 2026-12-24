@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:changsha-profile:geography-transport",
+  "name": "Geography and Transport",
+  "alternateName": "地理与交通",
+  "description": "The Changsha statistics calendar discloses urban-rural and sector distribution by location of business units and consumption type: from January to May, urban retail sales were 207.329 billion yuan, up 1.0% year on year, and rural retail sales 22.491 billion yuan, up 2.7%; commodity retail was 207.261 billion yuan, up 0.9%, and catering revenue 22.559 billion yuan, up 3.6%. The local portal discloses no road-network information, so this entry presents the spatial distribution as stated.",
+  "text": [
+    "By location of business units, from January to May urban consumer goods retail sales were 207.329 billion yuan, up 1.0% year on year, and rural retail sales 22.491 billion yuan, up 2.7%.",
+    "By consumption type, from January to May commodity retail sales were 207.261 billion yuan, up 0.9% year on year, and catering revenue 22.559 billion yuan, up 3.6%."
+  ],
+  "datePublished": "2026-06-26",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.changsha.gov.cn/bmrl/bmrlcsjj/202607/t20260710_12486337.html",
+  "sourceEn": "https://www.changsha.gov.cn/bmrl/bmrlcsjj/202607/t20260710_12486337.html",
+  "isBasedOn": "https://www.changsha.gov.cn/bmrl/bmrlcsjj/202607/t20260710_12486337.html",
+  "documentTitle": "便民日历·长沙经济运行情况",
+  "documentTitleEn": "Convenience Calendar · Changsha Economic Performance",
+  "documentIssuers": [
+    "长沙市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：长沙市统计局（《便民日历·长沙经济运行情况》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.changsha.gov.cn/bmrl/bmrlcsjj/202607/t20260710_12486337.html",
+      "name": "便民日历·长沙经济运行情况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changsha-profile/geography-transport.jsonld",
+      "name": "Geography and Transport"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

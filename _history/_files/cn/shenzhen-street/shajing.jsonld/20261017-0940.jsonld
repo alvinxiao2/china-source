@@ -1,0 +1,97 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:shajing",
+  "name": "深圳市宝安区沙井街道办事处",
+  "alternateName": "Shajing Subdistrict Office, Bao'an District, Shenzhen",
+  "description": "沙井街道位于宝安区西北部，东临新桥街道，南接福海街道，西为海堤，北连松岗街道；辖区总面积35.79平方公里，下辖19个社区，设有22个社区居委会和30家股份合作公司，划分工作网格602个；截至2026年3月，登记居住实有人口约63.88万人（其中户籍人口84609人，流动人口约55.42万人）；发展定位为“西部中心、智造重镇、魅力蚝乡”。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市宝安区沙井街道办事处",
+    "telephone": "0755-27218007",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "宝安区沙井街道新沙路488号",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "辖区总面积",
+      "value": "35.79 平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖",
+      "value": "19 个社区、22 个社区居委会、30 家股份合作公司"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "工作网格",
+      "value": "602 个"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "实有人口",
+      "value": "约 63.88 万人（截至 2026 年 3 月；户籍 84609 人，流动人口约 55.42 万人）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "发展定位",
+      "value": "西部中心、智造重镇、魅力蚝乡"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公地址",
+      "value": "宝安区沙井街道新沙路488号"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公时间",
+      "value": "法定工作日上午 9:00-12:00，下午 2:00-6:00"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系电话",
+      "value": "0755-27218007（便民服务中心）、0755-27200709（政务公开）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "监督/举报",
+      "value": "0755-27208825（纪检监督）、0755-23326629（扫黑除恶举报）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "政务邮箱",
+      "value": "sjjd@baoan.gov.cn"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "沙井街道办事处",
+  "documentTitleEn": "Shajing Sub-district Office",
+  "documentIssuers": [
+    "深圳市宝安区沙井街道办事处"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市宝安区沙井街道办事处（《沙井街道办事处》 https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "辖区范围、面积、社区、人口、发展定位、办公地址、联系方式与工作时间，取自官方「机构职能 > 机构概况」页，逐字转写。"
+  ],
+  "datePublishedBasis": "not-stated"
+}

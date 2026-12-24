@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-life:social-insurance-employer-online-service",
+  "name": "Shenzhen Social Insurance Fund Administration — Online Service for Employers (Online Service Entry)",
+  "alternateName": "深圳市社会保险基金管理局 单位网上服务",
+  "description": "The \"Online Service for Employers\" of the Shenzhen Social Insurance Fund Administration is the login entry for insured units to handle social insurance business online (Guangdong Government Services Network). An insured unit may log in with its unit number and password to handle business including employee social insurance registration;if the password is forgotten,click \"reset password\".；Login and business handling (units)：An insured unit logs in with its unit number and password to handle business including employee social insurance registration; the page provides \"enterprise social insurance registration\" and \"public institution social insurance registration\" entries.；Retrieve unit number and reset password：A \"retrieve unit number\" entry is provided; after \"reset password (resend initial password)\" is successfully processed, the system sends the new password by SMS to the mobile phone number of the legal representative / individual business operator recorded in the system.；Account opening for newly insured units：A newly insured unit opens a social insurance account at the same time as commercial registration via the Market Supervision Bureau's \"One-Stop Start-up\" service; the unit number and password are sent to the mobile phone number of the legal representative / individual business operator, who logs in with them to handle employee social insurance registration and other business.；Login methods：Three methods are provided: the provincial government services network authentication entry, direct login, and the municipal online service hall unified authentication entry.；Enquiry service：Hotline 0755-12333.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Shenzhen Social Insurance Fund Administration",
+    "telephone": "0755-12333"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Hotline",
+      "value": "0755-12333"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sponsoring authority",
+      "value": "General Office of the Guangdong Provincial People's Government (operated by Digital Guangdong Network Construction Co., Ltd.)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Copyright owner",
+      "value": "Shenzhen Municipal Human Resources and Social Security Bureau"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Account opening for newly insured units",
+      "value": "A social insurance account is opened at the same time as commercial registration via the Market Supervision Bureau's \"One-Stop Start-up\" service"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "SMS recipient for reset password",
+      "value": "The mobile phone number of the legal representative / individual business operator recorded in the system"
+    }
+  ],
+  "numberOfItems": 0,
+  "hasPart": [],
+  "source": "https://sipub.sz.gov.cn/hsoms/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://sipub.sz.gov.cn/hsoms/",
+  "documentTitle": "单位网上服务",
+  "documentTitleEn": "Online Service for Employers",
+  "documentIssuers": [
+    "Shenzhen Municipal Human Resources and Social Security Bureau"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Human Resources and Social Security Bureau (\"单位网上服务\" https://sipub.sz.gov.cn/hsoms/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The login handling instructions, entry names and hotline are taken from the \"Online Service for Employers\" login page of the Shenzhen Social Insurance Fund Administration (https://sipub.sz.gov.cn/hsoms/) and transcribed verbatim; the page is GBK-encoded and was decoded according to the charset declared in the response header.",
+    "The source page is a login entry page and marks no publication or update date."
+  ],
+  "isBasedOn": "https://sipub.sz.gov.cn/hsoms/",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://sipub.sz.gov.cn/hsoms/",
+      "name": "单位网上服务"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-life/social-insurance-employer-online-service.jsonld",
+      "name": "Shenzhen Social Insurance Fund Administration — Online Service for Employers (Online Service Entry)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

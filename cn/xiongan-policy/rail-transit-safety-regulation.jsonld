@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-policy:rail-transit-safety-regulation",
+  "name": "河北雄安新区轨道快线运营安全条例",
+  "alternateName": "Regulation on the Safe Operation of the Rail Express Line of Hebei Xiongan New Area",
+  "description": "2026年5月28日经河北省第十四届人民代表大会常务委员会第二十一次会议通过，2026年6月6日公布。条例适用于本省行政区域内雄安新区至北京大兴国际机场快线及其支线运营、安全、监督管理及其相关活动；共六章：总则、线路和设施保护、运营安全与服务、应急管理、法律责任、附则。",
+  "text": [
+    "河北雄安新区轨道快线运营安全条例（2026年5月28日河北省第十四届人民代表大会常务委员会第二十一次会议通过）",
+    "第三条 轨道快线运营安全工作坚持以人民为中心，遵循安全第一、预防为主、综合治理、协同联动的原则。"
+  ],
+  "datePublished": "2026-06-06",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.xiongan.gov.cn/20260606/76791a4b41254d588158e8b5383bcf79/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260606/76791a4b41254d588158e8b5383bcf79/c.html",
+  "documentTitle": "河北雄安新区轨道快线运营安全条例",
+  "documentTitleEn": "Regulation on the Safe Operation of the Rail Express Line of Hebei Xiongan New Area",
+  "documentIssuers": [
+    "河北省人民代表大会常务委员会"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：河北省人民代表大会常务委员会（《河北雄安新区轨道快线运营安全条例》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "监督管理及其相关活动",
+      "anchor": "监督管理及其相关活动"
+    }
+  ],
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260606/76791a4b41254d588158e8b5383bcf79/c.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/20260606/76791a4b41254d588158e8b5383bcf79/c.html",
+      "name": "河北雄安新区轨道快线运营安全条例"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-policy/rail-transit-safety-regulation.jsonld",
+      "name": "河北雄安新区轨道快线运营安全条例"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

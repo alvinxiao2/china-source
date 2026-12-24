@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-profile:xiongxian-cluster-regulatory-plan",
+  "name": "河北雄安新区雄县组团控制性详细规划",
+  "alternateName": "Regulatory Detailed Plan for the Xiongxian Cluster of Hebei Xiongan New Area",
+  "description": "依据《河北雄安新区规划纲要》《河北雄安新区总体规划（2018—2035年）》和《白洋淀生态环境治理和保护规划（2018—2035年）》编制，是指导雄安新区雄县组团县城片区建设和管理、开展国土空间开发保护、实施国土空间用途管制和规划许可等的法定依据。源页相关解读题为《打造淀东和美之城》。",
+  "datePublished": "2021-07-15",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.xiongan.gov.cn/2021-07/15/c_1211241117.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2021-07/15/c_1211241117.htm",
+  "documentTitle": "河北雄安新区雄县组团控制性详细规划",
+  "documentTitleEn": "Regulatory Detailed Plan for the Xiongxian Cluster of Hebei Xiongan New Area",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《河北雄安新区雄县组团控制性详细规划》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "是指导雄安新区雄县组团县城片区建设和管理",
+      "anchor": "是指导雄安新区雄县组团县城片区建设和管理"
+    },
+    {
+      "fact": "开展国土空间开发保护",
+      "anchor": "开展国土空间开发保护"
+    },
+    {
+      "fact": "实施国土空间用途管制和规划许可等的法定依据",
+      "anchor": "实施国土空间用途管制和规划许可等的法定依据"
+    }
+  ],
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/2021-07/15/c_1211241117.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/2021-07/15/c_1211241117.htm",
+      "name": "河北雄安新区雄县组团控制性详细规划"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/xiongxian-cluster-regulatory-plan.jsonld",
+      "name": "河北雄安新区雄县组团控制性详细规划"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

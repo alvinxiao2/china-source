@@ -1,0 +1,257 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:culture-tourism:foreign-invested-travel-agencies",
+  "inLanguage": "en",
+  "name": "List of Foreign-Invested Travel Agencies in Shenzhen",
+  "description": "Page 1 of the directory of foreign-invested (including Hong Kong-invested) travel agencies in Shenzhen published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (dated 2026-06-09), listing 20 such agencies with their name and business premises.",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shenzhen Vela Luxury International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Vela Luxury International Travel Service Co., Ltd.",
+        "address": "Room 3018, Jinji Jixiang Plaza, No. 31, Qinglin Middle Road, Ziwei Community, Longcheng Subdistrict, Longgang District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Shenzhen Cheng'an Tourism Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Cheng'an Tourism Co., Ltd.",
+        "address": "Room 608, Building 121, Liantang First Industrial Zone, No. 72, Guowei Road, Xianhu Community, Liantang Subdistrict, Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Shenzhen Gangjia Huaxia Culture and Tourism Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Gangjia Huaxia Culture and Tourism Co., Ltd.",
+        "address": "Room A1202, No. 136, Qiaonan New Area, Qiaotou Community, Fuhai Subdistrict, Bao'an District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Shenzhen Huitai International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Huitai International Travel Service Co., Ltd.",
+        "address": "Room 5B1-03, 5th Floor, Tianxiang Building, Tian'an Digital City, No. 12, Tairan 5th Road, Tian'an Community, Shatou Subdistrict, Futian District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Shenzhen Frontier Tribe Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Frontier Tribe Travel Service Co., Ltd.",
+        "address": "Room 1008-V75, Building B, Zhongshen Garden, No. 2010, Caitian Road, Fushan Community, Futian Subdistrict, Futian District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Shenzhen Heyi Tourism Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Heyi Tourism Co., Ltd.",
+        "address": "Room 7I, Guomao Commercial Building, No. 3005, Nanhu Road, Jiabei Community, Nanhu Subdistrict, Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Shenzhen Xingke Tianxia Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Xingke Tianxia Travel Service Co., Ltd.",
+        "address": "Room B1122, Buildings B & C, Chengying Business Center, south side of the intersection of Yueliangwan Boulevard and Mianshan Road, Yueliangwan Community, Nanshan Subdistrict, Nanshan District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Shenzhen Shenzhou Travel Companion Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Shenzhou Travel Companion Travel Service Co., Ltd.",
+        "address": "Room 504, Dongle Building, No. 2019-2, Shennan East Road, Xinnan Community, Nanhu Subdistrict, Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Shenzhen Huajing Zhenlv International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Huajing Zhenlv International Travel Service Co., Ltd.",
+        "address": "Room 517, Pacific Business Building, No. 4028, Jiabin Road, Heping Community, Nanhu Subdistrict, Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Shenzhen Aoyou Lingxian Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Aoyou Lingxian Travel Service Co., Ltd.",
+        "address": "Room 1008-R87, Building B, Zhongshen Garden, No. 2010, Caitian Road, Fushan Community, Futian Subdistrict, Futian District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Huaren Global (Shenzhen) Tourism Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Huaren Global (Shenzhen) Tourism Co., Ltd.",
+        "address": "Room 11D, West Tower, Wenhua Building, No. 1027, Shennan East Road, Wenhua Community, Huangbei Subdistrict, Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Yuzhou Business Travel (Shenzhen) Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Yuzhou Business Travel (Shenzhen) Co., Ltd.",
+        "address": "Room 3F341, Buildings 5-8, Phase IV, Jinxiu Jiangnan, Xinniu Community, Minzhi Subdistrict, Longhua District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Shenzhen Yisheng International Tourism Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Yisheng International Tourism Co., Ltd.",
+        "address": "Room 1107, Ruisi Building, No. 1002, Yanhe North Road, Xinxiu Community, Huangbei Subdistrict, Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Shenzhen Changxing Sihai Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Changxing Sihai Travel Service Co., Ltd.",
+        "address": "Room 313A-B012, Qianhai Xiangbin Building, No. 18, Zimao West Street, Nanshan Subdistrict, Qianhai Shenzhen-Hong Kong Cooperation Zone, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Daozhongyou Tourism (Shenzhen) Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Daozhongyou Tourism (Shenzhen) Co., Ltd.",
+        "address": "Room 3107-B05, Modern Business Building, No. 3038, Jintian Road, Gangxia Community, Futian Subdistrict, Futian District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Shenzhen Xiaomaizi International Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Xiaomaizi International Travel Service Co., Ltd.",
+        "address": "Room 4A-014, Phase II, South China International Leather and Leather Goods Raw and Auxiliary Materials Logistics Zone, No. 1, Huanan Avenue, Hehua Community, Pinghu Subdistrict, Longgang District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Erke Culture (Shenzhen) Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Erke Culture (Shenzhen) Co., Ltd.",
+        "address": "Room 5A098, Unit 1, Gaobei 16 B2 Office Building, No. 16, Gaoxin North 6th Avenue, Songpingshan Community, Xili Subdistrict, Nanshan District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Shenzhen Qiyu Travel Culture Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Qiyu Travel Culture Co., Ltd.",
+        "address": "Room B1020, Jinzhonghuan Business Building, No. 3037, Jintian Road, Fu'an Community, Futian Subdistrict, Futian District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Shenzhen Zhouyou Zhilv Travel Service Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Zhouyou Zhilv Travel Service Co., Ltd.",
+        "address": "Room 706, Waimao Shichu Building, No. 3018, Dongmen South Road, Xinnan Community, Nanhu Subdistrict, Luohu District, Shenzhen"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Suma Travel Service (Shenzhen) Co., Ltd.",
+      "item": {
+        "@type": "Place",
+        "name": "Suma Travel Service (Shenzhen) Co., Ltd.",
+        "address": "Room 3104G13, Huarong Building, No. 178, Mintian Road, Fu'an Community, Futian Subdistrict, Futian District, Shenzhen"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/lyl/szswzlxsylb/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/lyl/szswzlxsylb/index.html",
+  "documentTitle": "深圳市外资旅行社一览表",
+  "documentTitleEn": "List of Foreign-Invested Travel Agencies in Shenzhen",
+  "alternateName": "深圳市外资旅行社一览表",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. The official directory page (2026-06-09) is a paged table; this record covers the 20 entries on page 1. Please refer to the official page for the complete list."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"深圳市外资旅行社一览表\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/lyl/szswzlxsylb/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wtl.sz.gov.cn/ggfw/lyl/szswzlxsylb/index.html",
+      "name": "深圳市外资旅行社一览表"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/foreign-invested-travel-agencies.jsonld",
+      "name": "List of Foreign-Invested Travel Agencies in Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

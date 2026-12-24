@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "identifier": "howto:en:transport:metro",
+  "name": "Taking the Metro",
+  "description": "A total of 55 cities in China have metro lines. Foreign travelers can access the metro by purchasing single-journey tickets or passes at station ticket windows and self-service machines, or by using mobile payment apps, bank cards, or QR codes. In Beijing, Shanghai, Guangzhou, and Chengdu, overseas-issued bank cards can be swiped directly at fare gates.",
+  "inLanguage": "en",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Single-journey tickets can be bought at ticket windows or self-service machines at metro stations. Frequent travelers can purchase metro passes at ticket windows, which requires the presentation of passport. Payments can be made using Chinese or foreign bank cards, RMB cash, or mobile payment apps."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Some mobile payment apps and metro operator apps support station entry and exit via QR codes. For example, on Alipay, tap “Transport”, select the city, and complete identity verification to receive a QR code for metro. Present the QR code at the gate when entering and exiting metro stations."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Tap-to-ride services are available on urban metro lines in Beijing, Shanghai, Guangzhou, and Chengdu, as well as the suburban railway line S2 in Beijing and both the maglev line and urban lines in Shanghai. Foreign travelers can access the metro by swiping overseas-issued bank cards at fare gates, without the need to buy tickets or download apps. UnionPay, Visa, Mastercard, and American Express cards are accepted."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Single-journey metro ticket"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Metro pass"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Passport"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Mobile payment app"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Bank card"
+    }
+  ],
+  "totalTime": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "estimatedCost": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/rencairenshi/zcwj/wzgz/202607/P020260703609640370529.pdf",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "candidateDate": "2026-07-03",
+  "candidateDateNote": "Derived from the source URL; date not found on the source page (unverified)",
+  "documentTitle": "A Guide to Working and Living in China for Business Expatriates (2026 Edition)",
+  "documentIssuers": [
+    "Ministry of Commerce",
+    "Ministry of Foreign Affairs",
+    "Ministry of Industry and Information Technology",
+    "Ministry of Human Resources and Social Security",
+    "Ministry of Culture and Tourism",
+    "The People's Bank of China",
+    "State Taxation Administration",
+    "National Financial Regulatory Administration",
+    "National Immigration Administration",
+    "Civil Aviation Administration of China",
+    "State Administration of Foreign Exchange",
+    "China State Railway Group Co., Ltd."
+  ],
+  "documentSection": "Daily Life Services · VI. Transportation (iii) Metro",
+  "documentPage": "05-06",
+  "documentVersion": "2026 Edition",
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-11",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Ministry of Commerce et al. (A Guide to Working and Living in China for Business Expatriates, 2026 Edition)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "A total of 55 cities in China have metro lines.",
+    "For detailed information on accepted payment methods, please refer to station signage or consult the cashier."
+  ],
+  "datePublishedBasis": "not-stated",
+  "isRelatedTo": [
+    {
+      "@id": "collectionpage:cn:transport:guide"
+    }
+  ]
+}

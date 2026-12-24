@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:xiongan-profile:folk-customs",
+  "name": "民俗",
+  "alternateName": "Folk Customs",
+  "description": "雄安新区的民俗与非物质文化遗产：2025年6月10日，河北雄安新区管理委员会公布《雄安新区第一批新区级非物质文化遗产代表性项目名录》；",
+  "numberOfItems": 12,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "第一批雄安新区级非物质文化遗产代表性项目名录来了",
+      "description": "2025-06-13"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "从千年遗址到未来“地标”文化活水滋养未来之城",
+      "description": "2025-06-11"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "雄安新区安新县举办白洋淀首届龙舟竞赛",
+      "description": "2025-06-04"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "雄东片区粽叶飘香迎端午，温情传递暖人心",
+      "description": "2025-06-01"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "端午“顶流”带你开启河北“粽”动员",
+      "description": "2025-05-31"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "舞动千年！非遗皮影带你“粽”享端午",
+      "description": "2025-05-31"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "网络中国节·端午丨今日端午，祝安康！",
+      "description": "2025-05-31"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "雄安第二届全民健身大赛龙舟挑战赛将开赛",
+      "description": "2025-05-23"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "“5·19中国旅游日”雄安新体验",
+      "description": "2025-05-20"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "荷花淀里留住文化根脉",
+      "description": "2025-05-07"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "文化大家共话荷花淀派的时代回响",
+      "description": "2025-04-28"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "荷花淀派文学馆开馆 雄安新区再添文化名片",
+      "description": "2025-04-28"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/info/minsu.htm",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.xiongan.gov.cn/info/minsu.htm",
+  "documentTitle": "民俗",
+  "documentTitleEn": "Folk Customs",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《民俗》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "数据取自中国雄安官网「大美雄安—走进雄安—民俗」栏目页（https://www.xiongan.gov.cn/info/minsu.htm），条目名与日期逐字转写。",
+    "非遗名录条目名以图片附件形式发布，文本层无法逐字转写 ⇒ 具体名录条目查不到。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "河北雄安新区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "非遗名录",
+      "value": "《雄安新区第一批新区级非物质文化遗产代表性项目名录》，2025年6月10日公布"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "民俗活动",
+      "value": "白洋淀龙舟竞赛、端午民俗、非遗皮影戏展演"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "文化设施",
+      "value": "荷花淀派文学馆，2025年4月26日在白洋淀荷花大观园开馆"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/info/minsu.htm",
+  "datePublishedBasis": "not-stated"
+}

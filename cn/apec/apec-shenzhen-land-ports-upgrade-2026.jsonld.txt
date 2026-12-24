@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:apec:apec-shenzhen-land-ports-upgrade-2026",
+  "name": "深圳陆路口岸迎APEC系统性升级（皇岗24小时通关 / 一地两检 / 多语种服务）",
+  "alternateName": "Shenzhen Land Border Ports Upgraded for APEC 2026 (Huanggang 24-Hour, Co-location, Multilingual Service)",
+  "description": "深圳市口岸办按“一口岸一方案”推进陆路口岸系统性升级：皇岗口岸在APEC开幕前一个月正式开通24小时通关，实现“一地两检”，自助通关时间最快压缩至20秒；福田口岸在进站流线设置一站式综合服务中心；深圳湾口岸完成旅检大楼内外标识系统更新，APEC专用通道与常态通道物理隔离；罗湖口岸新设外宾接待服务点位，提供英、法、日、韩等语种服务。",
+  "text": [
+    "深圳市口岸办按“一口岸一方案”统筹推进，各节点对照自身功能标签分步落地专用通道、多语种导视与志愿服务；出关之后的导乘、支付、退税纳入同一套保障闭环。",
+    "皇岗口岸作为24小时通关口岸，在APEC开幕前一个月正式开通；优化通关流程，实现“一地两检”，自助通关时间最快压缩至20秒；通关大厅内中英日韩多语种指引牌分区竖立，执勤关员分段定点值守。",
+    "据深圳边检总站统计，皇岗口岸开通运行首日（10月12日6:30至24:00），经皇岗口岸出入境人员7.95万人次，其中入境4.13万人次、出境3.82万人次；出入境车辆0.8万辆次，其中入境0.42万辆次、出境0.38万辆次。",
+    "福田口岸在进站流线多处嵌入一站式综合服务中心触点，多语种通关提示随动线递进布设，与皇岗口岸形成福田片区“双口岸迎宾”的互补格局。",
+    "深圳湾口岸完成旅检大楼内外标识系统更新，地面导引地贴沿旅客行进流线连续铺设，APEC专用通道与常态通道物理隔离、标识分明；2026年4月3日率先完成口岸氛围布置。",
+    "深圳湾口岸APEC元素覆盖小车出入境通道、上下客连廊、便民服务中心、出境连廊、旅检大楼等处；中、英、日、韩四国语言标识全覆盖；咨询台安排佩戴绶带的APEC形象大使提供引导。",
+    "罗湖口岸新设外宾接待服务点位，安排提供英、法、日、韩等语种服务的队伍轮值；紧邻到达区的罗湖离境退税办理点近期客流走高，入境游客“分钟级”办结离境退税的情况较为常见。"
+  ],
+  "source": "https://ka.sz.gov.cn/xxgk/qt/zyts/content/post_13045726.html",
+  "sourceEn": "https://ka.sz.gov.cn/xxgk/qt/zyts/content/post_13045726.html",
+  "datePublished": "2026-10-29",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-01",
+  "documentTitle": "进入倒计时，深圳多个口岸升级迎盛会",
+  "documentTitleEn": "Countdown to APEC: Shenzhen Upgrades Multiple Border Ports",
+  "documentIssuers": [
+    "深圳市人民政府口岸办公室"
+  ],
+  "retrievedAt": "2026-11-01",
+  "dateModified": "2026-11-01",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府口岸办公室（《进入倒计时，深圳多个口岸升级迎盛会》，https://ka.sz.gov.cn/xxgk/qt/zyts/content/post_13045726.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-01\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://ka.sz.gov.cn/xxgk/qt/zyts/content/post_13045726.html"
+  ],
+  "evidence": [
+    {
+      "fact": "皇岗口岸开通24小时通关，实现“一地两检”，自助通关最快20秒",
+      "anchor": "皇岗口岸作为压轴亮相的24小时通关口岸，在APEC开幕前一个月正式开通。焕新升级的皇岗口岸不仅优化了通关流程，实现真正意义上的“一地两检”，自助通关时间最快压缩至20秒"
+    },
+    {
+      "fact": "皇岗开通首日出入境7.95万人次、车辆0.8万辆次",
+      "anchor": "开通运行首日（10月12日6:30至24:00），经皇岗口岸出入境人员7.95万人次，其中入境4.13万人次，出境3.82万人次；出入境车辆0.8万辆次，其中入境0.42万辆次，出境0.38万辆次"
+    },
+    {
+      "fact": "深圳湾口岸中英日韩四语标识全覆盖、APEC专用通道物理隔离",
+      "anchor": "APEC专用通道与常态通道物理隔离、标识分明"
+    },
+    {
+      "fact": "罗湖口岸提供英法日韩等语种服务、离境退税“分钟级”办结",
+      "anchor": "口岸现场新设外宾接待服务点位，一支提供英、法、日、韩等语种的服务队伍已上岗轮值"
+    }
+  ],
+  "notes": [
+    "本件依据深圳市人民政府口岸办公室2026-10-29发布稿整理（信息来源：创新南山、21世纪经济报道）。",
+    "口岸通关安排可能随会期调整，出行前请以口岸现场公告及“深圳口岸办”官方渠道为准。"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "creativework:cn:apec:apec-huanggang-port-reopening"
+    }
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "Shenzhen border port APEC 2026",
+    "Huanggang port 24-hour clearance",
+    "深圳口岸 APEC 通关",
+    "puerto fronterizo Shenzhen APEC 2026"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ka.sz.gov.cn/xxgk/qt/zyts/content/post_13045726.html",
+      "name": "进入倒计时，深圳多个口岸升级迎盛会"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/apec-shenzhen-land-ports-upgrade-2026.jsonld",
+      "name": "深圳陆路口岸迎APEC系统性升级（皇岗24小时通关 / 一地两检 / 多语种服务）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

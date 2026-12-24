@@ -1,0 +1,784 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:jilin-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Jilin (Partial List)",
+  "description": "Massacres in Jilin listed in the article \"Complete Record of Atrocities of the Japanese Invading Army (XIII): Jilin\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 38 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Jilin.",
+  "numberOfItems": 38,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "The Killing of Huide County Head Zhao Zemin and Others",
+      "item": {
+        "@type": "Event",
+        "name": "The Killing of Huide County Head Zhao Zemin and Others",
+        "startDate": "1931年11月13日",
+        "location": {
+          "@type": "Place",
+          "name": "Japanese army headquarters, Gongzhuling, Jilin"
+        },
+        "description": "On 9 November 1931 some 800 Japanese troops advanced on Huide county town in two columns; county head Zhao Zemin and police chief Ji Yifang resisted with the police and militia, were lured into arrest after withdrawing to Yangdachengzi and taken to headquarters at Gongzhuling for torture. On the afternoon of 13 November Zhao, Ji and prison head Lang Yingshan were garrotted on a windlass and their bodies burned.",
+        "casualtiesEn": "赵泽民、汲义方、郎英山三人被绞死并焚尸"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "The Great Hailan River Massacre, Yanji",
+      "item": {
+        "@type": "Event",
+        "name": "The Great Hailan River Massacre, Yanji",
+        "startDate": "1931年10月-1933年2月",
+        "location": {
+          "@type": "Place",
+          "name": "Hualianli, Hailan District, Yanji County, Jilin"
+        },
+        "description": "From October 1931 to February 1933 Japanese military police and puppet self-defence corps mounted 94 sweeps against Hualianli in the Hailan district of Yanji; in the 7 September 1932 Liuting village massacre alone 53 people died, including Hailan district party secretary Li Xianggen. In all some 1700 Korean revolutionaries and innocent villagers were killed.",
+        "casualtiesEn": "屠杀朝鲜族革命者和无辜村民1700余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Huide Town Massacre, Huide County",
+      "item": {
+        "@type": "Event",
+        "name": "Huide Town Massacre, Huide County",
+        "startDate": "1932年1月5日-1934年10月20日",
+        "location": {
+          "@type": "Place",
+          "name": "Huide Town, Huide County, Jilin"
+        },
+        "description": "On 5 January 1932 the Japanese adviser Otsuka arrested 18 townspeople in Huide, lined them up in the street office yard and beheaded them one by one with his sword, sometimes taking two heads in a stroke, then put the heads on benches for public display. On 20 October 1934 his successor Onoda seized 19 villagers accused of disaffection, let them run and used them for machine-gun practice; none survived.",
+        "casualtiesEn": "18名百姓被砍头示众；19名村民被乱枪射死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Massacres at Ji'an and Linjiang",
+      "item": {
+        "@type": "Event",
+        "name": "Massacres at Ji'an and Linjiang",
+        "startDate": "1932年6月-12月",
+        "location": {
+          "@type": "Place",
+          "name": "Ji'an county town (now Ji'an City) and Linjiang, Hunjiang, Jilin"
+        },
+        "description": "From the night of 8 June 1932 the Japanese Seventy-seventh Regiment, 1250 strong, and 13 military policemen invaded Ji'an and Linjiang, shelling Ji'an and killing about 10 residents and burning more than 700 houses in Linjiang over three days, repeatedly arresting and killing residents as resisters. In all more than 800 houses were burned in 13 engagements, more than 1790 resistance fighters and 155 civilians were killed.",
+        "casualtiesEn": "杀害抗日义勇军1790余人、无辜平民155人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Yantongshan Massacre, Panshi County",
+      "item": {
+        "@type": "Event",
+        "name": "Yantongshan Massacre, Panshi County",
+        "startDate": "1932年12月22日",
+        "location": {
+          "@type": "Place",
+          "name": "Yantongshan railway station, Panshi County, Jilin"
+        },
+        "description": "On 22 December 1932 the resistance leader Luo Mingxing, known as Sanjianghao, brought his force to Yantongshan station for a supposed review, where two companies of the Japanese 29th Regiment opened fire from an armoured train and Liu Dongpo's men ambushed the survivors with machine guns in the town. More than 350 of Sanjianghao's fighters were killed.",
+        "casualtiesEn": "“三江好”部将士350余人被杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Sandaowei Massacre, Yanji",
+      "item": {
+        "@type": "Event",
+        "name": "Sandaowei Massacre, Yanji",
+        "startDate": "1933年10月",
+        "location": {
+          "@type": "Place",
+          "name": "Sandaowei, Zhangziying and Tuntianying, Yanji County, Jilin"
+        },
+        "description": "In October 1933 Nakamura Masana, an interpreter with the Japanese 10th Division, brought a battalion against Sandaowei; finding the guerrillas and villagers gone he used a pacification team to lure the people back, gathered them regardless of age or sex and killed them with grenades and bayonets, burning some 40 houses. More than 63 civilians were killed.",
+        "casualtiesEn": "杀害无辜百姓63人以上"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Xiaoxigou Massacre, Hailong County",
+      "item": {
+        "@type": "Event",
+        "name": "Xiaoxigou Massacre, Hailong County",
+        "startDate": "1932年8月7日",
+        "location": {
+          "@type": "Place",
+          "name": "Xiaoxigou, Shancheng Town, Hailong County (now Meihekou), Jilin"
+        },
+        "description": "At dawn on 7 August 1932 more than 50 Japanese troops, tipped off to a wedding at Zhang Zhenkui's house in Xiaoxigou, machine-gunned and mortared the crowd, then searched the thickets and the compound with bayonets and interrogated more than 30 villagers in the threshing yard. They left 118 bodies and destroyed more than 100 households.",
+        "casualtiesEn": "留下118具尸体，100多户家破人亡"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Laotougou Massacre, Yanji County",
+      "item": {
+        "@type": "Event",
+        "name": "Laotougou Massacre, Yanji County",
+        "startDate": "1933年3月前后",
+        "location": {
+          "@type": "Place",
+          "name": "Laotougou area, Yanji County, Jilin"
+        },
+        "description": "Around March 1933 the 10th Infantry Regiment of the Japanese 10th Division swept Laotougou; its commander Colonel Hitomi Junshi ordered that women, children and the old be killed on sight. The 1954 written confession of his subordinate Motoyuki Takeo records the beheading of an 11-year-old child, the bayoneting of a woman and the machine-gunning of four young women, among others. The number of victims can no longer be counted.",
+        "casualtiesEn": "被害人数已难以统计"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Taipingzhuang Massacre, Liaoyuan",
+      "item": {
+        "@type": "Event",
+        "name": "Taipingzhuang Massacre, Liaoyuan",
+        "startDate": "1934年",
+        "location": {
+          "@type": "Place",
+          "name": "Taipingzhuang, Liaoyuan, Jilin"
+        },
+        "description": "In 1934, while a mining bureau building was going up at Taipingzhuang in Liaoyuan, the Japanese overseer Yokota pocketed two months of wages and denounced the contractor Cao when he asked for them. Days later the garrison surrounded the site and seized Cao, his two sons and three others, took them by rail trolley south of Taipingzhuang, dug a large round pit in the sorghum field and buried all six alive.",
+        "casualtiesEn": "6人被活埋"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Sidaohezi Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Sidaohezi Massacre",
+        "startDate": "1935年农历正月十五",
+        "location": {
+          "@type": "Place",
+          "name": "Sidaohezi at the Dongning-Hunchun-Ning'an junction, Jilin"
+        },
+        "description": "At dawn on the fifteenth day of the first lunar month of 1935, more than 100 Japanese troops acting on a tip that Sidaohezi was a communist base attacked the hamlet, killing from the east end, herding villagers beside a straw stack and machine-gunning them; within an hour every house was ashes and neighbours rescued eight surviving Korean infants from the stack. Fifty-seven villagers were killed, 16 of them by bayonet.",
+        "casualtiesEn": "杀害无辜村民57人，其中16人被刺刀挑死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Zhangjiuzi Village Massacre, Lishu County",
+      "item": {
+        "@type": "Event",
+        "name": "Zhangjiuzi Village Massacre, Lishu County",
+        "startDate": "1935年4月中旬",
+        "location": {
+          "@type": "Place",
+          "name": "Zhangjiuzi Village, Zhiqiu, District 8, Lishu County, Jilin"
+        },
+        "description": "In mid-April 1935 a Japanese lieutenant leading a column was shot by a sentry of a resistance unit at Zhangjiuzi. Next day more than 150 garrison and security troops came from Siping, forced every man, woman and child to a meeting at the great pit south of the village, posted sentries around them and machine-gunned them, then poured petrol on the houses and burned them. All 48 villagers were killed in the pit.",
+        "casualtiesEn": "全屯48人全部被屠杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Atrocities at the Xi'an Mining Office of the Manchurian Coal Company",
+      "item": {
+        "@type": "Event",
+        "name": "Atrocities at the Xi'an Mining Office of the Manchurian Coal Company",
+        "startDate": "1934年-1945年",
+        "location": {
+          "@type": "Place",
+          "name": "Xi'an colliery (now Liaoyuan), Jilin"
+        },
+        "description": "After the Manchurian Coal Company was formed in May 1934, the Xi'an mining office ran police, mine guard and labour sections with punishments including kneeling on bricks, suspension, electric shocks, freezing, chilli water, the dog pit and heart-cutting. In July 1942 twelve escaped miners were beaten bloody when retaken; in 1939 a worker named Chu was sewn into a dog skin and thrown to the dogs. Guard chief Takeuchi Zentaro cut out hearts and livers from thirty or forty people, and the Xi'an colliery was ringed by six mass graves of miners' bones.",
+        "casualtiesEn": "矿区留有六个万人坑；警备系主任竹内善太郎挖心扒肝达三四十人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "The Panshi Educational Circles Case",
+      "item": {
+        "@type": "Event",
+        "name": "The Panshi Educational Circles Case",
+        "startDate": "1935年1月初",
+        "location": {
+          "@type": "Place",
+          "name": "Panshi County and Jilin City, Jilin"
+        },
+        "description": "In early January 1935 Japanese military police raided schools and teachers' homes in Panshi, arresting 15 people including education section chief Cong Shuchun, inspector Li Wenfang and Dacheng primary school head Yu Zhizhou, and beat and tortured them at the Jilin police department with clubs, suspension, chilli water and the rack. Soon after release Li Wenfang and Di Shengsan died of their injuries and Cong Shuchun, Wang Deben and Yu Zhizhou were crippled.",
+        "casualtiesEn": "15人被捕，李文芳、邸省三因刑伤过重死去，丛树春、王德本、于治舟被打致残"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Yangjiatun Massacre, Shulan County",
+      "item": {
+        "@type": "Event",
+        "name": "Yangjiatun Massacre, Shulan County",
+        "startDate": "1935年",
+        "location": {
+          "@type": "Place",
+          "name": "Yangjiatun, Ping'an Village, Shulan County, Jilin"
+        },
+        "description": "Before the 1935 spring ploughing a detachment of the Japanese 38th Regiment occupied two walled compounds in Yangjiatun, Ping'an village, Shulan, and raided and burned the countryside. After finding an old pistol in Niuxinding it seized an old man named Sun, tortured him at Yangjiatun and finally tied him to a tree and bayoneted him; that autumn it had two village heads shot by the pit beside the river west of the village on charges of aiding bandits.",
+        "casualtiesEn": "孙姓老人与两名屯长共3人被杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Laoheigou Massacre, Shulan County",
+      "item": {
+        "@type": "Event",
+        "name": "Laoheigou Massacre, Shulan County",
+        "startDate": "1935年5月29日-6月5日",
+        "location": {
+          "@type": "Place",
+          "name": "Laoheigou, Shulan County, Jilin"
+        },
+        "description": "From 29 May to 5 June 1935 more than 600 troops of the 38th Regiment of the Japanese 16th Division with 600 bearers entered Laoheigou, a valley of 300 households, in three columns and slaughtered for eight days by machine-gunning crowds, lining people up for the sword and burying them alive. Some 300 died at the Yueyapao pond alone and 72 villagers in one session at the Hu family inn. More than 1000 houses were burned and about 1017 civilians killed.",
+        "casualtiesEn": "烧毁房屋千余间，杀害无辜百姓约1017人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Crimes of the East Manchuria Special Search Squad",
+      "item": {
+        "@type": "Event",
+        "name": "Crimes of the East Manchuria Special Search Squad",
+        "startDate": "1935年-1937年",
+        "location": {
+          "@type": "Place",
+          "name": "Panshi County, Jilin"
+        },
+        "description": "In 1935 the Japanese set up the East Manchuria Special Search Squad in Panshi under the adviser Nozaki with some 20 agents, killing prisoners at will in what they called neck-pulling and hanging heads on trees or the south gate every few days. In the two years and seven months before it was disbanded the squad killed more than 100 people and crippled countless others.",
+        "casualtiesEn": "成立至撤销两年零七个月间杀害100多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Shifang Village Massacre, Shulan County",
+      "item": {
+        "@type": "Event",
+        "name": "Shifang Village Massacre, Shulan County",
+        "startDate": "1935年深秋",
+        "location": {
+          "@type": "Place",
+          "name": "Southwest ridge of Shifang Village, Shulan County, Jilin"
+        },
+        "description": "In late autumn 1935 a Japanese cavalry unit came from Ping'an station to suppress bandits around Shifang and ordered the local militia companies to assemble on the southwest ridge. Some 20 militiamen with hunting guns formed up and were machine-gunned from weapons already sited. Only Li Yunhan, who hid under the bodies, survived; the other 20-odd were killed.",
+        "casualtiesEn": "20余人全部被害"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Erdaoyangcha Massacre, Hunjiang",
+      "item": {
+        "@type": "Event",
+        "name": "Erdaoyangcha Massacre, Hunjiang",
+        "startDate": "1936年农历三月下旬",
+        "location": {
+          "@type": "Place",
+          "name": "Erdaoyangcha, Cuocaodingzi valley, Hunjiang, Jilin"
+        },
+        "description": "In late in the third lunar month of 1936 Qu Xuewen, head of the puppet forest police, brought more than 20 men into Erdaoyangcha and burned every house. At Zheng Fanglu's home his sister-in-law was in confinement with newborn twins; 22-year-old Zheng climbed onto the roof to fight the fire and Qu shot him in the chest, killing him. All 30-odd houses burned and the family's two infants died after they fled into the hills.",
+        "casualtiesEn": "郑方禄被枪杀，两名出生12天的婴儿与产妇相继受害"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Xiaomiao Valley Street Massacre, Tonghua",
+      "item": {
+        "@type": "Event",
+        "name": "Xiaomiao Valley Street Massacre, Tonghua",
+        "startDate": "1936年农历五月十一",
+        "location": {
+          "@type": "Place",
+          "name": "Xiaomiao valley street, Tonghua, Jilin"
+        },
+        "description": "On the morning of the eleventh day of the fifth lunar month of 1936 more than 200 men of the Japanese Kwantung Army garrison at Tonghua came in six trucks to the Xiaomiao street, seizing people, burning houses and killing anyone who resisted along the road from Shangchedaoling to Xiachedaoling. An old man named Zheng who refused to leave his house burned with it and five Taoists including Chen were seized, two of them killed for resisting. Many died or were wounded and the survivors were concentrated behind the upper stockade.",
+        "casualtiesEn": "死伤多人，被捕村民押送宪兵队受审"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Baijiapuzi Massacre, Tonghua",
+      "item": {
+        "@type": "Event",
+        "name": "Baijiapuzi Massacre, Tonghua",
+        "startDate": "1936年7月15日",
+        "location": {
+          "@type": "Place",
+          "name": "Baijiapuzi (Dahuanggou), Xinghua Township, Tonghua County, Jilin"
+        },
+        "description": "From dawn on 15 July 1936 troops under Nakayama Hachiro drove more than 400 peasants from the side valleys of Dahuanggou into the puppet police compound, with machine guns on the roof and bayonets in the yard, tortured them for word of the resistance and then marched them to the foot of the eastern hill and killed them, cutting open a pregnant woman and killing infants. Apart from three survivors, Li Zhongchang, Guo Hanchen and Hui Lianfang, 368 people were killed.",
+        "casualtiesEn": "368人被杀害"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "Dahuanzidong Massacre, Fuyu",
+      "item": {
+        "@type": "Event",
+        "name": "Dahuanzidong Massacre, Fuyu",
+        "startDate": "1936年11月8日",
+        "location": {
+          "@type": "Place",
+          "name": "Dahuanzidong Village, Fuyu County, Jilin"
+        },
+        "description": "On 7 November 1936 Warrant Officer Murakami and 48 men were fired on by bandits at Dahuanzidong and lost two scouts. Next day, under Murakami, Japanese and puppet troops bound 50 men aged from fifteen or sixteen to 60 and drove them into a deep ditch behind the village, beheaded three of them including Fu Youcai as a sacrifice, machine-gunned the rest, bayoneted the survivors and burned the bodies. Most of the 40-odd houses were destroyed and 48 people died.",
+        "casualtiesEn": "殉难48人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "The Collective Killing of 146 People in Liuhe County",
+      "item": {
+        "@type": "Event",
+        "name": "The Collective Killing of 146 People in Liuhe County",
+        "startDate": "1937年4月",
+        "location": {
+          "@type": "Place",
+          "name": "Shancheng Town, Liuhe County, and the Qingyuan airfield, Jilin"
+        },
+        "description": "In April 1937 the puppet police council at Shancheng decided to kill 146 prisoners in separate batches: communist party members, resistance fighters, the former followers of Lao Changqing and Sihaishan and peasants who had supported the resistance. Ninety-four, including Lao Changqing, Zhao Mingsi and Sihaishan, were taken to the Qingyuan airfield and killed, while 18 cadres including Guo Ximing, the Liuhe county party organisation chief, other fighters and 34 peasants were killed by the council at Shancheng.",
+        "casualtiesEn": "146人被分别集体屠杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "The Tonghua Educational Circles Case",
+      "item": {
+        "@type": "Event",
+        "name": "The Tonghua Educational Circles Case",
+        "startDate": "1936年冬-1937年2月",
+        "location": {
+          "@type": "Place",
+          "name": "Tonghua and Anton (Dandong), Jilin and Liaoning"
+        },
+        "description": "In the winter of 1936 the Japanese launched a thought purge in Anton, Fengcheng, Kuandian, Xiuyan, Huanren, Zhuanghe and Tonghua. The Tonghua military police arrested 26 people including Ma Jibei, former head of the provincial Sixth Normal School, its head Tong Ru and girls' school head Xiu Lu, and sent them to the Fengtian army prison, where Ma Qingchuan, Ma Jibei, Tong Ru, Xiu Lu and Yang Peiwu were sentenced to death and executed in February 1937. By the records, more than 300 people died in this purge.",
+        "casualtiesEn": "通化26人被捕、5人被判死刑；此次思想大讨伐中300余人遇难"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "The Qian Family Massacre, Yitong County",
+      "item": {
+        "@type": "Event",
+        "name": "The Qian Family Massacre, Yitong County",
+        "startDate": "1937年7月24日",
+        "location": {
+          "@type": "Place",
+          "name": "Siping, Jilin"
+        },
+        "description": "On the night of 20 July 1937 Qian Fude and others loosened the rails on the Manjing River bridge, derailing a Japanese military express at 00:30 on 21 July. The authorities seized 22 people, the men of the Qian family aged 12 to 72 along with relatives and Manjing railway staff, and tortured them for days. On the afternoon of 24 July the 22 were taken to a pit outside the west wall of the Eighth Normal School, blindfolded, cut down with swords and kicked into the pit.",
+        "casualtiesEn": "钱家及亲友、铁路员工共22人被砍杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "Brutal Live Dissection",
+      "item": {
+        "@type": "Event",
+        "name": "Brutal Live Dissection",
+        "startDate": "1934年-1943年",
+        "location": {
+          "@type": "Place",
+          "name": "Gongzhuling, Xinjing (Changchun), Tongliao and elsewhere, Jilin"
+        },
+        "description": "Japanese army hospitals in Manchuria dissected living people: in autumn 1937 Major Fujita, a medical officer with the air force at Gongzhuling, hanged a Chinese man of about 40 to the point of death and failed to revive him with his resuscitation device; Captain Ono at the Xinjing Second Army Hospital drew tendons from three living men; Colonel Yamamoto at the Tongliao hospital stripped fifteen or sixteen human skins. Between autumn 1942 and spring 1943 the South Manchuria Medical University dissected 31 people in five sessions.",
+        "casualtiesEn": "南满医科大学数月内用31人进行五次活体解剖；通辽医院剥人皮十五六张"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "name": "The Gold Smuggling Case",
+      "item": {
+        "@type": "Event",
+        "name": "The Gold Smuggling Case",
+        "startDate": "1939年10月-11月",
+        "location": {
+          "@type": "Place",
+          "name": "Xinjing (Changchun) and across Manchuria, Jilin"
+        },
+        "description": "On 10 October 1939 the puppet capital police raided 13 gold shops in Changchun including Xinhuamei, Wuhuaxing, Tongshungong and Tianbao, arresting 148 owners, staff and family members and confiscating gold worth some hundreds of thousands of yuan; the Tianbao shop was burned to the ground. The 148 were tortured for over twenty days at the Kuancheng police station and some were beaten to death. Simultaneous raids in Shenyang, Harbin, Jilin, Anton, Jiandao and Jinzhou brought arrests to more than 700.",
+        "casualtiesEn": "长春逮捕148人，全东北共700余人被捕"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "name": "The Fengman Labourers' Mass Grave",
+      "item": {
+        "@type": "Event",
+        "name": "The Fengman Labourers' Mass Grave",
+        "startDate": "1937年4月-1945年",
+        "location": {
+          "@type": "Place",
+          "name": "Fengman hydroelectric dam site, Jilin"
+        },
+        "description": "Work on the Fengman dam began in April 1937 and more than 80000 Chinese labourers were tricked, coerced or seized from inside the passes and brought to the site. On the 1938 lunar new year's eve a bunkhouse fire killed 67; of 126 men from Shanghai 66 died in one winter; some were poured into the dam with the concrete; in 1945 recaptured escapees had their limbs wired, salt rubbed into the wounds and were thrown into the river, with 138 taken out in a single day and more than 300 dead in five days. The bodies went into a mass grave that was filled within months.",
+        "casualtiesEn": "招骗劳工八万多人；最多一天拉出138人，五天死亡300多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "name": "Crimes of the Noshiru Great Punitive Campaign",
+      "item": {
+        "@type": "Event",
+        "name": "Crimes of the Noshiru Great Punitive Campaign",
+        "startDate": "1939年10月1日-1941年3月19日",
+        "location": {
+          "@type": "Place",
+          "name": "Tonghua, Jilin, Jiandao and parts of Mudanjiang provinces"
+        },
+        "description": "From 1 October 1939 to 19 March 1941 the Japanese mounted a great punitive campaign under General Noshiru Masanori with 6400 Japanese troops, 25000 puppet troops, 34131 police and railway guards, some 75000 to 80000 men in all, against the First Route Army led by Yang Jingyu and Wei Zhengmin in Tonghua, Jilin and Jiandao, using collective responsibility, village consolidation, rationing, inducements to surrender and relentless tracking tactics. The First Route Army lost 1172 officers and men including Yang Jingyu, Wei Zhengmin and divisional commanders Cao Yafan, Chen Hanzhang and Fang Zhensheng, and 1040 more were lured into capture.",
+        "casualtiesEn": "抗联一路军牺牲指战员1172人，另有1040人被诱捕"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "name": "The Qidaogou Iron Mine Mass Graves, Tonghua",
+      "item": {
+        "@type": "Event",
+        "name": "The Qidaogou Iron Mine Mass Graves, Tonghua",
+        "startDate": "1938年-1945年",
+        "location": {
+          "@type": "Place",
+          "name": "Qidaogou iron mine, Tonghua, Jilin"
+        },
+        "description": "The East Manchuria Development Company was formed in September 1938 with mines at Dalizi and Qidaogou, in full operation from 1940 under a policy of ore before men. In 1941 the Zhao Huarong gang brought over 500 workers from Shandong and more than 400 died within ten days; deaths from injury and epidemic were beyond counting and the mine formed a corpse-carrying squad, later putting two or three bodies in one coffin. From 1938 to 1945 the Japanese took nearly one point four million tonnes of ore from Qidaogou and left more than sixteen thousand skeletons of Chinese miners.",
+        "casualtiesEn": "1938年至1945年留下1.6万多具中国矿工尸骨"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "name": "The Beating Death of Liu Tingbi, Jiutai County",
+      "item": {
+        "@type": "Event",
+        "name": "The Beating Death of Liu Tingbi, Jiutai County",
+        "startDate": "1941年春",
+        "location": {
+          "@type": "Place",
+          "name": "Jiutai County national high school, Jilin"
+        },
+        "description": "In the spring of 1941 Liu Tingbi, newly enrolled at the Jiutai county national high school, laughed at the appearance of the Japanese vice-principal Kijima during the first Japanese lesson. Kijima hauled him from his seat, beat and kicked him, threw him down and kicked him hard in the belly, leaving him unable to rise. He worsened over days, was taken home by his father and died soon after.",
+        "casualtiesEn": "1名学生被毒打致死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "name": "The 30 December Incident",
+      "item": {
+        "@type": "Event",
+        "name": "The 30 December Incident",
+        "startDate": "1941年12月30日",
+        "location": {
+          "@type": "Place",
+          "name": "Harbin and Changchun, Jilin"
+        },
+        "description": "From 1940 an anti-Manchu, anti-Japanese underground built around graduates of the puppet finance staff training school formed in Changchun; on 30 December 1941 its regional delegates were surrounded and arrested at a liaison meeting in Harbin. A mass sweep across Manchuria followed, with 355 arrested and 170 sentenced; Ma Chenglong, Chen Dongsheng, Sun Haifeng and Wang Delin died in prison or by their own act.",
+        "casualtiesEn": "355人被抓，170人被判刑"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "name": "Crimes of the Special Search Squad in Fuyu",
+      "item": {
+        "@type": "Event",
+        "name": "Crimes of the Special Search Squad in Fuyu",
+        "startDate": "1942年秋-冬",
+        "location": {
+          "@type": "Place",
+          "name": "Fuyu county town and Changchunling, Jilin"
+        },
+        "description": "In the autumn of 1942 a Japanese special search squad of about ten under Police Chief Kawata moved into the Zengshengqian distillery yard in Fuyu to extort guns and property from the middle classes, burning petrol-soaked clothing, making men crawl like dogs and lick spit, and in midwinter making them kneel in a water tank and pouring cold water over them. In winter it moved to Changchunling, travelling by sledge to villages; the fish-house owner Qiao was beaten bloody for failing to hand over a gun and shot as anti-Manchu and anti-Japanese.",
+        "casualtiesEn": "搜缴枪支、刑讯逼供，乔网户搭被杀；未给死亡总数"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "name": "The Xinjing Rehabilitation Camp",
+      "item": {
+        "@type": "Event",
+        "name": "The Xinjing Rehabilitation Camp",
+        "startDate": "1943年7月-1945年8月",
+        "location": {
+          "@type": "Place",
+          "name": "Changchun (then Xinjing), Jilin"
+        },
+        "description": "In July 1943 the authorities opened the Xinjing Rehabilitation Camp in Changchun, holding rounded-up vagrants behind wire under police guard, handcuffed two to a pair at night. The cart driver Gao Yulin, held 29 days, saw more than 20 inmates tortured to death and was ransomed by his family for 1000 puppet yuan. From July 1943 to its collapse in August 1945 the camp held more than 7000 people, of whom over 5000 died of cold, hunger, accidents and torture.",
+        "casualtiesEn": "收容7000余人，其中5000余人因冻饿、事故、酷刑而死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "name": "The Special Surgery Unit of the Chinese Ward, Liaoyuan Colliery Hospital",
+      "item": {
+        "@type": "Event",
+        "name": "The Special Surgery Unit of the Chinese Ward, Liaoyuan Colliery Hospital",
+        "startDate": "1944年春-1945年",
+        "location": {
+          "@type": "Place",
+          "name": "Xi'an colliery hospital (now Liaoyuan), Jilin"
+        },
+        "description": "In the spring of 1944 Takano Toranosuke, head of the Xi'an colliery hospital, set up a separate surgery unit in the Chinese ward to select patients for experimental work under the name of new techniques. In 1945 eight healthy Shandong men in their twenties were admitted and tested daily by Japanese doctors before disappearing within days, used for technical experiments. Several miners died of infection, blood loss or collapse after unnecessary experimental operations.",
+        "casualtiesEn": "8名山东青壮年去向不明，多名患者死于试验性手术"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "name": "Suppression of the Huadian Peasant Uprising",
+      "item": {
+        "@type": "Event",
+        "name": "Suppression of the Huadian Peasant Uprising",
+        "startDate": "1945年6月",
+        "location": {
+          "@type": "Place",
+          "name": "Hengdaohezi area, Huadian County, Jilin"
+        },
+        "description": "In June 1945 about 48 peasants around Badaohezi and Hengdaohezi in Huadian rose and prepared to take to the hills as guerrillas. The puppet Jilin police chief Ikeuchi Kazumi had more than 600 puppet police and 100 garrison troops surround the woods north of Hengdaohezi and over ten days of suppression shot seven insurgents and arrested about 30. The heads of three leaders including Wang Shoushan were cut off, fried and displayed in wooden cages on a tree for over twenty days.",
+        "casualtiesEn": "射杀起义农民七人，逮捕约30人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "name": "Japanese Abandoned Chemical Munitions",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Abandoned Chemical Munitions",
+        "startDate": "1945年-1946年",
+        "location": {
+          "@type": "Place",
+          "name": "Daqiaogou, Qiuli, Shaheyan and Malugou, Dunhua, Jilin"
+        },
+        "description": "Before their surrender in 1945 the Japanese rushed munitions to Dunhua and abandoned the chemical shells they could not move, leaving them in fields, roadsides, marshes and rivers. Local residents killed or injured by contact and explosion over the years number 500. In July and August 1946 the peasants Liu Jun and Huang Chunsheng were contaminated while cutting grass at Dadianzi, their legs swelling, blistering and rotting; 48 days in hospital saved their lives.",
+        "casualtiesEn": "当地居民因触毒和爆炸伤亡达500人之多"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "name": "Use of Chemical Weapons by the Kwantung Army",
+      "item": {
+        "@type": "Event",
+        "name": "Use of Chemical Weapons by the Kwantung Army",
+        "startDate": "1935年-1944年",
+        "location": {
+          "@type": "Place",
+          "name": "Tumen, Wuchang, Fulaerji, Harbin, Changchun and Siping, and Zhalantun in Xing'an, Jilin"
+        },
+        "description": "After the founding of Manchukuo the northeast became the Kwantung Army's chemical proving ground, with agent and material plants from 1935 at Tumen, Wuchang, Fulaerji, Harbin, Changchun and Siping. Prisoner Ueda Yataro testified that the Pingfang germ warfare site used Chinese in gas tests, killing 200 in two sessions, and the Siping branch killed 60 residents in two months. Repeated blister-agent releases near Zhalantun killed ten peasants and injured more than a hundred.",
+        "casualtiesEn": "平房实验场两次瓦斯实验杀死200人；扎兰屯多次散毒致死农民"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "name": "Kwantung Army Unit 100",
+      "item": {
+        "@type": "Event",
+        "name": "Kwantung Army Unit 100",
+        "startDate": "1931年11月-1945年",
+        "location": {
+          "@type": "Place",
+          "name": "Mengjiatun, Changchun, Jilin"
+        },
+        "description": "Unit 100 began in November 1931 as a temporary sick-horse depot, was based at Mengjiatun in Changchun and from 1939, with over 600 specialists, was renamed Unit 100 and disguised as the Kwantung Army horse epidemic prevention and water supply unit, working mainly on contaminating pasture and reservoirs. War criminal Takahashi Ryutaku confessed to producing over 1000 kg of anthrax and 500 kg of glanders agent in the year 1941-42. Live prisoners were used, including beggars kept on opium and morphine without a change of clothes to breed lice and fleas. The number of Chinese killed by Unit 100 cannot be counted.",
+        "casualtiesEn": "被残害的中国人难以统计；1947年通辽等地鼠疫死亡二万多人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45389.html",
+  "datePublished": "2017-02-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45389.html",
+  "documentTitle": "侵华日军暴行总实录（十三）——吉林",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (XIII): Jilin",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "The source has 37 subheadings; one further case, the beating death of the Jiutai county student Liu Tingbi, appears as its own title line without a bold subheading and is included here, making 38 entries.",
+    "The source's heading for the Liuhe County case reads bai qin (a hundred relatives) while the text describes 146 people killed in separate batches; the heading is reproduced and the entry count follows the text.",
+    "Several sections give no total death toll (Laotougou in Yanji County, the Xiaomiao street case in Tonghua, the special search squad in Fuyu, Unit 100); these are recorded as uncountable or with the verifiable figures only, without outside additions.",
+    "Scope is the present Jilin province and only the 38 cases in this article. The source is a reposted survey (sourceType=media), not an official archive."
+  ],
+  "evidence": [
+    {
+      "anchor": "用绞轮绞死并将尸体火焚"
+    },
+    {
+      "anchor": "屠杀朝鲜族革命者和无辜村民1700余人的血腥惨案"
+    },
+    {
+      "anchor": "18个中国人都惨死在日军的屠刀下"
+    },
+    {
+      "anchor": "被害抗日义勇军达1790余人，杀害无辜平民155人"
+    },
+    {
+      "anchor": "部将士达350余人"
+    },
+    {
+      "anchor": "共杀害无辜百姓63人以上"
+    },
+    {
+      "anchor": "日军给小西沟留下了118具尸体"
+    },
+    {
+      "anchor": "被惨害的群众人数，今天已难以统计了"
+    },
+    {
+      "anchor": "把这六个人都活埋了"
+    },
+    {
+      "anchor": "共杀害了57名无辜村民，其中16人是被刺刀挑死的"
+    },
+    {
+      "anchor": "全屯48人，全部被屠杀在大坑里"
+    },
+    {
+      "anchor": "有堆满矿工尸骨的六个“万人坑”"
+    },
+    {
+      "anchor": "李文芳和邸省三便因刑伤过重而死去"
+    },
+    {
+      "anchor": "最后将孙老头绑到树上用刺刀挑死"
+    },
+    {
+      "anchor": "共烧毁房屋达千余间，杀害无辜百姓约1017人"
+    },
+    {
+      "anchor": "就杀了l00多人"
+    },
+    {
+      "anchor": "其余20余人全部被害"
+    },
+    {
+      "anchor": "22岁的郑方禄从房顶上滚了下来，当场丧生"
+    },
+    {
+      "anchor": "这一次死伤很多人"
+    },
+    {
+      "anchor": "其余368人全部被杀害"
+    },
+    {
+      "anchor": "殉难48人"
+    },
+    {
+      "anchor": "农民共146名分别进行集体屠杀"
+    },
+    {
+      "anchor": "有300余人遇难"
+    },
+    {
+      "anchor": "将22人押送到第八师范学校西墙外"
+    },
+    {
+      "anchor": "他们用31人进行了五次活体解剖"
+    },
+    {
+      "anchor": "逮捕店主、伙计、家属共148人"
+    },
+    {
+      "anchor": "最多一天拉出去138人，五天就死了300多人"
+    },
+    {
+      "anchor": "牺牲指战员1172人"
+    },
+    {
+      "anchor": "1.6万多具中国矿工的尸骨"
+    },
+    {
+      "anchor": "刘廷弼忍不住笑了出来"
+    },
+    {
+      "anchor": "共有355人被抓，170入被判刑"
+    },
+    {
+      "anchor": "特搜班杀人，是把人用麻袋装上"
+    },
+    {
+      "anchor": "这7000余人中就有5000余人因冻饿、事故、酷刑而死"
+    },
+    {
+      "anchor": "这八名中国人去向不明，被日本人做了技术试验"
+    },
+    {
+      "anchor": "射杀起义农民七人，逮捕约30人"
+    },
+    {
+      "anchor": "伤亡的人数达500人之多"
+    },
+    {
+      "anchor": "两次就杀死200人"
+    },
+    {
+      "anchor": "被一OO部队残害的中国人难以统计"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Complete Record of Atrocities of the Japanese Invading Army (XIII): Jilin\" (2017-02-13)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45389.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45389.html",
+      "name": "侵华日军暴行总实录（十三）——吉林"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/jilin-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Jilin (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

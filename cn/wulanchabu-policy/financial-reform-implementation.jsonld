@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-policy:financial-reform-implementation",
+  "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市落实自治区“十四五”金融发展与改革规划的实施方案》的通知",
+  "alternateName": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan of Ulanqab City for the Autonomous Region's \"14th Five-Year Plan\" for Financial Development and Reform",
+  "description": "乌兰察布市人民政府办公室2022年4月印发，文末落款2022年4月15日，《实施方案》经市人民政府2022年第5次常务会议审议通过。方案为落实《内蒙古自治区“十四五”金融发展与改革规划》制定，提出到2025年基本形成金融业态更加丰富、金融组织体系更加健全、产融结合更加紧密、运行秩序更为稳定的金融业发展格局。",
+  "text": [
+    "乌兰察布市人民政府办公室关于印发《乌兰察布市落实自治区“十四五”金融发展与改革规划的实施方案》的通知（乌兰察布市人民政府办公室 2022年4月15日）",
+    "到2025年，基本形成金融业态更加丰富，金融组织体系更加健全，金融市场功能更加完善，产融结合更加紧密、运行秩序更为稳定的金融业发展格局。"
+  ],
+  "datePublished": "2022-04-21",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "planPeriod": {
+    "start": "2021",
+    "end": "2025"
+  },
+  "source": "https://www.wulanchabu.gov.cn/gfxwj/135850.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/gfxwj/135850.html",
+  "documentTitle": "乌兰察布市人民政府办公室关于印发《乌兰察布市落实自治区“十四五”金融发展与改革规划的实施方案》的通知",
+  "documentTitleEn": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan of Ulanqab City for the Autonomous Region's \"14th Five-Year Plan\" for Financial Development and Reform",
+  "documentIssuers": [
+    "乌兰察布市人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府办公室（《乌兰察布市人民政府办公室关于印发《乌兰察布市落实自治区“十四五”金融发展与改革规划的实施方案》的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "金融组织体系更加健全",
+      "anchor": "金融组织体系更加健全"
+    },
+    {
+      "fact": "运行秩序更为稳定的金融业发展格局",
+      "anchor": "运行秩序更为稳定的金融业发展格局"
+    }
+  ],
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/gfxwj/135850.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/gfxwj/135850.html",
+      "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市落实自治区“十四五”金融发展与改革规划的实施方案》的通知"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/financial-reform-implementation.jsonld",
+      "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市落实自治区“十四五”金融发展与改革规划的实施方案》的通知"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

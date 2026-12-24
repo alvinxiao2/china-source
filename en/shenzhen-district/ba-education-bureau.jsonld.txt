@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:ba-education-bureau",
+  "name": "Education Bureau of Bao'an District, Shenzhen",
+  "alternateName": "深圳市宝安区教育局",
+  "description": "The Education Bureau of Bao'an District is the department of the Bao'an District People's Government in charge of education. It formulates the district's education development plans and annual plans,plans and administers compulsory education,vocational education,adult education and secondary vocational education,organises compulsory-education enrolment and the secondary school entrance,graduation,college entrance and adult college entrance examinations.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Education Bureau of Bao'an District, Shenzhen",
+    "telephone": "0755-29601185",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 1 Hongwen Road, Xin'an Subdistrict, Bao'an District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Head",
+      "value": "Liu Xinhua"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "No. 1 Hongwen Road, Xin'an Subdistrict, Bao'an District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "9:00-12:00 and 14:00-18:00 on statutory working days"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Telephone",
+      "value": "0755-29601185"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Government email",
+      "value": "jyjxfb@baoan.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Internal bodies",
+      "value": "Office (Inspection Office), Party Working Committee Office, Human Resources Division, Basic Education Division, Private Education Administration Division, Legal Affairs Division (Government Services Division), Vocational and Adult Education Division, Pre-school Education Division, Discipline Inspection and Audit Division, School Safety Management Division, Supervision Division (District Government Education Supervision Office)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Convenience enquiries",
+      "value": "Student registration status, school-district housing check, school directory, admissions information, Grade 7 registration, Grade 1 registration"
+    }
+  ],
+  "url": "https://www.baoan.gov.cn/jyj/zwgk/jggk/jggk/index.html",
+  "source": "https://www.baoan.gov.cn/jyj/zwgk/jggk/jggk/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.baoan.gov.cn/jyj/zwgk/jggk/jggk/index.html",
+  "documentTitle": "区教育局-机构概况",
+  "documentTitleEn": "Education Bureau - Institutional Profile",
+  "documentIssuers": [
+    "Bao'an District Education Bureau, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Bao'an District Education Bureau, Shenzhen (\"区教育局-机构概况\" https://www.baoan.gov.cn/jyj/zwgk/jggk/jggk/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Institutional functions, head, office address, office hours, telephone, government email and internal bodies are rendered verbatim from the Education Bureau's \"Government Disclosure > Institutional Functions > Institutional Profile\" page.",
+    "The convenience enquiry items are taken from the homepage of the Education Bureau portal."
+  ],
+  "isBasedOn": "https://www.baoan.gov.cn/jyj/zwgk/jggk/jggk/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.baoan.gov.cn/jyj/zwgk/jggk/jggk/index.html",
+      "name": "区教育局-机构概况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/ba-education-bureau.jsonld",
+      "name": "Education Bureau of Bao'an District, Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

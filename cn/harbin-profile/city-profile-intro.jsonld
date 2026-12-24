@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:harbin-profile:city-profile-intro",
+  "name": "哈尔滨市情概况",
+  "alternateName": "Harbin Overview",
+  "description": "哈尔滨市政府门户首页展示冰雪旅游与数字经济动态。携程2027年度榜单揭晓，黑龙江共有7处景点上榜，哈尔滨冰雪大世界横跨全球、亚洲、中国3个层级，拿下6个必打卡及亲子类榜单。哈市数字经济核心产业营收同比增长21.2%，占全省比重超过70%。",
+  "text": [
+    "哈尔滨冰雪大世界跻身六大榜单 携程2027年度榜单日前揭晓，经过真实评价、销量热度、品质保障、主题特色的层层筛选，依据平台真实热度严格排序，黑龙江共有7处景点上榜。",
+    "哈市数字经济核心产业营收同比增21.2%，占全省比重超过70% 2026-11-25 闲置边角地变身停车场和休闲广场"
+  ],
+  "datePublished": "2026-11-24",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.harbin.gov.cn/",
+  "sourceEn": "https://www.harbin.gov.cn/",
+  "isBasedOn": "https://www.harbin.gov.cn/",
+  "documentTitle": "哈尔滨市人民政府网 首页",
+  "documentTitleEn": "Harbin Municipal People's Government Portal Home",
+  "documentIssuers": [
+    "哈尔滨市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：哈尔滨市人民政府（《哈尔滨市人民政府网 首页》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.harbin.gov.cn/",
+      "name": "哈尔滨市人民政府网 首页"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/harbin-profile/city-profile-intro.jsonld",
+      "name": "哈尔滨市情概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

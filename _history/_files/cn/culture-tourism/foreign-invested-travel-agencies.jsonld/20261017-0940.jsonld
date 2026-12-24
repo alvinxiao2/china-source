@@ -1,0 +1,236 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:culture-tourism:foreign-invested-travel-agencies",
+  "name": "深圳市外资旅行社一览表",
+  "description": "深圳市文化广电旅游体育局公布的深圳市外资旅行社一览表（日期：2026-06-09）第一页，列出 20 家外资（含港资）旅行社的名称与经营场所。",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "深圳市唯拉奢华国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市唯拉奢华国际旅行社有限公司",
+        "address": "深圳市龙岗区龙城街道紫薇社区清林中路31号金基吉祥广场3018"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "深圳程安旅游有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳程安旅游有限公司",
+        "address": "深圳市罗湖区莲塘街道仙湖社区国威路72号莲塘第一工业区121栋608"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "深圳市港嘉华夏文旅有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市港嘉华夏文旅有限公司",
+        "address": "深圳市宝安区福海街道桥头社区桥南新区136号A1202"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "深圳汇泰国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳汇泰国际旅行社有限公司",
+        "address": "深圳市福田区沙头街道天安社区泰然五路12号天安数码城天祥大厦五层5B1-03"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "深圳市边疆部落旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市边疆部落旅行社有限公司",
+        "address": "深圳市福田区福田街道福山社区彩田路2010号中深花园B座1008-V75"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "深圳和怡旅游有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳和怡旅游有限公司",
+        "address": "深圳市罗湖区南湖街道嘉北社区南湖路3005号国贸商业大厦7I"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "深圳市行可天下旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市行可天下旅行社有限公司",
+        "address": "深圳市南山区南山街道月亮湾社区月亮湾大道与棉山路交汇处南侧诚盈商务中心B、C栋B1122"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "深圳市神州旅伴旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市神州旅伴旅行社有限公司",
+        "address": "深圳市罗湖区南湖街道新南社区深南东路2019-2号东乐大厦504"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "深圳市华境臻旅国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市华境臻旅国际旅行社有限公司",
+        "address": "深圳市罗湖区南湖街道和平社区嘉宾路4028号太平洋商贸大厦517"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "深圳澳游领先旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳澳游领先旅行社有限公司",
+        "address": "深圳市福田区福田街道福山社区彩田路2010号中深花园B座1008-R87"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "华人环球（深圳）旅游有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "华人环球（深圳）旅游有限公司",
+        "address": "深圳市罗湖区黄贝街道文华社区深南东路1027号文华大厦西座11D"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "宇宙商旅（深圳）有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "宇宙商旅（深圳）有限公司",
+        "address": "深圳市龙华区民治街道新牛社区锦绣江南四期5-8栋3F341"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "深圳市艺昇国际旅游有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市艺昇国际旅游有限公司",
+        "address": "深圳市罗湖区黄贝街道新秀社区沿河北路1002号瑞思大厦1107"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "深圳市畅行四海旅行服务有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市畅行四海旅行服务有限公司",
+        "address": "深圳市前海深港合作区南山街道自贸西街18号前海香缤大厦313A-B012"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "道中游旅游（深圳）有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "道中游旅游（深圳）有限公司",
+        "address": "深圳市福田区福田街道岗厦社区金田路3038号现代商务大厦3107-B05"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "深圳市小麦子国际旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市小麦子国际旅行社有限公司",
+        "address": "深圳市龙岗区平湖街道禾花社区华南大道一号华南国际皮革皮具原辅料物流区二期4A-014"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "尔可文化（深圳）有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "尔可文化（深圳）有限公司",
+        "address": "深圳市南山区西丽街道松坪山社区高新北六道16号高北十六B2写字楼一单元5A098"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "深圳市奇语旅行文化有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市奇语旅行文化有限公司",
+        "address": "深圳市福田区福田街道福安社区金田路3037号金中环商务大厦B1020"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "深圳周游之旅旅行社有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "深圳周游之旅旅行社有限公司",
+        "address": "深圳市罗湖区南湖街道新南社区东门南路3018号外贸食出大厦706"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "素马旅行社（深圳）有限公司",
+      "item": {
+        "@type": "Place",
+        "name": "素马旅行社（深圳）有限公司",
+        "address": "深圳市福田区福田街道福安社区民田路178号华融大厦3104G13"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/lyl/szswzlxsylb/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/lyl/szswzlxsylb/index.html",
+  "documentTitle": "深圳市外资旅行社一览表",
+  "documentTitleEn": "List of Foreign-Invested Travel Agencies in Shenzhen",
+  "documentIssuers": [
+    "深圳市文化广电旅游体育局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "官方名录页（深圳市文化广电旅游体育局，2026-06-09）为分页表，本件收录第一页 20 条；完整名单以官方页面实时信息为准。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市文化广电旅游体育局（《深圳市外资旅行社一览表》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/lyl/szswzlxsylb/index.html",
+  "datePublishedBasis": "not-stated"
+}

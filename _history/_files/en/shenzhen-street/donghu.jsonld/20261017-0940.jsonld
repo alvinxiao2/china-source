@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-street:donghu",
+  "name": "Donghu Subdistrict Office, Luohu District, Shenzhen",
+  "alternateName": "深圳市罗湖区东湖街道办事处",
+  "description": "Donghu Subdistrict lies in Luohu District, Shenzhen.It borders Yantian District at the summit of Wutong Mountain to the east, reaches Taining Road to the south, runs west to Dongxiao Road and along the former Special Zone boundary line to the municipal drug rehabilitation centre, and extends north from Shiyatou summit to the Shawan checkpoint.Its administrative area covers 29.055 km².",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Donghu Subdistrict Office, Luohu District, Shenzhen",
+    "telephone": "0755-22256262",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Donghu Community Service Building, No. 92 Donghu Road, Luohu District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Establishment",
+      "value": "Not available (not stated on the official profile page)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Total area",
+      "value": "29.055 km²"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Community work stations",
+      "value": "9: Cuipeng, Cuihu, Dongle, Dawang, Buxin, Wutongshan, Jinling, Jinhu, Jinpeng"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Residents' committees",
+      "value": "12: Cuipeng, Taibaiju, Cuihu, Cuixin, Dongmin, Lequn, Dawang, Buxin, Wutongshan, Jinling, Jinhu, Jinpeng"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Population",
+      "value": "Not available (not stated on the official profile page)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Public enquiries",
+      "value": "0755-22256262 (office hours)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Enforcement complaint line",
+      "value": "0755-22257018; dhzfd@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Emergency management complaint line",
+      "value": "0755-22256880; lhdhajk@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "Mon-Fri 9:00-12:00, 14:00-18:00 (except public holidays)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Bus",
+      "value": "Jingyi Shanzhuang stop: routes 29, 83, 107, M140, M172, M329, M559, N2, N3"
+    }
+  ],
+  "url": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12774080.html",
+  "source": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12774080.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12774080.html",
+  "documentTitle": "罗湖区东湖街道办事处",
+  "documentTitleEn": "Donghu Subdistrict Office, Luohu District",
+  "documentIssuers": [
+    "深圳市罗湖区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: 深圳市罗湖区人民政府办公室 (《罗湖区东湖街道办事处》, https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12774080.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.",
+  "notes": [
+    "Institutional profile, address, contact, working hours and bus guidance are taken verbatim from the official \"Government Agencies > Subdistrict Offices\" page. Establishment date and population are not stated there and are marked as not available."
+  ],
+  "isBasedOn": "https://www.szlh.gov.cn/dzfwdt/zfjg/jdb/content/post_12774080.html",
+  "datePublishedBasis": "not-stated"
+}

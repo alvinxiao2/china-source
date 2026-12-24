@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-education:overseas-chinese-joint-exam-2026",
+  "name": "2026 Prospectus for the Joint Recruitment of Overseas Chinese, Hong Kong, Macao and Taiwan Students by Ordinary Higher Education Institutions of the PRC",
+  "description": "The 2026 national joint recruitment (\"national joint exam\") prospectus issued by the Shenzhen Municipal Admissions Examination Office (based on the Notice of the Ministry of Education and Three Other Departments on the Joint Recruitment of Overseas Chinese, Hong Kong, Macao and Taiwan Students by Ordinary Higher Education Institutions, Jiao Xue [2018] No.4, and approved by the Ministry of Education).",
+  "text": [
+    "This prospectus is formulated in accordance with the Notice of the Ministry of Education and Three Other Departments on the Joint Recruitment of Overseas Chinese, Hong Kong, Macao and Taiwan Students by Ordinary Higher Education Institutions (Jiao Xue [2018] No. 4) and approved by the Ministry of Education.",
+    "Eligibility (excerpt, verbatim): persons who meet one of the conditions and have a senior high school education level (academic education) may apply for the national joint recruitment; for an overseas Chinese applicant, the applicant and one of their parents must both hold permanent or long-term residence rights in the country of residence, and must have resided there continuously for 2 years, with a cumulative residence of not less than 18 months within those two years; the applicant personally must have actually accumulated not less than 18 months of residence in the country of residence within the 2 years before registration (i.e. 1 April 2024 - 31 March 2026).",
+    "Chinese citizens studying abroad (including publicly funded and self-funded) and those working abroad on official business (including dispatched labour service personnel) are not regarded as overseas Chinese. (verbatim)",
+    "Registration period: 1 March to 31 March 2026, of which 1-15 March is the online registration period and 11-31 March is the registration confirmation period.",
+    "Registration method: a combination of online registration and registration confirmation; Hong Kong, Macao and Taiwan candidates confirm online, while overseas Chinese candidates confirm in person (Guangdong examination area, Guangzhou registration point, Jinan University).",
+    "Examination fee: RMB 550 per person (mainland examination areas only; the fee is non-refundable once paid)."
+  ],
+  "source": "https://szeb.sz.gov.cn/szzkw/qt/tzgg/content/post_12612765.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://szeb.sz.gov.cn/szzkw/qt/tzgg/content/post_12612765.html",
+  "documentTitle": "2026年中华人民共和国普通高等学校联合招收华侨港澳台学生简章（深圳市招生考试办公室）",
+  "documentTitleEn": "2026 Prospectus for the Joint Recruitment of Overseas Chinese, Hong Kong, Macao and Taiwan Students by Ordinary Higher Education Institutions of the People's Republic of China (Shenzhen Municipal Admissions Examination Office)",
+  "documentIssuers": [
+    "深圳市招生考试办公室"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市招生考试办公室 (2026年中华人民共和国普通高等学校联合招收华侨港澳台学生简章（深圳市招生考试办公室）)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "All .gov.cn sites in scope are served over HTTPS. *.sz.gov.cn uses wildcard DNS (a successful DNS lookup does NOT prove a site exists).",
+    "Source section \"Notices\"; publisher Shenzhen Municipal Admissions Examination Office; organiser Shenzhen Municipal Education Bureau (footer).",
+    "Online registration entry (given on the source page): http://www.eeagd.edu.cn/lzks/ - this belongs to the Guangdong Provincial Education Examinations Authority (gd.gov.cn), a provincial-level site, and is only noted, not built, per this batch's scope.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/szzkw/qt/tzgg/content/post_12612765.html",
+  "datePublishedBasis": "not-stated",
+  "evidence": [
+    {
+      "fact": "根据《教育部等四部门关于做好普通高校联合招收华侨港澳台学生工作的通知》（教学〔2018〕4号）并经教育部核准",
+      "anchor": "根据《教育部等四部门关于做好普通高校联合招收华侨港澳台学生工作的通知》（教学〔2018〕4号）并经教育部核准，制定本招生简章。"
+    },
+    {
+      "fact": "考试内容和要求参见教育部教育考试院制定的《中华人民共和国普通高等学校联合招收华侨港澳台学生入学考试（理科、文科）考试大纲（第4版）》",
+      "anchor": "考试内容和要求参见教育部教育考试院制定的《中华人民共和国普通高等学校联合招收华侨港澳台学生入学考试（理科、文科）考试大纲（第4版）》。"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://szeb.sz.gov.cn/szzkw/qt/tzgg/content/post_12612765.html",
+      "name": "2026年中华人民共和国普通高等学校联合招收华侨港澳台学生简章（深圳市招生考试办公室）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-education/overseas-chinese-joint-exam-2026.jsonld",
+      "name": "2026 Prospectus for the Joint Recruitment of Overseas Chinese, Hong Kong, Macao and Taiwan Students by Ordinary Higher Education Institutions of the PRC"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

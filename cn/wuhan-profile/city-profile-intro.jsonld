@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wuhan-profile:city-profile-intro",
+  "name": "武汉市情概况",
+  "alternateName": "Wuhan — City Profile",
+  "description": "武汉简称“汉”、俗称“江城”，是湖北省省会、中部地区中心城市、国家历史文化名城和国际性综合交通枢纽城市。城市沿革可上溯新石器时代，黄陂盘龙城筑于商代，明末清初汉口已是“天下四聚”“四大名镇”之一。1983年评出水杉为市树、梅花为市花；2024年末全市常住人口1380.91万人。",
+  "text": [
+    "武汉简称“汉”，俗称“江城”是湖北省省会，中部地区的中心城市，国家历史文化名城，国际性综合交通枢纽城市。",
+    "早在距今8000—6000年前的新石器时代早、中期，先民们就在这水网之域繁衍生息。",
+    "位于武汉市黄陂区盘龙湖畔的盘龙城，筑于商代，距今约有3500年的历史。",
+    "自汉以降经南北朝至元、明，武汉逐渐发展为水陆交通枢纽、商贾辐辏。",
+    "明末清初，汉口以商业大镇卓立华中，与北京、苏州、佛山并称“天下四聚”，又与朱仙镇、景德镇、佛山镇同称天下“四大名镇”，成为“楚中第一繁盛处”。",
+    "1911年10月10日，辛亥革命在武汉爆发，建立了湖北军政府，推翻了中国最后一个封建王朝。",
+    "1949年5月24日，武汉市人民政府成立，三镇合并建制为中央直辖市，1954年6月改为湖北省辖的省会城市。",
+    "1983年，武汉市开展市树、市花评选工作，评选出水杉为市树，梅花为市花。",
+    "2024年末，武汉市常住人口1380.91万人，比上年增加3.51万人，其中城镇常住人口1173.77万人，占总人口的比重（常住人口城镇化率）为85.0％，比上年增加0.21个百分点。"
+  ],
+  "datePublished": "2025-11-17",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "sourceEn": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "isBasedOn": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "documentTitle": "武汉市概况 - 武汉市人民政府门户网站",
+  "documentTitleEn": "Wuhan City Profile — Municipal Government Portal",
+  "documentIssuers": [
+    "武汉市人民政府门户网站（来源：武汉年鉴）"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：武汉市人民政府门户网站（来源：武汉年鉴）（《武汉市概况 - 武汉市人民政府门户网站》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面标注发布日期：2025-11-17。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+      "name": "武汉市概况 - 武汉市人民政府门户网站"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wuhan-profile/city-profile-intro.jsonld",
+      "name": "武汉市情概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

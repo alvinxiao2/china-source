@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:ssq-chanye",
+  "name": "Industry of the Shenzhen-Shanwei Special Cooperation Zone",
+  "alternateName": "深圳市深汕特别合作区产业",
+  "description": "The industry of the Shenzhen-Shanwei Special Cooperation Zone is centred on the new energy vehicle industry as the leading pillar,supported by the new energy storage industry,the materials industry and the intelligent manufacturing and robotics industry,forming a 'one leading,three supporting' industrial cluster layout.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Shenzhen-Shanwei Special Cooperation Zone"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Industrial clusters",
+      "value": "'One leading, three supporting': new energy vehicles (leading); new energy storage, materials and intelligent manufacturing robotics (supporting)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Land area",
+      "value": "460.41 sq km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Coastline",
+      "value": "69.8 km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sea area",
+      "value": "1,802.03 sq km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Jurisdiction",
+      "value": "Towns of Ebu, Xiaomo, Chishi and Houmen; 34 administrative villages, 5 communities, 187 natural villages"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Household population",
+      "value": "81,500"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Actual management population",
+      "value": "136,300"
+    }
+  ],
+  "source": "https://www.szss.gov.cn/sstbhzq/cs/zjss/ssgk/content/post_12770491.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szss.gov.cn/sstbhzq/cs/zjss/ssgk/content/post_12770491.html",
+  "documentTitle": "深汕概况",
+  "documentTitleEn": "Shenzhen-Shanwei Special Cooperation Zone Overview",
+  "documentIssuers": [
+    "Party and Government Office of the Shenzhen-Shanwei Special Cooperation Zone"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Party and Government Office of the Shenzhen-Shanwei Special Cooperation Zone ('深汕概况' https://www.szss.gov.cn/sstbhzq/cs/zjss/ssgk/content/post_12770491.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Industrial cluster positioning, area, administrative divisions and population are rendered verbatim from the official overview page; industry news items and dates are taken from the Industry Information section."
+  ],
+  "isBasedOn": "https://www.szss.gov.cn/sstbhzq/cs/zjss/ssgk/content/post_12770491.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,116 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:gmq-en-home",
+  "name": "光明区（英文城市门户）",
+  "alternateName": "English portal of the Guangming District Government",
+  "description": "深圳市光明区政府门户网站英文版（szgm.gov.cn/english）。站点介绍光明区：光明区位于深圳西北部，历经农场、新区、行政区三个阶段，1958年设光明国营农场，2007年设光明新区，2018年2月国务院批复成立光明区、同年9月19日揭牌；",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市光明区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "辖区面积",
+      "value": "155.38 平方公里（英文站载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "常住人口",
+      "value": "约 117.4 万人"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "户籍人口",
+      "value": "约 27.05 万人"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖街道",
+      "value": "光明、公明、新湖、凤凰、玉塘、马田 6 个街道"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "社区数",
+      "value": "37 个"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公办中小学",
+      "value": "54 所"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "幼儿园",
+      "value": "100 所"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "三甲综合医院",
+      "value": "3 家（中山大学附属第七医院、深圳市中医院光明院区、光明区人民医院）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "社康中心",
+      "value": "66 家"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "不可移动文物",
+      "value": "192 处"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "非物质文化遗产",
+      "value": "27 项"
+    }
+  ],
+  "source": "https://www.szgm.gov.cn/english/aboutguangming/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szgm.gov.cn/zjgm/",
+  "documentTitle": "home",
+  "documentTitleEn": "About Guangming (Guangming District Government - English)",
+  "documentIssuers": [
+    "深圳市光明区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市光明区人民政府办公室（《About Guangming（光明区政府英文版）》 https://www.szgm.gov.cn/english/aboutguangming/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "英文站数据（面积/人口/街道/社区及社会、医疗、文化、生态、交通、产业、科创信息）取自官方英文「About Guangming」页，逐字转写。",
+    "英文站人口口径（约117.4万人、户籍约27.05万人）与中文「光明概况」页（约115.90万人、户籍约24.33万人）存在差异，本件照各源页逐字记录，未作统一。"
+  ],
+  "isBasedOn": "https://www.szgm.gov.cn/english/aboutguangming/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szgm.gov.cn/english/aboutguangming/index.html",
+      "name": "home"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/gmq-en-home.jsonld",
+      "name": "光明区（英文城市门户）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

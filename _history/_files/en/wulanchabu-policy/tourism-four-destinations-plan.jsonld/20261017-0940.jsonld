@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-policy:tourism-four-destinations-plan",
+  "name": "Notice of Ulanqab Municipal People's Government on Issuing the Task List of Ulanqab City for Implementing the Opinions on Promoting the Deep Integration of Culture and Tourism and the High-Quality Development of the Tourism Industry and the Implementation Plan for Building the \"Four Tourism Destinations\" (2023-2025)",
+  "alternateName": "乌兰察布市人民政府关于印发乌兰察布市落实《关于促进文旅深度融合推动旅游业高质量发展的意见和打造“旅游四地”实施方案（2023-2025）》的任务清单的通知",
+  "description": "Issued by Ulanqab Municipal People's Government in April 2024 (dated April 10, 2024); the Task List was reviewed and adopted at the 8th executive meeting of the Municipal People's Government in 2024. It is formulated to implement the autonomous region's Opinions on Promoting the Deep Integration of Culture and Tourism and the High-Quality Development of the Tourism Industry and the Implementation Plan for Building the \"Four Tourism Destinations\" (2023-2025). Listed item by item under \"main tasks / autonomous region opinions / our city's goals and measures / responsible units,\" the goals include building one national-level tourist resort or 5A scenic area by the end of 2025, cultivating and building two 4A and two 3A scenic areas, and attracting more than 4 million visits from Beijing residents and outside tourists.",
+  "text": [
+    "Notice of Ulanqab Municipal People's Government on Issuing the Task List of Ulanqab City for Implementing the Opinions on Promoting the Deep Integration of Culture and Tourism and the High-Quality Development of the Tourism Industry and the Implementation Plan for Building the \"Four Tourism Destinations\" (2023-2025) (Ulanqab Municipal People's Government, April 10, 2024)",
+    "Goal: Enrich tourism and vacation formats and promote industrial integration. By the end of 2025, guide the creation of one national-level tourist resort or 5A scenic area, cultivate and build two 4A and two 3A scenic areas, expand the base of 2A scenic areas, cultivate and build 3-5 autonomous-region-level tourism and leisure districts, create 10 premium summer resort routes in Ulanqab, and attract more than 4 million visits from Beijing residents and outside tourists."
+  ],
+  "datePublished": "2024-04-10",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "planPeriod": {
+    "start": "2023",
+    "end": "2025"
+  },
+  "source": "https://www.wulanchabu.gov.cn/zfwj/1525887.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zfwj/1525887.html",
+  "documentTitle": "乌兰察布市人民政府关于印发乌兰察布市落实《关于促进文旅深度融合推动旅游业高质量发展的意见和打造“旅游四地”实施方案（2023-2025）》的任务清单的通知",
+  "documentTitleEn": "Notice of Ulanqab Municipal People's Government on Issuing the Task List of Ulanqab City for Implementing the Opinions on Promoting the Deep Integration of Culture and Tourism and the High-Quality Development of the Tourism Industry and the Implementation Plan for Building the \"Four Tourism Destinations\" (2023-2025)",
+  "documentIssuers": [
+    "Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Ulanqab Municipal People's Government (\"乌兰察布市人民政府关于印发乌兰察布市落实《关于促进文旅深度融合推动旅游业高质量发展的意见和打造“旅游四地”实施方案（2023-2025）》的任务清单的通知\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/zfwj/1525887.html"
+}

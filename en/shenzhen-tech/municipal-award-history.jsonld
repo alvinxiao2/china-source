@@ -1,0 +1,110 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-tech:municipal-award-history",
+  "name": "Historical Lists of Shenzhen Science and Technology Awards (2020-2023)",
+  "description": "A single page under \"Government Services > Key Business > Science and Technology Awards > Historical Lists of Science and Technology Awards\" at the Shenzhen Science and Technology Innovation Bureau collects the historical winner rosters of the Mayor's Award,Special Mayor's Award,Natural Science Award,Technological Invention Award,Science and Technology Progress Award,Young Scientist Award.",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Mayor's Award",
+      "description": "Award years: 2020–2023; Total 7 entries. Awarded to individuals who have made major breakthroughs at the frontier of contemporary science and technology or have made outstanding contributions to scientific and technological development, and to individuals who have created enormous economic, social or ecological benefits in scientific and technological innovation, commercialisation of results and high-tech industrialisation (as stated on the source page)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Special Mayor's Award",
+      "description": "Award years: 2020–2023; Total 1 entries. Special Mayor's Award (listed separately on the source page; 1 recipient)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Natural Science Award",
+      "description": "Award years: 2020–2023; Total 59 entries. Awarded to individuals who have elucidated natural phenomena, characteristics and laws in basic research and applied basic research and made important scientific discoveries (as stated on the source page)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Technological Invention Award",
+      "description": "Award years: 2020–2023; Total 18 entries. Awarded to individuals who have made important technological inventions such as products, processes, materials, devices and their systems by applying scientific and technological knowledge (as stated on the source page)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Science and Technology Progress Award",
+      "description": "Award years: 2020–2023; Total 260 entries. Awarded to individuals and organisations that have completed and popularised innovative scientific and technological results and made outstanding contributions to scientific and technological progress and economic and social development (as stated on the source page)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Young Scientist Award",
+      "description": "Award years: 2020–2023; Total 32 entries. Awarded to individuals aged 38 or under: those with important innovative achievements and outstanding contributions in natural science research; important contributions and notable application results in technological innovation and industrialisation; or outstanding results in science popularisation, scientific exchange, industry-university-research cooperation, science and technology venture investment and S&T management (as stated on the source page)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Patent Award",
+      "description": "Award years: 2020–2023; Total 100 entries. Awarded to patentees whose patents have been granted and remain valid (as stated on the source page)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Standards Award",
+      "description": "Award years: 2020–2023; Total 59 entries. Awarded to individuals and organisations that have made major contributions to standardisation activities such as international, national, industry, local and association standards (as stated on the source page)."
+    }
+  ],
+  "source": "https://stic.sz.gov.cn/zxbs/zdyw/kjjl/lnmd/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://stic.sz.gov.cn/zxbs/zdyw/kjjl/lnmd/index.html",
+  "documentTitle": "Historical Lists of Science and Technology Awards (Shenzhen Science and Technology Innovation Bureau)",
+  "documentTitleEn": "Historical Lists of Science and Technology Awards (Shenzhen Science and Technology Innovation Bureau)",
+  "documentIssuers": [
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市科技创新局 (Historical Lists of Science and Technology Awards (Shenzhen Science and Technology Innovation Bureau))\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Entry counts by award type (counted row by row on the source page; award years are all 2020-2023): Mayor's Award 7; Special Mayor's Award 1; Natural Science Award 59; Technological Invention Award 18; Science and Technology Progress Award 260 (189 second prizes, 71 first prizes); Young Scientist Award 32; Patent Award 100; Standards Award 59; 536 in total.",
+    "Mayor's Award list (verbatim): 1 Sun Rong (Shenzhen Institute of Advanced Electronic Materials International Innovation Research Institute, 2023); 2 Li Yijiang (Shenzhen Hanno Medical Technology Co., Ltd., 2023); 3 Ji Shishan (Shenzhen Tsinghua Research Institute, 2022); 4 Zhu Xingming (Shenzhen Inovance Technology Co., Ltd., 2022); 5 Li Qingquan (Shenzhen University, 2021); 6 Huang Sanwen (Agricultural Genomics Institute at Shenzhen, Chinese Academy of Agricultural Sciences, 2020); 7 Li Yi (Shenzhen Appotronics Corporation Ltd., 2020).",
+    "Special Mayor's Award: Liu Lei (Shenzhen Third People's Hospital, 2020).",
+    "Related: Policy interpretation of the Measures for Shenzhen Science and Technology Awards (https://stic.sz.gov.cn/xxgk/zcfg/zcjd/content/post_9687077.html); business Q&A on \"Science and Technology Award Assessment\" (https://stic.sz.gov.cn/xxgk/ywzsk/kxjsjpd/).",
+    "This item's itemListElement is at the award-type level; the item-by-item rosters of each award type are on the source page.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/zxbs/zdyw/kjjl/lnmd/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://stic.sz.gov.cn/zxbs/zdyw/kjjl/lnmd/index.html",
+      "name": "Historical Lists of Science and Technology Awards (Shenzhen Science and Technology Innovation Bureau)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-tech/municipal-award-history.jsonld",
+      "name": "Historical Lists of Shenzhen Science and Technology Awards (2020-2023)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

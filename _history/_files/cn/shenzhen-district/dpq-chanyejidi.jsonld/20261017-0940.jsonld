@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-district:dpq-chanyejidi",
+  "name": "大鹏新区产业基地",
+  "alternateName": "Industrial bases in Dapeng New District",
+  "description": "大鹏新区现有产业园区（产业基地）3 个，均位于大鹏新区。深圳国际生物谷大鹏新区生命科学产业园位于葵涌办事处，由原葵涌奔康工业区升级改造而成，占地 16.8 万平方米、建筑面积约 25.5 万平方米，定位为深圳国际生物谷坝光核心启动区先导区及孵化器，已入驻 80 多家生物医药类企业及科研机构。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市大鹏新区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "深圳国际生物谷大鹏新区生命科学产业园",
+      "value": "葵涌办事处；占地 16.8 万平方米、建筑面积约 25.5 万平方米；入驻 80 多家生物医药类企业及科研机构；地址 深圳市大鹏新区金业大道140号；联系人 陈工 0755-28333276"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "深圳国际生物谷大鹏新区海洋生物产业园",
+      "value": "成立于 2009 年 10 月；国家首批生物产业基地之一；规划占地 20.5 万平方米、建筑面积 43.3 万平方米；截至 2024 年 2 月入园项目 50 个；地址 深圳市大鹏新区工业大道2号"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "生物家园",
+      "value": "坝光核心启动区首个产业载体项目；总投资 9.6 亿元；总用地面积 4.4 万平方米；总建筑面积约 13.9 万平方米；地址 深圳市大鹏新区葵涌街道海潮路；联系人 邱怡 0755-89776979"
+    }
+  ],
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "深圳国际生物谷大鹏新区生命科学产业园",
+      "description": "2026-03-18"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "深圳国际生物谷大鹏新区海洋生物产业园",
+      "description": "2025-03-07"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "生物家园",
+      "description": "2025-03-10"
+    }
+  ],
+  "source": "https://www.dpxq.gov.cn/zjdp/yshj/cyjd/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.dpxq.gov.cn/zjdp/yshj/cyjd/index.html",
+  "documentTitle": "产业基地-大鹏新区政府在线",
+  "documentTitleEn": "Industrial Bases - Dapeng New District Government Online",
+  "documentIssuers": [
+    "深圳市大鹏新区综合办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市大鹏新区综合办公室（《产业基地-大鹏新区政府在线》 https://www.dpxq.gov.cn/zjdp/yshj/cyjd/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "园区名称、发布日期取自「走进大鹏 > 招商引资 > 产业基地」栏目页（共 1 页），逐字转写。",
+    "园区规模、地址与联系人分别取自各园区详情页：生命科学产业园 post_12689194、海洋生物产业园 post_12060991、生物家园 post_12060962。"
+  ],
+  "isBasedOn": "https://www.dpxq.gov.cn/zjdp/yshj/cyjd/index.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-policy:hebei-15th-five-year-outline-interpretation-1",
+  "name": "Anchoring High-Quality Development, Drawing a High-Standard Roadmap for the Next Five Years — Interpretation of the Hebei \"15th Five-Year Plan\" Outline (Part 1)",
+  "alternateName": "锚定高质量发展，高标准绘制未来五年发展路线图——解读河北“十五五”规划《纲要》之一",
+  "description": "Published by Hebei Daily on April 29,2026,as the first interpretation of the Hebei \"15th Five-Year Plan\" Outline. The Outline of the 15th Five-Year Plan for National Economic and Social Development of Hebei Province was approved by the fourth session of the 14th Provincial People's Congress;it has 20 parts and 72 chapters.",
+  "text": [
+    "Anchoring High-Quality Development, Drawing a High-Standard Roadmap for the Next Five Years — Interpretation of the Hebei \"15th Five-Year Plan\" Outline (Part 1) (Hebei Daily, 2026-04-29)"
+  ],
+  "datePublished": "2026-04-29",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "planPeriod": {
+    "start": "2021",
+    "end": "2025"
+  },
+  "source": "https://www.xiongan.gov.cn/20260429/fe475a22c1a54c3e81249d0b7f45f3b2/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260429/fe475a22c1a54c3e81249d0b7f45f3b2/c.html",
+  "documentTitle": "锚定高质量发展，高标准绘制未来五年发展路线图——解读河北“十五五”规划《纲要》之一",
+  "documentTitleEn": "Anchoring High-Quality Development, Drawing a High-Standard Roadmap for the Next Five Years — Interpretation of the Hebei \"15th Five-Year Plan\" Outline (Part 1)",
+  "documentIssuers": [
+    "Hebei Daily"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Hebei Daily (\"锚定高质量发展，高标准绘制未来五年发展路线图——解读河北“十五五”规划《纲要》之一\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260429/fe475a22c1a54c3e81249d0b7f45f3b2/c.html"
+}

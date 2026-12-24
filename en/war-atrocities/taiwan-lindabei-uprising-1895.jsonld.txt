@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:taiwan-lindabei-uprising-1895",
+  "name": "Lin Dabei Uprising and Suppression in Yilan (1895)",
+  "description": "On 16 November 1895, Lin Dabei and Lin Licheng rose in Yilan; they first attacked Shuangxi, took Ruifang, then Luodong, Touwei and Jiaoxi, and besieged Yilan. Japanese reinforcements landed at Su'ao and reached Jiaoxi; Lin Dabei was defeated, captured and killed. The source states that more than two hundred members of the volunteer force were killed, several hundred civilian households were implicated, and more than three thousand people were affected.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Lin Dabei Uprising and Suppression in Yilan (1895)",
+      "item": {
+        "@type": "Event",
+        "name": "Lin Dabei Uprising and Suppression in Yilan (1895)",
+        "startDate": "1895年11月16日",
+        "location": {
+          "@type": "Place",
+          "name": "Shuangxi, Ruifang, Luodong, Touwei and Jiaoxi in Yilan, Taiwan, China"
+        },
+        "description": "On 16 November 1895, Lin Dabei and Lin Licheng rose in Yilan; they first attacked Shuangxi, took Ruifang, then Luodong, Touwei and Jiaoxi, and besieged Yilan. Japanese reinforcements landed at Su'ao and reached Jiaoxi; Lin Dabei was defeated, captured and killed. The source states that more than two hundred members of the volunteer force were killed, several hundred civilian households were implicated, and more than three thousand people were affected.",
+        "casualtiesEn": "More than two hundred volunteer fighters killed; more than three thousand people affected"
+      }
+    }
+  ],
+  "source": "https://tm.ncl.edu.tw/article?u=016_001_0000008683",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "library",
+  "dateChecked": "2026-12-22",
+  "reviewByDate": "2027-06-20",
+  "documentTitle": "林大北",
+  "documentTitleEn": "Lin Dabei",
+  "documentIssuers": [
+    "National Central Library (Taiwan Memory: Biographies of Taiwanese Historical Figures)"
+  ],
+  "retrievedAt": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "notes": [
+    "This entry follows the National Central Library's Taiwan Memory biography of Lin Dabei; casualty and affected-population figures are reproduced as given, without conversion."
+  ],
+  "evidence": [
+    {
+      "anchor": "是年十一月十六日，即日曆除夕日，以日軍南下，臺北空虛，相約進攻臺北城。"
+    },
+    {
+      "anchor": "義軍戰死者二百餘人，株連平民數百戶，遭難者達三千餘人。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: National Central Library (Taiwan Memory: Biographies of Taiwanese Historical Figures), \"Lin Dabei\" (https://tm.ncl.edu.tw/article?u=016_001_0000008683)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-12-22\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://tm.ncl.edu.tw/article?u=016_001_0000008683",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tm.ncl.edu.tw/article?u=016_001_0000008683",
+      "name": "林大北"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-lindabei-uprising-1895.jsonld",
+      "name": "Lin Dabei Uprising and Suppression in Yilan (1895)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "sourceEn": "https://tm.ncl.edu.tw/article?u=016_001_0000008683",
+  "translationType": "machine"
+}

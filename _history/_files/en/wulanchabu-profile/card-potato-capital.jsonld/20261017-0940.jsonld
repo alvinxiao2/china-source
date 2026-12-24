@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:card-potato-capital",
+  "name": "China's Potato Capital",
+  "alternateName": "中国薯都",
+  "description": "The potato is one of Ulanqab's main crops, with a long history of cultivation.The city's potato planting area has long remained at around 4 million mu, with total fresh potato output of 4.5 million tonnes, ranking first at the prefecture level nationwide; its planting area and output account for nearly one half of Inner Mongolia's.",
+  "text": [
+    "The city's potato planting area has long remained at around 4 million mu, with total fresh potato output of 4.5 million tonnes, ranking first at the prefecture level nationwide; its planting area and output account for nearly one half of Inner Mongolia's and about 6% of the country's average annual potato planting area and output.",
+    "In 2009 the China National Food Industry Association officially named Ulanqab \"China's Potato Capital\". In 2008 the Ministry of Agriculture certified the \"Ulanqab Potato\" geographical indication"
+  ],
+  "datePublished": "2025-02-11",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/csmp/25.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/25.html",
+  "documentTitle": "中国薯都",
+  "documentTitleEn": "China's Potato Capital",
+  "documentIssuers": [
+    "Information Center"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Information Center (\"中国薯都\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/25.html"
+}

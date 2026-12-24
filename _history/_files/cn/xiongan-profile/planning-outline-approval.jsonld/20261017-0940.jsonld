@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-profile:planning-outline-approval",
+  "name": "中共中央 国务院关于对《河北雄安新区规划纲要》的批复",
+  "alternateName": "Reply of the CPC Central Committee and the State Council on the Outline of the Hebei Xiongan New Area Plan",
+  "description": "2018年4月20日新华社受权发布。批复同意《河北雄安新区规划纲要》，明确设立河北雄安新区是继深圳经济特区和上海浦东新区之后又一具有全国意义的新区，是千年大计、国家大事。批复明确雄安新区实行组团式发展，形成“一主、五辅、多节点”的城乡空间布局；",
+  "text": [
+    "中共中央 国务院关于对《河北雄安新区规划纲要》的批复（2018年4月20日 新华社受权发布）",
+    "雄安新区作为北京非首都功能疏解集中承载地，与北京城市副中心形成北京新的两翼，有利于有效缓解北京“大城市病”；与以2022年北京冬奥会和冬残奥会为契机推进张北地区建设形成河北两翼。"
+  ],
+  "datePublished": "2018-04-20",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/2018-04/20/c_129855222.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2018-04/20/c_129855222.htm",
+  "documentTitle": "（受权发布）中共中央 国务院关于对《河北雄安新区规划纲要》的批复",
+  "documentTitleEn": "(Authorized Release) Reply of the CPC Central Committee and the State Council on the Outline of the Hebei Xiongan New Area Plan",
+  "documentIssuers": [
+    "中共中央",
+    "国务院"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中共中央、国务院（《（受权发布）中共中央 国务院关于对《河北雄安新区规划纲要》的批复》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/2018-04/20/c_129855222.htm"
+}

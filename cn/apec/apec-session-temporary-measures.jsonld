@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:apec:apec-session-temporary-measures",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13008811.html",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13008811.html",
+  "documentTitle": "市七届人大常委会第五十二次会议通过决定 为APEC会议筹备和举办工作提供法治保障",
+  "documentTitleEn": "Decision of the 52nd Session of the Standing Committee of the 7th Shenzhen Municipal People's Congress Providing Legal Safeguards for APEC Preparation and Hosting",
+  "documentIssuers": [
+    "深圳市人民代表大会常务委员会"
+  ],
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "retrievedAt": "2026-10-10",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "dateModified": "2026-10-10",
+  "datePublished": "2026-10-01",
+  "@type": "CreativeWork",
+  "name": "深圳市人民代表大会常务委员会关于授权市人民政府为保障亚太经合组织第三十三次领导人非正式会议筹备和举办工作规定临时性行政措施的决定",
+  "alternateName": "Decision Authorizing the Shenzhen Municipal Government to Adopt Temporary Administrative Measures for APEC 2026",
+  "description": "深圳市第七届人大常委会第五十二次会议（2026-09-30）通过，授权市政府在亚太经合组织第三十三次领导人非正式会议筹备和举办期间，就公共安全、城市管理、交通运输等方面规定临时性行政措施；自公布之日起施行，实施期限至2026-11-30。会议于2026-11-18至19在深圳举行。",
+  "text": [
+    "亚太经合组织第三十三次领导人非正式会议将于2026年11月18日至11月19日在广东省深圳市举行。为了保障会议筹备和举办工作，确保会议的顺利举行，特作出如下决定：",
+    "在会议筹备和举办期间，市人民政府可以按照依法、必要、适度、精准、科学的原则，在不与本市法规基本原则相违背的前提下，通过发布决定或者命令的形式，在公共安全、城市管理、交通运输等方面规定临时性行政措施。相关决定或者命令应当明确具体实施期限，及时向社会公布，并按照有关规定报市人民代表大会常务委员会备案。",
+    "本决定自公布之日起施行，实施期限至2026年11月30日。"
+  ],
+  "validFrom": "2026-09-30",
+  "validUntil": "2026-11-30",
+  "validUntil_basis": "本决定自公布之日起施行，实施期限至2026年11月30日",
+  "documentSection": "深圳市第七届人民代表大会常务委员会公告 第二四八号",
+  "attribution": "数据来源：深圳市人民代表大会常务委员会（门户网站转载《深圳特区报》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "会议日期 2026-11-18 至 11-19",
+      "anchor": "亚太经合组织第三十三次领导人非正式会议将于2026年11月18日至11月19日在深圳举行，这是深圳改革开放创新发展历史进程中一件具有里程碑意义的大事、喜事、盛事。"
+    },
+    {
+      "fact": "授权范围含交通运输临时性行政措施",
+      "anchor": "在公共安全、城市管理、交通运输等方面规定临时性行政措施。"
+    },
+    {
+      "fact": "实施期限至 2026-11-30",
+      "anchor": "本决定自公布之日起施行，实施期限至2026年11月30日。"
+    }
+  ],
+  "notes": [
+    "本件为法定授权文件，非具体管制措施；具体管制路段、时间由市政府另行发布决定或命令。",
+    "网页 信息提供日期 2026-10-01；人大常委会会议通过日 2026-09-30。"
+  ],
+  "datePublishedBasis": "page",
+  "verificationStatus": "unverified",
+  "keywords": [
+    "решение о временных мерах к АТЭС 2026",
+    "decisión sobre medidas temporales APEC 2026",
+    "قرار التدابير المؤقتة لأبيك 2026",
+    "Decision Authorizing the Shenzhen Municipal Government to Adopt Temporary Administrative Measures for APEC 2026"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13008811.html",
+      "name": "市七届人大常委会第五十二次会议通过决定 为APEC会议筹备和举办工作提供法治保障"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/apec-session-temporary-measures.jsonld",
+      "name": "深圳市人民代表大会常务委员会关于授权市人民政府为保障亚太经合组织第三十三次领导人非正式会议筹备和举办工作规定临时性行政措施的决定"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:taiwan-wulu-incident-1914",
+  "name": "Wulu Incident (1914)",
+  "description": "In January 1914, Inobe Yukiyoshi, head of the Taitung Prefecture police section, led a search force of Japanese policemen and Puyuma porters to the Wulu community in the upper Xinwulü River. Under the guise of peace talks and gifts, the force gathered Bunun residents for a meeting. The source states that while the Japanese officer was speaking, the porters suddenly attacked the people gathered in the house, killing 21 Bunun on the spot; the retreating force was then counterattacked by Wulu residents at the Xinwulü River.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Wulu Incident (1914)",
+      "item": {
+        "@type": "Event",
+        "name": "Wulu Incident (1914)",
+        "startDate": "1914年1月",
+        "location": {
+          "@type": "Place",
+          "name": "Wulu community, upper Xinwulü River, Taitung Prefecture (present-day Haiduan Township, Taitung County), Taiwan, China"
+        },
+        "description": "In January 1914, Inobe Yukiyoshi, head of the Taitung Prefecture police section, led a search force of Japanese policemen and Puyuma porters to the Wulu community in the upper Xinwulü River. Under the guise of peace talks and gifts, the force gathered Bunun residents for a meeting. The source states that while the Japanese officer was speaking, the porters suddenly attacked the people gathered in the house, killing 21 Bunun on the spot; the retreating force was then counterattacked by Wulu residents at the Xinwulü River.",
+        "casualtiesEn": "21 Bunun killed on the spot"
+      }
+    }
+  ],
+  "source": "https://aborgpedia.alcd.center/detail?id=11814",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-22",
+  "reviewByDate": "2027-06-20",
+  "documentTitle": "霧鹿事件",
+  "documentTitleEn": "Wulu Incident",
+  "documentIssuers": [
+    "National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples)"
+  ],
+  "retrievedAt": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "notes": [
+    "This entry uses the figure of 21 from the source's citation of Senoo Nao's account; the source also says that almost all those present were killed, but no separate figure is added."
+  ],
+  "evidence": [
+    {
+      "anchor": "1914年（大正3年）1月，以新武呂溪上游布農族重要大社「霧鹿社」（Bulbul）為核心，受邀前來談和、接受饋贈的布農族人遭日警搜查隊屠殺"
+    },
+    {
+      "anchor": "隔天召集數十名周邊地區族人集會，井野邊課長訓示之際，人伕隊忽然襲擊家屋內集合的群眾，當場有21名布農族人遭到殺害。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples), \"Wulu Incident\" (https://aborgpedia.alcd.center/detail?id=11814)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-12-22\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://aborgpedia.alcd.center/detail?id=11814",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://aborgpedia.alcd.center/detail?id=11814",
+      "name": "霧鹿事件"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-wulu-incident-1914.jsonld",
+      "name": "Wulu Incident (1914)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "sourceEn": "https://aborgpedia.alcd.center/detail?id=11814",
+  "translationType": "machine"
+}

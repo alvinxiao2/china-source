@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-industry:economic-census-5th-no7",
+  "name": "Ulanqab Seventh Communique of the Fifth National Economic Census - Units and Employees by Region",
+  "alternateName": "乌兰察布市第五次全国经济普查公报（第七号）——分区域单位和从业人员情况",
+  "description": "The Seventh Communique of the Fifth National Economic Census released by the Ulanqab Municipal Bureau of Statistics on April 28, 2025, on the theme of units and employees by region.The body of this page only provides an attachment download entry; no body text is present, and the specific data are subject to the attachment.",
+  "source": "https://www.wulanchabu.gov.cn/tjgb1/1812967.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.wulanchabu.gov.cn/tjgb1/1812967.html",
+  "documentTitle": "乌兰察布市第五次全国经济普查公报（第七号）——分区域单位和从业人员情况",
+  "documentTitleEn": "Ulanqab Seventh Communique of the Fifth National Economic Census - Units and Employees by Region",
+  "documentIssuers": [
+    "乌兰察布市统计局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 乌兰察布市统计局 (\"乌兰察布市第五次全国经济普查公报（第七号）——分区域单位和从业人员情况\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "汇总口径，非企业名册 —— 普查公报为分区域单位数与从业人员数汇总，不含企业名称。",
+    "本页正文为附件下载页，未见正文文字；具体数据以附件为准。"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/tjgb1/1812967.html",
+  "datePublishedBasis": "not-stated",
+  "evidence": [
+    {
+      "fact": "乌兰察布市第五次全国经济普查公报（第七号）",
+      "anchor": "乌兰察布市第五次全国经济普查公报（第七号）"
+    },
+    {
+      "fact": "——分区域单位和从业人员情况 - 统计公报 - 乌兰察布市人民政府",
+      "anchor": "——分区域单位和从业人员情况 - 统计公报 - 乌兰察布市人民政府"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/tjgb1/1812967.html",
+      "name": "乌兰察布市第五次全国经济普查公报（第七号）——分区域单位和从业人员情况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/economic-census-5th-no7.jsonld",
+      "name": "Ulanqab Seventh Communique of the Fifth National Economic Census - Units and Employees by Region"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

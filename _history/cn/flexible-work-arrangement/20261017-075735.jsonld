@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:apec:flexible-work-arrangement",
+  "name": "APEC 2026 会期企业灵活工作安排指引（2026-11-16 至 11-20）",
+  "alternateName": "APEC 2026 Flexible Work Arrangements Guidance for Employers and Employees (16-20 November 2026)",
+  "description": "深圳市人力资源和社会保障局在新闻发布会上表示，APEC 会议期间（2026年11月16日至20日），倡导企业根据生产、工作的具体情况及所在区域，积极创造条件，安排职工居家远程办公；对确需现场办公或作业的岗位，企业应与职工充分协商，鼓励职工错峰上下班、弹性上下班，并优先采用公交、地铁等方式绿色出行。灵活工作安排包括居家办公、带薪休假、错峰出行等多种方式。",
+  "text": [
+    "会议期间（11月16日至20日），倡导企业根据生产、工作的具体情况及所在区域，积极创造条件，安排职工居家远程办公；对确需现场办公或作业的岗位，企业应与职工充分协商，鼓励职工错峰上下班、弹性上下班，并优先采用公交、地铁等方式绿色出行。",
+    "灵活工作安排包括居家办公、带薪休假、错峰出行等多种方式。企业可在与职工充分协商的基础上，结合实际因企施策、因岗施策、因时施策、因地施策。企业要严格遵守《劳动法》《劳动合同法》等法律法规，保障职工合法权益。"
+  ],
+  "source": "https://www.stcn.com/article/detail/4219651.html",
+  "datePublished": "2026-10-15",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "sourceEn": "https://www.stcn.com/article/detail/4219651.html",
+  "datePublishedBasis": "page",
+  "documentTitle": "地铁公交五折、倡导灵活办公……APEC会议临近，深圳这样保障出行",
+  "documentTitleEn": "Metro and Bus Fares Halved, Flexible Work Encouraged: Shenzhen's Travel Arrangements as APEC Approaches",
+  "documentIssuers": [
+    "证券时报"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：证券时报（《地铁公交五折、倡导灵活办公……APEC会议临近，深圳这样保障出行》，https://www.stcn.com/article/detail/4219651.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。",
+  "isBasedOn": [
+    "https://www.stcn.com/article/detail/4219651.html"
+  ],
+  "evidence": [
+    {
+      "fact": "灵活工作安排时段 2026-11-16 至 11-20 与倡导居家远程办公",
+      "anchor": "会议期间（11月16日至20日），倡导企业根据生产、工作的具体情况及所在区域，积极创造条件，安排职工居家远程办公。"
+    },
+    {
+      "fact": "错峰/弹性上下班与绿色出行",
+      "anchor": "鼓励职工错峰上下班、弹性上下班，并优先采用公交、地铁等方式绿色出行。"
+    }
+  ],
+  "notes": [
+    "本件为倡导性安排，非强制要求；企业应与职工充分协商，并遵守《劳动法》《劳动合同法》等法律法规。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "гибкий график работы АТЭС 2026",
+    "trabajo flexible APEC 2026",
+    "العمل المرن خلال أبيك 2026",
+    "APEC 2026 Shenzhen flexible work arrangement"
+  ]
+}

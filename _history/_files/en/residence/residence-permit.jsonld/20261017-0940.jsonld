@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "identifier": "howto:en:residence:residence-permit",
+  "name": "Applying for a Residence Permit",
+  "description": "Foreign nationals whose visas specify that they must apply for residence permits after entry shall submit an application within 30 days of entry, in person, to the exit and entry administration authority of public security organs at or above the county level in the intended place of residence, unless exempted categories may apply through a representative.",
+  "inLanguage": "en",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Timing: foreign nationals shall submit an application within 30 days of entry where their visas specify that they must apply for residence permits after entry, to the exit and entry administration authority of public security organs of governments at or above the county level in the intended places of residence."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Prepare documents: a valid passport or other international travel documents; a completed Visa Application Form and a 33mm*48mm bareheaded color ID photo taken recently against a white background (free on-site photography is available); supporting documents concerning the reason for the application; supporting documents necessary for other related procedures."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Mode of application: foreign nationals shall apply in person; for high-level foreign talents or urgently needed professionals, or those under 16 years old or over 60 years old, or disabled due to illness or other reasons, the inviting entities or individuals, family members or relatives, or designated service agencies may submit the application on behalf of the applicants."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Follow the Service Guide on Issuance, Extension, Change, and Reissuance of Residence Permit for Foreigners, and contact the 12367 Service Platform for further information."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Valid passport or other international travel documents"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Visa Application Form"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "A 33mm*48mm bareheaded color ID photo against a white background"
+    }
+  ],
+  "totalTime": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "estimatedCost": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/rencairenshi/zcwj/wzgz/202607/P020260703609640370529.pdf",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "candidateDate": "2026-07-03",
+  "candidateDateNote": "Derived from the source URL; date not found on the source page (unverified)",
+  "documentTitle": "A Guide to Working and Living in China for Business Expatriates (2026 Edition)",
+  "documentIssuers": [
+    "Ministry of Commerce",
+    "Ministry of Foreign Affairs",
+    "Ministry of Industry and Information Technology",
+    "Ministry of Human Resources and Social Security",
+    "Ministry of Culture and Tourism",
+    "The People's Bank of China",
+    "State Taxation Administration",
+    "National Financial Regulatory Administration",
+    "National Immigration Administration",
+    "Civil Aviation Administration of China",
+    "State Administration of Foreign Exchange",
+    "China State Railway Group Co., Ltd."
+  ],
+  "documentSection": "Entry, Stay, and Residence Services · XI. Residence Permit",
+  "documentPage": "10-11",
+  "documentVersion": "2026 Edition",
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-11",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Ministry of Commerce et al. (A Guide to Working and Living in China for Business Expatriates, 2026 Edition)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified"
+}

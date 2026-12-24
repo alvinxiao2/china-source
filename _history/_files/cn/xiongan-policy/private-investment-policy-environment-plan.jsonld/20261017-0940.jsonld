@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-policy:private-investment-policy-environment-plan",
+  "name": "关于进一步完善民间投资政策环境的实施方案",
+  "alternateName": "Implementation Plan on Further Improving the Policy Environment for Private Investment",
+  "description": "雄安新区改革发展局2026年4月20日发布。方案立足雄安新区“两个并重”“三个并举”阶段性特征，着力构建“系统完备、公平透明、便利高效、服务优质”的民间投资政策环境体系。",
+  "text": [
+    "关于进一步完善民间投资政策环境的实施方案（雄安新区改革发展局 2026-04-20）",
+    "1.建立新区级民间投资项目库。对符合国家“十五五”规划109项重大工程、雄安新区产业导向的优质项目，纳入新区年度重点项目清单。"
+  ],
+  "datePublished": "2026-04-20",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/20260420/b9ea13c735204987b7b54f379496aa24/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260420/b9ea13c735204987b7b54f379496aa24/c.html",
+  "documentTitle": "关于进一步完善民间投资政策环境的实施方案",
+  "documentTitleEn": "Implementation Plan on Further Improving the Policy Environment for Private Investment",
+  "documentIssuers": [
+    "河北雄安新区改革发展局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：河北雄安新区改革发展局（《关于进一步完善民间投资政策环境的实施方案》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260420/b9ea13c735204987b7b54f379496aa24/c.html"
+}

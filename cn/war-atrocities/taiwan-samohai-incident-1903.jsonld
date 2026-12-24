@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:taiwan-samohai-incident-1903",
+  "name": "阿猴沙莫海社事件",
+  "description": "1903年5月至6月间，日本政府组织警部以下官吏560人之警察队，分3次搜索攻击阿猴厅北方排湾族拉瓦尔群沙莫海（青山）、督亚（大社）、安巴卡等3社，烧毁聚落家屋、驱赶族人，并杀死反抗之族人7名。日本警察亦有6名战死，另有庄民2名战死、5名受伤。",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "阿猴沙莫海社事件",
+      "item": {
+        "@type": "Event",
+        "name": "阿猴沙莫海社事件",
+        "startDate": "1903年5月-6月",
+        "location": {
+          "@type": "Place",
+          "name": "中国台湾地区阿猴厅沙莫海、督亚、安巴卡等社（今屏东县）"
+        },
+        "description": "1903年5月至6月间，日本政府组织警部以下官吏560人之警察队，分3次搜索攻击阿猴厅北方排湾族拉瓦尔群沙莫海（青山）、督亚（大社）、安巴卡等3社，烧毁聚落家屋、驱赶族人，并杀死反抗之族人7名。日本警察亦有6名战死，另有庄民2名战死、5名受伤。",
+        "casualties": "杀死反抗之族人7名"
+      }
+    }
+  ],
+  "source": "https://aborgpedia.alcd.center/detail?id=11841",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-22",
+  "reviewByDate": "2027-06-20",
+  "documentTitle": "阿猴沙莫海社事件",
+  "documentTitleEn": "Samohai Community Incident",
+  "documentIssuers": [
+    "國立政治大學（臺灣原住民族事典，教育部版權所有）"
+  ],
+  "retrievedAt": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "notes": [
+    "本件只把源文所记被日本警察杀死的7名族人列为被害数字；日方与庄民伤亡另在 description 中照录，不混入台人死难数。"
+  ],
+  "evidence": [
+    {
+      "anchor": "阿猴沙莫海社事件指1903年（明治36年）5-6月間，日本軍警聯合庄民3次攻擊排灣族拉瓦爾群沙莫海（青山）、督亞（大社）、安巴卡等3社族人"
+    },
+    {
+      "anchor": "分3次搜索攻擊前述排灣族拉瓦爾群各社，燒毀聚落內之家屋，驅趕族人，並殺死反抗之族人7名"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：國立政治大學（臺灣原住民族事典，教育部版權所有）《阿猴沙莫海社事件》（https://aborgpedia.alcd.center/detail?id=11841）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-12-22\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://aborgpedia.alcd.center/detail?id=11841",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://aborgpedia.alcd.center/detail?id=11841",
+      "name": "阿猴沙莫海社事件"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-samohai-incident-1903.jsonld",
+      "name": "阿猴沙莫海社事件"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

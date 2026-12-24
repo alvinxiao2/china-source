@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-profile:card-food-safety-demo",
+  "name": "国家食品安全示范城市",
+  "alternateName": "National Food Safety Demonstration City",
+  "description": "“国家食品安全示范城市”是国内城市食品安全治理水平的最高荣誉。2023年11月28日，国务院食安办在北京举行第三批“国家食品安全示范城市”授牌仪式，乌兰察布市被授予“国家食品安全示范城市”称号，为此次36个正式命名城市之一。乌兰察布自2016年启动创建工作，不断完善食品安全治理体系。",
+  "text": [
+    "“国家食品安全示范城市”是城市文明程度、民生关怀和治理能力的重要标志，是国内城市食品安全治理水平的最高荣誉。"
+  ],
+  "datePublished": "2025-02-11",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/csmp/1462173.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/1462173.html",
+  "documentTitle": "国家食品安全示范城市",
+  "documentTitleEn": "National Food Safety Demonstration City",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《国家食品安全示范城市》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "2023年11月28日",
+      "anchor": "2023年11月28日"
+    },
+    {
+      "fact": "国务院食安办在北京举行第三批“国家食品安全示范城市”授牌",
+      "anchor": "国务院食安办在北京举行第三批“国家食品安全示范城市”授牌仪式"
+    },
+    {
+      "fact": "为此次36个正式命名城市之一",
+      "anchor": "为此次36个正式命名城市之一"
+    },
+    {
+      "fact": "不断完善食品安全治理体系",
+      "anchor": "不断完善食品安全治理体系"
+    }
+  ],
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/1462173.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/csmp/1462173.html",
+      "name": "国家食品安全示范城市"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-food-safety-demo.jsonld",
+      "name": "国家食品安全示范城市"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

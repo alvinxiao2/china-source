@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-street:fuyong",
+  "name": "Fuyong Subdistrict Office, Bao'an District, Shenzhen",
+  "alternateName": "深圳市宝安区福永街道办事处",
+  "description": "Fuyong Subdistrict Office, Bao'an District, Shenzhen is a dispatched organ of the Bao'an District People's Government of Shenzhen. Office address: No. 303 Fuyong Avenue, Fuyong Subdistrict, Bao'an District, Shenzhen. Office hours: 9:00-12:00, 14:00-18:00. Telephone: 0755-29446529. Area, communities, population and establishment date are not stated on an official profile page and are unavailable.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Fuyong Subdistrict Office, Bao'an District, Shenzhen",
+    "telephone": "0755-29446529",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 303 Fuyong Avenue, Fuyong Subdistrict, Bao'an District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Establishment",
+      "value": "Not available (not stated on the official page)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Area",
+      "value": "Not available (not stated on the official page)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Communities",
+      "value": "Not available (not stated on the official page)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Population",
+      "value": "Not available (not stated on the official page)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Telephone",
+      "value": "0755-29446529"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "9:00-12:00, 14:00-18:00"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Bus",
+      "value": "Not available (not stated on the official page)"
+    }
+  ],
+  "url": "https://www.baoan.gov.cn/bafyjd/gkmlpt/index",
+  "source": "https://www.baoan.gov.cn/bafyjd/gkmlpt/index",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.baoan.gov.cn/bafyjd/gkmlpt/index",
+  "documentTitle": "福永街道办事处政府信息公开平台",
+  "documentTitleEn": "Government Information Disclosure Platform of Fuyong Subdistrict Office",
+  "documentIssuers": [
+    "深圳市宝安区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: 深圳市宝安区人民政府办公室 (《福永街道办事处政府信息公开平台》, https://www.baoan.gov.cn/bafyjd/gkmlpt/index)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "No official \"Government Agencies > Subdistrict Offices\" profile page was found for this subdistrict; the institution name, office address and working hours are taken from official information disclosure pages and subdistrict duty information published on Shenzhen government portals, and the telephone is taken from the official information disclosure platform footer, all transcribed verbatim. Area, communities and population are not stated there and are marked as not available.",
+    "The English rendering of the source document title is a faithful composition of the official unit name and the established rendering of the platform label; it has no official English original and is pending confirmation (待核)."
+  ],
+  "isBasedOn": "https://www.baoan.gov.cn/bafyjd/gkmlpt/index",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.baoan.gov.cn/bafyjd/gkmlpt/index",
+      "name": "福永街道办事处政府信息公开平台"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-street/fuyong.jsonld",
+      "name": "Fuyong Subdistrict Office, Bao'an District, Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

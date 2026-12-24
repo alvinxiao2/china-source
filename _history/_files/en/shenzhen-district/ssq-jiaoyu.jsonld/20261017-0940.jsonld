@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:ssq-jiaoyu",
+  "name": "Education Services of the Shenzhen-Shanwei Special Cooperation Zone",
+  "alternateName": "深圳市深汕特别合作区教育服务",
+  "description": "Education services in the Shenzhen-Shanwei Special Cooperation Zone cover compulsory education enrolment, teacher recruitment and education policies.Notices (verbatim from the source page): Guidelines for Compulsory Education Enrolment in the Autumn of 2026; Recruitment Announcement for Retired Teachers under the 2026 'Silver Age Plan'; Announcement on the Introduction of Basic Education Talent (First Batch) in 2026.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Party and Government Office of the Shenzhen-Shanwei Special Cooperation Zone"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Notices",
+      "value": "Guidelines for Compulsory Education Enrolment in the Autumn of 2026; Recruitment Announcement for Retired Teachers under the 2026 'Silver Age Plan'; Announcement on the Introduction of Basic Education Talent (First Batch) in 2026"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Admission method",
+      "value": "Points-based admission for public compulsory-education schools (trial), 100 points total, with basic and bonus categories"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Scoring items",
+      "value": "Household registration, family housing, social insurance contributions, years of work in the Zone"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Policies and regulations",
+      "value": "Guangdong Guide to AI Application in Basic Education; Shenzhen measures for academic proficiency examinations in PE and health subjects; Shenzhen measures for continuing education credits of primary, secondary and kindergarten teachers, with policy interpretations"
+    }
+  ],
+  "source": "https://www.szss.gov.cn/sstbhzq/cs/jyfw/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szss.gov.cn/sstbhzq/cs/jyfw/",
+  "documentTitle": "教育服务_深汕网",
+  "documentTitleEn": "Education Services - Shenshan Net",
+  "documentIssuers": [
+    "Party and Government Office of the Shenzhen-Shanwei Special Cooperation Zone"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Party and Government Office of the Shenzhen-Shanwei Special Cooperation Zone ('教育服务_深汕网' https://www.szss.gov.cn/sstbhzq/cs/jyfw/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Notice and policy titles are rendered verbatim from the source page; the points-based admission rules are taken from the official trial measures."
+  ],
+  "isBasedOn": "https://www.szss.gov.cn/sstbhzq/cs/jyfw/",
+  "datePublishedBasis": "not-stated"
+}

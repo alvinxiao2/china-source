@@ -1,0 +1,187 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:apec:apec-huanggang-port-reopening",
+  "name": "重建后的皇岗口岸开通运行（24小时通关 / 合作查验一次放行）",
+  "alternateName": "Reconstructed Huanggang Port Opens: 24-Hour Clearance and One-Stop Cooperative Inspection",
+  "description": "深圳市人民政府口岸办公室与香港特别行政区政府保安局2026年10月9日联合公告：皇岗口岸于2026年10月12日上午6时30分正式开通运行，为旅客和客运车辆提供24小时通关服务，同时暂停往来深圳皇岗口岸临时旅检楼和香港落马洲管制站的旅检服务。重建后口岸设计日通关流量20万人次，预计高峰日可承载30万人次；设134条“合作查验”自助通道和68个传统人工柜台，采用“合作查验、一次放行”模式，旅客排队一次、出示一次证件，约20秒完成港深两地出入境手续，整体通关时间由约30分钟缩短至约5分钟。",
+  "text": [
+    "开通时间：2026年10月12日上午6时30分；依据为深圳市口岸办与香港特区政府保安局2026年10月9日联合公告。",
+    "服务范围：为旅客和客运车辆提供24小时通关服务；原深圳皇岗口岸临时旅检楼与香港落马洲管制站的旅检服务同步暂停。",
+    "设计能力：日通关流量20万人次，预计高峰日可承载30万人次；开通初期预计每日至少10万人次出入境。",
+    "查验设施：134条“合作查验”自助通道、68个传统人工柜台；采用“合作查验、一次放行”模式。",
+    "通关时效：旅客排队一次、出示一次证件，约20秒完成港深两地出入境手续；整体通关时间由约30分钟缩短至约5分钟。",
+    "车辆通关：新口岸最高可处理1.5万辆次/日；司机可使用联合一站式车道一次完成两地查验，随车乘客到随车人员查验大厅办理。",
+    "香港侧接驳：运输署安排7条专营巴士线、6条专线小巴线及5条24小时短途跨境巴士路线接驳口岸。"
+  ],
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "第一步：确认口岸与开放时间",
+      "text": "皇岗口岸自 2026 年 10 月 12 日上午 6 时 30 分起正式开通运行，为旅客和客运车辆提供 24 小时通关服务；原深圳皇岗口岸临时旅检楼与香港落马洲管制站的旅检服务同步暂停。",
+      "evidence": [
+        {
+          "@type": "PropertyValue",
+          "name": "深圳市口岸办、香港特区政府保安局 2026-10-09 联合公告（zh 原文）",
+          "value": "重建后的皇岗口岸将于10月12日上午6时30分正式开通，为旅客及客运车辆提供24小时通关服务"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "第二步：备齐出入境证件",
+      "text": "旅客须持本人有效出入境证件；具体证件要求按内地与香港出入境管理规定执行，本件不替代边检机关的现场查验标准。",
+      "evidence": [
+        {
+          "@type": "PropertyValue",
+          "name": "整理者综合（无原文锚点）",
+          "value": "第 2 步证件要求为通行规则整理，非公告单句；以边检机关现场要求为准。"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "第三步：走“合作查验、一次放行”通道",
+      "text": "口岸设 134 条“合作查验”自助通道和 68 个传统人工柜台；旅客排队一次、出示一次证件，约 20 秒完成港深两地出入境手续，整体通关时间由约 30 分钟缩短至约 5 分钟。",
+      "evidence": [
+        {
+          "@type": "PropertyValue",
+          "name": "联合公告（zh 原文）",
+          "value": "口岸设有134条合作查验自助通道及68个传统人工柜台"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "联合公告（zh 原文）",
+          "value": "整体通关时间将由原来约30分钟缩短至约5分钟"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "第四步：车辆通关走联合一站式车道",
+      "text": "新口岸最高可处理 1.5 万辆次/日；司机可使用联合一站式车道一次完成两地查验，随车乘客到随车人员查验大厅办理。",
+      "evidence": [
+        {
+          "@type": "PropertyValue",
+          "name": "联合公告（zh 原文）",
+          "value": "新口岸最高可处理1.5万辆次"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "第五步：香港侧接驳",
+      "text": "香港运输署安排 7 条专营巴士线、6 条专线小巴线及 5 条 24 小时短途跨境巴士路线接驳口岸。",
+      "evidence": [
+        {
+          "@type": "PropertyValue",
+          "name": "联合公告（zh 原文）",
+          "value": "香港运输署已安排7条专营巴士线、6条专线小巴线及5条24小时短途跨境巴士路线接驳口岸"
+        }
+      ]
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "有效出入境证件"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "“合作查验”自助通道 / 人工柜台"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "联合一站式车道（车辆）"
+    }
+  ],
+  "totalTime": "旅客整体通关约 5 分钟（原约 30 分钟）；高峰排队时间以现场为准",
+  "estimatedCost": "口岸通关不收费；交通接驳费用按运营方票价执行",
+  "source": "https://www.sfccn.com/2026/10-9/0MMDE0NzNfMjI2MzY0MQ.html",
+  "datePublished": "2026-10-09",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2026-11-17",
+  "reviewIntervalDays": 30,
+  "documentTitle": "南方财经：皇岗口岸10月12日正式开通，日通关能力提至20万人次",
+  "documentTitleEn": "Southern Finance: Huanggang Port Officially Opens on 12 October, with Daily Clearance Capacity Raised to 200,000",
+  "documentIssuers": [
+    "南方财经全媒体集团"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南方财经全媒体集团（《南方财经：皇岗口岸10月12日正式开通，日通关能力提至20万人次》，https://www.sfccn.com/2026/10-9/0MMDE0NzNfMjI2MzY0MQ.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.sfccn.com/2026/10-9/0MMDE0NzNfMjI2MzY0MQ.html"
+  ],
+  "evidence": [
+    {
+      "fact": "10月12日6时30分正式开通、24小时通关",
+      "anchor": "重建后的皇岗口岸将于10月12日上午6时30分正式开通，为旅客及客运车辆提供24小时通关服务"
+    },
+    {
+      "fact": "设计日处理旅客能力20万人次",
+      "anchor": "新口岸设计日处理旅客能力为20万人次"
+    },
+    {
+      "fact": "新口岸最高可处理1.5万辆次",
+      "anchor": "新口岸最高可处理1.5万辆次"
+    },
+    {
+      "fact": "134条合作查验自助通道及68个传统人工柜台",
+      "anchor": "口岸设有134条合作查验自助通道及68个传统人工柜台"
+    },
+    {
+      "fact": "整体通关时间由约30分钟缩短至约5分钟",
+      "anchor": "整体通关时间将由原来约30分钟缩短至约5分钟"
+    },
+    {
+      "fact": "7条专营巴士、6条专线小巴及5条24小时短途跨境巴士接驳",
+      "anchor": "香港运输署已安排7条专营巴士线、6条专线小巴线及5条24小时短途跨境巴士路线接驳口岸"
+    }
+  ],
+  "notes": [
+    "本件与 APEC 的关系为会前通关能力提升；口岸日常通关安排以口岸办、边检最新公告为准。",
+    "车辆通行能力与香港侧接驳数据取自2026-10-09香港特区政府记者会及南方财经报道。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "Хуанган пункт пропуска АТЭС 2026",
+    "puerto Huanggang APEC 2026",
+    "معبر هوانغانغ أبيك 2026",
+    "Huanggang Port APEC 2026 24-hour clearance"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sfccn.com/2026/10-9/0MMDE0NzNfMjI2MzY0MQ.html",
+      "name": "南方财经：皇岗口岸10月12日正式开通，日通关能力提至20万人次"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/apec-huanggang-port-reopening.jsonld",
+      "name": "重建后的皇岗口岸开通运行（24小时通关 / 合作查验一次放行）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-policy:meteorology-quality-interpretation",
+  "name": "Policy Interpretation of the \"Work Measures for Promoting the High-Quality Development of Meteorology in Ulanqab City\"",
+  "alternateName": "关于《乌兰察布市推进气象高质量发展的工作措施》的政策解读",
+  "description": "Published by Ulanqab Municipal People's Government in August 2022 as the policy interpretation of the Work Measures for Promoting the High-Quality Development of Meteorology in Ulanqab City. The interpretation introduces the drafting background, process and framework: the Measures were drafted in accordance with the Opinions of Inner Mongolia Autonomous Region People's Government on Promoting the High-Quality Development of Meteorology (Nei Zheng Fa [2021] No. 16), and consist of three parts — overall requirements, main tasks and organization and implementation. The main tasks cover seven systems and 21 key tasks, including meteorological disaster prevention, ecological civilization meteorological support services, modern agriculture and animal husbandry meteorological services, and weather modification.",
+  "text": [
+    "Policy Interpretation of the \"Work Measures for Promoting the High-Quality Development of Meteorology in Ulanqab City\" (Ulanqab Municipal People's Government, August 13, 2022)",
+    "The Work Measures of Ulanqab Municipal People's Government on Promoting the High-Quality Development of Meteorology consist of three parts: overall requirements, main tasks and organization and implementation."
+  ],
+  "datePublished": "2022-08-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/zcjd/50214.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zcjd/50214.html",
+  "documentTitle": "关于《乌兰察布市推进气象高质量发展的工作措施》的政策解读",
+  "documentTitleEn": "Policy Interpretation of the \"Work Measures for Promoting the High-Quality Development of Meteorology in Ulanqab City\"",
+  "documentIssuers": [
+    "Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Ulanqab Municipal People's Government (\"关于《乌兰察布市推进气象高质量发展的工作措施》的政策解读\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/zcjd/50214.html",
+  "evidence": [
+    {
+      "fact": "为深入贯彻落实 习近平总书记对气象工作的重要指示精神",
+      "anchor": "为深入贯彻落实 习近平总书记对气象工作的重要指示精神 ，根据《内蒙古自治区人民政府关于推进气象事业高质量发展的意见》（内政发 ﹝ 2021 ﹞ 16号）文件精神，按照市政府有关领导批示要求，乌兰察布市气象局结合我市气象工作实际，起草了 《乌兰察布市人民政府关于推进气象事业高质量发展的工作措施》 。"
+    },
+    {
+      "fact": "二、起草过程 《内蒙古自治区人民政府关于推进气象事业高质量发展的意见》（内政发 ﹝ 2021 ﹞ 16号）文件正式印发后",
+      "anchor": "二、起草过程 《内蒙古自治区人民政府关于推进气象事业高质量发展的意见》（内政发 ﹝ 2021 ﹞ 16号）文件正式印发后，乌兰察布市政府有关领导批办建议，由市气象局牵头，会同市发改、农牧、乡村振兴、林草、自然资源、生态环境、财政、人社等部门和旗县市区按照《意见》要求制定我市工作方案，明确工作措施，抓好组织落实。"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/zcjd/50214.html",
+      "name": "关于《乌兰察布市推进气象高质量发展的工作措施》的政策解读"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-policy/meteorology-quality-interpretation.jsonld",
+      "name": "Policy Interpretation of the \"Work Measures for Promoting the High-Quality Development of Meteorology in Ulanqab City\""
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,247 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:guangming-human-resources-bureau",
+  "name": "深圳市光明区人力资源局",
+  "description": "深圳市光明区人力资源局是深圳市光明区政府主管人力资源的工作部门，负责综合管理人力资源及其市场、促进人力资源合理流动和有效配置，完善劳动关系协调机制并组织实施劳动监察、劳动人事争议仲裁，负责促进就业创业、建立就业援助制度与公共就业创业服务体系。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市光明区人力资源局",
+    "telephone": "0755-88211835",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市光明区光明街道光明大街408号",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "办公地址",
+      "value": "深圳市光明区光明街道光明大街408号"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公时间",
+      "value": "周一至周五 上午9:00-12:00、下午2:00-6:00（国家法定节假日除外）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "劳动工作咨询服务热线",
+      "value": "0755-88211835；rzjbgs@szgm.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "就业创业政策咨询电话",
+      "value": "0755-21389050"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "就业创业补贴资金专项整治举报电话",
+      "value": "0755-88211348；rzjjyk@szgm.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "劳动人事争议仲裁院立案窗口电话",
+      "value": "0755-23421880"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "领导班子",
+      "value": "陈思凯（局长）、麦炯光（副局长）、刘小强（副局长）、黄利娥（副局长）、彭松华（二级调研员）、吴海中（人力资源服务中心主任）、练秀雁（四级调研员）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "内设机构",
+      "value": "办公室（法制科）、就业促进科、人力资源配置科、人力资源市场科、劳动管理科、劳动人事争议仲裁院、人力资源服务中心"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/index",
+  "source": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12275/post_12275169.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12275/post_12275169.html",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市光明区人力资源局（《深圳市光明区人力资源局机构信息》 https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12275/post_12275169.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "关于发布2026年深圳技能大赛—光明区第六届职业技能竞赛仪器仪表制造工（通用传感器装配调试与综合性能检测）职业技能竞赛工作方案的通知",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/13/13010/post_13010268.html",
+      "datePublished": "2026-10-08"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "光明区人力资源局关于依法取得劳务派遣经营许可（含备案）单位的公示",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/13/13006/post_13006021.html",
+      "datePublished": "2026-09-30"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "光明区人力资源局关于依法取得人力资源服务许可（含备案）单位的公示",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/13/13006/post_13006030.html",
+      "datePublished": "2026-09-30"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "光明区人力资源局关于依法登记备案和被纳入经营异常的民办职业培训机构名单的公示",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/13/13006/post_13006047.html",
+      "datePublished": "2026-09-30"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "关于2026年深圳技能大赛—光明区第六届职业技能竞赛增材制造设备操作员（精密3D打印成型设备操作）职业技能竞赛报名及赛事延期的通知",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/13/13003/post_13003374.html",
+      "datePublished": "2026-09-29"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "深圳市光明区人力资源局关于开展2026年度光明区“卓越工程师”申报和评选工作的通知",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12997/post_12997053.html",
+      "datePublished": "2026-09-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "关于深光劳人仲（凤凰）案〔2026〕730号赖泽钦诉深圳佳兴洁净技术有限公司的应诉、开庭公告",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994196.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "关于深光劳人仲（凤凰）案〔2026〕750号贺琦诉深圳市勇升汽车租赁有限公司的应诉、开庭公告",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994206.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "关于深光劳人仲（凤凰）案〔2026〕752号邓小平诉深圳市铄石科技有限公司的应诉、开庭公告",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994208.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "关于深光劳人仲（公明）案〔2025〕918号夏期坤诉深圳市益丰鑫科技有限公司的仲裁裁决公告",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994210.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "关于深光劳人仲（公明）案〔2026〕529号支丹丹诉深圳市启越教育文化发展有限公司的应诉、开庭公告",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994214.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "关于深光劳人仲（光明）案〔2026〕273号常琛诉惠州市芸鹿科技有限公司的仲裁裁决公告",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994218.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "关于深光劳人仲（马田）案〔2026〕550号易大平诉深圳爱德喜科技有限公司的仲裁决定公告",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994220.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "关于深光劳人仲（马田）案〔2026〕642号赵泽龙诉深圳市正德仓储物流有限公司的仲裁裁决公告",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994248.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "关于深光劳人仲（马田）案〔2026〕648号胡水强诉深圳市普特斯科技有限公司的仲裁裁决公告",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994250.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "关于深光劳人仲（马田）案〔2026〕668号廖特诉深圳市光明区荆楚渔虾饭馆（个体工商户）的仲裁裁决公告",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994253.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "关于深光劳人仲（马田）案〔2026〕669号吴锦诉深圳市光明区荆楚渔虾饭馆（个体工商户）的仲裁裁决公告",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994255.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "关于深光劳人仲（马田）案〔2026〕670号刘海艳诉深圳市光明区荆楚渔虾饭馆（个体工商户）的仲裁裁决公告",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994259.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "关于深光劳人仲（马田）案〔2026〕671号王燕青诉深圳市丹德瑞电气有限公司的仲裁裁决公告",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994263.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "关于深光劳人仲（马田）案〔2026〕824号戴东云诉深圳市宏雅装饰工程有限公司的应诉、开庭公告",
+      "url": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12994/post_12994267.html",
+      "datePublished": "2026-09-22"
+    }
+  ],
+  "notes": [
+    "机构名称、办公地址、办公时间、联系方式、机构职责、内设机构与领导班子取自该局官网机构职责（含机构设置、机构领导）及机构信息页，逐字转写。"
+  ],
+  "alternateName": "Human Resources Bureau of Guangming District, Shenzhen",
+  "documentTitle": "深圳市光明区人力资源局机构信息",
+  "documentTitleEn": "Organisational Information of the Human Resources Bureau of Guangming District",
+  "isBasedOn": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12275/post_12275169.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szgm.gov.cn/gmrlzyj/gkmlpt/content/12/12275/post_12275169.html",
+      "name": "深圳市光明区人力资源局机构信息"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/guangming-human-resources-bureau.jsonld",
+      "name": "深圳市光明区人力资源局"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

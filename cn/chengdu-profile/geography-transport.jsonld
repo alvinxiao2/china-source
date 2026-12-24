@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:chengdu-profile:geography-transport",
+  "name": "地理与交通",
+  "alternateName": "Geography and Transport",
+  "description": "以举办成都大运会为契机，成都加快构建综合立体交通网络，正由内陆腹地走向开放前沿。天府国际机场已建成投用，成都成为中国内地第三个拥有双国际机场的城市。成都开通国际（地区）航线131条，进出川的高速铁路、高速公路大通道达42条。四川获批设立领事机构23家，成都成为继上海、广州之后的领馆第三城，与220多个国家（地区）建立经贸联系，在川外资企业达5300余家，世界500强企业有377家。",
+  "text": [
+    "我们特别以举办这次大运会为契机，加快构建综合立体交通网络，正由内陆腹地走向开放前沿。",
+    "我们已建成投用天府国际机场，成都已经成为中国内地第三个拥有双国际机场的城市。",
+    "开通国际（地区）航线131条，进出川的高速铁路、高速公路大通道已经达42条。",
+    "四川获批设立领事机构23家，成都成为继上海、广州之后的领馆第三城，与220多个国家（地区）建立了经贸联系，在川外资企业达5300余家，世界500强企业有377家。"
+  ],
+  "datePublished": "2023-04-19",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.gov.cn/lianbo/2023-04/19/content_5752260.htm",
+  "sourceEn": "https://www.gov.cn/lianbo/2023-04/19/content_5752260.htm",
+  "isBasedOn": "https://www.gov.cn/lianbo/2023-04/19/content_5752260.htm",
+  "documentTitle": "国务院新闻办就成都大运会筹办情况举行发布会__中国政府网",
+  "documentTitleEn": "State Council Information Office Holds Press Conference on Preparations for the Chengdu World University Games — Chinese Government Website (国务院新闻办就成都大运会筹办情况举行发布会)",
+  "documentIssuers": [
+    "国务院新闻办公室"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：国务院新闻办公室（《国务院新闻办就成都大运会筹办情况举行发布会__中国政府网》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.gov.cn/lianbo/2023-04/19/content_5752260.htm",
+      "name": "国务院新闻办就成都大运会筹办情况举行发布会__中国政府网"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chengdu-profile/geography-transport.jsonld",
+      "name": "地理与交通"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

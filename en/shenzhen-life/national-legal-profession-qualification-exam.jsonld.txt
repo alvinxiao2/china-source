@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-life:national-legal-profession-qualification-exam",
+  "name": "National Unified Legal Profession Qualification Examination (Shenzhen Justice Bureau Topic)",
+  "alternateName": "国家统一法律职业资格考试",
+  "description": "The \"National Unified Legal Profession Qualification Examination\" topic of the Shenzhen Municipal Justice Bureau provides two service guides - the transfer of legal profession qualification archives and the handling of a legal profession qualification certificate - and gathers the latest examination notices, policies and regulations, and business Q&A.；Guide to Handling the Transfer of Legal Profession Qualification Archives：Where a person who has obtained a legal profession qualification needs to transfer the archives due to a change of workplace or residence, the justice bureau of the destination prefecture-level city accepts the application; the applicant logs in to the Ministry of Justice government service platform (https://zwfw.12348.gov.cn/zheng/login), registers and enters the legal profession qualification management system, clicks \"qualification archive transfer\", fills in the information truthfully and submits it; after verification by the destination justice department (bureau) a \"Legal Profession Qualification Archive Transfer Letter\" is generated, and after the transferring justice bureau confirms the information a \"Legal Profession Qualification Archive Transfer-out Letter\" is generated, which the applicant may download and print. Holders of a Class A qualification, and holders of a Class B qualification who obtain the corresponding professional academic qualification and upload their graduation certificate, may apply for nationwide transfer; Class C is in principle not transferable. Archive transfer applies only to cross-province (region, municipality) moves, with a completion time limit of five working days.；Guide to Handling the Legal Profession Qualification Certificate：During the annual legal profession qualification application period, the applicant applies to the justice bureau where the qualification archives are kept to reissue the \"Legal Profession Qualification Certificate\"; the applicant logs in to the Ministry of Justice government service platform, registers and enters the management system, clicks \"certificate handling\", fills in the information truthfully and submits it, then submits on site the original and a copy of the resident identity card, three photographs on the same negative as used for the examination registration and other materials (if only the filing page of a new-version certificate or the original of an old-version certificate is lost, the main page of the new-version certificate or the copy of the old-version certificate must be returned); after the certificate is printed, the relevant justice bureau notifies the applicant to collect it in person.；Latest notices：Including the Notice of the Shenzhen Municipal Justice Bureau on Issuing the Legal Profession Qualification Certificates to Persons Who Passed the 2025 National Unified Legal Profession Qualification Examination (2026 fresh graduates) and the announcement that the 2026 Examination Outline will be published soon.；Policies and regulations：Including the Measures for the Administration of Legal Profession Qualifications, the Measures for Handling Disciplinary Violations in the National Unified Legal Profession Qualification Examination, the Working Rules and the Invigilation Rules for the Examination, and the Measures for the Administration of Taiwan Residents Who Have Obtained National Legal Profession Qualifications Practising as Lawyers in the Mainland.；Business Q&A：Including Q&A on the \"old persons under the old rules\" requirement for educational and academic qualifications, and on the treatment of previous examination results.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Shenzhen Municipal Justice Bureau",
+    "telephone": "0755-82019607"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Examination enquiry telephone",
+      "value": "0755-82019607"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Examination email",
+      "value": "szfk@sf.sz.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Archive transfer time limit",
+      "value": "Five working days"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Handling platform",
+      "value": "Ministry of Justice government service platform (https://zwfw.12348.gov.cn/zheng/login)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Archive transfer accepting authority",
+      "value": "The justice bureau of the destination prefecture-level city"
+    }
+  ],
+  "numberOfItems": 0,
+  "hasPart": [],
+  "source": "https://sf.sz.gov.cn/ztzl/gjtyflzyzgks/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://sf.sz.gov.cn/ztzl/gjtyflzyzgks/index.html",
+  "documentTitle": "国家统一法律职业资格考试",
+  "documentTitleEn": "National Unified Legal Profession Qualification Examination",
+  "documentIssuers": [
+    "Shenzhen Municipal Justice Bureau"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Justice Bureau (\"国家统一法律职业资格考试\" https://sf.sz.gov.cn/ztzl/gjtyflzyzgks/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The key points of the two service guides (transfer conditions, accepting authority, procedure, requirements and time limit; certificate application time, authority, procedure and materials) are taken from the \"National Unified Legal Profession Qualification Examination\" page of the Shenzhen Municipal Justice Bureau (https://sf.sz.gov.cn/ztzl/gjtyflzyzgks/index.html) and transcribed verbatim.",
+    "The source page marks no publication or update date."
+  ],
+  "isBasedOn": "https://sf.sz.gov.cn/ztzl/gjtyflzyzgks/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://sf.sz.gov.cn/ztzl/gjtyflzyzgks/index.html",
+      "name": "国家统一法律职业资格考试"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-life/national-legal-profession-qualification-exam.jsonld",
+      "name": "National Unified Legal Profession Qualification Examination (Shenzhen Justice Bureau Topic)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

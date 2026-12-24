@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:shenzhen-industry:enterprise-inclusion-statistics-guide",
+  "name": "2025年企业入库纳统指南（深圳市统计局）",
+  "description": "深圳市统计局发布的“2025年企业入库纳统指南”。规上企业是对达到一定规模、资质或限额的法人单位的统称，具体包括：规模以上工业、有资质的建筑业、限额以上批发和零售业、限额以上住宿和餐饮业、有开发经营活动的全部房地产开发经营业、规模以上服务业以及5000万元以上在建项目法人单位。",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "判断所属行业与入库条件：工业为年主营业务收入2000万元及以上的工业法人单位或个体工商户；建筑业为有总承包和专业承包资质的建筑业法人单位；批发业为年主营业务收入2000万元及以上；零售业为年主营业务收入500万元及以上；住宿业、餐饮业为年主营业务收入200万元及以上。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "准备共同材料：营业执照（证书）。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "准备分行业材料：如工业需截至申报期最近1个月加盖单位公章（或财务专用章）的《利润表》复印件，加盖税务部门和单位公章的《增值税纳税申报表》《增值税纳税申报表附列资料（表一）》，企业生产经营场地入口的实地照片（需有企业名称的挂牌）及生产加工现场的设备照片等。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "按统计机构要求补充资料：除列明材料外，统计机构可根据具体情况要求企业提供其他补充资料。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "营业执照（证书）"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "《利润表》"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "《增值税纳税申报表》及附列资料（表一）"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "生产经营场地与设备照片"
+    }
+  ],
+  "totalTime": "官方原文未列明，建议以官方平台实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以官方平台实时信息为准",
+  "source": "https://tjj.sz.gov.cn/ztzl/zt/2025nqyrkntzn/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "dataYear": 2025,
+  "sourceEn": "https://tjj.sz.gov.cn/ztzl/zt/2025nqyrkntzn/index.html",
+  "documentTitle": "2025年企业入库纳统指南 - 深圳市统计局网站",
+  "documentTitleEn": "2025 Guide for Enterprise Inclusion in Statistical Reporting - Website of the Shenzhen Municipal Bureau of Statistics",
+  "documentIssuers": [
+    "深圳市统计局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市统计局（《2025年企业入库纳统指南 - 深圳市统计局网站》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页为市统计局专题页（“什么是规上企业？”“规上企业入库有什么意义？”“企业的入库条件和材料”）。",
+    "源页未列 totalTime / estimatedCost，故不填。",
+    "step 依源页“企业的入库条件和材料”表转写（工业/建筑业/批发业/零售业/住宿业/餐饮业），未增补源页以外的信息。"
+  ],
+  "isBasedOn": "https://tjj.sz.gov.cn/ztzl/zt/2025nqyrkntzn/index.html",
+  "datePublishedBasis": "not-stated"
+}

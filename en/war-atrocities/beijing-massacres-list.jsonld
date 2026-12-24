@@ -1,0 +1,214 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:beijing-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Beijing (Partial List)",
+  "description": "Massacres in the Beijing area listed in the article \"Complete Record of Atrocities of the Japanese Invading Army (VII): Beijing\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 8 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for the Beijing area.",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Chaoheguan Massacre, Miyun",
+      "item": {
+        "@type": "Event",
+        "name": "Chaoheguan Massacre, Miyun",
+        "startDate": "1933年4月14日",
+        "location": {
+          "@type": "Place",
+          "name": "Chaoheguan Village, Miyun County (now Miyun District, Beijing)"
+        },
+        "description": "At dawn on 14 April 1933 more than 100 troops of the Japanese 8th Division holding the Great Wall at Gubeikou attacked Chaoheguan village in reprisal, herding villagers under four locust trees and bayoneting them one by one: four of five in Jia Deming's family died, three in Zuo Yingkui's family were killed, and Li Fa survived four bayonet wounds. On 16 April the troops returned and killed more with grenades. In all 83 villagers were killed, 360 houses and more than 200 head of livestock burned.",
+        "casualtiesEn": "村民83人被杀，烧毁房屋360间，烧死牲畜200多头"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Jidetang Massacre, Daxing",
+      "item": {
+        "@type": "Event",
+        "name": "Jidetang Massacre, Daxing",
+        "startDate": "1937年7月27日-28日",
+        "location": {
+          "@type": "Place",
+          "name": "Jidetang, Tuanhe, Daxing County (now Daxing District, Beijing)"
+        },
+        "description": "On the afternoon of 27 July 1937 the Japanese 20th Division took Tuanhe and machine-gunned more than 200 disabled soldiers of the Twenty-ninth Army's workshop outside the north gate of the Tuanhe palace, killing them all. At dawn on 28 July the troops tied up 18 young farmers and villager Yu Zhijiu, took the 19 men to a melon field and bayoneted them one by one; the 18 farmers died on the spot and Yu survived with severe wounds.",
+        "casualtiesEn": "残废军人200余人被机枪杀死；18名农民被刺死，1人重伤幸存"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Xishan Massacre, Changping",
+      "item": {
+        "@type": "Event",
+        "name": "Xishan Massacre, Changping",
+        "startDate": "1937年8月18日-20日",
+        "location": {
+          "@type": "Place",
+          "name": "Liushigang, Mapaoquan and Hezijian villages, Changping County (now Changping District, Beijing)"
+        },
+        "description": "On 18 August 1937 Japanese troops began killing in Liushigang village in the Changping hills on the pretext of recovering lost rifles, killing 37 people and burning 440 houses that day; on 19 August they killed 43 in Mapaoquan; on 20 August they killed 13 in Hezijian. In three days 91 civilians were killed in four villages and more than 500 houses burned.",
+        "casualtiesEn": "四个村共残害无辜百姓91人，烧毁房屋500多间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Tuoli Massacre, Fangshan",
+      "item": {
+        "@type": "Event",
+        "name": "Tuoli Massacre, Fangshan",
+        "startDate": "1937年8月20日-9月17日",
+        "location": {
+          "@type": "Place",
+          "name": "Tuoli Village, Fangshan County (now Fangshan District, Beijing)"
+        },
+        "description": "On 20 August 1937 Japanese troops entered Tuoli village in Fangshan, killing three villagers at once and then hunting others. On 17 September they drove more than 100 males over ten from Yangtougou and nearby into a ravine west of Erzhan village, declared them Eighth Route Army or Twenty-ninth Army men after body searches and bayoneted them one by one; 18-year-old Zhang Runsheng survived by feigning death after three bayonet wounds. In all 110 villagers were killed.",
+        "casualtiesEn": "共杀害中国村民110人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Miliangtun Village Massacre, Fengtai",
+      "item": {
+        "@type": "Event",
+        "name": "Miliangtun Village Massacre, Fengtai",
+        "startDate": "1937年11月15日",
+        "location": {
+          "@type": "Place",
+          "name": "Miliangtun Village, Wanping County (now Fengtai District, Beijing)"
+        },
+        "description": "Before dawn on 15 November 1937 Japanese troops from Changxindian surrounded Miliangtun village in Fengtai and bayoneted villagers house by house. Ma Dianjia's father was stabbed to death by the kang, his pregnant mother was stabbed and her unborn child died, and several in the family were killed. In all 83 villagers were killed, the oldest 83 and the youngest seven, and 37 houses burned; 37 of the village's 50-odd households lost members.",
+        "casualtiesEn": "杀死村民83人，烧毁民房37间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Longbaoyu Massacre, Fangshan",
+      "item": {
+        "@type": "Event",
+        "name": "Longbaoyu Massacre, Fangshan",
+        "startDate": "1938年2月18日-8月13日",
+        "location": {
+          "@type": "Place",
+          "name": "Longbaoyu Village, Fangshan County (now Fangshan District, Beijing)"
+        },
+        "description": "On 18 February 1938 Japanese troops, helped by collaborators, coaxed villagers hiding in coal pits out of Longbaoyu and penned dozens in a courtyard at Xiaxinfang; next morning soldiers shot them in the temples, killing more than 30, while Li Zeng survived by feigning death. On 13 August the troops seized Li Xingwu and more than ten others and shot them at the same site. In all more than 40 villagers were killed and 124 houses burned.",
+        "casualtiesEn": "共杀死无辜村民40余人，烧毁房屋124间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Yongding River Massacre, Shijingshan",
+      "item": {
+        "@type": "Event",
+        "name": "Yongding River Massacre, Shijingshan",
+        "startDate": "1938年5月-6月",
+        "location": {
+          "@type": "Place",
+          "name": "Banks of the Yongding River at Shijingshan, Wanping County (now Shijingshan District, Beijing)"
+        },
+        "description": "In May-June 1938 Japanese troops brought more than 900 captured officers and men of Song Zheyuan's Twenty-ninth Army and the East Hebei security corps from the Lugouqiao front to the Shijingshan ironworks as labourers; a planned revolt was discovered. The next afternoon a squad took the prisoners to the Yongding River at the southern foot of Shijingshan, where a platoon commander picked out 16 men, bound them with wire and rope and pushed them to the bank; four or five broke free and were shot in the water, and the remaining prisoners were killed.",
+        "casualtiesEn": "被俘官兵900余名，16人被揪出后连同其余战俘遭杀害"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Yuzishan Massacre, Pinggu",
+      "item": {
+        "@type": "Event",
+        "name": "Yuzishan Massacre, Pinggu",
+        "startDate": "1938年-1942年",
+        "location": {
+          "@type": "Place",
+          "name": "Yuzishan Village, Pinggu County (now Pinggu District, Beijing)"
+        },
+        "description": "On 19 November 1941 the Japanese declared Yuzishan a no-man's land; at dawn on 22 November more than 200 troops entered the village and machine-gunned fleeing villagers, killing more than 60, and on 11 December they threw Wang De and three others into a fire. On the first morning of the lunar new year 1942, five to six hundred troops surrounded Yuzishan again, pushed seven elderly people including Guo Fuzhen's mother into a vegetable cellar and burned them alive, and killed the remaining adults and children with swords and bayonets. In the four years from 1938 the troops burned more than 2000 houses; more than 180 villagers were killed, ten households wiped out and 72 young women widowed.",
+        "casualtiesEn": "全村180多人被杀害，10户被杀绝，72名年轻妇女成寡妇"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45376.html",
+  "datePublished": "2017-02-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45376.html",
+  "documentTitle": "侵华日军暴行总实录（七）——北京",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (VII): Beijing",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "Entries follow the source's subheadings, 8 in total, all cases with their own subheading.",
+    "Old county names follow the source, with the present-day district noted (Miyun, Daxing, Changping, Fangshan and Pinggu then belonged to Hebei).",
+    "For the Yongding River case the source says more than 900 officers and men were captured, 16 were picked out and \"the remaining prisoners were all killed\", without an exact total; this is recorded as stated.",
+    "Scope is the present Beijing municipality and only the 8 cases in this article. The source is a reposted survey (sourceType=media), not an official archive."
+  ],
+  "evidence": [
+    {
+      "anchor": "这次惨案，有村民83人被杀，360间房屋被烧"
+    },
+    {
+      "anchor": "200余人全被杀死"
+    },
+    {
+      "anchor": "仅三天时间，日军在四个村就残害无辜百姓91人"
+    },
+    {
+      "anchor": "这次惨案日军共杀害中国村民110人"
+    },
+    {
+      "anchor": "这次屠杀共杀死村民83人"
+    },
+    {
+      "anchor": "日军在龙宝峪惨案中共杀死无辜村民40余人"
+    },
+    {
+      "anchor": "其余战俘均被杀害"
+    },
+    {
+      "anchor": "鱼子山村共有180多人被杀害"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Complete Record of Atrocities of the Japanese Invading Army (VII): Beijing\" (2017-02-13)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45376.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45376.html",
+      "name": "侵华日军暴行总实录（七）——北京"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/beijing-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Beijing (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

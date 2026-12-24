@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:lanzhou-tourism:getting-there",
+  "name": "兰州交通到达",
+  "alternateName": "Lanzhou Getting There",
+  "description": "兰州市政府工作报告载：中川国际机场三期建成投运，旅客吞吐量突破1700万人次；中兰客专、兰张三四线兰武段等开通运营，新增铁路里程150公里；外联内畅、立体多元、绿色智慧的现代化综合交通体系加快构建，城市循环更畅通、群众出行更便利。（数字口径：3）",
+  "text": [
+    "打好综合交通大会战，中川国际机场三期建成投运，旅客吞吐量突破1700万人次。",
+    "中兰客专、兰张三四线兰武段等开通运营，新增铁路里程150公里。"
+  ],
+  "datePublished": "2026-01-30",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://tzcjj.lanzhou.gov.cn/art/2026/1/30/art_264_1677058.html",
+  "sourceEn": "https://tzcjj.lanzhou.gov.cn/art/2026/1/30/art_264_1677058.html",
+  "isBasedOn": "https://tzcjj.lanzhou.gov.cn/art/2026/1/30/art_264_1677058.html",
+  "documentTitle": "兰州市人民政府工作报告（2025）（交通）",
+  "documentTitleEn": "Lanzhou Government Work Report (2025) (Transport)",
+  "documentIssuers": [
+    "兰州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：兰州市人民政府（《兰州市人民政府工作报告（2025）（交通）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tzcjj.lanzhou.gov.cn/art/2026/1/30/art_264_1677058.html",
+      "name": "兰州市人民政府工作报告（2025）（交通）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lanzhou-tourism/getting-there.jsonld",
+      "name": "兰州交通到达"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

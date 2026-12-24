@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-industry:erlianhot-logistics-hub",
+  "name": "投资乌兰察布 | 乌兰察布•二连浩特国家物流枢纽园区",
+  "alternateName": "Invest in Ulanqab - Ulanqab-Erenhot National Logistics Hub Park",
+  "description": "乌兰察布市投资促进局2026年4月1日发布的园区招商介绍。介绍称乌兰察布·二连浩特国家物流枢纽园区是内蒙古自治区唯一一家跨盟市开发区，2022年3月17日正式挂牌成立，园区总占地64.05平方公里，以俄蒙欧资源型产品进口和国内工业产品、农产品出口为重点。",
+  "text": [
+    "乌兰察布·二连浩特国家物流枢纽园区，是内蒙古自治区唯一一家跨盟市开发区，2022年3月17日正式挂牌成立。园区总占地64.05平方公里，以俄蒙欧资源型产品进口和国内工业产品、农产品出口为重点，集商贸服务、物流服务、落地加工产业服务为一体，构建三位一体综合交通体系（“铁路港+公路港+航空港”）+口岸功能+产业经济的“一园六区”发展格局。"
+  ],
+  "datePublished": "2026-04-01",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/cyyq/1893145.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/cyyq/1893145.html",
+  "documentTitle": "投资乌兰察布 | 乌兰察布•二连浩特国家物流枢纽园区",
+  "documentTitleEn": "Invest in Ulanqab - Ulanqab-Erenhot National Logistics Hub Park",
+  "documentIssuers": [
+    "市投资促进局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：市投资促进局（《投资乌兰察布 | 乌兰察布•二连浩特国家物流枢纽园区》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页含招商联系人及联系电话，本件不予收录；完整园区投资指南以附件形式提供下载。"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/cyyq/1893145.html"
+}

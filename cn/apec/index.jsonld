@@ -1,0 +1,335 @@
+{
+  "@context": "https://schema.org",
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "sourceLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:apec:apec2026-visitor-qa-first10",
+  "name": "APEC 2026 深圳 · 访客高频问答聚合页（第一批 10 问）",
+  "documentTitle": "APEC 2026 深圳 · 访客高频问答聚合页（第一批 10 问）",
+  "alternateName": "APEC 2026 Shenzhen - Visitor FAQ Collection (First Batch, 10 Questions)",
+  "description": "面向 APEC 2026 深圳会议期间来华外国访客的高频问答聚合页。第一批 10 问覆盖入境与商务旅行卡、支付、通信、交通；每问自带 2–3 句答案要点与适用时间范围，并以 @id 引用既有实体（不复制、不改写实体正文）。仅 JSON-LD，不生成 HTML。",
+  "about": {
+    "@type": "Event",
+    "name": "APEC 2026 深圳（第三十三次 APEC 领导人非正式会议）"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "url": "https://alvinxiao2.github.io/china-source/",
+    "name": "乾元 · 中国信源"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 10,
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "① 240 小时过境免签",
+        "description": "中国对美国、俄罗斯、英国等 57 国实施 240 小时（10 天）过境免签；相关国家人员持本人普通护照和确定日期及行程的联程客票，从中国过境前往第三国（地区），可从 24 个省份 65 个开放口岸中的任一口岸免签入境，在规定区域停留活动不超过 10 天。停留期间可旅游、商务、访问、探亲；工作、学习、新闻采访等须事先批准的活动仍应办妥签证。",
+        "dateChecked": "2026-10-10",
+        "applicability": "全国适用口岸；240 小时政策自 2024-12-17 全面放宽优化，2026-08-20 起适用国家增至 57 国。",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/visa/240h-transit.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "② 各国免签政策（单方面免签国家名单）",
+        "description": "中国对 50 国实施单方面免签；上述国家人员持普通护照来华经商、旅游观光、探亲访友、交流访问、过境，停留不超过 30 日可免签入境，停留时间自入境次日零时起算。名单含法国、德国、意大利、澳大利亚、新西兰、韩国、日本、巴西、阿根廷、加拿大、俄罗斯、英国等。",
+        "dateChecked": "2026-10-10",
+        "applicability": "名单整理截至 2026-02-17；政策可能随时调整。",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/visa/visa-free-entry.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "③ APEC 商务旅行卡申请",
+        "description": "APEC 商务旅行卡由外交部领事司归口，实行企业初审、地方外办复审、外交部领事司终审的三级审批；申请人须持有效中国护照、因业务经常前往 APEC 经济体、无刑事犯罪或被拒签记录。一次申办五年有效、多次入境、每次入境至少可停留 60 天。中国主管部门不受理外国人的申请，外国公民应向所属经济体主管部门申请。",
+        "dateChecked": "2026-10-10",
+        "applicability": "中国 2002 年加入，2003-12 起受理，2004-03 起颁卡；2023-06-19 起 34 个地方外办启用新系统。",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/apec/business-travel-card.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "name": "④ 商务旅行卡使用与专用通道",
+        "description": "持卡人凭申办时的有效护照和有效旅行卡，可出入其旅行卡已获批的经济体（以英文缩写标注在卡背面）；各经济体主要口岸均设 APEC 商务旅行卡专用通道，标识通常为 APEC Business Travel Card。该卡原则上仅限商务目的；澳大利亚、泰国、韩国、巴布亚新几内亚允许非商务目的。在未获批经济体及美、加过渡成员使用专用通道时，须按要求出示签证等文件。",
+        "dateChecked": "2026-10-10",
+        "applicability": "现行长期有效。最长停留：60 天（印度尼西亚、巴布亚新几内亚、菲律宾、新加坡）；90 天（澳大利亚、文莱、智利、日本、韩国、马来西亚、新西兰、秘鲁、俄罗斯、泰国、越南）；180 天（墨西哥）；其他经济体持卡人来华每次最长 60 天。",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/apec/business-travel-card-usage.jsonld"
+          },
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/apec/dedicated-channel.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "name": "⑤ 口岸便利措施（深圳）",
+        "description": "深圳市 2026 年发布优化口岸营商环境若干措施共 19 项，明确依托 APEC 第三十三次领导人非正式会议在深举办，设置 APEC 绿色通道、规范多语种标识、提升口岸外国人综合服务中心，并深化全域支付示范区建设，在口岸建设境外旅客支付服务中心（配备外币 ATM 和兑换设备、发布多语种指南），升级深圳 AI 城市旅行卡。",
+        "dateChecked": "2026-10-10",
+        "applicability": "2026 年；解读稿发布于 2026-08-07。",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/apec/port-business-environment-measures.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "name": "⑧ 外国银行卡绑定微信 / 支付宝",
+        "description": "外国访客可下载支付宝或微信并绑定境外银行卡在华移动支付。中国人民银行《在华支付指南》说明外籍来华人员可选择移动支付、银行卡、现金等方式；支付宝支持绑定 Visa、Mastercard、JCB、Diners Club、Discover 等，微信支付支持绑定 Visa、Mastercard 等主流境外卡。",
+        "dateChecked": "2026-10-10",
+        "applicability": "指南现行有效；微信、支付宝于 2023 年 7 月 20/21 日全面开放绑定境外卡。",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/payment/foreign-card-binding.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 7,
+        "name": "⑨ 银联与 Nihao China 类应用",
+        "description": "银联发布面向境外来华人士的一站式应用 Nihao China。银联称该应用支持银联外卡及 Visa、万事达等国际主流银行卡充值，出行服务覆盖全国 43 个重点城市地铁及 1760 个县域以上城市公交一码通行，并提供周边 ATM、外币兑换点导航与多语翻译。",
+        "dateChecked": "2026-10-10",
+        "applicability": "2025-12-19 发布。",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/apec/payment-convenience.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 8,
+        "name": "⑩ 口岸与服务点的外币兑换和支付服务",
+        "description": "深圳宝安国际机场 T3 航站楼内设多处货币兑换点（含 24 小时点位），可办理外币兑换。国家外汇管理局深圳市分局指导推出深圳外币兑换服务网点电子地图，便于查找全市外币兑换网点。",
+        "dateChecked": "2026-10-10",
+        "applicability": "现行；机场点位服务时间以官方页面为准。",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/payment/currency-exchange.jsonld"
+          },
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/payment/small-denomination-exchange.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "name": "⑬ SIM 卡与 eSIM",
+        "description": "中国内地手机卡实行实名制，外籍人士办理须本人持有效护照在运营商营业厅现场实名认证；深圳宝安国际机场 T3 设有面向外籍旅客的通信服务点（可现场办理或购买 SIM 卡）。eSIM 方面，中国内地运营商 eSIM 手机业务对境外旅客的办理尚无专门官方说明。",
+        "dateChecked": "2026-10-10",
+        "applicability": "现行。",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/connectivity/sim-card.jsonld"
+          }
+        ]
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "name": "⑮ 机场到市区",
+        "description": "深圳宝安国际机场（宝安区，T3 航站楼）到市区，可乘地铁 11 号线（机场线）在机场站直达福田方向市中心；另有出租车、网约车与机场快线巴士等方式。地铁为最常用且经济的接驳方式。",
+        "dateChecked": "2026-10-10",
+        "applicability": "现行。",
+        "about": [
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/transport/guide.jsonld"
+          },
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/transport/metro.jsonld"
+          },
+          {
+            "@id": "https://alvinxiao2.github.io/china-source/cn/transport/taxi.jsonld"
+          }
+        ]
+      }
+    ]
+  },
+  "hasPart": [
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/visa/240h-transit.jsonld",
+      "identifier": "policy:cn:visa:240h-transit",
+      "name": "240 小时过境免签",
+      "entityPath": "visa/240h-transit",
+      "sourceType": "official"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/visa/visa-free-entry.jsonld",
+      "identifier": "policy:cn:visa:visa-free-entry",
+      "name": "外国旅客免签来华政策（全面互免 / 单方面 / 区域性）",
+      "entityPath": "visa/visa-free-entry",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/business-travel-card.jsonld",
+      "identifier": "howto:cn:apec:business-travel-card",
+      "name": "深圳市企业人员申办APEC商务旅行卡（初审）",
+      "entityPath": "apec/business-travel-card",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/business-travel-card-usage.jsonld",
+      "identifier": "howto:cn:apec:business-travel-card-usage",
+      "name": "APEC商务旅行卡使用须知（停留天数 / 签证覆盖 / 适用范围 / 专用通道）",
+      "entityPath": "apec/business-travel-card-usage",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/dedicated-channel.jsonld",
+      "identifier": "howto:cn:apec:dedicated-channel",
+      "name": "APEC专用通道（深圳各口岸设置与使用要求）",
+      "entityPath": "apec/dedicated-channel",
+      "sourceType": "official"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/port-business-environment-measures.jsonld",
+      "identifier": "itemlist:cn:apec:port-business-environment-measures",
+      "name": "深圳市2026年优化口岸营商环境若干措施",
+      "entityPath": "apec/port-business-environment-measures",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/payment/foreign-card-binding.jsonld",
+      "identifier": "howto:cn:payment:foreign-card-binding",
+      "name": "境外银行卡绑定移动支付",
+      "entityPath": "payment/foreign-card-binding",
+      "sourceType": "official"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/payment-convenience.jsonld",
+      "identifier": "creativework:cn:apec:payment-convenience",
+      "name": "深圳构建多元支付生态（境外人士支付便利化）",
+      "entityPath": "apec/payment-convenience",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/payment/currency-exchange.jsonld",
+      "identifier": "howto:cn:payment:currency-exchange",
+      "name": "办理外汇兑换",
+      "entityPath": "payment/currency-exchange",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/payment/small-denomination-exchange.jsonld",
+      "identifier": "howto:cn:payment:small-denomination-exchange",
+      "name": "办理人民币零钞兑换",
+      "entityPath": "payment/small-denomination-exchange",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/connectivity/sim-card.jsonld",
+      "identifier": "howto:cn:connectivity:sim-card",
+      "name": "办理通信卡（手机 SIM 卡 / eSIM）",
+      "entityPath": "connectivity/sim-card",
+      "sourceType": "official"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/guide.jsonld",
+      "identifier": "collectionpage:cn:transport:guide",
+      "name": "深圳交通指南",
+      "entityPath": "transport/guide",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/metro.jsonld",
+      "identifier": "howto:cn:transport:metro",
+      "name": "乘坐地铁",
+      "entityPath": "transport/metro",
+      "sourceType": "official"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/taxi.jsonld",
+      "identifier": "howto:cn:transport:taxi",
+      "name": "乘坐巡游出租汽车",
+      "entityPath": "transport/taxi",
+      "sourceType": "official"
+    }
+  ],
+  "numberOfItems": 14,
+  "source": "https://www.apec2026.cn/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "dateModified": "2026-10-10",
+  "retrievedAt": "2026-10-10",
+  "attribution": "数据来源：各被引实体条目的官方来源（见各实体 @id 页面的 source 字段）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n本页为聚合页，非官方发布，以官方原文为准。\n\n本项目自产内容（结构化、整理、翻译）依 CC BY 4.0 授权；所引官方原文与摘录不纳入本授权，版权归原发布方。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "本件为 C · T4 首批 10 问答案块聚合页的 CollectionPage 本体（2026-10-10 新建）。",
+    "10 问答案要点取自 T4 答案块（APEC/T4-第一批10问-20261010），引用实体 hasPart 共 14 条：apec/ 5 条 + 跨分类 9 条。",
+    "只引用实体（@id），不复制、不改写实体正文。",
+    "数据缺口：被引实体 visa/240h-transit 的 description 记 55 国，本页答案要点依 T4 答案块记 57 国（2026-08-20 起）——待实体侧统一。",
+    "本页为自产聚合件，无单一外部来源页；其出处下放至各 hasPart[].@id 所引实体——逐一见各实体自身的 source 字段（本页只引用 @id，不复制、不改写实体正文）。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "keywords": [
+    "вопросы и ответы АТЭС 2026 Шэньчжэнь",
+    "preguntas frecuentes APEC 2026 Shenzhen",
+    "أسئلة وأجوبة أبيك 2026 شنتشن",
+    "APEC 2026 Shenzhen – Visitor FAQ Collection (First Batch, 10 Questions)"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "collectionpage:cn:apec:guide-2026"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.apec2026.cn/",
+      "name": "APEC 2026 深圳 · 访客高频问答聚合页（第一批 10 问）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/index.jsonld",
+      "name": "APEC 2026 深圳 · 访客高频问答聚合页（第一批 10 问）"
+    }
+  ],
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

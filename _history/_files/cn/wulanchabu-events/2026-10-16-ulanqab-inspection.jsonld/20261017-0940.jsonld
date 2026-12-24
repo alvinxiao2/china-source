@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "inLanguage": "zh-Hans",
+  "identifier": "newsarticle:cn:wulanchabu-events:2026-10-16-ulanqab-inspection",
+  "name": "习近平在内蒙古乌兰察布考察",
+  "alternateName": "Xi Jinping Inspects Ulanqab, Inner Mongolia",
+  "description": "2026年10月16日，中共中央总书记、国家主席、中央军委主席习近平在内蒙古自治区乌兰察布市考察，强调绿色发展是高质量发展的应有之义，要统筹高质量发展和高水平保护，坚持山水林田湖草沙一体化保护和系统治理，协同推进降碳、减污、扩绿、增长，坚定不移走生态优先、绿色发展之路。",
+  "text": [
+    "习近平来到黄旗海自然保护区，听取内蒙古自治区加强生态环境保护和当地推进黄旗海环境综合治理、生态系统修复等情况汇报。他强调，湿地保护贵在保持原生态，要坚持尊重自然、顺应自然、保护自然，全面实施湿地保护法，严守生态保护红线。对退化的湿地生态系统，要坚持自然恢复为主、人工干预为辅，科学合理加以修复。",
+    "习近平前往察哈尔高新技术开发区，在展示厅了解内蒙古自治区推进“东数西算”工程枢纽节点建设和绿色算力产业发展等情况。他指出，实施“东数西算”工程、构建全国一体化算力网，是党中央一项重要部署；要加强科学规划、要素支撑、安全保障，确保已建成项目高效运行。",
+    "他强调，算力网是国家规划建设的“六张网”之一，算力产业正处在加速发展阶段，前景广阔；希望大家认真落实高效、绿色、安全的要求，注重“算电协同”、“算水协同”，搞好算力中心项目建设和运营。"
+  ],
+  "keywords": [
+    "乌兰察布",
+    "东数西算",
+    "绿色算力",
+    "察哈尔高新技术开发区",
+    "黄旗海",
+    "生态保护"
+  ],
+  "about": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/chahar-hitech-zone.jsonld"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/east-data-west-computing-hub.jsonld"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/06-wulanchabu-computing.jsonld"
+    }
+  ],
+  "datePublished": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "dateChecked": "2026-10-16",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "source": "http://china.chinadaily.com.cn/a/202610/16/WS6ad1fc86e4b09a165c78fc3b.html",
+  "sourceEn": "http://china.chinadaily.com.cn/a/202610/16/WS6ad1fc86e4b09a165c78fc3b.html",
+  "isBasedOn": "http://china.chinadaily.com.cn/a/202610/16/WS6ad1fc86e4b09a165c78fc3b.html",
+  "documentTitle": "习近平在内蒙古乌兰察布考察",
+  "documentTitleEn": "Xi Jinping Inspects Ulanqab, Inner Mongolia",
+  "documentIssuers": [
+    "新华社"
+  ],
+  "retrievedAt": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "稿件来源：新华社（2026-10-16 电）· 央视新闻转发\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。",
+  "evidence": [
+    {
+      "fact": "绿色发展是高质量发展的应有之义（考察核心表述）",
+      "anchor": "绿色发展是高质量发展的应有之义，要统筹高质量发展和高水平保护，坚持山水林田湖草沙一体化保护和系统治理，协同推进降碳、减污、扩绿、增长，坚定不移走生态优先、绿色发展之路。"
+    },
+    {
+      "fact": "黄旗海湿地保护要求",
+      "anchor": "湿地保护贵在保持原生态。要坚持尊重自然、顺应自然、保护自然，全面实施湿地保护法，严守生态保护红线。"
+    },
+    {
+      "fact": "察哈尔高新技术开发区“东数西算”枢纽节点建设",
+      "anchor": "实施“东数西算”工程、构建全国一体化算力网，是党中央一项重要部署。要加强科学规划、要素支撑、安全保障，确保已建成项目高效运行。"
+    },
+    {
+      "fact": "算力网为“六张网”之一；注重“算电协同”“算水协同”",
+      "anchor": "算力网是国家规划建设的“六张网”之一，算力产业正处在加速发展阶段，前景广阔。希望大家认真落实高效、绿色、安全的要求，注重“算电协同”、“算水协同”，搞好算力中心项目建设和运营。"
+    }
+  ],
+  "notes": [
+    "本件为事件层首批条目，仅摘录官方报道要点，不含评论。"
+  ]
+}

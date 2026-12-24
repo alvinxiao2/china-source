@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-life:housing-fund-individual-account-video",
+  "name": "Guide to Handling Individual Housing Provident Fund Account Setup (Video)",
+  "alternateName": "住房公积金个人账户设立办理指南",
+  "description": "The video page \"Guide to Handling Individual Housing Provident Fund Account Setup\" published under the \"Information Disclosure — Video Highlights\" section of the Shenzhen Municipal Housing and Construction Bureau. Article source: Shenzhen Municipal Housing and Construction Bureau; publication time: 2026-06-16 10:28.",
+  "source": "https://zjj.sz.gov.cn/xxgk/video/content/post_12845731.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://zjj.sz.gov.cn/xxgk/video/content/post_12845731.html",
+  "documentTitle": "住房公积金个人账户设立办理指南",
+  "documentTitleEn": "Guide to Handling Individual Housing Provident Fund Account Setup",
+  "documentIssuers": [
+    "Shenzhen Municipal Housing and Construction Bureau"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Housing and Construction Bureau (\"Guide to Handling Individual Housing Provident Fund Account Setup\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The body of the source page is a video; the page text contains only the title, article source and publication time, with no text version of the handling steps (not found).",
+    "For the related text guide, see the \"How Units Deposit Housing Provident Fund\" page of the Shenzhen Municipal Housing and Construction Bureau (this batch, unit-housing-fund-deposit)."
+  ],
+  "isBasedOn": "https://zjj.sz.gov.cn/xxgk/video/content/post_12845731.html",
+  "datePublishedBasis": "not-stated"
+}

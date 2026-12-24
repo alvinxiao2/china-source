@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "inLanguage": "en",
+  "identifier": "website:en:apec:apec-official-website-apec2026-cn",
+  "name": "Official Website of APEC China 2026 (apec2026.cn)",
+  "alternateName": "2026 APEC「中国年」官方网站",
+  "description": "On 10 February 2026, alongside the first APEC Senior Officials' Meeting plenary in Guangzhou, the official website of APEC China 2026 (www.apec2026.cn) went live as the authoritative information hub for about 300 meetings and events across the year, offering bilingual services worldwide. Organised around the theme \"Building an Asia-Pacific Community to Prosper Together\" and the three priorities of openness, innovation and cooperation, the site features sections on meetings, documents, latest events and host cities, and provides registration and media services for delegates and journalists.",
+  "url": "https://www.apec2026.cn",
+  "about": {
+    "@type": "Thing",
+    "name": "APEC China 2026"
+  },
+  "text": [
+    "Launch: 10 February 2026, alongside the first APEC Senior Officials' Meeting plenary in Guangzhou.",
+    "Domain: www.apec2026.cn; bilingual; positioned as the authoritative hub for about 300 meetings and events during the year.",
+    "Sections: meetings, documents, latest events, host cities (including Shenzhen), and image and video libraries.",
+    "Delegate services: a registration section for accreditation; a media section for press materials and meeting schedules."
+  ],
+  "source": "https://www.ccpitsz.org.cn/mtbd/content/post_1655620.html",
+  "datePublished": "2026-02-10",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2026-11-17",
+  "reviewIntervalDays": 30,
+  "documentTitle": "Official Website of APEC China 2026 Goes Live as an Authoritative Information Platform for Asia-Pacific Cooperation",
+  "documentTitleEn": "Official Website of APEC China 2026 Goes Live as an Authoritative Information Platform for Asia-Pacific Cooperation",
+  "documentIssuers": [
+    "Shenzhen News Network (republished by CCPIT Shenzhen)"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Shenzhen News Network (republished by CCPIT Shenzhen)（《Official Website of APEC China 2026 Goes Live as an Authoritative Information Platform for Asia-Pacific Cooperation》，https://www.ccpitsz.org.cn/mtbd/content/post_1655620.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.ccpitsz.org.cn/mtbd/content/post_1655620.html"
+  ],
+  "evidence": [
+    {
+      "fact": "官网上线时间：2026-02-10，与第一次高官会全会同步",
+      "anchor": "2026年2月10日，2026年亚太经合组织（APEC）第一次高官会全会在广州举行。"
+    },
+    {
+      "fact": "官网域名 www.apec2026.cn，双语，服务全年约300场会议活动",
+      "anchor": "2026APEC“中国年”官方网站（www.apec2026.cn）正式上线，将作为全年约300场会议活动的权威信息枢纽，面向全球提供专业高效的双语服务。"
+    },
+    {
+      "fact": "设有“注册”“媒体资讯”板块：代表可完成注册认证，记者可获取素材与会议安排",
+      "anchor": "“注册”及“媒体资讯”等板块为与会各方提供清晰指引与便捷服务。"
+    },
+    {
+      "fact": "网站栏目：会议、文件、最新活动、会议主办城市、图片与视频资源库",
+      "anchor": "网站将作为全年会议活动的权威信息枢纽，设有“会议”“文件”“最新活动”等核心栏目"
+    }
+  ],
+  "notes": [
+    "This entry records the site's positioning, sections and registration/media channels only; it does not reproduce site content.",
+    "The site structure may change as the meeting year progresses."
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "APEC China 2026 official website",
+    "apec2026.cn registration",
+    "APEC 2026 media accreditation"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.ccpitsz.org.cn/mtbd/content/post_1655620.html",
+      "name": "Official Website of APEC China 2026 Goes Live as an Authoritative Information Platform for Asia-Pacific Cooperation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/apec-official-website-apec2026-cn.jsonld",
+      "name": "Official Website of APEC China 2026 (apec2026.cn)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

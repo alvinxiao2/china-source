@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:lhasa-foreigner-life:work-permit",
+  "name": "Application for a Foreigner Work Permit Notice",
+  "alternateName": "外国人工作许可通知申请",
+  "description": "For applying for the Notice of Work Permit for Foreigners of the People's Republic of China, the business consultation telephone is 0891-6838159 and the supervision and complaint telephone is 0891-6953000. The committed acceptance time limit is 5, and both the committed approval time limit and the statutory approval time limit are 20 working days. The place of handling is the Lhasa Three-Level Government Service Hall, namely the Individual Comprehensive Window on the 1st Floor and the Legal Person Comprehensive Window on the 2nd Floor of the Lhasa Three-Level Government Service Hall at No. 1 Naru Road, Chengguan District, Lhasa, Tibet Autonomous Region; summer handling hours are Monday to Friday, 9:30-13:00 in the morning and 15:30-18:30 in the afternoon (except holidays). The basic conditions for applicants are: at least 18 years of age, in good health, with no criminal record, with a definite employing unit in China, and with the professional skills or corresponding knowledge level necessary for the work.",
+  "text": [
+    "Business consultation telephone: 0891-6838159. Supervision and complaint telephone: 0891-6953000.",
+    "Committed acceptance time limit: 5. Committed approval time limit: 20 working days. Statutory approval time limit: 20 working days.",
+    "Place and hours of handling: Lhasa Three-Level Government Service Hall (Individual Comprehensive Window on the 1st Floor and Legal Person Comprehensive Window on the 2nd Floor, Lhasa Three-Level Government Service Hall, No. 1 Naru Road, Chengguan District, Lhasa, Tibet Autonomous Region). Summer: Monday to Friday, 9:30-13:00 in the morning and 15:30-18:30 in the afternoon (except holidays).",
+    "Basic conditions for applicants: at least 18 years of age, in good health, with no criminal record, with a definite employing unit in China, and with the professional skills or corresponding knowledge level necessary for the work;"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.xzzwfw.gov.cn/portal/bszn/view.shtml?serviceOid=bb597aae8c80348c018c812344e16b53",
+  "sourceEn": "https://www.xzzwfw.gov.cn/portal/bszn/view.shtml?serviceOid=bb597aae8c80348c018c812344e16b53",
+  "isBasedOn": "https://www.xzzwfw.gov.cn/portal/bszn/view.shtml?serviceOid=bb597aae8c80348c018c812344e16b53",
+  "documentTitle": "申请《中华人民共和国外国人工作许可通知》",
+  "documentTitleEn": "Applying for the Notice of Work Permit for Foreigners of the People's Republic of China",
+  "documentIssuers": [
+    "西藏自治区科学技术厅"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西藏自治区科学技术厅（《申请《中华人民共和国外国人工作许可通知》》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "西藏政务服务网办事指南，含拉萨本地办理大厅、窗口、咨询电话、承诺/法定审批时限与材料清单。20工作日＝20个工作日；受理5＝5个工作日；18周岁＝18周岁；6个月＝6个月。",
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xzzwfw.gov.cn/portal/bszn/view.shtml?serviceOid=bb597aae8c80348c018c812344e16b53",
+      "name": "申请《中华人民共和国外国人工作许可通知》"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-foreigner-life/work-permit.jsonld",
+      "name": "Application for a Foreigner Work Permit Notice"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "verificationStatus": "unverified",
+  "translationType": "machine"
+}

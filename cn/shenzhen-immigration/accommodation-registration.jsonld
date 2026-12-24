@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-immigration:accommodation-registration",
+  "name": "国家移民管理局关于全国推广网上办理外国人旅馆以外住宿登记的公告（2026年第7号）",
+  "description": "国家移民管理局 2026 年第 7 号公告（发布日期 2026-09-21）。依据《中华人民共和国出境入境管理法》第三十九条：外国人在中国境内旅馆住宿的，旅馆应当按旅馆业治安管理的有关规定为其办理住宿登记并向所在地公安机关报送信息；",
+  "text": [
+    "公告性质：国家移民管理局 2026 年第 7 号公告，发布日期 2026-09-21，来源：国家移民管理局。",
+    "法律依据（原文）：「根据《中华人民共和国出境入境管理法》第三十九条规定，外国人在中国境内旅馆住宿的，旅馆应当按照旅馆业治安管理的有关规定为其办理住宿登记，并向所在地公安机关报送外国人住宿登记信息；外国人在旅馆以外的其他住所居住或者住宿的，应当在入住后二十四小时内由本人或者留宿人，向居住地的公安机关办理登记。」",
+    "推广决定（原文）：「为进一步提升外国人在华生活便利度，方便在旅馆以外住宿的外国人办理住宿登记，结合前期试点情况，国家移民管理局决定自 2026 年 9 月 21 日起，在全国推广网上办理外国人旅馆以外住宿登记。」",
+    "线上渠道（原文）：「外国人本人或者留宿人可以通过国家移民管理局政务服务网站、「移民局12367」应用程序、「移民局12367」微信小程序或者支付宝小程序网上办理住宿登记。外国人前往居住地公安机关办理住宿登记的线下渠道继续保留。网上办理与到公安机关现场办理的住宿登记具有同等效力。」",
+    "署名（原文）：国家移民管理局，2026 年 9 月 21 日。"
+  ],
+  "source": "https://www.nia.gov.cn/n741440/n741542/c1806111/content.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://www.nia.gov.cn/n741440/n741542/c1806111/content.html",
+  "documentTitle": "国家移民管理局关于全国推广网上办理外国人旅馆以外住宿登记的公告（2026年第7号）",
+  "documentTitleEn": "Announcement of the National Immigration Administration on Nationwide Promotion of Online Processing of Accommodation Registration for Foreigners Staying Outside Hotels (No. 7 of 2026)",
+  "documentIssuers": [
+    "国家移民管理局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：国家移民管理局（《国家移民管理局关于全国推广网上办理外国人旅馆以外住宿登记的公告（2026年第7号）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "外国人在中国境内旅馆住宿的",
+      "anchor": "外国人在中国境内旅馆住宿的"
+    }
+  ],
+  "notes": [
+    "本方向涉及的 .gov.cn 站点均可通过 HTTPS 访问。",
+    "英文版同公告：https://en.nia.gov.cn/n147413/c237295/content.html （200，No. 7 of 2026）。英文版政策解读·住宿登记线上渠道：https://en.nia.gov.cn/n147418/n147463/c196956/content.html （200）。",
+    "如实记：深圳侧「境外人员临时住宿登记」首页链接指向 PNG 图片（https://msjw.ga.sz.gov.cn/hzhz/images/440300/jwrylszs/jwrylszspc.png ），**深圳侧该主题无 HTML 落点**；本主题以国家移民管理局公告为准。",
+    "「移民局12367」相关独立 .gov.cn 域名（www.nia12367.gov.cn / 12367.nia.gov.cn）实测无 DNS 记录、不存在 —— 不得编造其 URL。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nia.gov.cn/n741440/n741542/c1806111/content.html",
+      "name": "国家移民管理局关于全国推广网上办理外国人旅馆以外住宿登记的公告（2026年第7号）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/accommodation-registration.jsonld",
+      "name": "国家移民管理局关于全国推广网上办理外国人旅馆以外住宿登记的公告（2026年第7号）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

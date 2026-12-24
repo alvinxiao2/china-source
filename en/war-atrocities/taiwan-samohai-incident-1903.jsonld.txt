@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:taiwan-samohai-incident-1903",
+  "name": "Samohai Community Incident (1903)",
+  "description": "In May-June 1903, the Japanese government organized a police force of 560 officials and policemen and attacked the Paiwan communities of Samohai, Duya and Anbaka in northern Akau three times, burning houses, driving out residents and killing 7 members who resisted. The source also records 6 Japanese policemen killed, and 2 local villagers killed and 5 wounded.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Samohai Community Incident (1903)",
+      "item": {
+        "@type": "Event",
+        "name": "Samohai Community Incident (1903)",
+        "startDate": "1903年5月-6月",
+        "location": {
+          "@type": "Place",
+          "name": "Samohai, Duya and Anbaka communities, Akau Prefecture (present-day Pingtung County), Taiwan, China"
+        },
+        "description": "In May-June 1903, the Japanese government organized a police force of 560 officials and policemen and attacked the Paiwan communities of Samohai, Duya and Anbaka in northern Akau three times, burning houses, driving out residents and killing 7 members who resisted. The source also records 6 Japanese policemen killed, and 2 local villagers killed and 5 wounded.",
+        "casualtiesEn": "7 community members killed"
+      }
+    }
+  ],
+  "source": "https://aborgpedia.alcd.center/detail?id=11841",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-22",
+  "reviewByDate": "2027-06-20",
+  "documentTitle": "阿猴沙莫海社事件",
+  "documentTitleEn": "Samohai Community Incident",
+  "documentIssuers": [
+    "National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples)"
+  ],
+  "retrievedAt": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "notes": [
+    "The casualty figure records the 7 community members killed by Japanese police; Japanese and local villager casualties are separately reported in the description and not included in the victim figure."
+  ],
+  "evidence": [
+    {
+      "anchor": "阿猴沙莫海社事件指1903年（明治36年）5-6月間，日本軍警聯合庄民3次攻擊排灣族拉瓦爾群沙莫海（青山）、督亞（大社）、安巴卡等3社族人"
+    },
+    {
+      "anchor": "分3次搜索攻擊前述排灣族拉瓦爾群各社，燒毀聚落內之家屋，驅趕族人，並殺死反抗之族人7名"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples), \"Samohai Community Incident\" (https://aborgpedia.alcd.center/detail?id=11841)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-12-22\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://aborgpedia.alcd.center/detail?id=11841",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://aborgpedia.alcd.center/detail?id=11841",
+      "name": "阿猴沙莫海社事件"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-samohai-incident-1903.jsonld",
+      "name": "Samohai Community Incident (1903)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "sourceEn": "https://aborgpedia.alcd.center/detail?id=11841",
+  "translationType": "machine"
+}

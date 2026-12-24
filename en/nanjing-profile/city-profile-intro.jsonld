@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:nanjing-profile:city-profile-intro",
+  "name": "Nanjing Overview",
+  "alternateName": "南京市情概况",
+  "description": "According to the 'City Overview' page of the Nanjing municipal government, Nanjing, abbreviated as Ning, is the capital of Jiangsu Province, located in southwestern Jiangsu on the lower reaches of the Yangtze River. It extends from 31°14′ to 32°37′ north latitude and 118°22′ to 119°14′ east longitude, with a maximum east-west span of about 70 kilometres and a maximum north-south span of about 150 kilometres, covering 6,587.04 square kilometres. Nanjing is an important central city in eastern China, an international comprehensive transport hub, among the first batch of national historical and cultural cities, and a key national tourist city.",
+  "text": [
+    "Nanjing, abbreviated as Ning, is the capital of Jiangsu Province, located in southwestern Jiangsu on the lower reaches of the Yangtze River. It extends from 31°14′ to 32°37′ north latitude and 118°22′ to 119°14′ east longitude, with a maximum east-west span of about 70 kilometres and a maximum north-south span of about 150 kilometres; the city is long north to south and narrow east to west, covering 6,587.04 square kilometres.",
+    "Nanjing is an important central city in eastern China, a major national scientific and educational base, an international comprehensive transport hub, a megacity in the Yangtze River Delta and an important gateway radiating to and driving development in central and western China, as well as among the first batch of national historical and cultural cities and a key national tourist city."
+  ],
+  "datePublished": "2026-09-30",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nanjing.gov.cn/zzb/njgl/csgk/202609/t20260930_5920248.html",
+  "sourceEn": "https://www.nanjing.gov.cn/zzb/njgl/csgk/202609/t20260930_5920248.html",
+  "isBasedOn": "https://www.nanjing.gov.cn/zzb/njgl/csgk/202609/t20260930_5920248.html",
+  "documentTitle": "城市概况",
+  "documentTitleEn": "City Overview (Nanjing Municipal Government)",
+  "documentIssuers": [
+    "南京市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南京市人民政府（《城市概况》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nanjing.gov.cn/zzb/njgl/csgk/202609/t20260930_5920248.html",
+      "name": "城市概况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanjing-profile/city-profile-intro.jsonld",
+      "name": "Nanjing Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

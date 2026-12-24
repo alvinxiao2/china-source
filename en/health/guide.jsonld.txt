@@ -1,0 +1,173 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:health:guide",
+  "name": "Shenzhen Local Medical Guide",
+  "alternateName": "深圳本地就医指南",
+  "description": "Shenzhen Local Medical Guide,gathering hospital directory lookup,appointment booking,medical insurance services,vaccination,community health and emergency hotlines. The \"Public Institutions > Hospitals\" section of Shenzhen Government Online provides a hospital directory filterable by hospital name,district (Futian,Luohu,Yantian,Nanshan,Bao'an,Longgang,Longhua,Pingshan,Guangming,Dapeng New Area and Shenshan Special Cooperation Zone),level,grade and clinical departments;the International Medical Department of Shenzhen People's Hospital was inaugurated on 11 January 2026.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Shenzhen Municipal Health Commission"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Community health service centres",
+      "value": "945 citywide"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Appointment channels",
+      "value": "Jiankang Shenzhen mini-programme, Shenzhen Health Cloud official account, Jiankang Shenzhen App"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Medical insurance enquiry telephone",
+      "value": "12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "CDC consultation hotline",
+      "value": "0755-88812320"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Emergency numbers",
+      "value": "110 / 119 / 120"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "International healthcare",
+      "value": "International Medical Department of Shenzhen People's Hospital (inaugurated 11 January 2026)"
+    }
+  ],
+  "numberOfItems": 10,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/hospitals.jsonld",
+      "identifier": "creativework:en:health:hospitals",
+      "name": "Shenzhen Hospital Directory and Medical Institution Lookup (Including International Healthcare)",
+      "sourceType": "official",
+      "entityPath": "health/hospitals"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/appointment.jsonld",
+      "identifier": "creativework:en:health:appointment",
+      "name": "Appointment Booking in Shenzhen (Jiankang Shenzhen Platform)",
+      "sourceType": "official",
+      "entityPath": "health/appointment"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/medical-insurance.jsonld",
+      "identifier": "creativework:en:health:medical-insurance",
+      "name": "Shenzhen Medical Insurance Service Guides and Common Lookups",
+      "sourceType": "official",
+      "entityPath": "health/medical-insurance"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/vaccination.jsonld",
+      "identifier": "creativework:en:health:vaccination",
+      "name": "Guangdong Province National Immunization Programme Schedule (Shenzhen)",
+      "sourceType": "official",
+      "entityPath": "health/vaccination"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/community-health.jsonld",
+      "identifier": "creativework:en:health:community-health",
+      "name": "Shenzhen Community Health Service Centres and Public Health Services",
+      "sourceType": "official",
+      "entityPath": "health/community-health"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/safety/emergency-hotlines.jsonld",
+      "identifier": "creativework:en:safety:emergency-hotlines",
+      "name": "How to Get Help in Case of Emergencies (Hotlines)",
+      "sourceType": "official",
+      "entityPath": "safety/emergency-hotlines"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-emergency/emergency-hotlines-contact.jsonld",
+      "identifier": "creativework:en:shenzhen-emergency:emergency-hotlines-contact",
+      "name": "Contact Information of the Shenzhen Municipal Emergency Management Bureau (Reporting / Emergency Reporting / Enquiry Hotlines)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-emergency/emergency-hotlines-contact"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-emergency/foreigners-multilingual-service-guide.jsonld",
+      "identifier": "creativework:en:shenzhen-emergency:foreigners-multilingual-service-guide",
+      "name": "Shenzhen Releases an All-Media Guide to Convenience Services for Foreign Nationals",
+      "sourceType": "official",
+      "entityPath": "shenzhen-emergency/foreigners-multilingual-service-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-emergency/disaster-accident-emergency-handling-regulation.jsonld",
+      "identifier": "creativework:en:shenzhen-emergency:disaster-accident-emergency-handling-regulation",
+      "name": "Regulation of the Shenzhen Special Economic Zone on Emergency Handling of Disasters and Accidents",
+      "sourceType": "official",
+      "entityPath": "shenzhen-emergency/disaster-accident-emergency-handling-regulation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/shenzhen-foreigner-services.jsonld",
+      "identifier": "creativework:en:shenzhen-immigration:shenzhen-foreigner-services",
+      "name": "Shenzhen Foreigner Service Entrances (Online Appointment / Passport Loss / Birth Registration / Temporary Residence Registration)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/shenzhen-foreigner-services"
+    }
+  ],
+  "source": "https://wjw.sz.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://wjw.sz.gov.cn/",
+  "documentTitle": "深圳市卫生健康委员会",
+  "documentTitleEn": "Shenzhen Municipal Health Commission",
+  "documentIssuers": [
+    "Shenzhen Municipal Health Commission"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Health Commission (\"深圳市卫生健康委员会\" https://wjw.sz.gov.cn/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The healthcare entries (hospital directory/appointment booking/medical insurance/vaccination/community health/emergency and foreign-related services) are taken from the public pages of the Shenzhen Municipal Health Commission, the Shenzhen Municipal Healthcare Security Bureau and others and transcribed verbatim."
+  ],
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wjw.sz.gov.cn/",
+      "name": "深圳市卫生健康委员会"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/guide.jsonld",
+      "name": "Shenzhen Local Medical Guide"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,328 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:hebei-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Hebei (Partial List)",
+  "description": "Massacres in Hebei recorded in the article \"Atrocities of the Japanese Invading Army in Hebei\" on the War of Resistance memorial website, including every case for which the article states a date, place and death toll: 14 items. The article is a survey and its cases are illustrative, not a complete count; it also records nearly 500 incidents in which 10 or more civilians were killed and 67 in which 100 or more were killed over eight years, with more than 1.71 million direct casualties in the province.",
+  "numberOfItems": 14,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Zhengding Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Zhengding Massacre",
+        "startDate": "1937年10月8日",
+        "location": {
+          "@type": "Place",
+          "name": "Zhengding County, Hebei"
+        },
+        "description": "On 8 October 1937, Japanese troops massacred 1,506 civilians in Zhengding town and 13 nearby villages, seriously wounded 103, burned 106 houses and seized more than 80 head of livestock.",
+        "casualtiesEn": "死难1506人，重伤103人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Meihua Town Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Meihua Town Massacre",
+        "startDate": "1937年10月12日-15日",
+        "location": {
+          "@type": "Place",
+          "name": "Meihua Town, Gaocheng County, Hebei"
+        },
+        "description": "From 12 to 15 October 1937, Japanese troops killed 1,547 people in Meihua Town, Gaocheng County; 42 households were wiped out and more than 600 houses burned.",
+        "casualtiesEn": "死难1547人，42户被杀绝"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Cheng'an Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Cheng'an Massacre",
+        "startDate": "1937年10月-1939年初",
+        "location": {
+          "@type": "Place",
+          "name": "Cheng'an County, Hebei"
+        },
+        "description": "Between October 1937 and early 1939, Japanese troops twice blood-washed Cheng'an town and nearby villages, killing more than 5,300 civilians; 3,718 were killed inside the town, 22 households were wiped out and 1,200 houses burned.",
+        "casualtiesEn": "死难5300多人，城内3718人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Lujiazhuang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Lujiazhuang Massacre",
+        "startDate": "1939年初",
+        "location": {
+          "@type": "Place",
+          "name": "Lujiazhuang, Ji County, Hebei"
+        },
+        "description": "In early 1939, during the \"public order pacification\" campaign, more than 2,000 troops of the Japanese 110th Division killed 237 soldiers, militiamen and civilians in Lujiazhuang, Ji County, and burned more than 700 houses.",
+        "casualtiesEn": "死难237人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Feng'erzhuang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Feng'erzhuang Massacre",
+        "startDate": "1939年5月5日",
+        "location": {
+          "@type": "Place",
+          "name": "Feng'erzhuang, Hejian County, Hebei"
+        },
+        "description": "On 5 May 1939, Japanese troops killed 15 elderly villagers aged 50 to 60 in Feng'erzhuang, Hejian County.",
+        "casualtiesEn": "死难15名老人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Beiyanzhuang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Beiyanzhuang Massacre",
+        "startDate": "1940年2月5日",
+        "location": {
+          "@type": "Place",
+          "name": "Beiyanzhuang, Longyao County, Hebei"
+        },
+        "description": "On 5 February 1940, Japanese troops massacred 128 villagers in Beiyanzhuang, Longyao County.",
+        "casualtiesEn": "死难128人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Baita Village Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Baita Village Massacre",
+        "startDate": "1940年4月25日",
+        "location": {
+          "@type": "Place",
+          "name": "Baita Village, Boye County, Hebei"
+        },
+        "description": "On 25 April 1940, Japanese troops massacred 272 villagers in Baita Village, Boye County.",
+        "casualtiesEn": "死难272人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Panjiayu Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Panjiayu Massacre",
+        "startDate": "1941年1月",
+        "location": {
+          "@type": "Place",
+          "name": "Panjiayu, Fengrun County, Hebei"
+        },
+        "description": "In January 1941, Japanese troops carried out the Panjiayu massacre, killing 1,237 villagers and burning more than 1,100 houses.",
+        "casualtiesEn": "死难1237人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Beiye Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Beiye Massacre",
+        "startDate": "1941年5月",
+        "location": {
+          "@type": "Place",
+          "name": "Beiye Village, Quyang County, Hebei"
+        },
+        "description": "In May 1941, Japanese troops killed 147 cadres and villagers in Beiye Village, Quyang County, including 65 youths, children and infants under 18 and 78 women.",
+        "casualtiesEn": "死难147人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Beituan Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Beituan Massacre",
+        "startDate": "1942年5月27日",
+        "location": {
+          "@type": "Place",
+          "name": "Beituan Village, Ding County, Hebei"
+        },
+        "description": "On 27 May 1942, Japanese troops threw asphyxiating gas bombs into the tunnel where villagers of Beituan, Ding County, were hiding and blocked the entrances with burning straw, suffocating a large number of villagers; more than 800 were killed.",
+        "casualtiesEn": "死难800余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "\"No-Man's Land\" in Southern Jingxing",
+      "item": {
+        "@type": "Event",
+        "name": "\"No-Man's Land\" in Southern Jingxing",
+        "startDate": "1941年9月28日",
+        "location": {
+          "@type": "Place",
+          "name": "Eight villages including Shizhuang and Luzhuang, Jingxing County, Hebei"
+        },
+        "description": "On 28 September 1941, Japanese troops designated eight villages from Shizhuang to Luzhuang south of the Jingxing road as a \"no-man's land\", drove out more than 1,100 households, arrested more than 4,000 people, killed more than 350 and burned the villages; the fire burned for seven days and nights.",
+        "casualtiesEn": "杀害350多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Panjiadaizhuang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Panjiadaizhuang Massacre",
+        "startDate": "1942年12月5日",
+        "location": {
+          "@type": "Place",
+          "name": "Panjiadaizhuang, Luannan County, Hebei"
+        },
+        "description": "On 5 December 1942, Japanese troops seized dozens of children in Panjiadaizhuang, Luannan County, and dashed them against stone rollers; more than 30 young children were killed in this way. The source does not state a total death toll for the case.",
+        "casualtiesEn": "30多名幼童被摔死（源文未给总数）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Poisoning in She County",
+      "item": {
+        "@type": "Event",
+        "name": "Poisoning in She County",
+        "startDate": "1942年5月",
+        "location": {
+          "@type": "Place",
+          "name": "She County, Hebei"
+        },
+        "description": "In May 1942, during a \"mopping-up\" operation, the Japanese 222nd Regiment poisoned wells, cisterns and ponds in villages around She County, causing more than 200 poisonings, more than 30 deaths and 59 permanent injuries.",
+        "casualtiesEn": "30余人死亡，59人致残"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Yanggouhe Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Yanggouhe Massacre",
+        "startDate": "1945年夏",
+        "location": {
+          "@type": "Place",
+          "name": "Yanggouhe, eastern Hebei"
+        },
+        "description": "In the summer of 1945, Japanese and puppet troops launched a \"screening\" operation at Yanggouhe in eastern Hebei, burying 600 villagers alive and wounding 400.",
+        "casualtiesEn": "活埋600人，打伤400人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-663-73008.html",
+  "datePublished": "2018-05-09",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-06",
+  "reviewByDate": "2027-05-05",
+  "sourceEn": "https://m.krzzjn.com/show-663-73008.html",
+  "documentTitle": "侵华日军在河北的暴行",
+  "documentTitleEn": "Atrocities of the Japanese Invading Army in Hebei",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-06",
+  "dateModified": "2026-11-06",
+  "notes": [
+    "Only cases for which the source states a date, place and death toll are included. Situations mentioned without figures (e.g. the \"no-man's land\" in eastern Hebei, or Ping-shan County's eight-year total of 14,213) are not made into separate entries, to avoid entries based on a name alone or county totals presented as single incidents.",
+    "Figures and wording follow the source; no conversion, normalisation or cross-source supplementation. Where the source gives two figures for one event (e.g. Cheng'an \"more than 5,300\" and \"3,718 inside the town\"), both are retained.",
+    "For Panjiadaizhuang the source states only that \"more than 30 young children were dashed to death on stone rollers\" and gives no total; this is recorded as stated with no external figure added.",
+    "Scope is Hebei Province, not a national list. The source is a reposted survey article (sourceType=media), not an official archive."
+  ],
+  "evidence": [
+    {
+      "anchor": "日军在正定城内及近郊13个村(街)屠杀无辜百姓"
+    },
+    {
+      "anchor": "在藁城县梅花镇残杀1547人，42户被杀绝，烧毁房屋600余间"
+    },
+    {
+      "anchor": "日军两次血洗成安县城和附近村庄，残杀无辜群众5300多人，仅城内就有3718人被残害"
+    },
+    {
+      "anchor": "在冀县路家庄屠杀军民和其他百姓237人"
+    },
+    {
+      "anchor": "日军在河间县丰尔庄，残杀了15名五六十岁的老人"
+    },
+    {
+      "anchor": "隆尧县北阎庄惨案，屠杀无辜村民128人"
+    },
+    {
+      "anchor": "博野县白塔村惨案，屠杀村民272人"
+    },
+    {
+      "anchor": "1941年1月的潘家峪大惨案"
+    },
+    {
+      "anchor": "日军在曲阳县北野村杀害干部群众147人，其中18岁以下的青少年、婴幼儿65名，妇女78人"
+    },
+    {
+      "anchor": "制造了800余人被杀的北疃惨案"
+    },
+    {
+      "anchor": "抓捕4000多人，杀害350多人"
+    },
+    {
+      "anchor": "30多名天真活泼的幼童被活活摔死在碌碡上"
+    },
+    {
+      "anchor": "致200余人中毒，30余人死亡，59余人致残"
+    },
+    {
+      "anchor": "活埋村民600人，打伤400人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Atrocities of the Japanese Invading Army in Hebei\" (2018-05-09)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-06\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-663-73008.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-663-73008.html",
+      "name": "侵华日军在河北的暴行"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/hebei-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Hebei (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

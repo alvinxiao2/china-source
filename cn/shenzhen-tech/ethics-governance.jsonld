@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-tech:ethics-governance",
+  "name": "深圳市科技伦理治理实施方案（以政策解读为准）",
+  "description": "为完善深圳市科技伦理治理体制机制、提高科技伦理治理能力，加快构建多方参与、协同共治的科技伦理治理责任体系，市政府办公厅印发《深圳市关于加强科技伦理治理的实施方案》（深府办函〔2024〕72号）。",
+  "industry": [
+    "AI",
+    "biotech"
+  ],
+  "text": [
+    "为完善深圳市科技伦理治理体制机制，提高科技伦理治理能力，加快构建多方参与、协同共治的科技伦理治理责任体系，市政府办公厅印发《深圳市关于加强科技伦理治理的实施方案》（以下简称《实施方案》），解读如下。",
+    "《实施方案》遵循“伦理先行、依法依规、敏捷治理、立足国情、开放合作”的治理要求，明确部门职责分工，将科技伦理纳入年度工作计划，实行常态化管理。",
+    "涉及市级科技计划项目、人工智能领域科研活动的，由市科技创新局牵头；涉及教育系统的，由市教育局牵头；涉及人工智能相关产业的，由市工业和信息化局牵头；医疗卫生机构涉及人的生命科学和医学研究的，由市卫生健康委牵头。",
+    "各科技创新主体根据实际情况设立本单位的科技伦理（审查）委员会，研究涉及生命科学、医学、人工智能等重点领域敏感内容的，应设立科技伦理（审查）委员会，按要求在国家科技伦理管理信息登记平台进行登记。",
+    "开展科技活动前应进行科技伦理风险评估或审查，涉及人、实验动物的科技活动，应当按规定由本单位科技伦理（审查）委员会审查批准，研究涉及《需要开展伦理审查复核的科技活动清单》内容的，应在市区域性科技伦理平台进行复核。",
+    "支持有条件的机构，探索建立深港澳等区域科技伦理协作审查机制。",
+    "将科技伦理教育作为相关专业学科本专科生、研究生教育的重要内容，鼓励高等学校开设科技伦理必（选）修课程。……鼓励具备条件的中小学开展科技伦理教育。"
+  ],
+  "source": "https://stic.sz.gov.cn/xxgk/zcfg/zcjd/content/post_11969421.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://stic.sz.gov.cn/xxgk/zcfg/zcjd/content/post_11969421.html",
+  "documentTitle": "《深圳市关于加强科技伦理治理的实施方案》政策解读",
+  "documentTitleEn": "Policy Interpretation of the Implementation Plan of Shenzhen Municipality on Strengthening the Governance of Science and Technology Ethics",
+  "documentIssuers": [
+    "深圳市人民政府办公厅",
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府办公厅、深圳市科技创新局（《《深圳市关于加强科技伦理治理的实施方案》政策解读》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "提高科技伦理治理能力",
+      "anchor": "提高科技伦理治理能力"
+    },
+    {
+      "fact": "协同共治的科技伦理治理责任体系",
+      "anchor": "协同共治的科技伦理治理责任体系"
+    }
+  ],
+  "notes": [
+    "降级说明：原方案《深圳市关于加强科技伦理治理的实施方案》（深府办函〔2024〕72号，市政府办公厅印发）全文在 .gov.cn 官网未检出，原文全文在本站未收录；本件以深圳市科技创新局政策解读为准（源页发布时间 2025-01-20）。",
+    "相关（市科技计划项目科技伦理监管）：《深圳市科技创新局关于加强市科技计划项目科技伦理监管的通知》（https://stic.sz.gov.cn/xxgk/tzgg/content/post_12180045.html，2025-05-16）。要点：敏感领域项目指南编制须组织科技伦理专家开展风险评估；涉及科技伦理审查的项目，负责人与承担单位立项前签订科技伦理承诺书；申请时须提供科技伦理（审查）委员会初始审查批件，应交未交或不符合要求的，市科技创新局不予立项；纳入清单管理的科技活动，须在拟立项公示时同步报请市科技创新局复核，复核批准后方可立项并签订合同；承担单位应在获得科技伦理审查批准后30日内通过国家科技伦理管理信息登记平台登记；未设立科技伦理（审查）委员会的单位应书面委托有能力的机构审查，设立后30日内登记，涉及人的生命科学和医学研究的委员会自设立之日起3个月内备案；跟踪审查间隔一般不超过12个月，列入清单管理的一般不超过6个月；申报市科技计划项目、科学技术奖励和荣誉称号，存在违背科技伦理要求的，市科技创新局予以“一票否决”。",
+    "相关（区域平台）：《深圳市区域科技伦理服务平台正式启动》（https://stic.sz.gov.cn/xxgk/gzyw/content/post_12697183.html，2026-03-23）。2025年12月印发《深圳市区域科技伦理服务平台建设方案》，明确依托深圳北京大学香港科技大学医学中心成立该平台，聚焦医学、生命科学、人工智能等重点领域，锚定科技伦理审查、风险监测预警、教育宣传、研究与咨询服务四大核心功能。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/xxgk/zcfg/zcjd/content/post_11969421.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://stic.sz.gov.cn/xxgk/zcfg/zcjd/content/post_11969421.html",
+      "name": "《深圳市关于加强科技伦理治理的实施方案》政策解读"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/ethics-governance.jsonld",
+      "name": "深圳市科技伦理治理实施方案（以政策解读为准）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

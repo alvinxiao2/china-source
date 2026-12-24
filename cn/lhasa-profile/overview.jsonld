@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:lhasa-profile:overview",
+  "name": "拉萨市情与文旅总览",
+  "description": "拉萨（西藏自治区）的结构化总览：市情概况、行政区划、经济、地理交通、文化遗产、代表性景区、节庆活动与交通抵达，以及外籍人士办事的本地落地信息。",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.lasa.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lhasa-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:cn:lhasa-profile:administrative-divisions",
+      "name": "拉萨市行政区划",
+      "sourceType": "official",
+      "entityPath": "lhasa-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lhasa-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:cn:lhasa-profile:city-profile-intro",
+      "name": "拉萨市情概况",
+      "sourceType": "official",
+      "entityPath": "lhasa-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lhasa-profile/economy.jsonld",
+      "identifier": "creativework:cn:lhasa-profile:economy",
+      "name": "2025年拉萨市国民经济和社会发展统计公报",
+      "sourceType": "official",
+      "entityPath": "lhasa-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lhasa-profile/geography-transport.jsonld",
+      "identifier": "creativework:cn:lhasa-profile:geography-transport",
+      "name": "拉萨综合交通运输规划",
+      "sourceType": "official",
+      "entityPath": "lhasa-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lhasa-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:cn:lhasa-tourism:culture-heritage",
+      "name": "拉萨藏戏展演与非遗传承",
+      "sourceType": "official",
+      "entityPath": "lhasa-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lhasa-tourism/festivals-events.jsonld",
+      "identifier": "creativework:cn:lhasa-tourism:festivals-events",
+      "name": "2023年拉萨雪顿节",
+      "sourceType": "official",
+      "entityPath": "lhasa-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lhasa-tourism/getting-there.jsonld",
+      "identifier": "creativework:cn:lhasa-tourism:getting-there",
+      "name": "拉萨通达路网建设",
+      "sourceType": "official",
+      "entityPath": "lhasa-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lhasa-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:cn:lhasa-tourism:scenic-representative",
+      "name": "拉萨代表性景区",
+      "sourceType": "official",
+      "entityPath": "lhasa-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

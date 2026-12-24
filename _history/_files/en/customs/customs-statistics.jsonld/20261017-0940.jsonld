@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:customs:customs-statistics",
+  "name": "List of Shenzhen Customs Statistics Columns and Monthly Releases",
+  "description": "Shenzhen Customs' \"Government Information Disclosure > Customs Statistics\" contains Statistics Data and Statistics Analysis. Statistics Data are monthly \"Shenzhen Customs Comprehensive Statistical Materials\" (listed for August to April 2026);Statistics Analysis includes \"imports and exports of Shenzhen/Huizhou in the first N months\" (including Shenzhen's imports and exports in the first 8 months of 2026,Huizhou's imports and exports.",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Customs Statistics (main column entrance)",
+      "description": "URL: http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/hgtj40/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Statistics Data",
+      "description": "URL: http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/hgtj40/tjsj14/index.html ; monthly \"Shenzhen Customs Comprehensive Statistical Materials\" (listed for August, July, June, May and April 2026)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Statistics Analysis",
+      "description": "URL: http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/hgtj40/tjfx3/index.html ; lists Shenzhen's imports and exports in the first 8 months of 2026, Huizhou's imports and exports, Shenzhen's imports and exports with other APEC economies, Shenzhen's medical device exports and Shenzhen's mobile phone exports (all 2026-09-29)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Statistics Enquiry (Customs Statistics Service Guide)",
+      "description": "URL: http://shenzhen.customs.gov.cn/shenzhen_customs/zwfw/511720/511724/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "English Preliminary Release (GACC)",
+      "description": "URL: http://english.customs.gov.cn/statics/report/preliminary.html ; 200, Last-Modified Wed, 09 Sep 2026 07:45:09 GMT; warning: the raw HTML title shows \"News - Newsroom - GACC\""
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "English Monthly Bulletin (GACC)",
+      "description": "URL: http://english.customs.gov.cn/statics/report/monthly.html ; 200, Last-Modified Fri, 18 Sep 2026 09:22:15 GMT; warning: the raw HTML title shows \"News - Newsroom - GACC\""
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "English Quarterly Release (GACC)",
+      "description": "URL: http://english.customs.gov.cn/Statistics/Statistics?ColumnId=3 ; 200, titled \"Statistics - GACC\""
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Customs Statistics Online Query (GACC)",
+      "description": "URL (Chinese): http://stats.customs.gov.cn/ ; URL (English): http://stats.customs.gov.cn/indexEn . **The body could not be retrieved; the source URL is noted only, not included**"
+    }
+  ],
+  "source": "http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/hgtj40/index.html",
+  "scheme": "http-only",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/hgtj40/index.html",
+  "documentTitle": "Customs Statistics (Shenzhen Customs of the PRC)",
+  "documentTitleEn": "Customs Statistics (Shenzhen Customs of the PRC)",
+  "documentIssuers": [
+    "中华人民共和国深圳海关"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 中华人民共和国深圳海关 (Customs Statistics (Shenzhen Customs of the PRC))\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "scheme:\"http-only\" — this government site is currently reachable over HTTP only (HTTPS unavailable), so source records the http address.",
+    "The monthly \"Comprehensive Statistical Materials\" and \"imports and exports in the first N months\" on the Shenzhen Customs site are mostly provided as attachments; this item is at column/title level.",
+    "The GACC Customs Statistics Online Query (stats.customs.gov.cn): the body could not be retrieved, so only the source URL is noted.",
+    "The raw HTML titles of the English release pages all show \"News - Newsroom - GACC\", suspected to be JS-rendered with the title not updated; recorded faithfully, without judging their content to be empty.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified"
+}

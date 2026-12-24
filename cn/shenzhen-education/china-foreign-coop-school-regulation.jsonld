@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-education:china-foreign-coop-school-regulation",
+  "name": "中华人民共和国中外合作办学条例（2013年修正）",
+  "description": "深圳市教育局「行政执法 > 双公示 > 依据信息」转录的《中华人民共和国中外合作办学条例》。外国教育机构同中国教育机构（中外合作办学者）在中国境内合作举办以中国公民为主要招生对象的教育机构的活动适用本条例。",
+  "text": [
+    "第一条：为了规范中外合作办学活动，加强教育对外交流与合作，促进教育事业的发展，根据《中华人民共和国教育法》《中华人民共和国职业教育法》和《中华人民共和国民办教育促进法》，制定本条例。（原文逐字）",
+    "第二条：外国教育机构同中国教育机构（以下简称中外合作办学者）在中国境内合作举办以中国公民为主要招生对象的教育机构（以下简称中外合作办学机构）的活动，适用本条例。（原文逐字）",
+    "第十二条：申请设立实施本科以上高等学历教育的中外合作办学机构，由国务院教育行政部门审批；申请设立实施高等专科教育和非学历高等教育的中外合作办学机构，由拟设立机构所在地的省、自治区、直辖市人民政府审批。申请设立实施中等学历教育和自学考试助学、文化补习、学前教育等的中外合作办学机构，由拟设立机构所在地的省、自治区、直辖市人民政府教育行政部门审批。申请设立实施职业技能培训的中外合作办学机构，由拟设立机构所在地的省、自治区、直辖市人民政府劳动行政部门审批。（原文逐字）",
+    "第十三条：设立中外合作办学机构，分为筹备设立和正式设立两个步骤。但是，具备办学条件，达到设置标准的，可以直接申请正式设立。",
+    "第十五条：申请筹备设立中外合作办学机构的，审批机关应当自受理申请之日起 45 个工作日内作出是否批准的决定。批准的，发给筹备设立批准书；不批准的，应当书面说明理由。",
+    "第十八条：申请正式设立实施非学历教育的中外合作办学机构的，审批机关应当自受理申请之日起 3 个月内作出是否批准的决定；申请正式设立实施学历教育的中外合作办学机构的，审批机关应当自受理申请之日起 6 个月内作出是否批准的决定。批准的，颁发统一格式、统一编号的中外合作办学许可证；不批准的，应当书面说明理由。"
+  ],
+  "source": "https://szeb.sz.gov.cn/home/xzzf/sqgk/yjxx/content/post_2963312.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://szeb.sz.gov.cn/home/xzzf/sqgk/yjxx/content/post_2963312.html",
+  "documentTitle": "中华人民共和国中外合作办学条例（2013年修正）（深圳市教育局·依据信息）",
+  "documentTitleEn": "Regulations of the People's Republic of China on Chinese-Foreign Cooperation in Running Schools (2013 Amendment) (Shenzhen Municipal Education Bureau - Legal Basis)",
+  "documentIssuers": [
+    "深圳市教育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市教育局（《中华人民共和国中外合作办学条例（2013年修正）（深圳市教育局·依据信息）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "本方向涉及的 .gov.cn 站点均可通过 HTTPS 访问。*.sz.gov.cn 为**泛解析**（DNS 解析成功不代表站点存在）。",
+    "源页栏目「行政执法 > 双公示 > 依据信息」；为国务院行政法规，经深圳市教育局网站转录发布。",
+    "同意/批准的中外合作办学机构审批实施机关依层级不同（国务院教育行政部门 / 省级人民政府 / 省级教育行政部门 / 省级劳动行政部门），见逐字条款。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/home/xzzf/sqgk/yjxx/content/post_2963312.html",
+  "datePublishedBasis": "not-stated",
+  "evidence": [
+    {
+      "fact": "第二条 外国教育机构同中国教育机构(以下简称中外合作办学者)在中国境内合作举办以中国公民为主要招生对象的教育机构(以下简称中外合作办学机构)的活动",
+      "anchor": "第二条 外国教育机构同中国教育机构(以下简称中外合作办学者)在中国境内合作举办以中国公民为主要招生对象的教育机构(以下简称中外合作办学机构)的活动,适用本条例。"
+    },
+    {
+      "fact": "第六条 中外合作办学者可以合作举办各级各类教育机构",
+      "anchor": "第六条 中外合作办学者可以合作举办各级各类教育机构。"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://szeb.sz.gov.cn/home/xzzf/sqgk/yjxx/content/post_2963312.html",
+      "name": "中华人民共和国中外合作办学条例（2013年修正）（深圳市教育局·依据信息）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-education/china-foreign-coop-school-regulation.jsonld",
+      "name": "中华人民共和国中外合作办学条例（2013年修正）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

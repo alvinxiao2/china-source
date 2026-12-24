@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:changchun-profile:overview",
+  "name": "长春市情与文旅总览",
+  "description": "长春（吉林省）的结构化总览：市情概况、行政区划、经济、地理交通、文化遗产、代表性景区、节庆活动与交通抵达，以及外籍人士办事的本地落地信息。",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.changchun.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/changchun-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:cn:changchun-profile:administrative-divisions",
+      "name": "长春行政区划",
+      "sourceType": "official",
+      "entityPath": "changchun-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/changchun-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:cn:changchun-profile:city-profile-intro",
+      "name": "长春市情概况",
+      "sourceType": "official",
+      "entityPath": "changchun-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/changchun-profile/economy.jsonld",
+      "identifier": "creativework:cn:changchun-profile:economy",
+      "name": "长春经济概况",
+      "sourceType": "official",
+      "entityPath": "changchun-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/changchun-profile/geography-transport.jsonld",
+      "identifier": "creativework:cn:changchun-profile:geography-transport",
+      "name": "长春地理与交通",
+      "sourceType": "official",
+      "entityPath": "changchun-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/changchun-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:cn:changchun-tourism:culture-heritage",
+      "name": "长春文化遗产与历史街区",
+      "sourceType": "official",
+      "entityPath": "changchun-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/changchun-tourism/festivals-events.jsonld",
+      "identifier": "creativework:cn:changchun-tourism:festivals-events",
+      "name": "长春节庆活动",
+      "sourceType": "official",
+      "entityPath": "changchun-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/changchun-tourism/getting-there.jsonld",
+      "identifier": "creativework:cn:changchun-tourism:getting-there",
+      "name": "长春交通抵达",
+      "sourceType": "official",
+      "entityPath": "changchun-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/changchun-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:cn:changchun-tourism:scenic-representative",
+      "name": "长春代表景区",
+      "sourceType": "official",
+      "entityPath": "changchun-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,235 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:apec:guide-2026",
+  "name": "Shenzhen APEC 2026 Guide",
+  "alternateName": "深圳 APEC 2026 指南",
+  "description": "Shenzhen APEC 2026 Guide,gathering official information on the APEC Business Travel Card application and use,APEC dedicated channels and green channels,port clearance facilitation,inbound payment facilitation,foreign-related service facilities and Shenzhen's business-environment measures for seizing APEC opportunities. The APEC Business Travel Card is approved by the Consular Department of the Ministry of Foreign Affairs.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "APEC Business Travel Card approving authority",
+      "value": "Consular Department of the Ministry of Foreign Affairs (Shenzhen Foreign Affairs Office handles preliminary review within Shenzhen)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "APEC Business Travel Card validity",
+      "value": "5 years (travel to up to 16 APEC economies, maximum stay 60, 90 or 180 days)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Merchants accepting overseas cards",
+      "value": "41,000"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "POS terminals",
+      "value": "51,000"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Overseas visitors' non-cash payments, H1 2026",
+      "value": "106 million transactions, 15.616 billion yuan"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Smart translators",
+      "value": "25 units, covering 153 languages"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Multilingual signage",
+      "value": "7,500 signs updated"
+    }
+  ],
+  "numberOfItems": 16,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/business-travel-card.jsonld",
+      "identifier": "creativework:en:apec:business-travel-card",
+      "name": "Application for the APEC Business Travel Card by Enterprise Personnel in Shenzhen (Preliminary Review)",
+      "sourceType": "official",
+      "entityPath": "apec/business-travel-card"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/business-travel-card-usage.jsonld",
+      "identifier": "creativework:en:apec:business-travel-card-usage",
+      "name": "Using the APEC Business Travel Card (Stay Duration / Visa Overriding / Scope of Application / Dedicated Channels)",
+      "sourceType": "official",
+      "entityPath": "apec/business-travel-card-usage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/dedicated-channel.jsonld",
+      "identifier": "creativework:en:apec:dedicated-channel",
+      "name": "APEC Dedicated Channels (Setup at Shenzhen Ports and Requirements for Use)",
+      "sourceType": "official",
+      "entityPath": "apec/dedicated-channel"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/payment-convenience.jsonld",
+      "identifier": "creativework:en:apec:payment-convenience",
+      "name": "Shenzhen Builds a Diversified Payment Ecosystem (Payment Facilitation for Overseas Visitors)",
+      "sourceType": "official",
+      "entityPath": "apec/payment-convenience"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/port-business-environment-measures.jsonld",
+      "identifier": "creativework:en:apec:port-business-environment-measures",
+      "name": "Shenzhen Municipality's 2026 Measures for Optimizing the Port Business Environment",
+      "sourceType": "official",
+      "entityPath": "apec/port-business-environment-measures"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/services-facilities.jsonld",
+      "identifier": "creativework:en:apec:services-facilities",
+      "name": "APEC Service Facilities and Convenience Measures (One-Stop Service Centre / Smart Translators / Payment Service Centre / Multilingual Signage)",
+      "sourceType": "official",
+      "entityPath": "apec/services-facilities"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/temporary-policy.jsonld",
+      "identifier": "creativework:en:apec:temporary-policy",
+      "name": "Work Plan of Shenzhen Municipality for Seizing APEC Opportunities to Accelerate the Building of a First-Class Business Environment",
+      "sourceType": "official",
+      "entityPath": "apec/temporary-policy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/port-crossing.jsonld",
+      "identifier": "creativework:en:transport:port-crossing",
+      "name": "Crossing through Shenzhen Ports",
+      "sourceType": "official",
+      "entityPath": "transport/port-crossing"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/customs/apec-shenzhen-customs.jsonld",
+      "identifier": "creativework:en:customs:apec-shenzhen-customs",
+      "name": "Shenzhen Customs Explains APEC (Customs Clearance Volume / APEC and China Volume) and Statistics on Imports and Exports with APEC Economies",
+      "sourceType": "official",
+      "entityPath": "customs/apec-shenzhen-customs"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/customs/passenger-clearance-guide.jsonld",
+      "identifier": "creativework:en:customs:passenger-clearance-guide",
+      "name": "Guide to Customs Clearance and Baggage/Articles Control for Inward and Outward Passengers (GACC English Site)",
+      "sourceType": "official",
+      "entityPath": "customs/passenger-clearance-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/foreign-card-binding.jsonld",
+      "identifier": "creativework:en:payment:foreign-card-binding",
+      "name": "Adding an Overseas Bank Card to a Mobile Payment App",
+      "sourceType": "official",
+      "entityPath": "payment/foreign-card-binding"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/currency-exchange.jsonld",
+      "identifier": "creativework:en:payment:currency-exchange",
+      "name": "Foreign Currency Exchange",
+      "sourceType": "official",
+      "entityPath": "payment/currency-exchange"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/port-visa-authorities.jsonld",
+      "identifier": "creativework:en:shenzhen-immigration:port-visa-authorities",
+      "name": "Contact Information of Major Port Visa Authorities in China (Including Shenzhen Ports)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/port-visa-authorities"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/foreigner-visa-residence-guides.jsonld",
+      "identifier": "creativework:en:shenzhen-immigration:foreigner-visa-residence-guides",
+      "name": "Entry, Exit and Stay (Residence) of Foreigners - National Immigration Administration Service Guide List",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/foreigner-visa-residence-guides"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/visa-extension-guide.jsonld",
+      "identifier": "creativework:en:shenzhen-immigration:visa-extension-guide",
+      "name": "Service Guide on Approval of Visa Extension, Change and Reissuance for Foreigners",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/visa-extension-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/hospitals.jsonld",
+      "identifier": "creativework:en:health:hospitals",
+      "name": "Shenzhen Hospital Directory and Medical Institution Lookup (Including International Healthcare)",
+      "sourceType": "official",
+      "entityPath": "health/hospitals"
+    }
+  ],
+  "source": "https://www.sz.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.sz.gov.cn/",
+  "sourceBasis": "portal",
+  "documentTitle": "深圳政府在线（APEC）",
+  "documentTitleEn": "Shenzhen Government Online (APEC)",
+  "documentIssuers": [
+    "General Office of the Shenzhen Municipal People's Government",
+    "Foreign Affairs Office of the Shenzhen Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Shenzhen Municipal People's Government; Foreign Affairs Office of the Shenzhen Municipal People's Government (\"深圳政府在线（APEC）\" https://www.sz.gov.cn/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The APEC-related entries (business travel card/dedicated channels/payment facilitation/port business environment/service facilities/temporary policies/port clearance/customs/payment/visa) are taken from Shenzhen Government Online, the Shenzhen Foreign Affairs Office, Shenzhen Customs and other public pages and transcribed verbatim."
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "keywords": [
+    "гид по саммиту АТЭС 2026 в Шэньчжэне",
+    "guía APEC 2026 Shenzhen",
+    "دليل أبيك 2026 شنتشن",
+    "Shenzhen APEC 2026 Guide"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/",
+      "name": "深圳政府在线（APEC）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/guide-2026.jsonld",
+      "name": "Shenzhen APEC 2026 Guide"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

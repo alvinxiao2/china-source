@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "identifier": "creativework:en:culture-tourism:futian-cbd-noon-concerts",
+  "inLanguage": "en",
+  "name": "Futian CBD Lunchtime Concerts",
+  "description": "The Futian CBD Lunchtime Concerts were founded in 2015 by the Futian District Public Culture and Sports Development Center as a flagship public-benefit culture project for white-collar workers in the central business district, held regularly at lunchtime every Wednesday in CBD office buildings and financial institutions.",
+  "source": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12764342.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12764342.html",
+  "documentTitle": "Venue Partners Sought for the Futian CBD Lunchtime Concerts",
+  "documentTitleEn": "Venue Partners Sought for the Futian CBD Lunchtime Concerts",
+  "alternateName": "福田CBD午间音乐会合作场地火热征集",
+  "documentIssuers": [
+    "Futian District Public Culture and Sports Development Center"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Futian District Public Culture and Sports Development Center (\"Venue Partners Sought for the Futian CBD Lunchtime Concerts\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12764342.html",
+  "datePublishedBasis": "not-stated"
+}

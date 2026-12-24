@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:nanjing-tourism:culture-heritage",
+  "name": "Nanjing Cultural Heritage",
+  "alternateName": "南京文化遗产",
+  "description": "According to the 'Historical Relics' page of the Nanjing municipal government, Nanjing has numerous historical remains, including the Tangshan Huludong palaeolithic fossil site, the Shenxiandong human and palaeontological fossil site and the Xuecheng ancient cultural site; Tangshan Huludong is the only place in southeastern China's lower Yangtze region where ancient human fossils have been found, pushing the history of human activity in Nanjing back 500,000 years. The Nanjing city wall and the 13 gates of the Ming capital wall are the longest in China and one of the largest brick cities in the world.",
+  "text": [
+    "Nanjing has numerous historical relics. Well-known ancient cultural sites include the Tangshan Huludong palaeolithic fossil site, the Shenxiandong human and palaeontological fossil site, and the Xuecheng, Beiyinyingying, Niutougang, Dianjiangtai and Hushu ancient cultural sites; among them Tangshan Huludong is the only place in southeastern China's lower Yangtze region where ancient human fossils have been found, pushing the history of human activity in Nanjing back 500,000 years.",
+    "The Nanjing city wall and the 13 gates of the Ming capital wall are not only the longest city wall in China but also one of the largest brick-built cities in the world; among the hundreds of ancient tombs in the Nanjing area the most famous is the Ming Xiaoling Mausoleum, which inaugurated a new imperial tomb system and is China's best-preserved ancient imperial tomb; the Thousand Buddha Rock grottoes are a treasure of southern Buddhist art of the southern dynasties, known as the 'Yungang of the South'; the stone carvings on the spirit ways of Southern Dynasties tombs are masterpieces of ancient Chinese sculpture; and the Yangshan stele material is of extraordinary scale."
+  ],
+  "datePublished": "2026-09-29",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nanjing.gov.cn/zjnj/sjyc/202609/t20260929_5919775.html",
+  "sourceEn": "https://www.nanjing.gov.cn/zjnj/sjyc/202609/t20260929_5919775.html",
+  "isBasedOn": "https://www.nanjing.gov.cn/zjnj/sjyc/202609/t20260929_5919775.html",
+  "documentTitle": "史迹遗存",
+  "documentTitleEn": "Historical Relics and Remains (Nanjing Municipal Government)",
+  "documentIssuers": [
+    "南京市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南京市人民政府（《史迹遗存》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nanjing.gov.cn/zjnj/sjyc/202609/t20260929_5919775.html",
+      "name": "史迹遗存"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanjing-tourism/culture-heritage.jsonld",
+      "name": "Nanjing Cultural Heritage"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

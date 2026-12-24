@@ -1,0 +1,642 @@
+{
+  "@context": "https://schema.org",
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "sourceLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:scene:04-foreigners-life-shenzhen",
+  "name": "外国人在深生活",
+  "documentTitle": "外国人在深生活",
+  "alternateName": "Foreigners' Life in Shenzhen",
+  "description": "外国人在深圳工作生活，主线是「入境—停居留—工作合规—支付通信—住宿交通—就医教育—应急求助」：免签/过境免签入境，30 日内办居留许可，工作许可与社保并行；银行卡/外卡绑移动支付与外汇兑换解决消费；地铁公交与深圳通解决出行；涉外医疗与国际学校满足长期生活；110/119/120 与 12367 提供应急。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市"
+  },
+  "aggregationNote": "本页为场景聚合层草案：只引用既有实体（hasPart / @id 指向实体 URL），不重写实体内容；实体原文以官方来源为准。",
+  "sourceTypeDefinition": {
+    "official": "政府/官方机构（.gov.cn 及党宣指导的官方门户）发布",
+    "corporate": "企业自行发布（引用时须写「该企业称……」）",
+    "thirdParty": "第三方非官方来源（默认不收）"
+  },
+  "sourceTypeSummary": {
+    "official": 70,
+    "corporate": 0,
+    "thirdParty": 0
+  },
+  "numberOfItems": 70,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/visa/visa-free-entry.jsonld",
+      "identifier": "policy:cn:visa:visa-free-entry",
+      "name": "外国旅客免签来华政策（全面互免 / 单方面 / 区域性）",
+      "sourceType": "official",
+      "entityPath": "visa/visa-free-entry"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/visa/240h-transit.jsonld",
+      "identifier": "policy:cn:visa:240h-transit",
+      "name": "240 小时过境免签",
+      "sourceType": "official",
+      "entityPath": "visa/240h-transit"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/visa/visa-extension.jsonld",
+      "identifier": "howto:cn:visa:visa-extension",
+      "name": "办理签证延期",
+      "sourceType": "official",
+      "entityPath": "visa/visa-extension"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/residence/residence-permit.jsonld",
+      "identifier": "howto:cn:residence:residence-permit",
+      "name": "办理居留许可",
+      "sourceType": "official",
+      "entityPath": "residence/residence-permit"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/residence/permanent-resident-id.jsonld",
+      "identifier": "howto:cn:residence:permanent-resident-id",
+      "name": "申办外国人永久居留身份证",
+      "sourceType": "official",
+      "entityPath": "residence/permanent-resident-id"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/residence/hk-macau-travel-permit.jsonld",
+      "identifier": "howto:cn:residence:hk-macau-travel-permit",
+      "name": "申请办理港澳居民来往内地通行证（非中国籍）",
+      "sourceType": "official",
+      "entityPath": "residence/hk-macau-travel-permit"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/work/work-permit.jsonld",
+      "identifier": "howto:cn:work:work-permit",
+      "name": "申请外国人来华工作许可",
+      "sourceType": "official",
+      "entityPath": "work/work-permit"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/work/social-insurance.jsonld",
+      "identifier": "howto:cn:work:social-insurance",
+      "name": "办理社会保险",
+      "sourceType": "official",
+      "entityPath": "work/social-insurance"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/entry-flow.jsonld",
+      "identifier": "collectionpage:cn:shenzhen-immigration:entry-flow",
+      "name": "外国人入境深圳全流程",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/entry-flow"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/foreigner-visa-residence-guides.jsonld",
+      "identifier": "itemlist:cn:shenzhen-immigration:foreigner-visa-residence-guides",
+      "name": "外国人入出境及停（居）留——国家移民管理局办事指引清单",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/foreigner-visa-residence-guides"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/visa-extension-guide.jsonld",
+      "identifier": "howto:cn:shenzhen-immigration:visa-extension-guide",
+      "name": "外国人签证延期、换发、补发审批服务指南",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/visa-extension-guide"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/residence-permit-guide.jsonld",
+      "identifier": "howto:cn:shenzhen-immigration:residence-permit-guide",
+      "name": "外国人居留证件签发、延期、换发、补发服务指南",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/residence-permit-guide"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/stay-permit-guide.jsonld",
+      "identifier": "howto:cn:shenzhen-immigration:stay-permit-guide",
+      "name": "外国人停留证件签发、换发、补发服务指南",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/stay-permit-guide"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/permanent-residence-guide.jsonld",
+      "identifier": "howto:cn:shenzhen-immigration:permanent-residence-guide",
+      "name": "外国人永久居留资格审批服务指南",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/permanent-residence-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/accommodation-registration.jsonld",
+      "identifier": "creativework:cn:shenzhen-immigration:accommodation-registration",
+      "name": "国家移民管理局关于全国推广网上办理外国人旅馆以外住宿登记的公告（2026年第7号）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/accommodation-registration"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/nia-english-foreigner-guidelines.jsonld",
+      "identifier": "itemlist:cn:shenzhen-immigration:nia-english-foreigner-guidelines",
+      "name": "国家移民管理局英文站·外国人办事指引（Guidelines for Foreigners）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/nia-english-foreigner-guidelines"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/port-visa-authorities.jsonld",
+      "identifier": "itemlist:cn:shenzhen-immigration:port-visa-authorities",
+      "name": "中国主要口岸签证机关联系方式（含深圳口岸）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/port-visa-authorities"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/shenzhen-foreigner-services.jsonld",
+      "identifier": "itemlist:cn:shenzhen-immigration:shenzhen-foreigner-services",
+      "name": "深圳外国人业务入口（网上预约 / 护照报失 / 出生登记 / 临时住宿登记）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/shenzhen-foreigner-services"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/shenzhen-police-contact-directory.jsonld",
+      "identifier": "itemlist:cn:shenzhen-immigration:shenzhen-police-contact-directory",
+      "name": "深圳市公安局各机关单位对外电话及详细地址（含出入境管理支队）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/shenzhen-police-contact-directory"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/shenzhen-crj-knowledge-base.jsonld",
+      "identifier": "itemlist:cn:shenzhen-immigration:shenzhen-crj-knowledge-base",
+      "name": "深圳市公安局出入境业务知识库与政策公告",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/shenzhen-crj-knowledge-base"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/shenzhen-immigration-profile.jsonld",
+      "identifier": "creativework:cn:shenzhen-immigration:shenzhen-immigration-profile",
+      "name": "深圳市公安局出入境管理（深圳出入境管理局）——机构与承载域名",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/shenzhen-immigration-profile"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/payment/bank-card.jsonld",
+      "identifier": "howto:cn:payment:bank-card",
+      "name": "办理银行卡",
+      "sourceType": "official",
+      "entityPath": "payment/bank-card"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/payment/currency-exchange.jsonld",
+      "identifier": "howto:cn:payment:currency-exchange",
+      "name": "办理外汇兑换",
+      "sourceType": "official",
+      "entityPath": "payment/currency-exchange"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/payment/foreign-card-binding.jsonld",
+      "identifier": "howto:cn:payment:foreign-card-binding",
+      "name": "境外银行卡绑定移动支付",
+      "sourceType": "official",
+      "entityPath": "payment/foreign-card-binding"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/payment/small-denomination-exchange.jsonld",
+      "identifier": "howto:cn:payment:small-denomination-exchange",
+      "name": "办理人民币零钞兑换",
+      "sourceType": "official",
+      "entityPath": "payment/small-denomination-exchange"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/connectivity/sim-card.jsonld",
+      "identifier": "howto:cn:connectivity:sim-card",
+      "name": "办理通信卡（手机 SIM 卡 / eSIM）",
+      "sourceType": "official",
+      "entityPath": "connectivity/sim-card"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/connectivity/mobile-data-plan.jsonld",
+      "identifier": "howto:cn:connectivity:mobile-data-plan",
+      "name": "选择移动通信服务套餐",
+      "sourceType": "official",
+      "entityPath": "connectivity/mobile-data-plan"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/tax/individual-income-tax.jsonld",
+      "identifier": "policy:cn:tax:individual-income-tax",
+      "name": "缴纳个人所得税（居民与非居民 / 综合所得汇算清缴）",
+      "sourceType": "official",
+      "entityPath": "tax/individual-income-tax"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/tax/treaty-benefits.jsonld",
+      "identifier": "policy:cn:tax:treaty-benefits",
+      "name": "享受税收协定待遇",
+      "sourceType": "official",
+      "entityPath": "tax/treaty-benefits"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/tax/departure-tax-refund.jsonld",
+      "identifier": "policy:cn:tax:departure-tax-refund",
+      "name": "境外旅客购物离境退税",
+      "sourceType": "official",
+      "entityPath": "tax/departure-tax-refund"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/stay/accommodation-registration.jsonld",
+      "identifier": "howto:cn:stay:accommodation-registration",
+      "name": "来华入境后办理住宿登记",
+      "sourceType": "official",
+      "entityPath": "stay/accommodation-registration"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/stay/hotel-booking.jsonld",
+      "identifier": "howto:cn:stay:hotel-booking",
+      "name": "酒店预订与入住登记",
+      "sourceType": "official",
+      "entityPath": "stay/hotel-booking"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/metro.jsonld",
+      "identifier": "howto:cn:transport:metro",
+      "name": "乘坐地铁",
+      "sourceType": "official",
+      "entityPath": "transport/metro"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/bus.jsonld",
+      "identifier": "howto:cn:transport:bus",
+      "name": "乘坐公交",
+      "sourceType": "official",
+      "entityPath": "transport/bus"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/taxi.jsonld",
+      "identifier": "howto:cn:transport:taxi",
+      "name": "乘坐巡游出租汽车",
+      "sourceType": "official",
+      "entityPath": "transport/taxi"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/ride-hailing.jsonld",
+      "identifier": "howto:cn:transport:ride-hailing",
+      "name": "预约网约车",
+      "sourceType": "official",
+      "entityPath": "transport/ride-hailing"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/shenzhen-tong.jsonld",
+      "identifier": "howto:cn:transport:shenzhen-tong",
+      "name": "办理与使用深圳通卡",
+      "sourceType": "official",
+      "entityPath": "transport/shenzhen-tong"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/train-ticket.jsonld",
+      "identifier": "howto:cn:transport:train-ticket",
+      "name": "乘坐火车：购票、改签与退票",
+      "sourceType": "official",
+      "entityPath": "transport/train-ticket"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/flight-ticket.jsonld",
+      "identifier": "howto:cn:transport:flight-ticket",
+      "name": "乘坐飞机：购票、改签与退票",
+      "sourceType": "official",
+      "entityPath": "transport/flight-ticket"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/car-rental.jsonld",
+      "identifier": "howto:cn:transport:car-rental",
+      "name": "租车",
+      "sourceType": "official",
+      "entityPath": "transport/car-rental"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/temporary-driving-permit.jsonld",
+      "identifier": "howto:cn:transport:temporary-driving-permit",
+      "name": "申领小型汽车临时驾驶许可",
+      "sourceType": "official",
+      "entityPath": "transport/temporary-driving-permit"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/traffic-violation.jsonld",
+      "identifier": "howto:cn:transport:traffic-violation",
+      "name": "处理交通违法（深圳）",
+      "sourceType": "official",
+      "entityPath": "transport/traffic-violation"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/port-crossing.jsonld",
+      "identifier": "itemlist:cn:transport:port-crossing",
+      "name": "深圳口岸通关",
+      "sourceType": "official",
+      "entityPath": "transport/port-crossing"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/guide.jsonld",
+      "identifier": "collectionpage:cn:health:guide",
+      "name": "深圳本地就医指南",
+      "sourceType": "official",
+      "entityPath": "health/guide"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/hospitals.jsonld",
+      "identifier": "itemlist:cn:health:hospitals",
+      "name": "深圳医院名录与医疗机构查询（含涉外医疗）",
+      "sourceType": "official",
+      "entityPath": "health/hospitals"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/appointment.jsonld",
+      "identifier": "howto:cn:health:appointment",
+      "name": "深圳预约挂号（健康深圳平台）",
+      "sourceType": "official",
+      "entityPath": "health/appointment"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/medical-insurance.jsonld",
+      "identifier": "howto:cn:health:medical-insurance",
+      "name": "深圳医保办事指南与常用查询",
+      "sourceType": "official",
+      "entityPath": "health/medical-insurance"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/international-hospitals.jsonld",
+      "identifier": "itemlist:cn:health:international-hospitals",
+      "name": "深圳国际医院名录与涉外医疗服务",
+      "sourceType": "official",
+      "entityPath": "health/international-hospitals"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/seeking-medical-care.jsonld",
+      "identifier": "itemlist:cn:health:seeking-medical-care",
+      "name": "外国人就医指南",
+      "sourceType": "official",
+      "entityPath": "health/seeking-medical-care"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/community-health.jsonld",
+      "identifier": "itemlist:cn:health:community-health",
+      "name": "深圳社区健康服务中心与公共卫生服务",
+      "sourceType": "official",
+      "entityPath": "health/community-health"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/vaccination.jsonld",
+      "identifier": "itemlist:cn:health:vaccination",
+      "name": "广东省国家免疫规划疫苗免疫程序（深圳）",
+      "sourceType": "official",
+      "entityPath": "health/vaccination"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-education/international-schools-directory.jsonld",
+      "identifier": "itemlist:cn:shenzhen-education:international-schools-directory",
+      "name": "福田国际学校与幼儿园名录",
+      "sourceType": "official",
+      "entityPath": "shenzhen-education/international-schools-directory"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-education/foreign-children-school-application.jsonld",
+      "identifier": "howto:cn:shenzhen-education:foreign-children-school-application",
+      "name": "申请开办外籍人员子女学校需提交的材料",
+      "sourceType": "official",
+      "entityPath": "shenzhen-education/foreign-children-school-application"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-education/international-school-admission-rules.jsonld",
+      "identifier": "creativework:cn:shenzhen-education:international-school-admission-rules",
+      "name": "深圳市教育局关于做好2021年普通中小学招生入学工作的通知（外籍人员子女学校招生管理条款）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-education/international-school-admission-rules"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-education/intl-student-faq.jsonld",
+      "identifier": "itemlist:cn:shenzhen-education:intl-student-faq",
+      "name": "深圳高校留学生常见问题",
+      "sourceType": "official",
+      "entityPath": "shenzhen-education/intl-student-faq"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-education/universities-directory.jsonld",
+      "identifier": "itemlist:cn:shenzhen-education:universities-directory",
+      "name": "深圳主要高校名录",
+      "sourceType": "official",
+      "entityPath": "shenzhen-education/universities-directory"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-education/gaokao-registration-2026.jsonld",
+      "identifier": "howto:cn:shenzhen-education:gaokao-registration-2026",
+      "name": "深圳市2026年普通高校招生统一考试报名（含港澳台及外国侨民报考条件）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-education/gaokao-registration-2026"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-life/housing-fund-services.jsonld",
+      "identifier": "collectionpage:cn:shenzhen-life:housing-fund-services",
+      "name": "住房公积金服务（深圳市住房公积金管理中心）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-life/housing-fund-services"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-life/housing-fund-loan.jsonld",
+      "identifier": "howto:cn:shenzhen-life:housing-fund-loan",
+      "name": "住房公积金贷款（深圳市住房公积金贷款指引）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-life/housing-fund-loan"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-life/unit-housing-fund-deposit.jsonld",
+      "identifier": "howto:cn:shenzhen-life:unit-housing-fund-deposit",
+      "name": "单位如何缴存住房公积金（深圳市住房和建设局）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-life/unit-housing-fund-deposit"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-life/social-insurance-individual-online-service.jsonld",
+      "identifier": "collectionpage:cn:shenzhen-life:social-insurance-individual-online-service",
+      "name": "深圳市社会保险基金管理局 个人网上服务（网上办事入口）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-life/social-insurance-individual-online-service"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-life/legal-aid.jsonld",
+      "identifier": "collectionpage:cn:shenzhen-life:legal-aid",
+      "name": "法律援助（深圳市司法局）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-life/legal-aid"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-life/entrusted-notarization.jsonld",
+      "identifier": "howto:cn:shenzhen-life:entrusted-notarization",
+      "name": "委托公证办理指引（深圳市司法局）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-life/entrusted-notarization"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/compliance/stay-and-work-validity.jsonld",
+      "identifier": "policy:cn:compliance:stay-and-work-validity",
+      "name": "在华工作生活需关注的有效期与合规事项",
+      "sourceType": "official",
+      "entityPath": "compliance/stay-and-work-validity"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/safety/emergency-hotlines.jsonld",
+      "identifier": "reference:cn:safety:emergency-hotlines",
+      "name": "在华工作生活快速获取帮助事项（应急电话）",
+      "sourceType": "official",
+      "entityPath": "safety/emergency-hotlines"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/customs/passenger-clearance-guide.jsonld",
+      "identifier": "howto:cn:customs:passenger-clearance-guide",
+      "name": "进出境旅客通关与行李物品监管指南（海关总署英文站）",
+      "sourceType": "official",
+      "entityPath": "customs/passenger-clearance-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/foreigners-multilingual-service-guide.jsonld",
+      "identifier": "creativework:cn:shenzhen-emergency:foreigners-multilingual-service-guide",
+      "name": "深圳发布外籍人士便利化服务全媒体指引",
+      "sourceType": "official",
+      "entityPath": "shenzhen-emergency/foreigners-multilingual-service-guide"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/emergency-hotlines-contact.jsonld",
+      "identifier": "itemlist:cn:shenzhen-emergency:emergency-hotlines-contact",
+      "name": "深圳市应急管理局联系方式（举报/接报/咨询热线）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-emergency/emergency-hotlines-contact"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/police-station-contact-directory.jsonld",
+      "identifier": "creativework:cn:shenzhen-emergency:police-station-contact-directory",
+      "name": "深圳市公安派出所电话地址一览表",
+      "sourceType": "official",
+      "entityPath": "shenzhen-emergency/police-station-contact-directory"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/overseas-safety-alerts.jsonld",
+      "identifier": "itemlist:cn:shenzhen-emergency:overseas-safety-alerts",
+      "name": "海外安全提醒（深圳市人民政府外事办公室）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-emergency/overseas-safety-alerts"
+    }
+  ],
+  "hasPartOf": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市"
+  },
+  "isBasedOn": "https://alvinxiao2.github.io/china-source/cn/",
+  "source": "https://www.sz.gov.cn/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "attribution": "数据来源：各实体条目的官方来源（见各实体 @id 页面的 source 字段）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n本页为聚合草案，非官方发布，以官方原文为准。\n\n本项目自产内容（结构化、整理、翻译）依 CC BY 4.0 授权；所引官方原文与摘录不纳入本授权，版权归原发布方。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "本聚合层为 T16 草案，不落生产、不生成 HTML。",
+    "引用实体 70 条；sourceType 均来自实体 source 域名判定。"
+  ],
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "keywords": [
+    "жизнь иностранцев в Шэньчжэне",
+    "vida de extranjeros en Shenzhen",
+    "حياة الأجانب في شنتشن",
+    "Foreigners' Life in Shenzhen"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "collectionpage:cn:shenzhen-immigration:entry-flow"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/",
+      "name": "外国人在深生活"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/04-foreigners-life-shenzhen.jsonld",
+      "name": "外国人在深生活"
+    }
+  ],
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

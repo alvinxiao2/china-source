@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenyang-profile:overview",
+  "name": "沈阳市情与文旅总览",
+  "description": "沈阳（辽宁省）的结构化总览：市情概况、行政区划、经济、地理交通、文化遗产、代表性景区、节庆活动与交通抵达，以及外籍人士办事的本地落地信息。",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.shenyang.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenyang-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:cn:shenyang-profile:administrative-divisions",
+      "name": "沈阳政府机构与政务信息",
+      "sourceType": "official",
+      "entityPath": "shenyang-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenyang-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:cn:shenyang-profile:city-profile-intro",
+      "name": "沈阳市情概况",
+      "sourceType": "official",
+      "entityPath": "shenyang-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenyang-profile/economy.jsonld",
+      "identifier": "creativework:cn:shenyang-profile:economy",
+      "name": "沈阳经济与产业",
+      "sourceType": "official",
+      "entityPath": "shenyang-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenyang-profile/geography-transport.jsonld",
+      "identifier": "creativework:cn:shenyang-profile:geography-transport",
+      "name": "沈阳地理与城市交通",
+      "sourceType": "official",
+      "entityPath": "shenyang-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenyang-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:cn:shenyang-tourism:culture-heritage",
+      "name": "沈阳文化演出与便民",
+      "sourceType": "official",
+      "entityPath": "shenyang-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenyang-tourism/festivals-events.jsonld",
+      "identifier": "creativework:cn:shenyang-tourism:festivals-events",
+      "name": "沈阳冬季游与节庆",
+      "sourceType": "official",
+      "entityPath": "shenyang-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenyang-tourism/getting-there.jsonld",
+      "identifier": "creativework:cn:shenyang-tourism:getting-there",
+      "name": "沈阳城市交通与出行提示",
+      "sourceType": "official",
+      "entityPath": "shenyang-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenyang-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:cn:shenyang-tourism:scenic-representative",
+      "name": "沈阳代表性景点",
+      "sourceType": "official",
+      "entityPath": "shenyang-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

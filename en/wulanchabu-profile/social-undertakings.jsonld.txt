@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:social-undertakings",
+  "name": "Social Undertakings",
+  "alternateName": "社会事业",
+  "description": "The Social Undertakings section page of Ulanqab,with its long text embedded directly in the section page,recording the 2025 livelihood security situation. It includes 6,577 new urban jobs and vocational skills training for 19,500 person-times;the one-year free preschool policy benefiting 8,356 children and 1,620 new school places;one national-level key clinical specialty approved;.",
+  "text": [
+    "In 2025, we developed for the people and served the people, doing our utmost to improve well-being, and the level of livelihood security kept rising.",
+    "The employment-first strategy was deeply implemented. A total of 6,577 urban jobs were added, 131.5% of the target. Vocational skills training was carried out for 19,500 person-times, 195% of the target. Employment work for key groups such as college graduates and farmers and herdsmen workers advanced steadily. Ulanqab Vocational College was rated a national high-skilled talent training base.",
+    "The building of a strong education city was accelerated. The one-year free preschool policy was delivered, benefiting 8,356 children. Two kindergartens and one high school were completed, adding 1,620 school places. The national common spoken and written language was fully promoted and popularized, and nationally unified textbooks were fully introduced. The Qianqi campus of the Ulanqab Branch of Beijing No. 8 Middle School was completed and put into use, and the Ulanqab Affiliated Primary School of Capital Normal University and the Shangdu Branch of Jining No. 1 Middle School were inaugurated and enrolled students. Canteens in all primary and secondary schools and kindergartens are now self-operated and self-managed.",
+    "Health work improved steadily. One national-level and six autonomous-region-level key clinical specialties were approved, and one autonomous-region-level specialized regional medical center was built. Centralized volume-based medicine procurement was deepened, reducing people's medical burden by 160 million yuan. A total of 355 Beijing experts made 2,282 visits to our city under the \"famous doctors mentoring\" program, so that ordinary people could enjoy quality medical services at their doorstep. The first batch of childcare subsidies was launched, with nearly 100 million yuan of funds delivered precisely to 35,000 infant and toddler families.",
+    "The elderly care service system was continuously improved. Fifteen township-level regional elderly care service centers and 122 village-level elderly care service stations were built, and 57 new senior meal points were added. Barrier-free renovation was carried out for 2,197 families with special difficulties, and 48 welfare homes were upgraded. Four communities were rated national demonstration age-friendly communities; two collectives won the national \"Respect for the Elderly, Civilized Unit\" title; four people were rated national models of respecting, loving and helping the elderly; and Ulanmei was selected as one of the \"China Top Ten Elderly Care Brands\".",
+    "Cultural and sports undertakings achieved abundant results. Ulan Muqir tours of the \"Northern Frontier Culture Tour of China\" were carried out 155 times nationwide. The musical \"Duoguima, Model of the People\" and the dance \"Happy Homeland\" were selected as outstanding works of the autonomous region's \"Five Ones Project\" for spiritual civilization. From \"Returning Home on an Old Track\" to \"The First Snow of Jining\", the integration of culture and tourism has yielded rich results. The Municipal Radio and Television Development Center won the title of national advanced collective in the publicity system. The fourth national cultural relics census was deepened, and the \"Stele of the Emperor's Northern Tour\" was listed by the autonomous region as a major new discovery of the census. The city hosted events such as the \"Mengchao\" and \"MengBA\" and held more than 210 events including marathons and the \"Machao\", with more than 1.2 million participants."
+  ],
+  "datePublished": "2026-02-02",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/shsy/index.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/shsy/index.html",
+  "documentTitle": "社会事业",
+  "documentTitleEn": "Social Undertakings",
+  "documentIssuers": [
+    "Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: Ulanqab Municipal People's Government (\"社会事业\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; the official original prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "开展职业技能培训1.95万人次",
+      "anchor": "开展职业技能培训1.95万人次"
+    },
+    {
+      "fact": "获批国家级临床重点专科1个",
+      "anchor": "获批国家级临床重点专科1个"
+    },
+    {
+      "fact": "建成乡镇区域养老服务中心15个",
+      "anchor": "建成乡镇区域养老服务中心15个"
+    },
+    {
+      "fact": "村级养老服务站122个",
+      "anchor": "村级养老服务站122个"
+    }
+  ],
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "Page title taken from the section name because the page's <meta name=\"ArticleTitle\"> is absent (the site-wide <title> is a template value, \"乌兰察布市人民政府\")."
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/shsy/index.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/shsy/index.html",
+      "name": "社会事业"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/social-undertakings.jsonld",
+      "name": "Social Undertakings"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

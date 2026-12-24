@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-district:dpq-jiuye",
+  "name": "Employment and Entrepreneurship in Dapeng New District",
+  "alternateName": "大鹏新区就业创业信息公开",
+  "description": "Government information disclosure on employment and entrepreneurship in Dapeng New District,covering recent work updates and public notices:a frontier innovation and development exchange on biomedicine and cell and gene therapy,AI entrepreneurship skills training by Kuichong Office,the 2026 \"Spring Breeze Action\" public welfare job fair by Nan'ao Office,the unveiling of the district-level employment station and a \"1+3\" three-dimensional employment service network.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Dapeng New Area, Shenzhen"
+  },
+  "numberOfItems": 10,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Dapeng New District holds a frontier innovation and development exchange on biomedicine and cell and gene therapy",
+      "description": "2026-06-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Kuichong Office's AI entrepreneurship skills training concludes successfully",
+      "description": "2026-04-03"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Nan'ao Office of Dapeng New District holds the 2026 \"Spring Breeze Action\" public welfare job fair",
+      "description": "2026-03-19"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Jobs delivered like spring breeze! This Dapeng job fair helps residents find work close to home",
+      "description": "2026-03-17"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Dapeng New District's district-level employment station officially unveiled, building a \"1+3\" three-dimensional employment service network",
+      "description": "2026-02-13"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Dapeng New District's first 2026 \"Spring Breeze Action\" public welfare job fair opens",
+      "description": "2026-03-13"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Public notice of the first batch of proposed bases awarded the plaque of the Shenzhen-Hong Kong-Macao-Qiaoxin Youth Innovation and Entrepreneurship Base in Dapeng New District",
+      "description": "2025-10-17"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Dapeng New District holds the 2025 homestay manager skills training class",
+      "description": "2025-08-18"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "The rematch of the 9th Dapeng New District Innovation and Entrepreneurship Competition officially launches",
+      "description": "2025-08-01"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Dapeng New District holds the 2025 elderly care worker skills training class",
+      "description": "2025-07-18"
+    }
+  ],
+  "source": "https://www.dpxq.gov.cn/xxgk/zdly/jycy/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.dpxq.gov.cn/xxgk/zdly/jycy/index.html",
+  "documentTitle": "就业创业-大鹏新区政府在线",
+  "documentTitleEn": "Employment and Entrepreneurship - Dapeng New District Government Online",
+  "documentIssuers": [
+    "General Office of the Dapeng New District, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Dapeng New District, Shenzhen (\"Employment and Entrepreneurship - Dapeng New District Government Online\", https://www.dpxq.gov.cn/xxgk/zdly/jycy/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The list is taken from page 1 of the \"Government Information Disclosure > Key-Area Information Disclosure > Employment and Entrepreneurship\" section (2 pages in total); titles and dates are rendered verbatim."
+  ],
+  "isBasedOn": "https://www.dpxq.gov.cn/xxgk/zdly/jycy/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.dpxq.gov.cn/xxgk/zdly/jycy/index.html",
+      "name": "就业创业-大鹏新区政府在线"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/dpq-jiuye.jsonld",
+      "name": "Employment and Entrepreneurship in Dapeng New District"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

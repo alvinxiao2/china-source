@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:minzhi",
+  "name": "深圳市龙华区民治街道办事处",
+  "alternateName": "Minzhi Subdistrict Office, Longhua District, Shenzhen",
+  "description": "民治街道办事处是深圳市龙华区人民政府派出机关，驻地深圳市龙华区民治街道阳光路26号民治街道办事处，办公电话0755-81718200，邮政编码518131，办公时间工作日9:00—12:00、14:00—18:00，政务邮箱mzxcwhk@szlhq.gov.cn。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市龙华区民治街道办事处",
+    "telephone": "0755-81718200",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市龙华区民治街道阳光路26号民治街道办事处",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "单位地址",
+      "value": "深圳市龙华区民治街道阳光路26号民治街道办事处"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公电话",
+      "value": "0755-81718200"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "邮政编码",
+      "value": "518131"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公时间",
+      "value": "工作日 9:00—12:00、14:00—18:00"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "政务邮箱",
+      "value": "mzxcwhk@szlhq.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "执法投诉（一、二中队）",
+      "value": "0755-81718885"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "应急管理办",
+      "value": "0755-29362030"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公共服务办（劳动）",
+      "value": "0755-28119857"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "民治街道办联系方式",
+  "documentTitleEn": "Contact details of Minzhi Sub-district Office",
+  "documentIssuers": [
+    "深圳市龙华区民治街道办"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市龙华区民治街道办（《民治街道办联系方式》 https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "单位地址、办公电话、邮编、办公时间、政务邮箱及执法投诉渠道，取自官方「街道办信息公开目录 > 民治街道办 > 机构职能 > 联系方式」页，逐字转写；该页未列辖区面积与社区数，故不收录。"
+  ],
+  "datePublishedBasis": "not-stated"
+}

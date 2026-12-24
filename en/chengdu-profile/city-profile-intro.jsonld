@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:chengdu-profile:city-profile-intro",
+  "name": "Chengdu Overview",
+  "alternateName": "成都市情概况",
+  "description": "Chengdu is the capital of Sichuan Province, an important central city in the western region, a national historical and cultural city, and an international comprehensive transportation hub city. It serves such functions as the western economic center, the western science and technology innovation center, the western center for external exchange, and a national advanced manufacturing base, and is being built into a park city demonstration zone that practices the new development philosophy. By 2035, Chengdu's cultivated land retention shall be no less than 4.5399 million mu, of which the protected area of permanent basic farmland shall be no less than 4.1664 million mu; the ecological protection red line area shall be no less than 1,496.61 square kilometres, and the urban development boundary area shall be kept within 2,361.20 square kilometres.",
+  "text": [
+    "Chengdu is the capital of Sichuan Province, an important central city in the western region, a national historical and cultural city, and an international comprehensive transportation hub city.",
+    "It serves such functions as the western economic center, the western science and technology innovation center, the western center for external exchange, and a national advanced manufacturing base, and is being built into a park city demonstration zone that practices the new development philosophy.",
+    "By 2035, Chengdu's cultivated land retention shall be no less than 4,539,900 mu, of which the protected area of permanent basic farmland shall be no less than 4,166,400 mu;",
+    "The ecological protection red line area shall be no less than 1,496.61 square kilometres; the urban development boundary area shall be kept within 2,361.20 square kilometres;"
+  ],
+  "datePublished": "2024-09-27",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.gov.cn/zhengce/content/202409/content_6977829.htm",
+  "sourceEn": "https://www.gov.cn/zhengce/content/202409/content_6977829.htm",
+  "isBasedOn": "https://www.gov.cn/zhengce/content/202409/content_6977829.htm",
+  "documentTitle": "国务院关于《成都市国土空间总体规划（2021—2035年）》的批复_其他_中国政府网",
+  "documentTitleEn": "State Council Reply on the Master Plan for Land Space of Chengdu (2021–2035) — Other — Chinese Government Website (2021—2035)",
+  "documentIssuers": [
+    "国务院"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：国务院（《国务院关于《成都市国土空间总体规划（2021—2035年）》的批复_其他_中国政府网》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.gov.cn/zhengce/content/202409/content_6977829.htm",
+      "name": "国务院关于《成都市国土空间总体规划（2021—2035年）》的批复_其他_中国政府网"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/chengdu-profile/city-profile-intro.jsonld",
+      "name": "Chengdu Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

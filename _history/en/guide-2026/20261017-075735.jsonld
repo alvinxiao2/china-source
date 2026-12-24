@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:apec:guide-2026",
+  "name": "Shenzhen APEC 2026 Guide",
+  "alternateName": "深圳 APEC 2026 指南",
+  "description": "Shenzhen APEC 2026 Guide,gathering official information on the APEC Business Travel Card application and use,APEC dedicated channels and green channels,port clearance facilitation,inbound payment facilitation,foreign-related service facilities and Shenzhen's business-environment measures for seizing APEC opportunities. The APEC Business Travel Card is approved by the Consular Department of the Ministry of Foreign Affairs.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "APEC Business Travel Card approving authority",
+      "value": "Consular Department of the Ministry of Foreign Affairs (Shenzhen Foreign Affairs Office handles preliminary review within Shenzhen)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "APEC Business Travel Card validity",
+      "value": "5 years (travel to up to 16 APEC economies, maximum stay 60, 90 or 180 days)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Merchants accepting overseas cards",
+      "value": "41,000"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "POS terminals",
+      "value": "51,000"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Overseas visitors' non-cash payments, H1 2026",
+      "value": "106 million transactions, 15.616 billion yuan"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Smart translators",
+      "value": "25 units, covering 153 languages"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Multilingual signage",
+      "value": "7,500 signs updated"
+    }
+  ],
+  "numberOfItems": 16,
+  "hasPart": [
+    {
+      "@id": "apec/business-travel-card",
+      "name": "Application for the APEC Business Travel Card by Enterprise Personnel in Shenzhen (Preliminary Review)",
+      "description": "The APEC Business Travel Card (ABTC) is a multilateral visa facilitation policy adopted by APEC to promote trade and investment facilitation in the Asia-Pacific region. With the card and the corresponding valid passport indicated on the back, holders enjoy two major conveniences — visa and border clearance — and may enter approved economies multiple times within 5 years, travelling to up to 16 APEC economies, with a maximum stay of 60, 90 or 180 days depending on the economy. The Department of Consular Affairs of the Ministry of Foreign Affairs is the approval authority for the APEC Business Travel Card; the Shenzhen Foreign Affairs Office is responsible for the preliminary review within Shenzhen. Applicants are Shenzhen enterprises or law firms."
+    },
+    {
+      "@id": "apec/business-travel-card-usage",
+      "name": "Using the APEC Business Travel Card (Stay Duration / Visa Overriding / Scope of Application / Dedicated Channels)",
+      "description": "The APEC Business Travel Card provides holders with visa and border-clearance conveniences, but economies differ in stay duration, visa overriding, scope of application and use of dedicated channels: the maximum single stay allowed by each economy varies (60 days / 90 days / 180 days); some economies allow an applicant to hold only one valid entry visa, and a visa with a shorter validity may \"override\" and invalidate the five-year APEC Business Travel Card; the card does not apply to students, the spouses and children of business people, professional athletes, journalists and other specified persons; when using dedicated channels, holders must present both the valid APEC Business Travel Card and the valid passport used at the time of application."
+    },
+    {
+      "@id": "apec/dedicated-channel",
+      "name": "APEC Dedicated Channels (Setup at Shenzhen Ports and Requirements for Use)",
+      "description": "Shenzhen ports have set up dedicated channels and green channels for APEC Business Travel Card holders and visitors: the Shenzhen Bay Port has set up an APEC dedicated channel with clear floor guide stickers, as well as signage and bilingual guide maps in Chinese, English, Japanese and Korean; an APEC image ambassador wearing a sash is stationed at the enquiry desk to provide border-clearance liaison and guidance. In addition to Shenzhen Bay Port, ports across the city — including Futian Port, Huanggang Port, Luohu Port and Shenzhen Airport Port — have opened APEC green channels according to their own functional positioning and characteristics. When using them, holders must present both the valid APEC Business Travel Card and the valid passport used at the time of application."
+    },
+    {
+      "@id": "apec/payment-convenience",
+      "name": "Shenzhen Builds a Diversified Payment Ecosystem (Payment Facilitation for Overseas Visitors)",
+      "description": "Against the backdrop of the APEC China Year, Shenzhen has continued to build a diversified \"card, code, coin and wallet\" payment ecosystem to clear the bottlenecks in the entire consumption chain for overseas persons. The city currently has 41,000 merchants accepting foreign cards and 51,000 POS terminals; the country's first \"tap, view and scan\" digital RMB hard wallet covers nearly 40,000 merchants in Shenzhen; and in the first half of 2026, overseas persons' cashless payment transactions in Shenzhen reached 106 million, with a transaction amount of 15.616 billion yuan."
+    },
+    {
+      "@id": "apec/port-business-environment-measures",
+      "name": "Shenzhen Municipality's 2026 Measures for Optimizing the Port Business Environment",
+      "description": "The \"Shenzhen Municipality's 2026 Measures for Optimizing the Port Business Environment\" were issued and put into implementation by the Shenzhen Working Group on Optimizing the Port Business Environment on 20 July 2026. It sets out concrete measures in 19 areas: seizing the development opportunities of the APEC meeting, innovating the port clearance supervision model, improving the cross-border low-altitude supervision system, piloting cross-border e-commerce supervision reform, improving the cross-border e-commerce service system, accelerating the upgrading and renovation of road ports, accelerating the construction of sea and air port infrastructure, upgrading cross-border express and postal station facilities, improving port transport support facilities, cultivating and expanding AEO enterprises, improving the port consumption service level, deepening the payment facilitation reform, building an inbound service hub, upgrading urban travel services, increasing policy support for cruise ships, promoting yacht policy innovation, strengthening law enforcement inspections of fees in the import and export process, deepening Shenzhen-Hong Kong quality coordination and strengthening green trade services, so as to continuously build a market-oriented, law-based and internationalized port business environment."
+    },
+    {
+      "@id": "apec/services-facilities",
+      "name": "APEC Service Facilities and Convenience Measures (One-Stop Service Centre / Smart Translators / Payment Service Centre / Multilingual Signage)",
+      "description": "Shenzhen ports have built service facilities and convenience measures for people travelling in connection with APEC: one-stop service centres for foreign nationals have been completed and opened at Shenzhen Airport and Shenzhen Bay Port; 25 smart translators covering 153 languages have been deployed for barrier-free communication; an overseas visitor payment service centre has been launched, equipped with foreign-currency ATMs and exchange devices, and multilingual payment guides; and 7,500 multilingual signs of various kinds have been updated. Shenzhen Bay Port has signs, pointer signs and bilingual guide maps in Chinese, English, Japanese and Korean."
+    },
+    {
+      "@id": "apec/temporary-policy",
+      "name": "Work Plan of Shenzhen Municipality for Seizing APEC Opportunities to Accelerate the Building of a First-Class Business Environment",
+      "description": "To fully seize the major historic opportunity of the 33rd APEC Economic Leaders' Meeting being held in Shenzhen, to proactively benchmark against international first-class standards, comprehensively improve Shenzhen's business environment, shape new advantages for opening-up and cooperation, and strengthen new drivers of development, this work plan is hereby formulated. The plan sets out 21 measures under five areas: I. Facilitating the work and life of Hong Kong, Macao and foreign personnel in Shenzhen (7 measures); II. Enhancing the facilitation of international commercial exchanges (5 measures); III. Improving the efficiency of cross-border capital flows (3 measures); IV. Steadily and orderly carrying out cross-border data pilot programmes (3 measures); V. Creating a first-class international business environment atmosphere (3 measures)."
+    },
+    {
+      "@id": "transport/port-crossing",
+      "name": "Crossing through Shenzhen Ports",
+      "description": "Shenzhen has several ports open to the outside world, covering road, railway, water (seaport/cruise) and aviation. Shenzhen–Hong Kong land ports mostly adopt the \"two locations, two inspections\" or \"one location, two inspections\" clearance model; travellers should confirm the operating hours and clearance requirements of the target port before travelling. This list records each port's operating hours and basic information, taken from the \"Port Clearance Services\" section of the Port Office of the Shenzhen Municipal People's Government (published 2026-09-15)."
+    },
+    {
+      "@id": "customs/apec-shenzhen-customs",
+      "name": "Shenzhen Customs Explains APEC (Customs Clearance Volume / APEC and China Volume) and Statistics on Imports and Exports with APEC Economies",
+      "description": "Shenzhen Customs' \"Policy Interpretation\" published the APEC \"Explains\" series: Customs Clearance Volume \"Shenzhen Customs Explains APEC (Customs Clearance Volume)\" (published 2026-05-13 09:57) and China Volume \"Shenzhen Customs Explains APEC (APEC and China Volume)\" (published 2026-06-11 09:57), both with single-image bodies (no extractable text). \"Statistics Analysis\" also published \"Shenzhen's Imports and Exports with Other APEC Economies in the First 8 Months of 2026\" (published 2026-09-29 18:34), whose body is provided as a docx attachment. No dedicated APEC column or dedicated channel/green channel landing page was found on the Shenzhen Customs site; APEC information appears only as articles, so this item is article-level and does not fabricate a column URL."
+    },
+    {
+      "@id": "customs/passenger-clearance-guide",
+      "name": "Guide to Customs Clearance and Baggage/Articles Control for Inward and Outward Passengers (GACC English Site)",
+      "description": "This item consolidates three passenger guides on the GACC English site: Customs Clearance Guide for International Passengers, Customs Clearance of Inward/Outward Passengers' Carried Baggage, and Baggage & Postal Items Control. Key points: inward and outward passengers shall enter or leave the territory at places where customs is established, be subject to customs control and declare honestly; except those exempt from examination and those under the age of 16 travelling with adults, passengers must complete the Declaration Form of the PRC Customs for Inward/Outward Passengers' Baggage and Articles and declare truthfully. Passengers with nothing to declare choose the \"Nothing to Declare Channel\" (Green Channel); those carrying articles to declare choose the \"Goods to Declare Channel\" (Red Channel). Inward passengers must choose the Red Channel to declare: self-use articles from overseas valued at RMB 5,000 or above carried by Chinese residents; self-use articles intended to remain in the territory valued at RMB 2,000 or above carried by non-Chinese residents; alcoholic drinks 1,500 ml or above (alcoholic content 12% or above), 400 sticks or above of cigarettes, 100 sticks or above of cigars, 500g or above of tobacco; RMB 20,000 cash or above, or any foreign currencies in cash equivalent to US$5,000 or above; animals and plants, animal and plant products, microbes, biological products, human tissues, blood and blood products, etc. Amounts exceeding reasonable quantities for personal use are subject to duty."
+    },
+    {
+      "@id": "payment/foreign-card-binding",
+      "name": "Adding an Overseas Bank Card to a Mobile Payment App",
+      "description": "Foreign nationals can download and install apps such as WeChat, Alipay, or UnionPay, register accounts using foreign or Chinese phone numbers, and follow the prompts to add bank cards. Cards with Visa, Mastercard, UnionPay, American Express, JCB, Diners Club, and Discover logos can be added, and payments are made by scanning QR codes."
+    },
+    {
+      "@id": "payment/currency-exchange",
+      "name": "Foreign Currency Exchange",
+      "description": "Visitors from abroad can exchange foreign currencies for RMB cash in relevant countries or regions before arriving in China, carrying up to RMB 20,000 in cash per entry or exit. After arrival, foreign currencies can be exchanged at commercial bank outlets, authorized money changers, and self-service machines, and RMB cash can be withdrawn from ATMs using international bank cards."
+    },
+    {
+      "@id": "shenzhen-immigration/port-visa-authorities",
+      "name": "Contact Information of Major Port Visa Authorities in China (Including Shenzhen Ports)",
+      "description": "National Immigration Administration's Contact Information of Major Port Visa Authorities in China (published 2024-02-26), listing the email addresses and telephone numbers of major port visa authorities nationwide by province (municipality), city and port. For Shenzhen (Guangdong Province) there are 5 port visa authorities: Luohu Port, Huanggang Port, Shekou Inspection Center Port, Bao'an International Airport Port and Fuyong Ferry Terminal Port. This item gives the verbatim contact information for the 5 Shenzhen ports and notes that the page is the entrance to the national list."
+    },
+    {
+      "@id": "shenzhen-immigration/foreigner-visa-residence-guides",
+      "name": "Entry, Exit and Stay (Residence) of Foreigners - National Immigration Administration Service Guide List",
+      "description": "The National Immigration Administration Government Service Platform's \"Service Guidelines > Entry, Exit and Stay (Residence) of Foreigners\" contains 6 guidelines: Service Guide on Approval of Visa Extension, Change and Reissuance for Foreigners; Service Guide on Issuance, Extension, Change and Reissuance of Residence Permits for Foreigners; Service Guide on Issuance, Change and Reissuance of Stay Permits for Foreigners; Service Guide on Approval of Permanent Residence Eligibility for Foreigners; Service Guide on Issuance of Exit-Entry Permits for Foreigners; and Service Guide on Issuance of Travel Permits for Foreigners. The column page (Last-Modified Tue, 15 Sep 2026 08:04:22 GMT) lists these 6 guidelines."
+    },
+    {
+      "@id": "shenzhen-immigration/visa-extension-guide",
+      "name": "Service Guide on Approval of Visa Extension, Change and Reissuance for Foreigners",
+      "description": "National Immigration Administration's Service Guide on Approval of Visa Extension, Change and Reissuance for Foreigners. Scope: foreigners applying for extension, change or reissuance of a visa after entering with an ordinary visa. Legal basis: Exit and Entry Administration Law of the PRC and the Regulations of the PRC on the Administration of the Entry and Exit of Foreigners. Receiving authority: the NIA entrusts public security exit-entry administration organs at or above the prefecture-city level (including districts/counties of municipalities directly under the Central Government) to accept and issue foreigner visa documents; with approval of the NIA upon request of the provincial authority, county-level organs may accept and issue them under entrustment. Conditions: foreigners who entered with an ordinary visa and need to stay in China for non-diplomatic, non-official reasons may apply; in principle the application is made in person, but it may be made by the inviting entity/person, a relative of the applicant, or a specialised service agency where the applicant is under 16 or over 60 or mobility-impaired due to illness, has good stay/residence records and is not a first-time entrant, or the inviting entity/person provides a guarantee for the applicant's expenses. Time limit: the acceptance receipt is valid for no more than 7 working days from acceptance. Fees (non-reciprocal countries): zero-entry visa RMB 160/person; single-entry 206; double-entry 313; half-year multiple (incl. half-year) 413; one-year (incl. one-year) multiple 619; adding/removing accompanying persons 160; reciprocal countries charged per the prescribed standard."
+    },
+    {
+      "@id": "health/hospitals",
+      "name": "Shenzhen Hospital Directory and Medical Institution Lookup (Including International Healthcare)",
+      "description": "The \"Public Institutions > Hospitals\" section of Shenzhen Government Online is the searchable hospital directory: users can search by hospital name and filter by district (Futian, Luohu, Yantian, Nanshan, Bao'an, Longgang, Longhua, Pingshan, Guangming, Dapeng New District and Shenshan Special Cooperation Zone), level (Level 3/Level 2/Level 1/None), grade (Grade A/Grade B/Grade C/None) and clinical departments; the page notes that hospitals are ordered automatically by update time. On international healthcare, the International Medical Department of Shenzhen People's Hospital was officially inaugurated on 11 January 2026, integrating quality medical resources at home and abroad and providing one-stop international health management services covering outpatient care, inpatient care and dedicated examinations."
+    }
+  ],
+  "source": "https://www.sz.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.sz.gov.cn/",
+  "sourceBasis": "portal",
+  "documentTitle": "深圳政府在线（APEC）",
+  "documentTitleEn": "Shenzhen Government Online (APEC)",
+  "documentIssuers": [
+    "General Office of the Shenzhen Municipal People's Government",
+    "Foreign Affairs Office of the Shenzhen Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Shenzhen Municipal People's Government; Foreign Affairs Office of the Shenzhen Municipal People's Government (\"深圳政府在线（APEC）\" https://www.sz.gov.cn/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The APEC-related entries (business travel card/dedicated channels/payment facilitation/port business environment/service facilities/temporary policies/port clearance/customs/payment/visa) are taken from Shenzhen Government Online, the Shenzhen Foreign Affairs Office, Shenzhen Customs and other public pages and transcribed verbatim."
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "keywords": [
+    "гид по саммиту АТЭС 2026 в Шэньчжэне",
+    "guía APEC 2026 Shenzhen",
+    "دليل أبيك 2026 شنتشن",
+    "Shenzhen APEC 2026 Guide"
+  ]
+}

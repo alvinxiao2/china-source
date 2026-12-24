@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:customs:customs-statistics",
+  "name": "深圳海关统计栏目与月度资料清单",
+  "description": "深圳海关“政务公开 > 海关统计”下设统计数据与统计分析。统计数据为月度《深圳海关综合统计资料》（已列 2026 年 8 月至 4 月各月）；统计分析为“前 N 个月深圳市/惠州市进出口情况”等（含 2026 年前 8 个月深圳市进出口情况、惠州市进出口情况、深圳市对 APEC 其他经济体进出口情况、医疗器械出口、手机出口等）。",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "海关统计（栏目总入口）",
+      "description": "URL：http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/hgtj40/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "统计数据",
+      "description": "URL：http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/hgtj40/tjsj14/index.html ；月度《深圳海关综合统计资料》（已列 2026 年 8 月、7 月、6 月、5 月、4 月）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "统计分析",
+      "description": "URL：http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/hgtj40/tjfx3/index.html ；已列 2026 年前 8 个月深圳市进出口情况、惠州市进出口情况、深圳市对 APEC 其他经济体进出口情况、深圳市医疗器械出口情况、深圳市手机出口情况（均 2026-09-29）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "统计查询（海关统计服务指南）",
+      "description": "URL：http://shenzhen.customs.gov.cn/shenzhen_customs/zwfw/511720/511724/index.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "英文 Preliminary Release（GACC）",
+      "description": "URL：http://english.customs.gov.cn/statics/report/preliminary.html ；200，Last-Modified Wed, 09 Sep 2026 07:45:09 GMT；⚠️ 原始 HTML title 显示为「News - Newsroom - GACC」"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "英文 Monthly Bulletin（GACC）",
+      "description": "URL：http://english.customs.gov.cn/statics/report/monthly.html ；200，Last-Modified Fri, 18 Sep 2026 09:22:15 GMT；⚠️ 原始 HTML title 显示为「News - Newsroom - GACC」"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "英文 Quarterly Release（GACC）",
+      "description": "URL：http://english.customs.gov.cn/Statistics/Statistics?ColumnId=3 ；200，题「Statistics - GACC」"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "海关统计数据在线查询（总署）",
+      "description": "URL（中文）：http://stats.customs.gov.cn/ ；URL（英文）：http://stats.customs.gov.cn/indexEn 。**正文获取受限，仅标注来源 URL，不收录**"
+    }
+  ],
+  "source": "http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/hgtj40/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/hgtj40/index.html",
+  "documentTitle": "海关统计（中华人民共和国深圳海关）",
+  "documentTitleEn": "Customs Statistics (Shenzhen Customs of the PRC)",
+  "documentIssuers": [
+    "中华人民共和国深圳海关"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中华人民共和国深圳海关（《海关统计（中华人民共和国深圳海关）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "该政府站点当前仅支持 HTTP 访问（HTTPS 不可用），source 按 http 地址记录。",
+    "深圳海关站的月度《综合统计资料》与《前 N 个月进出口情况》正文多以附件形式提供，本件为栏目/篇目级。",
+    "海关总署统计数据在线查询（stats.customs.gov.cn）正文获取受限，仅标注。",
+    "英文发布页原始 HTML title 均显示为「News - Newsroom - GACC」，疑为 JS 渲染、title 未随内容更新；如实记录，不判断其内容为空。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/hgtj40/index.html",
+      "name": "海关统计（中华人民共和国深圳海关）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/customs/customs-statistics.jsonld",
+      "name": "深圳海关统计栏目与月度资料清单"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

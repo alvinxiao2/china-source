@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:lg-education",
+  "name": "Education Bureau of Longgang District, Shenzhen",
+  "alternateName": "深圳市龙岗区教育局",
+  "description": "The Education Bureau of Longgang District is a working department of the Longgang District People's Government at the full-division level,co-located with the Education Work Committee of the CPC Longgang District Committee. It administers pre-school,basic,vocational and adult education and privately run education and social-force school-running in the district,and is responsible for education supervision.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Education Bureau of Longgang District, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Institutional nature",
+      "value": "A working department of the Longgang District People's Government at the full-division level, co-located with the Education Work Committee of the CPC Longgang District Committee"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Internal bodies",
+      "value": "Office (Work Committee Office), Discipline Inspection and Audit Division, Basic Education and Moral Education Division, Higher, Vocational and Adult Education Division, Social-Force School-Running Administration Division (Approval Service Division), Pre-school Education Division, Safety Management Division, Off-Campus Training Regulation Division"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Directly affiliated bodies",
+      "value": "District Education Finance and Audit Centre, District Smart Education Centre, District School Planning and Construction Centre, District Education Examination Centre, Party-Masses Affairs Centre"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sample work updates",
+      "value": "Nearly 20,000 new public-school places; CUHK-Shenzhen launches an MSc in Artificial Intelligence; \"Longgao Sample\" at Huawei Connect 2026; 2025 annual inspection notice for Longgang private schools"
+    }
+  ],
+  "url": "https://www.lg.gov.cn/bmzz/jyj/",
+  "source": "https://www.lg.gov.cn/bmzz/jyj/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.lg.gov.cn/bmzz/jyj/",
+  "documentTitle": "龙岗区教育局-机构概况",
+  "documentTitleEn": "Education Bureau of Longgang District - Institutional Profile",
+  "documentIssuers": [
+    "Longgang District Education Bureau, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Longgang District Education Bureau, Shenzhen (\"龙岗区教育局-机构概况\" https://www.lg.gov.cn/bmzz/jyj/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The institutional nature, internal bodies and directly affiliated bodies are rendered verbatim from the \"Institutional Profile\" page of the Longgang District Education Bureau.",
+    "The sample work updates are taken from the work-updates and notice sections of the same site."
+  ],
+  "isBasedOn": "https://www.lg.gov.cn/bmzz/jyj/",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.lg.gov.cn/bmzz/jyj/",
+      "name": "龙岗区教育局-机构概况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/lg-education.jsonld",
+      "name": "Education Bureau of Longgang District, Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

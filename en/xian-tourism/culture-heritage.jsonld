@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xian-tourism:culture-heritage",
+  "name": "Xi'an Cultural Heritage",
+  "alternateName": "西安文化遗产",
+  "description": "The plan closely focuses on the goal of building a culturally strong city, takes the comprehensive improvement of the tourism environment as its theme, responds to visitors' needs for in-depth experience, quality service, cultural immersion, human warmth, transparent consumption and reassuring care, and focuses on the 6 major elements of tourism — food, accommodation, transport, sightseeing, shopping and entertainment — and the 6+2 key tasks. Issued by the Xi'an Municipal People's Government Office on August 28, 2026, the plan proposes to thoroughly implement the strategy of integrating culture and tourism and strives by the end of 2027 to achieve a continuing prominent role of culture-tourism integration in retaining visitors, vigorous progress in the industry star-standard system and an increasingly resonant city-specific service brand.",
+  "text": [
+    "I. Overall requirements Closely focusing on the goal of building a culturally strong city, with the theme of comprehensively improving the tourism environment, focusing on the six major elements of tourism — food, accommodation, transport, sightseeing, shopping and entertainment — and responding to visitors' needs for in-depth experience, quality service, cultural immersion, human warmth, transparent consumption and reassuring care, with the 6+2 key tasks as the lever, the tourism environment improvement year work is carried out in depth; by the end of 2027, strive to achieve increasingly visible results in market order governance, vigorous progress in the industry star-standard system, sound development of industry-leading benchmarks, a continuing prominent role of culture-tourism integration in retaining visitors, an increasingly resonant city-specific service brand, and marked results of environment improvement in boosting consumption.",
+    "Xi'an Municipal People's Government Office, August 28, 2026 (This text has been abridged). Xi'an Tourism Environment Improvement Year Work Plan: To thoroughly implement the strategy of integrating culture and tourism, accelerate the building of a world-class tourism destination, optimize the consumption environment of the tourism market, and focus on the goals of improving product quality, upgrading scenarios, enhancing service efficiency and raising order standards, this plan is formulated to systematically improve the quality, service level and brand influence of Xi'an's tourism environment."
+  ],
+  "datePublished": "2026-09-02",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.xa.gov.cn/gk/zcfg/zcwj/szfbgtwj/2095035127906242562.html",
+  "sourceEn": "https://www.xa.gov.cn/gk/zcfg/zcwj/szfbgtwj/2095035127906242562.html",
+  "isBasedOn": "https://www.xa.gov.cn/gk/zcfg/zcwj/szfbgtwj/2095035127906242562.html",
+  "documentTitle": "西安市人民政府办公厅关于印发旅游环境提升年工作方案的通知--西安市人民政府",
+  "documentTitleEn": "Notice of the Xi'an Municipal People's Government Office on Issuing the Tourism Environment Improvement Year Work Plan",
+  "documentIssuers": [
+    "西安市人民政府办公厅"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西安市人民政府办公厅（《西安市人民政府办公厅关于印发旅游环境提升年工作方案的通知--西安市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xa.gov.cn/gk/zcfg/zcwj/szfbgtwj/2095035127906242562.html",
+      "name": "西安市人民政府办公厅关于印发旅游环境提升年工作方案的通知--西安市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xian-tourism/culture-heritage.jsonld",
+      "name": "Xi'an Cultural Heritage"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

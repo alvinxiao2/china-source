@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-policy:private-investment-policy-environment-plan",
+  "name": "Implementation Plan on Further Improving the Policy Environment for Private Investment",
+  "alternateName": "关于进一步完善民间投资政策环境的实施方案",
+  "description": "Released by the Reform and Development Bureau of Xiongan New Area on April 20,2026. Based on the new area's phased characteristics of \"two equal emphases\" and \"three simultaneous advances,\" the plan aims to build a private investment policy environment system that is \"complete,fair and transparent,convenient and efficient.",
+  "text": [
+    "Implementation Plan on Further Improving the Policy Environment for Private Investment (Reform and Development Bureau of Xiongan New Area, 2026-04-20)",
+    "1. Establish a new-area-level private investment project pool. Quality projects that meet the 109 major projects of the national \"15th Five-Year Plan\" and the new area's industrial orientation are included in the new area's annual key project list."
+  ],
+  "datePublished": "2026-04-20",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.xiongan.gov.cn/20260420/b9ea13c735204987b7b54f379496aa24/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260420/b9ea13c735204987b7b54f379496aa24/c.html",
+  "documentTitle": "关于进一步完善民间投资政策环境的实施方案",
+  "documentTitleEn": "Implementation Plan on Further Improving the Policy Environment for Private Investment",
+  "documentIssuers": [
+    "Reform and Development Bureau of Hebei Xiongan New Area"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Reform and Development Bureau of Hebei Xiongan New Area (\"关于进一步完善民间投资政策环境的实施方案\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "服务优质”的民间投资政策环境体系",
+      "anchor": "服务优质”的民间投资政策环境体系"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260420/b9ea13c735204987b7b54f379496aa24/c.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/20260420/b9ea13c735204987b7b54f379496aa24/c.html",
+      "name": "关于进一步完善民间投资政策环境的实施方案"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/private-investment-policy-environment-plan.jsonld",
+      "name": "Implementation Plan on Further Improving the Policy Environment for Private Investment"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

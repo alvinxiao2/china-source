@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:guangming",
+  "name": "深圳市光明区光明街道办事处",
+  "alternateName": "Guangming Subdistrict Office, Guangming District, Shenzhen",
+  "description": "光明街道是光明区中心城区，地处深圳市西北部，土地面积30.11平方公里，其中约68%（约20.5平方公里）位于生态控制线内；下辖光明、翠湖、东周、迳口、碧眼、白花6个社区，总人口14.2万人。沿革：前身是始建于1958年1月的“广东省国营光明农场”；1979年因安置4000多名越南归难侨更名为“广东省光明华侨畜牧场”；",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市光明区光明街道办事处"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "设立",
+      "value": "前身 1958 年 1 月的“广东省国营光明农场”；2018 年 9 月起为光明区下辖 6 个街道之一"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "土地面积",
+      "value": "30.11 平方公里（其中约 68%，即约 20.5 平方公里，位于生态控制线内）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖社区",
+      "value": "光明、翠湖、东周、迳口、碧眼、白花 6 个社区"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "人口",
+      "value": "总人口 14.2 万人"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系电话",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "工作时间",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公交指引",
+      "value": "查不到（官方简介页未载）"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/xxgk/qbmbscxxgkml/gmbsc/xxgk/jgzz_118272/jdgk/content/post_11164916.html",
+  "source": "https://www.szgm.gov.cn/xxgk/qbmbscxxgkml/gmbsc/xxgk/jgzz_118272/jdgk/content/post_11164916.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/xxgk/qbmbscxxgkml/gmbsc/xxgk/jgzz_118272/jdgk/content/post_11164916.html",
+  "documentTitle": "光明街道概况",
+  "documentTitleEn": "Overview of Guangming Subdistrict",
+  "documentIssuers": [
+    "深圳市光明区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市光明区人民政府办公室（《光明街道概况》 https://www.szgm.gov.cn/xxgk/qbmbscxxgkml/gmbsc/xxgk/jgzz_118272/jdgk/content/post_11164916.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "街道概况（沿革/面积/社区/人口/经济）逐字取自官方「光明街道概况」页。联系电话、工作时间、公交指引源页未载，标为查不到。"
+  ],
+  "isBasedOn": "https://www.szgm.gov.cn/xxgk/qbmbscxxgkml/gmbsc/xxgk/jgzz_118272/jdgk/content/post_11164916.html",
+  "datePublishedBasis": "not-stated"
+}

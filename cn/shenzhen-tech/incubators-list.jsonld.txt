@@ -1,0 +1,209 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-tech:incubators-list",
+  "name": "深圳市孵化载体清单（科技企业孵化器与众创空间）",
+  "description": "深圳市科技创新局“科技服务 > 创新载体 > 孵化载体清单”公开全市科技企业孵化器与众创空间名录，页面分“孵化器”“众创空间”两张表，列 序号/载体名称/运营单位/级别（国家级、省级、市级）。按源页表格逐行计数：孵化器169条、众创空间327条，合计496条。",
+  "numberOfItems": 25,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "孵化器·深圳硅谷大学城创业园",
+      "description": "运营单位：深圳硅谷大学城创业园管理有限公司；级别：国家级、市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "孵化器·深圳市留学人员（龙岗）创业园",
+      "description": "运营单位：深圳市龙岗区城投科技服务有限公司；级别：国家级、市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "孵化器·深圳市福田区高新技术创业中心",
+      "description": "运营单位：深圳市福田区高新技术创业中心；级别：国家级、市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "孵化器·深圳市佳利泰孵化器管理有限公司",
+      "description": "运营单位：深圳市佳利泰孵化器管理有限公司；级别：市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "孵化器·中国科学院深圳先进技术研究院",
+      "description": "运营单位：中国科学院深圳先进技术研究院；级别：市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "孵化器·中国（深圳）设计之都科技企业孵化器",
+      "description": "运营单位：深圳市灵狮文化产业投资有限公司；级别：市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "孵化器·国家集成电路设计深圳产业化基地",
+      "description": "运营单位：深圳集成电路设计产业化基地管理中心；级别：市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "孵化器·深圳市留学生创业园",
+      "description": "运营单位：深圳市留学生创业园有限公司；级别：国家级、市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "孵化器·深圳航天科技创新研究院",
+      "description": "运营单位：深圳航天科技创新研究院；级别：市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "孵化器·中国科技开发院",
+      "description": "运营单位：中国科技开发院有限公司；级别：国家级、市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "孵化器·虚拟大学园孵化器",
+      "description": "运营单位：深圳虚拟大学园管理服务中心；级别：国家级、市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "孵化器·深港产学研基地",
+      "description": "运营单位：深港产学研基地；级别：国家级、市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "孵化器·南山数字文化产业基地",
+      "description": "运营单位：南山区科技创业服务中心；级别：国家级、市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "孵化器·蛇口火炬创业园",
+      "description": "运营单位：深圳市北科创业有限公司；级别：国家级、市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "孵化器·深圳清华大学研究院",
+      "description": "运营单位：深圳清华大学研究院；级别：市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "众创空间·大公坊创客基地",
+      "description": "运营单位：深圳市大典创新供应链有限公司；级别：国家级、市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "众创空间·深圳国际生物谷·海洋生物产业园创客空间",
+      "description": "运营单位：深圳市大鹏新区投资控股有限公司；级别：市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "众创空间·华强北国际创客中心",
+      "description": "运营单位：深圳华强北国际创客中心有限公司；级别：国家级、市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "众创空间·赛格创客中心",
+      "description": "运营单位：深圳市赛格创业汇有限公司；级别：国家级、市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "众创空间·希格斯全球智造中心",
+      "description": "运营单位：深圳市希格斯众创科技有限公司；级别：国家级、市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "众创空间·汇盈销众创空间",
+      "description": "运营单位：深圳市众扬汇科技股份有限公司；级别：国家级、市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "众创空间·星河创客世界",
+      "description": "运营单位：深圳市星河产业投资运营有限公司；级别：市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "众创空间·云之咖啡创客大本营",
+      "description": "运营单位：富泰华工业（深圳）有限公司；级别：国家级、市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "众创空间·“蜂群”物联网创客空间",
+      "description": "运营单位：深圳市蜂群物联产业服务有限公司；级别：国家级、市级"
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "众创空间·3D打印创客空间",
+      "description": "运营单位：深圳光华伟业股份有限公司；级别：国家级、市级"
+    }
+  ],
+  "source": "http://stic.sz.gov.cn/kjfw/cxzt/kjqyfhqmd",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "http://stic.sz.gov.cn/kjfw/cxzt/kjqyfhqmd",
+  "documentTitle": "孵化载体清单（深圳市科技创新局）",
+  "documentTitleEn": "List of Incubation Carriers (Shenzhen Science and Technology Innovation Bureau)",
+  "documentIssuers": [
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市科技创新局（《孵化载体清单（深圳市科技创新局）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "scheme:\"http-only\" —— https 端点（https://stic.sz.gov.cn/kjfw/cxzt/kjqyfhqmd）重定向至 http；故 source 记 http 地址。",
+    "全表条数与级别分布（按源页表格逐行计数）：孵化器169条（市级118、国家级、市级43、国家级4、省级、市级3、省级1）；众创空间327条（市级191、国家级、市级89、国家级21、省级13、省级、市级10、国家专业化2、国家专业化、省级1）。",
+    "本件 itemListElement 收录前15条孵化器与前10条众创空间示例（逐字取自源页表格）；完整清单以源页为准。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "http://stic.sz.gov.cn/kjfw/cxzt/kjqyfhqmd",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://stic.sz.gov.cn/kjfw/cxzt/kjqyfhqmd",
+      "name": "孵化载体清单（深圳市科技创新局）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/incubators-list.jsonld",
+      "name": "深圳市孵化载体清单（科技企业孵化器与众创空间）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

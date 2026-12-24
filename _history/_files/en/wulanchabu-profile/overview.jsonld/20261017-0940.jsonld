@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:wulanchabu-profile:overview",
+  "name": "Ulanqab City Overview",
+  "documentTitle": "走进乌兰察布（乌兰察布市人民政府）",
+  "documentTitleEn": "About Ulanqab (Ulanqab Municipal People's Government)",
+  "alternateName": "乌兰察布城市介绍",
+  "description": "Aggregation layer for the city profile of Ulanqab: city overview, physical geography, history and humanities, mineral resources, population and ethnicity, economic development, local specialties, social undertakings, banners/counties/districts and city cards, plus the \"Grassland Cloud Valley\" computing (big data) industry and investment environment.",
+  "hasPart": [
+    {
+      "@id": "wulanchabu-profile/city-profile-intro",
+      "name": "Ulanqab City Overview",
+      "description": "Ulanqab City Overview, identical to the text of the City Overview section page. It introduces the city's total area of 54,500 square kilometers, registered population of 2.551 million, permanent resident population of 1.557 million at the end of 2025 and jurisdiction over 11 banners, counties and urban districts, covering four aspects: a treasure land of resources, a summer refuge, a hot land of industry and an open highland. It appends the main economic indicators for the whole of 2025 and the first quarter of 2026."
+    },
+    {
+      "@id": "wulanchabu-profile/geography",
+      "name": "Physical Geography",
+      "description": "The Physical Geography section page of Ulanqab, with its long text embedded directly in the section page, containing geology and landforms plus climate and meteorology. Geomorphologically, from north to south the area consists of the Inner Mongolia Plateau, the Ulanqab Hills, the Yinshan Mountains and hilly tablelands; it is 458 kilometers from east to west and 442 kilometers from north to south, with a total area of 54,500 square kilometers, and its highest point, the main peak of Sumu Mountain, is 2,349 meters above sea level. The climate is a middle-temperate continental monsoon climate, with average annual precipitation of 250–430 millimeters, and the city has been named the \"Summer Resort Capital of the Chinese Grasslands\" by the Chinese Meteorological Society."
+    },
+    {
+      "@id": "wulanchabu-profile/history-humanities",
+      "name": "History and Humanities",
+      "description": "The History and Humanities section page of Ulanqab, with its long text embedded directly in the section page. It records the historical evolution from the Warring States, Qin and Han through the Republic of China to New China: most of the area was the territory of the State of Zhao and the Xiongnu during the Warring States; in the Yuan dynasty the Jining Route was set up in present-day Jining District, the origin of the name \"Jining\"; the Ulanqab League was formed in the Kangxi reign of the Qing dynasty; and in December 2003 the league was abolished and established as a city. The end records cultural relics and historic sites and the current jurisdiction of 1 district, 1 city, 4 banners and 5 counties."
+    },
+    {
+      "@id": "wulanchabu-profile/mineral-resources",
+      "name": "Mineral Resources",
+      "description": "The Mineral Resources section page of Ulanqab, with its long text embedded directly in the section page, containing mineral resources, water resources, biological resources and green energy. More than 80 minerals have been discovered and 49 have proven reserves; a large oil field with reserves of 100 million tons has been found within Siziwang Banner; and molybdenum metal reserves are 2.6 million tons (the world's largest molybdenum mine). In green energy, the effective wind farm area accounts for one tenth of the country's and annual sunshine hours reach 3,200, so the city is known as the \"Three Gorges in the Air, Capital of Wind and Light\"."
+    },
+    {
+      "@id": "wulanchabu-profile/population-ethnicity",
+      "name": "Population and Ethnicity",
+      "description": "The Population and Ethnicity section page of Ulanqab, with its long text embedded directly in the section page. The city has a total area of 54,500 square kilometers and a total registered population of 2.551 million, with 49 ethnic groups including Han, Mongolian, Hui, Manchu, Daur, Evenki and Korean. According to 2025 sampling surveys, at the end of the year the permanent resident population was 1.557 million, the urbanization rate of the permanent resident population was 64.1%, and the natural population growth rate was -9.4‰."
+    },
+    {
+      "@id": "wulanchabu-profile/economy",
+      "name": "Economic Development",
+      "description": "The Economic Development section page of Ulanqab, with its long text embedded directly in the section page, as a review of 2025 work. It covers the building of the ecological security barrier, the security and stability barrier, the energy and strategic resource base, the agricultural and livestock product base and the bridgehead for opening up northward, as well as economic operation, project construction, consumption vitality, the computing power industry, the ferroalloy industry, the new material industry, the business environment, urban-rural integration and social livelihood. In 2025 the gross regional product reached 126.03 billion yuan, up 4.8%."
+    },
+    {
+      "@id": "wulanchabu-profile/local-specialties",
+      "name": "Local Specialties",
+      "description": "The Local Specialties section page of Ulanqab, listing local specialties in list form. The page's first screen lists 9 items, and pagination on the source page shows 33 in total. The first screen lists glass dumplings, Zhuozi Mountain smoked chicken, Xinghe graphite, Chahar Right Middle Banner carrots, Manhan Mountain delicacies, Siziwang Banner sheep, potatoes, buckwheat and Liangcheng vegetables and melons."
+    },
+    {
+      "@id": "wulanchabu-profile/social-undertakings",
+      "name": "Social Undertakings",
+      "description": "The Social Undertakings section page of Ulanqab, with its long text embedded directly in the section page, recording the 2025 livelihood security situation. It includes 6,577 new urban jobs and vocational skills training for 19,500 person-times; the one-year free preschool policy benefiting 8,356 children and 1,620 new school places; one national-level key clinical specialty approved; 15 township-level regional elderly care service centers and 122 village-level elderly care service stations built; and 155 nationwide Ulan Muqir tours of the \"Northern Frontier Culture Tour of China\", among others."
+    },
+    {
+      "@id": "wulanchabu-profile/banner-county-districts",
+      "name": "Introduction to Banners, Counties and Districts",
+      "description": "The main section page \"Introduction to Banners, Counties and Districts\" under \"Impression Ulanqab\" of Wulanchabu, linking to the official websites of the banners, counties and districts in list form. The page's first screen lists 9 items, and pagination on the source page shows 11 in total. The first screen lists Jining District, Fengzhen City, Siziwang Banner, Chahar Right Front Banner, Chahar Right Middle Banner, Chahar Right Rear Banner, Zhuozi County, Shangdu County and Xinghe County."
+    },
+    {
+      "@id": "wulanchabu-profile/city-cards-hub",
+      "name": "City Cards",
+      "description": "The City Cards main section page under \"Impression Ulanqab\" of Wulanchabu, listing city cards in list form. The page's first screen lists 9 items, and pagination on the source page shows 10 in total. The first screen lists National Food Safety Demonstration City, Capital of Chinese Potatoes, Top Ten Summer Resort Tourism Cities, Summer Resort Capital of the Chinese Grasslands, National Garden City, National Sanitary City, Capital of Chinese Oats, \"Three Gorges in the Air, Capital of Wind and Light\" and Capital of Grassland Leather."
+    },
+    {
+      "@id": "wulanchabu-industry/chahar-hitech-zone",
+      "name": "Investing in Ulanqab · Chahar High-Tech Development Zone",
+      "description": "A park-level investment introduction released by the Investment Promotion Bureau of Ulanqab on April 1, 2026. It states that the Chahar High-Tech Development Zone is located on the eastern side of the central urban area of Ulanqab and is the city's industry-city integration demonstration zone; it was approved as a regional-level development zone in April 2006 and as a regional-level high-tech development zone in August 2022, directly managed by the municipal Party committee and government. With a planned area of 62.3 square kilometers (including the Yiwutang, Bayin and industry-city integration sub-areas), it has formed an industrial pattern dominated by information technology, equipment manufacturing and chemicals, with new materials, agricultural and livestock product processing and modern services developing in coordination; it hosts 230 settled enterprises, including 55 above-scale enterprises, 50 technology-based SMEs and 28 R&D institutions. The complete investment guide is provided for download as an attachment."
+    },
+    {
+      "@id": "wulanchabu-industry/erlianhot-logistics-hub",
+      "name": "Investing in Ulanqab | Ulanqab-Erenhot National Logistics Hub Park",
+      "description": "A park-level investment introduction released by the Investment Promotion Bureau of Ulanqab on April 1, 2026. It states that the Ulanqab-Erenhot National Logistics Hub Park is the only cross-league/city development zone in the Inner Mongolia Autonomous Region, officially inaugurated on March 17, 2022, covering a total area of 64.05 square kilometers. Focusing on the import of resource-based products from Russia, Mongolia and Europe and the export of domestic industrial and agricultural products, it builds a \"one park, six zones\" development pattern combining a trinity comprehensive transport system (\"railway port + highway port + airport\") plus port functions plus an industrial economy. The six zones are the Qisumu International Logistics Industrial Park, the Comprehensive Logistics Park, the Airport-adjacent Industrial Park, the Northern Home Furnishing Industrial Park, the Northern Land Port International Logistics Park and the Erenhot Border Economic Cooperation Zone. The complete investment guide is provided for download as an attachment."
+    },
+    {
+      "@id": "wulanchabu-industry/investment-guide",
+      "name": "Ulanqab Investment Guide",
+      "description": "An introductory page of the investment guide released by the Investment Promotion Bureau of Ulanqab on September 8, 2026. The text states that 2026 is the opening year of the \"15th Five-Year Plan\"; Ulanqab anchors its development goals and seizes strategic opportunities, focusing on developing characteristic advantageous industries such as new energy, green alloys, green computing power and new materials, and that, to precisely serve investors and fully present Ulanqab's investment environment, industrial directions and factor costs, it invites merchants to invest. The complete Ulanqab Investment Guide is provided for download as an attachment."
+    },
+    {
+      "@id": "wulanchabu-policy/big-data-14th-five-year-plan",
+      "name": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the \"14th Five-Year Plan\" for the Development of the Big Data Industry of Ulanqab City",
+      "description": "Issued by the General Office of Ulanqab Municipal People's Government in January 2022 (dated January 17, 2022); the Plan was reviewed and adopted at the 2nd executive meeting of the Municipal People's Government in 2022. The Plan starts in 2022 and runs through 2025. Centering on cloud computing and big data as strategic industries and on the \"Grassland Cloud Valley\" brand, it analyzes the strengths and weaknesses of the city's informatization and industrial development and sets out the development goals, main tasks, key projects and safeguard measures for the big data industry during the 14th Five-Year Plan period."
+    }
+  ],
+  "source": "https://www.wulanchabu.gov.cn/zjwlcb/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zjwlcb/index.html",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Ulanqab Municipal People's Government\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "This item is an aggregation layer; the specific content of each referenced entity prevails."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Ulanqab City"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Total area",
+      "value": "54,500 sq km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Permanent population",
+      "value": "1.557 million (end of 2025)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Administrative divisions",
+      "value": "11 banners, counties and urban districts"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Titles",
+      "value": "Summer Resort Capital of the Chinese Grasslands; Shenzhou Homeland"
+    }
+  ],
+  "datePublishedBasis": "not-stated"
+}

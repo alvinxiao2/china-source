@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:qianhai-stone-park",
+  "name": "前海石公园",
+  "description": "前海石公园用地约8.46万平方米，见证了前海自贸区一直以来的蓬勃发展。2012年12月7日，习近平总书记站在这块巨石前，发出了改革开放再出发的号召；2018年10月24日，他再次来到这里，向世界宣示中国改革不停顿、开放不止步。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "原文出处",
+      "value": "前海石公园（https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12595655.html）"
+    }
+  ],
+  "address": "广东省深圳市南山区前海自贸合作区前湾二路",
+  "openingHours": "6:00-23:00",
+  "source": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12595655.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12595655.html",
+  "documentTitle": "前海石公园",
+  "documentTitleEn": "Qianhai Stone Park",
+  "documentIssuers": [
+    "深圳市城市管理和综合执法局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市城市管理和综合执法局（《前海石公园》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12595655.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12595655.html",
+      "name": "前海石公园"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/qianhai-stone-park.jsonld",
+      "name": "前海石公园"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

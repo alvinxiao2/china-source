@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-policy:earthquake-disaster-14th-five-year-plan",
+  "name": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the \"14th Five-Year Plan\" for Earthquake Disaster Prevention and Reduction of Ulanqab City",
+  "alternateName": "乌兰察布市人民政府办公室关于印发《乌兰察布市“十四五”防震减灾规划》的通知",
+  "description": "Issued by the General Office of Ulanqab Municipal People's Government in June 2022 (dated May 31, 2022); the Plan was reviewed and adopted at the 10th executive meeting of the Municipal People's Government in 2022. It is formulated in accordance with the Law of the People's Republic of China on Earthquake Disaster Prevention and Reduction and the Regulations of Inner Mongolia Autonomous Region on Earthquake Disaster Prevention and Reduction. By 2025 the city's public service system for earthquake disaster prevention and reduction will be basically completed and its capacity for \"preventing major earthquakes and reducing major disasters\" continuously improved; by 2035 the city's earthquake disaster prevention and reduction undertakings will be basically modernized.",
+  "text": [
+    "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the \"14th Five-Year Plan\" for Earthquake Disaster Prevention and Reduction of Ulanqab City (General Office of Ulanqab Municipal People's Government, May 31, 2022)",
+    "Overall goal for the \"14th Five-Year Plan\" period: by 2025, the capacity for earthquake monitoring, forecasting and early warning, earthquake disaster risk prevention and control, earthquake disaster prevention and reduction public services, and earthquake emergency rescue support will be significantly improved, and the city's public service system for earthquake disaster prevention and reduction will be basically completed."
+  ],
+  "datePublished": "2022-06-02",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "planPeriod": {
+    "start": "2021",
+    "end": "2025"
+  },
+  "source": "https://www.wulanchabu.gov.cn/gfxwj/135913.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/gfxwj/135913.html",
+  "documentTitle": "乌兰察布市人民政府办公室关于印发《乌兰察布市“十四五”防震减灾规划》的通知",
+  "documentTitleEn": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the \"14th Five-Year Plan\" for Earthquake Disaster Prevention and Reduction of Ulanqab City",
+  "documentIssuers": [
+    "General Office of Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of Ulanqab Municipal People's Government (\"乌兰察布市人民政府办公室关于印发《乌兰察布市“十四五”防震减灾规划》的通知\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/gfxwj/135913.html"
+}

@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:health:medical-insurance",
+  "name": "深圳医保办事指南与常用查询",
+  "description": "深圳市医疗保障局「政务服务」提供医疗保险、生育保险、医疗征收类办事指南，含普通门诊定点医疗机构选定、门诊费用报销、住院费用报销、异地安置退休人员备案、异地长期居住人员备案、常驻异地工作人员备案、异地转诊人员备案、门诊特定病种待遇认定、生育津贴支付、产前检查就医确认。",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "选定普通门诊定点医疗机构（办事指南事项：普通门诊定点医疗机构选定）。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "就医后办理费用报销：门诊费用报销、住院费用报销，以及医疗救助对象医疗费用手工（零星）报销。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "异地就医办理备案：异地安置退休人员备案、异地长期居住人员备案、常驻异地工作人员备案、异地转诊人员备案。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "就医前查询：医保定点医院、医保定点药店、口腔种植医疗机构、诊疗项目、服务设施、药品目录、医疗服务价格目录；并可查报销额度、查个账余额。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "生育相关事项：生育津贴支付、产前检查就医确认、产前检查费支付、生育医疗费支付、计划生育医疗费支付。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "医保定点医院查询"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "医保定点药店查询"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "药品目录"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "医疗服务价格目录"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "查报销额度"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "查个账余额"
+    }
+  ],
+  "totalTime": "官方原文未列明，建议以官方平台实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以官方平台实时信息为准",
+  "source": "https://hsa.sz.gov.cn/zwfw",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://hsa.sz.gov.cn/zwfw",
+  "documentTitle": "政务服务 · 办事指南（深圳市医疗保障局）",
+  "documentTitleEn": "Government Services · Service Guides (Shenzhen Municipal Healthcare Security Bureau)",
+  "documentIssuers": [
+    "深圳市医疗保障局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市医疗保障局（《政务服务 · 办事指南（深圳市医疗保障局）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页（政务服务 · 办事指南）为事项清单，未给出编号办理步骤；本件 step 按源页所列事项类别归并转写，未增补源页以外的信息。",
+    "咨询渠道：电话 12345；市医保局各分局咨询电话与地址见源页页脚（医保局首页 https://hsa.sz.gov.cn/）。",
+    "医保局首页另有「打击欺诈骗保」举报邮箱与电话（12345）；个人服务子页需登录后方可使用。",
+    "源页未列 totalTime / estimatedCost，故不填。"
+  ],
+  "isBasedOn": "https://hsa.sz.gov.cn/zwfw",
+  "datePublishedBasis": "not-stated"
+}

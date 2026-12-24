@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:psq-zhuti",
+  "name": "Thematic Services of Pingshan District, Shenzhen",
+  "alternateName": "深圳市坪山区主题服务",
+  "description": "Pingshan District's thematic services gather service entry points by theme and scenario.Public services include the Pingshan District service guide, covering the six subdistricts of Pingshan, Kengzi, Longtian, Shijing, Maluan and Biling, together with public services and targeted policy push.'One matter' services include teacher qualification recognition, marriage registration, business premises renovation and restaurant opening.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "People's Government of Pingshan District, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Public services",
+      "value": "Pingshan District service guide (subdistricts of Pingshan, Kengzi, Longtian, Shijing, Maluan, Biling); public services; targeted policy push"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "One-matter services",
+      "value": "Teacher qualification recognition; marriage registration; business premises renovation; restaurant opening"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Whole-life-cycle services",
+      "value": "Science and technology innovation, social security, knowledge graph, medical health, legal aid, household registration, enterprise establishment, childbirth, one-stop quality services, industrial space leasing"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Common enquiry services",
+      "value": "Social insurance, park parking, marriage registration, school-place enquiry for housing, designated medical insurance units, provident fund outlets, train schedules, hospital appointments, Pingshan weather, vehicle licence lottery, new vehicle registration, driving test booking, traffic violations, Shenzhen Metro, flight status, education verification, water, electricity and gas bills"
+    }
+  ],
+  "source": "https://www.szpsq.gov.cn/ztfw/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szpsq.gov.cn/ztfw/index.html",
+  "documentTitle": "主题服务-坪山区人民政府",
+  "documentTitleEn": "Thematic Services - Pingshan District People's Government",
+  "documentIssuers": [
+    "General Office of the CPC Pingshan District Committee (Office of the People's Government of Pingshan District, Shenzhen; Foreign Affairs Office of Pingshan District; Archives Bureau of Pingshan District)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the CPC Pingshan District Committee (Office of the People's Government of Pingshan District, Shenzhen; Foreign Affairs Office of Pingshan District; Archives Bureau of Pingshan District) ('主题服务-坪山区人民政府' https://www.szpsq.gov.cn/ztfw/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Service item names are rendered verbatim from the source page."
+  ],
+  "isBasedOn": "https://www.szpsq.gov.cn/ztfw/index.html",
+  "datePublishedBasis": "not-stated"
+}

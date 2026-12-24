@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:huhhot-tourism:getting-there",
+  "name": "Hohhot Transport and Access",
+  "alternateName": "呼和浩特交通抵达",
+  "description": "Per the 2024 Hohhot Statistical Communique on National Economic and Social Development, road freight volume for the year was 163.6504 million tonnes, up 7.7% over the previous year, and road passenger volume was 2.1384 million person-trips, down 10.2%. At year-end the city had 1.53 million motor vehicles, up 74,000.",
+  "text": [
+    "Road freight volume for the year was 163.6504 million tonnes, up 7.7% over the previous year; road freight turnover was 20.170 billion tonne-kilometres, up 7.8%; road passenger volume was 2.1384 million person-trips, down 10.2%; road passenger turnover was 273 million passenger-kilometres, down 8.0%.",
+    "At year-end the city had 1.53 million motor vehicles, up 74,000 from the previous year; of these, 1.405 million were passenger vehicles, up 68,000; 81,000 were trucks, up 2,000; and 2,281 were special-purpose vehicles, down 1."
+  ],
+  "datePublished": "2025-04-03",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://tjj.huhhot.gov.cn/wzwh/zxfb/202504/t20250403_1874273.html",
+  "sourceEn": "http://tjj.huhhot.gov.cn/wzwh/zxfb/202504/t20250403_1874273.html",
+  "isBasedOn": "http://tjj.huhhot.gov.cn/wzwh/zxfb/202504/t20250403_1874273.html",
+  "documentTitle": "呼和浩特市2024年国民经济和社会发展统计公报（交通）",
+  "documentTitleEn": "Hohhot 2024 Statistical Communique (Transport section)",
+  "documentIssuers": [
+    "呼和浩特市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：呼和浩特市统计局（《呼和浩特市2024年国民经济和社会发展统计公报（交通）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://tjj.huhhot.gov.cn/wzwh/zxfb/202504/t20250403_1874273.html",
+      "name": "呼和浩特市2024年国民经济和社会发展统计公报（交通）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/huhhot-tourism/getting-there.jsonld",
+      "name": "Hohhot Transport and Access"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

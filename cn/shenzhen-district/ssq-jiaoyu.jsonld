@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:ssq-jiaoyu",
+  "name": "深圳市深汕特别合作区教育服务",
+  "alternateName": "Education Services of the Shenzhen-Shanwei Special Cooperation Zone",
+  "description": "深汕特别合作区教育服务涵盖义务教育招生、教师招聘与教育政策。通知公告（照源页逐字）：深汕特别合作区2026年秋季义务教育招生入学指引；深圳市深汕特别合作区2026年“银龄计划”退休教师招聘公告；深圳市深汕特别合作区2026年引进基础教育人才公告（第一批）。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市深汕特别合作区党政办公室"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "通知公告",
+      "value": "2026年秋季义务教育招生入学指引；2026年“银龄计划”退休教师招聘公告；2026年引进基础教育人才公告（第一批）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "入学方式",
+      "value": "义务教育阶段公办学校实行积分入学管理办法（试行），满分100分，设基础积分和加分两类"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "积分项",
+      "value": "户籍、家庭住房、社保购买情况、合作区工作年限等"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "政策法规",
+      "value": "《广东省基础教育人工智能全域场景应用指南》《深圳市普通高中体育与健康等科目学业水平考试实施办法》《深圳市中小幼教师继续教育学分管理办法》及政策解读"
+    }
+  ],
+  "source": "https://www.szss.gov.cn/sstbhzq/cs/jyfw/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szss.gov.cn/sstbhzq/cs/jyfw/",
+  "documentTitle": "教育服务_深汕网",
+  "documentTitleEn": "Education Services - Shenshan Net",
+  "documentIssuers": [
+    "深圳市深汕特别合作区党政办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市深汕特别合作区党政办公室（《教育服务_深汕网》 https://www.szss.gov.cn/sstbhzq/cs/jyfw/）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "通知公告、常见问题、政策法规条目标题取自深汕网「教育服务」页，逐字转写；积分入学办法要点取自《深圳市深汕特别合作区义务教育阶段公办学校积分入学管理办法（试行）》。"
+  ],
+  "isBasedOn": "https://www.szss.gov.cn/sstbhzq/cs/jyfw/",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szss.gov.cn/sstbhzq/cs/jyfw/",
+      "name": "教育服务_深汕网"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ssq-jiaoyu.jsonld",
+      "name": "深圳市深汕特别合作区教育服务"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

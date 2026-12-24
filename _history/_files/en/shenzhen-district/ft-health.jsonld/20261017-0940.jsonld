@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:ft-health",
+  "name": "Health and Medical Resources of Futian District",
+  "alternateName": "福田区医疗卫生资源",
+  "description": "A directory of health and medical resources published by Futian District,Shenzhen,organized into five lists:district-run public hospitals,public-health service institutions,maternity/childbirth service institutions,vaccination sites and community health centers. According to the 'Futian Overview' (2026-02-26),Futian has more than 1,200 medical and health institutions,including 9 Grade-3A hospitals and about 15,000 hospital beds;it has formed 3 healthcare groups in a '3+10' grid service pattern.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Futian District, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Directory categories",
+      "value": "district-run public hospitals; public-health service institutions; maternity service institutions; vaccination sites; community health centers (5)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Medical institutions",
+      "value": "over 1,200"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Grade-3A hospitals",
+      "value": "9"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Hospital beds",
+      "value": "about 15,000"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Community health centers",
+      "value": "105"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Family-doctor signing rate (key groups)",
+      "value": "over 97%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Subdistrict public-health center coverage",
+      "value": "100%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Healthcare groups",
+      "value": "3 (a '3+10' grid service pattern)"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/ggfwzy/ylwsjg/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szft.gov.cn/ggfwzy/ylwsjg/index.html",
+  "documentTitle": "Health and Medical Resources - Futian Government Online",
+  "documentTitleEn": "Health and Medical Resources - Futian Government Online",
+  "documentIssuers": [
+    "General Office of the People's Government of Futian District, Shenzhen",
+    "Futian District Government Service and Data Administration"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the People's Government of Futian District, Shenzhen; Futian District Government Service and Data Administration (\"Health and Medical Resources - Futian Government Online\" https://www.szft.gov.cn/ggfwzy/ylwsjg/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "The five directory categories come from the 'Public Service Resources > Health and Medical Resources' topic page; institution and resource figures are transcribed verbatim from the 'Futian Overview' (2026-02-26). Specific institution lists follow their sub-pages."
+  ],
+  "isBasedOn": "https://www.szft.gov.cn/ggfwzy/ylwsjg/index.html",
+  "datePublishedBasis": "not-stated"
+}

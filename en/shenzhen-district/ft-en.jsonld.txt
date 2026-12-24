@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:ft-en",
+  "name": "Futian District (English City Portal)",
+  "alternateName": "福田政府在线英文门户",
+  "description": "The official English-language portal of the People's Government of Futian District, Shenzhen, aimed at foreign residents and visitors.It is organized into Home, About Futian, Govt., News, Services, Business, Travel and Contact Us, with Latest news, Expats, What's On, and Photos & Videos sections on the homepage.Footer service links include Transportation, Hospitals, Schools, Visa, Checkpoints, Residence, Hotlines and Volunteers.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "People's Government of Futian District, Shenzhen",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Room 1409, No. 123 Fumin Road, Futian District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Sections",
+      "value": "Home, About Futian, Govt., News, Services, Business, Travel, Contact Us"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Footer services",
+      "value": "Transportation, Hospitals, Schools, Visa, Checkpoints, Residence, Hotlines, Volunteers"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Friendship districts",
+      "value": "Oakville, Gangnam District, Togliatti, Issy, Iiyama, Apulia"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sponsor",
+      "value": "General Office of the People's Government of Futian District"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "URL",
+      "value": "https://www.szft.gov.cn/en/"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/en/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szft.gov.cn/",
+  "documentTitle": "English - Futian Government Online",
+  "documentTitleEn": "English - Futian Government Online",
+  "documentIssuers": [
+    "General Office of the People's Government of Futian District, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the People's Government of Futian District, Shenzhen (\"English - Futian Government Online\" https://www.szft.gov.cn/en/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Source page is the official English portal homepage of the Futian District Government; section and service names are transcribed verbatim from the source; no published/updated date is shown."
+  ],
+  "isBasedOn": "https://www.szft.gov.cn/en/",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szft.gov.cn/en/",
+      "name": "English - Futian Government Online"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/ft-en.jsonld",
+      "name": "Futian District (English City Portal)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

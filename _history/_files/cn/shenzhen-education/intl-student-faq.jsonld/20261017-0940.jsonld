@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-education:intl-student-faq",
+  "name": "深圳高校留学生常见问题",
+  "alternateName": "FAQs About International Students Studying at Universities in Shenzhen",
+  "description": "本件聚合 eyeshenzhen.com「FAQs About International Students Studying at Universities in Shenzhen」栏目 3 条问答，逐条转录源页英文解答：①深圳高校是否为留学生提供住宿；②留学生在深圳的生活费；③深圳高校的学费。数字照源页逐字。",
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Will universities in Shenzhen provide accommodation for international students?",
+      "description": "源页答：是的，深圳大多数高校为留学生提供住宿。校内宿舍通常设施齐全且价格可负担，是便利之选。视学校不同，可能提供合住或单人间，常含网络、洗衣设施与公共区域。建议向具体学校查询房源与费用详情。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "What is the cost of living in Shenzhen for international students?",
+      "description": "源页答：视生活方式与住宿选择而定。平均而言，学生每月支出约 3,000 至 6,000 元人民币，涵盖住房、餐饮、交通及其它日常开支。深圳是大城市，物价可能高于中国其它地区，但与多数西方城市相比仍可负担。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "What is normally the tuition fee for Shenzhen higher education colleges?",
+      "description": "源页答：留学生在深圳就读的学费因院校与项目差异很大。平均而言，本科项目学费每年约 20,000 至 50,000 元人民币。"
+    }
+  ],
+  "source": "https://www.eyeshenzhen.com/content/2024-09/18/content_31221081.htm",
+  "datePublished": "2024-09-18",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished 来源",
+      "value": "来源页原文标注：2024-09-18（https://www.eyeshenzhen.com/content/2024-09/18/content_31221081.htm）"
+    }
+  ],
+  "sourceEn": "https://www.eyeshenzhen.com/content/2024-09/18/content_31221081.htm",
+  "sourceType": "official",
+  "documentTitle": "Will universities in Shenzhen provide accommodation for international students?",
+  "documentTitleEn": "Will universities in Shenzhen provide accommodation for international students?",
+  "documentIssuers": [
+    "Shenzhen Daily（深圳日报）",
+    "EYESHENZHEN（eyeshenzhen.com 英文门户）"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Shenzhen Daily（深圳日报）、EYESHENZHEN（eyeshenzhen.com 英文门户）（《Will universities in Shenzhen provide accommodation for international students?》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "本件为聚合 FAQ 索引，具体内容以各实体为准。source 填主源 URL，其余源逐条列出如下：",
+    "聚合源（3 条，均 eyeshenzhen.com）：",
+    "  ① 主源 https://www.eyeshenzhen.com/content/2024-09/18/content_31221081.htm 《Will universities in Shenzhen provide accommodation for international students?》发布时间 2024-09-18 17:33:26",
+    "  ② https://www.eyeshenzhen.com/content/2024-09/18/content_31221080.htm 《What is the cost of living in Shenzhen for international students?》发布时间 2024-09-18 17:33:05",
+    "  ③ https://www.eyeshenzhen.com/content/2024-09/18/content_31221078.htm 《What is normally the tuition fee for Shenzhen higher education colleges?》发布时间 2024-09-18 17:32:40",
+    "来源说明：eyeshenzhen.com 英文门户栏目「FAQs About International Students Studying at Universities in Shenzhen」（源页文末标注该栏目名）。",
+    "源页发布时间：主源 2024-09-18 17:33:26；其余见上逐条（照源页逐字）。",
+    "源页英文原文中「study in Shenzhencan」等粘连拼写（内容页原文如此），本件 cn 侧按语义转述，en 侧照源页逐字保留。",
+    "数字（3,000–6,000 元人民币/月；20,000–50,000 元人民币/年）照源页逐字。",
+    "sourceType = official-portal 理由：eyeshenzhen.com 系深圳市委宣传部指导、深圳日报运营的官方英文门户，非 .gov.cn，比照 apec2026.cn 例外制收录。"
+  ],
+  "isBasedOn": "https://www.eyeshenzhen.com/content/2024-09/18/content_31221081.htm"
+}

@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:lg-investment",
+  "name": "龙岗区招商引资",
+  "alternateName": "Longgang Investment and Entrepreneurship",
+  "description": "龙岗区政府门户网站「投资创业」频道集中发布龙岗的投资与招商信息，栏目含资金扶持、统计分析、产业导向、服务机构、投资优势、优惠政策、招商项目。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市龙岗区人民政府办公室",
+    "telephone": "0755-12345"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "栏目",
+      "value": "资金扶持、统计分析、产业导向、服务机构、投资优势、优惠政策、招商项目"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "政策示例",
+      "value": "《深圳市 2026 年优化国际化营商环境工作方案》；《深圳市龙岗区关于支持人工智能产业引领高质量发展若干措施》；《深圳市直播电商基地（园区）认定管理办法》；《深圳市商务高质量发展专项资金管理办法》"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "投资动态示例",
+      "value": "全球仓储超 360 万平方米：龙岗走出的跨境物流独角兽；京东零售粤东区域总部落户龙岗；上影集团湾区 IP 总部落户龙岗；2023 龙岗区全球招商大会"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "产业载体",
+      "value": "大运AI小镇产业园、星河WORLD园区、大运软件小镇、云里智能园、坂雪岗科技城"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "咨询投诉电话",
+      "value": "0755-12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "主办单位",
+      "value": "深圳市龙岗区人民政府办公室"
+    }
+  ],
+  "url": "https://www.lg.gov.cn/tzcy/index.html",
+  "source": "https://www.lg.gov.cn/tzcy/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.lg.gov.cn/tzcy/index.html",
+  "documentTitle": "投资创业-龙岗政府在线",
+  "documentTitleEn": "Investment and Entrepreneurship - Longgang Government Online",
+  "documentIssuers": [
+    "深圳市龙岗区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市龙岗区人民政府办公室（《投资创业-龙岗政府在线》 https://www.lg.gov.cn/tzcy/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "栏目、政策示例、投资动态示例与产业载体取自龙岗区政府门户网站「投资创业」频道首页，逐字转写。",
+    "咨询投诉电话与主办单位取自同页页脚。"
+  ],
+  "isBasedOn": "https://www.lg.gov.cn/tzcy/index.html",
+  "datePublishedBasis": "not-stated"
+}

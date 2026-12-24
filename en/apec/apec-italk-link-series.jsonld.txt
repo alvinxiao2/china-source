@@ -1,0 +1,196 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:apec:apec-italk-link-series",
+  "name": "APEC People-to-People Series (iTALK / APEC Link) Index",
+  "alternateName": "APEC 国际交流人文系列（iTALK / APEC Link）索引",
+  "description": "An index of the APEC people-to-people short-video series published under the \"Videos\" section of the Futian APEC section: the \"APEC iTALK\" series (①-⑭) and the \"APEC Link\" series (①②③④⑤⑦), covering interviews with international figures, city twinning and cultural exchange.",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "APEC iTALK ① International arbitrators and lawyer on opportunities in APEC 'China Year' (2026-03-25)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "APEC iTALK ② Shenzhen & Singapore (2026-03-31)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "APEC iTALK ③ 'SZ surprises me, art matters no less than APEC' (2026-04-03)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "APEC iTALK ④ Shenzhen meets Auckland - Green cities, shared vision (2026-04-10)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "APEC iTALK ⑤ Bridging people through culture (2026-05-11)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "APEC iTALK ⑥ Shenzhen: Host of stability (2026-05-13)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "APEC iTALK ⑦ China & Russia: Together for sustainable growth (2026-05-14)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "APEC iTALK ⑧ Toward a free trade area of Asia-Pacific (2026-05-18)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "APEC iTALK ⑨ No city better suited than Shenzhen to host APEC (2026-05-19)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "APEC iTALK ⑩ Focus on BYD (2026-05-21)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "APEC iTALK ⑪ ABI Journalism Director: we look to Shenzhen for its lessons (2026-05-25)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "APEC iTALK ⑫ China-Malaysia cooperation (2026-06-02)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "APEC iTALK ⑬ AI bridges China and Chile (2026-06-03)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "APEC iTALK ⑭ Roots, innovation & Shenzhen-Thailand partnership (2026-08-04)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "APEC Link ① Shenzhen meets Vancouver (2026-06-10)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "APEC Link ② Shenzhen meets Los Angeles (2026-06-11)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "APEC Link ③ Shenzhen meets Mexico (2026-06-23)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "APEC Link ④ Christchurch Mayor's green date with Shenzhen (2026-06-25)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "APEC Link ⑤ CN and RU students share the same architecture class (2026-07-03)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "APEC Link ⑦ Borderless green (2026-08-19)"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/en/apec/videos/content/post_12766604.html",
+  "sourceEn": "https://www.szft.gov.cn/en/apec/videos/content/post_12766604.html",
+  "datePublished": "2026-03-25",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "reviewByDate": "2027-01-14",
+  "documentTitle": "APEC iTALK ①: Intl. arbitrators, lawyer on opportunities in APEC 'China Year'",
+  "documentTitleEn": "APEC iTALK ①: Intl. arbitrators, lawyer on opportunities in APEC 'China Year'",
+  "documentIssuers": [
+    "The People's Government of Futian District - APEC section (bylined Shenzhen Daily)"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：The People's Government of Futian District - APEC section (bylined Shenzhen Daily)（《APEC iTALK ①: Intl. arbitrators, lawyer on opportunities in APEC 'China Year'》，https://www.szft.gov.cn/en/apec/videos/content/post_12766604.html）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12766604.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12766653.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12758382.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12758354.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12774549.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12780285.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12780319.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12797970.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12797990.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12798661.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12806363.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12817604.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12817618.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12924565.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12836342.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12836425.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12862895.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12862922.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12875717.html",
+    "https://www.szft.gov.cn/en/apec/videos/content/post_12963390.html"
+  ],
+  "evidence": [
+    {
+      "fact": "iTALK ①（2026-03-25）",
+      "anchor": "APEC iTALK ①: Intl. arbitrators, lawyer on opportunities in APEC 'China Year'"
+    },
+    {
+      "fact": "APEC Link ⑦“无国界的绿色”（2026-08-19）",
+      "anchor": "APEC Link ⑦: Borderless green"
+    }
+  ],
+  "notes": [
+    "This entry is an index of the \"Videos\" section of the Futian APEC section; it is not a complete directory (iTALK and Link are updated continuously).",
+    "The source page (iTALK ①) was published on 2026-03-25."
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "АТЭС iTALK",
+    "APEC iTALK serie",
+    "أبيك حوار",
+    "APEC iTALK Link series"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szft.gov.cn/en/apec/videos/content/post_12766604.html",
+      "name": "APEC iTALK ①: Intl. arbitrators, lawyer on opportunities in APEC 'China Year'"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/apec-italk-link-series.jsonld",
+      "name": "APEC People-to-People Series (iTALK / APEC Link) Index"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-district:ssq-zoujin",
+  "name": "Shenshan Special Cooperation Zone - About Shenshan (District Profile)",
+  "alternateName": "深汕特别合作区·走进深汕（区情概况）",
+  "description": "The district profile of the Shenshan Special Cooperation Zone,Shenzhen (verbatim):the Shenshan Special Cooperation Zone has a land area of 460.41 square kilometres,a coastline of 69.8 kilometres,and a sea area of 1,802.03 square kilometres. It administers the four former towns of Ebu,Xiaomo,Chishi and Houmen of Haifeng County,Shanwei City,with 34 administrative villages.",
+  "source": "https://www.szss.gov.cn/sstbhzq/cs/zjss/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.szss.gov.cn/sstbhzq/cs/zjss/index.html",
+  "documentTitle": "走进深汕_深汕网",
+  "documentTitleEn": "About Shenshan - Shenshan Net",
+  "documentIssuers": [
+    "Party and Government Office of the Shenshan Special Cooperation Zone of Shenzhen"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Party and Government Office of the Shenshan Special Cooperation Zone of Shenzhen (\"走进深汕_深汕网\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "深汕特别合作区陆域面积460.41平方公里",
+      "anchor": "深汕特别合作区陆域面积460.41平方公里"
+    },
+    {
+      "fact": "海岸线长69.8公里",
+      "anchor": "海岸线长69.8公里"
+    },
+    {
+      "fact": "海域面积1802.03平方公里",
+      "anchor": "海域面积1802.03平方公里"
+    },
+    {
+      "fact": "下辖原汕尾市海丰县鹅埠",
+      "anchor": "下辖原汕尾市海丰县鹅埠、小漠、赤石、鲘门四镇，行政村34个、社区5个，自然村187个"
+    },
+    {
+      "fact": "户籍人口8.15万人",
+      "anchor": "户籍人口8.15万人，实际管理人口13.63万人"
+    },
+    {
+      "fact": "距离深圳市坪山区60公里",
+      "anchor": "距离深圳市坪山区60公里，距离广州市区170公里"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The source page is the district profile under \"About Shenshan\" on Shenshan Net; the area, coastline, population and towns under administration are rendered verbatim, adding nothing.",
+    "The source page also carries sections on development planning, leading industries and an investment guide; refer to those section pages for the details."
+  ],
+  "isBasedOn": "https://www.szss.gov.cn/sstbhzq/cs/zjss/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szss.gov.cn/sstbhzq/cs/zjss/index.html",
+      "name": "走进深汕_深汕网"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/ssq-zoujin.jsonld",
+      "name": "Shenshan Special Cooperation Zone - About Shenshan (District Profile)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,222 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:guangming-government-services-and-data-administration",
+  "name": "深圳市光明区政务服务和数据管理局",
+  "description": "深圳市光明区政务服务和数据管理局是深圳市光明区政府工作部门，负责拟订并组织实施政务服务、数据管理相关战略、规划、计划、政策和标准，统筹推进数字光明、数字政府、智慧城市、数字社会规划建设，统筹全区政务服务体系建设、政务信息化项目管理、数字政府和智慧城市应用系统管理。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市光明区政务服务和数据管理局",
+    "telephone": "0755-88212733",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市光明区德雅路298号公共服务平台450室",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "办公地址",
+      "value": "深圳市光明区德雅路298号公共服务平台450室"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公时间",
+      "value": "周一至周五 上午9:00-12:00、下午2:00-6:00（国家法定节假日除外）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系方式",
+      "value": "0755-88212733"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "行政服务大厅咨询电话",
+      "value": "0755-88212021"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "领导班子",
+      "value": "李强（党组书记、局长）、陈宋彬（党组成员、副局长、三级调研员）、刘永光（党组成员、副局长）、赵迎迎（党组成员、副局长）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "内设机构",
+      "value": "办公室、政务服务科、数字化发展科、数据要素科"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "主要职责",
+      "value": "统筹推进数字光明、数字政府、智慧城市、数字社会规划建设；统筹全区政务服务体系建设；推动数据要素市场建设与数据资源整合共享和开发利用；统筹全区政务信息化项目与数字政府和智慧城市应用系统管理；协调推进数字基础设施及网络数据安全体系建设；统筹全区民生诉求与党政机关网站、新媒体管理"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/index",
+  "source": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/11/11436/post_11436538.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/11/11436/post_11436538.html",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市光明区政务服务和数据管理局（《光明区政务服务和数据管理局机构信息》 https://www.szgm.gov.cn/gmzsj/gkmlpt/content/11/11436/post_11436538.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "深圳市光明区政务服务和数据管理局关于开展2026年度人工智能与软件信息产业重大活动备案受理工作的通知",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12924/post_12924920.html",
+      "datePublished": "2026-08-06"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "深圳市光明区政务服务和数据管理局关于部门规范性文件清理情况的公告",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12885/post_12885628.html",
+      "datePublished": "2026-07-10"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "深圳市光明区政务服务和数据管理局关于《数字光明建设“十五五”规划（征求意见稿）》听证报告的公告",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12885/post_12885953.html",
+      "datePublished": "2026-07-10"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "深圳市光明区政务服务和数据管理局关于《数字光明建设“十五五”规划（征求意见稿）》社会公众意见采纳情况的公示",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12878/post_12878828.html",
+      "datePublished": "2026-07-06"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "深圳市光明区政务服务和数据管理局关于《数字光明建设“十五五”规划（征求意见稿）》听证会参与人员名单的公告",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12853/post_12853878.html",
+      "datePublished": "2026-06-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "深圳市光明区政务服务和数据管理局关于举行《数字光明建设“十五五”规划（征求意见稿）》听证会的公告",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12829/post_12829955.html",
+      "datePublished": "2026-06-09"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "深圳市光明区政务服务和数据管理局关于公开征求《数字光明建设“十五五”规划（征求意见稿）》的公告",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12813/post_12813103.html",
+      "datePublished": "2026-05-29"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "深圳市光明区政务服务和数据管理局关于发布光明区2026年人工智能和软件信息产业孵化器认定名单的通知",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12768/post_12768361.html",
+      "datePublished": "2026-05-08"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "光明区政务服务和数据管理局领导",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12768/post_12768513.html",
+      "datePublished": "2026-05-08"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "《广东省公共数据资源授权运营管理办法》政策解读",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12834/post_12834568.html",
+      "datePublished": "2026-04-29"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "深圳市光明区政务服务和数据管理局关于公示人工智能和软件信息产业孵化器申报认定项目结果的通知",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12754/post_12754252.html",
+      "datePublished": "2026-04-27"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "广东省政务服务和数据管理局关于印发《广东省公共数据资源授权运营管理办法》的通知",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12833/post_12833834.html",
+      "datePublished": "2026-04-07"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "光明区政务服务和数据管理局2025年工作总结和2026年工作计划",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12921/post_12921117.html",
+      "datePublished": "2026-03-27"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "深圳市光明区大数据运营中心2025年度事业单位法人年度报告书",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12679/post_12679556.html",
+      "datePublished": "2026-03-11"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "2026年深圳市光明区政务服务和数据管理局部门预算",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12667/post_12667178.html",
+      "datePublished": "2026-03-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "2026年深圳市光明区政务服务和数据管理局（本级）部门预算",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12667/post_12667189.html",
+      "datePublished": "2026-03-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "2026年深圳市光明区大数据运营中心部门预算",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12667/post_12667383.html",
+      "datePublished": "2026-03-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "深圳市光明区政务服务和数据管理局关于部门规范性文件清理情况的公告",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12640/post_12640941.html",
+      "datePublished": "2026-02-06"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "光明区政务服务和数据管理局2025年政府信息公开工作年度报告",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12616/post_12616011.html",
+      "datePublished": "2026-01-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "深圳市光明区政务服务和数据管理局关于转发《广东省首届高质量数据集创新大赛第一期赛事安排公告》的通知",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12586/post_12586509.html",
+      "datePublished": "2026-01-05"
+    }
+  ],
+  "notes": [
+    "机构名称、办公地址、办公时间、联系方式、机构职责、内设机构与领导班子取自该局官网机构职责（含机构设置、机构领导）及机构信息页，逐字转写。"
+  ],
+  "alternateName": "Government Services and Data Administration Bureau of Guangming District, Shenzhen",
+  "documentTitle": "光明区政务服务和数据管理局机构信息",
+  "documentTitleEn": "Organisational Information of the Government Services and Data Administration Bureau of Guangming District",
+  "isBasedOn": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/11/11436/post_11436538.html",
+  "datePublishedBasis": "not-stated"
+}

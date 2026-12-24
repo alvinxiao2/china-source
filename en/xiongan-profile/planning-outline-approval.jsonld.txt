@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-profile:planning-outline-approval",
+  "name": "Reply of the CPC Central Committee and the State Council on the Outline of the Hebei Xiongan New Area Plan",
+  "alternateName": "中共中央 国务院关于对《河北雄安新区规划纲要》的批复",
+  "description": "Authorized for release by Xinhua News Agency on April 20,2018. The reply approves the Outline of the Hebei Xiongan New Area Plan and states that the establishment of Hebei Xiongan New Area is another new area of national significance after the Shenzhen Special Economic Zone and the Shanghai Pudong New Area.",
+  "text": [
+    "Reply of the CPC Central Committee and the State Council on the Outline of the Hebei Xiongan New Area Plan (authorized for release by Xinhua News Agency on April 20, 2018)",
+    "As a concentrated carrier for relieving Beijing of non-capital functions, Xiongan New Area and the Beijing Municipal Administrative Center form a new pair of wings for Beijing; together with the construction of the Zhangbei area driven by the 2022 Beijing Winter Olympics and Winter Paralympics, they form the two wings of Hebei."
+  ],
+  "datePublished": "2018-04-20",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.xiongan.gov.cn/2018-04/20/c_129855222.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2018-04/20/c_129855222.htm",
+  "documentTitle": "（受权发布）中共中央 国务院关于对《河北雄安新区规划纲要》的批复",
+  "documentTitleEn": "(Authorized Release) Reply of the CPC Central Committee and the State Council on the Outline of the Hebei Xiongan New Area Plan",
+  "documentIssuers": [
+    "CPC Central Committee",
+    "State Council"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: CPC Central Committee; State Council (\"（受权发布）中共中央 国务院关于对《河北雄安新区规划纲要》的批复\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "多节点”的城乡空间布局",
+      "anchor": "多节点”的城乡空间布局"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/2018-04/20/c_129855222.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/2018-04/20/c_129855222.htm",
+      "name": "（受权发布）中共中央 国务院关于对《河北雄安新区规划纲要》的批复"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/planning-outline-approval.jsonld",
+      "name": "Reply of the CPC Central Committee and the State Council on the Outline of the Hebei Xiongan New Area Plan"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

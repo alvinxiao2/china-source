@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-education:foreign-children-school-regulation-tender",
+  "name": "《深圳经济特区外籍人员子女学校管理条例》研制项目公开招标公告",
+  "description": "深圳市教育局 2021-03-31 公告。为保障外籍人员子女学校优质规范发展，拟开展《深圳经济特区外籍人员子女学校管理条例》研究与编制工作，公开招标项目承办机构；招标单位为深圳市教育局；项目经费来源于深圳市教育局社会力量办学管理处 2021 年度部门预算，预算为人民币 60 万元以内。",
+  "text": [
+    "招标单位：深圳市教育局。",
+    "项目经费来源：深圳市教育局社会力量办学管理处 2021 年度部门预算；预算 60 万元人民币以内。",
+    "研究内容：搜集整理 1995 年以来国家、广东省、深圳市发布的外籍人员子女学校管理相关法律法规和政策文件，主要发达国家、国内一、二线城市、港澳台地区外籍人员子女学校（国际学校）管理相关法律法规文献资料，开展相关政策比较研究；在此基础上结合深圳实际，开展《深圳经济特区外籍人员子女学校管理条例》框架体系及文本研究，组织专家论证会，广泛征求意见。",
+    "成果呈现：撰写《国内外外籍人员子女学校（国际学校）管理相关法律法规政策比较研究报告》和《深圳经济特区外籍人员子女学校管理条例》（送审稿）及起草说明，汇总相关文献资料；2021 年 11 月 30 日前完成。",
+    "投标条件（节选）：投标机构须在中华人民共和国境内正式注册三年以上（含三年）、具有教育政策研究相关资质的独立法人机构。"
+  ],
+  "source": "https://szeb.sz.gov.cn/home/xxgk/flzy/gggs/content/post_8662454.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://szeb.sz.gov.cn/home/xxgk/flzy/gggs/content/post_8662454.html",
+  "documentTitle": "深圳市教育局关于公开招标《深圳经济特区外籍人员子女学校管理条例》研制项目承办机构的公告",
+  "documentTitleEn": "Shenzhen Municipal Education Bureau Announcement on Public Tender for the Contractor of the Research and Drafting Project of the Regulations on the Administration of Schools for Children of Foreign Personnel of the Shenzhen Special Economic Zone",
+  "documentIssuers": [
+    "深圳市教育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市教育局（《深圳市教育局关于公开招标《深圳经济特区外籍人员子女学校管理条例》研制项目承办机构的公告》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "为保障外籍人员子女学校优质规范发展",
+      "anchor": "为保障外籍人员子女学校优质规范发展"
+    },
+    {
+      "fact": "拟开展《深圳经济特区外籍人员子女学校管理条例》研究与编制",
+      "anchor": "拟开展《深圳经济特区外籍人员子女学校管理条例》研究与编制工作"
+    },
+    {
+      "fact": "公开招标项目承办机构",
+      "anchor": "公开招标项目承办机构"
+    }
+  ],
+  "notes": [
+    "本方向涉及的 .gov.cn 站点均可通过 HTTPS 访问。*.sz.gov.cn 为**泛解析**（DNS 解析成功不代表站点存在）。",
+    "源页时间 2021-03-31；来源 深圳市教育局；栏目「信息公开 > 分类指引 > 公告公示」。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/home/xxgk/flzy/gggs/content/post_8662454.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://szeb.sz.gov.cn/home/xxgk/flzy/gggs/content/post_8662454.html",
+      "name": "深圳市教育局关于公开招标《深圳经济特区外籍人员子女学校管理条例》研制项目承办机构的公告"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-education/foreign-children-school-regulation-tender.jsonld",
+      "name": "《深圳经济特区外籍人员子女学校管理条例》研制项目公开招标公告"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

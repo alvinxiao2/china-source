@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:taiyuan-profile:economy",
+  "name": "太原文旅经济",
+  "alternateName": "Taiyuan Culture and Tourism Economy",
+  "description": "2026年太原演唱会市场热度持续攀升，已成功引进薛之谦、周华健等大型演唱会21个项目40场，预计现场观众突破百万人。目前已有24场圆满落幕，现场观众约70万人。太原把文旅产业作为拉动消费、扩大就业、展示城市形象的核心赛道。（数字口径：1000000）",
+  "text": [
+    "2026 年太原演唱会市场热度持续攀升，已成功引进薛之谦、周华健等大型演唱会 21 个项目 40 场，预计现场观众突破百万人。",
+    "目前已圆满落幕 24 场，现场观众约 70 万人。"
+  ],
+  "datePublished": "2026-08-07",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.taiyuan.gov.cn/szfxwbxwfbh/20260807/30323503.html",
+  "sourceEn": "https://www.taiyuan.gov.cn/szfxwbxwfbh/20260807/30323503.html",
+  "isBasedOn": "https://www.taiyuan.gov.cn/szfxwbxwfbh/20260807/30323503.html",
+  "documentTitle": "建设国内外重要文化旅游目的地、国际知名旅游热点门户城市！太原文旅奋力书写“十五五”发展新篇章",
+  "documentTitleEn": "Building an Important Domestic and International Cultural Tourism Destination and an Internationally Renowned Tourism Portal City: Taiyuan Culture and Tourism Writes a New Chapter in the 15th Five-Year Plan",
+  "documentIssuers": [
+    "太原市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：太原市人民政府（《建设国内外重要文化旅游目的地、国际知名旅游热点门户城市！太原文旅奋力书写“十五五”发展新篇章》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.taiyuan.gov.cn/szfxwbxwfbh/20260807/30323503.html",
+      "name": "建设国内外重要文化旅游目的地、国际知名旅游热点门户城市！太原文旅奋力书写“十五五”发展新篇章"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/taiyuan-profile/economy.jsonld",
+      "name": "太原文旅经济"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

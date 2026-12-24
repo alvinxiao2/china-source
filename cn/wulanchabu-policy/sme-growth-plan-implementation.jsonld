@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-policy:sme-growth-plan-implementation",
+  "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市落实〈内蒙古自治区小微企业个体工商户三年成长计划（2023-2025年）〉实施方案》的通知",
+  "alternateName": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan of Ulanqab City for the Autonomous Region's Three-Year Growth Plan for Small and Micro Enterprises and Self-Employed Businesses (2023-2025)",
+  "description": "乌兰察布市人民政府办公室2023年12月印发，文末落款2023年12月20日，《实施方案》经市人民政府2023年第26次常务会议审议通过。方案为落实《内蒙古自治区小微企业个体工商户三年成长计划（2023—2025年）》（内政办发〔2023〕30号）制定，提出到2025年底全市小微企业力争突破4.5万户、个体工商户力争突破13.6万户，市场主体活跃度突破65%。",
+  "text": [
+    "乌兰察布市人民政府办公室关于印发《乌兰察布市落实〈内蒙古自治区小微企业个体工商户三年成长计划（2023-2025年）〉实施方案》的通知（乌兰察布市人民政府办公室 2023年12月20日）",
+    "到2025年底，力争累计新设小微企业1.04万户以上，个体工商户2.6万户以上。到2025年底，全市小微企业力争突破4.5万户，个体工商户力争突破13.6万户，市场主体活跃度突破65%，每千人拥有市场主体数量达到全国平均水平。"
+  ],
+  "datePublished": "2023-12-21",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/gfxwj/1462829.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/gfxwj/1462829.html",
+  "documentTitle": "乌兰察布市人民政府办公室关于印发《乌兰察布市落实〈内蒙古自治区小微企业个体工商户三年成长计划（2023-2025年）〉实施方案》的通知",
+  "documentTitleEn": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan of Ulanqab City for the Autonomous Region's Three-Year Growth Plan for Small and Micro Enterprises and Self-Employed Businesses (2023-2025)",
+  "documentIssuers": [
+    "乌兰察布市人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府办公室（《乌兰察布市人民政府办公室关于印发《乌兰察布市落实〈内蒙古自治区小微企业个体工商户三年成长计划（2023-2025年）〉实施方案》的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "个体工商户力争突破13.6万户",
+      "anchor": "个体工商户力争突破13.6万户"
+    },
+    {
+      "fact": "市场主体活跃度突破65%",
+      "anchor": "市场主体活跃度突破65%"
+    }
+  ],
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/gfxwj/1462829.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/gfxwj/1462829.html",
+      "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市落实〈内蒙古自治区小微企业个体工商户三年成长计划（2023-2025年）〉实施方案》的通知"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/sme-growth-plan-implementation.jsonld",
+      "name": "乌兰察布市人民政府办公室关于印发《乌兰察布市落实〈内蒙古自治区小微企业个体工商户三年成长计划（2023-2025年）〉实施方案》的通知"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

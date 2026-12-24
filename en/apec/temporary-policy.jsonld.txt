@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:apec:temporary-policy",
+  "name": "Work Plan of Shenzhen Municipality for Seizing APEC Opportunities to Accelerate the Building of a First-Class Business Environment",
+  "description": "To fully seize the major historic opportunity of the 33rd APEC Economic Leaders' Meeting being held in Shenzhen, to proactively benchmark against international first-class standards, comprehensively improve Shenzhen's business environment, shape new advantages for opening-up and cooperation, and strengthen new drivers of development, this work plan is hereby formulated.The plan sets out 21 measures under five areas: I.",
+  "numberOfItems": 21,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "1. Optimize and improve foreign-related medical services. In medical institutions that treat a relatively large number of foreign patients, accelerate the improvement of bilingual signage in consultation areas and deploy multilingual AI translation devices to facilitate barrier-free doctor-patient communication. Support more eligible hospitals in obtaining international hospital accreditation and in connecting and cooperating with international insurance institutions, so as to provide more convenient medical services for foreign personnel coming to Shenzhen."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "2. Facilitate the entry and residence of foreign executives of multinational companies. For senior management personnel of foreign enterprises that are preparing to establish branches or subsidiaries in the Qianhai-Shekou Area of the China (Guangdong) Pilot Free Trade Zone in Shenzhen, issue visas or residence permits valid for less than 2 years, and allow accompanying spouses and family members to enjoy the same entry and temporary stay period as the applicant. For those located within Shenzhen but outside the Qianhai-Shekou Area of the China (Guangdong) Pilot Free Trade Zone, provide supporting facilitation measures for visas or residence permits."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "3. Increase support for the entry-exit facilitation of personnel of key enterprises. Support business endorsement facilitation for personnel of certified operators (AEO enterprises) and trade-oriented headquarters enterprises; when senior executives or key business personnel apply for the APEC Business Travel Card, restrictions such as the tax payment amount and the number of employees may be exempted or relaxed. Where foreign senior executives and technical personnel of AEO enterprises and trade-oriented headquarters enterprises have urgent entry needs and have no time to apply for a visa abroad, they may apply to the port visa authority for a port visa for entry on the strength of relevant supporting materials such as an invitation letter; if they meet the conditions and need to enter and exit multiple times, they may, on the strength of relevant supporting materials such as an invitation letter, apply to the exit-entry administration of the public security authority after entry for the issuance of a multiple-entry valid visa."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "4. Improve the facilitation of accommodation registration for Hong Kong, Macao and foreign personnel. Encourage hotels across the city to be equipped with multilingual AI translation devices or foreign-language service staff to facilitate smooth communication with foreign personnel. Explore the application of automatic recognition and entry technologies to enable rapid registration and processing for documents such as the Mainland Travel Permit for Hong Kong and Macao Residents and foreign passports, thereby improving the accommodation experience."
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "5. Improve payment facilitation for foreign personnel. Launch an APEC-themed digital RMB hard wallet card; promote full coverage of acceptance in specific areas such as star-rated hotels, tourist attractions, key commercial districts, airports and ports; and continuously open up digital RMB payment channels in scenarios such as hospitals, community health service centres and pharmacies. Encourage key commercial districts to fully support multiple payment methods such as foreign bank cards, digital RMB, mobile payments and cash, and explore expanding the application scenarios of the new \"overseas wallets used domestically\" model."
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "6. Strengthen the navigation support for international cruise ships. Establish a \"full-elements\" management catalogue including a cruise ship management list, recommended inbound and outbound navigation route maps, and an emergency rescue force information database; build a \"full voyage cycle\" dynamic monitoring system for cruise ships; implement \"full berthing cycle\" safety supervision and \"one ship, one policy\" point-to-point personalized services for international cruise ships; and comprehensively improve the level of international cruise ship supervision, service and emergency response."
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "7. Optimize services related to yachts. Build an integrated intelligent service system for crew information collection and yacht driving licence issuance and renewal; establish a unified platform integrating functions such as photo, fingerprint and signature information collection with examination; develop intelligent self-service physical examination machines that meet the physical examination standards for yacht driving licences, so as to achieve one-time processing and simultaneous issuance of certificates for crew information collection, examination and physical examination review. Improve the credit management system for yacht entry and exit, and, in coordination with Hong Kong and Macao, establish a big data platform for yacht entry and exit in the Greater Bay Area, so as to improve the level of maritime service management and facilitate yacht travel between Shenzhen and Hong Kong."
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "8. Continue to relax market access for foreign investment. Continue to advance the comprehensive pilot programme for expanding the opening-up of the service sector, and promote higher-level opening-up in key service sectors such as the internet, education and culture to high standards. Deepen the reform of the systems and mechanisms for promoting foreign investment, and safeguard national treatment for foreign-invested enterprises in aspects such as access to factors of production, qualification licensing, standard-setting and government procurement."
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "9. Improve the customs clearance efficiency of temporarily imported and exported goods. Make preparations for the global transition phase of the electronic ATA Carnet (eATA Carnet) project; complete the synchronization of Shenzhen ATA Carnet data to the eATA system jointly developed by the International Chamber of Commerce (ICC) and the World Customs Organization (WCO); and promote real-time data interconnection to achieve \"online application, electronic endorsement and rapid customs clearance\", facilitating enterprises' participation in exhibitions, sample testing, and temporary import and export of professional equipment."
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "10. Strengthen information sharing on multimodal transport platforms. Vigorously develop multimodal transport systems such as \"road-to-rail\", \"road-to-water\", \"water-to-water transshipment\" and \"sea-rail intermodal transport\"; support market entities in strengthening data exchange and sharing on multimodal transport platforms; and promote \"one-document\" and \"one-container\" multimodal transport, so as to reduce costs and improve quality and efficiency in logistics and transport."
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "11. Help enterprises actively respond to the greening of trade. Promote the inclusion of the Guangdong-Hong Kong-Macao Greater Bay Area Carbon Footprint Labelling Certification Public Service Platform in Shenzhen International Trade \"Single Window\"; set up a \"green trade\" service zone providing services such as policy interpretation, knowledge popularization, carbon tariff simulation calculation and green certification; promote the integration of green services for cross-border trade; and enhance enterprises' comprehensive capacity to respond to green trade barriers."
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "12. Strengthen cooperation with international ports on green shipping corridors. Promote Shenzhen and more international ports to jointly sign cooperation agreements on green shipping corridors; jointly build international green shipping corridors featuring \"zero-carbon orientation, mutual recognition of standards, facility coordination and joint consultation on rules\"; and deepen cooperation in areas such as mutual recognition of green shipping carbon accounting standards, co-construction of green fuel bunkering infrastructure, green port coordination, co-construction of cross-border shipping digitalization, and supervision of low-carbon ship operations."
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "13. Improve the convenience of capital pooling for multinational companies. Deepen the implementation and application of the integrated domestic and foreign currency capital pool for multinational companies, and include more eligible large multinational company groups in the pilot scope. Support enterprises that have a genuine business background, have cross-border fund transfer needs and possess a global business network in efficiently completing the filing and registration for centralized cross-border domestic and foreign currency fund operations and management, so as to facilitate capital pooling."
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "14. Promote the implementation of a facilitation model for the sales and service of cross-border financial wealth management products. Relying on the \"Cross-boundary Wealth Management Connect\" platform, allow domestic financial institutions already included in the pilot, at the request of investors, to assist within their business outlets in establishing, for \"Mainland investors-Hong Kong/Macao sales institutions-Mainland partner institutions\" or \"Hong Kong/Macao investors-Mainland sales institutions-Hong Kong/Macao partner institutions\", tripartite online communication channels for the \"Southbound\" and \"Northbound\" schemes, provide investors with consultation and explanation services, and promote cross-border wealth management from \"limited contact\" to \"precise services\"."
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "15. Accelerate the implementation of the pilot for the transfer of private equity and venture capital shares. Promote the Qianhai Equity Exchange to introduce more resources for share transfer business, and guide various eligible market institutions to conduct transfers through the share transfer platform."
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "16. Accelerate the implementation of the negative-list filing management for data outbound transfer. Promote the introduction of the data outbound transfer management list (negative list) of the China (Guangdong) Pilot Free Trade Zone, and provide clear and operable compliance guidance for enterprises' cross-border data flows."
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "17. Build a cooperation mechanism for cross-border credit information sharing and mutual recognition of results. Actively cooperate with overseas credit service institutions in aspects such as management systems, service specifications and product standards; promote cross-regional credit information sharing, mutual recognition of credit evaluation results, and cross-regional credit benefits for the people. Deepen the application of the Shenzhen-Hong Kong cross-border data verification platform, promote the implementation of no fewer than 10 application scenarios, and encourage financial institutions to rely on the platform to advance mutual recognition of Shenzhen-Hong Kong credit information, develop cross-border financing products, and further facilitate financing for mainland Hong Kong-funded enterprises and Hong Kong mainland-funded enterprises."
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "18. Promote the pilot for cross-border sharing of Shenzhen-Hong Kong medical data. Explore the establishment of a mechanism for sharing results such as clinical tests and imaging examinations between medical and health institutions in Shenzhen and Hong Kong, promote more Shenzhen hospitals to carry out cross-border data pilots, and connect with Hong Kong's \"eHealth\" system to achieve mutual sharing of Shenzhen-Hong Kong medical information."
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "19. Deepen Guangdong-Hong Kong-Macao judicial cooperation and rule alignment. Optimize the procedures for the service of documents in civil and commercial cases involving Hong Kong and Macao; carry out in depth the pilot of accepting Hong Kong mediation organizations as specially invited mediation organizations; actively promote the establishment of an alliance for ascertaining foreign law with well-known universities in the mainland, Hong Kong and Macao; and build a preferred place for cross-border commercial dispute resolution."
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "20. Explore the conduct of administrative adjudication and administrative mediation in standard essential patent infringement disputes. Improve the working mechanisms for administrative adjudication and administrative mediation of standard essential patents; strengthen the capacity to determine infringing acts and ascertain technical facts; provide an efficient, low-cost and controllable administrative protection path for standard essential patent infringement disputes; promote the parties to a dispute to reach agreement on key issues such as patent licensing rates and licensing conditions; and promote the efficient and diversified resolution of disputes involving standard essential patents."
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "21. Promote the cultural integration of foreign nationals. Steadily and orderly expand the opening-up of the cultural sector; cultivate cultural brands and cultural activities with international influence; and enrich the supply of high-quality cultural products and services. Add multilingual service stations in areas where foreign nationals are concentrated, equip them with multilingual translation specialists, and upgrade \"one-stop\" consultation services to achieve \"zero language barriers\" in high-frequency foreign-related services."
+    }
+  ],
+  "source": "https://fgw.sz.gov.cn/gkmlpt/content/12/12695/post_12695900.html",
+  "datePublished": "2026-03-23",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://fgw.sz.gov.cn/gkmlpt/content/12/12695/post_12695900.html",
+  "documentTitle": "Work Plan of Shenzhen Municipality for Seizing APEC Opportunities to Accelerate the Building of a First-Class Business Environment",
+  "documentTitleEn": "Work Plan of Shenzhen Municipality for Seizing APEC Opportunities to Accelerate the Building of a First-Class Business Environment",
+  "alternateName": "深圳市抢抓APEC机遇加快打造一流营商环境工作方案",
+  "documentIssuers": [
+    "Development and Reform Commission of Shenzhen Municipality"
+  ],
+  "documentSection": "I. Facilitating the work and life of Hong Kong, Macao and foreign personnel in Shenzhen / II. Enhancing the facilitation of international commercial exchanges / III. Improving the efficiency of cross-border capital flows / IV. Steadily and orderly carrying out cross-border data pilot programmes / V. Creating a first-class international business environment atmosphere",
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Development and Reform Commission of Shenzhen Municipality (\"Work Plan of Shenzhen Municipality for Seizing APEC Opportunities to Accelerate the Building of a First-Class Business Environment\", https://fgw.sz.gov.cn/gkmlpt/content/12/12695/post_12695900.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Publication information: index number 11440300693966093K/2026-00088; issuing authority: Development and Reform Commission of Shenzhen Municipality; date of finalization: 2026-03-23; date of publication: 2026-03-23.",
+    "Related document: Policy Interpretation of the \"Work Plan of Shenzhen Municipality for Seizing APEC Opportunities to Accelerate the Building of a First-Class Business Environment\" (2026-03-23).",
+    "Contact of the sponsoring unit: 0755-88125842."
+  ],
+  "isBasedOn": "https://fgw.sz.gov.cn/gkmlpt/content/12/12695/post_12695900.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "unverified",
+  "isRelatedTo": [
+    {
+      "@id": "itemlist:cn:apec:port-business-environment-measures"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://fgw.sz.gov.cn/gkmlpt/content/12/12695/post_12695900.html",
+      "name": "Work Plan of Shenzhen Municipality for Seizing APEC Opportunities to Accelerate the Building of a First-Class Business Environment"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/temporary-policy.jsonld",
+      "name": "Work Plan of Shenzhen Municipality for Seizing APEC Opportunities to Accelerate the Building of a First-Class Business Environment"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

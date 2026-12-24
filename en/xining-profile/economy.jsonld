@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xining-profile:economy",
+  "name": "Xining Economy",
+  "alternateName": "西宁经济概况",
+  "description": "From month 1 through October, Xining achieved total retail sales of consumer goods of 53.96 billion yuan, down 2.4% year on year. Retail sales by enterprises above the designated size through public networks reached 2.44 billion yuan, up 76.5% year on year, driving the growth rate of retail sales of commodities above the designated size up by 4.5 percentage points; public network retail became an important driver of growth in retail sales of commodities above the designated size.",
+  "text": [
+    "From month 1 through October, the city achieved total retail sales of consumer goods of 53.96 billion yuan, down 2.4% year on year.",
+    "Retail sales achieved by enterprises above the designated size through public networks reached 2.44 billion yuan, up 76.5% year on year, driving the growth rate of retail sales of commodities above the designated size up by 4.5 percentage points."
+  ],
+  "datePublished": "2026-11-23",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.xining.gov.cn/sjgk/zxgk/202611/t20261123_266199.html",
+  "sourceEn": "https://www.xining.gov.cn/sjgk/zxgk/202611/t20261123_266199.html",
+  "isBasedOn": "https://www.xining.gov.cn/sjgk/zxgk/202611/t20261123_266199.html",
+  "documentTitle": "2026年1-10月西宁市经济运行情况_ 西宁市人民政府",
+  "documentTitleEn": "Xining Economic Operation in the First 10 Months of 2026",
+  "documentIssuers": [
+    "西宁市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西宁市人民政府（《2026年1-10月西宁市经济运行情况_ 西宁市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xining.gov.cn/sjgk/zxgk/202611/t20261123_266199.html",
+      "name": "2026年1-10月西宁市经济运行情况_ 西宁市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xining-profile/economy.jsonld",
+      "name": "Xining Economy"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

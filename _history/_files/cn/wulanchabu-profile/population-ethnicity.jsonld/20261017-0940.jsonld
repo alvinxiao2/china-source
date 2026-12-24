@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-profile:population-ethnicity",
+  "name": "人口民族",
+  "alternateName": "Population and Ethnicity",
+  "description": "乌兰察布人口民族栏目页，长正文直接嵌入栏目页。全市总面积5.45万平方公里，总户籍人口255.1万，有汉族、蒙古族、回族、满族、达斡尔族、鄂温克族、朝鲜族等49个民族。2025年抽样调查统计，年末常住人口155.7万人，常住人口城镇化率64.1%，人口自然增长率为-9.4‰。",
+  "text": [
+    "乌兰察布市总面积5.45万平方公里，总户籍人口255.1万，有汉族、蒙古族、回族、满族、达斡尔族、鄂温克族、朝鲜族等49个民族。",
+    "2025年抽样调查统计，年末全市常住人口155.7万人，其中：城镇人口99.8万人，乡村人口56.0万人。常住人口城镇化率为64.1%。全年出生人口0.4万人，出生率为2.7‰；死亡人口为1.9万人，死亡率为12.1‰；人口自然增长率为-9.4‰。"
+  ],
+  "datePublished": "2026-04-15",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/rkmz/index.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/rkmz/index.html",
+  "documentTitle": "人口民族",
+  "documentTitleEn": "Population and Ethnicity",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《人口民族》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "页内 <title> 为模板值「乌兰察布市人民政府」；本页 <meta name=\"ArticleTitle\"> 缺失，标题退回取自栏目名（<meta name=\"ColumnName\"> / 页内 .title_name）。"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/rkmz/index.html"
+}

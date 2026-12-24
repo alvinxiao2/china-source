@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:yinchuan-tourism:culture-heritage",
+  "name": "银川文化遗产",
+  "alternateName": "Yinchuan Cultural Heritage",
+  "description": "银川市政府发布的主题旅游线路介绍，游客可在水洞沟体验考古、在宁夏博物馆感受历史沉淀，并走进宁夏的世界文化遗产西夏陵；还可与贺兰山岩画上的“太阳神”图腾隔空对话，解读游牧民族刻在岩石上的古老密码，在镇北堡西部影城感受光影魅力。",
+  "text": [
+    "在水洞沟开启考古体验，模拟钻木取火，触摸旧石器时代的文明；走进宁夏博物馆，在文物间感受历史沉淀的温度；在宁夏的第一个世界文化遗产——西夏陵，让残碑上的西夏文诉说党项人的神秘往事",
+    "与岩石上的“太阳神”图腾隔空对话，细细解读游牧民族刻在岩石上的古老密码；在镇北堡西部影城拔出紫霞仙子的宝剑，许下“爱你一万年”的誓言"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://yinchuan.gov.cn/xwzx/mrdt/202509/t20250917_5024690.html",
+  "sourceEn": "https://yinchuan.gov.cn/xwzx/mrdt/202509/t20250917_5024690.html",
+  "isBasedOn": "https://yinchuan.gov.cn/xwzx/mrdt/202509/t20250917_5024690.html",
+  "documentTitle": "“塞上湖城 大美银川”亮相北京 发布5大主题精品旅游线路",
+  "documentTitleEn": "'Lake City on the Frontier, Beautiful Yinchuan' Debuts in Beijing with Five Themed Routes",
+  "documentIssuers": [
+    "银川市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：银川市人民政府（《“塞上湖城 大美银川”亮相北京 发布5大主题精品旅游线路》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://yinchuan.gov.cn/xwzx/mrdt/202509/t20250917_5024690.html",
+      "name": "“塞上湖城 大美银川”亮相北京 发布5大主题精品旅游线路"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/yinchuan-tourism/culture-heritage.jsonld",
+      "name": "银川文化遗产"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

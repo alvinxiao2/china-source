@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-profile:baoan-county-history",
+  "name": "宝安县「五立五撤」与深圳市设立",
+  "description": "宝安县史最早可上溯至东晋咸和六年（公元331年），迄今已有一千六百多年的历史。1979年3月5日，国务院批复同意宝安县改设为深圳市，以宝安县的行政区域为深圳市的行政区域，由广东省和惠阳地区双重领导。1981年10月，宝安县恢复建制，辖深圳经济特区以外的原宝安县地。",
+  "text": [
+    "翻开“宝安县”的史册，最早可上溯至东晋咸和六年（公元331年），迄今已有一千六百多年的历史。在悠悠历史中，宝安县经过了“五立五撤”的风云变幻。",
+    "1979年3月5日，国务院批复同意宝安县改设为深圳市，以宝安县的行政区域为深圳市的行政区域，由广东省和惠阳地区双重领导（此为“四撤”）。",
+    "深圳建市之初，1981年10月，宝安县恢复建制，辖深圳经济特区以外的原宝安县地（此为“五立”）。1993年1月，宝安县又被撤销建制，改设为宝安、龙岗两个市辖区。"
+  ],
+  "datePublished": "2023-01-30",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "source": "https://www.szdag.gov.cn/dawh/tqssn/content/post_933612.html",
+  "sourceEn": "https://www.szdag.gov.cn/dawh/tqssn/content/post_933612.html",
+  "documentTitle": "深圳故事｜宝安县“五立五撤”的风云变幻",
+  "documentTitleEn": "Shenzhen Story: The Turbulent \"Five Establishments and Five Abolitions\" of Bao'an County",
+  "documentIssuers": [
+    "深圳市档案馆"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市档案馆（《深圳故事｜宝安县“五立五撤”的风云变幻》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页用词为「国务院批复同意宝安县改设为深圳市」，本件照录，不作「撤县设市」等改写。"
+  ],
+  "isBasedOn": "https://www.szdag.gov.cn/dawh/tqssn/content/post_933612.html"
+}

@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-policy:service-industry-expansion-interpretation",
+  "name": "政策解读：乌兰察布市推进服务业扩能提质工作方案",
+  "alternateName": "Policy Interpretation: Ulanqab City's Work Plan for Expanding and Upgrading the Service Industry",
+  "description": "乌兰察布市发展和改革委员会2026年7月发布，为《乌兰察布市推进服务业扩能提质工作方案》的政策解读。",
+  "text": [
+    "政策解读：乌兰察布市推进服务业扩能提质工作方案（乌兰察布市发展和改革委员会 2026年7月10日）",
+    "《工作方案》共分四个部分，涵盖生产性服务业、生活性服务业、服务业数智化标准化融合化国际化发展以及政策保障体系，形成了一个系统完整的工作框架。"
+  ],
+  "datePublished": "2026-07-10",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/zcjd/1993097.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zcjd/1993097.html",
+  "documentTitle": "政策解读：乌兰察布市推进服务业扩能提质工作方案",
+  "documentTitleEn": "Policy Interpretation: Ulanqab City's Work Plan for Expanding and Upgrading the Service Industry",
+  "documentIssuers": [
+    "乌兰察布市发展和改革委员会"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市发展和改革委员会（《政策解读：乌兰察布市推进服务业扩能提质工作方案》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/zcjd/1993097.html"
+}

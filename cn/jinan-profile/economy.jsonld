@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:jinan-profile:economy",
+  "name": "经济概况",
+  "alternateName": "Economy",
+  "description": "济南市政府门户首页发布的文化体育与城市服务信息显示：泉动·齐鲁超赛济南赛区首赛于4月25日打响，带动文体商等消费场景，准考证打印同步进行；中心城区2025-2026年采暖季延长至3月23日零时。本地门户本期内容以赛事活动与民生服务为主，未披露全市经济总量指标，故上述条目仅依据门户原文如实呈现。",
+  "text": [
+    "泉动·齐鲁超赛｜济南赛区首赛4月25日打响，文体商... 准考证打印进行中！",
+    "济南市中心城区2025-2026年采暖季延长至3月23日零时 3月15日-3月23日"
+  ],
+  "datePublished": "2026-10-23",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.jinan.gov.cn/",
+  "sourceEn": "https://www.jinan.gov.cn/",
+  "isBasedOn": "https://www.jinan.gov.cn/",
+  "documentTitle": "济南市政府门户网站首页",
+  "documentTitleEn": "Jinan Municipal Government Portal Home",
+  "documentIssuers": [
+    "济南市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：济南市人民政府（《济南市政府门户网站首页》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.jinan.gov.cn/",
+      "name": "济南市政府门户网站首页"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/jinan-profile/economy.jsonld",
+      "name": "经济概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

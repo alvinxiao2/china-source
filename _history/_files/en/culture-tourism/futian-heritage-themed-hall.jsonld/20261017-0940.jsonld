@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "identifier": "place:en:culture-tourism:futian-heritage-themed-hall",
+  "inLanguage": "en",
+  "name": "Futian Culture and Sports Center · Intangible Cultural Heritage Hall",
+  "description": "The Futian Culture and Sports Center · Intangible Cultural Heritage Hall adopts a \"whole-venue operation\" model by social forces to build a Shenzhen-featured base for spreading intangible cultural heritage, forming a \"see, learn and experience\" heritage service system in cooperation with a hundred heritage inheritors.",
+  "address": "No. 103, Fuhua Road, Futian District",
+  "telephone": "88396460-0",
+  "source": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12417676.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12417676.html",
+  "documentTitle": "What Has Changed at the Futian Culture and Sports Center Intangible Cultural Heritage Hall After Its Socially-Operated Renovation?",
+  "documentTitleEn": "What Has Changed at the Futian Culture and Sports Center Intangible Cultural Heritage Hall After Its Socially-Operated Renovation?",
+  "alternateName": "福田文体中心·非遗主题馆社会化运营装修提升后，到底有哪些变化呢？",
+  "documentIssuers": [
+    "District Public Culture and Sports Development Center"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: District Public Culture and Sports Development Center (\"What Has Changed at the Futian Culture and Sports Center Intangible Cultural Heritage Hall After Its Socially-Operated Renovation?\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12417676.html",
+  "datePublishedBasis": "not-stated"
+}

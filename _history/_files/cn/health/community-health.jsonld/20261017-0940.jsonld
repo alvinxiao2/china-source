@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:health:community-health",
+  "name": "深圳社区健康服务中心与公共卫生服务",
+  "description": "深圳市卫生健康委员会公开《深圳市承担基本公共卫生服务项目医疗卫生机构信息一览表》，共 945 家社区健康服务中心（社康机构），覆盖福田区、罗湖区、盐田区、南山区、宝安区、龙岗区、龙华区、坪山区、光明区、大鹏新区等；",
+  "numberOfItems": 10,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "深圳市福田区口岸社区健康服务站",
+      "description": "所在区：福田区；地址：深圳市福田区廊桥花园一层01、28、29号房；上级举办医院：中山大学附属第八医院(深圳福田)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "深圳市罗湖区新围社区健康服务中心",
+      "description": "所在区：罗湖区；地址：深圳市罗湖区金塘街48号丽晶大厦（裙楼）0101-102、103、104、201、204室；上级举办医院：社会力量办社康"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "深圳市盐田区人民医院小梅沙社区健康服务站",
+      "description": "所在区：盐田区；地址：小梅沙村15号；上级举办医院：深圳市盐田区人民医院"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "深圳市南山区医疗集团总部荔湾社区健康服务站",
+      "description": "所在区：南山区；地址：广东省深圳市南山区前海路太子山庄俱乐部一、二层；上级举办医院：华中科技大学协和深圳医院"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "深圳市宝安区福永人民医院金凤凰社区健康服务中心",
+      "description": "所在区：宝安区；地址：深圳市宝安区福永街道凤凰社区凤凰西区202号（1-3层）；上级举办医院：深圳市宝安区福永人民医院"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "深圳市龙岗区第四人民医院南岭社区健康服务中心",
+      "description": "所在区：龙岗区；地址：深圳市龙岗区南湾街道南岭食街2-7号；上级举办医院：深圳市龙岗区第四人民医院"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "深圳市龙华区人民医院龙园社区健康服务中心",
+      "description": "所在区：龙华区；地址：深圳市龙华区龙华街道花园新村35栋第1、2、4、5、6单元一至二层；上级举办医院：深圳市龙华区人民医院"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "深圳市坪山区碧岭街道澳子头社区健康服务中心",
+      "description": "所在区：坪山区；地址：碧岭街道碧沙北路27号凤凰公馆商业楼（3栋）113-116,213-220；上级举办医院：社会办社康中心"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "深圳市光明区人民医院塘家社区健康服务站",
+      "description": "所在区：光明区；地址：塘家大道120号；上级举办医院：深圳市光明区人民医院"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "深圳市大鹏新区葵涌人民医院葵涌社区健康服务中心",
+      "description": "所在区：大鹏新区；地址：深圳市大鹏新区葵涌街道葵涌社区下径心西1-1；上级举办医院：深圳市大鹏新区葵涌人民医院"
+    }
+  ],
+  "source": "https://wjw.sz.gov.cn/bmfw/wycx/fwyl/sqjkzx/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://wjw.sz.gov.cn/bmfw/wycx/fwyl/sqjkzx/index.html",
+  "documentTitle": "社区健康服务中心（深圳市卫生健康委员会）",
+  "documentTitleEn": "Community Health Service Centres (Shenzhen Municipal Health Commission)",
+  "documentIssuers": [
+    "深圳市卫生健康委员会",
+    "深圳市疾病预防控制中心（卫生监督局）"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市卫生健康委员会、深圳市疾病预防控制中心（卫生监督局）（《社区健康服务中心（深圳市卫生健康委员会）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页正文：「为进一步做好我市基本公共卫生服务项目工作，提高项目服务质量，增强群众获得感和满意度，根据国家和广东省基本公共卫生服务项目管理要求，现将我市承担项目服务的医疗卫生机构有关信息予以公开。」附「深圳市承担基本公共卫生服务项目医疗卫生机构信息一览表.xlsx」（实访附件，2026-10-08；https://wjw.sz.gov.cn/bmfw-static/深圳市承担基本公共卫生服务项目医疗卫生机构信息一览表.xlsx）。",
+    "全表 945 家社康机构；本件 itemListElement 每区取 1 家举例（共 10 家，逐字取自附件），numberOfItems 记 10，非全表条数。",
+    "各区社康机构数（照附件计数）：宝安区 217、龙岗区 188、龙华区 117、福田区 102、南山区 98、罗湖区 63、光明区 62、坪山区 57、大鹏新区 24、盐田区 16，合计 945。附件中另有 1 行「所在区」记为「大鹏区」（疑为源表笔误，与「大鹏新区」并存），本件照录分区计数不含该行合并口径。",
+    "公共卫生机构另见「公共卫生机构」查询页（https://wjw.sz.gov.cn/bmfw/wycx/ggws/ggwsjg/index.html，按单位名称查询）。",
+    "疾病预防控制信息源：深圳市疾病预防控制中心（卫生监督局）（https://wjw.sz.gov.cn/szcdc），咨询热线 0755-88812320；地址：深圳市南山区龙苑路8号。",
+    "社康机构服务项目字段（居民健康档案管理、健康教育、预防接种、儿童健康管理0至6岁、孕产妇健康管理、老年人健康管理、高血压患者健康管理、乙型糖尿病患者管理、严重精神患者健康管理、肺结核患者健康管理、传染病公共卫生报告、卫生计生监督协管、免费避孕药具服务、健康素养促进行动、中医药服务健康管理）取自附件表头，逐字保留；健康主题（传染病防控、艾滋病防制、营养健康、食品安全、疫苗与免疫、消毒杀虫、环境与健康、青少年健康、寄生虫病防治）取自疾控中心网站栏目。"
+  ],
+  "isBasedOn": "https://wjw.sz.gov.cn/bmfw/wycx/fwyl/sqjkzx/index.html",
+  "datePublishedBasis": "not-stated",
+  "keywords": [
+    "центры здоровья в Шэньчжэне",
+    "centros de salud comunitarios de Shenzhen",
+    "مراكز الصحة المجتمعية في شنتشن",
+    "Shenzhen Community Health Service Centres and Public Health Services"
+  ]
+}

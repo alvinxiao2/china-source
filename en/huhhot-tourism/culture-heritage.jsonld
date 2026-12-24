@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:huhhot-tourism:culture-heritage",
+  "name": "Hohhot Cultural Heritage",
+  "alternateName": "呼和浩特文化遗产",
+  "description": "An article on the Yuquan District government website describes the Dazhao historical and cultural tourism area as located in the old Guihua town, integrating cultural relics, ethnic and folk cultures and hailed as the jewel in the crown of Hohhot's tourism. The Dazhao Wuliang Temple is the highest-ranked Tibetan Buddhist temple in Inner Mongolia from the Ming and Qing periods and a well-preserved original Ming dynasty building complex.",
+  "text": [
+    "The area lies in the Guihua old town west of Danan Street in Yuquan District, Hohhot, integrating cultural relics, ethnic and folk cultures and exuding the unique charm of Ming and Qing relics and old frontier scenes; it is hailed as the jewel in the crown of Hohhot's tourism.",
+    "The Dazhao Wuliang Temple, with its morning bells and evening drums and fluttering prayer flags, is the core of the area. It is the highest-ranked Tibetan Buddhist temple in Inner Mongolia during the Ming and Qing dynasties and a well-preserved original Ming dynasty building complex."
+  ],
+  "datePublished": "2024-09-29",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://www.yuquan.gov.cn/zfxxgkpt/fdzdgknr/tzgg/202409/t20240929_1782417.html",
+  "sourceEn": "http://www.yuquan.gov.cn/zfxxgkpt/fdzdgknr/tzgg/202409/t20240929_1782417.html",
+  "isBasedOn": "http://www.yuquan.gov.cn/zfxxgkpt/fdzdgknr/tzgg/202409/t20240929_1782417.html",
+  "documentTitle": "【央媒看玉泉】呼和浩特：感受大召历史文化旅游区的魅力",
+  "documentTitleEn": "Experiencing the Charm of Hohhot's Dazhao Historical and Cultural Tourism Area",
+  "documentIssuers": [
+    "呼和浩特市玉泉区人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：呼和浩特市玉泉区人民政府（《【央媒看玉泉】呼和浩特：感受大召历史文化旅游区的魅力》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://www.yuquan.gov.cn/zfxxgkpt/fdzdgknr/tzgg/202409/t20240929_1782417.html",
+      "name": "【央媒看玉泉】呼和浩特：感受大召历史文化旅游区的魅力"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/huhhot-tourism/culture-heritage.jsonld",
+      "name": "Hohhot Cultural Heritage"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

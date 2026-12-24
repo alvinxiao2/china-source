@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:customs:customs-service-map",
+  "name": "深圳海关政务地图（试运行）",
+  "description": "深圳海关“政务服务 > 政务地图（试运行）”，为深圳海关及隶属海关办事场所分布入口。页面正文（场所列表）未取到，仅存导航与页脚，本件为入口级。深圳海关办公地址：深圳市福田区深南大道 2006 号，邮编 518026；全国海关 12360 统一服务热线。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "主办单位",
+      "value": "中华人民共和国深圳海关"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公地址",
+      "value": "深圳市福田区深南大道 2006 号"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "邮编",
+      "value": "518026"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "服务热线",
+      "value": "0755-12360（全国海关 12360 统一服务热线）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "状态",
+      "value": "试运行"
+    }
+  ],
+  "source": "http://shenzhen.customs.gov.cn/shenzhen_customs/zwfw/zwdt/index.html",
+  "scheme": "http-only",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "http://shenzhen.customs.gov.cn/shenzhen_customs/zwfw/zwdt/index.html",
+  "documentTitle": "政务地图（中华人民共和国深圳海关）",
+  "documentTitleEn": "Government Service Map (Shenzhen Customs of the PRC)",
+  "documentIssuers": [
+    "中华人民共和国深圳海关"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中华人民共和国深圳海关（《政务地图（中华人民共和国深圳海关）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "scheme:\"http-only\" —— 该政府站点当前仅 HTTP 可达（HTTPS 不可用），故 source 记 http 地址。",
+    "降级为入口级：页面返回 200，但正文（场所/地图数据）未取到，仅存导航与页脚；本件只给入口 + 已知的联系地址。",
+    "页面自述“试运行”。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://shenzhen.customs.gov.cn/shenzhen_customs/zwfw/zwdt/index.html",
+      "name": "政务地图（中华人民共和国深圳海关）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/customs/customs-service-map.jsonld",
+      "name": "深圳海关政务地图（试运行）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:lg-health",
+  "name": "Health Commission of Longgang District, Shenzhen",
+  "alternateName": "深圳市龙岗区卫生健康局",
+  "description": "The Health Commission of Longgang District is the department of the Longgang District People's Government responsible for health work.It formulates and implements policies and plans for health development, coordinates the allocation of health resources, and organises and implements regional health plans.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Health Commission of Longgang District, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Internal bodies",
+      "value": "Office (Work Committee Office, Petitions Office), Discipline Inspection and Audit Division, Legal Affairs Division, Medical Administration and Hospital Management Division, Science and Education Division, Public Health Division, Emergency Division, Maternal and Child and Community Health Division, Population Division, Traditional Chinese Medicine Division"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Directly affiliated units",
+      "value": "Longgang District Family Planning Association, Longgang District Red Cross, Longgang District Patriotic Health Campaign Affairs Centre, Longgang District Health Education and Promotion Centre, Longgang District Health Project Promotion Centre"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Medical institutions in the district",
+      "value": "Longgang Central Hospital, Longgang District People's Hospital, Longgang District Second People's Hospital, Longgang District Third People's Hospital, among others"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sample work updates",
+      "value": "37th Patriotic Health Month launched; \"five-into\" campaign mental-health service model; six children's health centres unveiled; first \"frictionless payment\" credit hospital"
+    }
+  ],
+  "url": "https://www.lg.gov.cn/bmzz/wjj/",
+  "source": "https://www.lg.gov.cn/bmzz/wjj/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.lg.gov.cn/bmzz/wjj/",
+  "documentTitle": "龙岗区卫生健康局-机构概况",
+  "documentTitleEn": "Health Commission of Longgang District - Institutional Profile",
+  "documentIssuers": [
+    "Longgang District Health Commission, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Longgang District Health Commission, Shenzhen (\"龙岗区卫生健康局-机构概况\" https://www.lg.gov.cn/bmzz/wjj/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Institutional duties, internal bodies and directly affiliated units are rendered verbatim from the \"Institutional Profile\" page of the Longgang District Health Commission.",
+    "The medical institution names are taken from the \"Government Services > Themed Services > Healthcare\" page of the Longgang District Government portal; the sample work updates come from the Health Commission's work-updates section."
+  ],
+  "isBasedOn": "https://www.lg.gov.cn/bmzz/wjj/",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.lg.gov.cn/bmzz/wjj/",
+      "name": "龙岗区卫生健康局-机构概况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/lg-health.jsonld",
+      "name": "Health Commission of Longgang District, Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

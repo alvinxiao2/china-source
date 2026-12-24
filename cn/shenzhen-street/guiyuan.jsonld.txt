@@ -1,0 +1,113 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:guiyuan",
+  "name": "深圳市罗湖区桂园街道办事处",
+  "alternateName": "Guiyuan Subdistrict Office, Luohu District, Shenzhen",
+  "description": "桂园街道办事处是深圳市罗湖区人民政府的派出机关，桂园街道党政综合办公室为政府信息公开工作机构。办公地址为深圳市罗湖区桂园路3号桂园街道办事处512室（邮政编码518003）；办公时间9:00-12:00、14:00-18:00（工作日）；联系电话0755-82112731，传真0755-82112731，电子邮箱lh_gyb@szlh.gov.cn。辖区面积、下辖社区、人口等实体信息未见官方简介页，查不到。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市罗湖区桂园街道办事处",
+    "telephone": "0755-82112731",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市罗湖区桂园路3号桂园街道办事处512室",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "成立时间",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "面积",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖社区",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "人口",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系电话",
+      "value": "0755-82112731"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "传真",
+      "value": "0755-82112731"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "电子邮箱",
+      "value": "lh_gyb@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "工作时间",
+      "value": "9:00-12:00、14:00-18:00（工作日）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公交指引",
+      "value": "查不到（官方简介页未载）"
+    }
+  ],
+  "url": "https://www.szlh.gov.cn/lhgyjdbsc/gkmlpt/guide",
+  "source": "https://www.szlh.gov.cn/lhgyjdbsc/gkmlpt/guide",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szlh.gov.cn/lhgyjdbsc/gkmlpt/guide",
+  "documentTitle": "罗湖区桂园街道办事处政府信息公开指南",
+  "documentTitleEn": "Guide to Government Information Disclosure of Guiyuan Subdistrict Office, Luohu District",
+  "documentIssuers": [
+    "深圳市罗湖区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市罗湖区人民政府办公室（《罗湖区桂园街道办事处政府信息公开指南》 https://www.szlh.gov.cn/lhgyjdbsc/gkmlpt/guide）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "本街道未检索到「政府机构 > 街道办事处」简介页；机构名称、办公地址、办公时间、联系电话、传真逐字取自官方「政府信息公开指南」页。面积/下辖社区/人口源页未载，标为查不到。"
+  ],
+  "isBasedOn": "https://www.szlh.gov.cn/lhgyjdbsc/gkmlpt/guide",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szlh.gov.cn/lhgyjdbsc/gkmlpt/guide",
+      "name": "罗湖区桂园街道办事处政府信息公开指南"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-street/guiyuan.jsonld",
+      "name": "深圳市罗湖区桂园街道办事处"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

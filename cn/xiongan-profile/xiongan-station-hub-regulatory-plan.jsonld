@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-profile:xiongan-station-hub-regulatory-plan",
+  "name": "河北雄安新区雄安站枢纽片区控制性详细规划",
+  "alternateName": "Regulatory Detailed Plan for the Xiongan Station Hub Area of Hebei Xiongan New Area",
+  "description": "雄安站枢纽片区是昝岗组团的重要组成部分，是雄安新区率先建设区域之一，承担支撑雄安站建设，保障站区建成后顺利运营，以及新区对接京津冀、联系全国的重要职能。本规划是指导雄安站枢纽片区建设和管理、实施国土空间用途管制和规划许可等的法定依据。",
+  "datePublished": "2020-04-21",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.xiongan.gov.cn/2020-04/21/c_1210578695.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2020-04/21/c_1210578695.htm",
+  "documentTitle": "河北雄安新区雄安站枢纽片区控制性详细规划",
+  "documentTitleEn": "Regulatory Detailed Plan for the Xiongan Station Hub Area of Hebei Xiongan New Area",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《河北雄安新区雄安站枢纽片区控制性详细规划》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "是雄安新区率先建设区域之一",
+      "anchor": "是雄安新区率先建设区域之一"
+    },
+    {
+      "fact": "保障站区建成后顺利运营",
+      "anchor": "保障站区建成后顺利运营"
+    },
+    {
+      "fact": "本规划是指导雄安站枢纽片区建设和管理",
+      "anchor": "本规划是指导雄安站枢纽片区建设和管理、实施国土空间用途管制和规划许可等的法定依据"
+    }
+  ],
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/2020-04/21/c_1210578695.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/2020-04/21/c_1210578695.htm",
+      "name": "河北雄安新区雄安站枢纽片区控制性详细规划"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/xiongan-station-hub-regulatory-plan.jsonld",
+      "name": "河北雄安新区雄安站枢纽片区控制性详细规划"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

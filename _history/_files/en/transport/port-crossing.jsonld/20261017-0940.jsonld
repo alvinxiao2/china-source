@@ -1,0 +1,134 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:transport:port-crossing",
+  "name": "Crossing through Shenzhen Ports",
+  "description": "Shenzhen has several ports open to the outside world, covering road, railway, water (seaport/cruise) and aviation.Shenzhen–Hong Kong land ports mostly adopt the \"two locations, two inspections\" or \"one location, two inspections\" clearance model; travellers should confirm the operating hours and clearance requirements of the target port before travelling.",
+  "inLanguage": "en",
+  "numberOfItems": 15,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Liantang Port",
+      "description": "Operating hours: 7:00–22:00. Liantang Road Port is located in Liantang Subdistrict, Luohu District, Shenzhen, and is named \"Heung Yuen Wai Boundary Control Point\" in Hong Kong. It uses the \"two locations, two inspections\" clearance model and a vehicle \"one-stop\" clearance mode with direct vehicle access. Designed capacity: 30,000 passengers/day and 17,850 vehicles/day. It opened for cargo inspection in August 2020 and for passenger inspection in February 2023."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guangzhou–Shenzhen–Hong Kong Express Rail West Kowloon Station Port",
+      "description": "Operating hours: 6:30–23:30. Located within the Hong Kong Special Administrative Region, it is an international, year-round railway passenger port that opened on 23 September 2018. Immigration and customs clearance follows the \"one location, two inspections\" model, with a designed daily clearance volume of 200,000 passengers."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Futian Port",
+      "description": "Operating hours: 6:30–22:30. A land port for passenger entry and exit, located on Yuheng Road, Futian District (east of Futian Bonded Area). There are 146 entry/exit clearance channels; designed daily passenger throughput is 250,000."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Luohu Port",
+      "description": "Operating hours: 6:30–24:00. Located south of the Luohu commercial centre in Luohu District, it is one of the land ports with the largest passenger volume for entry and exit in Shenzhen. There are 190 clearance channels in total (115 self-service and 75 manual); the queue time for passengers is kept under 30 minutes."
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Huanggang Port",
+      "description": "Operating hours: 00:00–24:00. Connecting Shenzhen with the Hong Kong Special Administrative Region, it is a 24-hour all-weather integrated passenger-and-cargo port. Its cargo section began operation on 29 December 1989, and 24-hour passenger clearance was introduced on 27 January 2003."
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Wenjindu Port",
+      "description": "Operating hours: 7:00–22:00. Located in Huangbei Subdistrict, Luohu District, it is one of the only two land ports in Shenzhen before reform and opening-up, and is an integrated passenger-and-cargo road port known for the transit of fresh produce to Hong Kong. Designed capacity: 10,000 vehicles/day and 30,000 passengers/day."
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Shenzhen Bay Port",
+      "description": "Operating hours: passenger clearance 6:30–24:00; cargo clearance 00:00–24:00. Currently the largest integrated passenger-and-cargo road port in Asia, it officially opened on 1 July 2007 and is China's first land port operating under the \"one location, two inspections\" model. Designed capacity: 60,000 passengers/day and 58,700 vehicles/day."
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Shatoujiao Port",
+      "description": "Operating hours: awaiting reconstruction. Located in the west of Shatoujiao, Yantian District. It currently uses the \"two locations, two inspections\" model, with a designed passenger flow of 1,500/day. Demolition has started; after reconstruction it will be a pure passenger port designed for 40,000 passengers/day and 2,500 vehicles/day, with cargo functions removed."
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Yantian Port",
+      "description": "Operating hours: all-weather. Located in the northwest of Dapeng Bay, it comprises the Yantian port area, Xiadong port area and the Guangdong Dapeng LNG dedicated terminal. The Yantian port area officially opened in July 1994 and is listed as one of the four major international deep-water ports prioritised for development along China's coast."
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Daya Bay Port",
+      "description": "Operating hours: for the terminal owner's own use. Located by Daya Bay in eastern Shenzhen, this dedicated terminal port of the Daya Bay Nuclear Power Plant was approved by the State Council for opening to foreign vessels on 1 January 1986 and currently has 4 berths open to the outside world."
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Shenzhen Shekou International Cruise Home Port",
+      "description": "Operating hours: Shekou port area (cargo) all-weather; Shenzhen Shekou International Cruise Home Port 07:00–22:30. Located at the southern end of Nantou Peninsula in western Shenzhen, on the east bank of the Pearl River Estuary, it is the first Class I national port in the early period of reform and opening-up to be financed, managed and operated by an enterprise. Designed clearance capacity: 6.5 million passengers/year. On 4 January 2024 the State Council approved the expansion of Shekou Port, adding a cross-border helicopter entry/exit function."
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Chiwan Port",
+      "description": "Operating hours: all-weather. Located in the Qianhai–Shekou Free Trade Area, Shenzhen, it was approved by the State Council for opening to foreign vessels in May 1984. The port area has 17 berths, including 6 dedicated container berths, with a total quay length of 2,377 metres."
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Mawan Port",
+      "description": "Operating hours: all-weather. Located in the Qianhai–Shekou Free Trade Area, Shenzhen, it was approved by the State Council for opening to foreign vessels in February 1990. With a total quay length of 2,065 metres, it has 6 berths open to the outside world and is the first 5G smart port in the Guangdong–Hong Kong–Macao Greater Bay Area."
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Shenzhen Airport Port",
+      "description": "Operating hours: air passenger services all-weather (Fuyong passenger ferry terminal 08:00–21:00). Shenzhen Bao'an International Airport was approved by the State Council as an open port in February 1992; the airport port has applied 24-hour clearance since 12 November 2015. The supporting Fuyong Ferry Terminal currently operates the Shenzhen–Hong Kong, Shenzhen–Macao and Shenzhen–Zhongshan routes."
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Dachanwan Port",
+      "description": "Operating hours: all-weather. Located in the southeast of the Fanshi waterway of the Lingdingyang estuary, Pearl River, Shenzhen. The Dachalwan port area has a total coastline of 11.6 km and a land area of 10.28 km², with a designed annual throughput of 12.5 million TEU. It was approved by the State Council for opening to foreign vessels in May 2009 and formally accepted in November 2011."
+    }
+  ],
+  "source": "https://ka.sz.gov.cn/bmfw/katgfw/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://ka.sz.gov.cn/bmfw/katgfw/index.html",
+  "documentTitle": "Port Clearance Services",
+  "documentTitleEn": "Port Clearance Services",
+  "alternateName": "口岸通关服务",
+  "documentIssuers": [
+    "Port Office of the Shenzhen Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Port Office of the Shenzhen Municipal People's Government (\"Port Clearance Services\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nSelf-translation (machine translation); unofficial compilation; refer to the original official document.",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. This record is a port list (ItemList), not an administrative procedure; the operating hours and clearance arrangements of each port are subject to the real-time announcements of the port authorities.",
+    "The source page marks Shatoujiao Port as \"awaiting reconstruction\", with demolition started; its reconstruction design parameters are 40,000 passengers/day and 2,500 vehicles/day.",
+    "The source page does not list the specific clearance eligibility requirements of each port (such as documents or eligible groups for each channel); this is not stated in the official source and is therefore noted as missing."
+  ],
+  "isBasedOn": "https://ka.sz.gov.cn/bmfw/katgfw/index.html",
+  "datePublishedBasis": "not-stated",
+  "isRelatedTo": [
+    {
+      "@id": "howto:cn:apec:dedicated-channel"
+    }
+  ]
+}

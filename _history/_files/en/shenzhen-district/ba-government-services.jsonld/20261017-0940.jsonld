@@ -1,0 +1,106 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:ba-government-services",
+  "name": "Bao'an District — Government Services",
+  "alternateName": "Bao'an government services (one-stop service entry)",
+  "description": "The \"Government Services\" section of the Bao'an District People's Government portal is a one-stop service entry for individuals and legal persons. Hot services for individuals include Passports & Permits,Driving & Vehicle Matters,Housing Provident Fund,Professional Qualifications,Legal Notarization and Taxation;hot services for legal persons include Business Start-up,Market Access and Operation,Enterprise Operations,Enterprise Changes,Enterprise Deregistration and Welfare Subsidies. Thematic services include Education,Social Insurance.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "General Office of the Bao'an District People's Government, Shenzhen",
+    "telephone": "0755-12345",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 1 Chuangye 1st Road, Bao'an District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Hot services for individuals",
+      "value": "Passports & Permits, Driving & Vehicle Matters, Housing Provident Fund, Professional Qualifications, Legal Notarization, Taxation"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Hot services for legal persons",
+      "value": "Business Start-up, Market Access and Operation, Enterprise Operations, Enterprise Changes, Enterprise Deregistration, Welfare Subsidies"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Thematic services",
+      "value": "Education, Social Insurance, Training & Employment, Healthcare, Technology Innovation, Certificate Processing, Investment Promotion, Business Start-up"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Key service guides",
+      "value": "Degree Applications, Housing Security, Relief and Assistance, Household Registration, Enterprise Fund Support"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Government services hotline",
+      "value": "0755-12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Petitions/reports",
+      "value": "0755-29998100"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Administrative reconsideration",
+      "value": "0755-29998309"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "No. 1 Chuangye 1st Road, Bao'an District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Enforcement supervision email",
+      "value": "sfj@baoan.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Website ID",
+      "value": "4403060030"
+    }
+  ],
+  "url": "https://www.baoan.gov.cn/zxbs/index.html",
+  "source": "https://www.baoan.gov.cn/zxbs/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.baoan.gov.cn/zxbs/index.html",
+  "documentTitle": "政务服务-宝安区人民政府门户网站",
+  "documentTitleEn": "Government Services - Bao'an District People's Government Portal",
+  "documentIssuers": [
+    "General Office of the Bao'an District People's Government, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Bao'an District People's Government, Shenzhen (\"Government Services - Bao'an District People's Government Portal\" https://www.baoan.gov.cn/zxbs/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Hot services, thematic services, key service guides, convenience queries and mobile services are rendered verbatim from the \"Government Services\" section homepage of the Bao'an District Government portal.",
+    "The hotlines, office address, enforcement supervision email and website ID are taken from the footer of the same page."
+  ],
+  "isBasedOn": "https://www.baoan.gov.cn/zxbs/index.html",
+  "datePublishedBasis": "not-stated",
+  "keywords": [
+    "госуслуги района Баоань",
+    "servicios públicos del distrito de Bao'an",
+    "الخدمات الحكومية لحي باوآن",
+    "别名：Bao'an District Government Services"
+  ]
+}

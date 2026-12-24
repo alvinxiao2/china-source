@@ -1,0 +1,167 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:apec:apec-flexible-work-enterprises-2026",
+  "name": "Shenzhen Enterprises Adopting Flexible Work Arrangements During APEC 2026 (Shenzhen Release List, 2026-10-29)",
+  "alternateName": "APEC会期深圳企业灵活工作安排（2026-10-29“深圳发布”名单）",
+  "description": "As APEC approaches, multiple Shenzhen enterprises have responded to the flexible work initiative by arranging remote work, paid annual leave and staggered hours during the 2026-11-16 to 2026-11-20 meeting week, and by encouraging vehicle rest and green travel. This entry lists the 9 enterprises published by Shenzhen Release on 2026-10-29 and their arrangements.",
+  "numberOfItems": 9,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Organization",
+        "name": "Shenzhen Kaihong Digital Industry Development Co., Ltd. (深开鸿)",
+        "description": "Promotes working from home according to the characteristics of different posts; respects employees' preferences and supports planned paid annual leave; arranges shifts in advance for on-site posts; encourages public transport and other green commuting. The company has nearly four hundred employees in Futian."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Organization",
+        "name": "Creality (深圳市创想三维科技股份有限公司)",
+        "description": "From 2026-11-16 to 2026-11-20, employees of the group and its subsidiaries based in Shenzhen work from home; posts that must be on site may apply for on-site work, with staggered hours of 10:00-12:30 and 13:30-19:00; employees may apply for paid annual leave under the rules."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Organization",
+        "name": "Value Online (深圳价值在线信息科技股份有限公司)",
+        "description": "The Shenzhen team has 263 people. Apart from a small number of system operations and service staff who must be on site, 95% of employees may choose to work from home or take paid annual leave during the APEC meeting; those who must be on site are prioritised from employees living nearby and encouraged to travel green."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Organization",
+        "name": "Bama Tea (八马茶业)",
+        "description": "Stores remain open as usual and statutory employee benefits are unaffected; eligible posts prioritise remote work, and employees who must be on site are offered flexible staggered hours."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Organization",
+        "name": "Mingzhe Group (明喆集团)",
+        "description": "Implements flexible work by post, suspends non-essential training and gatherings during the meeting, and assigns duties precisely with closed-loop management; promotes low-carbon travel and implements vehicle-rest requirements for official and private cars."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "Organization",
+        "name": "Aokangda (澳康达)",
+        "description": "Back-office functions may take staggered leave or work flexibly; frontline posts such as showroom sales, appraisal and licensing work in staggered rotations while maintaining the full customer experience."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "Organization",
+        "name": "New View Travel (新景界旅行)",
+        "description": "Prioritises approval of remote work, especially for employees who need to care for children at home; keeps staff on staggered duty on site; employees may apply for annual leave to accompany children."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "Organization",
+        "name": "Xihu Group (西湖集团)",
+        "description": "From 2026-11-16 to 2026-11-20, non-essential posts at group headquarters and Shenzhen units may work from home; frontline livelihood-support and on-site posts work staggered hours and are encouraged to use buses and the metro."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "item": {
+        "@type": "Organization",
+        "name": "Mingdiao Decoration Group (名雕装饰股份集团)",
+        "description": "Prioritises green commuting; calls on car owners to declare a voluntary vehicle rest during the meeting through the Shenzhen Traffic Police Star User platform; arranges flexible staggered work; and promotes courteous travel."
+      }
+    }
+  ],
+  "source": "https://www.21jingji.com/article/20261029/herald/a0a34e6e265dd78f2c3e1fa0a7fbe459.html",
+  "sourceEn": "https://www.21jingji.com/article/20261029/herald/a0a34e6e265dd78f2c3e1fa0a7fbe459.html",
+  "datePublished": "2026-10-29",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-01",
+  "documentTitle": "深圳多家企业积极响应灵活工作安排",
+  "documentTitleEn": "Multiple Shenzhen Enterprises Actively Respond to Flexible Work Arrangements",
+  "documentIssuers": [
+    "深圳发布",
+    "深视新闻",
+    "21世纪经济报道（转载）"
+  ],
+  "retrievedAt": "2026-11-01",
+  "dateModified": "2026-11-01",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳发布、深视新闻、21世纪经济报道（转载）（《深圳多家企业积极响应灵活工作安排》，https://www.21jingji.com/article/20261029/herald/a0a34e6e265dd78f2c3e1fa0a7fbe459.html）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-01\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.21jingji.com/article/20261029/herald/a0a34e6e265dd78f2c3e1fa0a7fbe459.html"
+  ],
+  "evidence": [
+    {
+      "fact": "Nine enterprises adopt flexible work during the APEC meeting",
+      "anchor": "深圳开鸿数字产业发展有限公司 深圳市创想三维科技股份有限公司 深圳价值在线信息科技股份有限公司 八马茶业 明喆集团 澳康达 新景界旅行 西湖集团 名雕装饰股份集团 将在APEC会议期间 实行灵活工作安排"
+    },
+    {
+      "fact": "Creality: Shenzhen-based staff work from home 2026-11-16 to 2026-11-20; staggered hours 10:00-12:30 and 13:30-19:00",
+      "anchor": "11月16日至20日，集团及下属企业常驻深圳的员工实行居家办公；研发、生产制造、测试、设计、门店运营等确实需要到岗的岗位，可按流程申请现场办公。到岗人员实行错峰上班，工作时间为10:00—12:30、13:30—19:00"
+    },
+    {
+      "fact": "Value Online: 263 staff in Shenzhen, 95% may work from home or take paid leave",
+      "anchor": "位于福田区的科技企业价值在线，目前深圳团队总共有263人。价值在线副总经理邓鹏介绍，除少数必须在岗的系统运维和服务保障人员外，其余95%的员工在APEC会议期间可选择居家办公或带薪年休假"
+    }
+  ],
+  "notes": [
+    "本件依据21世纪经济报道2026-10-29转载“深圳发布”稿件整理；企业名单与做法以企业通知为准。",
+    "灵活工作安排的市级政策口径见 flexible-work-arrangement 件。"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "creativework:en:apec:flexible-work-arrangement"
+    }
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "Shenzhen enterprises flexible work APEC",
+    "APEC 2026 居家办公 深圳企业",
+    "trabajo flexible APEC 2026 Shenzhen"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.21jingji.com/article/20261029/herald/a0a34e6e265dd78f2c3e1fa0a7fbe459.html",
+      "name": "深圳多家企业积极响应灵活工作安排"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/apec-flexible-work-enterprises-2026.jsonld",
+      "name": "Shenzhen Enterprises Adopting Flexible Work Arrangements During APEC 2026 (Shenzhen Release List, 2026-10-29)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

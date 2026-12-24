@@ -1,0 +1,215 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:yunnan-massacres-list",
+  "name": "Massacres Caused by Japanese Bombing in Yunnan (Partial List)",
+  "description": "Massacres caused by Japanese bombing in Yunnan listed in the article \"Japanese Atrocities: Japanese Atrocities in Yunnan Province, September 1938 - December 1943 (Part 3)\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 8 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Yunnan Province.",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Zhonghe Township Massacre, Tengchong County",
+      "item": {
+        "@type": "Event",
+        "name": "Zhonghe Township Massacre, Tengchong County",
+        "startDate": "1942年7月13日",
+        "location": {
+          "@type": "Place",
+          "name": "Zhonghe Township, Tengchong County, Yunnan"
+        },
+        "description": "On 13 July 1942 a unit of the Japanese 148th Regiment swept through Zhonghe Township. Nine farmers seized in Qujiayuan were shot in a volley; Fan Youfu, Qu Zaifu, Cun Changbao and Li Guanghua were also killed; villager Guo Rujian was tortured to death by slow slicing on a frame. The Japanese killed 39 people in Zhonghe Township that day.",
+        "casualtiesEn": "屠杀39人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Wanyao Township Massacre, Tengchong County",
+      "item": {
+        "@type": "Event",
+        "name": "Wanyao Township Massacre, Tengchong County",
+        "startDate": "1942年8月21日",
+        "location": {
+          "@type": "Place",
+          "name": "Wanyao Township, Tengchong County, Yunnan"
+        },
+        "description": "On the night of 21 August 1942 the Japanese 148th Regiment swept Wanyao Township, bayoneting 13 women, children and elderly in Caiziyuan, then stabbing to death all 34 villagers who had not fled Hongmushuyuan and Sanyuangong; villager Jiang Endi was beaten to death with a carrying pole. The sweep killed 137 innocent villagers in total.",
+        "casualtiesEn": "杀害137人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Hedong Street Massacre, Tengchong County",
+      "item": {
+        "@type": "Event",
+        "name": "Hedong Street Massacre, Tengchong County",
+        "startDate": "1942年9月11日",
+        "location": {
+          "@type": "Place",
+          "name": "Hedong Street, Tengchong County, Yunnan"
+        },
+        "description": "After occupying Hedong Street in early September 1942, the Japanese 148th Regiment burned, killed and raped at will: dyer Yang Shi and two elders surnamed Sun and Xiao were bayoneted in Sunjiazhai, Xu Laodeng and Zhou Xinting's father were shot, and Yin Xueguang's wife Sun Laohui and her baby were killed by machine-gun fire. On 11 September troops moved into Nonghang hunting Yang Yubang of the Lianghe administration, raped women and set Hedong Street on fire. The Japanese killed 12 innocent civilians in Hedong Street.",
+        "casualtiesEn": "杀死12人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Japanese Atrocities in Longling County",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Atrocities in Longling County",
+        "startDate": "1942年11月5日",
+        "location": {
+          "@type": "Place",
+          "name": "Longling County, Yunnan"
+        },
+        "description": "On 5 November 1942, after being ambushed at Juicyeba, more than 100 Japanese troops from Huangcaoba took revenge: over three days they burned more than 250 houses and searched and killed in more than 10 villages including Wantang, Xinzhai and Bangmiao. Kuang Kaiwen was doused with petrol and burned alive; Xia Fakai and his wife were thrown into the flames; more than 250 people were bound, beaten, force-fed water and garrotted. According to incomplete post-war statistics, the Japanese killed 6814 civilians during the occupation of Longling and burned 9618 houses.",
+        "casualtiesEn": "杀害无辜民众6814人（龙陵沦陷期间累计）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Mengding Street Massacre, Gengma",
+      "item": {
+        "@type": "Event",
+        "name": "Mengding Street Massacre, Gengma",
+        "startDate": "1943年2月1日",
+        "location": {
+          "@type": "Place",
+          "name": "Mengding Street, Gengma, Yunnan"
+        },
+        "description": "On 1 February 1943 more than 300 troops of the Japanese 56th Regiment, 18th Division entered Mengding. At dawn the next day they burned the tusi's office and the street, three Buddhist temples at Bonai, Boguang and Mangzhang, and six villages including Shaba, Mangzhang and Yunkan; in the street they raped 8 women and killed 6 people (2 of them pregnant), burned more than 300 homes and more than 60000 kilograms of grain.",
+        "casualtiesEn": "打死6人（内有怀孕妇女2人），烧毁民房300余户"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Binggong Massacre, Lushui County",
+      "item": {
+        "@type": "Event",
+        "name": "Binggong Massacre, Lushui County",
+        "startDate": "1943年2月19日",
+        "location": {
+          "@type": "Place",
+          "name": "Binggong, Lushui County, Yunnan"
+        },
+        "description": "On 19 February 1943 more than 80 troops of the Japanese 56th Division reached Binggong. On the 20th they shot dead 15-year-old mute Chen Wenbao while fishing, shot Wang Sahua and his son Wang Wenzheng at the village entrance, bayoneted Shi Xianglong's aged mother and the bound-foot old woman Xu Chenshi, cut open the pregnant Yang Ami and killed her unborn child and her three-year-old son; on the 21st they burned Peng Sanlaoguan and Jiang Shixue's 70-year-old mother to death at Hebianzhai. The Japanese killed 7 innocent villagers in Binggong.",
+        "casualtiesEn": "杀死7人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Pailuba Massacre, Lushui County",
+      "item": {
+        "@type": "Event",
+        "name": "Pailuba Massacre, Lushui County",
+        "startDate": "1943年10月下旬",
+        "location": {
+          "@type": "Place",
+          "name": "Pailuba, Lushui County, Yunnan"
+        },
+        "description": "In late October 1943 more than 300 men of the Japanese \"Black Wind\" unit were held up at Pailuba for eight days and burned and killed in nearby villages: Lisu farmers Pu Jizhangba and his niece Guang Xuema and Hai Fuzi were boiled to death, Yang Qizhou was bayoneted for intervening, scout Zhu Xinggui and 10 other labourers were tied to a kapok tree and killed, and 4 women labourers were gang-raped and then stabbed to death. The episode killed 17 people.",
+        "casualtiesEn": "杀死17人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Pianma Massacre, Lushui County",
+      "item": {
+        "@type": "Event",
+        "name": "Pianma Massacre, Lushui County",
+        "startDate": "1943年12月5日",
+        "location": {
+          "@type": "Place",
+          "name": "Pianma, Lushui County, Yunnan"
+        },
+        "description": "On 5 December 1943 more than 200 men of the Japanese \"Black Wind\" unit raided Luzhang, burning the administration office, the tusi's office, a school and more than 140 homes, and seized 25 porters. At Pianma they tied up and blindfolded 20 porters; Qiao Jingui feigned death after being stabbed and escaped, while the other 19 were bayoneted and kicked down a steep slope.",
+        "casualtiesEn": "19名背夫被杀"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-621-151634.html",
+  "datePublished": "2026-03-05",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-621-151634.html",
+  "documentTitle": "日寇暴行：1938年9月-1943年12月日军在云南省的暴行（下）",
+  "documentTitleEn": "Japanese Atrocities: Japanese Atrocities in Yunnan Province, September 1938 - December 1943 (Part 3)",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "This list uses a single source, \"Japanese Atrocities in Yunnan Province, September 1938 - December 1943 (Part 3)\", and follows its subheadings for 8 entries; no other article was spliced in.",
+    "The source's Tengchong County section is a county-wide aggregate for more than two years of occupation (more than 6400 killed) that includes the separate Zhonghe, Wanyao and Hedong Street cases; to avoid double counting only the three dedicated sections are listed.",
+    "The opening paragraph (October 1943, more than 200 villagers killed in Manyun Township) has no subheading and is therefore not a separate entry under this batch's rule.",
+    "Figures are transcribed exactly as in the source, without conversion or summing; the 6814 for Longling is the cumulative occupation-period figure, and the date is that of the 5 November 1942 Juicyeba reprisal recorded in the source.",
+    "The source is a repost by the War of Resistance Memorial website of 'A General Record of Japanese Atrocities in China'; it is a media source (sourceType=media), not an official archive."
+  ],
+  "evidence": [
+    {
+      "anchor": "日军当天在中和乡共屠杀39人"
+    },
+    {
+      "anchor": "此次日军的血腥扫荡，共杀害无辜农民百姓137人"
+    },
+    {
+      "anchor": "日军在河东街杀死无辜百姓12人"
+    },
+    {
+      "anchor": "杀害无辜民众6814人"
+    },
+    {
+      "anchor": "在街子奸污妇女8人、打死6人(其中有怀孕妇女2人)"
+    },
+    {
+      "anchor": "日军在丙贡残酷杀死无辜村民7人"
+    },
+    {
+      "anchor": "这场劫难共被日军杀死17人"
+    },
+    {
+      "anchor": "日军把另外19个背夫拉到一个陡坡前"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Japanese Atrocities: Japanese Atrocities in Yunnan Province, September 1938 - December 1943 (Part 3)\" (2026-03-05)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-621-151634.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-621-151634.html",
+      "name": "日寇暴行：1938年9月-1943年12月日军在云南省的暴行（下）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/yunnan-massacres-list.jsonld",
+      "name": "Massacres Caused by Japanese Bombing in Yunnan (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

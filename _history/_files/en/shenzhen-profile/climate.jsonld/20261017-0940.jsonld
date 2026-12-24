@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "en",
+  "identifier": "place:en:shenzhen-profile:climate",
+  "name": "Climate of Shenzhen",
+  "description": "Shenzhen has a subtropical monsoon climate,with a long summer and a short winter,mild weather,abundant sunshine and ample rainfall. The annual average temperature is 23.3℃;the historic extreme maximum temperature is 38.7℃ and the historic extreme minimum is 0.2℃;January has the lowest average temperature (15.7℃) and July the highest (29.0℃);the average annual sunshine duration is 1,853.0 hours;.",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Climate type",
+      "value": "Subtropical monsoon climate"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Climate features",
+      "value": "Long summer and short winter; mild, sunny and rainy"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Annual average temperature",
+      "value": "23.3℃"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Historic extreme maximum temperature",
+      "value": "38.7℃"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Historic extreme minimum temperature",
+      "value": "0.2℃"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Average annual precipitation",
+      "value": "1,932.9 mm"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Summer duration",
+      "value": "More than six months (average summer length 202 days)"
+    }
+  ],
+  "source": "https://weather.sz.gov.cn/qixiangfuwu/qihoufuwu/qihouguanceyupinggu/qihougaikuang",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://weather.sz.gov.cn/qixiangfuwu/qihoufuwu/qihouguanceyupinggu/qihougaikuang",
+  "documentTitle": "Climate Overview and Seasonal Features of Shenzhen",
+  "documentTitleEn": "Climate Overview and Seasonal Features of Shenzhen",
+  "documentIssuers": [
+    "Shenzhen Meteorological Bureau"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Meteorological Bureau (\"Climate Overview and Seasonal Features of Shenzhen\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "Difference in figures: the Shenzhen Meteorological Bureau page gives an annual average temperature of 23.3℃, while the \"Geography\" page of Shenzhen Government Online records \"perennial average temperature 23.0℃\" (https://www.sz.gov.cn/cn/zjsz/gl/content/post_12318788.html). Both values are kept verbatim as in their respective sources."
+  ],
+  "isBasedOn": "https://weather.sz.gov.cn/qixiangfuwu/qihoufuwu/qihouguanceyupinggu/qihougaikuang",
+  "datePublishedBasis": "not-stated",
+  "isRelatedTo": [
+    {
+      "@id": "collectionpage:cn:shenzhen-profile:overview"
+    }
+  ]
+}

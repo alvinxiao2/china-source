@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-policy:freezing-disaster-emergency-plan",
+  "name": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Emergency Plan for Low-Temperature, Rain, Snow and Freezing Disasters of Ulanqab City",
+  "alternateName": "乌兰察布市人民政府办公室关于印发乌兰察布市低温雨雪冰冻灾害应急预案的通知",
+  "description": "Issued by the General Office of Ulanqab Municipal People's Government in June 2026 (dated May 15,2026),with the consent of the Municipal People's Government. The Plan includes general provisions (overview,purpose,basis,scope of application,working principles),the organization,command system and duties,monitoring and early warning,emergency response (four levels),emergency support,plan management and supplementary provisions,regulating the monitoring,early warning and emergency handling of low-temperature,rain.",
+  "text": [
+    "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Emergency Plan for Low-Temperature, Rain, Snow and Freezing Disasters of Ulanqab City (General Office of Ulanqab Municipal People's Government, May 15, 2026)",
+    "With the consent of the Municipal People's Government, the Emergency Plan for Low-Temperature, Rain, Snow and Freezing Disasters of Ulanqab City is hereby issued to you; please implement it conscientiously in light of actual conditions."
+  ],
+  "datePublished": "2026-06-03",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/zfwj/1975575.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zfwj/1975575.html",
+  "documentTitle": "乌兰察布市人民政府办公室关于印发乌兰察布市低温雨雪冰冻灾害应急预案的通知",
+  "documentTitleEn": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Emergency Plan for Low-Temperature, Rain, Snow and Freezing Disasters of Ulanqab City",
+  "documentIssuers": [
+    "General Office of Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of Ulanqab Municipal People's Government (\"乌兰察布市人民政府办公室关于印发乌兰察布市低温雨雪冰冻灾害应急预案的通知\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/zfwj/1975575.html"
+}

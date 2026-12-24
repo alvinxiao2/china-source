@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shijiazhuang-tourism:culture-heritage",
+  "name": "石家庄县区文化动态",
+  "alternateName": "Shijiazhuang County Cultural Updates",
+  "description": "石家庄市政府门户县区动态栏目报道基层文化与乡村建设。元氏县“四好农村路”铺就乡村振兴快车道，元氏县基层文艺队伍助力乡风文明建设；正定县“三里创客社区”火热筹建；鹿泉区连续三年开展特困供养人员免费体检。",
+  "text": [
+    "元氏县“四好农村路”铺就乡村振兴快车道 11-25 长安区开展领导干部旁听法院庭审活动 11-24 元氏县基层文艺队伍助力乡风文明建设 11-24",
+    "正定县“三里创客社区”火热筹建 11-23 鹿泉区连续三年开展特困供养人员免费体检 11-23 桥西区商圈多点联动点燃年末消费热潮 11-22"
+  ],
+  "datePublished": "2026-09-19",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.sjz.gov.cn/",
+  "sourceEn": "https://www.sjz.gov.cn/",
+  "isBasedOn": "https://www.sjz.gov.cn/",
+  "documentTitle": "石家庄市人民政府网 首页 县区动态",
+  "documentTitleEn": "Shijiazhuang Municipal Government Portal Home — County Updates",
+  "documentIssuers": [
+    "石家庄市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：石家庄市人民政府（《石家庄市人民政府网 首页 县区动态》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sjz.gov.cn/",
+      "name": "石家庄市人民政府网 首页 县区动态"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shijiazhuang-tourism/culture-heritage.jsonld",
+      "name": "石家庄县区文化动态"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

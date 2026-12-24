@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-street:dongmen",
+  "name": "Dongmen Subdistrict Office, Luohu District, Shenzhen",
+  "alternateName": "深圳市罗湖区东门街道办事处",
+  "description": "The Dongmen Subdistrict Office is a dispatched organ of the Luohu District People's Government of Shenzhen; its Party and Government and People's Congress Office serves as the government information disclosure body.Its office address is Room 301, Dongmen Subdistrict Office, Courtyard No.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Dongmen Subdistrict Office, Luohu District, Shenzhen",
+    "telephone": "0755-82181550",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Room 301, Dongmen Subdistrict Office, Courtyard No. 12 Jiaohu Road, Luohu District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Establishment",
+      "value": "Not available (not stated on the official page)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Area",
+      "value": "Not available (not stated on the official page)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Communities",
+      "value": "Not available (not stated on the official page)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Population",
+      "value": "Not available (not stated on the official page)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sponsoring unit contact",
+      "value": "0755-82181550"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Information disclosure phone",
+      "value": "0755-82352684"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Fax",
+      "value": "0755-82182174"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Email",
+      "value": "lh_dmb@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "9:00-12:00, 14:00-18:00 (workdays)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Bus",
+      "value": "Not available (not stated on the official page)"
+    }
+  ],
+  "url": "https://www.szlh.gov.cn/lhdmjdbsc/gkmlpt/guide",
+  "source": "https://www.szlh.gov.cn/lhdmjdbsc/gkmlpt/guide",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlh.gov.cn/lhdmjdbsc/gkmlpt/guide",
+  "documentTitle": "罗湖区东门街道办事处政府信息公开指南",
+  "documentTitleEn": "Guide to Government Information Disclosure of Dongmen Subdistrict Office, Luohu District",
+  "documentIssuers": [
+    "深圳市罗湖区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: 深圳市罗湖区人民政府办公室 (《罗湖区东门街道办事处政府信息公开指南》, https://www.szlh.gov.cn/lhdmjdbsc/gkmlpt/guide)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.",
+  "notes": [
+    "No \"Government Agencies > Subdistrict Offices\" profile page was found for this subdistrict; the institution name, office address, office hours, telephone and fax are transcribed verbatim from the official government information disclosure guide page. Area, communities and population are not stated there and are marked as not available."
+  ],
+  "isBasedOn": "https://www.szlh.gov.cn/lhdmjdbsc/gkmlpt/guide",
+  "datePublishedBasis": "not-stated"
+}

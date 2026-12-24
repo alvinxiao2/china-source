@@ -1,0 +1,217 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:shanxi-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Shanxi (Partial List)",
+  "description": "Massacres in Shanxi listed in the article \"Complete Record of Atrocities of the Japanese Invading Army (VI): Shanxi\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 8 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Shanxi.",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Yanggao City Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Yanggao City Massacre",
+        "startDate": "1937年9月9日",
+        "location": {
+          "@type": "Place",
+          "name": "Yanggao County town, Shanxi"
+        },
+        "description": "Before dawn on 9 September 1937, Japanese troops entered Yanggao town and machine-gunned residents driven into the southern barbican; apart from 14 survivors, nearly 600 civilians were killed. On 12 September they searched house to house for young men, killing at least 300 at three sites. More than 1,000 civilians died in the two massacres.",
+        "casualtiesEn": "死难逾千人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tianzhen City Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Tianzhen City Massacre",
+        "startDate": "1937年9月12日",
+        "location": {
+          "@type": "Place",
+          "name": "Tianzhen County town, Shanxi"
+        },
+        "description": "On 12 September 1937, the Japanese Tojo brigade and puppet Mongol troops entered Tianzhen town and killed residents in three parties: stabbing more than 300 at the Nainai temple in the northern barbican, killing groups at the Mawang temple in South Street, and machine-gunning more than 200 in front of the Yunjin shop in West Street. Some 2,000 civilians were killed in two days.",
+        "casualtiesEn": "死难2000余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Zuoyun City Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Zuoyun City Massacre",
+        "startDate": "1937年9月18日",
+        "location": {
+          "@type": "Place",
+          "name": "Zuoyun County town, Shanxi"
+        },
+        "description": "At 11 p.m. on 18 September 1937, Japanese troops broke into Zuoyun town and massacred residents, focusing on the eastern and western lanes. In the half day from 11 p.m. to the next morning, 287 civilians were killed.",
+        "casualtiesEn": "死难287人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Lingqiu City Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Lingqiu City Massacre",
+        "startDate": "1937年9月22日-10月23日",
+        "location": {
+          "@type": "Place",
+          "name": "Lingqiu County town, Shanxi"
+        },
+        "description": "On 22 September 1937 the Japanese Itagaki division occupied Lingqiu town; on the morning of 23 September it sealed the gates, searched house to house and machine-gunned men gathered at several sites, killing more than 600 that day, and continued daily killings and beheading \"contests\". From 23 September to 23 October, more than 1,000 civilians were killed.",
+        "casualtiesEn": "死难1000余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Shuoxian Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Shuoxian Massacre",
+        "startDate": "1937年9月28日",
+        "location": {
+          "@type": "Place",
+          "name": "Shuoxian (now Shuocheng District, Shuozhou), Shanxi"
+        },
+        "description": "At about 4 a.m. on 28 September 1937, two Japanese columns entered Shuoxian town and drove residents to the barbican and South Street; by late afternoon more than 2,000 were kneeling outside the south gate, where they were bayoneted and machine-gunned until the moat was filled, then crushed by tanks and burned with petrol. In three days the troops killed more than 3,800 civilians; 160-odd households were wiped out, and the total including traders from elsewhere, visiting relatives and disabled Chinese soldiers exceeded 4,000.",
+        "casualtiesEn": "死难3800多人，总计4000余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Ningwu County Town Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Ningwu County Town Massacre",
+        "startDate": "1937年10月2日-13日",
+        "location": {
+          "@type": "Place",
+          "name": "Ningwu County town, Shanxi"
+        },
+        "description": "On the night of 2 October 1937 a Japanese detachment occupied Ningwu town and from the early hours of 5 October carried out a massacre: it killed the abbot, seven monks and three lay helpers at Yanqing temple, machine-gunned residents driven into the Confucian temple, and bayoneted young men strung together with wire and threw them from the city wall. Some 2,200 civilians were killed, 80 compounds and eight temples burned.",
+        "casualtiesEn": "死难2200余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Liuyanzhuang Massacre, Huairen",
+      "item": {
+        "@type": "Event",
+        "name": "Liuyanzhuang Massacre, Huairen",
+        "startDate": "1937年11月3日",
+        "location": {
+          "@type": "Place",
+          "name": "Liuyanzhuang, Huairen County, Shanxi"
+        },
+        "description": "At about 2 p.m. on 3 November 1937, a Japanese engineering unit of more than 300 men in 20 trucks attacked Liuyanzhuang in retaliation, advancing from three directions and killing people and burning houses. In one afternoon 108 villagers were killed, 63 compounds and more than 500 houses burned.",
+        "casualtiesEn": "死难108人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Jinyangbu Massacre, Taiyuan",
+      "item": {
+        "@type": "Event",
+        "name": "Jinyangbu Massacre, Taiyuan",
+        "startDate": "1937年11月8日",
+        "location": {
+          "@type": "Place",
+          "name": "Jinyangbu Village, Taiyuan County, Shanxi"
+        },
+        "description": "At noon on 8 November 1937, after wiping out Jinsui troops near Jinyangbu village east of Taiyuan county town, Japanese troops surrounded the village, machine-gunned villagers working on the threshing floor and killed 26 young men seized and taken to a field west of the village. By evening 29 villagers had been killed and 3 seriously wounded, and the troops burned doors, planks and furniture they had seized.",
+        "casualtiesEn": "死难29人，重伤3人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45374.html",
+  "datePublished": "2017-02-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-06",
+  "reviewByDate": "2027-05-05",
+  "sourceEn": "https://m.krzzjn.com/show-608-45374.html",
+  "documentTitle": "侵华日军暴行总实录（六）——山西",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (VI): Shanxi",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-06",
+  "dateModified": "2026-11-06",
+  "notes": [
+    "Entries follow the source's subheadings, 8 in total. Matters the source mentions without their own subheading (e.g. the Datong coal-mine mass grave, Guoxian) are not added.",
+    "Figures and wording follow the source; no conversion or normalisation. For Shuoxian the source gives both \"more than 3,800\" and \"over 4,000 in total\"; both are retained.",
+    "The Ningwu section is duplicated in the source text; it is recorded once here.",
+    "Scope is Shanxi Province and only the 8 cases in this article, not a provincial list. The source is a reposted survey (sourceType=media), not an official archive."
+  ],
+  "evidence": [
+    {
+      "anchor": "日军在阳高两次大屠杀，被害致死的和平居民逾千人"
+    },
+    {
+      "anchor": "两天中，日军在天镇城残杀和平居民2000余人"
+    },
+    {
+      "anchor": "该城惨遭日军杀害的和平居民共有287人"
+    },
+    {
+      "anchor": "日军在灵丘城共杀害和平居民1000余人"
+    },
+    {
+      "anchor": "日军在三天里杀害无辜居民3800多人，绝户的有160多家"
+    },
+    {
+      "anchor": "总计残杀4000余人"
+    },
+    {
+      "anchor": "日军这次侵占宁武县城共杀害无辜居民2200余人"
+    },
+    {
+      "anchor": "日军在刘晏庄一个下午杀害无辜村民108人"
+    },
+    {
+      "anchor": "日军杀死无辜村民29人，重伤3人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Complete Record of Atrocities of the Japanese Invading Army (VI): Shanxi\" (2017-02-13)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-06\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45374.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45374.html",
+      "name": "侵华日军暴行总实录（六）——山西"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/shanxi-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Shanxi (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

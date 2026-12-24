@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:chengdu-profile:overview",
+  "name": "成都市情与文旅总览",
+  "description": "成都（四川省）的结构化总览：市情概况、行政区划、经济、地理交通、文化遗产、代表性景区、节庆活动与交通抵达，以及外籍人士办事的本地落地信息。",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.chengdu.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chengdu-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:cn:chengdu-profile:administrative-divisions",
+      "name": "行政区划与人口经济",
+      "sourceType": "official",
+      "entityPath": "chengdu-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chengdu-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:cn:chengdu-profile:city-profile-intro",
+      "name": "成都市情概况",
+      "sourceType": "official",
+      "entityPath": "chengdu-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chengdu-profile/economy.jsonld",
+      "identifier": "creativework:cn:chengdu-profile:economy",
+      "name": "经济",
+      "sourceType": "official",
+      "entityPath": "chengdu-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chengdu-profile/geography-transport.jsonld",
+      "identifier": "creativework:cn:chengdu-profile:geography-transport",
+      "name": "地理与交通",
+      "sourceType": "official",
+      "entityPath": "chengdu-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chengdu-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:cn:chengdu-tourism:culture-heritage",
+      "name": "文化遗产",
+      "sourceType": "official",
+      "entityPath": "chengdu-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chengdu-tourism/festivals-events.jsonld",
+      "identifier": "creativework:cn:chengdu-tourism:festivals-events",
+      "name": "节庆活动",
+      "sourceType": "official",
+      "entityPath": "chengdu-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chengdu-tourism/getting-there.jsonld",
+      "identifier": "creativework:cn:chengdu-tourism:getting-there",
+      "name": "交通抵达",
+      "sourceType": "official",
+      "entityPath": "chengdu-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chengdu-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:cn:chengdu-tourism:scenic-representative",
+      "name": "代表性景区",
+      "sourceType": "official",
+      "entityPath": "chengdu-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

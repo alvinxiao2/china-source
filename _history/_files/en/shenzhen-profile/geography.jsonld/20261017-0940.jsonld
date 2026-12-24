@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "en",
+  "identifier": "place:en:shenzhen-profile:geography",
+  "name": "Geography of Shenzhen",
+  "description": "Adjacent to Hong Kong, Shenzhen is a coastal city in southern Guangdong Province located on the east bank of the Pearl River Estuary.To the east of the city are Daya Bay and Dapeng Bay, while the Pearl River Estuary and Lingding Bay lie to its west.",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "City area",
+      "value": "1,997.47sq km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Total marine water area",
+      "value": "1,145 sq km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Coastline",
+      "value": "260.5 km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Annual average temperature",
+      "value": "23.0℃"
+    }
+  ],
+  "source": "https://www.sz.gov.cn/en_szgov/aboutsz/profile/content/post_12542766.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.sz.gov.cn/en_szgov/aboutsz/profile/content/post_12542766.html",
+  "documentTitle": "Shenzhen Basics",
+  "documentTitleEn": "Shenzhen Basics",
+  "documentIssuers": [
+    "Information Office of Shenzhen Municipal Government"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Information Office of Shenzhen Municipal Government (\"Shenzhen Basics\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "Language (the former item No. 14 \"Shenzhen Language\" is merged into this item and not listed separately): The mainstream language in Shenzhen is Mandarin Chinese, also known as Putonghua. Cantonese and English are also widely used. Some public service institutions may provide multilingual services. Citizens from all over the country also use local dialects for communication. (Source: https://www.sz.gov.cn/en_szgov/aboutsz/profile/content/post_12542766.html, LANGUAGE section)"
+  ],
+  "datePublishedBasis": "not-stated",
+  "isRelatedTo": [
+    {
+      "@id": "collectionpage:cn:shenzhen-profile:overview"
+    }
+  ]
+}

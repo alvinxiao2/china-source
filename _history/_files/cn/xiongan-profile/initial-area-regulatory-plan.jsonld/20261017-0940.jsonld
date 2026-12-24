@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-profile:initial-area-regulatory-plan",
+  "name": "河北雄安新区起步区控制性规划",
+  "alternateName": "Regulatory Plan for the Initial Development Area of Hebei Xiongan New Area",
+  "description": "起步区作为雄安新区的主城区，肩负集中承接北京非首都功能疏解的时代重任，承担打造“雄安质量”样板、培育建设现代化经济体系新引擎的历史使命。本规划是指导雄安新区起步区规划建设的基本依据，规划期限至2035年，并展望本世纪中叶发展远景。",
+  "datePublished": "2020-01-15",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/2020-01/15/c_1210440042.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2020-01/15/c_1210440042.htm",
+  "documentTitle": "河北雄安新区起步区控制性规划",
+  "documentTitleEn": "Regulatory Plan for the Initial Development Area of Hebei Xiongan New Area",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《河北雄安新区起步区控制性规划》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/2020-01/15/c_1210440042.htm"
+}

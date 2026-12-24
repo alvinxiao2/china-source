@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:chengdu-tourism:festivals-events",
+  "name": "节庆活动",
+  "alternateName": "Festivals and Events",
+  "description": "2025年“五一”期间，成都市以“迎世运·过五一——活力成都·缤纷五月”为主题，开展系列活动超240场，全市接待游客1551.6万人次，实现旅游收入129.1亿元，同比分别增长6.2%、11.6%。成都举办“跟着世运游成都”“跟着展演游成都”等系列活动，涵盖8大类重点场景以及240余个景区、街区、赛事等文旅配套。“五一”期间，全市举办49场重点活动，累计吸引客流872.4万人，销售额11.7亿元。",
+  "text": [
+    "2025年“五一”期间，成都市以“迎世运·过五一——活力成都·缤纷五月”为主题，开展系列活动超240场。",
+    "全市接待游客1551.6万人次，实现旅游收入129.1亿元，同比分别增长6.2%、11.6%。",
+    "成都举办“跟着世运游成都”“跟着展演游成都”等系列活动，涵盖8大类重点场景以及240余个景区、街区、赛事等文旅配套；",
+    "“五一”期间，全市举办49场重点活动，累计吸引客流872.4万人，销售额11.7亿元；"
+  ],
+  "datePublished": "2025-05-06",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.mct.gov.cn/whzx/qgwhxxlb/sc/202505/t20250506_959797.htm",
+  "sourceEn": "https://www.mct.gov.cn/whzx/qgwhxxlb/sc/202505/t20250506_959797.htm",
+  "isBasedOn": "https://www.mct.gov.cn/whzx/qgwhxxlb/sc/202505/t20250506_959797.htm",
+  "documentTitle": "四川：成都抢抓“五一”黄金周&nbsp;实现文旅消费稳定增长",
+  "documentTitleEn": "Sichuan: Chengdu Seizes the “May Day” Golden Week to Achieve Steady Growth in Cultural and Tourism Consumption — Ministry of Culture and Tourism (四川：成都抢抓“五一”黄金周 实现文旅消费稳定增长)",
+  "documentIssuers": [
+    "中华人民共和国文化和旅游部"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中华人民共和国文化和旅游部（《四川：成都抢抓“五一”黄金周&nbsp;实现文旅消费稳定增长》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.mct.gov.cn/whzx/qgwhxxlb/sc/202505/t20250506_959797.htm",
+      "name": "四川：成都抢抓“五一”黄金周&nbsp;实现文旅消费稳定增长"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chengdu-tourism/festivals-events.jsonld",
+      "name": "节庆活动"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

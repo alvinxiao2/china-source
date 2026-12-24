@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-profile:xiongan-station-hub-regulatory-plan",
+  "name": "Regulatory Detailed Plan for the Xiongan Station Hub Area of Hebei Xiongan New Area",
+  "alternateName": "河北雄安新区雄安站枢纽片区控制性详细规划",
+  "description": "The Xiongan Station hub area is an important part of the Zangang cluster and one of the areas to be built first in Xiongan New Area;it undertakes the important functions of supporting the construction of Xiongan Station,ensuring the smooth operation of the station area after completion.",
+  "datePublished": "2020-04-21",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/2020-04/21/c_1210578695.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2020-04/21/c_1210578695.htm",
+  "documentTitle": "河北雄安新区雄安站枢纽片区控制性详细规划",
+  "documentTitleEn": "Regulatory Detailed Plan for the Xiongan Station Hub Area of Hebei Xiongan New Area",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"河北雄安新区雄安站枢纽片区控制性详细规划\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/2020-04/21/c_1210578695.htm"
+}

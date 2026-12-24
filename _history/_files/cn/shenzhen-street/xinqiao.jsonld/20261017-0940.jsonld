@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:xinqiao",
+  "name": "深圳市宝安区新桥街道办事处",
+  "alternateName": "Xinqiao Subdistrict Office, Bao'an District, Shenzhen",
+  "description": "新桥街道东接光明区，南接福永街道，西接沙井街道，北接松岗街道；辖区总面积约为30平方公里，其中建成区面积21平方公里，下辖新桥、新二、上星、上寮、黄埔、万丰、沙企、象山、洪田等九个社区，管理人口46.8万人，其中户籍人口7.9万人。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市宝安区新桥街道办事处",
+    "telephone": "0755-29352535",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "宝安区新桥街道中心路239号",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "辖区总面积",
+      "value": "约 30 平方公里（建成区 21 平方公里）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖社区",
+      "value": "新桥、新二、上星、上寮、黄埔、万丰、沙企、象山、洪田 9 个社区"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "管理人口",
+      "value": "46.8 万人（户籍 7.9 万人）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "发展定位",
+      "value": "古镇新韵、智造新城、绿美新桥"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "机构地址",
+      "value": "宝安区新桥街道中心路239号"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系电话",
+      "value": "0755-29352535（政务服务）、0755-23326331（执法监督）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "政务邮箱",
+      "value": "xqzfd@baoan.gov.cn（执法监督）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公时间",
+      "value": "法定工作日上午 9:00-12:00，下午 2:00-6:00"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "深圳市宝安区新桥街道办事处",
+  "documentTitleEn": "Xinqiao Sub-district Office, Bao'an District, Shenzhen",
+  "documentIssuers": [
+    "深圳市宝安区新桥街道办事处"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市宝安区新桥街道办事处（《深圳市宝安区新桥街道办事处》 https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "辖区范围、面积、社区、人口、发展定位、机构地址、联系方式与工作时间，取自官方「机构职能 > 机构概况」页，逐字转写。"
+  ],
+  "datePublishedBasis": "not-stated"
+}

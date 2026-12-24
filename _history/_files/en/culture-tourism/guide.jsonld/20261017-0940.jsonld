@@ -1,0 +1,392 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:culture-tourism:guide",
+  "name": "Shenzhen Travel Guide",
+  "alternateName": "深圳旅游指南",
+  "description": "Shenzhen Travel Guide, gathering directories published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports of A-level scenic spots, art galleries, cultural centres, libraries, museums, heritage sites, intangible cultural heritage items, travel agencies and star-rated hotels, as well as featured routes, cultural and sports events, parks and greenways and cultural tourism services.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "A-level scenic spots",
+      "value": "20"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Heritage sites at or above municipal level",
+      "value": "56 (3 national, 15 provincial, 38 municipal)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Industrial tourism resource points",
+      "value": "39 provincial, 8 municipal demonstration sites"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Languages of the Service Manual for Foreign Nationals",
+      "value": "English, French, Portuguese, Arabic, Korean, Spanish, German, Russian, Japanese (9 languages)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "One-stop comprehensive service centres for overseas visitors",
+      "value": "Shenzhen Bao'an International Airport and Shenzhen Bay Port (payment, culture and tourism, communications, transport, immigration affairs)"
+    }
+  ],
+  "numberOfItems": 64,
+  "hasPart": [
+    {
+      "@id": "culture-tourism/a-level-scenic-spots",
+      "name": "List of A-Level Tourist Attractions in Shenzhen",
+      "description": "The list of A-level tourist attractions in Shenzhen published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (dated 2026-01-04), 20 entries in total, covering OCT Tourism Resort (including Window of the World, Splendid China Folk Village, Happy Valley and OCT Harbour), Mission Hills Tourism and Leisure Resort, OCT East, Evergreen Resort, Shenzhen Safari Park, Xianhu Botanical Garden, Seaside Pastoral (Haitian Tianyuan), Guanlan Shanshuitianyuan Tourism and Culture Park, Shuidishan Tourism Resort, Shenzhen Happy Harbour Tourist Area, Diwang Sightseeing · Shenzhen-Hong Kong Window, Huaqiangbei Pedestrian Street Scenic Area, Guangming Hongmu Culture Town, Rose Coast Culture and Tourism Resort, Gankeng Ancient Town Culture and Tourism Area and Dongshan Luzui Tourism Area, with each entry's scenic-area name, address, rating level, year of rating and remarks."
+    },
+    {
+      "@id": "culture-tourism/antoushan-culture-center",
+      "name": "Antoushan Public Culture Center",
+      "description": "The Antoushan Public Culture Center is located at No. 9 Antoushan Liu Road, Futian District, occupying 10,609 square metres with a total floor area of 105,000 square metres. The building consists of a tower and a podium plus a separate nine-class kindergarten; the podium comprises a 1,000-seat grand theatre, a 500-seat concert hall, four 120-seat black boxes and an exhibition hall among multi-format performance spaces, while the tower mainly provides supporting services. It is the first landmark large comprehensive art and culture facility invested in and built by the district since Futian District was established."
+    },
+    {
+      "@id": "culture-tourism/art-galleries-shenzhen",
+      "name": "List of Art Galleries in Shenzhen",
+      "description": "Page 1 of the art-gallery directory published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (dated 2025-01-02), listing 20 art galleries/institutions with their name and address, including Shenzhen Art Museum, Guan Shanyue Art Museum, He Xiangning Art Museum, Shenzhen Museum of Contemporary Art and Urban Planning and Dafen Art Museum."
+    },
+    {
+      "@id": "culture-tourism/autumn-tours-24",
+      "name": "\"Shenzhen Autumn Heartbeat\" Six Themes and 24 Urban Culture-and-Tourism Visiting Routes",
+      "description": "On the evening of August 21, 2026, the \"2026 · Shenzhen Autumn Heartbeat\" launch and the Shenzhen International Candy Carnival opened in Shenzhen, with more than a thousand guests from nearly 50 countries and regions and local residents and visitors gathered together. The event was co-hosted by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports, the Nanshan District People's Government and China Resources Land City Operation Management (Shenzhen) Co., Ltd. Seizing the major historical opportunity of the APEC \"China Year\", it focused on the Shenzhen four-season culture-and-tourism brand, the \"Shenzhen Autumn Heartbeat\" series, and released 282 autumn culture, commerce, tourism and sports activities, 24 urban visiting routes and 4 thematic study-tour programmes, and announced the simultaneous opening of three brand-new cultural landmarks. The 24 urban culture-and-tourism visiting routes are released under \"six themes\", covering mountain-and-sea ecology, science-technology and industry, reform and opening-up, humanities and arts, history and intangible cultural heritage, and Greater Bay Area linkage. (Information date: 2026-08-24)"
+    },
+    {
+      "@id": "culture-tourism/cultural-industry-parks-shenzhen",
+      "name": "List of Municipal-Level Cultural Industry Parks in Shenzhen",
+      "description": "Page 1 of the municipal-level cultural industry park directory published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (dated 2025-03-14), listing 20 parks with their park name, operating entity, address and level, including Longgang Digital Creative Industry Corridor, OCT-LOFT Cultural and Creative Park, Shenzhen Cultural and Creative Park (Phase II), Shekou Coastal Cultural and Creative Industry Belt and F518 Creative Park; levels cover national, provincial and municipal."
+    },
+    {
+      "@id": "culture-tourism/culture-centers-shenzhen",
+      "name": "List of Culture Centres in Shenzhen",
+      "description": "The culture-centre directory published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports, 15 entries in total, listing the Shenzhen Culture Centre and the culture centres of each district (including the themed halls of the Futian Culture and Sports Centre) with their name and address."
+    },
+    {
+      "@id": "culture-tourism/dameisha-xiaomeisha-eco-tourism-guide",
+      "name": "The \"Dameisha–Xiaomeisha Eco-Tourism Guide Handbook\"",
+      "description": "On the occasion of World Oceans Day, a public beach-cleaning activity themed \"Coexisting with the Tide, Guarding a Bay of Blue\" was held at Dameisha Beach Park in Yantian District, jointly initiated by the ecological and environmental departments of Shenzhen and Hong Kong to promote marine ecological protection and deepen Shenzhen-Hong Kong ecological cooperation. At the activity, the \"Dameisha–Xiaomeisha Eco-Tourism Guide Handbook\" was officially released. The handbook, jointly compiled by the ecological and environmental departments of Shenzhen and Hong Kong, covers an introduction to the ecological resources of Dapeng Bay and adjacent waters, guidance on visitors' environmentally friendly behaviour, and suggestions for green coastal-tourism actions, aiming to guide the public to practise low-carbon and eco-friendly concepts while enjoying the coastal scenery."
+    },
+    {
+      "@id": "culture-tourism/dananshan-park",
+      "name": "Dananshan Park",
+      "description": "Nanshan Park is located at the southern end of the Shekou Peninsula in Nanshan District, Shenzhen: it borders Nanhai Avenue to the east, Qingqing World and Yueliangwan Park to the west, Xinghai Avenue to the south and the Western Corridor to the north. With a total area of about 351.06 hectares, it consists of two peaks — the main peak Dananshan at 336 m and the secondary peak Guishan at 275 m — and is a low hilly landform with the range running north-south. The mountains are densely wooded and scenic, and from the top the whole Shenzhen Bay is in view. Featured sights: Nanshan Bright Lantern, Tianjie Lantern View, Guishou Qitian, Stone Landscape, Huaxi Yougu, Lixiang Xulai and Wanmu Jingxiu. Recommended hiking route: Villa trailhead (gentle steps) → mid-mountain viewing platform → Qitian Pavilion → Jishou Pavilion → Zhushou Pavilion → Customs trailhead (steep steps)."
+    },
+    {
+      "@id": "culture-tourism/dashahe-eco-corridor",
+      "name": "Dashahe Ecological Corridor",
+      "description": "The Dashahe Ecological Corridor runs from the Changlingpi Reservoir to the Shenzhen Bay estuary, about 13.7 km long and about 972,600 square metres in area, integrating urban landscape, ecological protection, water culture and flood-control safety — the longest waterfront slow-traffic system in the Greater Bay Area. Themed \"River of Ecology\", it includes a health running track, cycle lanes, pedestrian walkways, forest boardwalks, viewing platforms, a children's play area, a forest stage, the Jiuxiangling Wetland Park and an eco book bar, and divides the upper, middle and lower reaches into the three themes \"Academy Way\", \"Urban Forest\" and \"Vibrant Waterfront\". In 2022 it was listed among \"Guangdong Province's Top Ten Examples of Territorial Space Ecological Restoration (2nd Session)\"; the completed mountain-sea trail connects Tanglangshan, Dashahe and Shenzhen Bay, forming the city's first fully connected \"mountain-sea corridor\", with nearly 20,000 daily visitors."
+    },
+    {
+      "@id": "culture-tourism/dongshan-luzui-tourism-area",
+      "name": "Dongshan Luzui Tourism Area",
+      "description": "Located in Dongshan Community, Nan'ao Subdistrict, Dapeng New District, Shenzhen, and an A-level tourist attraction of Shenzhen (rating 3A, year of rating 2024). During the Mid-Autumn and National Day holidays, Dongshan Luzui Tourism Area, drawing on its mountain-and-sea ecology and century-old fishing-family heritage and working with several high-end resort hotels, launched a series of distinctive activities such as folk performances, coastal night tours and trendy markets, creating a one-stop coastal vacation experience; a tide market with a special intangible-heritage session opened from 25 September, free to visitors, and a whole-area lantern-riddle garden activity ran from 25 to 27 September; a moonlight concert by the sea cliff was held on Mid-Autumn night; and during the National Day holiday the area launched a mountain-and-sea tribute themed activity and an online photo challenge."
+    },
+    {
+      "@id": "culture-tourism/foreigner-guide-shenzhen",
+      "name": "Foreigner's Guide to Shenzhen",
+      "description": "The Foreigner's Guide to Shenzhen, issued by the Foreign Affairs Office of the Shenzhen Municipal People's Government, is the official service guide for foreign nationals living and working in Shenzhen. Its \"Ease Your Work and Life\" section covers arriving in Shenzhen, useful apps, payment methods, transport, housing, daily necessities, education, medical care and emergency numbers; its \"Out for Fun\" section covers travel, natural splendors, urban landmarks, cultural hotspots, sports venues, international events, shopping, tax refund for departing travelers, culinary delights and city sightseeing bus routes; it also includes local information. The guide is available for download as PDFs in 9 languages: English, French, Portuguese, Arabic, Korean, Spanish, German, Russian and Japanese."
+    },
+    {
+      "@id": "culture-tourism/foreign-invested-travel-agencies",
+      "name": "List of Foreign-Invested Travel Agencies in Shenzhen",
+      "description": "Page 1 of the directory of foreign-invested (including Hong Kong-invested) travel agencies in Shenzhen published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (dated 2026-06-09), listing 20 such agencies with their name and business premises."
+    },
+    {
+      "@id": "culture-tourism/foreign-visitor-service-center",
+      "name": "One-Stop Comprehensive Service Center for Overseas Visitors (Shenzhen Airport / Shenzhen Bay Port)",
+      "description": "Shenzhen Bao'an International Airport and Shenzhen Bay Port have set up one-stop comprehensive service centers for foreign nationals (the “Comprehensive Service Centers”), led by the Municipal Foreign Affairs Office and jointly built by the Shenzhen Branch of the People's Bank of China together with the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports, the Municipal Transport Bureau, the Municipal Communications Administration, Shenzhen Border Inspection, the Municipal Port Office and Shenzhen Airport (Group). Both centers carry prominent bilingual “Comprehensive Service Center for Overseas Guests” signage and counters for five sections: payment, culture and tourism, communications, transport, and immigration affairs, providing one-stop payment service consultation, mobile payment app download assistance, guidance for foreign card cash withdrawal / foreign currency exchange / small-change exchange, cultural and tourism consultation and guided tours, ticketing agency, mobile SIM card sales, transport card sales, recharge and refund, and entry-exit business consultation and stay-and-residence policy interpretation."
+    },
+    {
+      "@id": "culture-tourism/futian-cbd-noon-concerts",
+      "name": "Futian CBD Lunchtime Concerts",
+      "description": "The Futian CBD Lunchtime Concerts were founded in 2015 by the Futian District Public Culture and Sports Development Center as a flagship public-benefit culture project for white-collar workers in the central business district, held regularly at lunchtime every Wednesday in CBD office buildings and financial institutions. By 2026 it had been held in 27 premium office towers including Excellence, Rongchao, Zhonghuan, Lvjing and Huangting, with hundreds of performances and over 100,000 audience members. The performing Futian Symphony Orchestra, formed in 2018, has 80 members, 60% of whom are returned overseas students; it has collaborated with well-known Chinese and international artists such as Robert Kabara and Yin Chengzong, and in August 2025 won an \"Excellent Work\" award at the Ministry of Culture and Tourism's Second National Excellent Symphonic Works Showcase."
+    },
+    {
+      "@id": "culture-tourism/futian-cultural-venues-list",
+      "name": "Directory of Major Cultural Venues in Futian District",
+      "description": "This directory lists the major cultural venues under the Futian District Bureau of Culture, Radio, Television, Tourism and Sports and the Futian District Public Culture and Sports Development Center, with their addresses and enquiry phones, taken from the page \"Spring Festival Opening Hours of Futian District Cultural Venues\"."
+    },
+    {
+      "@id": "culture-tourism/futian-embedded-cultural-spaces",
+      "name": "List of Futian District Embedded New Public Culture-and-Sports Spaces (30 Added in 2025)",
+      "description": "In 2025 Futian District published a new round of embedded new public culture-and-sports spaces, adding 30 spaces; by June 2025, a total of 105 embedded cultural spaces in Futian District had been certified, together weaving a \"15-minute culture circle\". The selected spaces cover diverse formats such as \"books + parent-child education + salons\", \"film + socialising\", \"technology + culture\" and \"culture-sports integration\"."
+    },
+    {
+      "@id": "culture-tourism/futian-heritage-themed-hall",
+      "name": "Futian Culture and Sports Center · Intangible Cultural Heritage Hall",
+      "description": "The Futian Culture and Sports Center · Intangible Cultural Heritage Hall adopts a \"whole-venue operation\" model by social forces to build a Shenzhen-featured base for spreading intangible cultural heritage, forming a \"see, learn and experience\" heritage service system in cooperation with a hundred heritage inheritors. The hall has an interactive area on the first floor (heritage cultural products, pitch-pot challenge), a heritage light-and-shadow exhibition hall on the second floor and workshops on the third floor (rubbing, paper-cutting and other hands-on experiences, limited to 100 places per day), and hosts periodic heritage food markets and passport stamp-collection activities; its second-floor theatre is used for performances."
+    },
+    {
+      "@id": "culture-tourism/futian-music-themed-hall",
+      "name": "Futian Culture and Sports Center · Music-Themed Hall",
+      "description": "The Futian Culture and Sports Center · Music-Themed Hall has innovated a \"dual-team + platform\" cooperation model, completing its transformation from a single music venue into an all-age art space: the first floor offers picture-book reading, music livestreaming, smart pianos, smart fitness and a public-benefit water bar; the second floor has a maker space and a drone-football area; the third floor houses calligraphy, dance, choir rehearsal, elocution and aesthetics spaces; and the fourth floor converts an idle platform into an outdoor leisure area, a golf initiation area and a starry bubble house. On 16 April 2026 the Futian District public culture service \"one hall, one policy\" reform report and the Music-Themed Hall reopening event were held here."
+    },
+    {
+      "@id": "culture-tourism/futian-shared-spaces",
+      "name": "Futian \"Citizens' Shared Space\" Application Guide",
+      "description": "In 2026 the Futian \"Citizens' Shared Space\" received a comprehensive upgrade, building a complete \"exhibition + exchange + creation\" culture chain through the sharing of exhibition halls, salon spaces and rehearsal rooms. This recruitment covers four exhibition halls (Music-Themed Hall 1F, Dream Works 1F, Drama-Themed Hall 2F, Intangible Cultural Heritage Hall 2F, total area 832.44 m2), five salon spaces (total area 864.4 m2) and eight rehearsal rooms (total area 801.3 m2)."
+    },
+    {
+      "@id": "culture-tourism/futian-swimming-pool",
+      "name": "Futian Government-Service Swimming Pool",
+      "description": "The Futian Government-Service Swimming Pool operates in \"summer swimming mode\" (April to October each year). Entry: purchase tickets on site. Tickets: adult 25 yuan, concession 15 yuan. Concession eligibility: (1) children under 1.5 m tall or under 14 years of age (with valid ID), who must be accompanied by an adult, with a maximum of two children per adult; (2) citizens aged 60 and above holding the \"Futian Government-Service Swimming Pool Senior Concession Card\", who may buy concession tickets for the afternoon and evening sessions and enter free in the morning session with the card."
+    },
+    {
+      "@id": "culture-tourism/global-tourism-destination-city",
+      "name": "Shenzhen Accelerates Building a World-Class City for Sightseeing, Leisure and Vacation",
+      "description": "Released by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports on 2025-12-25. In 2024 Shenzhen received 2.4167 million inbound foreign tourists, up 87.5% year on year; in the first three quarters of 2025 it received 2.2020 million inbound foreign tourists, maintaining 65.5% high growth, with tourism revenue of USD 1.903 billion. In 2025 Shenzhen added 50 thematic premium tourism routes; opened major culture-and-tourism projects such as Qianhai Snow World, Shenzhen Bay Culture Plaza and the Happy Harbour Happy Theatre; launched Shenzhen-Hong Kong and Shenzhen-Macau sea routes under \"Bay Sea Tour\"; developed the Shenzhong Link West Artificial Island culture-and-tourism project; had 18 resource points selected for the provincial industrial-tourism cultivation resource pool, ranking first in the province; and had 10 projects selected in the third batch of Guangdong culture-and-tourism new-format venues. It newly introduced 10 international high-end branded hotels, achieved full coverage of overseas bank card acceptance and \"buy-now-refund\" departure tax refunds, and launched the \"free half-day inbound tour\" and the AI City Travel Card; it is expected to receive 37 million inbound tourists for the year, with foreign tourists up over 40% and international tourism revenue of USD 9.5 billion, up 30%."
+    },
+    {
+      "@id": "culture-tourism/heritage-sites-shenzhen",
+      "name": "List of Cultural Heritage Protection Units at or Above Municipal Level in Shenzhen",
+      "description": "The list of cultural heritage protection units at or above municipal level in Shenzhen published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (dated 2025-01-02), 56 sites in total: 3 National Key Cultural Relics Protection Units (Dapeng Fortress, Zhongying Street Boundary Stones and the Former Site of the Dongjiang Column Headquarters at Tuyang Village), 15 provincial-level cultural relics protection units and 38 municipal-level cultural relics protection units, each with its name, district, unit category, batch, period and address."
+    },
+    {
+      "@id": "culture-tourism/hotel-departure-tax-refund",
+      "name": "Hotel-Scenario Departure Tax Refund for Overseas Visitors (Buy Now, Refund Now)",
+      "description": "Shenzhen has added a hotel-scenario “buy now, refund now” departure tax refund service: the city's first hotel-scenario centralized departure tax refund payout point was set up by the Shenzhen Branch of the Bank of China together with the Shenzhen Bay Kapok Hotel, and can accept departure tax refund application forms from “buy now, refund now” merchants citywide, without restriction by consumption area or store. The processing channels suit the payment habits of overseas visitors and support refunds via six major international bank cards as well as third-party payments such as WeChat and Alipay. Shenzhen's departure tax refund now covers port refunds, business-district refunds, exhibition refunds and hotel refunds as a more comprehensive service system."
+    },
+    {
+      "@id": "culture-tourism/industrial-tourism-resource-points",
+      "name": "Shenzhen Industrial Tourism Resource Points (39 Provincial Resource Points, 8 Municipal Demonstration Points)",
+      "description": "On 2025-07-11 the Shenzhen Industrial Tourism Resource Points Promotion Conference was successfully held at the Jinpifang Art Block, hosted by the Shenzhen Municipal Bureau of Industry and Information Technology and the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports, to further build the Shenzhen industrial-tourism brand. At the conference, those in charge of the Shenzhen Industrial Exhibition Hall, the Nanshan Energy Eco-Park and the Longgang Energy Eco-Park introduced the features and highlights of their resource points; representatives of the Shenzhen Science and Technology Museum, the Shenzhen Jewelry Museum and others shared operational and management experience; and those in charge of the Jinpifang Art Block introduced the \"industrial tourism + business district\" approach. In recent years Shenzhen has attached great importance to industrial tourism, having cultivated 39 provincial industrial-tourism resource points and 8 municipal industrial-tourism demonstration points, among which the Jinpifang Art Block was rated a provincial industrial heritage. Next, themed industrial-tourism routes will be built by linking sightseeing factories, industrial museums, industrial relics, science-popularisation study bases and business districts. (Information date: 2025-07-14)"
+    },
+    {
+      "@id": "culture-tourism/intangible-heritage-shenzhen",
+      "name": "List of Intangible Cultural Heritage Items in Shenzhen",
+      "description": "Page 1 of the intangible cultural heritage list published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (dated 2026-07-06), listing 20 items with their name, level, category and protection area; levels cover national, provincial and municipal, and categories include folk literature, traditional music and traditional dance, such as Lantern Dance (Shatoujiao Fish Lantern Dance), Qilin Dance (Dachuangkeng Qilin Dance) and Lion Dance (Songgang Seven-Star Lion Dance)."
+    },
+    {
+      "@id": "culture-tourism/lianhuashan-grass-music-festival",
+      "name": "Lianhuashan Grass Music Festival Ticket Reservation",
+      "description": "The Lianhuashan Grass Music Festival is an annual art date for Shenzhen citizens; the 11th edition in 2025 was held from 21 to 23 November. Tickets are public-benefit welfare tickets, free of charge, requiring real-name reservation and use after winning the lottery; they may not be resold or exchanged for cash."
+    },
+    {
+      "@id": "culture-tourism/libraries-shenzhen",
+      "name": "List of Libraries in Shenzhen",
+      "description": "Page 1 of the library directory published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports, listing 20 libraries with their name and address, including Shenzhen Library (including its North Branch), Futian District Library and the street/community libraries of Futian District."
+    },
+    {
+      "@id": "culture-tourism/lixiang-park",
+      "name": "Lixiang Park",
+      "description": "Lixiang Park is located in the central area of Nanshan District: it faces Shennan Avenue to the north, looks toward the Nanshan District Committee building to the south, borders Nanhai Avenue to the east and Nanguang Road to the west. Opened in October 2000, it covers 230,000 square metres and is a modern ecological park integrating leisure, viewing, fitness and entertainment. It features such sights as \"Mingzhu Fengcai\", \"Lüyin Xilang\", \"Lixiang Qilin\", \"Liyin Xunyou\" and \"Zhushi Zuyu\", as well as the Baihua Garden and Palm Garden; there are basketball courts, a tennis centre, a fitness square and a dance floor. Lychee trees are the park's main species, with more than 1,000 ancient lychee trees. Nestled among the trees is Nanshan Study · Hongyi Pavilion for reading and rest."
+    },
+    {
+      "@id": "culture-tourism/miracles-shenzhen-routes",
+      "name": "\"Miracles Shenzhen\" Visiting-Routes Platform",
+      "description": "On August 10, 2026, the APEC CHINA 2026 \"Meet in Shenzhen, Witness Miracles\" 100-day countdown thematic event was held on the central-axis platform of the Shenzhen Civic Center. At the event, the \"Miracles Shenzhen\" visiting-routes platform was newly launched. The platform brings together more than 400 featured visiting sites across the city, forms 6 premium routes on different themes, supports free switching between Chinese and English, and features AI intelligent recommendations and personalised route customisation, serving as a one-stop comprehensive portal for people at home and abroad to explore Shenzhen's development miracles and appreciate the city's diverse character. (Source: Shenzhen Special Zone Daily; information date: 2026-08-11)"
+    },
+    {
+      "@id": "culture-tourism/museums-shenzhen",
+      "name": "List of Museums in Shenzhen",
+      "description": "Page 1 of the museum directory published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (dated 2026-01-28), listing 20 museums with their name, address and opening hours, including Shenzhen Museum (Ancient Art Gallery), Shenzhen Museum (History and Folk Culture Gallery), Shenzhen Reform and Opening-up Exhibition Hall, Shenzhen Nanshan Museum, China Merchants History Museum and Shenzhen Zhongying Street History Museum."
+    },
+    {
+      "@id": "culture-tourism/nanshan-camping-sites",
+      "name": "Free Camping Sites in Nanshan District",
+      "description": "This record lists the free camping sites recommended by the \"Ecological Nanshan\" section of the Nanshan District Government website: Dashahe Park, Shenzhen Bay Park, Qianwan Park and Qianhai Stone Park, all free of charge."
+    },
+    {
+      "@id": "culture-tourism/nanshan-coastal-cycling-routes",
+      "name": "3 Coastal Cycling Routes in Nanshan District (Shekou)",
+      "description": "This record lists 3 coastal cycling routes in Nanshan District (Shekou), as recommended by the \"Ecological Nanshan\" section of the Nanshan District Government website: (1) the Shanhai Liancheng Taizi Bay section (about 2 km, 270-degree ring sea view); (2) from Liyuan Road to Wanghai Road (beginner-friendly, about 3 km); and (3) the Shanhai Liancheng–Qianhai–Shekou section (coastal greenway, relatively easy)."
+    },
+    {
+      "@id": "culture-tourism/national-fitness-day",
+      "name": "Shenzhen “National Fitness Day” Activities and Public-Benefit Venue Opening",
+      "description": "August 8, 2026 is China's 18th “National Fitness Day”. Shenzhen holds the launch ceremony of the 2026 Shenzhen “National Fitness Day” series of activities at the Dapeng New District Sports Center. The city and district levels jointly hold 66 events covering football, basketball, table tennis, badminton, tennis, Chinese chess, international draughts, figure skating, pickleball, outdoor sports and many other sports, including special activities such as AI exercise prescription experience, parent-child healthy runs, and public-benefit sports training; 83 sports venues across the city open to citizens free of charge or at a discount."
+    },
+    {
+      "@id": "culture-tourism/outbound-travel-agencies",
+      "name": "List of Outbound-Travel Agencies in Shenzhen",
+      "description": "Page 1 of the directory of outbound-travel agencies in Shenzhen published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (dated 2026-06-09), listing 20 agencies with their name and business address."
+    },
+    {
+      "@id": "culture-tourism/park-parking-reservation",
+      "name": "Shenzhen Park Online Parking Reservation Service Guide",
+      "description": "Shenzhen's park parking reservation system is open 24 hours a day. More than 70 parks in the city offer over 10,000 reservable parking spaces, among which Lianhuashan Park and Huanggang Park have super-charging stations. Park parking requires a reservation: because the parking space marking standard of public park parking lots is based on blue and green plate vehicles (small passenger cars), tow-behind caravans and large buses, medium buses, trucks and other vehicles without blue or green plates are not allowed to enter. After a successful reservation the system locks and holds the space, and the travel time from the departure point to the park parking lot is held for a maximum of 2 hours. Citizens and visitors can reserve through the “Beautiful Shenzhen” WeChat official account, the “Shenzhen i-Park” mini-program, or the “iShenzhen” app."
+    },
+    {
+      "@id": "culture-tourism/play-pengcheng-inbound-routes",
+      "name": "\"Play Around Pengcheng\" Premium Inbound-Tourism Routes of Shenzhen",
+      "description": "The Chinese-English bilingual leaflet \"Play Around Pengcheng — Premium Inbound-Tourism Routes of Shenzhen\", compiled by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports, has been officially released. The routes released this time bring together six categories of distinctive inbound-tourism experiences, 27 routes in total, making it easier for foreign visitors to plan their trips to Shenzhen; the leaflet will be made available at Shenzhen Airport, various ports and visitor centres. While drawing on the city's tourism-resource advantages, the routes take full account of foreign visitors' travel preferences and are divided into six categories comprising 27 routes; among them, the four categories of coastal, hiking, industrial and study-tour reflect both the natural scenery of Shenzhen's connected mountains and sea and the city's innovation vitality and its humanistic tourism resources such as history and intangible cultural heritage; the leaflet also selects two cross-city joint-tour categories — Shenzhen-Zhongshan and Shenzhen-Hong Kong — that highlight the culture-and-tourism charm of the Guangdong-Hong Kong-Macao Greater Bay Area. Each category contains a summary introduction and a series of wide-ranging routes; in addition, the leaflet selects 9 relatively representative attractions from the routes, with Chinese-English introductions and illustrations. (Source: China Tourism News; information date: 2024-05-08)"
+    },
+    {
+      "@id": "culture-tourism/public-sports-venues",
+      "name": "Directory of Public Sports Venues and Fitness Facilities in Shenzhen",
+      "description": "The directory of public sports venues and fitness facilities published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports, 38 in total, covering Futian, Luohu, Yantian, Nanshan, Bao'an, Longgang, Longhua, Pingshan, Guangming and the Shenshan Special Cooperation Zone, listing the district, venue name, address and opening hours for each entry."
+    },
+    {
+      "@id": "culture-tourism/qianhai-snow-world",
+      "name": "Qianhai Snow World",
+      "description": "The world's largest indoor ski centre, located in Qianhai, whose cumulative visitor total officially passed one million within less than a year of opening. Relying on a year-round constant indoor environment of minus six degrees Celsius, the snow park is equipped with five professional ski runs with a total length of 1,569 metres and 14 special snow-play activities, serving both professional ski training and family leisure for all ages, with \"playing in snow in summer\" becoming a distinctive consumer trend in the Bay Area. From 1 July to 31 August, online tickets bought one day in advance enjoyed a 5% discount; five free public ski lessons were offered daily, with immersive role-play interaction tied to a popular game IP, while time-slot entry, ski-equipment rental and cross-border shuttle services were optimised."
+    },
+    {
+      "@id": "culture-tourism/qianhai-stone-park",
+      "name": "Qianhai Stone Park",
+      "description": "Qianhai Stone Park covers about 84,600 square metres and has witnessed the vigorous growth of the Qianhai Free Trade Zone. On 7 December 2012, General Secretary Xi Jinping stood before this huge rock and issued the call to relaunch reform and opening-up; on 24 October 2018 he came here again to declare to the world that China's reform will not pause and its opening-up will not stop. The park is both a commemorative place providing a good environment for citizens to pay their respects to the Qianhai Stone and a leisure park for enjoying the sea breeze, backed by the Qianhai district under construction and featuring large lawns under coconut-palm shade. The park introduces a \"sponge city\" rain-garden module combining wetland plants and landscape stones. In 2021 it was selected as one of Shenzhen's 35 practice bases for the study of the \"Four Histories\"."
+    },
+    {
+      "@id": "culture-tourism/shenzhen-bay-park",
+      "name": "Shenzhen Bay Park",
+      "description": "Shenzhen Bay Park lies along the coast of Shenzhen Bay in the southwest of the city, starting from the Futian Mangrove Bird Nature Reserve in the east, connecting to Wanghai Road in the west, reaching the Shenzhen-Hong Kong cross-sea bridge in the south and backed by Binhai Avenue in the north, seamlessly linking with Talent Park, the Shahe leisure belt and the west extension. The park consists of the Mangrove Seaside Ecological Park (completed in 2000) and the Shenzhen Bay Coastal Leisure Belt (completed in 2011), with a total area of about 128.74 hectares, a coastline of about 13 km and 14 themed gardens. The tidal flats of Shenzhen Bay nurture abundant fish, shrimp and crab species, providing ample food for cormorants and other migratory birds; from October to May each year, tens of thousands of long-distance migratory birds stop over in Shenzhen."
+    },
+    {
+      "@id": "culture-tourism/shenzhen-talent-park",
+      "name": "Shenzhen Talent Park",
+      "description": "Shenzhen Talent Park is located in the Houhai area of Nanshan District, adjacent to the \"dual core\" of the Guangdong-Hong Kong-Macao Greater Bay Area and the Shenzhen Bay Super Headquarters Base; it is the first municipal park in China themed on \"talent\", covering 770,000 square metres including 300,000 square metres of water, and opened on 1 November 2017. With the core concept \"deeply cherish talent, waiting for you in Shenzhen\", it creates more than 20 landscape venues themed on talent such as the Academician Grove and Baijie Hill, serving as a permanent platform for Shenzhen to serve, inspire and showcase talent. In November 2017 the Talent Book Bar opened to the public, and in 2021 it was awarded the \"Yue Book Bar\" title by the Department of Culture and Tourism of Guangdong Province."
+    },
+    {
+      "@id": "culture-tourism/star-hotels-shenzhen",
+      "name": "List of Star-Rated Hotels in Shenzhen",
+      "description": "Page 1 of the star-rated hotel directory published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (dated 2026-06-09), listing 20 five-star hotels with their name, star rating and address, including Sunshine Hotel, Shangri-La Hotel Shenzhen, Mission Hills Resort, InterContinental Shenzhen OCT, InterContinental Shenzhen Dameisha Resort, The Ritz-Carlton Shenzhen and JW Marriott Hotel Qianhai."
+    },
+    {
+      "@id": "culture-tourism/taizi-bay-coastline-park",
+      "name": "Taizi Bay Coastline Park",
+      "description": "Taizi Bay Coastline Park covers about 228,500 square metres, where mountain, sea, port and city coexist in perfect harmony, creating a continuous coastal city scroll. Its 270-degree ring-shaped sea-view corridor is an excellent vantage point for sea views, taking in the Shenzhen Bay cross-sea bridge and the mountains of Hong Kong; the \"city viewfinder\" on the bright orange-red pavilion frames the sea, the lighthouse and the city buildings into a painting. Cycling is allowed in the park; the Shanhai Liancheng cycling greenway is now fully open, connecting from Taizi Bay via Sea World and Nüwa Park all the way to Shenzhen Bay. There are several open lawns suitable for picnics and children."
+    },
+    {
+      "@id": "culture-tourism/tanglangshan-park",
+      "name": "Tanglangshan Country Park",
+      "description": "Tanglangshan Country Park is located in Nanshan District, Shenzhen, built in 2002, covering about 10 square kilometres. It is hilly and mountainous, its highest peak Tanglangding at 430 m, overlooking Hong Kong in the distance and Shenzhen up close — a natural green barrier of the bustling metropolis. The park is rich in flora and fauna, with a forest coverage rate of 87% and about 600 plant species. Eight main hiking trails total about 16 km and connect with Meilin Mountain Park: the Jimu Pavilion trail is 4.5 km long and reaches the summit in about 60 minutes; the Liyun trail is 1.7 km of all steps; and six trails in the Shenyun Valley scenic area (Leshan, Cuizhu, Chaxiang, Xiangsi, Xiangzhang and Fenghuang trails) total about 9.6 km. Featured sights: Tanglangding and the Shenyun Valley scenic area."
+    },
+    {
+      "@id": "culture-tourism/travel-agencies-shenzhen",
+      "name": "List of Travel Agencies in Shenzhen",
+      "description": "Page 1 of the travel-agency directory published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (dated 2026-06-09), listing 20 travel agencies with their name and business address, including Shenzhen China Merchants Shekou International Cruise Home Port Co., Ltd."
+    },
+    {
+      "@id": "culture-tourism/travel-agency-approval",
+      "name": "Approval for Establishing Travel Agencies Operating Domestic and Inbound Tourism Business",
+      "description": "The Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports applies the notification-and-commitment reform to the approval of establishing travel agencies operating domestic and inbound tourism business. The applicant must first obtain legal-person enterprise status with a registered capital of no less than RMB 300,000 yuan, have a fixed place of business and operating facilities that meet the requirements, and have the necessary management personnel and tour guides. After registering the business license, the applicant registers and files the application on the National Tourism Supervision Service Platform; the Bureau reviews the materials within 5 working days and issues a written approval if the review passes. Within 3 working days after receiving the approval document, the applicant must deposit a RMB 200,000 yuan tourism service quality guarantee (or provide a bank guarantee of no less than RMB 200,000 yuan) and purchase travel agency liability insurance. A decision on approval or non-approval is made within 20 working days from the date of acceptance. No fee is charged."
+    },
+    {
+      "@id": "culture-tourism/visitor-centers-shenzhen",
+      "name": "List of Visitor Centres in Shenzhen",
+      "description": "The list of visitor centres in Shenzhen published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (dated 2025-01-02), 2 in total: Shenzhen Visitor Centre (Shenzhen North Station) and Shenzhen Visitor Centre (Shekou Cruise Home Port), each with its name, address and service hours, providing enquiry and other services for arriving travellers."
+    },
+    {
+      "@id": "culture-tourism/wtl-2025-work-priorities",
+      "name": "2025 Work Priorities of the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports",
+      "description": "The annual work priorities issued by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports on 2025-04-07, anchored in the \"three goals\" of building a cultural highland, a world-class city for sightseeing, leisure and vacation, and an internationally renowned sports city, and implementing the \"five actions\" of consumption promotion, industry upgrading, reform for efficiency, event elevation and foundation strengthening. The tourism-related priorities include: optimising tourism product supply, formulating policy measures to promote cruise tourism, and building industrial-tourism routes around leading enterprises such as Huawei, BYD and DJI; optimising inbound-tourism products and services, making good use of visa-free transit and other policies, strengthening inbound route design, launching thematic products such as \"multi-stop in one journey\" joint tours for visitors from Hong Kong, Macao and Taiwan, Southeast Asia, the Middle East and Europe/America, and working with Hong Kong on \"cross-border island tours\" and \"cross-border greenway tours\"; upgrading the culture-and-tourism \"2+3+N\" hardware, achieving full coverage of AI translation at key cultural venues, tourist attractions and star-rated hotels, improving the \"Culture and Tourism Shenzhen\" comprehensive service platform, and targeting 1.6 million overnight stays by inbound foreign tourists for the year, up 30%."
+    },
+    {
+      "@id": "culture-tourism/xiaonanshan-park",
+      "name": "Xiaonanshan Park",
+      "description": "Xiaonanshan has long been regarded by many as the best treasure spot for watching the sunset. Even those who rarely hike can easily reach the top and take in the beautiful views. It is recommended to arrive at the summit 30 minutes before sunset to watch the entire sunset unfold. From the top you overlook Chiwan Port and Mawan Port with the whole Qianhai in view, and the islands of Dachan, Xima and Lingding are clearly visible; on clear days you can even overlook the whole Pearl River Estuary, Hong Kong and even Zhuhai. After nightfall, as the port and city lights come on, glimpses through the interlaced tree shadows offer a \"La La Land\"-style scene."
+    },
+    {
+      "@id": "culture-tourism/xichong-international-dark-sky-community",
+      "name": "Xichong International Dark Sky Community",
+      "description": "Located in Xichong, Nan'ao Subdistrict, Dapeng New District, Shenzhen. In the \"2026 Summer Stargazing Guide\" officially released by the China Meteorological Administration, the Xichong International Dark Sky Community in Nan'ao on the Dapeng Peninsula stood out as one of only two representative stargazing destinations in Guangdong Province. Xichong is the first international dark sky community in China and the second in Asia; since its creation in 2023 the area has completed systematic lighting upgrades, replacing harsh bright light with warm soft light, significantly improving the sky background and limiting magnitude. Xichong has launched a dedicated stargazing guide covering several treasured stargazing spots; besides stargazing, wave-chasing on Xichong Beach, the mountain-and-sea boardwalk at the observatory, the Wangyuling viewpoint and the dark-sky planetarium offer a one-stop vacation experience."
+    },
+    {
+      "@id": "culture-tourism/xili-lake-greenway",
+      "name": "Xili Lake Greenway (Blueway)",
+      "description": "The Xili Lake Greenway (Blueway) opened fully on 22 February 2025. Its main line is about 16.2 km long, gently encircling Xili Lake with the lake as its heart, forming the \"one ring, nine scenes\" spatial pattern and combining diverse landscapes of \"mountain, water, forest, field and village\". As Shenzhen's first ecological corridor combining \"greenway + blueway\", the nine scenes are: Wenshan Dieshui, Shuiyang Qibi, Shujuan Lichuan, Baimang Tuoyin, Yingdeng Biyuan, Daoxiang Chi'an, Xieyi Sanhe, Hengtang Chuiyan and Yuedong Dakan. The surface is smooth and gentle with anti-slip asphalt throughout, suited to walking and cycling."
+    },
+    {
+      "@id": "culture-tourism/yangtaishan-forest-park",
+      "name": "Yangtaishan Forest Park",
+      "alternateName": [
+        "羊台山",
+        "阳台山"
+      ],
+      "description": "Formerly named \"Yangtaishan\" — a homophone written with different Chinese characters — its name was restored to the current form with the approval of the Shenzhen Municipal Government in June 2020. Located in the northwest of Shenzhen, the park covers 28.57 square kilometres at the junction of Bao'an, Longhua and Nanshan Districts, and is known as the \"urban oxygen bar\". The great Yangtai peak is 587.1 m — the \"highest peak in western Shenzhen\" — and the lesser Yangtai peak is 460.7 m, connected by a ridge trail. The park has 5 small and medium reservoirs and more than 20 mountain streams and springs, 114 families and 452 species of higher plants, and 82 species of vertebrates. During the War of Resistance Against Japanese Aggression it was the base of the Red Army's East River Column, hence the name \"Hero Mountain\"."
+    },
+    {
+      "@id": "culture-tourism/yue-style-new-trends-shenzhen-17",
+      "name": "Fourth Batch of \"Guangdong-Style New Trends\" Popular Venues for New Culture-and-Tourism Consumption Formats (17 Shenzhen Selections)",
+      "description": "The Department of Culture and Tourism of Guangdong Province has officially released the fourth batch of \"Guangdong-Style New Trends\" popular venues for new culture-and-tourism consumption formats; 120 new-format venues combining cultural heritage and innovation stood out, up 50% over the third batch. Seventeen Shenzhen venues, including Shenzhen Bay Eye (Bay Area Eye), Qianhai Snow World and the Jinpifang Art Block, were selected, covering categories such as tech trends, museum art and industrial tourism. Since the programme began in 2023, the Department of Culture and Tourism of Guangdong Province has continued to select \"Guangdong-Style New Trends\" venues, focusing on immersive, experiential, interactive and small-but-beautiful consumption venues; across the first to fourth batches, 315 popular venues covering ten formats have been selected. The 17 Shenzhen selections are rooted in the coastal metropolitan character, making good use of digital technology and the revitalisation of old spaces, and catering to young people's trendy fun, parent-child study tours, coastal vacations and artistic performances."
+    },
+    {
+      "@id": "culture-tourism/zhongshan-park-nanshan",
+      "name": "Zhongshan Park (Nanshan)",
+      "description": "Zhongshan Park in Nanshan District, Shenzhen is located in the central area of Nanshan in western Shenzhen, adjacent to Nantou Middle School and bordered by Nanshan Avenue to the east. Covering 490,000 square metres, it is the oldest park in Shenzhen and the only park named after Sun Yat-sen. It has 36 ancient and famous trees over a century old, nearly 60,000 square metres of open woodland lawn and 23,000 square metres of water. Centred on a large sculpted head of Dr Sun Yat-sen, the stone statue is 10 m high and 27 m wide, its head sculpted from a single 88-tonne granite block — the largest Sun Yat-sen head sculpture in China. The park is also known for the Ming-dynasty city-wall ruins and the revolutionary martyrs of the liberation of Neilingding Island."
+    },
+    {
+      "@id": "culture-tourism/zijingshequ-library",
+      "name": "Zijing Community Library",
+      "description": "The Zijing Community Library is located in Lianhua Street, Futian District. It is the first community-level public library in China co-built with a picture-book author, upgraded from an old community library serving the area for over 20 years and co-built with the well-known original picture-book author Ma Penghao, officially opening on 7 September 2025. The venue creates a composite \"reading + community + art\" culture-service scene, covering about 100 square metres, divided into a self-service lending area, a general books area, a quiet reading area, a terraced reading area and a picture-book creation workshop, with a collection of 5,000 books and smart service screens."
+    },
+    {
+      "@id": "transport/metro",
+      "name": "Taking the Metro",
+      "description": "A total of 55 cities in China have metro lines. Foreign travelers can access the metro by purchasing single-journey tickets or passes at station ticket windows and self-service machines, or by using mobile payment apps, bank cards, or QR codes. In Beijing, Shanghai, Guangzhou, and Chengdu, overseas-issued bank cards can be swiped directly at fare gates."
+    },
+    {
+      "@id": "transport/bus",
+      "name": "Taking the Bus",
+      "description": "Foreign travelers can pay for bus rides using RMB cash, transit cards, mobile payment apps, or bank cards. Cash payments require exact change. Transit cards can be purchased at bus company service outlets with a passport. In Chengdu, bus fares can also be paid by tapping bank cards at the POS terminal."
+    },
+    {
+      "@id": "transport/flight-ticket",
+      "name": "Taking Flights: Ticket Purchase, Changes, and Refunds",
+      "description": "To take flights in China, foreign travelers can book tickets online through airlines' official websites or apps, WeChat mini programs, or ticketing platforms, paying with Alipay, WeChat Pay, or UnionPay bank cards. Both Chinese and foreign bank cards are accepted online and offline. Tickets can also be bought at airports with RMB cash, WeChat Pay, Alipay, or bank cards."
+    },
+    {
+      "@id": "stay/hotel-booking",
+      "name": "Hotel Reservation and Check-in Registration",
+      "description": "Foreign travelers can book hotels online through Trip.com, HopeGoo.com, and other Internet platforms, paying directly with international bank cards, or reserve by phone. Check-in requires a passport, Foreign Permanent Resident ID Card, or other valid identity document. Payment options include RMB cash, bank cards, Alipay, and WeChat Pay."
+    },
+    {
+      "@id": "stay/accommodation-registration",
+      "name": "Residence Registration Upon Entry into the Chinese Mainland",
+      "description": "Upon entry into the Chinese mainland, foreign nationals must complete residence registration: those staying in hotels register at the front desk with a valid passport or other international travel documents, while those staying elsewhere must register with local police stations within 24 hours, using proof of address. Seven pilot provinces allow online registration."
+    },
+    {
+      "@id": "payment/bank-card",
+      "name": "Applying for a Bank Card",
+      "description": "Foreign nationals can apply for a bank card at outlets of commercial banks by presenting valid identity documents such as a passport or a Foreign Permanent Resident ID Card. Cardholders should keep their bank cards safe to prevent loss or unauthorized use by others, and promptly report any loss to the issuing bank."
+    },
+    {
+      "@id": "payment/foreign-card-binding",
+      "name": "Adding an Overseas Bank Card to a Mobile Payment App",
+      "description": "Foreign nationals can download and install apps such as WeChat, Alipay, or UnionPay, register accounts using foreign or Chinese phone numbers, and follow the prompts to add bank cards. Cards with Visa, Mastercard, UnionPay, American Express, JCB, Diners Club, and Discover logos can be added, and payments are made by scanning QR codes."
+    },
+    {
+      "@id": "payment/currency-exchange",
+      "name": "Foreign Currency Exchange",
+      "description": "Visitors from abroad can exchange foreign currencies for RMB cash in relevant countries or regions before arriving in China, carrying up to RMB 20,000 in cash per entry or exit. After arrival, foreign currencies can be exchanged at commercial bank outlets, authorized money changers, and self-service machines, and RMB cash can be withdrawn from ATMs using international bank cards."
+    },
+    {
+      "@id": "payment/small-denomination-exchange",
+      "name": "Small Denomination RMB Exchange",
+      "description": "Commercial bank outlets in China offer services to exchange small RMB notes. Foreign nationals can request an exchange at counters or self-service machines as necessary, or purchase change purse products containing equivalent RMB cash in various denominations at the counter."
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://wtl.sz.gov.cn/",
+  "documentTitle": "深圳市文化广电旅游体育局",
+  "documentTitleEn": "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"深圳市文化广电旅游体育局\" https://wtl.sz.gov.cn/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The culture-and-tourism entries (scenic spots/venues/libraries/museums/heritage sites/intangible heritage/travel agencies/hotels/parks/routes/events/tourism services) are taken from the public pages of the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports and others and transcribed verbatim."
+  ],
+  "datePublishedBasis": "not-stated"
+}

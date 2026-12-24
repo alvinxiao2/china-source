@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-emergency:meteorological-disaster-warning-regulation",
+  "name": "深圳市气象灾害预警信号发布规定（深圳市人民政府令 第334号）",
+  "description": "《深圳市气象灾害预警信号发布规定》（深圳市人民政府令 第334号），自2021年3月1日起施行。规定所称气象灾害预警信号，是指市气象局（台）单独或者会同有关部门向社会公众发布的预警信息，是本市防御气象灾害的统一信号。",
+  "source": "https://weather.sz.gov.cn/qixiangfuwu/yujingfuwu/yujingfabuguiding/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://weather.sz.gov.cn/qixiangfuwu/yujingfuwu/yujingfabuguiding/index.html",
+  "documentTitle": "深圳市气象灾害预警信号发布规定",
+  "documentTitleEn": "Provisions of Shenzhen Municipality on the Issuance of Meteorological Disaster Warning Signals",
+  "documentIssuers": [
+    "深圳市人民政府"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府（《深圳市气象灾害预警信号发布规定》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "自2021年3月1日起施行",
+      "anchor": "自2021年3月1日起施行"
+    },
+    {
+      "fact": "规定所称气象灾害预警信号",
+      "anchor": "规定所称气象灾害预警信号，是指市气象局（台）单独或者会同有关部门向社会公众发布的预警信息，是本市防御气象灾害的统一信号"
+    }
+  ],
+  "notes": [
+    "源页来源：深圳市气象局；更新时间 2021-02-20。",
+    "《规定》经 2020 年 12 月 15 日市政府六届二百四十六次常务会议审议通过，市长 2021 年 1 月 12 日发布，自 2021 年 3 月 1 日起施行（照源页逐字）。",
+    "14 类预警信号与“以中文、英文双语形式发布”照源页逐字转写，未增补。"
+  ],
+  "isBasedOn": "https://weather.sz.gov.cn/qixiangfuwu/yujingfuwu/yujingfabuguiding/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://weather.sz.gov.cn/qixiangfuwu/yujingfuwu/yujingfabuguiding/index.html",
+      "name": "深圳市气象灾害预警信号发布规定"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/meteorological-disaster-warning-regulation.jsonld",
+      "name": "深圳市气象灾害预警信号发布规定（深圳市人民政府令 第334号）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

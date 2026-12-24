@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:xiongan-profile:damei-xiongan",
+  "name": "大美雄安",
+  "alternateName": "Beautiful Xiongan",
+  "description": "雄安新区区位与区划概况：雄安新区地处北京、天津、保定腹地，距北京、天津均为105公里，距石家庄155公里，距保定30公里，距北京新机场55公里；行政区划上，规划范围包括雄县、容城、安新三县行政辖区（含白洋淀水域），以及任丘市鄚州镇、苟各庄镇、七间房乡和高阳县龙化乡，规划面积1770平方公里；雄安概况：雄安新区地处北京、天津、保定腹地，距北京、天津均为105公里，距石家庄155公里，距保定30公里，距北京新机场55公里，区位优势明显，交通便捷通畅，地质条件稳定，生态环境优良，资源环境承载能力较强，发展空间充裕。；行政区划：雄安新区规划范围包括雄县、容城、安新三县行政辖区（含白洋淀水域），任丘市鄚州镇、苟各庄镇、七间房乡和高阳县龙化乡，规划面积1770平方公里。",
+  "numberOfItems": 5,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/cultural-heritage.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:cultural-heritage",
+      "name": "文化传承",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/cultural-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/transportation.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:transportation",
+      "name": "交通",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/transportation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/tourism.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:tourism",
+      "name": "旅游",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/tourism"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/food.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:food",
+      "name": "美食",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/food"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/three-counties-history.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:three-counties-history",
+      "name": "历史沿革",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/three-counties-history"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/dmxa/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.xiongan.gov.cn/dmxa/index.html",
+  "documentTitle": "大美雄安",
+  "documentTitleEn": "Beautiful Xiongan",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《大美雄安》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "数据取自中国雄安官网「大美雄安」总栏目页（https://www.xiongan.gov.cn/dmxa/index.html），区位与区划数据逐字转写。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "河北雄安新区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "距北京",
+      "value": "105 公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "距天津",
+      "value": "105 公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "距石家庄",
+      "value": "155 公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "距保定",
+      "value": "30 公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "距北京新机场",
+      "value": "55 公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "规划面积",
+      "value": "1770 平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "规划范围",
+      "value": "雄县、容城、安新三县行政辖区（含白洋淀水域），及任丘市鄚州镇、苟各庄镇、七间房乡和高阳县龙化乡"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/dmxa/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/dmxa/index.html",
+      "name": "大美雄安"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/damei-xiongan.jsonld",
+      "name": "大美雄安"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

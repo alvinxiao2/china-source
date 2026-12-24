@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:jinan-profile:administrative-divisions",
+  "name": "Jinan — Administrative Divisions",
+  "alternateName": "济南行政区划",
+  "description": "Jinan administers 10 districts and 2 counties, with 132 subdistricts and 29 towns. The districts are Lixia, Shizhong, Huaiyin, Tianqiao, Licheng, Changqing, Zhangqiu, Jiyang, Laiwu and Gangcheng; the counties are Pingyin and Shanghe. Licheng District has 21 subdistricts, and Zhangqiu District 17 subdistricts and 1 town.",
+  "text": [
+    "Jinan administers 10 districts and 2 counties, with 132 subdistricts and 29 towns; the administrative divisions are as follows:",
+    "Lixia District (14 subdistricts)",
+    "Shizhong District (17 subdistricts)",
+    "Huaiyin District (16 subdistricts)",
+    "Tianqiao District (15 subdistricts)",
+    "Licheng District (21 subdistricts)",
+    "Changqing District (8 subdistricts, 2 towns)",
+    "Zhangqiu District (17 subdistricts, 1 town)",
+    "Jiyang District (8 subdistricts, 2 towns)",
+    "Laiwu District (8 subdistricts, 7 towns)",
+    "Gangcheng District (5 subdistricts)",
+    "Pingyin County (2 subdistricts, 6 towns)",
+    "Shanghe County (1 subdistrict, 11 towns)"
+  ],
+  "datePublished": "2026-04-01",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "translationType": "machine",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.jinan.gov.cn/col/col24699/art/2026/art_5a946e04bde04d9d91dc61d184719849.html",
+  "sourceEn": "https://www.jinan.gov.cn/col/col24699/art/2026/art_5a946e04bde04d9d91dc61d184719849.html",
+  "isBasedOn": "https://www.jinan.gov.cn/col/col24699/art/2026/art_5a946e04bde04d9d91dc61d184719849.html",
+  "documentTitle": "行政区划_济南市人民政府",
+  "documentTitleEn": "Jinan Administrative Divisions — Municipal Government Portal",
+  "documentIssuers": [
+    "济南市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：济南市人民政府（《行政区划_济南市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "English text is a machine translation of the official Chinese page; the Chinese original prevails."
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.jinan.gov.cn/col/col24699/art/2026/art_5a946e04bde04d9d91dc61d184719849.html",
+      "name": "行政区划_济南市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/jinan-profile/administrative-divisions.jsonld",
+      "name": "Jinan — Administrative Divisions"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

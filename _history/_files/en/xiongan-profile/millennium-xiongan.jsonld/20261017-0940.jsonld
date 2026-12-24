@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:xiongan-profile:millennium-xiongan",
+  "name": "Millennium Xiongan",
+  "alternateName": "千年雄安",
+  "description": "\"Millennium Xiongan\" aggregation layer,combining the Hebei Xiongan New Area Planning Outline,the 2026 Global Governance Forum (Xiongan) and central-SOE relocation (Xiongan). The Planning Outline was issued by the CPC Hebei Provincial Committee and the Hebei Provincial People's Government in April 2018 and has ten chapters;the 2026 Global Governance Forum (Xiongan) will be held in Xiongan New Area in late October 2026.",
+  "hasPart": [
+    {
+      "@id": "xiongan-profile/planning-outline",
+      "name": "Outline of the Hebei Xiongan New Area Plan",
+      "description": "Issued by the CPC Hebei Provincial Committee and the Hebei Provincial People's Government in April 2018. The Outline has ten chapters: General Requirements; Building a Scientific and Reasonable Spatial Layout; Shaping the Urban Style of the New Era; Creating a Beautiful Natural Ecological Environment; Developing High-End and High-Tech Industries; Providing High-Quality Shared Public Services; Building a Fast and Efficient Transportation Network; Building a Green and Smart New City; Building a Modern Urban Security System; and Ensuring the Orderly and Effective Implementation of the Plan, with an appendix of major planning indicators and attached maps. The source page is a serial of 11 pages (the first page has 3,191 characters); this item consolidates the pages into one."
+    },
+    {
+      "@id": "xiongan-profile/global-governance-forum",
+      "name": "2026 Global Governance Forum (Xiongan)",
+      "description": "The 2026 Global Governance Forum (Xiongan) will be held in Xiongan New Area, Hebei Province, in late October 2026. It is hosted by the Chinese People's Institute of Foreign Affairs, which is working closely with Hebei Province and Xiongan New Area on preparations. Background: in May 2026, Wang Yi, member of the Political Bureau of the CPC Central Committee and Minister of Foreign Affairs, stated at a meeting of the \"Group of Friends of Global Governance\" in New York that China will host the Global Governance Forum in Xiongan this autumn. The forum's detailed agenda and official website have not yet been published."
+    },
+    {
+      "@id": "xiongan-profile/central-soe-relocation",
+      "name": "Central SOE Relocation (Xiongan)",
+      "description": "The State-owned Assets Supervision and Administration Commission (SASAC) of the State Council has urged central SOEs to step up relocation to and investment in the Xiongan New Area. According to SASAC, central SOEs have set up more than 140 institutions or departments in Xiongan; three SOEs, including Sinochem Holdings and China Huaneng Group, are building their headquarters in the area. Xiongan New Area receives Beijing's non-capital functions, including some company headquarters, higher education institutions and financial institutions."
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.xiongan.gov.cn/",
+  "documentTitle": "千年雄安",
+  "documentTitleEn": "Millennium Xiongan",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"千年雄安\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "This item is an aggregation layer; the specific content of each referenced entity prevails."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area, Hebei"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Planning Outline",
+      "value": "Hebei Xiongan New Area Planning Outline, issued April 2018, ten chapters"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2026 Global Governance Forum",
+      "value": "late October 2026 in Xiongan New Area, hosted by the Chinese People's Institute of Foreign Affairs"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Central SOE relocation",
+      "value": "over 140 institutions or departments of central SOEs set up in Xiongan; three headquarters under construction"
+    }
+  ],
+  "datePublishedBasis": "not-stated"
+}

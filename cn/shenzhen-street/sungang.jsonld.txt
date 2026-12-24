@@ -1,0 +1,112 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:sungang",
+  "name": "深圳市罗湖区笋岗街道办事处",
+  "alternateName": "Sungang Subdistrict Office, Luohu District, Shenzhen",
+  "description": "笋岗街道成立于1983年12月，处于罗湖与福田双中心交汇处，东起文锦北路，南至笋岗东路，西至红岭北路，北至泥岗路，面积约4.03平方公里，布吉河、笔架山河、广深铁路从辖区中部穿过；辖区总人口15.5万，其中常住人口约8.5万，空挂户约7万人（市人才市场挂靠户约5万人），各类企业员工约6万人。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市罗湖区笋岗街道办事处",
+    "telephone": "0755-82268967",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市罗湖区宝岗路笋岗大厦5楼；宝岗路99号笋岗综合楼便民服务中心；宝岗路梅园新村小区（田心村牌坊对面）笋岗社区服务中心",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "成立时间",
+      "value": "1983 年 12 月"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "面积",
+      "value": "约 4.03 平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "辖区总人口",
+      "value": "15.5 万人（常住约 8.5 万人）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖",
+      "value": "6 站 8 居 3 股份公司"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "配套设施",
+      "value": "8 所社康中心、4 所中小学、10 所幼儿园"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系方式",
+      "value": "0755-82268967、0755-25840650"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "咨询投诉",
+      "value": "0755-82266925、0755-82262708；邮箱 lh_sgb@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "工作时间",
+      "value": "周一至周五 上午 9:00-12:00、下午 2:00-6:00（节假日除外）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公交指引",
+      "value": "笋岗村站：18、212、237、323区间、63、M406 路，N10 夜班"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "罗湖区笋岗街道办事处",
+  "documentTitleEn": "Sungang Sub-district Office, Luohu District",
+  "documentIssuers": [
+    "深圳市罗湖区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市罗湖区人民政府办公室（《罗湖区笋岗街道办事处》 https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "成立时间、辖区边界、面积、人口、社区工作站、公共服务设施、办公地址、联系方式、工作时间、公交指引取自官方「政府机构 > 街道办事处」页，逐字转写。"
+  ],
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+      "name": "罗湖区笋岗街道办事处"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-street/sungang.jsonld",
+      "name": "深圳市罗湖区笋岗街道办事处"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

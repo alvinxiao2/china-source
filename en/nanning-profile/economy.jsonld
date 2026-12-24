@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:nanning-profile:economy",
+  "name": "Economy",
+  "alternateName": "经济概况",
+  "description": "The Nanning press conference disclosed market-entity development: in 2025, enterprises selected as Guangxi audiovisual industry development benchmarks in the city accounted for over 94% of the region, helping Nanning culture go global; overnight inbound tourists grew 70.9% this year with spending nearly doubling, and one show boosted citywide consumption, reflecting tourism's economic pull.",
+  "text": [
+    "Third, market entities were cultivated and expanded: in 2025, enterprises in the city selected as Guangxi audiovisual industry development benchmarks accounted for over 94% of the whole region, injecting new momentum into building a culturally strong city.",
+    "For inbound tourism, overnight inbound tourists grew 70.9% in the first half, with spending increasing by nearly a fold."
+  ],
+  "datePublished": "2026-11-03",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nanning.gov.cn/jdhy/xwfbh/zflxxwfbh/2026zfyear/t6757879.html",
+  "sourceEn": "https://www.nanning.gov.cn/jdhy/xwfbh/zflxxwfbh/2026zfyear/t6757879.html",
+  "isBasedOn": "https://www.nanning.gov.cn/jdhy/xwfbh/zflxxwfbh/2026zfyear/t6757879.html",
+  "documentTitle": "文化广电和旅游局新闻发布会",
+  "documentTitleEn": "Press Conference of the Culture, Radio, Television and Tourism Bureau",
+  "documentIssuers": [
+    "南宁市文化广电和旅游局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南宁市文化广电和旅游局（《文化广电和旅游局新闻发布会》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nanning.gov.cn/jdhy/xwfbh/zflxxwfbh/2026zfyear/t6757879.html",
+      "name": "文化广电和旅游局新闻发布会"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanning-profile/economy.jsonld",
+      "name": "Economy"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

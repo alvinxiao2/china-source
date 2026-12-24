@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-emergency:overseas-safety-alerts",
+  "name": "海外安全提醒（深圳市人民政府外事办公室）",
+  "description": "深圳市人民政府外事办公室“政务公开 > 海外安全提醒”栏目，集中转发中国各驻外使领馆与外交部领事保护中心发布的海外安全提醒、全球安全风险周报等领事保护与协助类信息，供深圳市民、在深外籍人士及相关机构参考。下列为首屏所列最新若干条（照源页逐字）。",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "中国驻沙特大使馆 | 安全提醒",
+      "description": "2026-10-08"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "中国驻肯尼亚大使馆 | 提醒在肯中国公民关注肯尼亚埃博拉输入性疫情并做好个人健康防护",
+      "description": "2026-10-08"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "全球安全风险周报（2026.09.28-2026.10.4）",
+      "description": "2026-10-08"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "外交部领事保护中心提醒中国公民中秋、国庆假期注意海外出行安全",
+      "description": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "全球安全风险周报（2026.09.14-2026.09.20）",
+      "description": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "中国驻苏丹大使馆 | 安全提醒",
+      "description": "2026-09-20"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "中国驻沙特大使馆 | 提醒在沙中资机构和中国公民进一步加强安全防范",
+      "description": "2026-09-20"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "中国驻安哥拉大使馆 | 提醒：猴痘疫情持续，加强防护诊治",
+      "description": "2026-09-20"
+    }
+  ],
+  "source": "https://fao.sz.gov.cn/xxgk/hwaqtx/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://fao.sz.gov.cn/xxgk/hwaqtx/index.html",
+  "documentTitle": "海外安全提醒",
+  "documentTitleEn": "Overseas Safety Alerts",
+  "documentIssuers": [
+    "深圳市人民政府外事办公室"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府外事办公室（《海外安全提醒》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页为深圳市人民政府外事办公室“海外安全提醒”栏目首页（列表页，多页）；标题与日期照源页逐字转写。",
+    "栏目内容来源为中国驻外使领馆及外交部领事保护中心，转载主体为深圳市人民政府外事办公室。"
+  ],
+  "isBasedOn": "https://fao.sz.gov.cn/xxgk/hwaqtx/index.html",
+  "datePublishedBasis": "not-stated"
+}

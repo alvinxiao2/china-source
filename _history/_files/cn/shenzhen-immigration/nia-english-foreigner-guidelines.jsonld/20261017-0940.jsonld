@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-immigration:nia-english-foreigner-guidelines",
+  "name": "国家移民管理局英文站·外国人办事指引（Guidelines for Foreigners）",
+  "description": "国家移民管理局英文站（en.nia.gov.cn）「Services > Guidelines for Foreigners」栏目，为外国人出入境、停（居）留及在华事务的英文办事指引。含：Entry-Exit and Stay (Residence) of Foreigners（外国人入出境及停居留）、Nationality Application（国籍申请）、Exit-Entry Border Inspection（出入境边防检查）、Download（含 Visa and Residence Permit Application Form 外国人签证、居留许可申请表）、Fee Schedule（收费标准）、Entry-Exit Document Samples（证件样例）。另有 Office Enquiries（办事机构查询），为主要口岸办事点清单。",
+  "numberOfItems": 7,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Entry-Exit and Stay (Residence) of Foreigners",
+      "description": "含 Guidelines for Approval of Foreign Nationals' Eligibility for Permanent Residence（2023-03-27）、Service Guide on Issuance of Exit-Entry Permits for Foreigners、Service Guide on Issuance of Residence Permit for Foreigners、Service Guide on Issuance of Travel Permits for Foreigners、Guide on Visa Extension, Change and Reissuance for Foreigners（均 2021-04-01）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Nationality Application",
+      "description": "含 Instructions on Application for Renunciation of Chinese Nationality、Application for Naturalization as a Chinese National、Application for Restoration of Chinese Nationality（均 2021-04-01）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Exit-Entry Border Inspection",
+      "description": "含 Interpretation of 24-hour Visa-free Transit Policy for Foreigners、Regulations on Luggage and Goods Inspection at Frontier Inspection Stations、Regulations for Foreign Passengers Transiting through China by International Flights、Border Inspection Exemption for 24-Hour Transit Passengers Piloted at Beijing Capital…、Ministry of Public Security Simplifies Border Inspection for Flight Crews（均 2021-04-01）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Download",
+      "description": "含 Visa and Residence Permit Application Form（外国人签证、居留许可申请表，2021-04-01）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Fee Schedule",
+      "description": "Fee Schedule（2021-04-14）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Entry-Exit Document Samples",
+      "description": "含 Sample of Residence Permit、Sample of Group Visa、Sample of Visa、Sample of Foreigners' Travel Permit、Sample of Exit-Entry Permit（均 2021-04-01）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Office Enquiries（办事机构查询）",
+      "description": "URL：https://en.nia.gov.cn/n147423/n147493/en-bsjg/index.html （200，61863 B）；主要口岸办事点清单。"
+    }
+  ],
+  "source": "https://en.nia.gov.cn/n147423/n147478/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://en.nia.gov.cn/n147423/n147478/index.html",
+  "documentTitle": "Guidelines for Foreigners (National Immigration Administration, English site)",
+  "documentTitleEn": "Guidelines for Foreigners (National Immigration Administration, English site)",
+  "documentIssuers": [
+    "国家移民管理局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：国家移民管理局（《Guidelines for Foreigners (National Immigration Administration, English site)》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "本方向全部实测可达的 .gov.cn 落点均为 **HTTPS**（未发现 http-only），故本批不设 scheme 字段。",
+    "来源为英文原页（en.nia.gov.cn 为 .gov.cn 子域，可收录）；本件名称为原站英文标题，非自译。",
+    "栏目内各指引条目 URL 见 items；均为英文原页或其栏目分组。",
+    "英文站首页 https://en.nia.gov.cn/ （200，题「National Immigration administration」）；News 栏目 https://en.nia.gov.cn/n147413/index.html （200）。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://en.nia.gov.cn/n147423/n147478/index.html",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified"
+}

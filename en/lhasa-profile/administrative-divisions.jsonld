@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:lhasa-profile:administrative-divisions",
+  "name": "Administrative Divisions of Lhasa",
+  "alternateName": "拉萨市行政区划",
+  "description": "Lhasa administers Chengguan District, Duilongdeqing District, Dazi District, Linzhou County, Damxung County, Nimu County, Qushui County and Maizhokunggar County — eight districts and counties — as well as the Lhasa National Economic and Technological Development Zone, Liuwu New District, the Cultural and Creative Park and the Barkhor Old Town Management Committee. The city has 16 townships, 33 towns and 21 sub-district offices, along with 99 residents' committees and 218 villagers' committees. This information was published by the Lhasa Municipal People's Government at 12:36 on 26 May 2026 in the \"Impressions / Lhasa Overview\" section.",
+  "text": [
+    "Lhasa administers Chengguan District, Duilongdeqing District, Dazi District, Linzhou County, Damxung County, Nimu County, Qushui County and Maizhokunggar County — eight districts and counties — as well as the Lhasa National Economic and Technological Development Zone, Liuwu New District, the Cultural and Creative Park and the Barkhor Old Town Management Committee. The city has 16 townships, 33 towns and 21 sub-district offices, along with 99 residents' committees and 218 villagers' committees.",
+    "Current location: Home / Impressions / Lhasa Overview, 2026 05/26 12:36, Source: Lhasa Municipal People's Government."
+  ],
+  "datePublished": "2026-05-26",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.lasa.gov.cn/lasa/xzqh/201909/4333339ed9ee47eeb7d48037e398a32e.shtml",
+  "sourceEn": "https://www.lasa.gov.cn/lasa/xzqh/201909/4333339ed9ee47eeb7d48037e398a32e.shtml",
+  "isBasedOn": "https://www.lasa.gov.cn/lasa/xzqh/201909/4333339ed9ee47eeb7d48037e398a32e.shtml",
+  "documentTitle": "行政区划_行政区划_拉萨市人民政府",
+  "documentTitleEn": "Administrative Divisions — Administrative Divisions — Lhasa Municipal People's Government",
+  "documentIssuers": [
+    "拉萨市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：拉萨市人民政府（《行政区划_行政区划_拉萨市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "拉萨市政府“行政区划”专页，逐字列出 8 个县（区）及 4 个功能园区、16 个乡、33 个镇、21 个街道办、99 个居民委员会、218 个村民委员会。引文中的空格为页面规范化文本原样，未改动。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.lasa.gov.cn/lasa/xzqh/201909/4333339ed9ee47eeb7d48037e398a32e.shtml",
+      "name": "行政区划_行政区划_拉萨市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-profile/administrative-divisions.jsonld",
+      "name": "Administrative Divisions of Lhasa"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "identifier": "place:en:culture-tourism:lixiang-park",
+  "inLanguage": "en",
+  "name": "Lixiang Park",
+  "description": "Lixiang Park is located in the central area of Nanshan District: it faces Shennan Avenue to the north, looks toward the Nanshan District Committee building to the south, borders Nanhai Avenue to the east and Nanguang Road to the west.Opened in October 2000, it covers 230,000 square metres and is a modern ecological park integrating leisure, viewing, fitness and entertainment.",
+  "address": "Nanshan District, Shenzhen (bounded by Shennan Boulevard to the north, facing the Nanshan District Party Committee Building to the south, adjacent to Nanhai Boulevard to the east and Nanguang Road to the west)",
+  "source": "https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12600691.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12600691.html",
+  "documentTitle": "Lixiang Park",
+  "documentTitleEn": "Lixiang Park",
+  "alternateName": "荔香公园",
+  "documentIssuers": [
+    "Urban Management and Comprehensive Law Enforcement Bureau of Shenzhen Municipality",
+    "Daka Shenzhen Bay"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. Transport: Metro Line 1, Taoyuan Station exit A, a 700 m walk of about 10 minutes; bus M364 to Lixiang Park stop; by car navigate to the West Gate of Lixiang Park. Reminder: fly kites in open, flat areas; observe park etiquette and take your litter with you."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Urban Management and Comprehensive Law Enforcement Bureau of Shenzhen Municipality; Daka Shenzhen Bay (\"Lixiang Park\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/lc/csgy/content/post_12600691.html",
+  "datePublishedBasis": "not-stated"
+}

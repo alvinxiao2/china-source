@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:work:work-permit",
+  "name": "申请外国人来华工作许可",
+  "description": "外国人申请来华工作许可需提交：《外国人来华工作许可申请表》、工作资历证明、经附加证明书或我驻外使领馆认证的最高学位（学历）证书或相关批准文书、职业资格证明、无犯罪记录证明、体检证明、聘用合同或任职证明（含跨国公司派遣函）、申请人护照或国际旅行证件、6 个月内正面免冠照片。",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "准备材料：填写完整的《外国人来华工作许可申请表》；工作资历证明；经附加证明书（已加入《取消外国公文书认证的公约》的国家）或我驻外使领馆认证的最高学位（学历）证书或相关批准文书、职业资格证明；无犯罪记录证明；体检证明；聘用合同或任职证明（包括跨国公司派遣函）；申请人护照或国际旅行证件；申请人 6 个月内正面免冠照片；随行家属相关证明材料；其他相关材料。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "由用人单位通过全国人社政务服务平台登录外国人来华工作管理服务系统，在线办理。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "《外国人来华工作许可申请表》"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "工作资历证明"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "最高学位（学历）证书或相关批准文书、职业资格证明"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "无犯罪记录证明"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "体检证明"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "聘用合同或任职证明"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "护照或国际旅行证件"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "6 个月内正面免冠照片"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "全国人社政务服务平台"
+    }
+  ],
+  "totalTime": "官方原文未列明，建议以当地办理机构实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以当地办理机构实时信息为准",
+  "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/rencairenshi/zcwj/wzgz/202607/P020260703609640260245.pdf",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "candidateDate": "2026-07-03",
+  "candidateDateNote": "由 source URL 推得；来源页正文未核到该日期（未核验）",
+  "sourceEn": "https://www.mohrss.gov.cn/SYrlzyhshbzb/rencairenshi/zcwj/wzgz/202607/P020260703609640370529.pdf",
+  "documentTitle": "外国商务人士在华工作生活指引（2026年版）",
+  "documentTitleEn": "A Guide to Working and Living in China for Business Expatriates (2026 Edition)",
+  "documentIssuers": [
+    "商务部",
+    "外交部",
+    "工业和信息化部",
+    "人力资源和社会保障部",
+    "文化和旅游部",
+    "中国人民银行",
+    "国家税务总局",
+    "国家金融监督管理总局",
+    "国家移民管理局",
+    "中国民用航空局",
+    "国家外汇管理局",
+    "国家铁路集团"
+  ],
+  "documentSection": "在华工作相关服务 十四、申请工作许可",
+  "documentPage": "13",
+  "documentVersion": "2026年版",
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-11",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中华人民共和国商务部等 12 部门（《外国商务人士在华工作生活指引（2026年版）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "verificationStatus": "unverified",
+  "evidence": [
+    {
+      "fact": "我驻外使领馆认证的最高学位（学历）证书或相关批准文书、职业资格证明",
+      "anchor": "我驻外使领馆认证的最高学位（学历）证书或相关批准文书、职业资格证明；"
+    },
+    {
+      "fact": "（七）申请人护照或国际旅行证件",
+      "anchor": "（七）申请人护照或国际旅行证件；"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.mohrss.gov.cn/SYrlzyhshbzb/rencairenshi/zcwj/wzgz/202607/P020260703609640260245.pdf",
+      "name": "外国商务人士在华工作生活指引（2026年版）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/work/work-permit.jsonld",
+      "name": "申请外国人来华工作许可"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

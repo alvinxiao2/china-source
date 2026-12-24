@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:chengdu-profile:economy",
+  "name": "Economy",
+  "alternateName": "经济",
+  "description": "In 2025, the economic aggregate of the Chengdu–Chongqing Twin-City Economic Circle reached a new level, with a regional GDP of 9,053.609 billion yuan, accounting for 6.5% of the national total and 30.3% of the western region's total, up 0.1 and 0.3 percentage points respectively over the previous year. The structure of the three industries was adjusted from 7.1:35.2:57.7 in 2024 to 6.8:34.5:58.7. In 2025, Chengdu's economic aggregate was 2,476.36 billion yuan, accounting for 36.6% of Sichuan Province and 27.4% of the Chengdu–Chongqing Twin-City Economic Circle. The economic aggregate of the Chengdu metropolitan area exceeded 3,000 billion yuan, reaching 3,131.03 billion yuan, while that of the Chongqing metropolitan area reached 2,762.0 billion yuan, accounting for 34.6% and 30.5% of the Chengdu–Chongqing Twin-City Economic Circle respectively.",
+  "text": [
+    "In 2025, the economic aggregate of the Chengdu–Chongqing Twin-City Economic Circle reached a new level, with its regional GDP reaching 9,053,609,000,000 yuan, accounting for 6.5% and 30.3% of the national and western regional totals respectively, up by 0.1 and 0.3 percentage points over the previous year respectively;",
+    "The structure of the three industries was adjusted from 7.1:35.2:57.7 in 2024 to 6.8:34.5:58.7.",
+    "IV. The regional pattern is being reshaped at a faster pace and the level of the two cores keeps rising. In 2025, Chengdu's economic aggregate was 2,476,360,000,000 yuan, accounting for 36.6% of Sichuan Province and 27.4% of the Chengdu–Chongqing Twin-City Economic Circle;",
+    "The two metropolitan areas continue to develop toward each other. The economic aggregate of the Chengdu metropolitan area exceeded 3,000,000,000,000 yuan, reaching 3,131,030,000,000 yuan, and that of the Chongqing metropolitan area reached 2,762,000,000,000 yuan, accounting for 34.6% and 30.5% of the Chengdu–Chongqing Twin-City Economic Circle respectively."
+  ],
+  "datePublished": "2026-06-01",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://tjj.sc.gov.cn/scstjj/c112117/2026/6/1/7e428bb99d744752a0f513f472f2c1cd.shtml",
+  "sourceEn": "https://tjj.sc.gov.cn/scstjj/c112117/2026/6/1/7e428bb99d744752a0f513f472f2c1cd.shtml",
+  "isBasedOn": "https://tjj.sc.gov.cn/scstjj/c112117/2026/6/1/7e428bb99d744752a0f513f472f2c1cd.shtml",
+  "documentTitle": "成渝地区双城经济圈：经济总量突破九万亿 发展能级实现新提升_四川省统计局",
+  "documentTitleEn": "Chengdu–Chongqing Twin-City Economic Circle: Economic Aggregate Exceeds Nine Trillion Yuan, Development Level Reaches a New Height — Sichuan Provincial Bureau of Statistics",
+  "documentIssuers": [
+    "四川省统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：四川省统计局（《成渝地区双城经济圈：经济总量突破九万亿 发展能级实现新提升_四川省统计局》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tjj.sc.gov.cn/scstjj/c112117/2026/6/1/7e428bb99d744752a0f513f472f2c1cd.shtml",
+      "name": "成渝地区双城经济圈：经济总量突破九万亿 发展能级实现新提升_四川省统计局"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/chengdu-profile/economy.jsonld",
+      "name": "Economy"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

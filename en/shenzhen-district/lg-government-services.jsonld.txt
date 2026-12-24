@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:lg-government-services",
+  "name": "Longgang District — Government Services",
+  "alternateName": "Longgang government services (service entry)",
+  "description": "The \"Government Services\" section of the Longgang District Government portal is a service entry for individuals and enterprises. Key services include Degree Applications,Household Registration,Affordable Housing Applications and Relief and Assistance. Under the \"Life Events\" grouping:Birth and Growth (domestic birth registration,domestic adoption registration,birth registration for Hong Kong,Macao and Taiwan residents);Housing (mortgage registration (first registration),commodity housing sales contract filing,housing lease registration filing);.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "General Office of the Longgang District People's Government, Shenzhen",
+    "telephone": "0755-12345"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Key services",
+      "value": "Degree Applications, Household Registration, Affordable Housing Applications, Relief and Assistance"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Life Events grouping",
+      "value": "Birth and Growth, Housing, Career, Mobility, Marriage, Old Age"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Enterprise lifecycle",
+      "value": "Business Start-up, Market Access and Operation, Recruitment, Enterprise Operations, Enterprise Changes, Enterprise Deregistration"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Thematic services",
+      "value": "Education, Work Safety, Social Insurance and Medical Insurance, Urban Management, Healthcare, Certificate Processing, Employment, Technology Entrepreneurship, Investment Promotion, Hong Kong and Macao topics"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Consultation hotline",
+      "value": "0755-12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sponsored by",
+      "value": "General Office of the Longgang District People's Government, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Undertaken by",
+      "value": "Longgang District Government Services and Data Administration"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Website ID",
+      "value": "4403070005"
+    }
+  ],
+  "url": "https://www.lg.gov.cn/zwfw/index.html",
+  "source": "https://www.lg.gov.cn/zwfw/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.lg.gov.cn/zwfw/index.html",
+  "documentTitle": "政务服务-龙岗政府在线",
+  "documentTitleEn": "Government Services - Longgang Government Online",
+  "documentIssuers": [
+    "General Office of the Longgang District People's Government, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Longgang District People's Government, Shenzhen (\"Government Services - Longgang Government Online\" https://www.lg.gov.cn/zwfw/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Key services, the \"Life Events\" grouping, the enterprise lifecycle and thematic services are rendered verbatim from the \"Government Services\" section homepage of the Longgang District Government portal.",
+    "The hotline, sponsor/undertaker and website ID come from the footer of the same page."
+  ],
+  "isBasedOn": "https://www.lg.gov.cn/zwfw/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.lg.gov.cn/zwfw/index.html",
+      "name": "政务服务-龙岗政府在线"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/lg-government-services.jsonld",
+      "name": "Longgang District — Government Services"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

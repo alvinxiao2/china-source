@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:lhasa-profile:overview",
+  "name": "Lhasa — Profile & Tourism Overview",
+  "description": "Structured overview of Lhasa: city profile, administrative divisions, economy, geography and transport, cultural heritage, scenic spots, festivals, and arrival information.",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.lasa.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:en:lhasa-profile:administrative-divisions",
+      "name": "Administrative Divisions of Lhasa",
+      "sourceType": "official",
+      "entityPath": "lhasa-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:en:lhasa-profile:city-profile-intro",
+      "name": "Lhasa Overview",
+      "sourceType": "official",
+      "entityPath": "lhasa-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-profile/economy.jsonld",
+      "identifier": "creativework:en:lhasa-profile:economy",
+      "name": "2025 Lhasa Statistical Communiqué on National Economic and Social Development",
+      "sourceType": "official",
+      "entityPath": "lhasa-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-profile/geography-transport.jsonld",
+      "identifier": "creativework:en:lhasa-profile:geography-transport",
+      "name": "Lhasa Comprehensive Transport Plan",
+      "sourceType": "official",
+      "entityPath": "lhasa-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:en:lhasa-tourism:culture-heritage",
+      "name": "Lhasa Tibetan Opera Performances and Intangible Cultural Heritage",
+      "sourceType": "official",
+      "entityPath": "lhasa-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-tourism/festivals-events.jsonld",
+      "identifier": "creativework:en:lhasa-tourism:festivals-events",
+      "name": "2023 Lhasa Shoton Festival",
+      "sourceType": "official",
+      "entityPath": "lhasa-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-tourism/getting-there.jsonld",
+      "identifier": "creativework:en:lhasa-tourism:getting-there",
+      "name": "Lhasa Transport Network Development",
+      "sourceType": "official",
+      "entityPath": "lhasa-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:en:lhasa-tourism:scenic-representative",
+      "name": "Representative Scenic Sites in Lhasa",
+      "sourceType": "official",
+      "entityPath": "lhasa-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

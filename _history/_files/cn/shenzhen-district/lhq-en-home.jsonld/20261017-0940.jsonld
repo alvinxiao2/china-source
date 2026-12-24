@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:lhq-en-home",
+  "name": "龙华区（英文城市门户）",
+  "alternateName": "Longhua Government Online",
+  "description": "深圳市龙华区政府门户网站的英文版（Longhua Government Online），设 Home（首页）、Government（政府）、Services（服务）、Business（商务）、About Longhua（关于龙华）、Explore Longhua（探索龙华）、Contact Us（联系我们）。Services 含 International Blocks in Longhua（民治街道、观澜街道入选深圳市首批国际化街区）、Administrative Service Halls（行政服务大厅）、Longhua International Cooperation Center、Police Stations（派出所）以及 Entry & Exit、Marriage、Visa、Immigration Inspection、Passport、Transportation、Hospitals、Schools、Pets；Business 为 Smart Longhua；Explore Longhua 含 Shopping、Dining、Scenic Spots、Cultural Facilities、Parks & Greenways、Events。页内公告：升级版英文网站于2021年4月22日起试运行；技术支持热线 0755-23332038。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市龙华区人民政府"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "门户栏目",
+      "value": "Home、Government、Services、Business、About Longhua、Explore Longhua、Contact Us"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Services",
+      "value": "International Blocks in Longhua、Administrative Service Halls、Longhua International Cooperation Center、Police Stations、Entry & Exit、Marriage、Visa、Immigration Inspection、Passport、Transportation、Hospitals、Schools、Pets"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "国际化街区",
+      "value": "民治街道、观澜街道（深圳市首批国际化街区）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "试运行",
+      "value": "升级版英文网站于 2021 年 4 月 22 日起试运行"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "技术支持热线",
+      "value": "0755-23332038"
+    }
+  ],
+  "source": "https://www.szlhq.gov.cn/english/home",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlhq.gov.cn/",
+  "documentTitle": "Longhua Government Online",
+  "documentTitleEn": "Longhua Government Online",
+  "documentIssuers": [
+    "深圳市龙华区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市龙华区人民政府办公室（《Longhua Government Online》 https://www.szlhq.gov.cn/english/home）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "栏目与服务名称照源页英文逐字转写，中文为自译；页面未标注发布/更新日期。",
+    "Overview 页载：龙华新区成立于 2011 年 12 月 30 日（On Dec. 30, 2011）。"
+  ],
+  "isBasedOn": "https://www.szlhq.gov.cn/english/home",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-education:international-schools-directory",
+  "name": "福田国际学校与幼儿园名录",
+  "alternateName": "Major international schools and kindergartens in Futian",
+  "description": "福田区教育资源丰富，全区共有 294 所学校；国际幼儿园与国际学校在其中占有重要地位。本名录按源页顺序收录福田区主要国际学校与国际幼儿园：国际学校 5 所（Shenzhen College of International Education、Basis International School Futian、Green Oasis School、Shenzhen Yaohua Experimental School、Shenzhen Yunding school）；国际幼儿园 4 所（Basis Bilingual Kindergarten Futian、Victoria Kindergarten Futian、Crown Dream International Kindergarten、King's Kindergarten）。各条转录源页所列课程体系、办学沿革、地址与电话；校名、地址、电话照源页逐字。",
+  "numberOfItems": 9,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shenzhen College of International Education",
+      "description": "英国课程体系学校（SCIE），教授 IGCSE、AS 与 A-level 课程，学生以中国籍为主，海外学生亦可入读。学校以 Sixth-Form college 模式办学，学生按成人对待、在指导下自主选择；办学目标是为学生升入英国、美国等地竞争性大学做准备。2023 申请季，学生在全球本科录取中表现突出，获英国、美国、加拿大、澳大利亚、香港、荷兰等多地名校录取。地址：1st Huanggang Park Street, Futian District, Shenzhen；电话：0755-83495025/83495014；网站：http://www.scie.com.cn"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Basis International School Futian",
+      "description": "2020 年成立，位于福田中心区核心地段；源页称其硬件设施为深圳优秀民办国际学校之一。校内设 80 间标准教室、12 间用于实验/美术/音乐/舞蹈的功能室，以及图书馆、小剧场、黑匣子剧场、运动中心、足球场等体育设施。学校将严谨深入的学习理念融入国家义务教育课程。地址：No. 2 Xinsha Street, Futian District, Shenzhen；电话：0755-82989780/82989773；网站：https://www.ascend-global.com/#/projects/bbsz?lang=cn"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Green Oasis School",
+      "description": "国际学校（GOS），为融合东西方教育优势的学校。小学阶段 Year 1–6，面向 5 至 10 岁的本地与外籍儿童；采用英国国家课程（England）改编版，优先开设中文与中国文化课程。Year 6 学生可升入 Shenzhen Oasis International School。教师来自多元背景、具备丰富国际课堂经验，外籍与中文教师协同实施以英文为主的高质量双语教育。地址：Tianmian, No. 4030, Shennan Middle Road, Futian, Shenzhen；电话：0755-83959000；网站：http://www.greenoasis.org.cn"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Shenzhen Yaohua Experimental School",
+      "description": "2004 年创办于福田，为 K-12 民办学校，获评深圳市一级学校、深圳市国际课程实验学校，源页称其为深圳升学预备名校之一。学校位于深圳市中心区，占地 31117 平方米、建筑面积 43897 平方米，未来建筑面积预计扩至 120000 平方米。设有小学至高中 12 年国际课程实验体系，与新加坡莱佛士书院、美国克莱蒙特学院等知名院校开展合作。地址：South 5 Street, No. 99, Jingtian, Futian, Shenzhen；电话：0755-83928531；网站：http://www.szyh.org/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Shenzhen Yunding school",
+      "description": "2004 年创办于福田的全日制 12 年制民办学校。设小学、初中、高中与国际课程实验班（高中），共 70 个教学班，师生近 2800 人。国际高中项目与美国 North Cedar Academy 合作以取得美国高中文凭；STEM/AP 实验课程覆盖 9、10、11、12 年级，师生比 1:8，小班制、全英文授课。地址：1st Street, Huanggang Park, Futian, Shenzhen；电话：0755-83491401/83491402；网站：http://ydelite.org/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Basis Bilingual Kindergarten Futian",
+      "description": "2024 年秋季在福田开园，专注双语早期教育，遵循快乐学习文化，为进入后续 Basis 教育奠定坚实基础；采用基于游戏的（play-based）教学法与高水平课堂指导。地址：1st Floor, Block AB, Purple Garden, XiangxieLi, No.17 Nongyuan Road, Futian, Shenzhen；电话：0755-82722315"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Victoria Kindergarten Futian",
+      "description": "由 Victoria (China) Education Group 运营，2001 年创办，是维多利亚（中国）在深圳投资建立的第一所幼儿园；2020 年迁至现址（Jiangnan Mingyuan, No.2135, Fuqiang Road, Futian），校园面积 3800 平方米。经国际文凭组织（IBO）正式授权的 IB World School；获 2021 年「邻舍高质量幼儿园」资格。设创意美术室、图书馆、多功能游戏区与 STEAM 项目室；儿童图书馆藏书近 20,000 册。地址：2135 Fuqiang Road, Jiangnan Mingyuan, Futian；电话：0755-82961010"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Crown Dream International Kindergarten",
+      "description": "以「为孩子创造非凡未来」为教育理想，携手国内外知名幼教专家引进英国优质学前教育；秉持英国早期基础阶段（EYFS）核心教育理念，主张「每个孩子都是独一无二的」。校区占地约 2000 平方米，户外空间约 800 平方米，设 7 间英式教室（平均每间约 110 平方米），并有中英文绘本馆、多元艺术工作坊、STEM 创客空间、多功能小剧场、英文戏剧表演舞台、室内多功能运动馆及沙水池、感官步道、泥巴厨房、昆虫旅馆等户外空间。地址：No.3012 Xiangmihu Road, Futian, Shenzhen；电话：0755-23894487"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "King's Kindergarten",
+      "description": "位于福田香蜜湖幽静区域，周边为高端住宅区；占地 4000 平方米，户外活动场 2500 平方米，室内建筑面积逾 8000 平方米，面向 2 至 6 岁幼儿，以多元文化与高质量标准办学。2020 年 9 月正式开园，引入国际课程，以沉浸式双语互动与跨学科探究组织教学，鼓励孩子主动探索世界、培养多元与国际视野。地址：Jingtian North 5th Street, Futian, Shenzhen；电话：0755-66666688/18823335566"
+    }
+  ],
+  "source": "https://www.eyeshenzhen.com/content/2024-09/14/content_31214465.htm",
+  "datePublished": "2024-09-14",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished 来源",
+      "value": "来源页原文标注：2024-09-14（https://www.eyeshenzhen.com/content/2024-09/14/content_31214465.htm）"
+    }
+  ],
+  "sourceEn": "https://www.eyeshenzhen.com/content/2024-09/14/content_31214465.htm",
+  "sourceType": "official",
+  "documentTitle": "Major international schools and kindergartens in Futian",
+  "documentTitleEn": "Major international schools and kindergartens in Futian",
+  "documentIssuers": [
+    "Shenzhen Daily（深圳日报）",
+    "EYESHENZHEN（eyeshenzhen.com 英文门户）"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Shenzhen Daily（深圳日报）、EYESHENZHEN（eyeshenzhen.com 英文门户）（《Major international schools and kindergartens in Futian》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "本件为名录索引，具体内容以各实体为准。",
+    "来源说明：eyeshenzhen.com 英文门户「Education（教育）」栏目文章《Major international schools and kindergartens in Futian》。源页署名 Yang Yunfei。",
+    "源页发布时间：2024-09-14 15:17:38（照源页逐字）。",
+    "源页正文分「Schools（学校）」与「Kindergartens（幼儿园）」两组，共列 9 所机构（学校 5 所、幼儿园 4 所）。源页导语写作“four kindergartens offering bilingual services”，随后列出的幼儿园实为 4 所，照源页转录。",
+    "校名、地址、电话、网址均照源页英文逐字转录，未作改写；cn 侧为中文转述，源页英文为准。",
+    "源页未列各机构学费与招生政策，本件不写；查不到（源页无）。",
+    "sourceType = official-portal 理由：eyeshenzhen.com 系深圳市委宣传部指导、深圳日报运营的官方英文门户，非 .gov.cn，比照 apec2026.cn 例外制收录。"
+  ],
+  "isBasedOn": "https://www.eyeshenzhen.com/content/2024-09/14/content_31214465.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.eyeshenzhen.com/content/2024-09/14/content_31214465.htm",
+      "name": "Major international schools and kindergartens in Futian"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-education/international-schools-directory.jsonld",
+      "name": "福田国际学校与幼儿园名录"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

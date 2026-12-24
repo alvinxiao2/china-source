@@ -1,0 +1,277 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:culture-tourism:cultural-industry-parks-shenzhen",
+  "inLanguage": "en",
+  "name": "List of Municipal-Level Cultural Industry Parks in Shenzhen",
+  "description": "Page 1 of the municipal-level cultural industry park directory published by the Shenzhen Municipal Bureau of Culture,Radio,Television,Tourism and Sports (dated 2025-03-14),listing 20 parks with their park name,operating entity,address and level,including Longgang Digital Creative Industry Corridor,OCT-LOFT Cultural and Creative Park,Shenzhen Cultural and Creative Park (Phase II),Shekou Coastal Cultural and Creative Industry Belt and F518 Creative Park;levels cover national,provincial and municipal.",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Longgang Digital Creative Industry Corridor",
+      "item": {
+        "@type": "Place",
+        "name": "Longgang Digital Creative Industry Corridor",
+        "address": "Longgang District",
+        "description": "Operator: Longgang Digital Creative Industry Corridor Management Center | Level: National-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "OCT Loft Creative Culture Park",
+      "item": {
+        "@type": "Place",
+        "name": "OCT Loft Creative Culture Park",
+        "address": "OCT Creative Culture Park, Nanshan District",
+        "description": "Operator: Shenzhen OCT Creative Park Culture Development Co., Ltd. | Level: National-level + Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Shenzhen Cultural and Creative Park (Phase II)",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Cultural and Creative Park (Phase II)",
+        "address": "No. 4001, Fuqiang Road, Futian District",
+        "description": "Operator: Shenzhen Century Cultural Creativity Co., Ltd. | Level: Provincial-level + Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "China (Shenzhen) New Media Advertising Industry Park",
+      "item": {
+        "@type": "Place",
+        "name": "China (Shenzhen) New Media Advertising Industry Park",
+        "address": "Futian Sports Park, No. 3030, Fuqiang Road, Futian District",
+        "description": "Operator: Shenzhen New Media Advertising Industry Park Development Co., Ltd. | Level: Provincial-level + Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "China Silk Culture Industry Park",
+      "item": {
+        "@type": "Place",
+        "name": "China Silk Culture Industry Park",
+        "address": "3rd Floor, No. 10, Nanxin Road, Nanling Village, Longgang District",
+        "description": "Operator: Shenzhen Zhongsiyuan Cultural Industry Co., Ltd. | Level: Provincial-level + Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "2013 Cultural Maker Park",
+      "item": {
+        "@type": "Place",
+        "name": "2013 Cultural Maker Park",
+        "address": "No. 108, Lijia Road, Henggang Subdistrict, Longgang District",
+        "description": "Operator: Shenzhen Xincheng 2013 Investment Co., Ltd. | Level: Provincial-level + Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "DCC Exhibition and Display Cultural and Creative Park",
+      "item": {
+        "@type": "Place",
+        "name": "DCC Exhibition and Display Cultural and Creative Park",
+        "address": "No. 98, Pingxin North Road, Shangmugu Community, Pinghu Subdistrict, Longgang District",
+        "description": "Operator: Shenzhen Wenbao Cultural Industry Co., Ltd. | Level: Provincial-level + Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Tian'an Cloud Park Digital Creative Industry Park",
+      "item": {
+        "@type": "Place",
+        "name": "Tian'an Cloud Park Digital Creative Industry Park",
+        "address": "No. 2018, Xuegang Road, Bantian Subdistrict, Longgang District",
+        "description": "Operator: Shenzhen Smart Park Operation Service Co., Ltd. | Level: Provincial-level + Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "1980 Yousong Mancheng Industrial Park",
+      "item": {
+        "@type": "Place",
+        "name": "1980 Yousong Mancheng Industrial Park",
+        "address": "50 m northwest of Liangji Building (north of Donghuan 1st Road), Longhua District",
+        "description": "Operator: Shenzhen 1980 Yousong Industrial Park Co., Ltd. | Level: Provincial-level + Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Shenzhen National Animation and Comics Industry Base (Phase I)",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen National Animation and Comics Industry Base (Phase I)",
+        "address": "No. 2008, Yijing Road, Luohu District",
+        "description": "Operator: Shenzhen Radio, Film and Television Cultural Industry Co., Ltd. | Level: Provincial-level + Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Manjinghua Art Exhibition Center",
+      "item": {
+        "@type": "Place",
+        "name": "Manjinghua Art Exhibition Center",
+        "address": "No. 29, Zhanyi Road, Luohu District",
+        "description": "Operator: Shenzhen Manjinghua Art Exhibition Center Specialized Market Co., Ltd. | Level: Provincial-level + Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "UTCP University Town Creative Park Cluster (Shenzhen University Town Creative Park, Liuxian Culture Park)",
+      "item": {
+        "@type": "Place",
+        "name": "UTCP University Town Creative Park Cluster (Shenzhen University Town Creative Park, Liuxian Culture Park)",
+        "address": "No. 4227, Xilihu Road, Xili Subdistrict, Nanshan District",
+        "description": "Operator: Shenzhen University Town Creative Park Investment Management Co., Ltd. | Level: Provincial-level + Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Shekou Coastal Cultural and Creative Industry Belt",
+      "item": {
+        "@type": "Place",
+        "name": "Shekou Coastal Cultural and Creative Industry Belt",
+        "address": "Xinghua Road, Shekou, Nanshan District",
+        "description": "Operator: China Merchants Shekou Industrial Zone Holdings Co., Ltd. | Level: Provincial-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Western International Jewelry City (Baolifang) Cultural and Creative Park",
+      "item": {
+        "@type": "Place",
+        "name": "Western International Jewelry City (Baolifang) Cultural and Creative Park",
+        "address": "No. 198, Xin'an 4th Road, Bao'an District",
+        "description": "Operator: Shenzhen Western International Jewelry City Co., Ltd. | Level: Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "F518 Creative Park",
+      "item": {
+        "@type": "Place",
+        "name": "F518 Creative Park",
+        "address": "No. 1065, Baoyuan Road, Xixiang Subdistrict, Bao'an District",
+        "description": "Operator: Shenzhen Creative Investment Group Co., Ltd. | Level: Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Dingjunshan Film Technology Industry Park",
+      "item": {
+        "@type": "Place",
+        "name": "Dingjunshan Film Technology Industry Park",
+        "address": "Chentian R&D Building, No. 50, Baotian 1st Road, Chentian Community, Xixiang Subdistrict, Bao'an District",
+        "description": "Operator: Dingjunshan Cultural Industry Development (Shenzhen) Co., Ltd. | Level: Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Shenzhen Dashijie International Film, Television and Sports Industry Park",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Dashijie International Film, Television and Sports Industry Park",
+        "address": "No. 19, Gonghe Industrial Road, Xixiang Subdistrict, Bao'an District",
+        "description": "Operator: Shenzhen Dashijie Cultural Industry Investment Management Co., Ltd. | Level: Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Shenzhen Dingjunshan Digital Film Culture and Technology Creative Park",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Dingjunshan Digital Film Culture and Technology Creative Park",
+        "address": "Building 36, Chentian Industrial Zone, Baotian 1st Road, Xixiang Subdistrict, Bao'an District",
+        "description": "Operator: Shenzhen Zhenjunshan Culture & Technology Investment Co., Ltd. | Level: Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Shenzhen Xinqiao Film and Television Industry Base",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Xinqiao Film and Television Industry Base",
+        "address": "No. 40, Qiaotou North Road, Shaqiye Community, Xinqiao Subdistrict, Bao'an District",
+        "description": "Operator: Shenzhen Jinshu Ancient Market Operation Management Co., Ltd. | Level: Municipal-level"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Songgang Amber Culture Industry Park",
+      "item": {
+        "@type": "Place",
+        "name": "Songgang Amber Culture Industry Park",
+        "address": "No. 1, Songrui Road, Hongxing Village, Songgang Subdistrict, Bao'an District",
+        "description": "Operator: Shenzhen Songgang Amber Trading Market Co., Ltd. | Level: Municipal-level"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/whl/whcyyqlyb/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/whl/whcyyqlyb/index.html",
+  "documentTitle": "市级文化产业园区一览表",
+  "documentTitleEn": "List of Municipal-Level Cultural Industry Parks in Shenzhen",
+  "alternateName": "市级文化产业园区一览表",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. The official directory page (2025-03-14) is a paged table; this record covers the 20 entries on page 1. Please refer to the official page for the complete list."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"市级文化产业园区一览表\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/whl/whcyyqlyb/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wtl.sz.gov.cn/ggfw/whl/whcyyqlyb/index.html",
+      "name": "市级文化产业园区一览表"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/cultural-industry-parks-shenzhen.jsonld",
+      "name": "List of Municipal-Level Cultural Industry Parks in Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

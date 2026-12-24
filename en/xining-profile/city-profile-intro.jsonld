@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xining-profile:city-profile-intro",
+  "name": "Xining Overview",
+  "alternateName": "西宁市情概况",
+  "description": "Relying on the construction of a demonstration city for an integrated source-grid-load-storage new power system, Xining has built the province's first virtual power plant, launched the construction of a zero-carbon park, and is accelerating a 6 MW solar-storage-charging smart microgrid and new energy storage infrastructure. Xining persists in high-level investment attraction, with municipal Party committee and government leaders taking the lead, compiling an industrial chain development map and a list of key enterprises, setting up 9 investment task forces, contacting more than 100 enterprises, planning and reserving 72 projects, with planned investment exceeding 100 hundred-million yuan.",
+  "text": [
+    "Relying on the construction of a demonstration city for an integrated source-grid-load-storage new power system, Xining has built the province's first virtual power plant, launched the construction of a zero-carbon park, and is accelerating the development of a 6 MW solar-storage-charging smart microgrid and new energy storage infrastructure.",
+    "Xining has persisted in high-level investment attraction, with the leading officials of the municipal Party committee and municipal government taking the lead, compiling an industrial chain development map and a list of key investment-attracting enterprises, setting up 9 investment task forces, contacting more than 100 enterprises, planning and reserving 72 projects, with planned investment exceeding 100 hundred-million yuan."
+  ],
+  "datePublished": "2025-02-11",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.xining.gov.cn/szf/xwfbh/202502/t20250211_212807.html",
+  "sourceEn": "https://www.xining.gov.cn/szf/xwfbh/202502/t20250211_212807.html",
+  "isBasedOn": "https://www.xining.gov.cn/szf/xwfbh/202502/t20250211_212807.html",
+  "documentTitle": "西宁市绿色算力产业招商引资、 人才引进和服务保障新闻发布会召开_ 西宁市人民政府",
+  "documentTitleEn": "Press Conference on Investment Promotion, Talent Introduction and Service Guarantee for Xining's Green Computing Power Industry Held",
+  "documentIssuers": [
+    "西宁市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西宁市人民政府（《西宁市绿色算力产业招商引资、 人才引进和服务保障新闻发布会召开_ 西宁市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xining.gov.cn/szf/xwfbh/202502/t20250211_212807.html",
+      "name": "西宁市绿色算力产业招商引资、 人才引进和服务保障新闻发布会召开_ 西宁市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xining-profile/city-profile-intro.jsonld",
+      "name": "Xining Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

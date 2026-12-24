@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:nanjing-tourism:festivals-events",
+  "name": "南京节庆活动",
+  "alternateName": "Nanjing Festivals and Events",
+  "description": "南京市政府网2025年12月报道，2025年南京冬季文旅产品发布会推出贯穿元旦、春节假期的超百场冬季文旅活动。江苏园博园内35万发烟花点亮夜空，牛首山文化旅游区2026架无人机开启“时光之门”；第40届中国·秦淮灯会邀约游客共赴璀璨之约，万千花灯点亮金陵夜色。",
+  "text": [
+    "12月23日，“乐游南京·冬日来金陵，温度刚刚好”2025年南京冬季文旅产品发布会举办，发布“观灯、祈福、赏梅、泡温泉”南京特色冬季文旅产品，推出贯穿元旦、春节假期的超百场冬季文旅活动，以多元促销政策与消费场景创新，激活冬季文旅消费市场。",
+    "江苏园博园内35万发烟花点亮夜空迎新“仪式感”拉满；牛首山文化旅游区2026架无人机开启“时光之门”；银杏湖乐园内“鎏金花千树”原创烟花表演华东首秀；栖霞山景区内千盏“福灯”点亮明镜湖……即将到来的元旦假期，25项重点迎新年活动，让辞旧迎新的仪式感拉满。"
+  ],
+  "datePublished": "2025-12-24",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nanjing.gov.cn/msxx/202512/t20251224_5749818.html",
+  "sourceEn": "https://www.nanjing.gov.cn/msxx/202512/t20251224_5749818.html",
+  "isBasedOn": "https://www.nanjing.gov.cn/msxx/202512/t20251224_5749818.html",
+  "documentTitle": "2025年南京冬季文旅产品发布：万千花灯夜金陵，“冰天雪地”狂欢季……",
+  "documentTitleEn": "Nanjing Winter Culture and Tourism Products Launch 2025",
+  "documentIssuers": [
+    "南京市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南京市人民政府（《2025年南京冬季文旅产品发布：万千花灯夜金陵，“冰天雪地”狂欢季……》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nanjing.gov.cn/msxx/202512/t20251224_5749818.html",
+      "name": "2025年南京冬季文旅产品发布：万千花灯夜金陵，“冰天雪地”狂欢季……"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/nanjing-tourism/festivals-events.jsonld",
+      "name": "南京节庆活动"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

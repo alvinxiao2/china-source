@@ -1,0 +1,220 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:luohu-government-services-and-data-administration",
+  "name": "Government Services and Data Administration Bureau of Luohu District, Shenzhen",
+  "alternateName": "深圳市罗湖区政务服务和数据管理局",
+  "description": "The Government Services and Data Administration Bureau of Luohu District,Shenzhen is a working department of the Luohu District Government. It coordinates the district’s government-services system and reform,the reform of administrative examination and approval and the standardised management of government-service items,manages government data (collection,management,analysis,application and sharing/opening),and is responsible for the district’s data-element market.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Government Services and Data Administration Bureau of Luohu District, Shenzhen",
+    "telephone": "0755-88161562",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "25/F, Luohu Administration Centre Building, Wenjin Middle Road, Luohu District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "25/F, Luohu Administration Centre Building, Wenjin Middle Road, Luohu District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "Monday to Friday 9:00-12:00 and 14:00-18:00 (except public holidays)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Contact",
+      "value": "0755-88161562"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Enquiry and complaint channels",
+      "value": "0755-25666499 (hall enquiries); 0755-25666753 (complaints); e-mail lh_zsj@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Leadership",
+      "value": "Zeng Dehuai (Party Secretary and Director), Li Bo (Party Leadership Group member, Deputy Director and third-level researcher), Zhou Wengan (Deputy Director), Li Jing (Party Leadership Group member and Director of the District Smart City Construction Centre), Chai Zhihua and Luo Qing (fourth-level researchers)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Main functions",
+      "value": "Coordinate the government-services system and its reform; advance administrative examination-and-approval reform and the convenience of approval services; collect, manage, analyse, apply, share and open government data; administer the data-element market; plan the digital government and smart city and its standards; supervise and assess the performance of government services and government data management"
+    }
+  ],
+  "source": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12631/post_12631696.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12631/post_12631696.html",
+  "documentTitle": "Organisation Overview of the Government Services and Data Administration Bureau of Luohu District",
+  "documentTitleEn": "Organisation Overview of the Government Services and Data Administration Bureau of Luohu District",
+  "documentIssuers": [
+    "Government Services and Data Administration Bureau of Luohu District, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Government Services and Data Administration Bureau of Luohu District, Shenzhen (\"Organisation Overview of the Government Services and Data Administration Bureau of Luohu District\", https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12631/post_12631696.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official original text.",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Basic Catalogue of Proactive Disclosure of the Government Services and Data Administration Bureau of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/13/13003/post_13003148.html",
+      "datePublished": "2026-09-29"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Public Notice of the Self-Procurement Result for the Security Assessment Service of the Public Data Resource Operation Project of Luohu District in 2026",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/13/13001/post_13001619.html",
+      "datePublished": "2026-09-28"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Announcement of the Government Services and Data Administration Bureau of Luohu District, Shenzhen, on the Result of the Solicitation of Service Providers of Electronic Seal Digital Certificates for Commercial Entities in Luohu District in 2026",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12995/post_12995062.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Announcement of the Self-Procurement Result for the Operation and Maintenance Service of the Smart Queue and Number-Calling System and the Window \"Good/Bad Review\" Evaluation System of Luohu District in 2026",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12993/post_12993530.html",
+      "datePublished": "2026-09-21"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Announcement of Self-Procurement for the Security Assessment Service of the Public Data Resource Operation Project of Luohu District in 2026",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12990/post_12990561.html",
+      "datePublished": "2026-09-20"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Announcement of the Procurement Result for the Rental and Maintenance Management Service of Green Plants of the Government Services Center of Luohu District in 2026",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12990/post_12990569.html",
+      "datePublished": "2026-09-20"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Public Notice of the Self-Procurement Result for the Deepening Service Project of the \"Hao Yi Ban\" Government Services Application of Luohu District in 2026",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12991/post_12991795.html",
+      "datePublished": "2026-09-20"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Public Notice of the Self-Procurement Result for the Security Management Equipment Procurement Project for the Authorised Operation of Public Data Resources of Luohu District",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12988/post_12988443.html",
+      "datePublished": "2026-09-18"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Procurement Announcement for the Pre-Archiving Transformation Project of Electronic Documents of Luohu District",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12983/post_12983668.html",
+      "datePublished": "2026-09-16"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Announcement of Self-Procurement for the Scheme and Budget Preparation Service of the First-Level Platform Operation Service Project of the Digital Government of Luohu District in 2026",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12984/post_12984370.html",
+      "datePublished": "2026-09-16"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Announcement of Self-Procurement for the Operation and Maintenance Service Project of the Smart Queue and Number-Calling System and the Window \"Good/Bad Review\" Evaluation System of Luohu District in 2026",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12981/post_12981228.html",
+      "datePublished": "2026-09-15"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Announcement of Self-Procurement for the Deepening Service Project of the \"Hao Yi Ban\" Government Services Application of Luohu District in 2026",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12981/post_12981325.html",
+      "datePublished": "2026-09-15"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Announcement of Self-Procurement for the Security Management Equipment Procurement Project for the Authorised Operation of Public Data Resources of Luohu District",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12979/post_12979717.html",
+      "datePublished": "2026-09-14"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Notice of the Government Services and Data Administration Bureau of Luohu District, Shenzhen, on Soliciting Service Providers of Electronic Seal Digital Certificates for Commercial Entities in Luohu District in 2026",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12980/post_12980168.html",
+      "datePublished": "2026-09-14"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Announcement of Self-Procurement for the Rental and Maintenance Management Service of Green Plants of the Government Services Center of Luohu District in 2026",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12972/post_12972251.html",
+      "datePublished": "2026-09-08"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Guiding Opinions of the Ministry of Industry and Information Technology, the Office of the Central Cyberspace Affairs Commission, the National Development and Reform Commission and the National Data Administration on Promoting the High-Quality Development of Internet Fundamental Resources",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12968/post_12968100.html",
+      "datePublished": "2026-09-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Interpretation of the Guiding Opinions on Promoting the High-Quality Development of Internet Fundamental Resources",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12968/post_12968112.html",
+      "datePublished": "2026-09-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Clarification Announcement on the Final Accounts Preparation Service for the AI Vision Capability Enhancement Project of the Smart City Construction Center of Luohu District (Project No. LHZC2026080086)",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12963/post_12963471.html",
+      "datePublished": "2026-09-02"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Public Notice of the Self-Procurement Result for the Full-Process Investment Promotion System and Enterprise Risk Monitoring and Early-Warning Information System Project of Luohu District",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12953/post_12953415.html",
+      "datePublished": "2026-08-25"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Procurement Announcement for the Third-Party Evaluation Service of the Phase II Project of the Business Management System of the Fiscal Investment Review Center of Luohu District",
+      "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12936/post_12936970.html",
+      "datePublished": "2026-08-14"
+    }
+  ],
+  "notes": [
+    "Organisational name, office address, office hours, enquiry and complaint channels, functions and leadership are taken verbatim from the bureau’s official organisation-overview and leadership pages."
+  ],
+  "url": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12631/post_12631696.html",
+  "isBasedOn": "https://www.szlh.gov.cn/lhqzwfwhsjglj/gkmlpt/content/12/12631/post_12631696.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:taiyuan-tourism:scenic-representative",
+  "name": "太原代表性景区与遗产",
+  "alternateName": "Taiyuan Representative Scenic Spots and Heritage",
+  "description": "太原出台非遗专项保护办法，国家级非遗实行“一项一策”，推动非遗全面进景区，打造非遗主题旅游线路，高标准推进国家级文化生态保护区建设。同时持续修复府城历史肌理、完善东西山配套设施，指导各县（市、区）分类发展乡村旅游、红色旅游等不同业态，推动传统景区提档、新兴景区深耕，形成梯度发展格局。",
+  "text": [
+    "一是遗产保护利用布局。出台非遗专项保护办法，国家级非遗实行 “ 一项一策 ” ，推动非遗全面进景区，打造非遗主题旅游线路。高标准推进国家级文化生态保护区建设，让千年文化遗产可观赏、可体验、可消费。",
+    "二是全域旅游空间布局。持续修复府城历史肌理、完善东西山配套设施，指导各县（市、区）分类发展乡村旅游、红色旅游等不同业态，推动传统景区提档、新兴景区深耕，形成梯度发展格局。"
+  ],
+  "datePublished": "2026-08-07",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.taiyuan.gov.cn/szfxwbxwfbh/20260807/30323503.html",
+  "sourceEn": "https://www.taiyuan.gov.cn/szfxwbxwfbh/20260807/30323503.html",
+  "isBasedOn": "https://www.taiyuan.gov.cn/szfxwbxwfbh/20260807/30323503.html",
+  "documentTitle": "建设国内外重要文化旅游目的地、国际知名旅游热点门户城市！太原文旅奋力书写“十五五”发展新篇章",
+  "documentTitleEn": "Building an Important Domestic and International Cultural Tourism Destination and an Internationally Renowned Tourism Portal City: Taiyuan Culture and Tourism Writes a New Chapter in the 15th Five-Year Plan",
+  "documentIssuers": [
+    "太原市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：太原市人民政府（《建设国内外重要文化旅游目的地、国际知名旅游热点门户城市！太原文旅奋力书写“十五五”发展新篇章》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.taiyuan.gov.cn/szfxwbxwfbh/20260807/30323503.html",
+      "name": "建设国内外重要文化旅游目的地、国际知名旅游热点门户城市！太原文旅奋力书写“十五五”发展新篇章"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/taiyuan-tourism/scenic-representative.jsonld",
+      "name": "太原代表性景区与遗产"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

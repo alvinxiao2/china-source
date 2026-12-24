@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:hainan-massacres-list",
+  "name": "侵华日军在海南制造的惨案名录（部分）",
+  "description": "抗日战争纪念网《日寇暴行录：1939年2月—1945年8月日军在海南省的暴行(6)》一文所列日军在海南制造的惨案，按该文小标题逐案收录，共 6 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是海南岛的完整统计。",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "琼东县东山园、高林两村惨案",
+      "item": {
+        "@type": "Event",
+        "name": "琼东县东山园、高林两村惨案",
+        "startDate": "1941年12月冬至",
+        "location": {
+          "@type": "Place",
+          "name": "广东省琼东县先亮乡（今海南省琼海市）"
+        },
+        "description": "日军从被捕杀的交通员陈必华身上搜到两村缴交公粮的村民名单，又逢青抗会成员刘泽义、陈明忠投日，遂定下屠杀两村的阴谋，事先在塔洋据点扣留两村12个村民，并假意让保长陈义文劝村民回村。1941年12月冬至黎明前，塔洋据点日军与伪维持会兵丁由叛徒引路扑向东山园和高林两村，将47个老少村民推进陈德贵、陈志熙两家屋内，堆上木柴稻草、泼汽油点火，47人无一幸免；据点扣押的12人也被杀害，两村被焚成灰烬。正月初五日军再袭两村，上次死里逃生躲在村旁草棚的5个村民又被刺刀杀死。两村80多人仅存19人，13户无一人存活。",
+        "casualties": "47人被烧死，12人被杀，5人后被刺死；两村80多人仅存19人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "日军屠杀虐待屯昌县羊角岭矿工的暴行",
+      "item": {
+        "@type": "Event",
+        "name": "日军屠杀虐待屯昌县羊角岭矿工的暴行",
+        "startDate": "1942年-1945年7月",
+        "location": {
+          "@type": "Place",
+          "name": "广东省屯昌县羊角岭"
+        },
+        "description": "1942年初日军修筑羊角岭至黄岭、南坤公路时发现水晶矿，由三菱矿业株式会社探测后开采。1942年至1945年7月的3年间，日军开采并运往日本的矿石有148.4吨；采矿期间屯昌县被杀、打、服苦役和工伤死亡的矿工有1600多人，3年共征矿工2000多人，死亡人数高达80%。矿工住无墙茅草房、四周架铁丝刺网，每日两餐饭团咸鱼，露天挖矿12小时，逃跑被抓回者被绑在木桩上当作活靶射击。",
+        "casualties": "矿工死亡1600多人（3年征工2000多人，死亡率80%）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "汀迈县美伦惨案",
+      "item": {
+        "@type": "Event",
+        "name": "汀迈县美伦惨案",
+        "startDate": "1942年3月下旬",
+        "location": {
+          "@type": "Place",
+          "name": "广东省汀迈县美伦村（今美亭乡雅新村）"
+        },
+        "description": "1942年3月下旬，日军在汀迈县调集2000多士兵大举“扫荡”。一天日军包围美伦村，逼村民集中到村中一间石砌墙大房，逐户搜查，将想逃跑者用刺刀挑杀、剜心，把婴儿抛向高空落在刺刀上，将个别村民放进榨甘蔗的石磨挤压成肉浆。其他130多个村民被赶进大房后，日军封门、堆柴、泼汽油点火，整座房子被火海吞噬，随后烧毁整个村庄。同日日军还烧杀群苍、雅头、雅颂、雅南、新村和美中等村，杀死30多人。",
+        "casualties": "130多个村民被烧死；附近村庄另被杀死30多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "琼中县岭门惨案",
+      "item": {
+        "@type": "Event",
+        "name": "琼中县岭门惨案",
+        "startDate": "1942年3月",
+        "location": {
+          "@type": "Place",
+          "name": "广东省琼中县岭门墟（今海南省琼中县）"
+        },
+        "description": "1942年3月岭门墟连日遭日机轰炸，炸死居民20多人、炸伤50多人。一日12架日机来袭，一架因油箱爆炸坠地，日军搜寻飞行员未获即行报复：当天下午4时驻三脚岭据点日军100多人扑向岭门，途经鸡菊村枪杀村民100多人、奸淫村妇30多人；在矮界园将抓来的18名村民逐一砍死推入火堆，村民陈钦祝拼死逃脱。就在这一天，岭门地区被日军屠杀的村民达300多人。1943年日军在附近强征1000多民工修据点，曾一次将100多名百姓砍杀推入土坑并用机枪扫射。1942年至日本投降时的4年内，日军在岭门地区共残杀无辜村民400多人。",
+        "casualties": "一天内屠杀300多人；1942年至1945年共残杀400多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "屯昌县乌坡惨案",
+      "item": {
+        "@type": "Event",
+        "name": "屯昌县乌坡惨案",
+        "startDate": "1943年10月中旬",
+        "location": {
+          "@type": "Place",
+          "name": "广东省屯昌县乌坡墟村仔村（今海南省屯昌县）"
+        },
+        "description": "1942年夏日军12架飞机轰炸扫射乌坡墟，200多间商店的小镇被夷为平地，随后侵占乌坡地区。1943年10月中旬，伪军王升林等4人到村仔村抢劫被伏击，王被打死；次日日军从南吕据点调100多人配合伪军“扫荡”村仔、南东、从良等村，村仔村损失最大：村民虞崇龄等3位年老病残的老妇被刺刀刺死，虞高銮的妻子王氏被日军用木棍活活夹死，村民还被罚做15天苦工。村仔村在这年冬季又因寒冷饥饿死去25人。",
+        "casualties": "3名老妇被刺死、1名妇女被夹死；村仔村当年冬季死去25人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "文昌县文北大惨案",
+      "item": {
+        "@type": "Event",
+        "name": "文昌县文北大惨案",
+        "startDate": "1942年11月初",
+        "location": {
+          "@type": "Place",
+          "name": "广东省文昌县东北平原（东阁乡、罗豆乡、宝芳乡）"
+        },
+        "description": "1942年9、10月间，日军在文昌东北平原以“拉网捕鱼”“篦子捕蚤”战术反复“扫荡”。11月初在东阁乡“拉网”，流坑、流翠等村庄300多人逃避不及被驱赶到坡地集中，日军四周架机枪逼问共产党干部，无人作声即开枪扫射，瞬间300多人全倒在血泊中，并对倒地者逐个补枪补刀。另一天在罗豆乡秀田村将100多村民关进两座砖瓦房堆柴泼汽油，10多名青年撞门逃生，其余葬身火海。日军文北大“扫荡”，杀害无辜村民3700多人，烧毁砖瓦结构房屋7000多间。",
+        "casualties": "300多人被机枪扫射；文北大“扫荡”共杀害3700多人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-678-149319.html",
+  "datePublished": "2025-10-28",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-678-149319.html",
+  "documentTitle": "日寇暴行录：1939年2月—1945年8月日军在海南省的暴行(6)",
+  "documentTitleEn": "Record of Japanese Atrocities in Hainan Province, February 1939 - August 1945 (Part 6)",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本件取自《侵华日军暴行总录》海南部分第(6)篇，按该篇小标题逐案收录 6 条；同系列另有第(1)—(5)、(7)、(8)篇，不在本件内，故本件不是海南全省惨案的完整统计。",
+    "篇首“琼东县东山园、高林两村”一段无小标题，但给出时间（1941年12月冬至）、地点与死难数，单独立条。",
+    "数字与表述照源文串写，未换算、未合计；“两村80多人仅存19人”“3年共征矿工2000多人，死亡人数高达80%”等原始口径均原样保留，未据此推算总数。",
+    "源文用“汀迈县”（今儋州一带旧称），地名照录未改。"
+  ],
+  "evidence": [
+    {
+      "anchor": "47人无一幸免。据点里扣押的12人也被杀害"
+    },
+    {
+      "anchor": "采矿期间屯昌县被杀、打、服苦役和工伤死亡的矿工有1600多人"
+    },
+    {
+      "anchor": "其他130多个村民全被吓呆了"
+    },
+    {
+      "anchor": "就在这一天，岭门地区被日军屠杀的村民达300多人"
+    },
+    {
+      "anchor": "1942年至日本投降时的4年内，日军在岭门地区共残杀无辜村民400多人"
+    },
+    {
+      "anchor": "村民虞崇龄等3位年老病残的老妇，被刺刀刺死"
+    },
+    {
+      "anchor": "瞬间，300多人全倒在血泊中"
+    },
+    {
+      "anchor": "日军文北大“扫荡”，杀害无辜村民3700多人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《日寇暴行录：1939年2月—1945年8月日军在海南省的暴行(6)》（2025-10-28）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-678-149319.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-678-149319.html",
+      "name": "日寇暴行录：1939年2月—1945年8月日军在海南省的暴行(6)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/hainan-massacres-list.jsonld",
+      "name": "侵华日军在海南制造的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

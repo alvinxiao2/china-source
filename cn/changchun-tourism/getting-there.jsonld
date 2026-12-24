@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:changchun-tourism:getting-there",
+  "name": "长春交通抵达",
+  "alternateName": "Changchun Transport and Access",
+  "description": "据长春市统计局2024年统计公报，全年旅客运输量3143.64万人，增长12.7%；民航完成旅客发送量882.50万人，增长13.4%，旅客吞吐量1760.75万人，增长13.7%；全年公路货物运输总量20859.9万吨。",
+  "text": [
+    "全年旅客运输量3143.64万人，增长12.7%；旅客运输周转量18.10亿人公里，增长5.0%。",
+    "民航完成旅客发送量882.50万人，增长13.4%；旅客吞吐量1760.75万人，增长13.7%。"
+  ],
+  "datePublished": "2025-06-30",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://tjj.changchun.gov.cn/tjgb/202506/t20250630_3412131.html",
+  "sourceEn": "http://tjj.changchun.gov.cn/tjgb/202506/t20250630_3412131.html",
+  "isBasedOn": "http://tjj.changchun.gov.cn/tjgb/202506/t20250630_3412131.html",
+  "documentTitle": "长春市2024年国民经济和社会发展统计公报（交通）",
+  "documentTitleEn": "Changchun 2024 Statistical Communique (Transport section)",
+  "documentIssuers": [
+    "长春市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：长春市统计局（《长春市2024年国民经济和社会发展统计公报（交通）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://tjj.changchun.gov.cn/tjgb/202506/t20250630_3412131.html",
+      "name": "长春市2024年国民经济和社会发展统计公报（交通）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/changchun-tourism/getting-there.jsonld",
+      "name": "长春交通抵达"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

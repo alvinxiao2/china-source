@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-life:sms-service-regulation-illustrated",
+  "name": "Understand the Revised Provisions on the Administration of Short Message Communication Services in One Graphic",
+  "alternateName": "一图读懂《通信短信息服务管理规定（修订）》",
+  "description": "\"Understand the Revised Provisions on the Administration of Short Message Communication Services in One Graphic,\" published by the Information and Communication Administration Bureau of the Ministry of Industry and Information Technology. Source page publication time:2026-03-27 17:48;source:Information and Communication Administration Bureau;section:Ministry of Industry and Information Technology > Departmental Bureaus > Information and Communication Administration Bureau > Market Administration.",
+  "source": "https://wap.miit.gov.cn/jgsj/xgj/scgl/art/2026/art_ce40cd647993423a8aa20e709ab63e13.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://wap.miit.gov.cn/jgsj/xgj/scgl/art/2026/art_ce40cd647993423a8aa20e709ab63e13.html",
+  "documentTitle": "一图读懂《通信短信息服务管理规定（修订）》",
+  "documentTitleEn": "Understand the Revised Provisions on the Administration of Short Message Communication Services in One Graphic",
+  "documentIssuers": [
+    "Information and Communication Administration Bureau, Ministry of Industry and Information Technology"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Information and Communication Administration Bureau, Ministry of Industry and Information Technology (\"Understand the Revised Provisions on the Administration of Short Message Communication Services in One Graphic\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "2026-03-27 17",
+      "anchor": "2026-03-27 17"
+    },
+    {
+      "fact": "工业和信息化部 > 机关司局 > 信息通信管理局 > 市",
+      "anchor": "工业和信息化部 > 机关司局 > 信息通信管理局 > 市场管理"
+    }
+  ],
+  "notes": [
+    "自译（无官方英文版）",
+    "The body of the source page is an infographic (\"One Graphic to Understand\"); the page text contains only the title, publication information and section navigation, and the text inside the graphic is not present in the page text (not found).",
+    "Publication time 2026-03-27 17:48 and source “Information and Communication Administration Bureau” (verbatim)."
+  ],
+  "isBasedOn": "https://wap.miit.gov.cn/jgsj/xgj/scgl/art/2026/art_ce40cd647993423a8aa20e709ab63e13.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wap.miit.gov.cn/jgsj/xgj/scgl/art/2026/art_ce40cd647993423a8aa20e709ab63e13.html",
+      "name": "一图读懂《通信短信息服务管理规定（修订）》"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-life/sms-service-regulation-illustrated.jsonld",
+      "name": "Understand the Revised Provisions on the Administration of Short Message Communication Services in One Graphic"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

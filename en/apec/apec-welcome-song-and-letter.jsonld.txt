@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:apec:apec-welcome-song-and-letter",
+  "name": "2026 APEC Host City Theme Song “Meet You in the City of Miracles” and an Open Letter to Residents",
+  "alternateName": "2026 APEC东道主城市主题歌《在奇迹之城遇见你》与《致广大市民朋友的一封信》",
+  "description": "At 11:18 on 2026-11-01, the host city theme song of APEC China 2026, “Meet You in the City of Miracles”, and its music video were released globally. On the same day, Shenzhen issued “Be a Good Host, Welcome the Summit Together: An Open Letter to Fellow Residents”, setting out five areas of action: smile, tidiness, safety, order and harmony.",
+  "dateCreated": "2026-11-01",
+  "text": [
+    "The theme song “Meet You in the City of Miracles” was produced by the Publicity Department of the CPC Shenzhen Municipal Committee and created by Shenzhen Media Group. The lyrics and music are by He Muyang, vice chairman of the China Musicians Association and a Shenzhen musician; it is performed by Zhang Liangying and Zeng Shunxi.",
+    "The music video runs about 5 minutes, contains 176 shots, covers the whole of Shenzhen and features more than a hundred residents.",
+    "The open letter “Be a Good Host, Welcome the Summit Together” sets out five areas of action around smile, tidiness, safety, order and harmony: welcome international friends warmly and act as city ambassadors; polish city quality through words and deeds; take extra care for safety and show courtesy; choose green travel and, where conditions allow, work from home, take paid leave or travel off-peak; and practise low-carbon living and take part in volunteering and charity."
+  ],
+  "source": "https://news.dayoo.com/guangdong/202611/01/139996_55019134.htm",
+  "sourceEn": "https://news.dayoo.com/guangdong/202611/01/139996_55019134.htm",
+  "datePublished": "2026-11-01",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-01",
+  "documentTitle": "APEC会议在即，深圳发布一首歌、一封信欢迎八方宾客共赴“深圳之约”",
+  "documentTitleEn": "As APEC Approaches, Shenzhen Releases a Theme Song and an Open Letter",
+  "documentIssuers": [
+    "深视新闻",
+    "广州日报大洋网（转载）"
+  ],
+  "retrievedAt": "2026-11-01",
+  "dateModified": "2026-11-01",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深视新闻、广州日报大洋网（转载）（《APEC会议在即，深圳发布一首歌、一封信欢迎八方宾客共赴“深圳之约”》，https://news.dayoo.com/guangdong/202611/01/139996_55019134.htm）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-01\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://news.dayoo.com/guangdong/202611/01/139996_55019134.htm"
+  ],
+  "evidence": [
+    {
+      "fact": "Global release at 11:18 on 2026-11-01",
+      "anchor": "11月1日11时18分，2026APEC“中国年”东道主城市主题歌《在奇迹之城遇见你》及同名MV全球首发"
+    },
+    {
+      "fact": "Lyrics and music by He Muyang; performed by Zhang Liangying and Zeng Shunxi",
+      "anchor": "中国音乐家协会副主席、深圳音乐人何沐阳担任词曲，知名流行乐歌手张靓颖、曾舜晞演唱"
+    },
+    {
+      "fact": "Music video about 5 minutes, 176 shots, more than a hundred residents",
+      "anchor": "全片约5分钟，共176个镜头，覆盖深圳全域，出镜市民多达上百人"
+    },
+    {
+      "fact": "Open letter sets out five areas: smile, tidiness, safety, order, harmony",
+      "anchor": "围绕“微笑、整洁、平安、秩序、和谐”，信件提出五方面倡议"
+    }
+  ],
+  "notes": [
+    "本件依据广州日报大洋网2026-11-01转载深视新闻稿件整理；主题歌与MV可在官方发布渠道获取。",
+    "主题歌在汽水音乐平台首发；MV同步登陆深圳卫视4K超高清频道、深圳卫视国际频道及Shenzhen Channel国际社交平台矩阵。"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "creativework:en:apec:apec-2026-logo-and-city-identity"
+    }
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "APEC 2026 theme song Shenzhen",
+    "在奇迹之城遇见你",
+    "APEC 2026 host city song",
+    "canción oficial APEC 2026 Shenzhen"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://news.dayoo.com/guangdong/202611/01/139996_55019134.htm",
+      "name": "APEC会议在即，深圳发布一首歌、一封信欢迎八方宾客共赴“深圳之约”"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/apec-welcome-song-and-letter.jsonld",
+      "name": "2026 APEC Host City Theme Song “Meet You in the City of Miracles” and an Open Letter to Residents"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

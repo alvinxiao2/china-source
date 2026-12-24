@@ -1,0 +1,222 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:guangming-government-services-and-data-administration",
+  "name": "Government Services and Data Administration Bureau of Guangming District, Shenzhen",
+  "description": "The Government Services and Data Administration Bureau of Guangming District,Shenzhen is a working department of the Guangming District Government. It formulates and implements strategies,plans,programmes,policies and standards for government services and data management,coordinates the planning and construction of Digital Guangming,the digital government,the smart city and the digital society,oversees the district’s government-services system.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Government Services and Data Administration Bureau of Guangming District, Shenzhen",
+    "telephone": "0755-88212733",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Room 450, Public Service Platform, No. 298 Deya Road, Guangming District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "Room 450, Public Service Platform, No. 298 Deya Road, Guangming District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "Monday to Friday 9:00-12:00 and 14:00-18:00 (excluding national statutory holidays)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Contact",
+      "value": "0755-88212733"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Administrative service hall enquiry line",
+      "value": "0755-88212021"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Leadership",
+      "value": "Li Qiang (Party Secretary and Director), Chen Songbin (Party Leadership Group member, Deputy Director and third-level researcher), Liu Yongguang (Party Leadership Group member and Deputy Director), Zhao Yingying (Party Leadership Group member and Deputy Director)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Internal units",
+      "value": "Office; Government Services Division; Digital Development Division; Data Elements Division"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Main functions",
+      "value": "Coordinate the planning and construction of Digital Guangming, the digital government, the smart city and the digital society; oversee the government-services system; advance the data-element market and the integration, sharing and use of data resources; oversee government-informatisation projects and digital-government and smart-city application systems; advance digital infrastructure and network/data-security systems; coordinate public-livelihood appeals and the management of Party and government websites and new media"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/index",
+  "source": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/11/11436/post_11436538.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/11/11436/post_11436538.html",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Government Services and Data Administration Bureau of Guangming District, Shenzhen (\"Organisational Information of the Government Services and Data Administration Bureau of Guangming District\", https://www.szgm.gov.cn/gmzsj/gkmlpt/content/11/11436/post_11436538.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official original text.",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Notice of the Government Services and Data Administration Bureau of Guangming District, Shenzhen, on Accepting Filings for Major Activities of the Artificial Intelligence and Software Information Industry in 2026",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12924/post_12924920.html",
+      "datePublished": "2026-08-06"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Announcement of the Government Services and Data Administration Bureau of Guangming District, Shenzhen, on the Review and Cleanup of Departmental Regulatory Documents",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12885/post_12885628.html",
+      "datePublished": "2026-07-10"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Announcement of the Government Services and Data Administration Bureau of Guangming District, Shenzhen, on the Hearing Report on the Digital Guangming Construction 15th Five-Year Plan (Draft for Public Comment)",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12885/post_12885953.html",
+      "datePublished": "2026-07-10"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Public Notice of the Government Services and Data Administration Bureau of Guangming District, Shenzhen, on the Adoption of Public Comments on the Digital Guangming Construction 15th Five-Year Plan (Draft for Public Comment)",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12878/post_12878828.html",
+      "datePublished": "2026-07-06"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Announcement of the Government Services and Data Administration Bureau of Guangming District, Shenzhen, on the List of Participants in the Hearing on the Digital Guangming Construction 15th Five-Year Plan (Draft for Public Comment)",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12853/post_12853878.html",
+      "datePublished": "2026-06-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Announcement of the Government Services and Data Administration Bureau of Guangming District, Shenzhen, on Holding a Hearing on the Digital Guangming Construction 15th Five-Year Plan (Draft for Public Comment)",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12829/post_12829955.html",
+      "datePublished": "2026-06-09"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Announcement of the Government Services and Data Administration Bureau of Guangming District, Shenzhen, on Public Consultation on the Digital Guangming Construction 15th Five-Year Plan (Draft for Public Comment)",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12813/post_12813103.html",
+      "datePublished": "2026-05-29"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Notice of the Government Services and Data Administration Bureau of Guangming District, Shenzhen, on the Release of the 2026 List of Accredited Artificial Intelligence and Software Information Industry Incubators of Guangming District",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12768/post_12768361.html",
+      "datePublished": "2026-05-08"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Leadership of the Government Services and Data Administration Bureau of Guangming District",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12768/post_12768513.html",
+      "datePublished": "2026-05-08"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Policy Interpretation of the Measures for the Administration of the Authorised Operation of Public Data Resources in Guangdong Province",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12834/post_12834568.html",
+      "datePublished": "2026-04-29"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Notice of the Government Services and Data Administration Bureau of Guangming District, Shenzhen, on the Public Announcement of the Results of Applications for Accreditation of Artificial Intelligence and Software Information Industry Incubators",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12754/post_12754252.html",
+      "datePublished": "2026-04-27"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Notice of the Government Services and Data Administration Bureau of Guangdong Province on Issuing the Measures for the Administration of the Authorised Operation of Public Data Resources in Guangdong Province",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12833/post_12833834.html",
+      "datePublished": "2026-04-07"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "2025 Work Summary and 2026 Work Plan of the Government Services and Data Administration Bureau of Guangming District",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12921/post_12921117.html",
+      "datePublished": "2026-03-27"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "2025 Annual Report of the Legal Person of the Public Institution of the Big Data Operation Center of Guangming District, Shenzhen",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12679/post_12679556.html",
+      "datePublished": "2026-03-11"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "2026 Departmental Budget of the Government Services and Data Administration Bureau of Guangming District, Shenzhen",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12667/post_12667178.html",
+      "datePublished": "2026-03-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "2026 Departmental Budget of the Government Services and Data Administration Bureau of Guangming District, Shenzhen (at Its Own Level)",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12667/post_12667189.html",
+      "datePublished": "2026-03-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "2026 Departmental Budget of the Big Data Operation Center of Guangming District, Shenzhen",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12667/post_12667383.html",
+      "datePublished": "2026-03-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Announcement of the Government Services and Data Administration Bureau of Guangming District, Shenzhen, on the Review and Cleanup of Departmental Regulatory Documents",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12640/post_12640941.html",
+      "datePublished": "2026-02-06"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "2025 Annual Report on Government Information Disclosure of the Government Services and Data Administration Bureau of Guangming District",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12616/post_12616011.html",
+      "datePublished": "2026-01-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Notice of the Government Services and Data Administration Bureau of Guangming District, Shenzhen, on Forwarding the Announcement on the First Round of the First Guangdong High-Quality Dataset Innovation Competition",
+      "url": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/12/12586/post_12586509.html",
+      "datePublished": "2026-01-05"
+    }
+  ],
+  "notes": [
+    "Organisational name, office address, office hours, contact details, functions, internal units and leadership are taken verbatim from the bureau’s official organisation pages (including its internal-units and leadership pages) and organisation-information page."
+  ],
+  "alternateName": "深圳市光明区政务服务和数据管理局",
+  "documentTitle": "Organisational Information of the Government Services and Data Administration Bureau of Guangming District",
+  "documentTitleEn": "Organisational Information of the Government Services and Data Administration Bureau of Guangming District",
+  "isBasedOn": "https://www.szgm.gov.cn/gmzsj/gkmlpt/content/11/11436/post_11436538.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:card-grassland-summer-capital",
+  "name": "China's Grassland Summer Resort Capital",
+  "alternateName": "中国草原避暑之都",
+  "description": "Ulanqab has an annual average temperature of 4.3°C and an average summer temperature of only 18.8°C, about 10°C lower than Beijing and Tianjin; it is a national-level summer resort climatic zone with more than 350 days of good air quality per year.",
+  "text": [
+    "Ulanqab has an annual average temperature of 4.3°C and an average summer temperature of only 18.8°C, about 10°C lower than Beijing and Tianjin; in midsummer it is as cool as autumn and refreshingly pleasant. It is a national-level summer resort climatic zone with more than 350 days of good air quality per year, successfully created a national garden city in 2016, and is a fine place to escape the summer heat and smog around Beijing and Tianjin.",
+    "On October 23, 2014, the China Meteorological Society held a special review meeting in Beijing and officially named our city \"Ulanqab · China's Grassland Summer Resort Capital\", making it the only city in northern China to receive this honour."
+  ],
+  "datePublished": "2023-04-30",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/csmp/75.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/75.html",
+  "documentTitle": "中国草原避暑之都",
+  "documentTitleEn": "China's Grassland Summer Resort Capital",
+  "documentIssuers": [
+    "People's Government of Ulanqab City"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: People's Government of Ulanqab City (\"中国草原避暑之都\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/75.html"
+}

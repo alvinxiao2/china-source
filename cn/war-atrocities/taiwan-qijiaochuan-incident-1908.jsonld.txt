@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:taiwan-qijiaochuan-incident-1908",
+  "name": "七脚川事件中阿美族社众死亡",
+  "description": "1908年12月13日，七脚川社隘勇等逃入山中并联合木瓜群、巴督兰社反抗，攻击各分遣所、铜文兰驻在所、加礼宛派出所等。日本总督府派军警支援，南势诸社协助日军攻入七脚川社，烧毁家屋夺取粮食。事件至1909年2月17日七脚川隘勇线完工后停止讨伐。源文载，在多次冲突下，饿死及战死之社众共229人。",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "七脚川事件中阿美族社众死亡",
+      "item": {
+        "@type": "Event",
+        "name": "七脚川事件中阿美族社众死亡",
+        "startDate": "1908年12月13日-1909年2月17日",
+        "location": {
+          "@type": "Place",
+          "name": "中国台湾地区花莲港厅七脚川社（今花莲县吉安乡）"
+        },
+        "description": "1908年12月13日，七脚川社隘勇等逃入山中并联合木瓜群、巴督兰社反抗，攻击各分遣所、铜文兰驻在所、加礼宛派出所等。日本总督府派军警支援，南势诸社协助日军攻入七脚川社，烧毁家屋夺取粮食。事件至1909年2月17日七脚川隘勇线完工后停止讨伐。源文载，在多次冲突下，饿死及战死之社众共229人。",
+        "casualties": "饿死及战死之社众共229人"
+      }
+    }
+  ],
+  "source": "https://aborgpedia.alcd.center/detail?id=10137",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-22",
+  "reviewByDate": "2027-06-20",
+  "documentTitle": "七腳川事件",
+  "documentTitleEn": "Qijiaochuan Incident",
+  "documentIssuers": [
+    "國立政治大學（臺灣原住民族事典，教育部版權所有）"
+  ],
+  "retrievedAt": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "notes": [
+    "本件只记七脚川事件中社众死亡人数；源文所述日方动员与迁社事项不展开。"
+  ],
+  "evidence": [
+    {
+      "anchor": "七腳川事件起於1908年（明治41年）12月13日，止於1909年（明治42年）2月17日"
+    },
+    {
+      "anchor": "在本事件的多次衝突下，餓死及戰死之社眾共229人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：國立政治大學（臺灣原住民族事典，教育部版權所有）《七腳川事件》（https://aborgpedia.alcd.center/detail?id=10137）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-12-22\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://aborgpedia.alcd.center/detail?id=10137",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://aborgpedia.alcd.center/detail?id=10137",
+      "name": "七腳川事件"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-qijiaochuan-incident-1908.jsonld",
+      "name": "七脚川事件中阿美族社众死亡"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

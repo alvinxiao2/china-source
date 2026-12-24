@@ -1,0 +1,637 @@
+{
+  "@context": "https://schema.org",
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "sourceLanguage": "zh-Hans",
+  "identifier": "collectionpage:en:scene:04-foreigners-life-shenzhen",
+  "name": "Foreigners' Life in Shenzhen",
+  "documentTitle": "Foreigners' Life in Shenzhen",
+  "alternateName": "外国人在深生活",
+  "description": "For foreigners living and working in Shenzhen the chain runs entry -> stay/residence -> work compliance -> payment & connectivity -> accommodation & transport -> healthcare & education -> emergency help:visa-free/transit entry,residence permit within 30 days,work permit alongside social insurance;bank cards and foreign-card mobile-payment binding plus FX cover spending;metro/bus and the Shenzhen Tong card cover mobility;.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Shenzhen"
+  },
+  "aggregationNote": "Draft scene-aggregation page: references existing entities (hasPart / @id pointing to entity URLs) without rewriting their content; entity text defers to the official source.",
+  "sourceTypeDefinition": {
+    "official": "Published by government/official bodies (.gov.cn and party-guided official portals)",
+    "corporate": "Self-published by a company (must be attributed as 'the company states...')",
+    "thirdParty": "Non-official third-party sources (not collected by default)"
+  },
+  "sourceTypeSummary": {
+    "official": 70,
+    "corporate": 0,
+    "thirdParty": 0
+  },
+  "numberOfItems": 70,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/visa/visa-free-entry.jsonld",
+      "identifier": "policy:cn:visa:visa-free-entry",
+      "name": "China's Visa-Free Policy for Foreign Travelers (Comprehensive Mutual / Unilateral / Regional)",
+      "sourceType": "official",
+      "entityPath": "visa/visa-free-entry"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/visa/240h-transit.jsonld",
+      "identifier": "policy:cn:visa:240h-transit",
+      "name": "240-Hour Visa-Free Transit",
+      "sourceType": "official",
+      "entityPath": "visa/240h-transit"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/visa/visa-extension.jsonld",
+      "identifier": "howto:cn:visa:visa-extension",
+      "name": "Applying for a Visa Extension",
+      "sourceType": "official",
+      "entityPath": "visa/visa-extension"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/residence/residence-permit.jsonld",
+      "identifier": "howto:cn:residence:residence-permit",
+      "name": "Applying for a Residence Permit",
+      "sourceType": "official",
+      "entityPath": "residence/residence-permit"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/residence/permanent-resident-id.jsonld",
+      "identifier": "howto:cn:residence:permanent-resident-id",
+      "name": "Applying for a Foreign Permanent Resident ID Card",
+      "sourceType": "official",
+      "entityPath": "residence/permanent-resident-id"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/residence/hk-macau-travel-permit.jsonld",
+      "identifier": "howto:cn:residence:hk-macau-travel-permit",
+      "name": "Applying for the Mainland Travel Permit for Hong Kong and Macao Residents (non-Chinese Citizens)",
+      "sourceType": "official",
+      "entityPath": "residence/hk-macau-travel-permit"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/work/work-permit.jsonld",
+      "identifier": "howto:cn:work:work-permit",
+      "name": "Applying for a Foreigner's Work Permit",
+      "sourceType": "official",
+      "entityPath": "work/work-permit"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/work/social-insurance.jsonld",
+      "identifier": "howto:cn:work:social-insurance",
+      "name": "Accessing Social Insurance",
+      "sourceType": "official",
+      "entityPath": "work/social-insurance"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/entry-flow.jsonld",
+      "identifier": "collectionpage:en:shenzhen-immigration:entry-flow",
+      "name": "Foreigner Entry Flow to Shenzhen",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/entry-flow"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/foreigner-visa-residence-guides.jsonld",
+      "identifier": "itemlist:cn:shenzhen-immigration:foreigner-visa-residence-guides",
+      "name": "Entry, Exit and Stay (Residence) of Foreigners - National Immigration Administration Service Guide List",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/foreigner-visa-residence-guides"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/visa-extension-guide.jsonld",
+      "identifier": "howto:cn:shenzhen-immigration:visa-extension-guide",
+      "name": "Service Guide on Approval of Visa Extension, Change and Reissuance for Foreigners",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/visa-extension-guide"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/residence-permit-guide.jsonld",
+      "identifier": "howto:cn:shenzhen-immigration:residence-permit-guide",
+      "name": "Service Guide on Issuance, Extension, Change and Reissuance of Residence Permits for Foreigners",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/residence-permit-guide"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/stay-permit-guide.jsonld",
+      "identifier": "howto:cn:shenzhen-immigration:stay-permit-guide",
+      "name": "Service Guide on Issuance, Change and Reissuance of Stay Permits for Foreigners",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/stay-permit-guide"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/permanent-residence-guide.jsonld",
+      "identifier": "howto:cn:shenzhen-immigration:permanent-residence-guide",
+      "name": "Service Guide on Approval of Permanent Residence Eligibility for Foreigners",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/permanent-residence-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/accommodation-registration.jsonld",
+      "identifier": "creativework:cn:shenzhen-immigration:accommodation-registration",
+      "name": "Announcement of the National Immigration Administration on Nationwide Promotion of Online Processing of Accommodation Registration for Foreigners Staying Outside Hotels (No. 7 of 2026)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/accommodation-registration"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/nia-english-foreigner-guidelines.jsonld",
+      "identifier": "itemlist:cn:shenzhen-immigration:nia-english-foreigner-guidelines",
+      "name": "National Immigration Administration English Site - Guidelines for Foreigners",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/nia-english-foreigner-guidelines"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/port-visa-authorities.jsonld",
+      "identifier": "itemlist:cn:shenzhen-immigration:port-visa-authorities",
+      "name": "Contact Information of Major Port Visa Authorities in China (Including Shenzhen Ports)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/port-visa-authorities"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/shenzhen-foreigner-services.jsonld",
+      "identifier": "itemlist:cn:shenzhen-immigration:shenzhen-foreigner-services",
+      "name": "Shenzhen Foreigner Service Entrances (Online Appointment / Passport Loss / Birth Registration / Temporary Residence Registration)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/shenzhen-foreigner-services"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/shenzhen-police-contact-directory.jsonld",
+      "identifier": "itemlist:cn:shenzhen-immigration:shenzhen-police-contact-directory",
+      "name": "Public Telephone Numbers and Addresses of Shenzhen PSB Departments (Including the Exit-Entry Administration Detachment)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/shenzhen-police-contact-directory"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/shenzhen-crj-knowledge-base.jsonld",
+      "identifier": "itemlist:cn:shenzhen-immigration:shenzhen-crj-knowledge-base",
+      "name": "Shenzhen PSB Exit-Entry Business Knowledge Base and Policy Announcements",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/shenzhen-crj-knowledge-base"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/shenzhen-immigration-profile.jsonld",
+      "identifier": "creativework:cn:shenzhen-immigration:shenzhen-immigration-profile",
+      "name": "Exit-Entry Administration of the Shenzhen Municipal Public Security Bureau - Institution and Host Domains",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/shenzhen-immigration-profile"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/bank-card.jsonld",
+      "identifier": "howto:cn:payment:bank-card",
+      "name": "Applying for a Bank Card",
+      "sourceType": "official",
+      "entityPath": "payment/bank-card"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/currency-exchange.jsonld",
+      "identifier": "howto:cn:payment:currency-exchange",
+      "name": "Foreign Currency Exchange",
+      "sourceType": "official",
+      "entityPath": "payment/currency-exchange"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/foreign-card-binding.jsonld",
+      "identifier": "howto:cn:payment:foreign-card-binding",
+      "name": "Adding an Overseas Bank Card to a Mobile Payment App",
+      "sourceType": "official",
+      "entityPath": "payment/foreign-card-binding"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/payment/small-denomination-exchange.jsonld",
+      "identifier": "howto:cn:payment:small-denomination-exchange",
+      "name": "Small Denomination RMB Exchange",
+      "sourceType": "official",
+      "entityPath": "payment/small-denomination-exchange"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/connectivity/sim-card.jsonld",
+      "identifier": "howto:cn:connectivity:sim-card",
+      "name": "Applying for a SIM Card (Mobile / eSIM)",
+      "sourceType": "official",
+      "entityPath": "connectivity/sim-card"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/connectivity/mobile-data-plan.jsonld",
+      "identifier": "howto:cn:connectivity:mobile-data-plan",
+      "name": "Choosing a Mobile Communication Service Plan",
+      "sourceType": "official",
+      "entityPath": "connectivity/mobile-data-plan"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/tax/individual-income-tax.jsonld",
+      "identifier": "policy:cn:tax:individual-income-tax",
+      "name": "Payment of Individual Income Tax (Residents and Non-residents / Annual Reconciliation for Comprehensive Income)",
+      "sourceType": "official",
+      "entityPath": "tax/individual-income-tax"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/tax/treaty-benefits.jsonld",
+      "identifier": "policy:cn:tax:treaty-benefits",
+      "name": "Enjoying Treatment under Tax Treaties",
+      "sourceType": "official",
+      "entityPath": "tax/treaty-benefits"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/tax/departure-tax-refund.jsonld",
+      "identifier": "policy:cn:tax:departure-tax-refund",
+      "name": "Departure Tax Refund for Overseas Visitors",
+      "sourceType": "official",
+      "entityPath": "tax/departure-tax-refund"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/stay/accommodation-registration.jsonld",
+      "identifier": "howto:cn:stay:accommodation-registration",
+      "name": "Residence Registration Upon Entry into the Chinese Mainland",
+      "sourceType": "official",
+      "entityPath": "stay/accommodation-registration"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/stay/hotel-booking.jsonld",
+      "identifier": "howto:cn:stay:hotel-booking",
+      "name": "Hotel Reservation and Check-in Registration",
+      "sourceType": "official",
+      "entityPath": "stay/hotel-booking"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/metro.jsonld",
+      "identifier": "howto:cn:transport:metro",
+      "name": "Taking the Metro",
+      "sourceType": "official",
+      "entityPath": "transport/metro"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/bus.jsonld",
+      "identifier": "howto:cn:transport:bus",
+      "name": "Taking the Bus",
+      "sourceType": "official",
+      "entityPath": "transport/bus"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/taxi.jsonld",
+      "identifier": "howto:cn:transport:taxi",
+      "name": "Taking a Cruising Taxi",
+      "sourceType": "official",
+      "entityPath": "transport/taxi"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/ride-hailing.jsonld",
+      "identifier": "howto:cn:transport:ride-hailing",
+      "name": "Booking Online Ride-Hailing Services",
+      "sourceType": "official",
+      "entityPath": "transport/ride-hailing"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/shenzhen-tong.jsonld",
+      "identifier": "howto:cn:transport:shenzhen-tong",
+      "name": "Getting and Using a Shenzhen Tong Card",
+      "sourceType": "official",
+      "entityPath": "transport/shenzhen-tong"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/train-ticket.jsonld",
+      "identifier": "howto:cn:transport:train-ticket",
+      "name": "Taking the Train: Ticket Purchase, Changes, and Refunds",
+      "sourceType": "official",
+      "entityPath": "transport/train-ticket"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/flight-ticket.jsonld",
+      "identifier": "howto:cn:transport:flight-ticket",
+      "name": "Taking Flights: Ticket Purchase, Changes, and Refunds",
+      "sourceType": "official",
+      "entityPath": "transport/flight-ticket"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/car-rental.jsonld",
+      "identifier": "howto:cn:transport:car-rental",
+      "name": "Car Rental Services",
+      "sourceType": "official",
+      "entityPath": "transport/car-rental"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/temporary-driving-permit.jsonld",
+      "identifier": "howto:cn:transport:temporary-driving-permit",
+      "name": "Applying for a Chinese Provisional Driving Permit for Compact Cars",
+      "sourceType": "official",
+      "entityPath": "transport/temporary-driving-permit"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/traffic-violation.jsonld",
+      "identifier": "howto:cn:transport:traffic-violation",
+      "name": "Handling Traffic Violations in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "transport/traffic-violation"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/port-crossing.jsonld",
+      "identifier": "itemlist:cn:transport:port-crossing",
+      "name": "Crossing through Shenzhen Ports",
+      "sourceType": "official",
+      "entityPath": "transport/port-crossing"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/guide.jsonld",
+      "identifier": "collectionpage:en:health:guide",
+      "name": "Shenzhen Local Medical Guide",
+      "sourceType": "official",
+      "entityPath": "health/guide"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/hospitals.jsonld",
+      "identifier": "itemlist:cn:health:hospitals",
+      "name": "Shenzhen Hospital Directory and Medical Institution Lookup (Including International Healthcare)",
+      "sourceType": "official",
+      "entityPath": "health/hospitals"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/appointment.jsonld",
+      "identifier": "howto:cn:health:appointment",
+      "name": "Appointment Booking in Shenzhen (Jiankang Shenzhen Platform)",
+      "sourceType": "official",
+      "entityPath": "health/appointment"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/medical-insurance.jsonld",
+      "identifier": "howto:cn:health:medical-insurance",
+      "name": "Shenzhen Medical Insurance Service Guides and Common Lookups",
+      "sourceType": "official",
+      "entityPath": "health/medical-insurance"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/international-hospitals.jsonld",
+      "identifier": "itemlist:en:health:international-hospitals",
+      "name": "International hospitals & international medical services in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "health/international-hospitals"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/seeking-medical-care.jsonld",
+      "identifier": "itemlist:en:health:seeking-medical-care",
+      "name": "Medical Guide for Foreigners in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "health/seeking-medical-care"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/community-health.jsonld",
+      "identifier": "itemlist:cn:health:community-health",
+      "name": "Shenzhen Community Health Service Centres and Public Health Services",
+      "sourceType": "official",
+      "entityPath": "health/community-health"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/vaccination.jsonld",
+      "identifier": "itemlist:cn:health:vaccination",
+      "name": "Guangdong Province National Immunization Programme Schedule (Shenzhen)",
+      "sourceType": "official",
+      "entityPath": "health/vaccination"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-education/international-schools-directory.jsonld",
+      "identifier": "itemlist:en:shenzhen-education:international-schools-directory",
+      "name": "Major international schools and kindergartens in Futian",
+      "sourceType": "official",
+      "entityPath": "shenzhen-education/international-schools-directory"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-education/foreign-children-school-application.jsonld",
+      "identifier": "howto:cn:shenzhen-education:foreign-children-school-application",
+      "name": "Materials Required to Apply to Establish a School for Children of Foreign Personnel",
+      "sourceType": "official",
+      "entityPath": "shenzhen-education/foreign-children-school-application"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-education/international-school-admission-rules.jsonld",
+      "identifier": "creativework:cn:shenzhen-education:international-school-admission-rules",
+      "name": "Shenzhen Municipal Education Bureau Notice on the Admission and Enrollment of Ordinary Primary and Secondary Schools in 2021 (Provisions on Admission to Schools for Children of Foreign Personnel)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-education/international-school-admission-rules"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-education/intl-student-faq.jsonld",
+      "identifier": "itemlist:en:shenzhen-education:intl-student-faq",
+      "name": "FAQs About International Students Studying at Universities in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "shenzhen-education/intl-student-faq"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-education/universities-directory.jsonld",
+      "identifier": "itemlist:en:shenzhen-education:universities-directory",
+      "name": "Major Universities in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "shenzhen-education/universities-directory"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-education/gaokao-registration-2026.jsonld",
+      "identifier": "howto:cn:shenzhen-education:gaokao-registration-2026",
+      "name": "Registration for the 2026 Unified National College Entrance Examination in Shenzhen (Including Eligibility for Hong Kong, Macao, Taiwan Residents and Foreign Nationals of Chinese Origin)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-education/gaokao-registration-2026"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-life/housing-fund-services.jsonld",
+      "identifier": "collectionpage:en:shenzhen-life:housing-fund-services",
+      "name": "Housing Provident Fund Services (Shenzhen Housing Provident Fund Management Center)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-life/housing-fund-services"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-life/housing-fund-loan.jsonld",
+      "identifier": "howto:en:shenzhen-life:housing-fund-loan",
+      "name": "Housing Provident Fund Loan (Shenzhen Housing Provident Fund Loan Guide)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-life/housing-fund-loan"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-life/unit-housing-fund-deposit.jsonld",
+      "identifier": "howto:en:shenzhen-life:unit-housing-fund-deposit",
+      "name": "How Units Deposit Housing Provident Fund (Shenzhen Municipal Housing and Construction Bureau)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-life/unit-housing-fund-deposit"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-life/social-insurance-individual-online-service.jsonld",
+      "identifier": "collectionpage:en:shenzhen-life:social-insurance-individual-online-service",
+      "name": "Shenzhen Social Insurance Fund Administration — Online Service for Individuals (Online Service Entry)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-life/social-insurance-individual-online-service"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-life/legal-aid.jsonld",
+      "identifier": "collectionpage:en:shenzhen-life:legal-aid",
+      "name": "Legal Aid (Shenzhen Municipal Justice Bureau)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-life/legal-aid"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-life/entrusted-notarization.jsonld",
+      "identifier": "howto:en:shenzhen-life:entrusted-notarization",
+      "name": "Guide to Handling Entrusted Notarization (Shenzhen Municipal Justice Bureau)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-life/entrusted-notarization"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/compliance/stay-and-work-validity.jsonld",
+      "identifier": "policy:cn:compliance:stay-and-work-validity",
+      "name": "Validity Periods and Compliance Matters for Working and Living in China",
+      "sourceType": "official",
+      "entityPath": "compliance/stay-and-work-validity"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/safety/emergency-hotlines.jsonld",
+      "identifier": "reference:cn:safety:emergency-hotlines",
+      "name": "How to Get Help in Case of Emergencies (Hotlines)",
+      "sourceType": "official",
+      "entityPath": "safety/emergency-hotlines"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/customs/passenger-clearance-guide.jsonld",
+      "identifier": "howto:cn:customs:passenger-clearance-guide",
+      "name": "Guide to Customs Clearance and Baggage/Articles Control for Inward and Outward Passengers (GACC English Site)",
+      "sourceType": "official",
+      "entityPath": "customs/passenger-clearance-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-emergency/foreigners-multilingual-service-guide.jsonld",
+      "identifier": "creativework:cn:shenzhen-emergency:foreigners-multilingual-service-guide",
+      "name": "Shenzhen Releases an All-Media Guide to Convenience Services for Foreign Nationals",
+      "sourceType": "official",
+      "entityPath": "shenzhen-emergency/foreigners-multilingual-service-guide"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-emergency/emergency-hotlines-contact.jsonld",
+      "identifier": "itemlist:cn:shenzhen-emergency:emergency-hotlines-contact",
+      "name": "Contact Information of the Shenzhen Municipal Emergency Management Bureau (Reporting / Emergency Reporting / Enquiry Hotlines)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-emergency/emergency-hotlines-contact"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-emergency/police-station-contact-directory.jsonld",
+      "identifier": "creativework:cn:shenzhen-emergency:police-station-contact-directory",
+      "name": "Directory of Police Station Phone Numbers and Addresses in Shenzhen",
+      "sourceType": "official",
+      "entityPath": "shenzhen-emergency/police-station-contact-directory"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-emergency/overseas-safety-alerts.jsonld",
+      "identifier": "itemlist:cn:shenzhen-emergency:overseas-safety-alerts",
+      "name": "Overseas Safety Alerts (Foreign Affairs Office of the Shenzhen Municipal People's Government)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-emergency/overseas-safety-alerts"
+    }
+  ],
+  "hasPartOf": {
+    "@type": "AdministrativeArea",
+    "name": "Shenzhen"
+  },
+  "isBasedOn": "https://alvinxiao2.github.io/china-source/en/",
+  "source": "https://www.sz.gov.cn/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "attribution": "Sources: official publishers of each referenced entity (see the source field of each entity @id page)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nDraft aggregation; not an official publication; defer to the official original.\n\nContent produced by this project (structuring, organization, and translation) is licensed under CC BY 4.0. Official source texts and excerpts are not covered by this license; copyright in them remains with their original publishers.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "T16 draft aggregation; not deployed, no HTML generated.",
+    "70 referenced entities; sourceType derived from each entity's source domain."
+  ],
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "datePublished": "Not stated on the source page",
+  "datePublishedBasis": "not-stated",
+  "keywords": [
+    "жизнь иностранцев в Шэньчжэне",
+    "vida de extranjeros en Shenzhen",
+    "حياة الأجانب في شنتشن",
+    "Foreigners' Life in Shenzhen"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/",
+      "name": "Foreigners' Life in Shenzhen"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/04-foreigners-life-shenzhen.jsonld",
+      "name": "Foreigners' Life in Shenzhen"
+    }
+  ],
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:apec:apec-business-travel-card-90-days",
+  "name": "APEC Business Travel Card: Maximum Stay in China Extended to 90 Days (from 2026-11-01)",
+  "alternateName": "APEC商务旅行卡持卡人在华最长停留期延长至90天（2026-11-01起实施）",
+  "description": "On 2026-10-30, the Consular Department of China's Ministry of Foreign Affairs, through its Consular Express channel, issued the Notice on Extending the Maximum Stay for APEC Business Travel Card Holders: to further facilitate business travel in the Asia-Pacific region, China has decided to extend the maximum stay in China for APEC Business Travel Card holders from 60 days to 90 days, effective 2026-11-01.",
+  "validFrom": "2026-11-01",
+  "text": [
+    "To further facilitate business travel in the Asia-Pacific region, China has decided to extend the maximum stay in China for APEC Business Travel Card holders from 60 days to 90 days, effective 2026-11-01."
+  ],
+  "source": "https://wb.nanjing.gov.cn/xwzl/tzgg/202610/t20261030_6029253.html",
+  "sourceEn": "https://wb.nanjing.gov.cn/xwzl/tzgg/202610/t20261030_6029253.html",
+  "datePublished": "2026-10-30",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official-portal",
+  "dateChecked": "2026-11-01",
+  "documentTitle": "关于延长APEC商务旅行卡停留期的通知",
+  "documentTitleEn": "Notice on Extending the Maximum Stay for APEC Business Travel Card Holders",
+  "documentIssuers": [
+    "外交部领事司（领事直通车）",
+    "南京市人民政府外事办公室（转载）"
+  ],
+  "retrievedAt": "2026-11-01",
+  "dateModified": "2026-11-01",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：外交部领事司（领事直通车）、南京市人民政府外事办公室（转载）（《关于延长APEC商务旅行卡停留期的通知》，https://wb.nanjing.gov.cn/xwzl/tzgg/202610/t20261030_6029253.html）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-01\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://wb.nanjing.gov.cn/xwzl/tzgg/202610/t20261030_6029253.html"
+  ],
+  "evidence": [
+    {
+      "fact": "Maximum stay in China extended from 60 days to 90 days",
+      "anchor": "中方决定将APEC商务旅行卡持卡人在华最长停留期由60天延长至90天"
+    },
+    {
+      "fact": "Effective 2026-11-01",
+      "anchor": "自2026年11月1日起实施"
+    }
+  ],
+  "notes": [
+    "本件收录外交部领事司“领事直通车”2026-10-30 通知原文；南京市人民政府外事办公室网站同日转载。",
+    "通知调整的是APEC商务旅行卡持卡人在中国境内的最长停留期；各经济体对等安排以其官方公告为准。"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "creativework:en:apec:business-travel-card"
+    }
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "APEC Business Travel Card 90 days China",
+    "carte de voyage d'affaires APEC 90 jours",
+    "APEC 비즈니스 여행 카드 90일",
+    "بطاقة سفر رجال الأعمال أبيك 90 يوماً"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wb.nanjing.gov.cn/xwzl/tzgg/202610/t20261030_6029253.html",
+      "name": "关于延长APEC商务旅行卡停留期的通知"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/apec-business-travel-card-90-days.jsonld",
+      "name": "APEC Business Travel Card: Maximum Stay in China Extended to 90 Days (from 2026-11-01)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

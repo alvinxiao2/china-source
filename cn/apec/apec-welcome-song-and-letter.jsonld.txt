@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:apec:apec-welcome-song-and-letter",
+  "name": "2026 APEC东道主城市主题歌《在奇迹之城遇见你》与《致广大市民朋友的一封信》",
+  "alternateName": "2026 APEC Host City Theme Song “Meet You in the City of Miracles” and an Open Letter to Residents",
+  "description": "2026年11月1日11时18分，2026APEC“中国年”东道主城市主题歌《在奇迹之城遇见你》及同名MV全球首发；同日，深圳发出《当好东道主 同心迎盛会——致广大市民朋友的一封信》，围绕“微笑、整洁、平安、秩序、和谐”提出五方面倡议。",
+  "dateCreated": "2026-11-01",
+  "text": [
+    "主题歌《在奇迹之城遇见你》由深圳市委宣传部出品、深圳广播电影电视集团创制，中国音乐家协会副主席、深圳音乐人何沐阳担任词曲，张靓颖、曾舜晞演唱。",
+    "同名MV全片约5分钟，共176个镜头，覆盖深圳全域，出镜市民多达上百人。",
+    "《当好东道主 同心迎盛会——致广大市民朋友的一封信》围绕“微笑、整洁、平安、秩序、和谐”提出五方面倡议：热情欢迎国际友人，用心当好“城市推介官”；以一言一行雕琢城市品质；多一份安全防范、多一份礼让包涵；选择绿色出行，在条件允许的情况下居家办公、带薪休假、错峰出行；践行低碳生活方式，参与志愿服务、公益慈善。"
+  ],
+  "source": "https://news.dayoo.com/guangdong/202611/01/139996_55019134.htm",
+  "sourceEn": "https://news.dayoo.com/guangdong/202611/01/139996_55019134.htm",
+  "datePublished": "2026-11-01",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-01",
+  "documentTitle": "APEC会议在即，深圳发布一首歌、一封信欢迎八方宾客共赴“深圳之约”",
+  "documentTitleEn": "As APEC Approaches, Shenzhen Releases a Theme Song and an Open Letter",
+  "documentIssuers": [
+    "深视新闻",
+    "广州日报大洋网（转载）"
+  ],
+  "retrievedAt": "2026-11-01",
+  "dateModified": "2026-11-01",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深视新闻、广州日报大洋网（转载）（《APEC会议在即，深圳发布一首歌、一封信欢迎八方宾客共赴“深圳之约”》，https://news.dayoo.com/guangdong/202611/01/139996_55019134.htm）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-01\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://news.dayoo.com/guangdong/202611/01/139996_55019134.htm"
+  ],
+  "evidence": [
+    {
+      "fact": "11月1日11时18分主题歌及MV全球首发",
+      "anchor": "11月1日11时18分，2026APEC“中国年”东道主城市主题歌《在奇迹之城遇见你》及同名MV全球首发"
+    },
+    {
+      "fact": "词曲何沐阳，演唱张靓颖、曾舜晞",
+      "anchor": "中国音乐家协会副主席、深圳音乐人何沐阳担任词曲，知名流行乐歌手张靓颖、曾舜晞演唱"
+    },
+    {
+      "fact": "MV约5分钟、176个镜头、上百人出镜",
+      "anchor": "全片约5分钟，共176个镜头，覆盖深圳全域，出镜市民多达上百人"
+    },
+    {
+      "fact": "一封信提出“微笑、整洁、平安、秩序、和谐”五方面倡议",
+      "anchor": "围绕“微笑、整洁、平安、秩序、和谐”，信件提出五方面倡议"
+    }
+  ],
+  "notes": [
+    "本件依据广州日报大洋网2026-11-01转载深视新闻稿件整理；主题歌与MV可在官方发布渠道获取。",
+    "主题歌在汽水音乐平台首发；MV同步登陆深圳卫视4K超高清频道、深圳卫视国际频道及Shenzhen Channel国际社交平台矩阵。"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "creativework:cn:apec:apec-2026-logo-and-city-identity"
+    }
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "APEC 2026 theme song Shenzhen",
+    "在奇迹之城遇见你",
+    "APEC 2026 host city song",
+    "canción oficial APEC 2026 Shenzhen"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://news.dayoo.com/guangdong/202611/01/139996_55019134.htm",
+      "name": "APEC会议在即，深圳发布一首歌、一封信欢迎八方宾客共赴“深圳之约”"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/apec-welcome-song-and-letter.jsonld",
+      "name": "2026 APEC东道主城市主题歌《在奇迹之城遇见你》与《致广大市民朋友的一封信》"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

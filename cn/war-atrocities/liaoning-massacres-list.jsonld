@@ -1,0 +1,198 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:liaoning-massacres-list",
+  "name": "侵华日军在辽宁制造的惨案名录（部分）",
+  "description": "抗日战争纪念网《侵华日军暴行总实录（一）——辽宁》一文所列日军在辽宁制造的惨案，按该文小标题逐案收录，共 7 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是辽宁全省惨案的完整统计。",
+  "numberOfItems": 7,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "日军进犯包头途中的两起大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "日军进犯包头途中的两起大屠杀",
+        "startDate": "1937年10月16日",
+        "location": {
+          "@type": "Place",
+          "name": "绥远省萨拉齐县城、公积板村（今内蒙古包头市）"
+        },
+        "description": "1937年10月16日，日军从归绥出发沿平包铁路西犯包头，沿途烧杀。上午进犯萨拉齐县城，挨门搜捕男性青壮年，不到两小时杀害居民70人，尸体被抛入玉皇庙后大水坑，事后捞出47具；下午包围公积板村，先炮击后入村搜捕青壮年，不到1小时杀害无辜村民41人，并放狼狗啃食尸体，当晚全村50多名青少年妇女被强奸、轮奸后杀害。",
+        "casualties": "萨拉齐县城被杀70人，公积板村被杀41人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "日军火烧大东洲",
+      "item": {
+        "@type": "Event",
+        "name": "日军火烧大东洲",
+        "startDate": "1932年农历八月初十",
+        "location": {
+          "@type": "Place",
+          "name": "辽宁省抚顺县大东洲村"
+        },
+        "description": "1932年夏，抗日救国军李春润所部在大东洲一带活动。农历八月初八，日本警备队13名骑兵进大东洲侦察，在村长家吃午饭时遭小东洲抗日部队袭击。第三天即农历八月初十，日军出动500多人包围大东洲村，挨户放火烧房，冯老六、那明恩的母亲、王万涛的爷爷、孟强、孟刚、王德恩等被杀。不到一天，全村13名无辜百姓被杀，一百三四十户人家的520多间房屋被烧得只剩三间。",
+        "casualties": "全村13名无辜百姓被杀，520多间房屋被烧"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "抚顺平顶山惨案",
+      "item": {
+        "@type": "Event",
+        "name": "抚顺平顶山惨案",
+        "startDate": "1932年9月16日",
+        "location": {
+          "@type": "Place",
+          "name": "辽宁省抚顺县平顶山村"
+        },
+        "description": "1932年9月15日辽宁民众自卫军李春润部进攻抚顺，日军认为平顶山周围百姓知情不报。9月16日晨，日军守备队等包围平顶山村，以“照相”为名把全村3000多人驱赶到村西南洼地，架起机枪扫射，随后逐个用刺刀刺死，屠杀历时三个多小时。次日日军又雇人把3000多具尸体钩到山崖下浇汽油焚烧，用炸药炸崩山崖掩埋；并到千金堡烧杀，杀害40多人、烧毁1000多栋平房。",
+        "casualties": "3000多群众被屠杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "日军火烧抚顺于家沟",
+      "item": {
+        "@type": "Event",
+        "name": "日军火烧抚顺于家沟",
+        "startDate": "1933年农历腊月十三",
+        "location": {
+          "@type": "Place",
+          "name": "辽宁省清原县于家沟"
+        },
+        "description": "1933年农历腊月十三，侵占清原的日本守备队突然进犯于家沟，从沟外往沟里逐户烧房，几十户人家的房屋、粮食、衣被全部烧光。农民于占水因病未及逃出被活活烧死；高家一名产后七天的妇女因房屋被烧、婴儿夭折。此后村民被逼迫到敖家卜，因冻饿和疫病，上百口人死亡，仅疫病就病死50多人。",
+        "casualties": "于占水被烧死；此后冻饿、疫病死亡上百人（源文未给单一总数）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "朝阳南营子惨案",
+      "item": {
+        "@type": "Event",
+        "name": "朝阳南营子惨案",
+        "startDate": "1934年5月19日",
+        "location": {
+          "@type": "Place",
+          "name": "辽宁省朝阳县南营子村"
+        },
+        "description": "1934年5月，日军骑兵队在朝阳县羊山以西被抗日武装截击，溃兵逃到南营子被民众武装堵截，日军遂认定南营子村民抗日。5月19日午，一车全副武装日军开到南营子村北，在飞机侦察指引下挨门搜捕，向西山追捕逃散村民，搜出者均被砍死或挑死。不到3小时，上至七旬老人、下到5岁儿童共27人被杀死，烧毁民房400多间，后街烧得只剩八旬老人王三老爷子一户。",
+        "casualties": "杀死村民27人，烧毁民房400多间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "北票炭矿“万人坑”",
+      "item": {
+        "@type": "Event",
+        "name": "北票炭矿“万人坑”",
+        "startDate": "1933年-1945年",
+        "location": {
+          "@type": "Place",
+          "name": "辽宁省北票县"
+        },
+        "description": "1933年日军侵占北票后成立满洲炭矿公司，下辖冠山、三宝、台吉三个采炭所。13年间日军以“人肉开采”手段夺走优质煤10518605吨，招骗的56530名劳工中有31200人被折磨而死，占劳工总数55.4%，平均生产337吨煤就有一名劳工丧生。台吉一井附近1700平方米范围内挖出6500多具尸骨，不到60平方米的大坑埋了240多具；仅1943年冬南山“万人坑”就扔进700多具死难劳工尸体。",
+        "casualties": "招骗劳工56530人，折磨致死31200人，超过半数"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "北票炭矿细菌杀人试验",
+      "item": {
+        "@type": "Event",
+        "name": "北票炭矿细菌杀人试验",
+        "startDate": "1941年冬-1942年春",
+        "location": {
+          "@type": "Place",
+          "name": "辽宁省北票县台吉"
+        },
+        "description": "据北票炭矿台吉医院医生、日本特务张绍恩自供，1941年冬和1942年春，他两次参与日本军医、台吉医院院长坂本用健康矿工进行的细菌杀人试验。第一次在台吉“建国寮”进行，从两名回归热病人身上各抽10CC血注射给四名健康矿工，三四天后受试者发冷发烧至40℃以上，第五天取肌肉组织化验，坂本称试验“成功了”。被试验的10几名工人最后致死致残。",
+        "casualties": "10几名工人被试验，最后致死致残"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45367.html",
+  "datePublished": "2017-02-12",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45367.html",
+  "documentTitle": "侵华日军暴行总实录（一）——辽宁",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (I): Liaoning",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本件按源文小标题逐案收录，共 7 条；源文“铁岭城内的日军狼狗圈”一节未给时间与死难总数，不单独立条；“北票炭矿细菌杀人试验”一节给出 10 几名受试者致死致残，照实收录。",
+    "源文首节记 1937 年日军进犯包头途中在萨拉齐、公积板的两起屠杀，事件地点在今内蒙古包头，因源文列于“辽宁”篇，本件照源文收录并在地点注明今属。",
+    "数字照源文串写；平顶山案源文作“3000多具尸体”，本件死难数写“3000多人”，未换算。",
+    "本件覆盖范围为辽宁省及源文连带收录的个案，且仅限该文所列 7 案；源文为转载综述，属媒体类来源（sourceType=media），非官方档案。"
+  ],
+  "evidence": [
+    {
+      "anchor": "惨遭杀害的居民达70人"
+    },
+    {
+      "anchor": "杀害无辜村民41人"
+    },
+    {
+      "anchor": "全村13名无辜百姓被杀"
+    },
+    {
+      "anchor": "把3000多具尸体钩到山崖底下"
+    },
+    {
+      "anchor": "于占水因为有病没有爬出来，被活活烧死"
+    },
+    {
+      "anchor": "共被日军杀死27人，烧毁民房400多间"
+    },
+    {
+      "anchor": "有31200人却被日军折磨而死"
+    },
+    {
+      "anchor": "最后致死致残"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《侵华日军暴行总实录（一）——辽宁》（2017-02-12）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45367.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45367.html",
+      "name": "侵华日军暴行总实录（一）——辽宁"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/liaoning-massacres-list.jsonld",
+      "name": "侵华日军在辽宁制造的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

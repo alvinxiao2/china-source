@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:taiwan-tapani-incident-1915",
+  "name": "Tapani Incident (1915)",
+  "description": "In 1915, Yu Qingfang, Luo Jun and Jiang Ding led an armed anti-Japanese uprising in the mountains of Tainan and Kaohsiung. The source states that, according to Japanese-period household records, 1,789 people died in ten villages in Yujing, Zuozhen and Nanhua during this period, concentrated on 6-11 August; most were men over 16, and some villages saw retaliatory killing of whole settlements.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Tapani Incident (1915)",
+      "item": {
+        "@type": "Event",
+        "name": "Tapani Incident (1915)",
+        "startDate": "1915年8月6日-11日",
+        "location": {
+          "@type": "Place",
+          "name": "Ten villages in present-day Yujing, Nanhua and Zuozhen, Tainan, Taiwan, China"
+        },
+        "description": "In 1915, Yu Qingfang, Luo Jun and Jiang Ding led an armed anti-Japanese uprising in the mountains of Tainan and Kaohsiung. The source states that, according to Japanese-period household records, 1,789 people died in ten villages in Yujing, Zuozhen and Nanhua during this period, concentrated on 6-11 August; most were men over 16, and some villages saw retaliatory killing of whole settlements.",
+        "casualtiesEn": "1,789 deaths in ten villages"
+      }
+    }
+  ],
+  "source": "https://aborgpedia.alcd.center/detail?id=11908",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-22",
+  "reviewByDate": "2027-06-20",
+  "documentTitle": "噍吧哖事件",
+  "documentTitleEn": "Tapani Incident",
+  "documentIssuers": [
+    "National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples)"
+  ],
+  "retrievedAt": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "notes": [
+    "This entry uses the Japanese-period household-record figure cited by the National Chengchi University encyclopedia (1,789 deaths). Other sources give different estimates for the same event (e.g. an Academia Sinica research page gives 993 deaths in ten villages on 6 August 1915, and a Tainan City Government press release says more than 3,000 died); this entry does not merge or convert them."
+  ],
+  "evidence": [
+    {
+      "anchor": "依據日本時期戶口資料統計，玉井、左鎮、南化等十個村莊，在這期間死亡人數達1,789人，集中在8月6-11日，其中16歲以上男性死亡者占多數，部分村落有類似「屠莊」的報復行為。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples), \"Tapani Incident\" (https://aborgpedia.alcd.center/detail?id=11908)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-12-22\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://aborgpedia.alcd.center/detail?id=11908",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://aborgpedia.alcd.center/detail?id=11908",
+      "name": "噍吧哖事件"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-tapani-incident-1915.jsonld",
+      "name": "Tapani Incident (1915)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "sourceEn": "https://aborgpedia.alcd.center/detail?id=11908",
+  "translationType": "machine"
+}

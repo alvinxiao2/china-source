@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-street:xixiang",
+  "name": "Xixiang Subdistrict Office, Bao'an District, Shenzhen",
+  "alternateName": "深圳市宝安区西乡街道办事处",
+  "description": "Xixiang Sub-district lies in the southwest of Bao'an District, bordering Shiyan Sub-district to the east, Xin'an Sub-district to the south, the Pearl River estuary to the west and Hangcheng Sub-district to the north.It governs 25 communities, covers 58.55 km² and has a total population of 1.12 million.Office address: No.108 Baomin No.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Xixiang Subdistrict Office, Bao'an District, Shenzhen",
+    "telephone": "0755-27944955",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 108 Baomin No. 2 Road, Xixiang Sub-district, Bao'an District",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Area",
+      "value": "58.55 km²"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Communities",
+      "value": "25"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Total population",
+      "value": "1.12 million"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Location",
+      "value": "Southwest Bao'an District; borders Shiyan (east), Xin'an (south), the Pearl River estuary (west) and Hangcheng (north)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "No. 108 Baomin No. 2 Road, Xixiang Sub-district, Bao'an District"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Telephone",
+      "value": "0755-27944955 (government services); 0755-27932040 (discipline inspection)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Government email",
+      "value": "xxdgwb@baoan.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "9:00–12:00 and 14:00–18:00 on statutory working days"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "深圳市宝安区西乡街道办事处",
+  "documentTitleEn": "Xixiang Sub-district Office, Bao'an District, Shenzhen",
+  "documentIssuers": [
+    "深圳市宝安区西乡街道办事处"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: 深圳市宝安区西乡街道办事处 (深圳市宝安区西乡街道办事处, https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.",
+  "notes": [
+    "Boundaries, area, communities, population, office address, contact details and office hours are taken verbatim from the official \"Institutional Functions > Institutional Overview\" page."
+  ],
+  "datePublishedBasis": "not-stated"
+}

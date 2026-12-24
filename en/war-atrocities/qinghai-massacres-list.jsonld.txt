@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:qinghai-massacres-list",
+  "name": "Massacres Caused by Japanese Bombing in Qinghai (Partial List)",
+  "description": "Massacres caused by Japanese bombing in Qinghai listed in the article \"The 1941 Japanese Air Raid on Xining: How It Changed Qinghai's Wartime Course\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 1 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Qinghai Province.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Japanese Air Raid on Xining",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raid on Xining",
+        "startDate": "1941年6月23日",
+        "location": {
+          "@type": "Place",
+          "name": "Xining, Qinghai Province (present-day Xining City, Qinghai)"
+        },
+        "description": "On 23 June 1941 Japanese aircraft bombed Xining, causing heavy casualties. According to the Qinghai provincial government's June 1941 statistics on air-raid casualties: 43 killed, 12 seriously injured and 16 lightly injured; 5 of the dead were policemen and the rest civilians, all the seriously injured were civilians, and the lightly injured included 7 civilians, 1 policeman and 8 soldiers, 71 in total. The raid destroyed 449 civilian houses and 81 rooms in 9 government offices, and 169 households were affected.",
+        "casualtiesEn": "死亡43人、重伤12人、轻伤16人，总计71人；炸毁民房449间、机关9处81间，受难户169户"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-785-78167.html",
+  "datePublished": "2018-07-29",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-785-78167.html",
+  "documentTitle": "1941年日机轰炸西宁：改变青海抗战的历史轨迹",
+  "documentTitleEn": "The 1941 Japanese Air Raid on Xining: How It Changed Qinghai's Wartime Course",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "Only one entry: the article gives a clear death toll for a single case, the 23 June 1941 air raid on Xining; the remaining sections (wartime fundraising, the Eighth Cavalry Division) carry no casualty figures and are not separate entries.",
+    "Figures are copied verbatim from the source: 43 killed, 12 seriously injured, 16 lightly injured, 71 in total; housing damage and affected households follow the source wording.",
+    "Scope is Qinghai Province and only the Xining case recorded in this article; it is not a complete provincial list."
+  ],
+  "evidence": [
+    {
+      "anchor": "1941年6月23日，日军飞机对西宁进行疯狂轰炸,造成严重的人口伤亡。"
+    },
+    {
+      "anchor": "据青海省政府1941年6月对空袭中伤亡人数的统计数字是：死亡43人、重伤12人、轻伤16人。"
+    },
+    {
+      "anchor": "共炸毁民房449间、机关9处81间、受难户达169户"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"The 1941 Japanese Air Raid on Xining: How It Changed Qinghai's Wartime Course\" (2018-07-29)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-785-78167.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-785-78167.html",
+      "name": "1941年日机轰炸西宁：改变青海抗战的历史轨迹"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/qinghai-massacres-list.jsonld",
+      "name": "Massacres Caused by Japanese Bombing in Qinghai (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

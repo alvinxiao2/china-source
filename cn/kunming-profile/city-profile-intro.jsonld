@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:kunming-profile:city-profile-intro",
+  "name": "昆明市情概况",
+  "alternateName": "Kunming Overview",
+  "description": "据昆明市政府门户“走进昆明”页：昆明市位于云南省中部，东经102°10'～103°40'、北纬24°23′～26°33'。南北长237.5千米，东西宽152千米，总面积21012.54平方千米，占云南省行政区域面积的5.3%，是云南省省会、中国西部重要的中心城市之一。地处中国—东盟自由贸易区、大湄公河次区域、泛珠三角经济圈“三圈”交汇点，是我国面向南亚东南亚乃至中东、南欧、非洲的前沿和重要门户。",
+  "text": [
+    "昆明市位于云南省中部，东经102°10'～103°40'、北纬24°23′～26°33'。南北长237.5千米，东西宽152千米，总面积21012.54平方千米，占云南省行政区域面积的5.3%，是云南省省会、中国西部重要的中心城市之一。",
+    "地处中国—东盟自由贸易区、大湄公河次区域、泛珠三角经济圈“三圈”交汇点，是我国面向南亚东南亚乃至中东、南欧、非洲的前沿和重要门户，具有“东连黔桂通沿海，北经川渝进中原，南下越老达泰柬，西接缅甸连印巴”的独特区位优势。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.km.gov.cn/zjkm/index.shtml",
+  "sourceEn": "https://www.km.gov.cn/zjkm/index.shtml",
+  "isBasedOn": "https://www.km.gov.cn/zjkm/index.shtml",
+  "documentTitle": "走进昆明",
+  "documentTitleEn": "Walk into Kunming (Kunming Municipal Government Portal)",
+  "documentIssuers": [
+    "昆明市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：昆明市人民政府（《走进昆明》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.km.gov.cn/zjkm/index.shtml",
+      "name": "走进昆明"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/kunming-profile/city-profile-intro.jsonld",
+      "name": "昆明市情概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

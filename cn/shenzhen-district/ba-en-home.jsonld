@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:ba-en-home",
+  "name": "宝安区（英文城市门户）",
+  "alternateName": "English portal of the Bao'an District People's Government, Shenzhen",
+  "description": "深圳市宝安区政府门户网站英文版首页，面向外籍人士介绍宝安区并集中提供在深生活与办事入口。页面自述宝安区位于深圳西北部，处于广深港澳科技创新走廊与珠三角产业带交汇处；",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市宝安区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "英文门户栏目",
+      "value": "Home / Bao'an Government / News / Business / Life / Services / Travel / Contact Us"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "区位",
+      "value": "深圳西北部，广深港澳科技创新走廊与珠三角产业带交汇处"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "深圳世界街区总面积",
+      "value": "22.8 平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "深圳世界街区常住人口",
+      "value": "152,000 人"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "深圳世界街区位置",
+      "value": "宝安区西北部，跨福海、沙井街道"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "主要交通设施",
+      "value": "深圳宝安国际机场、大铲湾、107 国道、宝安大道"
+    }
+  ],
+  "url": "https://www.baoan.gov.cn/en/index.html",
+  "source": "https://www.baoan.gov.cn/en/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.baoan.gov.cn/en/index.html",
+  "documentTitle": "Welcome to Bao'an Shenzhen",
+  "documentTitleEn": "Welcome to Bao'an Shenzhen",
+  "documentIssuers": [
+    "深圳市宝安区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市宝安区人民政府办公室（《Welcome to Bao'an Shenzhen》 https://www.baoan.gov.cn/en/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "栏目与区情介绍文字取自宝安区政府门户网站英文版首页（Welcome to Bao'an Shenzhen），逐字转写。",
+    "深圳世界街区面积/人口、宝安中心国际化街区等表述照源页逐字转写。"
+  ],
+  "isBasedOn": "https://www.baoan.gov.cn/en/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.baoan.gov.cn/en/index.html",
+      "name": "Welcome to Bao'an Shenzhen"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ba-en-home.jsonld",
+      "name": "宝安区（英文城市门户）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:hangzhou-tourism:culture-heritage",
+  "name": "杭州艺创小镇：文化与科技融合",
+  "alternateName": "Hangzhou Yichuang Town: Culture and Technology Integration",
+  "description": "杭州艺创小镇以“文化+科技”探索高质量发展新路径。第16届中国金鹰电视艺术节微短剧荣誉单元揭晓，小镇企业制作的《盛夏芬德拉》摘得年度微短剧、年度制作方、年度导演、年度编剧、年度男演员5项荣誉；杭州发布首批杭产“AI+电影”培育项目名单，西湖区4个项目入选，背后皆有艺创小镇企业的身影。",
+  "text": [
+    "日前，第16届中国金鹰电视艺术节微短剧荣誉单元揭晓，艺创小镇企业制作的《盛夏芬德拉》摘得年度微短剧、年度制作方、年度导演、年度编剧、年度男演员五项荣誉。",
+    "几乎同一时间，杭州发布首批杭产“AI+电影”培育项目名单，西湖区4个项目入选，背后皆有艺创小镇企业的身影。"
+  ],
+  "datePublished": "2026-11-25",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.hangzhou.gov.cn/col/col812262/art/2026/art_97b9e4b744d9418a8e2c2d5c9ff29152.html",
+  "sourceEn": "https://www.hangzhou.gov.cn/col/col812262/art/2026/art_97b9e4b744d9418a8e2c2d5c9ff29152.html",
+  "isBasedOn": "https://www.hangzhou.gov.cn/col/col812262/art/2026/art_97b9e4b744d9418a8e2c2d5c9ff29152.html",
+  "documentTitle": "艺创小镇探索“文化+科技”新路径",
+  "documentTitleEn": "Yichuang Town Explores a New Path Integrating Culture and Technology",
+  "documentIssuers": [
+    "杭州日报"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：杭州日报（《艺创小镇探索“文化+科技”新路径》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.hangzhou.gov.cn/col/col812262/art/2026/art_97b9e4b744d9418a8e2c2d5c9ff29152.html",
+      "name": "艺创小镇探索“文化+科技”新路径"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/hangzhou-tourism/culture-heritage.jsonld",
+      "name": "杭州艺创小镇：文化与科技融合"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

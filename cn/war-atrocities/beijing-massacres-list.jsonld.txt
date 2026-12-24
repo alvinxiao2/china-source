@@ -1,0 +1,214 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:beijing-massacres-list",
+  "name": "侵华日军在北京地区制造的惨案名录（部分）",
+  "description": "抗日战争纪念网《侵华日军暴行总实录（七）——北京》一文所列日军在北京地区制造的惨案，按该文小标题逐案收录，共 8 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是北京地区惨案的完整统计。",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "密云潮河关惨案",
+      "item": {
+        "@type": "Event",
+        "name": "密云潮河关惨案",
+        "startDate": "1933年4月14日",
+        "location": {
+          "@type": "Place",
+          "name": "河北省密云县潮河关村（今北京市密云区）"
+        },
+        "description": "1933年4月14日拂晓，侵占古北口长城一线的日军第八师团一部100多人进犯潮河关村报复，把村民集中到街头四棵大槐树下用刺刀逐个挑死，贾德明一家五口被杀四口，左英魁一家三口被杀，李发身中四刀幸存。4月16日日军又来“扫茬儿”，用手榴弹炸死多人。这次惨案共有村民83人被杀，360间房屋被烧，200多头牲畜被烧死。",
+        "casualties": "村民83人被杀，烧毁房屋360间，烧死牲畜200多头"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "大兴济德堂惨案",
+      "item": {
+        "@type": "Event",
+        "name": "大兴济德堂惨案",
+        "startDate": "1937年7月27日-28日",
+        "location": {
+          "@type": "Place",
+          "name": "河北省大兴县团河济德堂（今北京市大兴区）"
+        },
+        "description": "1937年7月27日下午，日军二十师团攻占团河，把二十九军残疾人工厂的200余名伤残士兵赶到团河行宫北门外用机枪扫射，全部杀死。28日清晨，日军又将抓来的18名青壮年农民和村民于治久共19人捆起，带到瓜地边排成一列，由士兵逐个用刺刀刺死；18名农民当即惨死，于治久重伤幸存。",
+        "casualties": "残废军人200余人被机枪杀死；18名农民被刺死，1人重伤幸存"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "昌平西山惨案",
+      "item": {
+        "@type": "Event",
+        "name": "昌平西山惨案",
+        "startDate": "1937年8月18日-20日",
+        "location": {
+          "@type": "Place",
+          "name": "河北省昌平县西山溜石港、马刨泉、禾子涧等村（今北京市昌平区）"
+        },
+        "description": "1937年8月18日，日军在昌平西山溜石港村以找回丢失枪支为借口开始屠杀，当日杀害37人、烧房440间；19日在马刨泉村杀害43人；20日在禾子涧村杀害13人。仅三天时间，日军在四个村共残害无辜百姓91人，烧毁房屋500多间。",
+        "casualties": "四个村共残害无辜百姓91人，烧毁房屋500多间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "房山坨里惨案",
+      "item": {
+        "@type": "Event",
+        "name": "房山坨里惨案",
+        "startDate": "1937年8月20日-9月17日",
+        "location": {
+          "@type": "Place",
+          "name": "河北省房山县坨里村（今北京市房山区）"
+        },
+        "description": "1937年8月20日日军进犯房山坨里村，一进村就杀死三名村民，随后在村中搜杀；9月17日，日军把从羊头岗村等地搜出的100多名10岁以上男子赶到二站村西大沟，以检查身体为名认定为八路军或二十九军，用刺刀逐个刺杀，18岁的张润生身中三刀后装死幸存。这次惨案日军共杀害中国村民110人。",
+        "casualties": "共杀害中国村民110人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "丰台米粮屯村惨案",
+      "item": {
+        "@type": "Event",
+        "name": "丰台米粮屯村惨案",
+        "startDate": "1937年11月15日",
+        "location": {
+          "@type": "Place",
+          "name": "河北省宛平县米粮屯村（今北京市丰台区）"
+        },
+        "description": "1937年11月15日天未亮，盘踞长辛店的日军包围丰台米粮屯村，挨户用刺刀刺杀村民。马殿甲的父亲被刺死在炕沿，母亲怀有身孕被刺后胎儿死于腹内，他家被刺死多口。这次屠杀共杀死村民83人，被害者年龄最大的83岁、最小的只有7岁，烧毁民房37间；50多户的小村受害者达37户。",
+        "casualties": "杀死村民83人，烧毁民房37间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "房山龙宝峪惨案",
+      "item": {
+        "@type": "Event",
+        "name": "房山龙宝峪惨案",
+        "startDate": "1938年2月18日-8月13日",
+        "location": {
+          "@type": "Place",
+          "name": "河北省房山县龙宝峪村（今北京市房山区）"
+        },
+        "description": "1938年2月18日，日军在汉奸配合下诱骗躲入煤窑的龙宝峪村民出来，将数十人押到下新房外院，次日晨用枪专打太阳穴，枪杀30多人，李增受伤后装死幸存。8月13日晨，日军又搜捕李兴伍等10余人押到杀人现场全部枪杀。日军在龙宝峪惨案中共杀死无辜村民40余人，烧毁房屋124间。",
+        "casualties": "共杀死无辜村民40余人，烧毁房屋124间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "石景山永定河畔惨案",
+      "item": {
+        "@type": "Event",
+        "name": "石景山永定河畔惨案",
+        "startDate": "1938年5月-6月",
+        "location": {
+          "@type": "Place",
+          "name": "河北省宛平县石景山永定河畔（今北京市石景山区）"
+        },
+        "description": "1938年五六月间，日军把在卢沟桥等战场俘获的宋哲元二十九军和冀东保安队官兵900余名押到石景山制铁所充当劳工，战俘拟暴动未果。翌日下午，一班日军把俘虏押到石景山南麓永定河畔，排长甄审后揪出16人，用铁丝绳索捆绑推到河岸，其中四五人挣脱泅水被枪杀，其余战俘均被杀害。",
+        "casualties": "被俘官兵900余名，16人被揪出后连同其余战俘遭杀害"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "平谷鱼子山惨案",
+      "item": {
+        "@type": "Event",
+        "name": "平谷鱼子山惨案",
+        "startDate": "1938年-1942年",
+        "location": {
+          "@type": "Place",
+          "name": "河北省平谷县鱼子山村（今北京市平谷区）"
+        },
+        "description": "1941年11月19日日军宣布鱼子山为无人区，22日拂晓200多名日军进村，用机枪扫射逃跑人群，当场60多人丧生；12月11日又包围村庄，把王德等4人扔进火里烧死。1942年除夕后大年初一晨，五六百日军再包围鱼子山，把郭福珍的母亲等七位老人推进菜窖纵火烧死，其余大人小孩被刀砍、刺刀挑死。从1938年到1942年仅四年，日军烧了鱼子山2000多间房屋，全村180多人被杀害，10户被杀绝，72名年轻妇女成了寡妇。",
+        "casualties": "全村180多人被杀害，10户被杀绝，72名年轻妇女成寡妇"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45376.html",
+  "datePublished": "2017-02-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45376.html",
+  "documentTitle": "侵华日军暴行总实录（七）——北京",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (VII): Beijing",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本件按源文小标题逐案收录，共 8 条，全部为源文单列小标题的个案。",
+    "条目中的旧县名照源文保留，并在地点后注明今属行政区（如密云、大兴、昌平、房山、平谷当时属河北省）。",
+    "石景山永定河畔惨案源文称被俘官兵 900 余名、揪出 16 人后“其余战俘均被杀害”，未给精确死亡总数，本件照实标注。",
+    "本件覆盖范围为北京市现辖区域，且仅限该文所列 8 案；源文为转载综述，属媒体类来源（sourceType=media），非官方档案。"
+  ],
+  "evidence": [
+    {
+      "anchor": "这次惨案，有村民83人被杀，360间房屋被烧"
+    },
+    {
+      "anchor": "200余人全被杀死"
+    },
+    {
+      "anchor": "仅三天时间，日军在四个村就残害无辜百姓91人"
+    },
+    {
+      "anchor": "这次惨案日军共杀害中国村民110人"
+    },
+    {
+      "anchor": "这次屠杀共杀死村民83人"
+    },
+    {
+      "anchor": "日军在龙宝峪惨案中共杀死无辜村民40余人"
+    },
+    {
+      "anchor": "其余战俘均被杀害"
+    },
+    {
+      "anchor": "鱼子山村共有180多人被杀害"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《侵华日军暴行总实录（七）——北京》（2017-02-13）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45376.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45376.html",
+      "name": "侵华日军暴行总实录（七）——北京"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/beijing-massacres-list.jsonld",
+      "name": "侵华日军在北京地区制造的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

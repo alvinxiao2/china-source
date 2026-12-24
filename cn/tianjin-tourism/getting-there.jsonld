@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:tianjin-tourism:getting-there",
+  "name": "天津游览线路与景点",
+  "alternateName": "Tianjin Tourist Routes and Attractions",
+  "description": "天津政务网列出山野名胜与滨海休闲类景区，包括九山顶自然风景区、天津蓟洲国际旅游度假村、元古奇石林风景区、梨木台自然风景区、白蛇谷自然风景区，以及“天津之眼”摩天轮、宁园旅游景区、天津大沽口炮台遗址景区、天津海昌极地海洋世界等。",
+  "text": [
+    "九山顶自然风景区 天津蓟洲国际旅游度假村 元古奇石林风景区 梨木台自然风景区 白蛇谷自然风景区",
+    "“天津之眼”摩天轮 宁园旅游景区 天津大沽口炮台遗址景区 天津海昌极地海洋世界"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.tj.gov.cn/sq/",
+  "sourceEn": "https://www.tj.gov.cn/sq/",
+  "isBasedOn": "https://www.tj.gov.cn/sq/",
+  "documentTitle": "市情_天津政务网 景点名录",
+  "documentTitleEn": "City Profile — Tianjin Government Portal, Attraction Directory",
+  "documentIssuers": [
+    "天津市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：天津市人民政府（《市情_天津政务网 景点名录》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.tj.gov.cn/sq/",
+      "name": "市情_天津政务网 景点名录"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/tianjin-tourism/getting-there.jsonld",
+      "name": "天津游览线路与景点"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

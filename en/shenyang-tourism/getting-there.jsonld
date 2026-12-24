@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenyang-tourism:getting-there",
+  "name": "Shenyang Urban Transport and Travel Tips",
+  "alternateName": "沈阳城市交通与出行提示",
+  "description": "The government-public interaction section of the Shenyang portal carries citizen feedback on transport facilities, such as the unreasonable guardrail setting at Exit B2 of the City Library Station on Metro Line 2 (2026-08-21). The portal also showcases road construction achievements including the completed quality upgrading project of the North Second Ring Expressway and the renovated Changqing Bridge, and provides service entrances such as the mayor's mailbox and the 12345 hotline.",
+  "text": [
+    "The guardrail at Exit B2 of City Library Station on Shenyang Metro Line 2 is unreasonably set, 2026-08-21; mayor's mailbox; 12345 hotline; press conference; online interview.",
+    "The quality upgrading project of Shenyang's North Second Ring Expressway has been completed; previous picture, next picture."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.shenyang.gov.cn/",
+  "sourceEn": "https://www.shenyang.gov.cn/",
+  "isBasedOn": "https://www.shenyang.gov.cn/",
+  "documentTitle": "沈阳市人民政府网 首页 政民互动",
+  "documentTitleEn": "Shenyang Municipal Government Portal Home — Government-Public Interaction",
+  "documentIssuers": [
+    "沈阳市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：沈阳市人民政府（《沈阳市人民政府网 首页 政民互动》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.shenyang.gov.cn/",
+      "name": "沈阳市人民政府网 首页 政民互动"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenyang-tourism/getting-there.jsonld",
+      "name": "Shenyang Urban Transport and Travel Tips"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

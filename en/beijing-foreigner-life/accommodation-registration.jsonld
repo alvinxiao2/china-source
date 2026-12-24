@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:beijing-foreigner-life:accommodation-registration",
+  "name": "Accommodation Registration for Foreigners in Beijing",
+  "alternateName": "外国人住宿登记办理指南",
+  "description": "Under Article 39 of the Exit and Entry Administration Law of the People's Republic of China, hotels must register foreigners staying at hotels and submit their information to the public security organ; foreigners residing or staying outside hotels must register with the local public security organ within 24 hours after check-in, either by themselves or by the person providing accommodation. Registration may be completed through the National Immigration Administration government service platform (website, the “Immigration Bureau 12367” app, WeChat mini programme, or Alipay mini programme) in the “Foreigners' Services” module. As of March 20, 2026, an online service is being piloted in 7 provinces (autonomous regions and municipalities) including Hebei, Liaoning, Zhejiang, Hubei, Guangxi, Chongqing, and Sichuan. One may also call the 12367 hotline or go to the local exit and entry service window or police station for on-site handling.",
+  "text": [
+    "According to Article 39 of the Exit and Entry Administration Law of the People's Republic of China, when a foreigner stays at a hotel in China, the hotel shall handle accommodation registration for him or her in accordance with the relevant provisions on public security administration of the hotel industry, and submit the foreigner's accommodation registration information to the local public security organ; when a foreigner resides or stays at a place other than a hotel, he or she shall, within 24 hours after check-in, register with the public security organ of the place of residence by himself or herself or by the person providing the accommodation.",
+    "The person providing accommodation or the person staying may use the government service platform of the National Immigration Administration (the National Immigration Administration government service website, the “Immigration Bureau 12367” app, the “Immigration Bureau 12367” WeChat mini programme, or the Alipay mini programme), and, in the “Foreigners' Services” accommodation registration module, complete the steps as prompted after registration and authentication.",
+    "As of March 20, 2026, the National Immigration Administration has launched a pilot online service for accommodation registration of foreigners outside hotels in 7 provinces (autonomous regions and municipalities) including Hebei, Liaoning, Zhejiang, Hubei, Guangxi, Chongqing, and Sichuan.",
+    "Alternatively, you may call the National Immigration Administration's 12367 service hotline for consultation. You may also go to the external service window of the exit and entry administration authority of the public security organ at your place of residence, or to the local police station, to seek on-site assistance from staff."
+  ],
+  "datePublished": "2026-03-20",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://gaj.beijing.gov.cn/wsgs/2024zcjd/202603/t20260320_4562978.html",
+  "sourceEn": "https://gaj.beijing.gov.cn/wsgs/2024zcjd/202603/t20260320_4562978.html",
+  "isBasedOn": "https://gaj.beijing.gov.cn/wsgs/2024zcjd/202603/t20260320_4562978.html",
+  "documentTitle": "政策解读_北京市公安局",
+  "documentTitleEn": "Policy Interpretation - Beijing Municipal Public Security Bureau",
+  "documentIssuers": [
+    "北京市公安局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：北京市公安局（《政策解读_北京市公安局》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面由北京市公安局发布，但网上办理试点范围为河北、辽宁、浙江、湖北、广西、重庆、四川等7省（区、市），未含北京；北京本地仍以属地派出所/出入境窗口现场办理为主。页面未列材料清单。24小时＝24小时。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://gaj.beijing.gov.cn/wsgs/2024zcjd/202603/t20260320_4562978.html",
+      "name": "政策解读_北京市公安局"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/beijing-foreigner-life/accommodation-registration.jsonld",
+      "name": "Accommodation Registration for Foreigners in Beijing"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "verificationStatus": "unverified",
+  "translationType": "machine"
+}

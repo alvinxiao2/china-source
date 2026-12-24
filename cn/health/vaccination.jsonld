@@ -1,0 +1,148 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:health:vaccination",
+  "name": "广东省国家免疫规划疫苗免疫程序（深圳）",
+  "description": "深圳市卫生健康委员会「疫苗接种」专题公布《广东省国家免疫规划疫苗免疫程序》，按年龄列出乙肝疫苗、卡介苗、脊灰疫苗、百白破疫苗、麻风疫苗、麻腮风疫苗、乙脑减毒活疫苗、A群流脑多糖疫苗、水痘疫苗、A+C群流脑疫苗、甲肝减毒活疫苗的接种剂次。",
+  "numberOfItems": 15,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "出生时",
+      "description": "乙肝疫苗：第1剂；卡介苗：第1剂"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "1月龄",
+      "description": "乙肝疫苗：第2剂"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "2月龄",
+      "description": "脊灰疫苗：第1剂；百白破疫苗：第1剂"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "3月龄",
+      "description": "脊灰疫苗：第2剂"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "4月龄",
+      "description": "脊灰疫苗：第3剂；百白破疫苗：第2剂"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "5月龄"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "6月龄",
+      "description": "乙肝疫苗：第3剂；百白破疫苗：第3剂；A群流脑多糖疫苗：第1剂"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "8月龄",
+      "description": "麻风疫苗：第1剂；乙脑减毒活疫苗：第1剂"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "9月龄",
+      "description": "A群流脑多糖疫苗：第2剂"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "12月龄",
+      "description": "水痘疫苗：第1剂(2014年12月1日后出生)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "18月龄",
+      "description": "百白破疫苗：第4剂；麻腮风疫苗：第1剂；甲肝减毒活疫苗：第1剂"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "2周岁",
+      "description": "乙脑减毒活疫苗：第2剂；甲肝减毒活疫苗：第2剂"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "3周岁",
+      "description": "A+C群流脑疫苗：第1剂"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "4周岁",
+      "description": "脊灰疫苗：第4剂；水痘疫苗：第2剂(2014年12月1日后出生)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "6周岁",
+      "description": "百白破疫苗：第5剂；A+C群流脑疫苗：第2剂"
+    }
+  ],
+  "source": "https://wjw.sz.gov.cn/ztzl/ymjz/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://wjw.sz.gov.cn/ztzl/ymjz/index.html",
+  "documentTitle": "疫苗接种（深圳市卫生健康委员会）",
+  "documentTitleEn": "Vaccination (Shenzhen Municipal Health Commission)",
+  "documentIssuers": [
+    "深圳市卫生健康委员会"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市卫生健康委员会（《疫苗接种（深圳市卫生健康委员会）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "《广东省国家免疫规划疫苗免疫程序》原表为「年龄 × 疫苗 × 剂次」矩阵；本件按年龄行转写，疫苗名称与剂次逐字取自源页表格；「5月龄」行源页无接种剂次，如实保留为空。",
+    "疫苗接种机构另见「疫苗接种机构」查询页（https://wjw.sz.gov.cn/bmfw/wycx/ggws/ymjzjg/index.html，按地区与名称查询）及「卡介苗预防接种门诊」「狂犬病预防处置门诊」入口。",
+    "服务时间照录源页：「服务时间：国家法定节假日不安排接种。」",
+    "源页另有疫苗相关政策与常见问题列表（如 HPV 疫苗、流感疫苗等），未逐条收录。"
+  ],
+  "isBasedOn": "https://wjw.sz.gov.cn/ztzl/ymjz/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wjw.sz.gov.cn/ztzl/ymjz/index.html",
+      "name": "疫苗接种（深圳市卫生健康委员会）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/vaccination.jsonld",
+      "name": "广东省国家免疫规划疫苗免疫程序（深圳）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

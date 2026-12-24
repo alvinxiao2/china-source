@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-profile:city-positioning",
+  "name": "Shenzhen's City Positioning and Phased Goals",
+  "description": "In August 2019, the CPC Central Committee and the State Council issued the Guidelines on Supporting Shenzhen in Building a Pilot Demonstration Area of Socialism with Chinese Characteristics, and the city was once again presented with a new major opportunity and a powerful mission.",
+  "text": [
+    "In August 2019, the CPC Central Committee and the State Council issued the Guidelines on Supporting Shenzhen in Building a Pilot Demonstration Area of Socialism with Chinese Characteristics, and the city was once again presented with a new major opportunity and a powerful mission. In accordance with the requirements of building \"a model city of high-quality development,\" \"a model city under the rule of law,\" \"a model city of urban civilization,\" \"a beacon for people's wellbeing\" and \"a vanguard of sustainable development,\" Shenzhen is striving to continue to create new and greater miracles.",
+    "Shenzhen is committed to building a globally influential economic hub by continuously accelerating the construction of an advanced manufacturing center, a technology innovation center, a consumption center, a logistics center and a financial center with global influence.",
+    "By 2025, Shenzhen will be among the top global cities in terms of economic strength and quality of development, possessing world-class R&D investment intensity and industrial innovation capacity; the city will become a modern, international and innovative city. By 2035, Shenzhen's high-quality development will be a national model, and it will lead the world in comprehensive economic competitiveness. By the middle of this century, Shenzhen will stand out as one of the world's advanced cities and become a global benchmark city with outstanding competitiveness, innovation and influence."
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Five strategic positions",
+      "value": "A model city of high-quality development; a model city under the rule of law; a model city of urban civilization; a beacon for people's wellbeing; a vanguard of sustainable development"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Phased goals",
+      "value": "By 2025, a modern, international and innovative city; by 2035, an exemplary city for building a modern socialist country; by the middle of this century, a global benchmark city"
+    }
+  ],
+  "datePublished": "2025-08-08",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "source": "https://www.sz.gov.cn/cn/zjsz/gl/content/post_12318789.html",
+  "sourceEn": "https://www.sz.gov.cn/cn/zjsz/gl/content/post_12318789.html",
+  "documentTitle": "Mission (Shenzhen Basics)",
+  "documentTitleEn": "Mission (Shenzhen Basics)",
+  "documentIssuers": [
+    "Information Office of Shenzhen Municipal Government"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Information Office of Shenzhen Municipal Government (\"Mission (Shenzhen Basics)\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "The phrase \"core engine of the Guangdong-Hong Kong-Macao Greater Bay Area\" from the boss's checklist does not appear on the source page and is therefore not included in the body."
+  ]
+}

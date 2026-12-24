@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-immigration:nia-english-foreigner-guidelines",
+  "name": "National Immigration Administration English Site - Guidelines for Foreigners",
+  "description": "The \"Services > Guidelines for Foreigners\" column on the National Immigration Administration English site (en.nia.gov.cn), providing English service guidelines for foreigners' entry, exit, stay (residence) and affairs in China.It includes: Entry-Exit and Stay (Residence) of Foreigners; Nationality Application; Exit-Entry Border Inspection; Download (including the Visa and Residence Permit Application Form); Fee Schedule; and Entry-Exit Document Samples.",
+  "numberOfItems": 7,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Entry-Exit and Stay (Residence) of Foreigners",
+      "description": "Includes Guidelines for Approval of Foreign Nationals' Eligibility for Permanent Residence (2023-03-27), Service Guide on Issuance of Exit-Entry Permits for Foreigners, Service Guide on Issuance of Residence Permit for Foreigners, Service Guide on Issuance of Travel Permits for Foreigners, and Guide on Visa Extension, Change and Reissuance for Foreigners (all 2021-04-01)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Nationality Application",
+      "description": "Includes Instructions on Application for Renunciation of Chinese Nationality, Application for Naturalization as a Chinese National, and Application for Restoration of Chinese Nationality (all 2021-04-01)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Exit-Entry Border Inspection",
+      "description": "Includes Interpretation of 24-hour Visa-free Transit Policy for Foreigners, Regulations on Luggage and Goods Inspection at Frontier Inspection Stations, Regulations for Foreign Passengers Transiting through China by International Flights, Border Inspection Exemption for 24-Hour Transit Passengers Piloted at Beijing Capital..., and Ministry of Public Security Simplifies Border Inspection for Flight Crews (all 2021-04-01)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Download",
+      "description": "Includes the Visa and Residence Permit Application Form (2021-04-01)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Fee Schedule",
+      "description": "Fee Schedule (2021-04-14)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Entry-Exit Document Samples",
+      "description": "Includes Sample of Residence Permit, Sample of Group Visa, Sample of Visa, Sample of Foreigners' Travel Permit and Sample of Exit-Entry Permit (all 2021-04-01)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Office Enquiries",
+      "description": "URL: https://en.nia.gov.cn/n147423/n147493/en-bsjg/index.html (200, 61863 B); a list of service points at major ports."
+    }
+  ],
+  "source": "https://en.nia.gov.cn/n147423/n147478/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://en.nia.gov.cn/n147423/n147478/index.html",
+  "documentTitle": "Guidelines for Foreigners (National Immigration Administration, English site)",
+  "documentTitleEn": "Guidelines for Foreigners (National Immigration Administration, English site)",
+  "documentIssuers": [
+    "国家移民管理局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 国家移民管理局 (Guidelines for Foreigners (National Immigration Administration, English site))\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "In this direction all reachable .gov.cn endpoints are reachable over HTTPS (no http-only found), so no scheme field is set.",
+    "The source is the original English page (en.nia.gov.cn is a .gov.cn subdomain and may be included); this item's name is the site's original English title, not a self-translation.",
+    "The URLs of the guidelines within the column are given in items; all are original English pages or their column groupings.",
+    "English site homepage https://en.nia.gov.cn/ (200, titled \"National Immigration administration\"); News column https://en.nia.gov.cn/n147413/index.html (200).",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://en.nia.gov.cn/n147423/n147478/index.html",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://en.nia.gov.cn/n147423/n147478/index.html",
+      "name": "Guidelines for Foreigners (National Immigration Administration, English site)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/nia-english-foreigner-guidelines.jsonld",
+      "name": "National Immigration Administration English Site - Guidelines for Foreigners"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

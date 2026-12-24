@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:shenzhen-tech:kunpeng-youth",
+  "name": "2026年深圳鲲鹏青年创新项目",
+  "description": "《2026年深圳鲲鹏青年创新项目申请指南》已发布，网上填报受理时间2026年8月3日-9月4日（截至18:00）。鲲鹏青年项目面向全球开展创新创业的青年，采取“先入库，后支持”的工作机制，入库方式包括直接入库、推荐入库和邀请入库；",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "网上填报受理时间：2026年8月3日-9月4日（截至18:00）。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "申请单位或团队必须自主申报，原则上使用项目负责人账号登录深圳市科技业务管理系统（https://sticapply.sz.gov.cn）在线填报或下载填报。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "在线填报申请书，按照《申请指南》要求上传申请材料的电子扫描件（复印件需加盖申请单位公章或团队签字），提交审核后点击“签字盖章页打印”，在受理时间内签字盖章并扫描上传提交受理（系统受理状态为“待窗口受理”）。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "项目受理无需向政务服务中心窗口提交书面申请材料；项目获得立项资助后，申请单位须提交书面申请材料并验原件（提交时间和方式另行通知）。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "项目入库：鲲鹏项目入库地址 http://stic.sz.gov.cn/xxgk/ztzl/kunpeng/；业务咨询电话 0755-83699869、26551943、83672185。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "深圳市科技业务管理系统（https://sticapply.sz.gov.cn）"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "鲲鹏青年项目库（http://stic.sz.gov.cn/xxgk/ztzl/kunpeng/）"
+    }
+  ],
+  "totalTime": "官方原文未列明，建议以办理机构实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以办理机构实时信息为准",
+  "source": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_12897403.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_12897403.html",
+  "documentTitle": "深圳市科技创新局关于发布《2026年深圳鲲鹏青年创新项目申请指南》的通知",
+  "documentTitleEn": "Notice of the Shenzhen Science and Technology Innovation Bureau on Issuing the 2026 Application Guidelines for the Shenzhen Kunpeng Youth Innovation Programme",
+  "documentIssuers": [
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市科技创新局（《深圳市科技创新局关于发布《2026年深圳鲲鹏青年创新项目申请指南》的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "管理办法：《深圳鲲鹏青年创新创业项目管理办法》（https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12826929.html，深科创规〔2025〕2号，签发 2025-04-18，实施 2025-05-01，有效期5年）。要点：申请入库的项目负责人年龄不超过40周岁（女性可放宽至43周岁），大专及以上学历（含在读、休学）；项目负责人为退役军人的，年龄不超过45周岁，特别优秀者可适当放宽年龄；项目团队成员不少于2人；可叠加享有相应赛事奖金；鲲鹏青年项目纳入深圳市科技创新种子基金库，可获人才优惠、办公场地支持、科技金融支持等。",
+    "政策解读：https://stic.sz.gov.cn/xxgk/zcfg/zcjd/content/post_12957992.html（2025-04-18）。",
+    "源页未列 totalTime / estimatedCost。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/xxgk/tzgg/content/post_12897403.html",
+  "datePublishedBasis": "not-stated"
+}

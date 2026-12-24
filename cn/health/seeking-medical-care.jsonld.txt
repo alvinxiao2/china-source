@@ -1,0 +1,110 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:health:seeking-medical-care",
+  "name": "外国人就医指南",
+  "alternateName": "Medical Guide for Foreigners in Shenzhen",
+  "description": "深圳拥有全城优质医疗资源，可提供多样化医疗与健康服务。本指南面向外国人，说明在深圳看医生的流程：如何预约挂号（微信、网上、电话、现场 4 种方式）、就诊的 6 个步骤，以及海外商业保险的三种支付方式；并附福田区公共医疗机构名录（15 家，含地址与预约电话）。",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "微信预约（WeChat appointment）",
+      "description": "关注医院官方微信公众号进行预约；也可使用“健康 160”或“健康深圳”微信公众号，并打开微信小程序“社康通”（Shekangtong）进行预约挂号。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "网上预约（Online appointment）",
+      "description": "使用中国主流搜索引擎百度，搜索对应医院官方网站进行挂号。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "电话预约（Appointment by telephone）",
+      "description": "通过百度搜索对应医疗机构的服务电话进行预约（公立医院预约电话见本件 notes 名录）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "现场预约（On-site appointment）",
+      "description": "前往医疗机构，现场预约或挂号。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "就诊流程（6 步）",
+      "description": "第 1 步挂号 → 第 2 步前往医疗机构 → 第 3 步接受医生诊断 → 第 4 步取得检查申请单／处方 → 第 5 步缴费 → 第 6 步接受检查／取药。（照源页逐字：Registration / Attend the medical institution / Receive the doctor's diagnosis / Obtain the examination application forms / prescriptions / Pay the fee / Undergo examinations / receive prescribed medicine）"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "海外商业保险支付方式（三种）",
+      "description": "A 商业保险直接支付；B 先由医保支付、再由商业保险报销；C 先自费、再由商业保险报销。以上门诊保险支付方式仅供参考，具体报销形式与金额以保险公司说明为准。"
+    }
+  ],
+  "source": "https://www.amazingshenzhen.com.cn/content/2024-10/09/content_31260565.htm",
+  "datePublished": "2024-10-09",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished 来源",
+      "value": "来源页原文标注：2024-10-09（https://www.amazingshenzhen.com.cn/content/2024-10/09/content_31260565.htm）"
+    }
+  ],
+  "sourceEn": "https://www.amazingshenzhen.com.cn/content/2024-10/09/content_31260565.htm",
+  "sourceType": "official",
+  "documentTitle": "How to see a doctor in Shenzhen?",
+  "documentTitleEn": "How to see a doctor in Shenzhen?",
+  "documentIssuers": [
+    "Shenzhen Daily（深圳日报）",
+    "Amazing Shenzhen（eyeshenzhen.com 英文门户）"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Shenzhen Daily（深圳日报）、Amazing Shenzhen（eyeshenzhen.com 英文门户）（《How to see a doctor in Shenzhen?》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "来源说明：Amazing Shenzhen（eyeshenzhen.com 英文门户的内容宿主 amazingshenzhen.com.cn，深圳日报运营），栏目 Work & Life > Hospitals（医院）。",
+    "源页发布时间：2024-10-09 18:17:05（照源页逐字）。",
+    "sourceType = official-portal：eyeshenzhen.com 系深圳市委宣传部指导、深圳日报运营的官方英文门户，非 .gov.cn，比照 apec2026.cn 例外制收录。",
+    "源页为英文，正文未提供中文机构名；本件为中文转述，机构名与地址照录英文原文。",
+    "源页流程原文（逐字）：1. Registration 2. Attend the medical institution 3. Receive the doctor' s diagnosis 4. Obtain the examination application forms / prescriptions 5. Pay the fee 6. Undergo examinations / receive prescribed medicine。",
+    "源页海外商业保险原文（逐字）：A. Direct payment of commercial insurance；B. 1 Medical insurance paid first / 2 Then commercial insurance reimbursed；C. 1 Out-of-pocket expenses paid first / 2 Then commercial insurance reimbursed。源页注：the specific forms and amount of reimbursement shall be subject to the insurance company's instructions。",
+    "源页急诊提示（逐字）：Call 120 for an ambulance escort which requires first aid. Make an appointment registration for general diseases.",
+    "福田区公共医疗机构名录（照源页逐字，共 15 家：市级 7 家 + 区级/社康 8 家）\n【市级医院 Municipal level hospitals】\n1. Shenzhen Second People's Hospital — Address: No. 3002 Sungang West Road, Futian；Appointment hotline: 0755-83366388\n2. The University of HongKong-Shenzhen Hospital — Address: Haiyuan 1st Road, Futian (Junction of Qiaocheng East Road and Baishi Road)；Appointment hotline: 0755-86913333\n3. Peking University Shenzhen Hospital — Address: No. 1120 Lianhua Road, Futian；Appointment hotline: 0755-83923333\n4. Shenzhen Traditional Chinese Medicine Hospital — Address: No.1 Fuhua Road, Futian；Appointment hotline: 0755-88359666\n5. Shenzhen Children's Hospital — Address: No.7019 Yitian Road, Futian；Appointment hotline: 0755-83936101\n6. Shenzhen Matcrnity &Child Healthcare Hospital — Address: No.2004 Hongli Road, Futian；Appointment hotline: 0755-82889999\n7. Shenzhen Eye Hospital — Address: No.18 Zetian Road, Futian；Appointment hotline: 0755-23959510\n【区级医院 Distric level hospitals】\n8. The Eighth Afliated Hospital, Sun Yat-Sen Universily (Futian, Shenzhen) — Address: No.3025 Shennan Middle Road, Futian；Appointment hotline: 0755-83986136\n9. Shenzhen Hospital of Guangzhou University ofChinese Medicine (Futian) — Address: No.6001 Beihuan Blvd, Futian；Appointment hotline: 0755-83548611/83549999\n10. The Second People's Hospital of Futian District, Shenzhen — Address: No.27 Zhongkang Road, Shangmeilin, Futian；Appointment hotline: 0755-82811986\n11. Shenzhen Futian District Materity & Child Healthcare Hospital — Address: No.2002 Jintian Road, Futian；Appointment hotline: 0755-83823120\n12. Shenzhen Futian Hospital for Rheumatic Discases — Address: No.22 Nonglin Road, Futian；Appointment hotline: 18138433272\n13. Shenzhen TCM Anorectal Hospital (Futian) — Address: No.1 Songling Road, Futian；Appointment hotline: 0755-82058666\n14. Futian Centerfor Chronic Disease Control — Address: No. 18 Xinzhou 8th Street, Futian；Appointment hotline: 0755-83304922\n15. Xiasha Community HealthCenter — Address: 1F & 2F, Building 3, Kingkey Binhe；Appointment hotline: 0755-83868571",
+    "拼写照录说明：源页英文存在多处拼写与空格错误（Matcrnity、Afliated、Universily、Discases、Centerfor、HealthCenter、ofChinese、HongKong-Shenzhen、Distric 等），本件照录源页原文、不代改，以免与源页核对时对不上。",
+    "源页名录原文注：公立医院预约电话见文末（See the public hospital reservation phone numbers at the end of this article）。",
+    "本件面向外籍人士就医，与《深圳本地就医指南》（collectionpage:cn:health:guide，源 wjw.sz.gov.cn）互为对照，二者不同对象、非重复。"
+  ],
+  "isBasedOn": "https://www.amazingshenzhen.com.cn/content/2024-10/09/content_31260565.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.amazingshenzhen.com.cn/content/2024-10/09/content_31260565.htm",
+      "name": "How to see a doctor in Shenzhen?"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/health/seeking-medical-care.jsonld",
+      "name": "外国人就医指南"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

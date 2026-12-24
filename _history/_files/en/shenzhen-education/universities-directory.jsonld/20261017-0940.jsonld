@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-education:universities-directory",
+  "name": "Major Universities in Shenzhen",
+  "alternateName": "深圳主要高校名录",
+  "description": "This item aggregates six university profiles from the eyeshenzhen.com Education section, reproducing the history, school/program details, addresses, metro access and phone numbers given on the source pages. Institutions covered: Shenzhen University of Information Technology, The Chinese University of Hong Kong, Shenzhen, Shenzhen City Polytechnic, Shenzhen Polytechnic University, Shenzhen University, and Southern University of Science and Technology.",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shenzhen University of Information Technology",
+      "description": "Shenzhen University of Information Technology officially opened on Jan. 8, 2026. It evolved from the former Shenzhen Institute of Information Technology, which was founded in 2002. In its initial phase, the university will offer five vocational undergraduate programs: software engineering technology, modern communication engineering, integrated circuit engineering technology, intelligent manufacturing engineering technology, and embedded technology. Focused on information technology, the university has developed strong clusters of majors in integrated circuits, artificial intelligence, software technology, intelligent manufacturing, and modern communications. Its engineering science discipline has entered the ESI global rankings. Add: 2188 Longxiang Blvd., Longgang District (Shenzhen University of Information Technology, No. 2188 Longxiang Blvd., Longgang District). Metro: Line 3, 14 or 16 to Universiade Station, then take a taxi. Tel: 89226360/89226361"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "The Chinese University of Hong Kong, Shenzhen",
+      "description": "The Chinese University of Hong Kong, Shenzhen was founded upon approval by the Ministry of Education in 2014 and in accordance with the Regulations of the People's Republic of China on Chinese-Foreign Cooperation in Running Schools. Currently, more than 9,000 students are studying at The Chinese University of Hong Kong, Shenzhen. Over the past eight years, the University has established six schools, namely the School of Management and Economics, the School of Science and Engineering, the School of Humanities and Social Sciences, the School of Data Science, the School of Music, and the School of Medicine. These six schools, together with the Graduate School, offer 26 undergraduate programs and 36 postgraduate programs. As of March 2023, it has signed agreements with over 130 renowned universities in 30 countries across the globe, offering around 230 international programs of different types. Over 60% of undergraduates have participated in overseas academic exchange programs. By September 2022, nearly 520 distinguished scholars have joined our faculty team, each of which has had teaching or research experiences overseas, including 5 Nobel laureates, 2 Turing Award laureates, 1 Fields Medal winner. Add: 2001 Longxiang Blvd., Longgang District, Shenzhen (The Chinese University of Hong Kong, Shenzhen, No. 2001 Longxiang Blvd., Longgang District). Metro: Line 3, 14 or 16 to Universiade Station then take a bus. Tel: 84273284"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Shenzhen City Polytechnic",
+      "description": "Shenzhen City Polytechnic, the fourth higher vocational college to be established in Shenzhen, secured approval from the Ministry of Education in March 2024 for its formation, stemming from the foundation of the Shenzhen Institute of Technology. Located at the heart of Longgang District, the college is slated to commence enrolling students for higher vocational education in 2024, offering an initial array of five majors encompassing computer network technology, modern logistics management, art design (interior design), jewelry design and craftsmanship, and biological products inspection and quarantine. The institution has inaugurated 10 collaborative centers in conjunction with industry titans like Huawei, Amazon, and Siemens, among other Fortune 500 companies. The campus sprawls over 370,000 square meters. Established by the Shenzhen Municipal Government in 1985, the Shenzhen Institute of Technology comprised 13 schools offering 37 programs, with a faculty of more than 700 members and over 11,000 full-time students. Add: 1 Jiangjunmao Road, Wulian Community, Longgang Subdistrict, Longgang District (Shenzhen City Polytechnic, No. 1 Jiangjunmao Road, Wulian Community, Longgang Subdistrict, Longgang District). Tel: 83759856/83759861/83759865"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Shenzhen Polytechnic University",
+      "description": "Founded in 1993 as Shenzhen Polytechnic, the college was one of the first in China specializing in higher vocational and technical education. It was upgraded to Shenzhen Polytechnic University on Sept. 8, 2023, becoming the first university established on the basis of a school specializing in higher vocational and technical education since China unveiled a new set of criteria for vocational undergraduate colleges and universities in 2021. The university currently has three campuses, Xili, Overseas Chinese Town, and Shenshan, with a total area of more than 4,500 mu. The university, with a designated scale of 35,000 students, is allowed to set up its first batch of six vocational undergraduate programs in electronic information engineering technology, modern communication engineering, artificial intelligence engineering technology, intelligent manufacturing engineering technology, new energy automobile engineering technology and digital animation. Add: 7098 Liuxian Avenue, Nanshan District (No. 7098 Liuxian Avenue, Nanshan District). Metro: Line 5 to Liuxiandong Station. Tel: 26731000/26019709/26731842"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Shenzhen University",
+      "description": "Approved by the Ministry of Education of China, Shenzhen University was founded in 1983. With four campuses in Yuehai, Canghai, Lihu and Luohu, the university has grown into a multi-discipline university hosting over 30,000 students, 2,500 professional teachers and staff members. SZU, characterized by its youthful vigor, beautiful campus and rapid growth, offers bachelor, master and PhD degree in great variety of programs. Add: (Yuehai Campus) 3688 Nanhai Boulevard, Nanshan District (Shenzhen University Yuehai Campus, No. 3688 Nanhai Boulevard, Nanshan District); (Lihu Campus) 1066 Xueyuan Road, Nanshan District (Shenzhen University Lihu Campus, No. 1066 Xueyuan Road, Nanshan District). Metro: (Yuehai Campus) Line 1 to Shenzhen University Station; (Lihu Campus) Line 5 to Tanglang Station. Tel: 26558894/26557139"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Southern University of Science and Technology",
+      "description": "Southern University of Science and Technology (SUSTech) is a public university founded in the Shenzhen. It is intended to be a top-tier international university that excels in interdisciplinary research, nurturing innovative talents and delivering new knowledge to the world. SUSTech was launched in 2011 with a mission to reform higher education in China. Since then, it has been widely regarded as a pioneer and innovator in collectively moving China's higher education forward to match the country's ever-growing role in the international arena. Add: 1088 Xueyuan Boulevard, Nanshan District (Southern University of Science and Technology, No. 1088 Xueyuan Boulevard, Nanshan District). Metro: Line 5 to Tanglang Station. Tel: 88015435/88018005"
+    }
+  ],
+  "source": "https://www.eyeshenzhen.com/content/2026-01/14/content_31901427.htm",
+  "datePublished": "2026-01-14",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished source",
+      "value": "Stated on the source page: 2026-01-14 (https://www.eyeshenzhen.com/content/2026-01/14/content_31901427.htm)"
+    }
+  ],
+  "sourceEn": "https://www.eyeshenzhen.com/content/2026-01/14/content_31901427.htm",
+  "sourceType": "official",
+  "documentTitle": "Shenzhen University of Information Technology",
+  "documentTitleEn": "Shenzhen University of Information Technology",
+  "documentIssuers": [
+    "Shenzhen Daily",
+    "EYESHENZHEN (eyeshenzhen.com English portal)"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Daily; EYESHENZHEN (eyeshenzhen.com English portal) (\"Shenzhen University of Information Technology\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original source.",
+  "notes": [
+    "Aggregate index; specific content is governed by each entity. The source field carries the main source URL; the remaining sources are listed below.",
+    "Aggregated sources (6, all eyeshenzhen.com, HTTP 200):",
+    "  ① main https://www.eyeshenzhen.com/content/2026-01/14/content_31901427.htm \"Shenzhen University of Information Technology\" published 2026-01-14 09:17:53 (source: Shenzhen Daily)",
+    "  ② https://www.eyeshenzhen.com/content/2023-05/12/content_30197677.htm \"The Chinese University of Hong Kong, Shenzhen\" published 2023-05-12 10:47:34",
+    "  ③ https://www.eyeshenzhen.com/content/2024-04/17/content_30874070.htm \"Shenzhen City Polytechnic\" published 2024-04-17 15:57:54 (byline Liu Minxia)",
+    "  ④ https://www.eyeshenzhen.com/content/2023-09/08/content_30462041.htm \"Shenzhen Polytechnic University\" published 2023-09-08 11:42:20 (byline Liu Minxia)",
+    "  ⑤ https://www.eyeshenzhen.com/content/2023-05/12/content_30197679.htm \"Shenzhen University\" published 2023-05-12 10:47:34",
+    "  ⑥ https://www.eyeshenzhen.com/content/2023-05/12/content_30197678.htm \"Southern University of Science and Technology\" published 2023-05-12 10:47:34",
+    "Source note: eyeshenzhen.com English portal, Education section, university profile pages.",
+    "Source publish time: main source 2026-01-14 09:17:53; others per list above (verbatim).",
+    "School names, addresses, phone numbers and metro station names are reproduced verbatim from the source pages.",
+    "The source pages do not list tuition fees or admission policies; not written here (not on source pages).",
+    "sourceType = official-portal: eyeshenzhen.com is the official English portal guided by the Publicity Department of the CPC Shenzhen Municipal Committee and operated by Shenzhen Daily; not .gov.cn, collected under the apec2026.cn-style exception rule."
+  ],
+  "isBasedOn": "https://www.eyeshenzhen.com/content/2026-01/14/content_31901427.htm"
+}

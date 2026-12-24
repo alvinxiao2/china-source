@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:lg-health",
+  "name": "深圳市龙岗区卫生健康局",
+  "alternateName": "Health Commission of Longgang District, Shenzhen",
+  "description": "深圳市龙岗区卫生健康局是龙岗区政府主管卫生健康工作的部门，负责拟订卫生健康事业发展的政策、规划并组织实施，统筹规划卫生健康资源配置，组织拟订并组织实施区域卫生健康规划等。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市龙岗区卫生健康局"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "内设机构",
+      "value": "办公室（工委办公室、信访办）、纪检审计科、法规科、医政医管科、科教科、公卫科、应急科、妇幼和社区健康科、人口科、中医科"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "直属单位",
+      "value": "龙岗区计划生育协会、龙岗区红十字会、龙岗区爱国卫生运动事务中心、龙岗区健康教育与促进中心、龙岗区卫生健康项目推进中心"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "辖区医疗机构",
+      "value": "龙岗中心医院、龙岗区人民医院、龙岗区第二人民医院、龙岗区第三人民医院等"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "工作动态示例",
+      "value": "第 37 个爱国卫生月启动；「五进」行动心理健康服务新模式；六大儿童健康中心揭牌；首家「无感支付」信用医院"
+    }
+  ],
+  "url": "https://www.lg.gov.cn/bmzz/wjj/",
+  "source": "https://www.lg.gov.cn/bmzz/wjj/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.lg.gov.cn/bmzz/wjj/",
+  "documentTitle": "龙岗区卫生健康局-机构概况",
+  "documentTitleEn": "Health Commission of Longgang District - Institutional Profile",
+  "documentIssuers": [
+    "深圳市龙岗区卫生健康局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市龙岗区卫生健康局（《龙岗区卫生健康局-机构概况》 https://www.lg.gov.cn/bmzz/wjj/）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "机构职责、内设机构、直属单位取自龙岗区卫生健康局「机构概况」页，逐字转写。",
+    "辖区医疗机构名录取自龙岗区政府门户网站「政务服务 > 主题服务 > 医疗」页；工作动态示例取自卫生健康局工作动态栏。"
+  ],
+  "isBasedOn": "https://www.lg.gov.cn/bmzz/wjj/",
+  "datePublishedBasis": "not-stated"
+}

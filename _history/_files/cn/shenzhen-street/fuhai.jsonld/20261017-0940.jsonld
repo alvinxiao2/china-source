@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:fuhai",
+  "name": "深圳市宝安区福海街道办事处",
+  "alternateName": "Fuhai Subdistrict Office, Bao'an District, Shenzhen",
+  "description": "深圳市宝安区福海街道办事处是深圳市宝安区人民政府的派出机关。驻地地址为深圳市宝安区福海街道桥和路66号；工作时间9:00-12:00、14:00-18:00；联系电话0755-27380822。辖区面积、下辖社区、人口、成立时间未见官方简介页，查不到。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市宝安区福海街道办事处",
+    "telephone": "0755-27380822",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市宝安区福海街道桥和路66号",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "成立时间",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "面积",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖社区",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "人口",
+      "value": "查不到（官方简介页未载）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系电话",
+      "value": "0755-27380822"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "工作时间",
+      "value": "9:00-12:00、14:00-18:00"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公交指引",
+      "value": "查不到（官方简介页未载）"
+    }
+  ],
+  "url": "https://www.baoan.gov.cn/bafhjd/gkmlpt/index",
+  "source": "https://www.baoan.gov.cn/bafhjd/gkmlpt/index",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.baoan.gov.cn/bafhjd/gkmlpt/index",
+  "documentTitle": "福海街道办事处政府信息公开平台",
+  "documentTitleEn": "福海街道办事处政府信息公开平台 (English translation not available)",
+  "documentIssuers": [
+    "深圳市宝安区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市宝安区人民政府办公室（《福海街道办事处政府信息公开平台》 https://www.baoan.gov.cn/bafhjd/gkmlpt/index）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "本街道未检索到官方「政府机构 > 街道办事处」简介页；机构名称、驻地地址、工作时间取自官方信息公开与深圳市门户网站公布的街道值守信息，联系电话取自官方信息公开平台页脚，均逐字转写。面积/下辖社区/人口源页未载，标为查不到。"
+  ],
+  "isBasedOn": "https://www.baoan.gov.cn/bafhjd/gkmlpt/index",
+  "datePublishedBasis": "not-stated"
+}

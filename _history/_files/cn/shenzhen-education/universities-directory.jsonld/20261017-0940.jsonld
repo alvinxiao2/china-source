@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-education:universities-directory",
+  "name": "深圳主要高校名录",
+  "alternateName": "Major Universities in Shenzhen",
+  "description": "本名录聚合 eyeshenzhen.com 教育栏目 6 篇深圳高校介绍，逐校转录源页所列办学沿革、学院/专业设置、地址、地铁到达方式与电话。收录院校：Shenzhen University of Information Technology、The Chinese University of Hong Kong, Shenzhen、Shenzhen City Polytechnic、Shenzhen Polytechnic University、Shenzhen University、Southern University of Science and Technology。校名、地址、电话、地铁站名照源页逐字。",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shenzhen University of Information Technology",
+      "description": "2026 年 1 月 8 日正式揭牌，前身为 2002 年创办的深圳信息职业技术学院。首期开设 5 个职业本科专业：软件工程技术、现代通信工程、集成电路工程技术、智能制造工程技术、嵌入式技术。学校聚焦信息技术，形成集成电路、人工智能、软件技术、智能制造、现代通信等专业集群；以产教融合为核心，与龙头企业共建先进工程班与特色项目；工程科学学科进入 ESI 全球排名。地址：2188 Longxiang Blvd., Longgang District（龙岗区龙翔大道2188号深圳信息职业技术大学）；地铁：Line 3, 14 or 16 to Universiade Station (大运站), then take a taxi；电话：89226360/89226361"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "The Chinese University of Hong Kong, Shenzhen",
+      "description": "2014 年经教育部批准、依照《中华人民共和国中外合作办学条例》设立，使命是探索连结中国与世界的高等教育新路，培养具全球视野、中华文化传统与社会责任感的创新人才。现有在校生逾 9,000 人。八年间设立 6 个学院：经管学院、理工学院、人文社科学院、数据科学学院、音乐学院、医学院；连同研究生院共开设 26 个本科专业与 36 个研究生专业。截至 2023 年 3 月，已与全球 30 个国家/地区的 130 多所知名高校签署协议，提供约 230 个国际项目；超过 60% 的本科生参加过海外学术交流。截至 2022 年 9 月，近 520 位杰出学者加入教师团队（均有海外教学或研究经历），含 5 位诺贝尔奖得主、2 位图灵奖得主、1 位菲尔兹奖得主。地址：2001 Longxiang Blvd., Longgang District, Shenzhen（龙岗区龙翔大道2001号香港中文大学（深圳））；地铁：Line 3, 14 or 16 to Universiade Station (大运站) then take a bus；电话：84273284"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Shenzhen City Polytechnic",
+      "description": "深圳第 4 所高等职业院校，2024 年 3 月获教育部批准设立，由深圳技师学院基础上升格而来，位于龙岗区中心。2024 年起招收高职学生，首期开设 5 个专业：计算机网络技术、现代物流管理、艺术设计（室内设计）、珠宝设计与工艺、生物产品检验检疫。为加强产教融合、提升就业，与华为、亚马逊、西门子等《财富》世界 500 强企业共建 10 个协同中心。校园依山而建，占地 37 万平方米。其前身深圳技师学院由深圳市政府于 1985 年创办，设 13 个学院、37 个专业，教职工 700 余人，全日制在校生逾 11,000 人，每年为约 20,000 名学生提供技能培训、技能鉴定与继续教育服务。地址：1 Jiangjunmao Road, Wulian Community, Longgang Subdistrict, Longgang District（龙岗区龙岗街道五联社区将军帽路1号深圳城市职业学院）；电话：83759856/83759861/83759865"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Shenzhen Polytechnic University",
+      "description": "1993 年以 Shenzhen Polytechnic 创办，是中国最早开展高等职业技术教育的院校之一。2023 年 9 月 8 日升格为 Shenzhen Polytechnic University，成为中国 2021 年出台职业本科院校新标准以来首所由高等职业技术教育院校基础上升格设立的大学。现设西丽（Xili）、华侨城（Overseas Chinese Town）、深汕（Shenshan）3 个校区，总面积 4,500 余亩；设计规模 35,000 名学生；首批获准开设 6 个职业本科专业：电子信息工程技术、现代通信工程、人工智能工程技术、智能制造工程技术、新能源汽车工程技术、数字动画。地址：7098 Liuxian Avenue, Nanshan District（南山区留仙大道7098号）；地铁：Line 5 to Liuxiandong Station (留仙洞站)；电话：26731000/26019709/26731842"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Shenzhen University",
+      "description": "经教育部批准，深圳大学于 1983 年创办。设粤海、沧海、丽湖、罗湖 4 个校区，已成长为多学科大学，在校生逾 30,000 人、专业教师与职工 2,500 人，提供本科、硕士、博士多层次学位；以年轻活力、校园优美与成长迅速为特色，致力于建设创新、高水平、国际化知名大学。地址：（粤海校区）3688 Nanhai Boulevard, Nanshan District（南山区南海大道3688号深圳大学粤海校区）；（丽湖校区）1066 Xueyuan Road, Nanshan District（南山区学苑路1066号深圳大学丽湖校区）；地铁：（粤海校区）Line 1 to Shenzhen University Station (深大站)；（丽湖校区）Line 5 to Tanglang Station (塘朗站)；电话：26558894/26557139"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Southern University of Science and Technology",
+      "description": "南方科技大学（SUSTech）为一所创办于深圳的公立大学，目标是建成在跨学科研究、创新人才培养与知识产出方面领先的国际化大学。2011 年启动，使命是改革中国高等教育；源页称其自此被广泛视为推动中国高等教育整体前进、匹配国家在国际舞台日益增长角色的先行者与创新者。地址：1088 Xueyuan Boulevard, Nanshan District（南山区学苑大道1088号南方科技大学）；地铁：Line 5 to Tanglang Station (塘朗站)；电话：88015435/88018005"
+    }
+  ],
+  "source": "https://www.eyeshenzhen.com/content/2026-01/14/content_31901427.htm",
+  "datePublished": "2026-01-14",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished 来源",
+      "value": "来源页原文标注：2026-01-14（https://www.eyeshenzhen.com/content/2026-01/14/content_31901427.htm）"
+    }
+  ],
+  "sourceEn": "https://www.eyeshenzhen.com/content/2026-01/14/content_31901427.htm",
+  "sourceType": "official",
+  "documentTitle": "Shenzhen University of Information Technology",
+  "documentTitleEn": "Shenzhen University of Information Technology",
+  "documentIssuers": [
+    "Shenzhen Daily（深圳日报）",
+    "EYESHENZHEN（eyeshenzhen.com 英文门户）"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Shenzhen Daily（深圳日报）、EYESHENZHEN（eyeshenzhen.com 英文门户）（《Shenzhen University of Information Technology》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "本件为聚合名录索引，具体内容以各实体为准。source 填主源 URL，其余源逐条列出如下：",
+    "聚合源（6 条，均 eyeshenzhen.com）：",
+    "  ① 主源 https://www.eyeshenzhen.com/content/2026-01/14/content_31901427.htm 《Shenzhen University of Information Technology》发布时间 2026-01-14 09:17:53（来源方 Shenzhen Daily）",
+    "  ② https://www.eyeshenzhen.com/content/2023-05/12/content_30197677.htm 《The Chinese University of Hong Kong, Shenzhen》发布时间 2023-05-12 10:47:34",
+    "  ③ https://www.eyeshenzhen.com/content/2024-04/17/content_30874070.htm 《Shenzhen City Polytechnic》发布时间 2024-04-17 15:57:54（署名 Liu Minxia）",
+    "  ④ https://www.eyeshenzhen.com/content/2023-09/08/content_30462041.htm 《Shenzhen Polytechnic University》发布时间 2023-09-08 11:42:20（署名 Liu Minxia）",
+    "  ⑤ https://www.eyeshenzhen.com/content/2023-05/12/content_30197679.htm 《Shenzhen University》发布时间 2023-05-12 10:47:34",
+    "  ⑥ https://www.eyeshenzhen.com/content/2023-05/12/content_30197678.htm 《Southern University of Science and Technology》发布时间 2023-05-12 10:47:34",
+    "来源说明：eyeshenzhen.com 英文门户「Education（教育）」栏目高校介绍页。",
+    "源页发布时间：主源 2026-01-14 09:17:53；其余见上逐条（照源页逐字）。",
+    "校名、地址、电话、地铁站名均照源页英文逐字转录；cn 侧为中文转述，源页英文为准。",
+    "源页未列各校学费与招生政策，本件不写；查不到（源页无）。",
+    "sourceType = official-portal 理由：eyeshenzhen.com 系深圳市委宣传部指导、深圳日报运营的官方英文门户，非 .gov.cn，比照 apec2026.cn 例外制收录。"
+  ],
+  "isBasedOn": "https://www.eyeshenzhen.com/content/2026-01/14/content_31901427.htm"
+}

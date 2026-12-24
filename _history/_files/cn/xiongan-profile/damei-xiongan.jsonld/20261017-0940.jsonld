@@ -1,0 +1,113 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:xiongan-profile:damei-xiongan",
+  "name": "大美雄安",
+  "alternateName": "Beautiful Xiongan",
+  "description": "雄安新区区位与区划概况：雄安新区地处北京、天津、保定腹地，距北京、天津均为105公里，距石家庄155公里，距保定30公里，距北京新机场55公里；行政区划上，规划范围包括雄县、容城、安新三县行政辖区（含白洋淀水域），以及任丘市鄚州镇、苟各庄镇、七间房乡和高阳县龙化乡，规划面积1770平方公里。",
+  "numberOfItems": 7,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "雄安概况",
+      "description": "雄安新区地处北京、天津、保定腹地，距北京、天津均为105公里，距石家庄155公里，距保定30公里，距北京新机场55公里，区位优势明显，交通便捷通畅，地质条件稳定，生态环境优良，资源环境承载能力较强，发展空间充裕。"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "行政区划",
+      "description": "雄安新区规划范围包括雄县、容城、安新三县行政辖区（含白洋淀水域），任丘市鄚州镇、苟各庄镇、七间房乡和高阳县龙化乡，规划面积1770平方公里。"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "文化传承",
+      "description": "子栏目，见 xiongan-profile/cultural-heritage。"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "交通",
+      "description": "子栏目，见 xiongan-profile/transportation。"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "旅游",
+      "description": "子栏目，见 xiongan-profile/tourism。"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "美食",
+      "description": "子栏目，见 xiongan-profile/food。"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "历史沿革",
+      "description": "含新中国（2017年设立河北雄安新区至今）、民国、清、明、元、金、宋、五代、唐等历史沿革信息。"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/dmxa/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.xiongan.gov.cn/dmxa/index.html",
+  "documentTitle": "大美雄安",
+  "documentTitleEn": "Beautiful Xiongan",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《大美雄安》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "数据取自中国雄安官网「大美雄安」总栏目页（https://www.xiongan.gov.cn/dmxa/index.html），区位与区划数据逐字转写。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "河北雄安新区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "距北京",
+      "value": "105 公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "距天津",
+      "value": "105 公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "距石家庄",
+      "value": "155 公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "距保定",
+      "value": "30 公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "距北京新机场",
+      "value": "55 公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "规划面积",
+      "value": "1770 平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "规划范围",
+      "value": "雄县、容城、安新三县行政辖区（含白洋淀水域），及任丘市鄚州镇、苟各庄镇、七间房乡和高阳县龙化乡"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/dmxa/index.html",
+  "datePublishedBasis": "not-stated"
+}

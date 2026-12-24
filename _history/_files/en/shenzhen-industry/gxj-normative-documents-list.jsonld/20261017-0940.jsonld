@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-industry:gxj-normative-documents-list",
+  "name": "Catalogue of Normative Documents of the Shenzhen Municipal Bureau of Industry and Information Technology",
+  "description": "The normative-document inquiry page of the Shenzhen Municipal Bureau of Industry and Information Technology, listing document number, title, status, effective date, validity period and expiry date (including currently effective, lapsed and abolished documents).Recent items include the Implementation Rules for the Tiered Cultivation and Management of High-Quality SMEs (2025 Revision) (Shen Gong Xin Gui [2025] No.",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Implementation Rules for the Tiered Cultivation and Management of High-Quality SMEs (2025 Revision) (Shen Gong Xin Gui [2025] No. 8)",
+      "description": "Currently effective, effective 2025-10-11, valid 5 years, until 2030-10-10."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Measures for the Management of Technology-Based Business Incubators (Shen Gong Xin Gui [2025] No. 10)",
+      "description": "Currently effective, effective 2026-01-10, valid 5 years, until 2031-01-09."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Operating Rules for the Project Support Plan for Building a Pioneer City of Artificial Intelligence (2026 Revision) (Shen Gong Xin Gui [2026] No. 1)",
+      "description": "Currently effective, effective 2026-05-01, until 2027-06-30."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Operating Rules for the High-End Equipment Industry Development Support Plan (Shen Gong Xin Gui [2025] No. 7)",
+      "description": "Currently effective, effective 2025-08-17, until 2029-03-19."
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Measures for the Management of the Shenzhen Industrial Development Special Fund for Industry and Information Technology (Shen Gong Xin Gui [2025] No. 6)",
+      "description": "Currently effective, effective 2025-08-02, valid 5 years, until 2030-08-01."
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Implementation Rules for the Tiered Cultivation and Management of High-Quality SMEs (Shen Gong Xin Gui [2022] No. 7)",
+      "description": "Abolished, effective 2022-12-01, originally valid 5 years until 2027-12-01."
+    }
+  ],
+  "source": "https://gxj.sz.gov.cn/xxgk/xxgkml/zcfgjzcjd/gfxwjcx/content/post_8981615.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://gxj.sz.gov.cn/xxgk/xxgkml/zcfgjzcjd/gfxwjcx/content/post_8981615.html",
+  "documentTitle": "深圳市工业和信息化局规范性文件目录",
+  "documentTitleEn": "Catalogue of Normative Documents of the Shenzhen Municipal Bureau of Industry and Information Technology",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Industry and Information Technology"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Industry and Information Technology (\"Catalogue of Normative Documents of the Shenzhen Municipal Bureau of Industry and Information Technology\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The source page was provided on 2026-04-30; it is a dynamic inquiry page whose entries update over time; the above are representative entries as listed (rendered faithfully).",
+    "The itemListElement here is representative, not exhaustive; refer to the source page for the full live list."
+  ],
+  "isBasedOn": "https://gxj.sz.gov.cn/xxgk/xxgkml/zcfgjzcjd/gfxwjcx/content/post_8981615.html",
+  "datePublishedBasis": "not-stated"
+}

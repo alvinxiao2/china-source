@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:dpq-xxgk",
+  "name": "深圳市大鹏新区政府信息公开",
+  "alternateName": "Government information disclosure of Dapeng New District, Shenzhen",
+  "description": "深圳市大鹏新区政府信息公开的制度与入口。依《中华人民共和国政府信息公开条例》（国务院令第711号）制定《深圳市大鹏新区政府信息公开指南》（2025年修订，2025年7月18日发布），由深圳市大鹏新区综合办公室负责新区政府信息公开工作；公开平台网址为 https://www.dpxq.gov.cn/gkmlpt/guide。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市大鹏新区综合办公室",
+    "telephone": "0755-12345"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "公开主体",
+      "value": "深圳市大鹏新区综合办公室"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公开依据",
+      "value": "《中华人民共和国政府信息公开条例》（国务院令第711号）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "信息公开指南",
+      "value": "2025 年修订，2025 年 7 月 18 日发布"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "政府信息公开平台",
+      "value": "https://www.dpxq.gov.cn/gkmlpt/guide"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "政务服务便民热线",
+      "value": "0755-12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公开目录类别",
+      "value": "领导之窗、机构设置、政务动态、部门动态、通知公告、政府公报、政府文件、政策法规、政策解读、执行公开、人事信息、资金信息、审计报告、政府采购、统计数据、行政收费、规划计划、应急管理、重大项目、常务会议、政府工作报告、法治政府工作报告、人大建议答复、政协提案答复、政府网站工作年度报告、历史文件归档（共 26 类）"
+    }
+  ],
+  "url": "https://www.dpxq.gov.cn/xxgk/xxgk/index.html",
+  "source": "https://www.dpxq.gov.cn/xxgk/xxgk/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.dpxq.gov.cn/xxgk/xxgk/index.html",
+  "documentTitle": "政府信息公开目录-大鹏新区政府在线",
+  "documentTitleEn": "Government Information Disclosure Directory - Dapeng New District Government Online",
+  "documentIssuers": [
+    "深圳市大鹏新区综合办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市大鹏新区综合办公室（《政府信息公开目录-大鹏新区政府在线》 https://www.dpxq.gov.cn/xxgk/xxgk/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "公开主体、公开依据、指南修订时间、平台网址与 26 类公开目录均取自官方「政府信息公开目录」页，逐字转写。"
+  ],
+  "isBasedOn": "https://www.dpxq.gov.cn/xxgk/xxgk/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.dpxq.gov.cn/xxgk/xxgk/index.html",
+      "name": "政府信息公开目录-大鹏新区政府在线"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/dpq-xxgk.jsonld",
+      "name": "深圳市大鹏新区政府信息公开"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

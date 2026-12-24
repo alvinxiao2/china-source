@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:jinan-profile:economy",
+  "name": "Economy",
+  "alternateName": "经济概况",
+  "description": "The Jinan portal home page posts cultural, sports and city-service information: the first Jinan-division match of the Quandong Qilu Super League kicked off on 25 April, driving cultural, sports and commercial consumption scenarios alongside admission-ticket printing; the 2025-2026 heating season in the central urban area was extended to midnight on 23 March. The local portal's current content focuses on events and public services and does not disclose citywide economic aggregates, so the entry faithfully reflects the portal text only.",
+  "text": [
+    "The Quandong Qilu Super League's first Jinan-division match kicked off on 25 April, boosting cultural, sports and commercial activities, while admission-ticket printing is under way.",
+    "The 2025-2026 heating season in Jinan's central urban area was extended to midnight on 23 March, covering 15–23 March."
+  ],
+  "datePublished": "2026-10-23",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.jinan.gov.cn/",
+  "sourceEn": "https://www.jinan.gov.cn/",
+  "isBasedOn": "https://www.jinan.gov.cn/",
+  "documentTitle": "济南市政府门户网站首页",
+  "documentTitleEn": "Jinan Municipal Government Portal Home",
+  "documentIssuers": [
+    "济南市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：济南市人民政府（《济南市政府门户网站首页》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.jinan.gov.cn/",
+      "name": "济南市政府门户网站首页"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/jinan-profile/economy.jsonld",
+      "name": "Economy"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

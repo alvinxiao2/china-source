@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:card-national-garden-city",
+  "name": "National Garden City",
+  "alternateName": "国家园林城市",
+  "description": "On May 28, 2016, the 10th China (Wuhan) International Garden Expo closed. At the closing ceremony, an award ceremony was held for National Eco-Garden Cities and National Garden Cities, at which Ulanqab and 46 other cities were awarded the \"National Garden City\" plaque.",
+  "text": [
+    "On May 28, 2016, the 10th China (Wuhan) International Garden Expo closed. At the closing ceremony, an award ceremony was held for National Eco-Garden Cities and National Garden Cities, at which Ulanqab and 46 other cities were awarded the \"National Garden City\" plaque."
+  ],
+  "datePublished": "2021-11-06",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/csmp/16112.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/16112.html",
+  "documentTitle": "国家园林城市",
+  "documentTitleEn": "National Garden City",
+  "documentIssuers": [
+    "People's Government of Ulanqab City"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: People's Government of Ulanqab City (\"国家园林城市\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "第十届中国（武汉）国际园林博览会闭幕",
+      "anchor": "第十届中国（武汉）国际园林博览会闭幕"
+    },
+    {
+      "fact": "乌兰察布市等46座城市被授予“国家园林城市”牌匾",
+      "anchor": "乌兰察布市等46座城市被授予“国家园林城市”牌匾"
+    }
+  ],
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/16112.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/csmp/16112.html",
+      "name": "国家园林城市"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/card-national-garden-city.jsonld",
+      "name": "National Garden City"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

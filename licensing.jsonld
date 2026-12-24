@@ -1,0 +1,271 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "identifier": "licensing",
+  "url": "https://alvinxiao2.github.io/china-source/licensing.jsonld",
+  "name": "授权与交付 · Licensing & Delivery",
+  "alternateName": "China Source Licensing",
+  "inLanguage": [
+    "zh-Hans",
+    "en"
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "isPartOf": {
+    "@type": "WebSite",
+    "url": "https://alvinxiao2.github.io/china-source/",
+    "name": "乾元 · 中国信源"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源 · China Source",
+    "url": "https://alvinxiao2.github.io/china-source/",
+    "email": "contact@qianyuan.ltd"
+  },
+  "datePublished": "2026-10-29",
+  "dateModified": "2026-10-29",
+  "description": "中国信源（China Source）授权与交付说明。当前公开免费开放 483 条中英双语结构化实体（深圳 200 · 雄安 52 · 乌兰察布 70 + 14 个全国通用主题域 161），作为样品可自由阅读、检索与单条引用。中国大陆 297 个地级及以上城市（293 个地级市 + 4 个直辖市）、333 个地级行政区及 394 个县级市全部可按需交付：每座城市从该市发布机关官网重新采集、结构化、双语化并通过 T3 校验，付费确认范围后启动。The 483 entries currently public are a free sample. All 297 prefecture-level cities in mainland China are deliverable on demand through the same documented pipeline; work starts once scope and terms are confirmed.",
+  "mainEntity": [
+    {
+      "@type": "ItemList",
+      "name": "免费开放层 / Free & open now — 483 条，无需授权",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "全国通用层 · National layer — 161 条 · 适用中国大陆全部城市",
+          "description": "14 个主题域，口径由中央部委统一规定，不因城市而异，因此对中国大陆任一城市直接适用：culture-tourism（57）· apec（48）· customs（13）· transport（12）· health（10）· payment（4）· visa（3）· tax（3）· residence（3）· connectivity（2）· stay（2）· work（2）· safety（1）· compliance（1）。These 14 domains follow national-level rules and apply to any city in mainland China."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "深圳 Shenzhen — 200 条",
+          "description": "含 11 个区级部门口径 61 条（福田、罗湖、南山、宝安、龙岗、龙华、坪山、光明、盐田、大鹏新区等），另有街区、产业、科技、教育、出入境、应急、生活服务等专项。已证明可下探到区级部门颗粒度。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "雄安 Xiongan — 52 条",
+          "description": "城市概况 · 政策文件 · 产业布局。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "乌兰察布 Wulanchabu — 70 条",
+          "description": "算力中心规模 · 城市介绍 · 产业数据 · 政策 · 活动。"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "付费交付层 / Deliverable on payment — 全国所有城市",
+      "numberOfItems": 6,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "直辖市 — 4",
+          "description": "北京 · 上海 · 天津 · 重庆。Beijing, Shanghai, Tianjin, Chongqing."
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "地级市 — 293",
+          "description": "中国大陆全部地级市，一个不缺。All 293 prefecture-level cities."
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "地级及以上城市合计 — 297",
+          "description": "中国大陆地级及以上城市全部可交付。All 297 prefecture-level-and-above cities are deliverable."
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "地级行政区（全口径）— 333",
+          "description": "含 7 个地区 · 30 个自治州 · 3 个盟，同样可交付。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "县级市 — 394",
+          "description": "如需下沉到县级市，可另议。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "区级口径 — 按城市定",
+          "description": "深圳已证明可下探到区级部门（61 条 / 11 个区）。其他城市的区级深度按需商定。"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "交付字段 / What you receive",
+      "numberOfItems": 12,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "identifier",
+          "description": "稳定唯一标识（如 policy:en:visa:240h-transit），便于入库与增量更新。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "name / description",
+          "description": "中英双语标题与定义句，英文为自产翻译。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "step",
+          "description": "办事步骤（HowToStep 序列），可直接用于问答与流程引导。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "source / sourceType",
+          "description": "发布机关官网原文 URL；来源类型标记为 official。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "documentTitle / documentIssuers / documentSection / documentPage / documentVersion",
+          "description": "原文定位五件套：文件标题、发布机关、章节、页码、版本。可逐字回查。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "evidence",
+          "description": "逐条 evidence：fact（关键事实）+ anchor（原文原句锚点）。这是「可核验」的实体凭据，不是自述。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "retrievedAt / dateChecked / reviewByDate",
+          "description": "抓取日期、核验日期、下次复审日期。数据新鲜度可判定。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "attribution",
+          "description": "署名与来源声明，满足引用与合规要求。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "verificationStatus",
+          "description": "核验状态（如实标注，未核验不伪装为已核验）。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "publisher",
+          "description": "发布方标识与联系方式。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "isRelatedTo",
+          "description": "关联条目引用，支持跨主题串联。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "格式",
+          "description": "JSON-LD（schema.org 子集），Content-Type: application/ld+json；中英双卷（/cn/ 与 /en/），同 identifier 一一对应。"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "授权粒度 / Licensing granularity",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "按主题域 / By domain",
+          "description": "14 个全国通用主题域中任选其一或多个。适合只做单一场景（如签证、支付、就医）的产品。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "按城市 / By city",
+          "description": "297 个地级及以上城市任选，或指定县级市。适合面向具体落地城市的产品。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "按城市群 / 省",
+          "description": "如粤港澳、长三角、成渝，或整省。适合区域级产品与政府项目。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "全国全量 / Full national",
+          "description": "297 城全量，含后续增量更新与变更日志。"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "流程 / Process",
+      "numberOfItems": 5,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "① 问询",
+          "description": "来信说明用途、目标城市、主题域、使用方式（内部问答 / 对外产品 / 模型训练）。发送至 contact@qianyuan.ltd。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "② 确认范围",
+          "description": "我方回复可交付清单与样例条目（免费样例限 5 条，仅供评估，不含批量下载）。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "③ 试做（可选）",
+          "description": "指定 1 座城市 + 1 个主题域，先做出来供验收。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "④ 报价 · 付费",
+          "description": "按范围报价，确认后即启动。不公开固定价目表。"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "⑤ 交付",
+          "description": "JSON-LD 全量包 + 字段说明 + 更新机制说明。不含独家授权，不含 SLA 承诺。"
+        }
+      ]
+    }
+  ],
+  "usageInfo": "免费层：阅读、检索、索引、引用单条（须署名）。批量获取、整库镜像、再分发、转售、模型训练、替代性竞争产品需书面授权。详见 https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "keywords": "China official information, structured data, JSON-LD, bilingual zh-en, verifiable, source-anchored, all cities mainland China, 297 prefecture-level cities, district-level data, Shenzhen, Xiongan, Wulanchabu, national policy",
+  "seeAlso": [
+    "https://alvinxiao2.github.io/china-source/terms.jsonld",
+    "https://alvinxiao2.github.io/china-source/trust/methodology.jsonld",
+    "https://alvinxiao2.github.io/china-source/llms.txt"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/licensing.jsonld",
+      "name": "授权与交付 · Licensing & Delivery"
+    }
+  ],
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "attribution": "引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL."
+}

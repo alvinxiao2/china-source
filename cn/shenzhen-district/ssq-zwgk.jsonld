@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:ssq-zwgk",
+  "name": "深圳市深汕特别合作区政务公开",
+  "alternateName": "Government Information Disclosure of the Shenzhen-Shanwei Special Cooperation Zone",
+  "description": "深汕特别合作区政务公开涵盖信息公开、决策公开与重点领域信息公开。信息公开包括领导之窗、机构设置、工作报告、人事信息、网站报表、法治政府建设、结果公开、规划计划、行政许可、信用深汕。决策公开包括政策法规、政策解读、重大行政决策、征地信息。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市深汕特别合作区党政办公室"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "信息公开",
+      "value": "领导之窗、机构设置、工作报告、人事信息、网站报表、法治政府建设、结果公开、规划计划、行政许可、信用深汕"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "决策公开",
+      "value": "政策法规、政策解读、重大行政决策、征地信息"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "重点领域信息公开",
+      "value": "资金信息、应急管理、政府采购、安全生产、减税降费、食品药品安全、生态环境、工程建设"
+    }
+  ],
+  "source": "https://www.szss.gov.cn/sstbhzq/cs/zwgk/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szss.gov.cn/sstbhzq/cs/zwgk/index.html",
+  "documentTitle": "政务公开_深汕网",
+  "documentTitleEn": "Government Information Disclosure - Shenzhen-Shanwei Special Cooperation Zone",
+  "documentIssuers": [
+    "深圳市深汕特别合作区党政办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市深汕特别合作区党政办公室（《政务公开_深汕网》 https://www.szss.gov.cn/sstbhzq/cs/zwgk/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "信息公开、决策公开与重点领域信息公开事项名称取自深汕网「政务公开」页，逐字转写。"
+  ],
+  "isBasedOn": "https://www.szss.gov.cn/sstbhzq/cs/zwgk/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szss.gov.cn/sstbhzq/cs/zwgk/index.html",
+      "name": "政务公开_深汕网"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ssq-zwgk.jsonld",
+      "name": "深圳市深汕特别合作区政务公开"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

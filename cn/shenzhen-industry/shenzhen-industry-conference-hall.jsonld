@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:shenzhen-industry:shenzhen-industry-conference-hall",
+  "name": "深圳市产业会客厅",
+  "description": "由深圳市工业和信息化局主办，深圳市工业展览馆承办，以壹深圳和深i企为发布平台，做深做透助企对接服务，为市委市政府的产业布局提供积极助力。通过与市工信局及深圳各产业主管部门的紧密合作，打破传统节目形态，探索数字化时代媒体宣传的新模式和网络传播的多领域整合特点。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "主办单位",
+      "value": "深圳市工业和信息化局"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "承办单位",
+      "value": "深圳市工业展览馆"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "发布平台",
+      "value": "壹深圳、深i企"
+    }
+  ],
+  "source": "https://gxj.sz.gov.cn/ztfw/ztzl/szscyhkt/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://gxj.sz.gov.cn/ztfw/ztzl/szscyhkt/index.html",
+  "documentTitle": "深圳市产业会客厅 - 深圳市工业和信息化局网站",
+  "documentTitleEn": "Shenzhen Industry Conference Hall - Website of the Shenzhen Municipal Bureau of Industry and Information Technology",
+  "documentIssuers": [
+    "深圳市工业和信息化局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市工业和信息化局（《深圳市产业会客厅 - 深圳市工业和信息化局网站》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "源页为“深圳产业会客厅—关于我们”栏目页。",
+    "本件为助企对接平台（产业公共服务载体）的场所性条目；具体活动以源页实时“相关信息”为准。"
+  ],
+  "isBasedOn": "https://gxj.sz.gov.cn/ztfw/ztzl/szscyhkt/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://gxj.sz.gov.cn/ztfw/ztzl/szscyhkt/index.html",
+      "name": "深圳市产业会客厅 - 深圳市工业和信息化局网站"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/shenzhen-industry-conference-hall.jsonld",
+      "name": "深圳市产业会客厅"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

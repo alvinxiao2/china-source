@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:nanjing-tourism:culture-heritage",
+  "name": "南京文化遗产",
+  "alternateName": "Nanjing Cultural Heritage",
+  "description": "据南京市政府“史迹遗存”页，南京史迹遗存众多，现存著名的古文化遗址有汤山葫芦洞古人类化石遗址、神仙洞古人类与古脊椎动物化石遗址、薛城古文化遗址等，其中汤山葫芦洞古人类化石遗址是中国长江下游东南地区唯一发现古人类化石的地点，把南京地区人类活动的历史推溯到50万年前。南京明城墙以及明代京城城垣13个城门，不仅为全国城墙之最长者，也是世界上最大的砖城之一。",
+  "text": [
+    "南京史迹遗存众多。现存著名的古文化遗址有汤山葫芦洞古人类化石遗址、神仙洞古人类与古脊椎动物化石遗址、薛城古文化遗址、北阴阳营古文化遗址、牛头岗古文化遗址、点将台古文化遗址、湖熟古文化遗址，其中汤山葫芦洞古人类化石遗址是中国长江下游东南地区唯一发现古人类化石的地点，把南京地区人类活动的历史推溯到50万年前。",
+    "南京明城墙以及明代京城城垣13个城门，不仅为全国城墙之最长者，也是世界上最大的砖城之一；南京地区的古墓葬有数百座，其中最著名的明孝陵，开启一代帝陵新制，是中国保存最完整的古代皇帝陵墓；千佛岩石窟是六朝时期南方佛教艺术的珍品，享有“江南云冈”之称；南朝陵墓神道石刻不仅是中国古代石雕艺术杰作，也是世界艺术宝库中珍品；阳山碑材气势非凡，堪称世界第一大碑；天发神谶是东吴四大名碑之一。"
+  ],
+  "datePublished": "2026-09-29",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nanjing.gov.cn/zjnj/sjyc/202609/t20260929_5919775.html",
+  "sourceEn": "https://www.nanjing.gov.cn/zjnj/sjyc/202609/t20260929_5919775.html",
+  "isBasedOn": "https://www.nanjing.gov.cn/zjnj/sjyc/202609/t20260929_5919775.html",
+  "documentTitle": "史迹遗存",
+  "documentTitleEn": "Historical Relics and Remains (Nanjing Municipal Government)",
+  "documentIssuers": [
+    "南京市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南京市人民政府（《史迹遗存》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nanjing.gov.cn/zjnj/sjyc/202609/t20260929_5919775.html",
+      "name": "史迹遗存"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/nanjing-tourism/culture-heritage.jsonld",
+      "name": "南京文化遗产"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

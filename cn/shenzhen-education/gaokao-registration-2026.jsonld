@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:shenzhen-education:gaokao-registration-2026",
+  "name": "深圳市2026年普通高校招生统一考试报名（含港澳台及外国侨民报考条件）",
+  "description": "深圳市招生考试委员会通知。报名条件含：持香港或澳门居民身份证、同时持有《港澳居民来往内地通行证》或《港澳居民居住证》，并在我省高中阶段学校实际就读的香港、澳门学生；",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "考生注册；报名资格初核（考生应事先准备身份证、居民户口簿、学籍、学历等符合我省报考资格的相关证明材料，在所在学校或社会报名点初核）；网上报名；报名确认。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "港澳学生：香港或澳门居民身份证，以及《港澳居民来往内地通行证》或《港澳居民居住证》"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "台湾省籍学生：在台湾居住的有效身份证明，以及《台湾居民来往大陆通行证》或《台湾居民居住证》"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "外国侨民：公安机关或国家移民管理局签发的《中华人民共和国外国人永久居留证》"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "在我省高中阶段学校实际就读的学籍等材料"
+    }
+  ],
+  "totalTime": "官方原文未列明，建议以办理机构实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以办理机构实时信息为准",
+  "source": "https://szeb.sz.gov.cn/szzkw/qt/tzgg/content/post_12429051.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://szeb.sz.gov.cn/szzkw/qt/tzgg/content/post_12429051.html",
+  "documentTitle": "深圳市招生考试委员会关于做好我市2026年普通高校招生统一考试报名工作的通知（深圳市招生考试办公室）",
+  "documentTitleEn": "Notice of the Shenzhen Municipal Admissions Examination Committee on Doing a Good Job in the Registration for the 2026 Unified National College Entrance Examination (Shenzhen Municipal Admissions Examination Office)",
+  "documentIssuers": [
+    "深圳市招生考试办公室"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市招生考试办公室（《深圳市招生考试委员会关于做好我市2026年普通高校招生统一考试报名工作的通知（深圳市招生考试办公室）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "同时持有《港澳居民来往内地通行证》或《港澳居民居住证》",
+      "anchor": "同时持有《港澳居民来往内地通行证》或《港澳居民居住证》"
+    },
+    {
+      "fact": "并在我省高中阶段学校实际就读的香港",
+      "anchor": "并在我省高中阶段学校实际就读的香港"
+    }
+  ],
+  "notes": [
+    "本方向涉及的 .gov.cn 站点均可通过 HTTPS 访问。*.sz.gov.cn 为**泛解析**（DNS 解析成功不代表站点存在）。",
+    "源页栏目「通知公告」；发布主体 深圳市招生考试办公室；主办单位 深圳市教育局（页脚）。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/szzkw/qt/tzgg/content/post_12429051.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://szeb.sz.gov.cn/szzkw/qt/tzgg/content/post_12429051.html",
+      "name": "深圳市招生考试委员会关于做好我市2026年普通高校招生统一考试报名工作的通知（深圳市招生考试办公室）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-education/gaokao-registration-2026.jsonld",
+      "name": "深圳市2026年普通高校招生统一考试报名（含港澳台及外国侨民报考条件）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

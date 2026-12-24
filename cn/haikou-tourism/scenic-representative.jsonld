@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:haikou-tourism:scenic-representative",
+  "name": "海口代表性景区",
+  "alternateName": "Haikou — Representative Scenic Spots",
+  "description": "海口市旅游景区名录（2026年9月）收录的4A级景区包括中国雷琼海口火山群世界地质公园、海南热带野生动植物园、假日海滩旅游区、海口观澜湖旅游度假区、海南省博物馆、海口骑楼建筑历史文化街区、海口东寨港红树林旅游区等；3A级景区有五公祠、秀英炮台、海口热带农业科技博览园。",
+  "text": [
+    "1 中国雷琼海口火山群世界地质公园 4A 海口市秀英区石山镇风景路火山口公园 08:00-18:00 0898-65468900 2006年",
+    "2 海南热带野生动植物园 4A 海口市秀英区东山镇琼东路688号 09:30-17:30 0898-65569366 2006年",
+    "3 假日海滩旅游区 4A 海口市滨海大道 全天 0898-68719988 2009年",
+    "4 海口观澜湖旅游度假区 4A 海口市龙华区龙桥镇观澜湖大道1号 09:00-22:00 0898-68683888 2014年",
+    "5 海南省博物馆 4A 海口市国兴大道76号 09:00-17:00 周一闭馆 0898-65238891 2019年",
+    "6 海南长影奇幻乐园 4A 海口市秀英区椰海大道100号 周三至周日11:00-18:00，周一至周二闭园维护。 0898-66118100 2020年",
+    "7 海口骑楼建筑历史文化街区 4A 海口市龙华区长堤路5-1号 9:00-21:00 0898-36313288 2024年",
+    "8 海瑞文化公园 4A 海口市龙华区海垦街道汝贤街 园区：24小时 墓园：9:00-18:00 展览馆：9:00-22:00 (全园免费开放，展览馆每周一闭馆，重大节假日除外) 0898-68966823 2025年",
+    "9 海口东寨港红树林旅游区 4A 海口东寨港红树林旅游区（海南省海口市美兰区演丰镇红林路） 9:00-19:00 0898-65743011 2025年",
+    "10 五公祠 3A 海口市海府路169号 8:00-23:00 0898-65855653 2006年",
+    "11 秀英炮台 3A 海口市龙华区世贸南路3号 08:00-18:00（17:30停止售票） 每周四闭园 0898-68953018 2021年",
+    "12 海口热带农业科技博览园 3A 海口市龙华区苍驿路4号 09:00-17:00 0898-66890282 2021年",
+    "13 桂林洋国家热带农业公园 2A 海口市美兰区兴洋大道东50米 09:00-17:30 0898-65629999 2026年",
+    "14 丘浚文化公园 2A 海口市秀英区丘海大道103号 7:30-18:30 周一闭馆 0898-668222470898-66822244 2021年"
+  ],
+  "datePublished": "2026-09-09",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://lwj.haikou.gov.cn/zyk/202205/t909215.shtml",
+  "sourceEn": "https://lwj.haikou.gov.cn/zyk/202205/t909215.shtml",
+  "isBasedOn": "https://lwj.haikou.gov.cn/zyk/202205/t909215.shtml",
+  "documentTitle": "海口市旅游景区名录（2026年9月）",
+  "documentTitleEn": "Haikou Representative Scenic Spots — Municipal Government Portal",
+  "documentIssuers": [
+    "海口市旅游和文化广电体育局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：海口市旅游和文化广电体育局（《海口市旅游景区名录（2026年9月）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面标注发布日期：2026-09-09。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://lwj.haikou.gov.cn/zyk/202205/t909215.shtml",
+      "name": "海口市旅游景区名录（2026年9月）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/haikou-tourism/scenic-representative.jsonld",
+      "name": "海口代表性景区"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-industry:specialized-sme-selection-interpretation",
+  "name": "图解：《深圳市工业和信息化局专精特新中小企业遴选办法》政策解读",
+  "description": "深圳市工业和信息化局2020-10-21发布的图解式政策解读，解读对象为《深圳市工业和信息化局专精特新中小企业遴选办法》。源页标注“相关政策法规：深圳市工业和信息化局专精特新中小企业遴选办法”。",
+  "source": "https://gxj.sz.gov.cn/xxgk/xxgkml/zcfgjzcjd/zcjd/content/post_8190130.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://gxj.sz.gov.cn/xxgk/xxgkml/zcfgjzcjd/zcjd/content/post_8190130.html",
+  "documentTitle": "图解：《深圳市工业和信息化局专精特新中小企业遴选办法》政策解读",
+  "documentTitleEn": "Illustrated: Policy Interpretation of the Selection Measures for Specialized and Sophisticated SMEs of the Shenzhen Municipal Bureau of Industry and Information Technology",
+  "documentIssuers": [
+    "深圳市工业和信息化局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市工业和信息化局（《图解：《深圳市工业和信息化局专精特新中小企业遴选办法》政策解读》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页信息提供日期 2020-10-21；载体为“图解”形式，源页正文为图片，文字信息有限。",
+    "本件描述限于源页可见文字；图解内容未逐字转写。",
+    "相关后行文件：现行有效版本为《优质中小企业梯度培育管理实施细则》（2025年修订版），见同批 specialized-sme-grading-rules。"
+  ],
+  "isBasedOn": "https://gxj.sz.gov.cn/xxgk/xxgkml/zcfgjzcjd/zcjd/content/post_8190130.html",
+  "datePublishedBasis": "not-stated"
+}

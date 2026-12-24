@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-industry:shenzhen-industry-authorities",
+  "name": "Industry-Related Bodies of the Shenzhen Municipal Bureau of Industry and Information Technology",
+  "description": "The industry-related internal departments and directly affiliated bodies of the Shenzhen Municipal Bureau of Industry and Information Technology (rendered faithfully from the source page). Internal departments include the Industry Planning and Cluster Development Division,the Industrial Park Division,the High-Tech Zone Development Division,the Artificial Intelligence Industry Development Division (Manufacturing Innovation Division),the Software and Information Services Division (Digital Industry Division),the Electronic Information Division.",
+  "numberOfItems": 10,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Industry Planning and Cluster Development Division",
+      "description": "Formulates and implements development strategies and medium/long-term plans for industry and information technology; leads strategic emerging industry work; coordinates cluster work; leads the promotion of advanced manufacturing development."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Industrial Park Division",
+      "description": "Undertakes duties relating to industrial parks (see the Bureau's internal departments)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "High-Tech Zone Development Division",
+      "description": "Undertakes duties relating to high-tech zone development (see the Bureau's internal departments)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Artificial Intelligence Industry Development Division (Manufacturing Innovation Division)",
+      "description": "Undertakes duties relating to AI industry development and manufacturing innovation (see the Bureau's internal departments)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Software and Information Services Division (Digital Industry Division)",
+      "description": "Undertakes duties relating to software and information services and the digital industry (see the Bureau's internal departments)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Policies and Regulations Division (Industry-Finance Cooperation Division)",
+      "description": "Formulates comprehensive policies and measures for industry and information technology, leads the establishment of the policy system, and organizes the drafting of relevant local regulations and rules."
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Municipal SME Service Bureau (directly affiliated body)",
+      "description": "Coordinates and guides citywide SME service work; responsible for the specific implementation of the tiered cultivation of high-quality SMEs."
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Municipal Industrial Park Comprehensive Service Centre (directly affiliated body)",
+      "description": "Undertakes the construction of public supporting service systems for industrial parks (including high-tech zones, independent innovation demonstration zones and advanced manufacturing parks)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Municipal Industrial Exhibition Hall (directly affiliated body)",
+      "description": "Undertakes the display of the city's industrial economic achievements, organizing domestic and international exhibitions, sales fairs and investment fairs, and promoting industrial brand building."
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Municipal Radio Monitoring and Management Station (directly affiliated body)",
+      "description": "Undertakes radio monitoring and technical review and related work."
+    }
+  ],
+  "source": "https://gxj.sz.gov.cn/xxgk/xxgkml/jgzn/nsjg/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://gxj.sz.gov.cn/xxgk/xxgkml/jgzn/nsjg/index.html",
+  "documentTitle": "内设机构（深圳市工业和信息化局）",
+  "documentTitleEn": "Internal Departments (Shenzhen Municipal Bureau of Industry and Information Technology)",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Industry and Information Technology"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Industry and Information Technology (\"Internal Departments (Shenzhen Municipal Bureau of Industry and Information Technology)\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The source is taken from the \"Internal Departments\" column; directly affiliated bodies (Municipal SME Service Bureau etc.) are under the \"Directly Affiliated Bodies\" column https://gxj.sz.gov.cn/xxgk/xxgkml/jgzn/zsjg/index.html (also HTTP 200).",
+    "The itemListElement covers industry-related bodies (not all bodies), rendered faithfully from the source page."
+  ],
+  "isBasedOn": "https://gxj.sz.gov.cn/xxgk/xxgkml/jgzn/nsjg/index.html",
+  "datePublishedBasis": "not-stated"
+}

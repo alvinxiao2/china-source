@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-policy:inclusive-childcare-subsidy-interpretation",
+  "name": "《雄安新区普惠托育机构补助管理办法（试行）》解读",
+  "alternateName": "Interpretation of the Measures for the Administration of Subsidies for Inclusive Childcare Institutions in Xiongan New Area (Trial)",
+  "description": "雄安新区卫生健康局2026年5月14日发布。解读《雄安新区普惠托育机构补助管理办法（试行）》：补助对象为雄安新区内的社会办普惠托育机构；申请条件包括依法登记并完成备案、经服务质量评估被认定为三星、四星或五星托育机构、实际托位使用率不低于托育机构托位数的20%等；",
+  "text": [
+    "《雄安新区普惠托育机构补助管理办法（试行）》解读（雄安新区卫生健康局 2026-05-14）",
+    "（一）补助计算周期为每年7月1日至次年6月30日。"
+  ],
+  "datePublished": "2026-05-14",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.xiongan.gov.cn/20260514/b6afa0b6a87b4d908768018efeaa24a4/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260514/b6afa0b6a87b4d908768018efeaa24a4/c.html",
+  "documentTitle": "《雄安新区普惠托育机构补助管理办法（试行）》解读",
+  "documentTitleEn": "Interpretation of the Measures for the Administration of Subsidies for Inclusive Childcare Institutions in Xiongan New Area (Trial)",
+  "documentIssuers": [
+    "河北雄安新区卫生健康局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：河北雄安新区卫生健康局（《《雄安新区普惠托育机构补助管理办法（试行）》解读》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260514/b6afa0b6a87b4d908768018efeaa24a4/c.html",
+  "evidence": [
+    {
+      "fact": "二、补助对象   雄安新区内的社会办普惠托育机构",
+      "anchor": "二、补助对象   雄安新区内的社会办普惠托育机构。"
+    },
+    {
+      "fact": "6.实际托位使用率不低于托育机构托位数的20%",
+      "anchor": "6.实际托位使用率不低于托育机构托位数的20%；"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/20260514/b6afa0b6a87b4d908768018efeaa24a4/c.html",
+      "name": "《雄安新区普惠托育机构补助管理办法（试行）》解读"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-policy/inclusive-childcare-subsidy-interpretation.jsonld",
+      "name": "《雄安新区普惠托育机构补助管理办法（试行）》解读"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,194 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:henan-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Henan (Partial List)",
+  "description": "Massacres in Henan listed in the article \"Complete Record of Atrocities of the Japanese Invading Army (II): Henan\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 7 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Henan.",
+  "numberOfItems": 7,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Dayuan Street Massacre, Anyang",
+      "item": {
+        "@type": "Event",
+        "name": "Dayuan Street Massacre, Anyang",
+        "startDate": "1937年11月4日",
+        "location": {
+          "@type": "Place",
+          "name": "Anyang County, Henan"
+        },
+        "description": "At dawn on 4 November 1937 Japanese troops attacked Anyang; the defending Thirty-second Army withdrew through the south gate. Entering the city, the Japanese bayoneted people hiding in wall niches and streets or drove them to open ground north of Xiying pond on Dayuan Street for mass killing, until the pond was full of bodies and its water red with blood. Claiming to search for Chinese soldiers they killed adult men on sight, and finally took about 50 men to a lime shop and cut them down one by one. Hundreds were killed on Dayuan Street, 49 of them in the lime shop alone.",
+        "casualtiesEn": "屠杀百姓数以百计，其中石灰铺一处杀死49人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Zhengzhou Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Zhengzhou Massacre",
+        "startDate": "1938年2月14日",
+        "location": {
+          "@type": "Place",
+          "name": "Zhengzhou, Henan"
+        },
+        "description": "At about 10 a.m. on 14 February 1938, the Lantern Festival, 15 Japanese aircraft flew from Anyang and bombed Zhengzhou railway station and the nearby commercial district in three waves. Bombs fell thickly around the west end of Datong Road and Yima Road where hotels and restaurants clustered; the five-storey Huayangchun hotel was destroyed with all guests and staff except two survivors killed, and the Hua'an hotel and Wuzhou inn were reduced to ashes. More than 500 civilians were killed or wounded that day, and bodies without heads or limbs lay in the streets for three days before clearance.",
+        "casualtiesEn": "当日被炸死、炸伤百姓500余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Caosuocheng Massacre, Puyang",
+      "item": {
+        "@type": "Event",
+        "name": "Caosuocheng Massacre, Puyang",
+        "startDate": "1938年3月8日-9日",
+        "location": {
+          "@type": "Place",
+          "name": "Caosuocheng Village, Puyang County, Henan"
+        },
+        "description": "On 8 March 1938 about 2000 Japanese troops attacked Caosuocheng and neighbouring villages in Puyang to destroy a brigade of Song Zheyuan's Twenty-ninth Army; meeting resistance, they took revenge on the villages the next day. Caosuocheng then had 62 households and 224 people; 118 were killed, 47.6 per cent of the population, and 220 houses burned. People seized in neighbouring villages were also killed, 268 villagers in all, and 792 houses burned.",
+        "casualtiesEn": "杀死无辜村民268人，烧毁民房792间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Chenying Massacre, Hua County",
+      "item": {
+        "@type": "Event",
+        "name": "Chenying Massacre, Hua County",
+        "startDate": "1938年4月8日-9日",
+        "location": {
+          "@type": "Place",
+          "name": "Chenying Village, Hua County, Henan"
+        },
+        "description": "On the night of 7 April 1938 Commissioner Ding Shuben's troops entered Chenying in Hua County; at dawn on 8 April Japanese scouts were wounded by their sentries and the Japanese attacked, driving Ding's men off. That afternoon the troops took revenge in the village, killing Zhang Qiucheng's family and others, and drove 44 people into an indigo pit east of the village, shot and grenaded them, then covered the pit with a gate, pushed a cart on top and set it alight; only six-year-old Zhang Baode survived. The Japanese left on the afternoon of 9 April, having killed 126 villagers, wiped out 12 households and burned 724 houses.",
+        "casualtiesEn": "共杀村民126人，12户被杀绝，烧毁房屋724间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Zhumadian Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Zhumadian Massacre",
+        "startDate": "1938年5月20日",
+        "location": {
+          "@type": "Place",
+          "name": "Zhumadian town, Henan"
+        },
+        "description": "At about 11 a.m. on 20 May 1938, 18 Japanese aircraft from Bengbu attacked Zhumadian in six groups, diving, strafing and bombing four times. Bombs hit Changshou, Ziyou, Yangjie, Beida and Caishi streets; the Hu Yongmao gold shop on Yangjie was blasted into a crater and nearly 20 family members and employees vanished, while more than 100 nearby residents were killed. In all more than 1500 residents were killed and over 3000 houses destroyed; the next day 18 aircraft bombed the outskirts, collapsing a shelter at Duanzhuang and killing more than 100 villagers.",
+        "casualtiesEn": "炸死居民1500余人，毁房3000余间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "\"April 12\" Massacre in the Northern Henan Sand Region",
+      "item": {
+        "@type": "Event",
+        "name": "\"April 12\" Massacre in the Northern Henan Sand Region",
+        "startDate": "1941年4月",
+        "location": {
+          "@type": "Place",
+          "name": "Sand region at the junction of Neihuang, Puyang and Hua counties, Henan"
+        },
+        "description": "In early April 1941 the Japanese Thirty-fifth Division and Independent Mixed Brigade No. 1 swept the sand region on the Hebei-Shandong-Henan border. In three days 2307 people were killed, 263 went missing, 186 were wounded and 53 households wiped out; in eight villages alone (Fuzhangbao, Dadikou, Yuzhuang, Dongzhangbao, Xuecun, Pochekou, Yuanliucun and Wenxinggu) 737 people were victims. Of 141 villages burned across the region 80 were reduced to ashes, and more than twenty thousand houses were burned in Neihuang County alone.",
+        "casualtiesEn": "被害群众2307人，失踪263人，受伤186人，53户被杀绝"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Yellow River Bridgehead Massacre, Zhengzhou",
+      "item": {
+        "@type": "Event",
+        "name": "Yellow River Bridgehead Massacre, Zhengzhou",
+        "startDate": "1941年10月2日",
+        "location": {
+          "@type": "Place",
+          "name": "Qiushan area south of the Yellow River bridge, Zhengzhou, Henan"
+        },
+        "description": "On 2 October 1941 the Japanese 37th Division crossed the Yellow River railway bridge southward. At Wangzhai gully the village head Wang Benli forced ten farmers to carry food to greet them; suspecting poison, the Japanese machine-gunned all ten. The troops then burned and killed in the villages: three of four in Huo Magou's family were burned in a maize-stalk pile at Menghe, and the mother, wife, sister and four children of Jia Qijin were bayoneted one by one. In one day more than 170 people were killed south of the bridge and below Qiushan, more than 1200 houses burned and over 1700 villagers driven out.",
+        "casualtiesEn": "一天杀害170余口，烧房1200多间"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45368.html",
+  "datePublished": "2017-02-12",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45368.html",
+  "documentTitle": "侵华日军暴行总实录（二）——河南",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (II): Henan",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "Entries follow the source's subheadings, 7 in total. The sections on Xinxiang Dongguan and Xinyang Beimen give no total and the Kaifeng Wanghezai section is truncated, so they are not separate entries; the Langxi case is located in Anhui and is not included.",
+    "Figures and wording follow the source. For Anyang the source says \"hundreds killed\" and separately 49 in a lime shop; both are retained.",
+    "Scope is Henan Province and only the 7 cases in this article. The source is a reposted survey (sourceType=media), not an official archive."
+  ],
+  "evidence": [
+    {
+      "anchor": "在这里共杀死49人"
+    },
+    {
+      "anchor": "当日被炸死、炸伤百姓500余人"
+    },
+    {
+      "anchor": "共杀死无辜村民268人，烧毁民房792间"
+    },
+    {
+      "anchor": "共杀村民126人，12户被杀绝，烧毁房屋724间"
+    },
+    {
+      "anchor": "共炸死居民1500余人，毁房3000余间"
+    },
+    {
+      "anchor": "被害群众2307人，失踪263人，受伤186人"
+    },
+    {
+      "anchor": "杀人170余口，烧房1200多间"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Complete Record of Atrocities of the Japanese Invading Army (II): Henan\" (2017-02-12)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45368.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45368.html",
+      "name": "侵华日军暴行总实录（二）——河南"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/henan-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Henan (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:apec:apec-shenzhen-city-guide",
+  "name": "Shenzhen APEC 2026 City Guide",
+  "description": "A city-introduction entry point for readers visiting Shenzhen during APEC 2026, bringing together the city overview, administrative divisions, district profiles, tourism guide, transport guide, local products and natural resources, together with official information on APEC-period public transport discounts, freight vehicle restrictions and flexible work arrangements.",
+  "alternateName": "深圳 APEC 2026 城市介绍指南",
+  "source": "https://fao.sz.gov.cn/xxgk/zyxw/content/post_1975477.html",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "datePublished": "2026-09-23",
+  "datePublishedBasis": "page",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2027-01-16",
+  "verificationStatus": "derived",
+  "sourceEn": "https://fao.sz.gov.cn/xxgk/zyxw/content/post_1975477.html",
+  "translationType": "machine",
+  "documentTitle": "深圳APEC氛围持续升温（深圳市人民政府外事办公室）",
+  "documentTitleEn": "APEC Atmosphere Continues to Build in Shenzhen (Shenzhen Foreign Affairs Office)",
+  "documentIssuers": [
+    "深圳市人民政府外事办公室"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source (中国信源)",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市人民政府外事办公室 (APEC Atmosphere Continues to Build in Shenzhen (Shenzhen Foreign Affairs Office))\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-10-18\nNot an official publication; the official text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "This is an aggregation index entry and adds no new facts; names and descriptions are read from the referenced entities.",
+    "APEC meetings run from 18 to 19 November 2026; the main venue is the Shenzhen International Exchange Center (northern Xiangmihu, Futian District)."
+  ],
+  "evidence": [
+    {
+      "fact": "The 33rd APEC Economic Leaders' Meeting will be held on 18-19 November",
+      "anchor": "亚太经合组织(APEC)第三十三次领导人非正式会议将于11月18日至19日举行"
+    }
+  ],
+  "numberOfItems": 10,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-profile/overview.jsonld",
+      "identifier": "creativework:cn:shenzhen-profile:overview",
+      "name": "Shenzhen City Overview",
+      "entityPath": "shenzhen-profile/overview"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:cn:shenzhen-profile:administrative-divisions",
+      "name": "Administrative Divisions of Shenzhen",
+      "entityPath": "shenzhen-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-profile/local-products.jsonld",
+      "identifier": "creativework:cn:shenzhen-profile:local-products",
+      "name": "Shenzhen Local Products",
+      "entityPath": "shenzhen-profile/local-products"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-profile/natural-resources.jsonld",
+      "identifier": "creativework:cn:shenzhen-profile:natural-resources",
+      "name": "Shenzhen Natural Resources",
+      "entityPath": "shenzhen-profile/natural-resources"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/overview.jsonld",
+      "identifier": "creativework:cn:shenzhen-district:overview",
+      "name": "Shenzhen Districts Overview",
+      "entityPath": "shenzhen-district/overview"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/guide.jsonld",
+      "identifier": "creativework:cn:culture-tourism:guide",
+      "name": "Shenzhen Tourism Guide",
+      "entityPath": "culture-tourism/guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/guide.jsonld",
+      "identifier": "creativework:cn:transport:guide",
+      "name": "Shenzhen Transport Guide",
+      "entityPath": "transport/guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/public-transport-discount.jsonld",
+      "identifier": "creativework:cn:apec:public-transport-discount",
+      "name": "APEC Public Transport Discount",
+      "entityPath": "apec/public-transport-discount"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/apec-freight-vehicle-restrictions.jsonld",
+      "identifier": "creativework:cn:apec:apec-freight-vehicle-restrictions",
+      "name": "APEC Freight Vehicle Restrictions",
+      "entityPath": "apec/apec-freight-vehicle-restrictions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/flexible-work-arrangement.jsonld",
+      "identifier": "creativework:cn:apec:flexible-work-arrangement",
+      "name": "APEC Flexible Work Arrangement",
+      "entityPath": "apec/flexible-work-arrangement"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://fao.sz.gov.cn/xxgk/zyxw/content/post_1975477.html",
+      "name": "深圳APEC氛围持续升温（深圳市人民政府外事办公室）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/apec-shenzhen-city-guide.jsonld",
+      "name": "Shenzhen APEC 2026 City Guide"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

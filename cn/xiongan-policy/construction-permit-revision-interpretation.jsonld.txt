@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-policy:construction-permit-revision-interpretation",
+  "name": "《雄安新区建设工程施工许可管理暂行办法》修订内容政策解读",
+  "alternateName": "Policy Interpretation of the Revised Interim Measures for the Administration of Construction Permits for Construction Projects in Xiongan New Area",
+  "description": "雄安新区建设和交通管理局2026年6月24日发布。解读指出，2024年4月雄安新区制定出台《雄安新区建设工程施工许可管理暂行办法》，自施行以来累计办理开工手续1100余项，平均审批时长压缩至1.5天；",
+  "text": [
+    "《雄安新区建设工程施工许可管理暂行办法》修订内容政策解读（雄安新区建设和交通管理局 2026-06-24）",
+    "《办法》自施行以来，累计办理开工手续1100余项，平均审批时长压缩至1.5天。"
+  ],
+  "datePublished": "2026-06-24",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.xiongan.gov.cn/20260624/9636c6765a9e4a9686423e9c5830d3c0/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260624/9636c6765a9e4a9686423e9c5830d3c0/c.html",
+  "documentTitle": "《雄安新区建设工程施工许可管理暂行办法》修订内容政策解读",
+  "documentTitleEn": "Policy Interpretation of the Revised Interim Measures for the Administration of Construction Permits for Construction Projects in Xiongan New Area",
+  "documentIssuers": [
+    "河北雄安新区建设和交通管理局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：河北雄安新区建设和交通管理局（《《雄安新区建设工程施工许可管理暂行办法》修订内容政策解读》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "2024年4月雄安新区制定出台《雄安新区建设工程施工许可",
+      "anchor": "2024年4月雄安新区制定出台《雄安新区建设工程施工许可管理暂行办法》"
+    },
+    {
+      "fact": "平均审批时长压缩至1.5天",
+      "anchor": "平均审批时长压缩至1.5天"
+    }
+  ],
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260624/9636c6765a9e4a9686423e9c5830d3c0/c.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/20260624/9636c6765a9e4a9686423e9c5830d3c0/c.html",
+      "name": "《雄安新区建设工程施工许可管理暂行办法》修订内容政策解读"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-policy/construction-permit-revision-interpretation.jsonld",
+      "name": "《雄安新区建设工程施工许可管理暂行办法》修订内容政策解读"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

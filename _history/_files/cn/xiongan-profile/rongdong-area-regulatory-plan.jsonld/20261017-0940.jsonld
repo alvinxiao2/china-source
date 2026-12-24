@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-profile:rongdong-area-regulatory-plan",
+  "name": "河北雄安新区容东片区控制性详细规划",
+  "alternateName": "Regulatory Detailed Plan for the Rongdong Area of Hebei Xiongan New Area",
+  "description": "容东片区作为新区开发建设的先行区，担负着首期居民征迁安置，为起步区、启动区开发建设提供支撑的重要功能，肩负着探索建设经验、创新开发模式的重要使命。该规划是容东片区开发建设的法定依据。",
+  "datePublished": "2020-04-20",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/2020-04/20/c_1210578643.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2020-04/20/c_1210578643.htm",
+  "documentTitle": "河北雄安新区容东片区控制性详细规划",
+  "documentTitleEn": "Regulatory Detailed Plan for the Rongdong Area of Hebei Xiongan New Area",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《河北雄安新区容东片区控制性详细规划》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/2020-04/20/c_1210578643.htm"
+}

@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:lhasa-profile:economy",
+  "name": "2025 Lhasa Statistical Communiqué on National Economic and Social Development",
+  "alternateName": "2025年拉萨市国民经济和社会发展统计公报",
+  "description": "The 2025 Lhasa Statistical Communiqué shows that, according to preliminary calculations, the gross regional product for the year reached 109.099 billion yuan (109,099 million yuan) and, calculated at constant prices, grew by 6.7% over the previous year. By sector, the value added of the primary industry was 3.704 billion yuan (3,704 million yuan), up 9.3%; that of the secondary industry was 46.848 billion yuan (46,848 million yuan), up 9.9%; and that of the tertiary industry was 58.547 billion yuan (58,547 million yuan), up 4.6%. The structure of the three industries was 3.4:42.9:53.7, and their contribution rates to economic growth were 3.8%, 81.1% and 15.1% respectively. At year-end, the permanent resident population of the city was 0.883 million (883,000), of whom 0.652 million (652,000) were urban residents (73.8%) and 0.231 million (231,000) were rural residents (26.2%). The city received 50.5147 million (50,514,700) domestic and foreign tourists during the year, an increase of 16.8% over the previous year. Total tourism revenue was 60.623 billion yuan (60,623 million yuan), up 14.5%.",
+  "text": [
+    "According to preliminary calculations, the gross regional product for the year reached 109.099 billion yuan (109,099 million yuan) and, calculated at constant prices, grew by 6.7% over the previous year. By sector, the value added of the primary industry was 3.704 billion yuan (3,704 million yuan), up 9.3%; that of the secondary industry was 46.848 billion yuan (46,848 million yuan), up 9.9%; and that of the tertiary industry was 58.547 billion yuan (58,547 million yuan), up 4.6%. The structure of the three industries was 3.4:42.9:53.7, and their contribution rates to economic growth were 3.8%, 81.1% and 15.1% respectively.",
+    "Based on a population sample survey, the year-end permanent resident population of the city was estimated at 0.883 million (883,000). Of this total, 0.652 million (652,000) were urban residents, accounting for 73.8%, and 0.231 million (231,000) were rural residents, accounting for 26.2%.",
+    "The city received 50.5147 million (50,514,700) domestic and foreign tourists during the year, an increase of 16.8% over the previous year. Of these, 0.1375 million (137,500) were inbound tourists and 50.3775 million (50,377,500) were domestic tourists. Total tourism revenue was 60.623 billion yuan (60,623 million yuan), up 14.5% over the previous year; foreign exchange earnings from tourism were 119.9135 million U.S. dollars (119,913,500 U.S. dollars)."
+  ],
+  "datePublished": "2026-05-07",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://tjj.lasa.gov.cn/tjj/tjgb/202605/f7890507561b4eecb1d299c01cc74cab.shtml",
+  "sourceEn": "https://tjj.lasa.gov.cn/tjj/tjgb/202605/f7890507561b4eecb1d299c01cc74cab.shtml",
+  "isBasedOn": "https://tjj.lasa.gov.cn/tjj/tjgb/202605/f7890507561b4eecb1d299c01cc74cab.shtml",
+  "documentTitle": "2025年拉萨市国民经济和社会发展统计公报_统计公报_拉萨市统计局",
+  "documentTitleEn": "2025 Statistical Communiqué of Lhasa on National Economic and Social Development — Statistical Communiqué — Lhasa Municipal Bureau of Statistics",
+  "documentIssuers": [
+    "拉萨市统计局",
+    "国家统计局拉萨调查队"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：拉萨市统计局（《2025年拉萨市国民经济和社会发展统计公报_统计公报_拉萨市统计局》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "拉萨市统计局 2025 年统计公报。1090.99亿元＝109,099,000,000元（约0.109099万亿元）；37.04亿元＝3,704,000,000元；468.48亿元＝46,848,000,000元；585.47亿元＝58,547,000,000元；88.30万人＝883,000人；5051.47万人次＝50,514,700人次；606.23亿元＝60,623,000,000元；11991.35万美元＝119,913,500美元。引文中的空格为页面规范化文本原样，未改动。该公报未单列“重点园区”名单。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tjj.lasa.gov.cn/tjj/tjgb/202605/f7890507561b4eecb1d299c01cc74cab.shtml",
+      "name": "2025年拉萨市国民经济和社会发展统计公报_统计公报_拉萨市统计局"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-profile/economy.jsonld",
+      "name": "2025 Lhasa Statistical Communiqué on National Economic and Social Development"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

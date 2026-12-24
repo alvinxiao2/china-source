@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-street:longhua",
+  "name": "Longhua Subdistrict Office, Longhua District, Shenzhen",
+  "alternateName": "深圳市龙华区龙华街道办事处",
+  "description": "Longhua Subdistrict Office is an agency of the Longhua District People's Government of Shenzhen, located at No.4247 Renmin North Road, Longhua District, Shenzhen; telephone 0755-22020017; government email lhbscdzb@szlhq.gov.cn; office hours Mon–Fri 09:00–12:00 and 14:00–18:00 (except public holidays).Enforcement complaint channels: Comprehensive Administrative Enforcement Office Team 1 (Longhua Enforcement Team, No.42 Wenhua Street, 0755-22020042), Team 2 (2/F, Enforcement Building, No.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Longhua Subdistrict Office, Longhua District, Shenzhen",
+    "telephone": "0755-22020017",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 4247 Renmin North Road, Longhua District, Shenzhen, Guangdong",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Address",
+      "value": "No. 4247 Renmin North Road, Longhua District, Shenzhen, Guangdong"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Telephone",
+      "value": "0755-22020017"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Government email",
+      "value": "lhbscdzb@szlhq.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "Mon–Fri 09:00–12:00, 14:00–18:00 (except public holidays)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Enforcement complaints (Team 1)",
+      "value": "0755-22020042"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Enforcement complaints (Team 2)",
+      "value": "0755-22020841"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Emergency management (work safety)",
+      "value": "0755-22020735"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Public services (labour)",
+      "value": "0755-22020656, 0755-22020659, 0755-22020619"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "龙华街道办事处联系方式",
+  "documentTitleEn": "Contact details of Longhua Subdistrict Office",
+  "documentIssuers": [
+    "深圳市龙华区龙华街道办事处"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: 深圳市龙华区龙华街道办事处 (龙华街道办事处联系方式, https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Address, telephone, government email, office hours and enforcement complaint channels are taken verbatim from the official \"Sub-district Information Disclosure Directory > Longhua Sub-district Office > Institutional Functions > Contact\" page; the page does not state the district area or number of communities, so they are not included."
+  ],
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+      "name": "龙华街道办事处联系方式"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-street/longhua.jsonld",
+      "name": "Longhua Subdistrict Office, Longhua District, Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

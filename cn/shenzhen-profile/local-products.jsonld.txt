@@ -1,0 +1,135 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-profile:local-products",
+  "name": "深圳物产",
+  "description": "深圳地方物产名录，收录官方公开题库明确列出的深圳特产：沙井蚝、南澳鲍鱼、南山荔枝、光明乳鸽，以及「光明三宝」中的甜玉米、晨光牛奶。",
+  "alternateName": "Shenzhen Local Products",
+  "source": "https://pta.jtys.sz.gov.cn/attachment/20190815/1565860373611.pdf",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2027-01-16",
+  "verificationStatus": "derived",
+  "sourceEn": "https://pta.jtys.sz.gov.cn/attachment/20190815/1565860373611.pdf",
+  "documentTitle": "深圳市交通运输行业公开题库（含深圳市情）",
+  "documentTitleEn": "Shenzhen Transport Industry Public Question Bank (including city facts)",
+  "documentIssuers": [
+    "深圳市交通运输局"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市交通运输局（《深圳市交通运输行业公开题库（含深圳市情）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "条目取自深圳市交通运输局公开题库（PDF）中的市情题；「光明三宝」为该题库列明的组合。",
+    "其余民间流传的深圳特产（如西丽芒果、西乡基围虾、公明烧鹅等）未在本件收录，待取得官方出处后另行建件。",
+    "产地为整理者按通行行政区划标注。"
+  ],
+  "evidence": [
+    {
+      "fact": "深圳市特产包括沙井蚝、南澳鲍鱼、南山荔枝、光明乳鸽",
+      "anchor": "深圳市特产包括"
+    },
+    {
+      "fact": "光明三宝为红烧乳鸽、甜玉米、晨光牛奶",
+      "anchor": "光明三宝"
+    }
+  ],
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "沙井蚝",
+      "item": {
+        "@type": "Place",
+        "name": "沙井蚝",
+        "address": "宝安区沙井街道",
+        "description": "深圳传统海产，体大肉嫩、蚝肚薄。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "南澳鲍鱼",
+      "item": {
+        "@type": "Place",
+        "name": "南澳鲍鱼",
+        "address": "大鹏新区南澳街道",
+        "description": "深圳海味特产。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "南山荔枝",
+      "item": {
+        "@type": "Place",
+        "name": "南山荔枝",
+        "address": "南山区",
+        "description": "岭南名产；深圳荔枝主要品种包括糯米糍、桂味、妃子笑。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "光明乳鸽",
+      "item": {
+        "@type": "Place",
+        "name": "光明乳鸽",
+        "address": "光明区",
+        "description": "「光明三宝」之一，红烧乳鸽为代表性做法。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "甜玉米",
+      "item": {
+        "@type": "Place",
+        "name": "甜玉米",
+        "address": "光明区",
+        "description": "「光明三宝」之一。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "晨光牛奶",
+      "item": {
+        "@type": "Place",
+        "name": "晨光牛奶",
+        "address": "光明区",
+        "description": "「光明三宝」之一。"
+      }
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://pta.jtys.sz.gov.cn/attachment/20190815/1565860373611.pdf",
+      "name": "深圳市交通运输行业公开题库（含深圳市情）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/local-products.jsonld",
+      "name": "深圳物产"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

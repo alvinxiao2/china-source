@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:chengdu-tourism:scenic-representative",
+  "name": "Representative Scenic Areas",
+  "alternateName": "代表性景区",
+  "description": "On September 8, the Sichuan Provincial Tourist Attraction Development Conference was held in Xuanhan County, Dazhou City, where 15 newly designated national 4A-level tourist attractions in Sichuan were awarded plaques. Up to now, the province has successfully created 726 A-level tourist attractions, including 13 5A-level attractions and 284 4A-level attractions, and the number of A-level attractions ranks among the top in the country. The attractions awarded plaques this time include the Tianfu International Slow City Scenic Area in Chongzhou City and the Tianfu Hibiscus Garden Scenic Area in Wuhou District, both in Chengdu, as well as the Dongyunba Umbrella Township Scenic Area in Jiangyang District, Luzhou City, and the Maopo Yinghong Tourist Attraction in Xichang City, Liangshan Prefecture, among 15 in total.",
+  "text": [
+    "On September 8, the Sichuan Provincial Tourist Attraction Development Conference was held in Xuanhan County, Dazhou City, where 15 newly designated national 4A-level tourist attractions in Sichuan were awarded plaques on site.",
+    "Up to now, the province has successfully created 726 A-level tourist attractions, including 13 5A-level attractions and 284 4A-level attractions, and the number of A-level tourist attractions ranks among the top in the country.",
+    "The attractions awarded plaques this time are: Tianfu International Slow City Scenic Area in Chongzhou City, Chengdu; Tianfu Hibiscus Garden Scenic Area in Wuhou District, Chengdu; Dongyunba Umbrella Township Scenic Area in Jiangyang District, Luzhou; China Shenjiu Manor Scenic Area in Xuyong County, Luzhou; Liangdan City Tourist Area in Zitong County, Mianyang; Micang Mountain Grand Canyon Tourist Area in Wangcang County, Guangyuan; Deyuan Scenic Area in Yilong County, Nanchong; Wenfeng Mountain Cultural Tourist Area in Qu County, Dazhou; Niunianping Scenic Area in Mingshan District, Ya'an; Moon Lake Scenic Area in Mingshan District, Ya'an; Gesar King City Scenic Area in Ganzi County, Ganzi Prefecture; Printing House Scenic Area in Dege County, Ganzi Prefecture; Songge Mani Stone Scripture City Tourist Area in Shiqu County, Ganzi Prefecture; Laojun Peak Tourist Area in Huidong County, Liangshan Prefecture; and Maopo Yinghong Tourist Area in Xichang City, Liangshan Prefecture."
+  ],
+  "datePublished": "2020-09-09",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.mct.gov.cn/whzx/qgwhxxlb/sc/202009/t20200909_874980.htm",
+  "sourceEn": "https://www.mct.gov.cn/whzx/qgwhxxlb/sc/202009/t20200909_874980.htm",
+  "isBasedOn": "https://www.mct.gov.cn/whzx/qgwhxxlb/sc/202009/t20200909_874980.htm",
+  "documentTitle": "四川新增15家国家4A级旅游景区",
+  "documentTitleEn": "Sichuan Adds 15 National 4A-level Tourist Attractions (154A)",
+  "documentIssuers": [
+    "中华人民共和国文化和旅游部"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中华人民共和国文化和旅游部（《四川新增15家国家4A级旅游景区》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.mct.gov.cn/whzx/qgwhxxlb/sc/202009/t20200909_874980.htm",
+      "name": "四川新增15家国家4A级旅游景区"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/chengdu-tourism/scenic-representative.jsonld",
+      "name": "Representative Scenic Areas"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

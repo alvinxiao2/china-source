@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xian-tourism:culture-heritage",
+  "name": "西安文化遗产",
+  "alternateName": "Xi'an Cultural Heritage",
+  "description": "方案紧紧围绕建设文化强市目标，以旅游环境全面提升为主题，围绕游客深度体验、品质服务、文化沉浸、人文温度、消费透明、暖心放心需求，聚焦旅游吃、住、行、游、购、娱6大要素和6+2重点任务。西安市人民政府办公厅2026年8月28日发布该方案，提出深入贯彻文旅融合发展战略，到2027年底前力争实现文旅融合留客作用持续凸显、行业星级标准体系推进有力、城市特色服务品牌日益响亮。",
+  "text": [
+    "一、总体要求 紧紧围绕建设文化强市目标，以“旅游环境全面提升”为主题，聚焦旅游“吃、住、行、游、购、娱”六大要素，围绕游客“深度体验、品质服务、文化沉浸、人文温度、消费透明、暖心放心”需求，以“6+2”重点任务为抓手，深入开展旅游环境提升年工作，到2027年底前，力争实现市场秩序治理成效日益彰显、行业星级标准体系推进有力、行业领军标杆培育良性发展、文旅融合留客作用持续凸显、城市特色服务品牌日益响亮、环境提升促进消费成效显著。",
+    "西安市人民政府办公厅 2026年8月28日 （本文有删减） 西安市旅游环境提升年工作方案 为深入贯彻文旅融合发展战略，加快建设国际一流旅游目的地，优化旅游市场消费环境，聚焦“产品提质、场景提级、服务提效、秩序提档”目标，系统提升西安旅游环境品质、服务水平和品牌影响力，特制定本方案。"
+  ],
+  "datePublished": "2026-09-02",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.xa.gov.cn/gk/zcfg/zcwj/szfbgtwj/2095035127906242562.html",
+  "sourceEn": "https://www.xa.gov.cn/gk/zcfg/zcwj/szfbgtwj/2095035127906242562.html",
+  "isBasedOn": "https://www.xa.gov.cn/gk/zcfg/zcwj/szfbgtwj/2095035127906242562.html",
+  "documentTitle": "西安市人民政府办公厅关于印发旅游环境提升年工作方案的通知--西安市人民政府",
+  "documentTitleEn": "Notice of the Xi'an Municipal People's Government Office on Issuing the Tourism Environment Improvement Year Work Plan",
+  "documentIssuers": [
+    "西安市人民政府办公厅"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西安市人民政府办公厅（《西安市人民政府办公厅关于印发旅游环境提升年工作方案的通知--西安市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xa.gov.cn/gk/zcfg/zcwj/szfbgtwj/2095035127906242562.html",
+      "name": "西安市人民政府办公厅关于印发旅游环境提升年工作方案的通知--西安市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xian-tourism/culture-heritage.jsonld",
+      "name": "西安文化遗产"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

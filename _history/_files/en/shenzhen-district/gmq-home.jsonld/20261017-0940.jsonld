@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:gmq-home",
+  "name": "Guangming District, Shenzhen",
+  "alternateName": "深圳市光明区",
+  "description": "Guangming District lies in the northwest of Shenzhen and is the city's youngest administrative district.In February 2018 the State Council approved the establishment of Guangming District, which was inaugurated on September 19 of the same year.It governs six subdistricts - Guangming, Gongming, Xinhu, Fenghuang, Yutang and Matian - with 37 communities in total.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Guangming District, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Area",
+      "value": "155.38 sq km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Permanent population",
+      "value": "about 1.159 million"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Registered population",
+      "value": "about 243,300"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Subdistricts",
+      "value": "6: Guangming, Gongming, Xinhu, Fenghuang, Yutang, Matian"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Communities",
+      "value": "37"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Established",
+      "value": "approved by the State Council in February 2018; inaugurated on September 19, 2018"
+    }
+  ],
+  "source": "https://www.szgm.gov.cn/zjgm/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/zjgm/",
+  "documentTitle": "光明概况",
+  "documentTitleEn": "Guangming Overview",
+  "documentIssuers": [
+    "General Office of the Guangming District People's Government, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Guangming District People's Government, Shenzhen (\"Guangming Overview\", https://www.szgm.gov.cn/zjgm/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.",
+  "notes": [
+    "自译（无官方英文版）",
+    "District facts (area, population, subdistricts, communities, establishment history) are rendered verbatim from the official \"About Guangming > Overview\" page."
+  ],
+  "isBasedOn": "https://www.szgm.gov.cn/zjgm/",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-district:ssq-zoujin",
+  "name": "Shenshan Special Cooperation Zone - About Shenshan (District Profile)",
+  "alternateName": "深汕特别合作区·走进深汕（区情概况）",
+  "description": "The district profile of the Shenshan Special Cooperation Zone,Shenzhen (verbatim):the Shenshan Special Cooperation Zone has a land area of 460.41 square kilometres,a coastline of 69.8 kilometres,and a sea area of 1,802.03 square kilometres. It administers the four former towns of Ebu,Xiaomo,Chishi and Houmen of Haifeng County,Shanwei City,with 34 administrative villages.",
+  "source": "https://www.szss.gov.cn/sstbhzq/cs/zjss/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szss.gov.cn/sstbhzq/cs/zjss/index.html",
+  "documentTitle": "走进深汕_深汕网",
+  "documentTitleEn": "About Shenshan - Shenshan Net",
+  "documentIssuers": [
+    "Party and Government Office of the Shenshan Special Cooperation Zone of Shenzhen"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Party and Government Office of the Shenshan Special Cooperation Zone of Shenzhen (\"走进深汕_深汕网\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The source page is the district profile under \"About Shenshan\" on Shenshan Net; the area, coastline, population and towns under administration are rendered verbatim, adding nothing.",
+    "The source page also carries sections on development planning, leading industries and an investment guide; refer to those section pages for the details."
+  ],
+  "isBasedOn": "https://www.szss.gov.cn/sstbhzq/cs/zjss/index.html",
+  "datePublishedBasis": "not-stated"
+}

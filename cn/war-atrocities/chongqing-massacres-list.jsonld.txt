@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:chongqing-massacres-list",
+  "name": "侵华日军轰炸重庆造成的惨案名录（部分）",
+  "description": "抗日战争纪念网《侵华日军暴行总实录（十）——重庆》一文所列日军轰炸重庆造成的惨案，按该文小标题收录，共 1 项，记载轰炸持续时间、主要批次与原文给出的死伤数字。该文为转载综述，所列数字为举例性质，不是重庆大轰炸伤亡的完整统计。",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "日机轰炸重庆",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸重庆",
+        "startDate": "1938年10月4日-1943年",
+        "location": {
+          "@type": "Place",
+          "name": "重庆市"
+        },
+        "description": "1938年10月4日起日机持续轰炸重庆。1939年5月3日至4日的大轰炸中，日机投弹密集，市区商业区和居民区大火弥漫，1000余幢房屋化为废墟；据不完全统计，其中一次轰炸居民死亡2000人左右、伤3300余人，仅市区被毁房屋就达1200余幢。1940年6月12日午后至傍晚，日机154架分6批空袭，投弹480多枚，本埠市民死伤270余人，房屋毁坏300余幢。",
+        "casualties": "一次轰炸居民死亡2000人左右、伤3300余人；1940年6月12日市民死伤270余人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45382.html",
+  "datePublished": "2017-02-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45382.html",
+  "documentTitle": "侵华日军暴行总实录（十）——重庆",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (X): Chongqing",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "源文仅设一个总标题“日机轰炸重庆的暴行”，按年逐次记述，本件照源文结构作为一个条目收录，不擅自拆分。",
+    "源文对多次轰炸分别给出数字，本件保留其中明确的两组（一次死亡 2000 人左右、伤 3300 余人；1940 年 6 月 12 日死伤 270 余人），未自行合计。",
+    "本件覆盖范围为重庆市，且仅限该文所记内容；源文为转载综述，属媒体类来源（sourceType=media），非官方档案。"
+  ],
+  "evidence": [
+    {
+      "anchor": "这次轰炸居民死亡2000人左右"
+    },
+    {
+      "anchor": "本埠市民死伤270余人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《侵华日军暴行总实录（十）——重庆》（2017-02-13）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45382.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45382.html",
+      "name": "侵华日军暴行总实录（十）——重庆"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/chongqing-massacres-list.jsonld",
+      "name": "侵华日军轰炸重庆造成的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

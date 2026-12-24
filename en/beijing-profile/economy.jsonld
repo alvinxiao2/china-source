@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:beijing-profile:economy",
+  "name": "Beijing Economy in 2025",
+  "alternateName": "北京市2025年经济概况",
+  "description": "According to preliminary accounting, Beijing's gross regional product for 2025 was CNY 5,207.34 billion, up 5.4% over the previous year at constant prices; the value added of the three industries was CNY 10.92 billion, CNY 718.74 billion, and CNY 4,477.69 billion respectively, and the composition of the three industries was 0.2:13.8:86.0. Per capita gross regional product was CNY 239,000 (equivalent to USD 33,000). The value added of the digital economy was CNY 2,416.63 billion, up 8.7%, accounting for 46.4% of gross regional product. General public budget revenue was CNY 668.06 billion, of which tax revenue was CNY 577.56 billion.",
+  "text": [
+    "According to preliminary accounting, the municipality's gross regional product for the year was CNY 5,207.34 billion, up 5.4% over the previous year at constant prices. Of this, the value added of the primary industry was CNY 10.92 billion, down 0.7%; that of the secondary industry was CNY 718.74 billion, up 3.5%; and that of the tertiary industry was CNY 4,477.69 billion, up 5.8%.",
+    "The composition of the three industries was 0.2:13.8:86.0. Calculated on the basis of the permanent resident population, the municipality's per capita gross regional product was CNY 239,000 (equivalent to USD 33,000 at the average annual exchange rate).",
+    "The value added of the digital economy for the year was CNY 2,416.63 billion, up 8.7% over the previous year at current prices, accounting for 46.4% of the municipality's gross regional product;",
+    "General public budget revenue for the year was CNY 668.06 billion, up 4.8% over the previous year. Of this, tax revenue was CNY 577.56 billion, up 5.5%."
+  ],
+  "datePublished": "2026-03-26",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.beijing.gov.cn/renwen/bjgk/202607/t20260710_4756991.html",
+  "sourceEn": "https://www.beijing.gov.cn/renwen/bjgk/202607/t20260710_4756991.html",
+  "isBasedOn": "https://www.beijing.gov.cn/renwen/bjgk/202607/t20260710_4756991.html",
+  "documentTitle": "北京市2025年国民经济和社会发展统计公报_北京概况_首都之窗_北京市人民政府门户网站",
+  "documentTitleEn": "Beijing Municipality 2025 National Economic and Social Development Statistical Communiqué (2025) - Beijing Overview - Capital Window - Beijing Municipal People's Government Portal",
+  "documentIssuers": [
+    "北京市统计局",
+    "国家统计局北京调查总队"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：北京市统计局（《北京市2025年国民经济和社会发展统计公报_北京概况_首都之窗_北京市人民政府门户网站》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "52073.4亿元＝5.20734万亿元；23.9万元＝239,000元；3.3万美元＝33,000美元；24166.3亿元＝2.41663万亿元；6680.6亿元＝0.66806万亿元；5775.6亿元＝0.57756万亿元。三次产业构成0.2︰13.8︰86.0。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.beijing.gov.cn/renwen/bjgk/202607/t20260710_4756991.html",
+      "name": "北京市2025年国民经济和社会发展统计公报_北京概况_首都之窗_北京市人民政府门户网站"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/beijing-profile/economy.jsonld",
+      "name": "Beijing Economy in 2025"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

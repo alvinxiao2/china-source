@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:kunming-tourism:scenic-representative",
+  "name": "昆明代表性景区",
+  "alternateName": "Kunming Representative Scenic Areas",
+  "description": "昆明市政府网2025年9月报道，昆明市文化和旅游局推出六条黄金旅游线路与超500项文旅活动：沿滇池旅游黄金岸线探访滇池绿道及沿线湿地、景点、古村落，到大翠湖历史人文旅游圈追忆联大往事，跟着石林—九乡地质奇观旅游线路赏地上峰林奇石、观地下万年溶洞，并沿昆明北部县区自然野趣旅游线路看东川红土地。",
+  "text": [
+    "想看看壮丽大城的旖旎轮廓，就沿着滇池旅游黄金岸线，探访宛如翡翠项链的滇池绿道和沿线的湿地、景点、古村落；想品味人文历史，就去大翠湖历史人文旅游圈，到“九巷十三坡”、黄公东街追忆联大往事，在翠湖公园旁体验左手咖啡右手茶的慢生活，到南强街巷、昆明老街感受“人间烟火味，最抚凡人心”",
+    "想探秘地质奇观，就跟着石林—九乡地质奇观旅游线路，赏地上峰林奇石，观地下万年溶洞；想感受“够野够有趣”，就沿着昆明北部县区自然野趣旅游线路，去看东川红土地，到野格山寻找“梦中的阿勒泰”。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://km.gov.cn/c/2025-09-28/5023245.shtml",
+  "sourceEn": "http://km.gov.cn/c/2025-09-28/5023245.shtml",
+  "isBasedOn": "http://km.gov.cn/c/2025-09-28/5023245.shtml",
+  "documentTitle": "昆明加快建设世界级休闲度假旅游目的地 文旅新体验 留下远方客",
+  "documentTitleEn": "Kunming Accelerates Building a World-Class Leisure Resort Destination",
+  "documentIssuers": [
+    "昆明市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：昆明市人民政府（《昆明加快建设世界级休闲度假旅游目的地 文旅新体验 留下远方客》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://km.gov.cn/c/2025-09-28/5023245.shtml",
+      "name": "昆明加快建设世界级休闲度假旅游目的地 文旅新体验 留下远方客"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/kunming-tourism/scenic-representative.jsonld",
+      "name": "昆明代表性景区"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

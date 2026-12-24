@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:changchun-tourism:festivals-events",
+  "name": "Changchun Festivals and Events",
+  "alternateName": "长春节庆活动",
+  "description": "In September 2026 the Changchun municipal government reported that during the Mid-Autumn and National Day holidays the city turned the 100-day countdown to the Winter Universiade into a mass-participation cultural event. 'Winter Universiade 100 LIVE' launched on 7 October at the Changchun International Aviation Expo City, unveiling the torch, medals, promo song and uniforms, alongside a health run, dance season and concerts.",
+  "text": [
+    "Four major series with over fifty events set youth pulsating ahead of the winter sports gala. During the Mid-Autumn and National Day holidays, the city turned the 100-day countdown to the Changchun Winter Universiade into a cultural event open to all.",
+    "On 7 October, 'Universiade 100 LIVE' will launch at the Changchun International Aviation Expo City, officially releasing the event torch, medals, promotional song and uniforms; an international student health run, a mass dance season, a 100 LIVE concert, a flying market, drone shows and fireworks will also be staged in succession."
+  ],
+  "datePublished": "2026-09-24",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://www.changchun.gov.cn/zw_33994/yw/zwdt_74/shms/202609/t20260924_3514809.html",
+  "sourceEn": "http://www.changchun.gov.cn/zw_33994/yw/zwdt_74/shms/202609/t20260924_3514809.html",
+  "isBasedOn": "http://www.changchun.gov.cn/zw_33994/yw/zwdt_74/shms/202609/t20260924_3514809.html",
+  "documentTitle": "双节来长春 揽秋赏景喜迎大冬会",
+  "documentTitleEn": "Changchun Double Festival: Autumn Sightseeing Ahead of the Winter Universiade",
+  "documentIssuers": [
+    "长春市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：长春市人民政府（《双节来长春 揽秋赏景喜迎大冬会》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://www.changchun.gov.cn/zw_33994/yw/zwdt_74/shms/202609/t20260924_3514809.html",
+      "name": "双节来长春 揽秋赏景喜迎大冬会"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changchun-tourism/festivals-events.jsonld",
+      "name": "Changchun Festivals and Events"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

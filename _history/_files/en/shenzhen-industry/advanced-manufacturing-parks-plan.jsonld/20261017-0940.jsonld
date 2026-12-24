@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-industry:advanced-manufacturing-parks-plan",
+  "name": "Spatial Layout Plan for Shenzhen's 20 Major Advanced Manufacturing Parks",
+  "description": "Jointly issued by the Shenzhen Municipal Bureau of Industry and Information Technology and the Shenzhen Municipal Bureau of Planning and Natural Resources on 2022-06-06. It is formulated in accordance with the Opinions of the Shenzhen Municipal People's Government on Developing and Strengthening Strategic Emerging Industry Clusters and Cultivating Future Industries,taking advanced manufacturing as the main battlefield,focusing on strategic emerging industries.",
+  "source": "https://gxj.sz.gov.cn/xxgk/xxgkml/qt/tzgg/content/post_9861069.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://gxj.sz.gov.cn/xxgk/xxgkml/qt/tzgg/content/post_9861069.html",
+  "documentTitle": "深圳市工业和信息化局 深圳市规划和自然资源局关于发布《深圳市20大先进制造业园区空间布局规划》的通知",
+  "documentTitleEn": "Notice of the Shenzhen Municipal Bureau of Industry and Information Technology and the Shenzhen Municipal Bureau of Planning and Natural Resources on Issuing the Spatial Layout Plan for Shenzhen's 20 Major Advanced Manufacturing Parks",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Industry and Information Technology",
+    "Shenzhen Municipal Bureau of Planning and Natural Resources"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Industry and Information Technology; Shenzhen Municipal Bureau of Planning and Natural Resources (\"Notice of the Shenzhen Municipal Bureau of Industry and Information Technology and the Shenzhen Municipal Bureau of Planning and Natural Resources on Issuing the Spatial Layout Plan for Shenzhen's 20 Major Advanced Manufacturing Parks\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The source page was provided on 2022-06-06.",
+    "This item is the issuing notice; the plan text is released as an attachment. The description renders the key points of the notice.",
+    "Park space layout follows this plan; no standalone catalogue page of industrial parks exists at the Shenzhen level (see the reconnaissance file)."
+  ],
+  "isBasedOn": "https://gxj.sz.gov.cn/xxgk/xxgkml/qt/tzgg/content/post_9861069.html",
+  "datePublishedBasis": "not-stated"
+}

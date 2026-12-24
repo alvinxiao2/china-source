@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-immigration:shenzhen-immigration-profile",
+  "name": "深圳市公安局出入境管理（深圳出入境管理局）——机构与承载域名",
+  "description": "深圳本级**无独立出入境管理局域名**（crj.szga.gov.cn、szga.gov.cn 实测 DNS 无记录、不存在）。深圳出入境业务承载于两个实站：深圳市公安局门户 ga.sz.gov.cn（办事服务 / 出入境业务知识库 / 政策法规）与深圳公安民生警务平台 msjw.ga.sz.gov.cn（网上预约 / 外国人办事大厅）。",
+  "text": [
+    "承载域名：ga.sz.gov.cn（深圳市公安局门户，首页题「深圳市公安局」）；msjw.ga.sz.gov.cn（深圳公安民生警务平台，题「深圳市公安局」）。",
+    "民生警务平台首页设「个人业务 / 法人业务 / 局长信箱」及「港澳居民业务」「FOREIGNER（外国人业务）」入口，并列出「出入境（深户）」「出入境（非深户）」「电子边境管理区通行证」「居住证办理」「居住登记信息服务」等事项。",
+    "出入口岸业务的外国人入口（首页英文标题）：Online Appointment for Visa Application In Shenzhen（在深外国人网上预约）、Application for Reporting Loss of Passport（外国人护照报失）、Application for Registration of New Born Child in China（在中国出生的外籍儿童办理出生登记）、Overseas Personnel Temporary Residence Registration（境外人员临时住宿登记）。",
+    "通讯录（ga.sz.gov.cn 机关单位对外电话及详细地址）：深圳市公安局出入境管理支队 —— 罗湖区解放路 4016 号 深圳市公安局综合办证服务大楼；公开电话 0755-12367。",
+    "如实记：深圳本级无独立出入境管理局域名（crj.szga.gov.cn 不存在）；国家移民管理局（含深圳口岸业务）为另一权威主体，落点见本批其它件。"
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "权威主体",
+      "value": "深圳市公安局（出入境管理支队）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "承载域名",
+      "value": "ga.sz.gov.cn（门户）；msjw.ga.sz.gov.cn（民生警务平台）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "独立域名",
+      "value": "无（crj.szga.gov.cn 实测不存在）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "出入境管理支队地址",
+      "value": "罗湖区解放路 4016 号 深圳市公安局综合办证服务大楼"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "公开电话",
+      "value": "0755-12367"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "英文版",
+      "value": "无独立英文站；msjw 部分栏目标题双语"
+    }
+  ],
+  "source": "https://ga.sz.gov.cn/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://ga.sz.gov.cn/",
+  "documentTitle": "深圳市公安局（门户网站）",
+  "documentTitleEn": "Shenzhen Municipal Public Security Bureau (portal)",
+  "documentIssuers": [
+    "深圳市公安局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市公安局（《深圳市公安局（门户网站）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "本方向全部实测可达的 .gov.cn 落点均为 **HTTPS**（未发现 http-only），故本批不设 scheme 字段。",
+    "本件 source 为深圳市公安局门户首页 https://ga.sz.gov.cn/ （200；HTTPS 需 --curves prime256v1，否则退出码 35 bad ecpoint）。",
+    "业务分层：深圳侧出入境 = ga.sz.gov.cn（知识库/政策/办事服务）+ msjw.ga.sz.gov.cn（网上预约/外国人办事大厅）；深圳口岸业务 = nia.gov.cn（国家移民管理局）。",
+    "如实记（查不到）：深圳出入境边防检查总站独立 .gov.cn 站点实测无命中；「口岸自助通道/自助通关」深圳专项落地页未检索到（未编造 URL）。",
+    "需登录仅标注不收录：深圳市出入境登记备案管理系统 https://gjgzryba.ga.sz.gov.cn/#/login （#/login）；广东省居住登记/户政预约 https://gdldrk.gdga.gd.gov.cn/ （题「请在微信中打开」）。",
+    "电子边境管理区通行证、出入境（深户/非深户）等事项入口见民生警务平台首页 https://msjw.ga.sz.gov.cn/ 。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "evidence": [
+    {
+      "fact": "根据广东省政府办公厅集约化工作相关部署",
+      "anchor": "根据广东省政府办公厅集约化工作相关部署，深圳市公安局门户网站已迁移至广东政府网站集约化平台（https://ga.sz.gov.cn/）。"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ga.sz.gov.cn/",
+      "name": "深圳市公安局（门户网站）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/shenzhen-immigration-profile.jsonld",
+      "name": "深圳市公安局出入境管理（深圳出入境管理局）——机构与承载域名"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

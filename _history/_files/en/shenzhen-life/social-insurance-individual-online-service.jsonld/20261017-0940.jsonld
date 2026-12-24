@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-life:social-insurance-individual-online-service",
+  "name": "Shenzhen Social Insurance Fund Administration — Online Service for Individuals (Online Service Entry)",
+  "alternateName": "深圳市社会保险基金管理局 个人网上服务",
+  "description": "The \"Online Service for Individuals\" of the Shenzhen Social Insurance Fund Administration is the login entry for insured individuals to handle social insurance business online (Guangdong Government Services Network).The page recommends logging in via the Guangdong Provincial Unified Identity Authentication Platform; login with the Human Resources and Social Security Bureau account and password will soon be discontinued.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Shenzhen Social Insurance Fund Administration",
+    "telephone": "0755-12333"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Hotline",
+      "value": "0755-12333"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Recommended login method",
+      "value": "Guangdong Provincial Unified Identity Authentication Platform login"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Login method to be discontinued",
+      "value": "Human Resources and Social Security Bureau account and password login"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Copyright owner",
+      "value": "Shenzhen Municipal Human Resources and Social Security Bureau"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Platform migration notice signature",
+      "value": "Shenzhen Municipal Human Resources and Social Security Bureau, 2 March 2021"
+    }
+  ],
+  "numberOfItems": 4,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Login methods",
+      "description": "\"Guangdong Provincial Unified Identity Authentication Platform login\" (recommended) and \"Human Resources and Social Security Bureau account and password login\" (soon to be discontinued)."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Notice on platform migration and registration adjustment",
+      "description": "(1) Notice of 2 March 2021: from now on the Bureau's unified social user platform closes the resident ID card registration function, and the system will not support new users registering with a resident ID card number; users are advised to register for real-name authentication via the Guangdong Provincial Unified Identity Authentication Platform and log in to handle government services; the platform's login function and non-resident-ID registration function (e.g. foreign passports, Hong Kong, Macao and Taiwan-related documents) are retained for the time being. (2) Notice that the unified social user platform will soon be closed and that the Guangdong Provincial Unified Identity Authentication Platform will be used uniformly for login: users without a provincial platform account should register for real-name authentication via the provincial platform before logging in to handle government services."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Shenzhen Human Resources and Social Security AI assistant",
+      "description": "The \"Shenzhen Human Resources and Social Security AI assistant\" entry provided on the individual online service."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Enquiry service",
+      "description": "Hotline 0755-12333."
+    }
+  ],
+  "source": "https://sipub.sz.gov.cn/hspms/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://sipub.sz.gov.cn/hspms/",
+  "documentTitle": "个人网上服务",
+  "documentTitleEn": "Online Service for Individuals",
+  "documentIssuers": [
+    "Shenzhen Municipal Human Resources and Social Security Bureau"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Human Resources and Social Security Bureau (\"个人网上服务\" https://sipub.sz.gov.cn/hspms/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The login methods, platform migration notice and hotline are taken from the \"Online Service for Individuals\" login page of the Shenzhen Social Insurance Fund Administration (https://sipub.sz.gov.cn/hspms/) and transcribed verbatim; the page is GBK-encoded and was decoded according to the charset declared in the response header.",
+    "The source page is a login entry page and marks no publication or update date."
+  ],
+  "isBasedOn": "https://sipub.sz.gov.cn/hspms/",
+  "datePublishedBasis": "not-stated"
+}

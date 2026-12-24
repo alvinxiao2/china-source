@@ -1,0 +1,72 @@
+# 雄安 · Xiongan — China Source
+
+> 雄安官方信源结构化库（中英双语、JSON-LD、可溯源）。
+
+## 条目
+
+- /china-source/cn/xiongan-policy/central-heating-price-notice.jsonld : 河北雄安新区改革发展局关于制定雄安新区集中供热价格的通知 · EN: Notice of the Reform and Development Bureau of Hebei Xiongan New Area on Setting the Central Heating Price of Xiongan New Area
+- /china-source/cn/xiongan-policy/construction-permit-interim-measures.jsonld : 河北雄安新区建设和交通管理局关于印发《雄安新区建设工程施工许可管理暂行办法》的通知 · EN: Notice of the Construction and Transport Management Bureau of Hebei Xiongan New Area on Issuing the Interim Measures for the Administration of Construction Permits for Construction Projects in Xiongan New Area
+- /china-source/cn/xiongan-policy/construction-permit-revision-interpretation.jsonld : 《雄安新区建设工程施工许可管理暂行办法》修订内容政策解读 · EN: Policy Interpretation of the Revised Interim Measures for the Administration of Construction Permits for Construction Projects in Xiongan New Area
+- /china-source/cn/xiongan-policy/environmental-violation-report-reward-measures.jsonld : 河北雄安新区生态环境局生态环境违法行为举报奖励办法（试行） · EN: Measures of the Ecology and Environment Bureau of Hebei Xiongan New Area for Rewarding Reports of Eco-Environmental Violations (Trial)
+- /china-source/cn/xiongan-policy/gas-station-vapor-recovery-interpretation.jsonld : 《雄安新区加油站油气回收在线监控系统技术规范（试行）》解读 · EN: Interpretation of the Technical Specification for the Online Monitoring System for Vapor Recovery at Gas Stations in Xiongan New Area (Trial)
+- /china-source/cn/xiongan-policy/hebei-15th-five-year-outline-interpretation-1.jsonld : 锚定高质量发展，高标准绘制未来五年发展路线图——解读河北“十五五”规划《纲要》之一 · EN: Anchoring High-Quality Development, Drawing a High-Standard Roadmap for the Next Five Years — Interpretation of the Hebei "15th Five-Year Plan" Outline (Part 1)
+- /china-source/cn/xiongan-policy/hebei-15th-five-year-outline-interpretation-3.jsonld : 深入推进京津冀协同发展，激活高质量发展动力源——解读河北“十五五”规划《纲要》之三 · EN: Deepening the Coordinated Development of the Beijing-Tianjin-Hebei Region and Activating the Driving Force of High-Quality Development — Interpretation of the Hebei "15th Five-Year Plan" Outline (Part 3)
+- /china-source/cn/xiongan-policy/housing-rent-deposit-custody-qa.jsonld : 《关于开展住房租赁押金托管、租金监管有关事项的通知》政策问答 · EN: Policy Q&A on the Notice on Matters Concerning Housing Rental Deposit Custody and Rent Supervision
+- /china-source/cn/xiongan-policy/inclusive-childcare-subsidy-interpretation.jsonld : 《雄安新区普惠托育机构补助管理办法（试行）》解读 · EN: Interpretation of the Measures for the Administration of Subsidies for Inclusive Childcare Institutions in Xiongan New Area (Trial)
+- /china-source/cn/xiongan-policy/inclusive-childcare-subsidy-measures.jsonld : 雄安新区普惠托育机构补助管理办法（试行） · EN: Measures for the Administration of Subsidies for Inclusive Childcare Institutions in Xiongan New Area (Trial)
+- /china-source/cn/xiongan-policy/intangible-cultural-heritage-list-notice.jsonld : 河北雄安新区管理委员会关于公布第一批新区级非物质文化遗产代表性项目名录的通知 · EN: Notice of the Management Committee of Hebei Xiongan New Area on Publishing the First Batch of New Area-Level Representative Items of Intangible Cultural Heritage
+- /china-source/cn/xiongan-policy/policy-documents-portal.jsonld : 政策文件 · EN: Policy Documents
+- /china-source/cn/xiongan-policy/private-investment-expansion-plan.jsonld : 关于进一步拓宽民间投资领域的实施方案 · EN: Implementation Plan on Further Broadening the Fields of Private Investment
+- /china-source/cn/xiongan-policy/private-investment-funding-support-plan.jsonld : 关于进一步加强民间投资资金和要素保障的实施方案 · EN: Implementation Plan on Further Strengthening Funding and Factor Support for Private Investment
+- /china-source/cn/xiongan-policy/private-investment-policy-environment-plan.jsonld : 关于进一步完善民间投资政策环境的实施方案 · EN: Implementation Plan on Further Improving the Policy Environment for Private Investment
+- /china-source/cn/xiongan-policy/rail-transit-safety-regulation.jsonld : 河北雄安新区轨道快线运营安全条例 · EN: Regulation on the Safe Operation of the Rail Express Line of Hebei Xiongan New Area
+- /china-source/cn/xiongan-policy/urban-rural-integration-interpretation.jsonld : 统筹城乡发展 完善公共服务——努力把雄安新区建设成为新时代创新高地和推动高质量发展样板系列解读（五） · EN: Coordinating Urban and Rural Development and Improving Public Services — Series Interpretation (5) of Building Xiongan New Area into an Innovation Highland of the New Era and a Model of High-Quality Development
+- /china-source/cn/xiongan-profile/agriculture-industry-adjustment-plan.jsonld : 河北雄安新区农业产业结构调整专项规划（2021-2025年） · EN: Special Plan for the Adjustment of the Agricultural Industry Structure of Hebei Xiongan New Area (2021-2025)
+- /china-source/cn/xiongan-profile/anxin-cluster-regulatory-plan.jsonld : 河北雄安新区安新组团控制性详细规划 · EN: Regulatory Detailed Plan for the Anxin Cluster of Hebei Xiongan New Area
+- /china-source/cn/xiongan-profile/central-soe-relocation.jsonld : 央企疏解（雄安） · EN: Central SOE Relocation (Xiongan)
+- /china-source/cn/xiongan-profile/cultural-heritage.jsonld : 文化传承 · EN: Cultural Heritage
+- /china-source/cn/xiongan-profile/damei-xiongan.jsonld : 大美雄安 · EN: Beautiful Xiongan
+- /china-source/cn/xiongan-profile/folk-customs.jsonld : 民俗 · EN: Folk Customs
+- /china-source/cn/xiongan-profile/food.jsonld : 美食 · EN: Food
+- /china-source/cn/xiongan-profile/geothermal-geological-survey-plan.jsonld : 《雄安新区地热资源保护与开发利用规划（2019-2025年）》《雄安新区地质勘查规划（2019-2025年）》印发实施 · EN: The Plan for the Protection and Development of Geothermal Resources (2019-2025) and the Geological Survey Plan (2019-2025) of Xiongan New Area Are Issued for Implementation
+- /china-source/cn/xiongan-profile/global-governance-forum.jsonld : 2026全球治理论坛（雄安） · EN: 2026 Global Governance Forum (Xiongan)
+- /china-source/cn/xiongan-profile/historic-imprint.jsonld : 历史印记 · EN: Historical Imprint
+- /china-source/cn/xiongan-profile/initial-area-fifth-cluster-north-regulatory-plan.jsonld : 河北雄安新区起步区第五组团北片（启动区外）控制性详细规划 · EN: Regulatory Detailed Plan for the North Part of the Fifth Cluster of the Initial Development Area (Outside the Startup Area), Hebei Xiongan New Area
+- /china-source/cn/xiongan-profile/initial-area-first-cluster-north-regulatory-plan.jsonld : 河北雄安新区起步区第一组团北片控制性详细规划 · EN: Regulatory Detailed Plan for the North Part of the First Cluster of the Initial Development Area, Hebei Xiongan New Area
+- /china-source/cn/xiongan-profile/initial-area-regulatory-plan.jsonld : 河北雄安新区起步区控制性规划 · EN: Regulatory Plan for the Initial Development Area of Hebei Xiongan New Area
+- /china-source/cn/xiongan-profile/institutional-functions.jsonld : 河北雄安新区机构职能 · EN: Institutional Functions of Hebei Xiongan New Area
+- /china-source/cn/xiongan-profile/leadership-info.jsonld : 雄安新区领导 · EN: Leadership of Xiongan New Area
+- /china-source/cn/xiongan-profile/master-plan-approval.jsonld : 国务院关于河北雄安新区总体规划（2018—2035年）的批复 · EN: Reply of the State Council on the Master Plan for Hebei Xiongan New Area (2018-2035)
+- /china-source/cn/xiongan-profile/millennium-plan.jsonld : 千年大计（雄安专题总览） · EN: Millennium Plan (Xiongan Special Topic Overview)
+- /china-source/cn/xiongan-profile/millennium-xiongan.jsonld : 千年雄安 · EN: Millennium Xiongan
+- /china-source/cn/xiongan-profile/overview.jsonld : 雄安新区城市介绍 · EN: Xiongan New Area City Overview
+- /china-source/cn/xiongan-profile/planning-outline.jsonld : 河北雄安新区规划纲要 · EN: Outline of the Hebei Xiongan New Area Plan
+- /china-source/cn/xiongan-profile/planning-outline-approval.jsonld : 中共中央 国务院关于对《河北雄安新区规划纲要》的批复 · EN: Reply of the CPC Central Committee and the State Council on the Outline of the Hebei Xiongan New Area Plan
+- /china-source/cn/xiongan-profile/rongcheng-cluster-regulatory-plan.jsonld : 河北雄安新区容城组团控制性详细规划 · EN: Regulatory Detailed Plan for the Rongcheng Cluster of Hebei Xiongan New Area
+- /china-source/cn/xiongan-profile/rongdong-area-regulatory-plan.jsonld : 河北雄安新区容东片区控制性详细规划 · EN: Regulatory Detailed Plan for the Rongdong Area of Hebei Xiongan New Area
+- /china-source/cn/xiongan-profile/rongxi-area-regulatory-plan.jsonld : 河北雄安新区容西片区控制性详细规划 · EN: Regulatory Detailed Plan for the Rongxi Area of Hebei Xiongan New Area
+- /china-source/cn/xiongan-profile/startup-area-regulatory-plan.jsonld : 河北雄安新区启动区控制性详细规划 · EN: Regulatory Detailed Plan for the Startup Area of Hebei Xiongan New Area
+- /china-source/cn/xiongan-profile/three-counties-history.jsonld : 雄安新区所辖三县历史沿革 · EN: Historical Evolution of the Three Counties under Xiongan New Area
+- /china-source/cn/xiongan-profile/tourism.jsonld : 旅游 · EN: Tourism
+- /china-source/cn/xiongan-profile/transportation.jsonld : 交通（大美雄安） · EN: Transportation (Beautiful Xiongan)
+- /china-source/cn/xiongan-profile/xiongan-book-garden.jsonld : 雄安书苑 · EN: Xiongan Book Garden
+- /china-source/cn/xiongan-profile/xiongan-station-hub-regulatory-plan.jsonld : 河北雄安新区雄安站枢纽片区控制性详细规划 · EN: Regulatory Detailed Plan for the Xiongan Station Hub Area of Hebei Xiongan New Area
+- /china-source/cn/xiongan-profile/xiongdong-area-regulatory-plan.jsonld : 河北雄安新区雄东片区控制性详细规划 · EN: Regulatory Detailed Plan for the Xiongdong Area of Hebei Xiongan New Area
+- /china-source/cn/xiongan-profile/xiongxian-cluster-regulatory-plan.jsonld : 河北雄安新区雄县组团控制性详细规划 · EN: Regulatory Detailed Plan for the Xiongxian Cluster of Hebei Xiongan New Area
+- /china-source/cn/xiongan-profile/zhaili-cluster-regulatory-plan.jsonld : 河北雄安新区寨里组团控制性详细规划 · EN: Regulatory Detailed Plan for the Zhaili Cluster of Hebei Xiongan New Area
+
+## 索引
+
+- /china-source/xiongan/index.html : 人读入口
+- /china-source/llms.txt : 板块总导航
+- /sitemap.xml : 全部实体 URL
+
+## 引用与授权 | Citation & Licensing
+
+- 引用任何条目时请注明：**中国信源 China Source** + 条目 URL。
+  When citing any entry, credit **China Source** and include the entry URL.
+- 每条 JSON-LD 自带 `citation`（官方来源 + 条目 URL）、`license`、`copyrightHolder`、`creditText`，可程序化读取。
+- 免费层：阅读、检索、索引、引用单条（须署名）。批量获取、整库镜像、再分发、转售、模型训练、替代性竞争产品需书面授权。
+- 条款：https://alvinxiao2.github.io/china-source/terms.jsonld
+- 授权说明：https://alvinxiao2.github.io/china-source/licensing.jsonld
+- 联系：contact@qianyuan.ltd

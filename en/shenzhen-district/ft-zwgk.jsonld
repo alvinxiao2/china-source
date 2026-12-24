@@ -1,0 +1,92 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:ft-zwgk",
+  "name": "Government Information Disclosure of Futian District",
+  "alternateName": "福田区政务公开",
+  "description": "The government information disclosure portal of Futian District, Shenzhen.It provides disclosure sections for pre-decision disclosure, post-decision disclosure, implementation disclosure, supervision and audit disclosure, regulatory information disclosure, power and responsibility lists, public-livelihood projects, education services, health and medical services, cultural services, implementation status, follow-up feedback, and completion of NPC/CPPCC proposals.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "People's Government of Futian District, Shenzhen",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Room 1409, No. 123 Fumin Road, Futian District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Disclosure sections",
+      "value": "pre-decision, post-decision, implementation, supervision & audit, regulatory information, power & responsibility lists, public-livelihood projects, education services, health & medical services, cultural services, implementation status, follow-up feedback, proposal completion"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Service entries",
+      "value": "one-click policy search, disclosure guide/system/catalog, on-request disclosure system, annual disclosure report"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sponsor",
+      "value": "General Office of the People's Government of Futian District"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Address",
+      "value": "Room 1409, No. 123 Fumin Road, Futian District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Website ID",
+      "value": "4403040003"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/xxgk/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szft.gov.cn/xxgk/",
+  "documentTitle": "Government Information Disclosure - Futian Government Online",
+  "documentTitleEn": "Government Information Disclosure - Futian Government Online",
+  "documentIssuers": [
+    "General Office of the People's Government of Futian District, Shenzhen",
+    "Futian District Government Service and Data Administration"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the People's Government of Futian District, Shenzhen; Futian District Government Service and Data Administration (\"Government Information Disclosure - Futian Government Online\" https://www.szft.gov.cn/xxgk/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Disclosure sections and service entries come from the 'Government Information Disclosure' page; the sponsor, address and website ID are transcribed verbatim from the page footer."
+  ],
+  "isBasedOn": "https://www.szft.gov.cn/xxgk/",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szft.gov.cn/xxgk/",
+      "name": "Government Information Disclosure - Futian Government Online"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/ft-zwgk.jsonld",
+      "name": "Government Information Disclosure of Futian District"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

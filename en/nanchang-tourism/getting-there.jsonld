@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:nanchang-tourism:getting-there",
+  "name": "Nanchang Transport and Access",
+  "alternateName": "南昌交通到达",
+  "description": "According to the Nanchang municipal government 'City Profile' page, Nanchang enjoys a superior location and a convenient modern transport network. Changbei International Airport operates 114 routes serving 79 domestic and international cities and is included in the 240-hour transit visa-free port scheme; the 5A-level Nanchang International Dry Port serves import and export trade with 134 countries and regions. Several railways, including the Beijing–Kowloon and Zhejiang–Jiangxi lines, converge in Nanchang, while highways such as the Shanghai–Kunming and Fuzhou–Yinchuan expressways provide rapid access to key domestic regions.",
+  "text": [
+    "The modern transport network is convenient and efficient: Changbei International Airport operates 114 routes serving 79 domestic and international cities and has been included in the 240-hour transit visa-free port scheme; the 5A-level Nanchang International Dry Port leverages rail-sea intermodal foreign trade trains and China-Europe (Asia) freight trains to serve import and export trade reaching 134 countries and regions.",
+    "Several railways, including the Beijing–Kowloon and Zhejiang–Jiangxi lines, converge in Nanchang, while highways such as the Shanghai–Kunming and Fuzhou–Yinchuan expressways provide rapid access to key regions across the country."
+  ],
+  "datePublished": "2026-08-05",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nc.gov.cn/ncszf/mjls/201905/6dc73931d792456bb06dbc58121cfa16.shtml",
+  "sourceEn": "https://www.nc.gov.cn/ncszf/mjls/201905/6dc73931d792456bb06dbc58121cfa16.shtml",
+  "isBasedOn": "https://www.nc.gov.cn/ncszf/mjls/201905/6dc73931d792456bb06dbc58121cfa16.shtml",
+  "documentTitle": "市情简介（交通）",
+  "documentTitleEn": "City Profile (Transport section)",
+  "documentIssuers": [
+    "南昌市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南昌市人民政府（《市情简介（交通）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nc.gov.cn/ncszf/mjls/201905/6dc73931d792456bb06dbc58121cfa16.shtml",
+      "name": "市情简介（交通）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanchang-tourism/getting-there.jsonld",
+      "name": "Nanchang Transport and Access"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

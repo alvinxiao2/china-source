@@ -1,0 +1,458 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:culture-tourism:public-sports-venues",
+  "name": "深圳市公共体育场馆与健身场地设施名录",
+  "description": "深圳市文化广电旅游体育局公布的公共体育场馆、健身场地设施名录，共 38 处，覆盖福田、罗湖、盐田、南山、宝安、龙岗、龙华、坪山、光明及深汕特别合作区，逐项列出所在区、场馆名称、地址与开放时间。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "原文出处",
+      "value": "公共体育场馆、健身场地设施（https://wtl.sz.gov.cn/ggfw/tyl/zytycgylb/index.html）"
+    }
+  ],
+  "numberOfItems": 38,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "深圳游泳跳水馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳游泳跳水馆",
+        "address": "深圳市福田区笋岗西路体育中心7号深圳游泳跳水馆",
+        "description": "福田区｜开放时间 旺季（5月至9月）营业时间为6:30-11:30；14:30-21:30（戏水区14:30后开放）。淡季（10月-次年4月）营业时间为6:30-11:30；14:30-21:30（戏水区不对外开放）。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "深圳市网羽中心",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市网羽中心",
+        "address": "深圳市福田区泥岗西路2012号",
+        "description": "福田区｜开放时间 正常开放时间:07:00-23:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "福田海滨生态体育公园",
+      "item": {
+        "@type": "Place",
+        "name": "福田海滨生态体育公园",
+        "address": "深圳市福田区沙头街道白石路5号",
+        "description": "福田区｜开放时间 08:30-22:30"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "福田体育公园",
+      "item": {
+        "@type": "Place",
+        "name": "福田体育公园",
+        "address": "深圳市福田区福强路3030号",
+        "description": "福田区｜开放时间 球馆:7:00-22:30 游泳馆:7:00-09:00,09:30-12:00,14:00-18:00，18:30-22:00（11月-12月、1月-3月18:30-21:30）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "莲花体育中心",
+      "item": {
+        "@type": "Place",
+        "name": "莲花体育中心",
+        "address": "深圳市福田区景田南四街7号",
+        "description": "福田区｜开放时间 球馆:7:00-22:30 游泳馆:7:00-09:00,09:30-12:00,14:00-18:00，18:30-22:00（11月-12月、1月-3月18:30-21:30）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "香蜜体育中心",
+      "item": {
+        "@type": "Place",
+        "name": "香蜜体育中心",
+        "address": "深圳市福田区侨香路与泽田路交界处（香蜜公园西北部区域）",
+        "description": "福田区｜开放时间 7:00-22:30"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "黄木岗网球中心",
+      "item": {
+        "@type": "Place",
+        "name": "黄木岗网球中心",
+        "address": "深圳市福田区笋岗西路3072号",
+        "description": "福田区｜开放时间 7:00-22:30"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "罗湖体育馆",
+      "item": {
+        "@type": "Place",
+        "name": "罗湖体育馆",
+        "address": "深圳市罗湖区罗沙公路经二路48号",
+        "description": "罗湖区｜开放时间 08:30-23:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "罗湖网球中心",
+      "item": {
+        "@type": "Place",
+        "name": "罗湖网球中心",
+        "address": "深圳市罗湖区经二路48号",
+        "description": "罗湖区｜开放时间 09:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "罗湖体育休闲公园",
+      "item": {
+        "@type": "Place",
+        "name": "罗湖体育休闲公园",
+        "address": "深圳市罗湖区东湖二路",
+        "description": "罗湖区｜开放时间 09:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "粤海体育休闲公园",
+      "item": {
+        "@type": "Place",
+        "name": "粤海体育休闲公园",
+        "address": "深圳市罗湖区新秀路42号",
+        "description": "罗湖区｜开放时间 09:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "仙桐体育公园",
+      "item": {
+        "@type": "Place",
+        "name": "仙桐体育公园",
+        "address": "深圳市罗湖区莲塘街道莲塘社区梧桐山（近莲塘罗湖公安局）",
+        "description": "罗湖区｜开放时间 08:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "翠湖文体公园",
+      "item": {
+        "@type": "Place",
+        "name": "翠湖文体公园",
+        "address": "深圳市罗湖区东湖街道东湖路与沙湾路交叉口西北角",
+        "description": "罗湖区｜开放时间 全天开放"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "盐田体育中心",
+      "item": {
+        "@type": "Place",
+        "name": "盐田体育中心",
+        "address": "深圳市盐田区梅沙街道大梅沙环梅路70号",
+        "description": "盐田区｜开放时间 8:30-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "盐田区网球场",
+      "item": {
+        "@type": "Place",
+        "name": "盐田区网球场",
+        "address": "深圳市盐田区海山街道梧桐路2002号",
+        "description": "盐田区｜开放时间 8:00-11:30，14:30-22:30"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "盐田区游泳馆",
+      "item": {
+        "@type": "Place",
+        "name": "盐田区游泳馆",
+        "address": "深圳市盐田区海涛路27号",
+        "description": "盐田区｜开放时间 周一闭馆。周二至周五早场:07:00-09:00、下午场:14:00-17:00、晚场:19:00-22:00；周六至周日:07:00-09:00、14:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "盐田区游泳馆二楼羽毛球馆",
+      "item": {
+        "@type": "Place",
+        "name": "盐田区游泳馆二楼羽毛球馆",
+        "address": "深圳市盐田区海涛路27号",
+        "description": "盐田区｜开放时间 周一至周五:早场:09:00-12:00，下午场:14:00-17:00，晚场19:00-22:00，周六:早场:09:00-12:00，晚场:19:00-22:00，周日:早场:09:00-12:00，晚场14:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "沙头角羽毛球馆",
+      "item": {
+        "@type": "Place",
+        "name": "沙头角羽毛球馆",
+        "address": "深圳市盐田区金融路与海涛路交叉口",
+        "description": "盐田区｜开放时间 周一至周六:早场:09:00-12:00，晚场19:00-22:00，周日:早场:09:00-12:00，下午场:14:00-17:00，晚场19:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "深圳湾体育中心",
+      "item": {
+        "@type": "Place",
+        "name": "深圳湾体育中心",
+        "address": "深圳市南山区滨海大道3001号",
+        "description": "南山区｜开放时间 体育场:早上7:00-9:00；羽毛球馆周一到周五上午9:30-22:30，周末8:30-22:30；游泳馆:早场7:00-08:45，晚场15:00-16:45，17:00-18:45，19:00-20:45"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "中山公园棒球场",
+      "item": {
+        "@type": "Place",
+        "name": "中山公园棒球场",
+        "address": "深圳市南山区南山大道3109号中山公园（东北角）",
+        "description": "南山区｜开放时间 09:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "蛇口体育中心",
+      "item": {
+        "@type": "Place",
+        "name": "蛇口体育中心",
+        "address": "深圳市南山区公园路45号",
+        "description": "南山区｜开放时间 07:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "南山文体中心",
+      "item": {
+        "@type": "Place",
+        "name": "南山文体中心",
+        "address": "深圳市南山区南山大道南头街62号",
+        "description": "南山区｜开放时间 07:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "宝安区体育中心",
+      "item": {
+        "@type": "Place",
+        "name": "宝安区体育中心",
+        "address": "深圳市宝安区新中心区罗田路宝安体育场副场一楼",
+        "description": "宝安区｜开放时间 宝安体育场:主场田径场6:00-12:00，14:00-22:30；副场田径场6:00-16:00，19:30-22:00；二楼健身平台6:00-22:00。宝安体育馆:室外篮球场00:00-24:00；室内羽毛球馆和乒乓球场8:00-12:00；14:00-22:00。宝安游泳场:14:30-21:00（每年4月下旬至5月31日）；7:00-9:00,14:30-22:00（每年6月1日至10月中旬）；外围健身路径00:00-24:00。宝安游泳馆:7:00-9:00,14:30-21:00（每年11月1日至次年5月31日）；14:30-22:00（每年6月1日至10月31日）；外围健身路径00:00-24:00。综合训练馆:7:00-23:00。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "西乡体育中心",
+      "item": {
+        "@type": "Place",
+        "name": "西乡体育中心",
+        "address": "深圳市宝安区银田路18号",
+        "description": "宝安区｜开放时间 06:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "松岗体育中心",
+      "item": {
+        "@type": "Place",
+        "name": "松岗体育中心",
+        "address": "深圳市宝安区松岗街道东方大道松岗中学西侧松岗体育中心内",
+        "description": "宝安区｜开放时间 09:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "name": "石岩体育馆",
+      "item": {
+        "@type": "Place",
+        "name": "石岩体育馆",
+        "address": "深圳市宝安区顺达路附近",
+        "description": "宝安区｜开放时间 07:30-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "name": "新桥体育中心",
+      "item": {
+        "@type": "Place",
+        "name": "新桥体育中心",
+        "address": "深圳市宝安区新桥街道中心路275号",
+        "description": "宝安区｜开放时间 游泳馆营业时间:15:00-16:45，17:00-18:45，19:00-20:45足球场:周一至周五:09:00-22:30周六、周日08:30-22:30羽毛球馆:周一至周五:09:00-22:30周六、周日08:30-22:30"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "name": "深圳大运中心",
+      "item": {
+        "@type": "Place",
+        "name": "深圳大运中心",
+        "address": "深圳市龙岗区龙翔大道大运中心 体育场:龙翔大道3001号； 体育馆:黄阁路99号； 游泳馆:青春路200号。",
+        "description": "龙岗区｜开放时间 体育馆/体育场:8:30-22:30 (周六、日)；9:30-22:30（周一至周五）游泳馆:早场:7:00-8:45晚场:15:00-20:45（10-3月份）晚场:15:00-21:45（4-9月份）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "name": "龙城公园地铁上盖活力谷体育公园",
+      "item": {
+        "@type": "Place",
+        "name": "龙城公园地铁上盖活力谷体育公园",
+        "address": "深圳市龙岗区龙城街道龙城公园西南侧",
+        "description": "龙岗区｜开放时间 9:30-21:30"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "name": "龙岗区体育中心",
+      "item": {
+        "@type": "Place",
+        "name": "龙岗区体育中心",
+        "address": "深圳市龙岗区龙城街道国际大学园路12号",
+        "description": "龙岗区｜开放时间 9:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "name": "平湖大岭足球场",
+      "item": {
+        "@type": "Place",
+        "name": "平湖大岭足球场",
+        "address": "深圳市龙岗区平湖街道凤安路新南大岭公交站旁",
+        "description": "龙岗区｜开放时间 9:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "name": "大与文体中心",
+      "item": {
+        "@type": "Place",
+        "name": "大与文体中心",
+        "address": "深圳市龙岗区园山街道新园路88号",
+        "description": "龙岗区｜开放时间 8:00-23:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "name": "昆仑鸿星冰球气膜馆",
+      "item": {
+        "@type": "Place",
+        "name": "昆仑鸿星冰球气膜馆",
+        "address": "深圳市龙岗区龙城街道愉园社区白灰围1路与爱心路交汇处昆仑鸿星冰球俱乐部",
+        "description": "龙岗区｜开放时间 周一至周五18:00-22:00；周六至周日09:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "name": "简上体育综合体",
+      "item": {
+        "@type": "Place",
+        "name": "简上体育综合体",
+        "address": "深圳市龙华区新区大道与简上路交叉东南角",
+        "description": "龙华区｜开放时间 08:30-21:30"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "name": "九龙山体育公园",
+      "item": {
+        "@type": "Place",
+        "name": "九龙山体育公园",
+        "address": "深圳市龙华区观光路与观兴东路交汇处西南角",
+        "description": "龙华区｜开放时间 园区公共区域:09:00-22:00；游泳馆营业时间:14:00-17:00，18:30-21:30；球场:09:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "name": "坪山国际网球中心",
+      "item": {
+        "@type": "Place",
+        "name": "坪山国际网球中心",
+        "address": "深圳市坪山区体育一路坪山体育中心",
+        "description": "坪山区｜开放时间 08:00-17:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "name": "光明群众体育中心",
+      "item": {
+        "@type": "Place",
+        "name": "光明群众体育中心",
+        "address": "深圳市光明区光侨路3115号",
+        "description": "光明区｜开放时间 08:00-21:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "name": "深汕西文体中心",
+      "item": {
+        "@type": "Place",
+        "name": "深汕西文体中心",
+        "address": "深圳市深汕特别合作区鹅埠街道大德路与创文路交汇处",
+        "description": "深汕合作区｜开放时间 10:00-22:00"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/tyl/zytycgylb/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/tyl/zytycgylb/index.html",
+  "documentTitle": "公共体育场馆、健身场地设施",
+  "documentTitleEn": "Public Sports Venues and Fitness Facilities",
+  "documentIssuers": [
+    "深圳市文化广电旅游体育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市文化广电旅游体育局（《公共体育场馆、健身场地设施》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/tyl/zytycgylb/index.html",
+  "datePublishedBasis": "not-stated"
+}

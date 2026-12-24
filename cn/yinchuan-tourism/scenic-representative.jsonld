@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:yinchuan-tourism:scenic-representative",
+  "name": "银川代表性景区",
+  "alternateName": "Yinchuan Representative Scenic Areas",
+  "description": "银川市政府“银川简介”页介绍，贺兰山东麓有镇北堡西部影城、西夏陵、贺兰山岩画、贺兰山国家森林公园、滚钟口风景区等景区；黄河旅游带有水洞沟旅游区、黄沙古渡原生态旅游区、黄河军事文化博览园等；市区内还分布着承天寺塔、海宝塔、玉皇阁、鼓楼等古建筑。",
+  "text": [
+    "贺兰山东麓有镇北堡西部影城、西夏陵、贺兰山岩画、贺兰山国家森林公园、滚钟口风景区等。",
+    "黄河旅游带有水洞沟旅游区、黄沙古渡原生态旅游区、黄河军事文化博览园等。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://yinchuan.gov.cn/sshc/ycgk/ycjj/",
+  "sourceEn": "https://yinchuan.gov.cn/sshc/ycgk/ycjj/",
+  "isBasedOn": "https://yinchuan.gov.cn/sshc/ycgk/ycjj/",
+  "documentTitle": "银川简介（旅游资源）",
+  "documentTitleEn": "Yinchuan Overview (Tourism Resources)",
+  "documentIssuers": [
+    "银川市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：银川市人民政府（《银川简介（旅游资源）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://yinchuan.gov.cn/sshc/ycgk/ycjj/",
+      "name": "银川简介（旅游资源）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/yinchuan-tourism/scenic-representative.jsonld",
+      "name": "银川代表性景区"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xining-tourism:festivals-events",
+  "name": "西宁节庆活动",
+  "alternateName": "Xining Festivals and Events",
+  "description": "本地gov.cn门户原文未披露节庆活动清单。所引原文显示：全市贯彻落实服务业大会部署，根据《西宁市推进服务业扩能提质行动方案》推动任务落地，服务业增加值同比增长4.0%，对全市GDP贡献率达到78.0%；金融业增加值增长10.5%，带动GDP增长1.4个百分点。",
+  "text": [
+    "全市上下深入贯彻落实服务业大会各项部署要求，根据《西宁市推进服务业扩能提质行动方案》推动服务业各项任务落地，服务业对全市经济的贡献度持续保持在高位， 全市服务业增加值同比增长 4.0% ，对全市 GDP 贡献率达到 78.0% 。",
+    "金融业 增加值增长 10.5% ，带动 GDP 增长 1.4 个百分点 。"
+  ],
+  "datePublished": "2026-10-28",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.xining.gov.cn/sjgk/sjjd/202610/t20261028_265338.html",
+  "sourceEn": "https://www.xining.gov.cn/sjgk/sjjd/202610/t20261028_265338.html",
+  "isBasedOn": "https://www.xining.gov.cn/sjgk/sjjd/202610/t20261028_265338.html",
+  "documentTitle": "2026年前三季度数据解读之二—— 三次产业协同发展_ 西宁市人民政府",
+  "documentTitleEn": "Interpretation of Data for the First Three Quarters of 2026 (II) - Coordinated Development of the Three Industries",
+  "documentIssuers": [
+    "西宁市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西宁市人民政府（《2026年前三季度数据解读之二—— 三次产业协同发展_ 西宁市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xining.gov.cn/sjgk/sjjd/202610/t20261028_265338.html",
+      "name": "2026年前三季度数据解读之二—— 三次产业协同发展_ 西宁市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xining-tourism/festivals-events.jsonld",
+      "name": "西宁节庆活动"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

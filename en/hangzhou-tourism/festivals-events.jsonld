@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:hangzhou-tourism:festivals-events",
+  "name": "Hangzhou Festivals and Events",
+  "alternateName": "杭州节庆活动",
+  "description": "The Hangzhou municipal government reports that on May 19, China Tourism Day, the city's culture and tourism authorities set up a main venue by Qiandao Lake, linking West Lake, Qiandao Lake, Mount Huang and the East China Sea. They released 24 classic tourism routes, 10 classic landscapes, 16 classic scenic areas and 12 classic cultural and tourism events, and simultaneously launched themed 'Tracing Wuyue, Touring Hangzhou and Ningbo' routes.",
+  "text": [
+    "Twenty-four classic tourism routes, 10 classic landscapes, 16 classic scenic areas, 12 classic cultural and tourism events (competitions), together with over 40 distinctive villages, ancient trails, homestays and local foods, were repackaged into a 'culture and tourism blind box'.",
+    "On the same day, drawing on the popularity of the historical drama 'Taiping Years', a 'Lake and Sea Dialogue' themed on Wuyue culture was staged at the event."
+  ],
+  "datePublished": "2026-05-20",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.hangzhou.gov.cn/col/col812269/art/2026/art_ad0f60f9a7c74580ad04c6831c4b6493.html",
+  "sourceEn": "https://www.hangzhou.gov.cn/col/col812269/art/2026/art_ad0f60f9a7c74580ad04c6831c4b6493.html",
+  "isBasedOn": "https://www.hangzhou.gov.cn/col/col812269/art/2026/art_ad0f60f9a7c74580ad04c6831c4b6493.html",
+  "documentTitle": "用一条线串起杭黄的山水、杭甬的文脉",
+  "documentTitleEn": "A Route Linking the Landscapes of Hangzhou–Huangshan and the Culture of Hangzhou–Ningbo",
+  "documentIssuers": [
+    "杭州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：杭州市人民政府（《用一条线串起杭黄的山水、杭甬的文脉》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.hangzhou.gov.cn/col/col812269/art/2026/art_ad0f60f9a7c74580ad04c6831c4b6493.html",
+      "name": "用一条线串起杭黄的山水、杭甬的文脉"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/hangzhou-tourism/festivals-events.jsonld",
+      "name": "Hangzhou Festivals and Events"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

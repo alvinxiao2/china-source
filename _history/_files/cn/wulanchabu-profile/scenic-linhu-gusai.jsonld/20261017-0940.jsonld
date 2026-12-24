@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-profile:scenic-linhu-gusai",
+  "name": "林胡古塞(AAAA)",
+  "alternateName": "Linhu Gusai (AAAA)",
+  "description": "林胡古塞旅游景区由内蒙古白桦林生态旅游有限公司投资开发，规划总投资25.8亿元，目前已完成投资21.5亿元，规划总面积约21.06平方公里，以山水生态资源为基础，以林胡文化和红色文化为统领，总目标是创建国家5A级旅游区。景区2016年获评国家4A级景区；",
+  "text": [
+    "林胡古塞旅游景区是由内蒙古白桦林生态旅游有限公司投资开发，规划总投资为25.8亿元，目前已完成投资21.5亿元，规划总面积约21.06平方公里",
+    "2019年9月，由乌兰察布市政府、卓资县政府及景区等相关部门申请，中国大熊猫保护研究中心大力支持，四只大熊猫入住林胡古塞景区。"
+  ],
+  "datePublished": "2025-09-08",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/jqjd/1909865.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/jqjd/1909865.html",
+  "documentTitle": "林胡古塞(AAAA)",
+  "documentTitleEn": "Linhu Gusai (AAAA)",
+  "documentIssuers": [
+    "卓资县政府网"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：卓资县政府网（《林胡古塞(AAAA)》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/jqjd/1909865.html"
+}

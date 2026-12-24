@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:chongqing-profile:administrative-divisions",
+  "name": "重庆区县动态",
+  "alternateName": "Chongqing District and County Updates",
+  "description": "重庆门户首页汇集多个区县动态。“十五五”期间，两江新区计划建成50个以上“15分钟高品质生活服务圈”；沙坪坝区实现高层建筑智慧消防监测100%全覆盖；綦江区全面推进31口山坪塘维修整治。市属事业单位2026年第四季度公开招聘166名工作人员，区县事业单位同期招聘673名。",
+  "text": [
+    "【两江新区】“十五五”期间计划建成50个以上“15分钟高品质生活服务圈” 【渝中区】用信用筑牢民生权益安全防线 【沙坪坝区】实现高层建筑智慧消防监测100%全覆盖 【綦江区】全面推进31口山坪塘维修整治",
+    "166名！重庆市属事业单位2026年第四季度公开招聘工作人员公告 673名！重庆市区县事业单位2026年第四季度公开招聘工作人员公告"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.cq.gov.cn/",
+  "sourceEn": "https://www.cq.gov.cn/",
+  "isBasedOn": "https://www.cq.gov.cn/",
+  "documentTitle": "重庆市人民政府网 首页",
+  "documentTitleEn": "Chongqing Municipal Government Portal Home",
+  "documentIssuers": [
+    "重庆市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：重庆市人民政府（《重庆市人民政府网 首页》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.cq.gov.cn/",
+      "name": "重庆市人民政府网 首页"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chongqing-profile/administrative-divisions.jsonld",
+      "name": "重庆区县动态"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

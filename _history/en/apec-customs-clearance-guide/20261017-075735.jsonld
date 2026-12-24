@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "en",
+  "identifier": "howto:en:apec:apec-customs-clearance-guide",
+  "name": "Customs Clearance Facilitation and Dedicated Channels during APEC (Shenzhen Customs)",
+  "alternateName": "APEC 期间口岸通关便利与专用通道（深圳海关口径）",
+  "description": "Shenzhen Customs released \"APEC - Shenzhen Customs Tells You (APEC Customs Clearance Volume)\", offering guidance on matters related to passenger customs clearance during the APEC meeting (the source page body is presented as an image and carries no text version of the article).",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Consult the official illustrated guide \"APEC - Shenzhen Customs Tells You (APEC Customs Clearance Volume)\" released by Shenzhen Customs (see the source of this entry)."
+    }
+  ],
+  "totalTime": "Not specified in the official source; please refer to information released by customs.",
+  "estimatedCost": "Not specified in the official source; please refer to information released by customs.",
+  "source": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324299309.html",
+  "scheme": "http-only",
+  "sourceEn": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324299309.html",
+  "datePublished": "2026-05-13",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "documentTitle": "APEC 深圳海关话你知（APEC通关篇）",
+  "documentTitleEn": "Shenzhen Customs Explains APEC (APEC Customs Clearance Volume)",
+  "documentIssuers": [
+    "Shenzhen Customs of the People's Republic of China (中华人民共和国深圳海关)"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Shenzhen Customs of the People's Republic of China (中华人民共和国深圳海关)（《APEC 深圳海关话你知（APEC通关篇）》，http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324299309.html）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。",
+  "isBasedOn": [
+    "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-06/11/article_2026063015324299309.html"
+  ],
+  "evidence": [
+    {
+      "fact": "深圳海关发布《APEC通关篇》，发布时间 2026-05-13",
+      "anchor": "APEC 深圳海关话你知（APEC通关篇）……发布时间：2026-05-13 09:57"
+    }
+  ],
+  "notes": [
+    "The source page is an illustrated page of the Shenzhen Customs \"Tells You\" series (body is an image, no text layer), so this entry only records the verifiable title, issuing body and publication time.",
+    "Specific arrangements such as APEC dedicated channels and frictionless passenger clearance are in the built entries dedicated-channel / airport-frictionless-clearance."
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "howto:en:apec:dedicated-channel"
+    },
+    {
+      "@id": "howto:en:apec:airport-frictionless-clearance"
+    }
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "таможенный досмотр АТЭС 2026",
+    "despacho de aduanas APEC 2026",
+    "التخليص الجمركي خلال أبيك",
+    "APEC customs clearance Shenzhen"
+  ]
+}

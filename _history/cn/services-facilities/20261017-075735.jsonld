@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:apec:services-facilities",
+  "name": "APEC服务设施与便利措施（一站式服务中心 / 智能翻译机 / 支付服务中心 / 多语种标识）",
+  "description": "深圳口岸为 APEC 相关往来人员建设服务设施与便利措施：深圳机场、深圳湾口岸建成启用外籍人士一站式服务中心；投放 25 台智能翻译机，覆盖 153 种语言无障碍沟通；落地境外旅客支付服务中心，配备外币 ATM、兑换设备及多语种支付指南；更新各类多语种标识 7500 块。",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "外籍人士一站式服务中心：深圳机场、深圳湾口岸建成启用，为外籍人士提供一站式服务。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "智能翻译：投放 25 台智能翻译机，覆盖 153 种语言，实现无障碍沟通。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "支付便利：深耕“全域支付示范区”，落地境外旅客支付服务中心，配备外币 ATM、兑换设备，并提供多语种支付指南，精准解决外宾消费痛点。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "多语种标识：各口岸更新各类多语种标识 7500 块，并常态化巡检整改标识错译、设施破损问题。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "通关咨询与引导：口岸咨询台安排 APEC 形象大使佩戴绶带，主动为国际旅客提供通关接洽与引导；深圳湾口岸配置中、英、日、韩四国语言水牌、指针式标识牌及双语指引图。"
+    }
+  ],
+  "tool": [],
+  "totalTime": "官方原文未列明，建议以当地办理机构实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以当地办理机构实时信息为准",
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12957411.html",
+  "datePublished": "2026-08-28",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12957411.html",
+  "documentTitle": "深圳口岸锚定APEC新机遇 打造大湾区开放核心枢纽",
+  "documentTitleEn": "Shenzhen Ports Set Sights on New APEC Opportunities to Build a Core Hub of Greater Bay Area Opening-Up",
+  "documentIssuers": [
+    "深圳市人民政府口岸办公室"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府口岸办公室（《深圳口岸锚定APEC新机遇 打造大湾区开放核心枢纽》，https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12957411.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "离境退税便利：深圳拥有 6 个退税口岸，退税商店数量超 2500 家，是全国离境退税口岸数量最多、类型最完备的城市，落地全国首创“一单一包一码”离境退税模式。",
+    "口岸配套：全域完善 5G 网络、公共 Wi-Fi、便民充电桩等配套设施，推进无烟口岸、儿童友好型口岸建设，补齐无障碍通行设施短板。",
+    "另见：深圳湾口岸 APEC 专用通道与四语水牌指引 https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12732041.html"
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12957411.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "unverified",
+  "keywords": [
+    "сервисные центры АТЭС",
+    "instalaciones de servicio APEC",
+    "مرافق خدمات أبيك",
+    "APEC Service Facilities and Convenience Measures"
+  ]
+}

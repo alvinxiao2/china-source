@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-profile:economy",
+  "name": "经济发展",
+  "alternateName": "Economic Development",
+  "description": "乌兰察布经济发展栏目页，长正文直接嵌入栏目页，为2025年工作回顾。文内含生态安全屏障、安全稳定屏障、能源和战略资源基地、农畜产品生产基地、向北开放桥头堡建设，以及经济运行、项目建设、消费活力、算力产业、铁合金产业、新材料产业、营商环境、城乡融合、社会民生等方面。",
+  "text": [
+    "2025年是乌兰察布发展历程中很不平凡的一年，面对错综复杂的外部环境和艰巨繁重的改革发展稳定任务，我们坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻落实党的二十大和二十届历次全会以及中央经济工作会议精神，深学细悟笃行习近平总书记对内蒙古系列重要讲话重要指示精神，全面贯彻落实党中央、国务院决策部署和自治区党委、政府部署要求，在市委的坚强领导下，以铸牢中华民族共同体意识为主线，坚定信心、真抓实干，凝心聚力、奋勇拼搏，坚定不移推动高质量发展，较好完成了各项目标任务。",
+    "2025年，我们牢记嘱托、感恩奋进，不折不扣抓落实，“两个屏障”“两个基地”“一个桥头堡”加快建设。",
+    "生态安全屏障建设更加巩固。生态保护成效明显。岱海水生态综合治理取得新成效，水面面积增加到64平方公里。察汗淖尔生态保护和修复取得新进展，草原植被盖度上升到53.9%，水体面积达82.9平方公里。实施“三北”工程306.7万亩，完成年度目标任务的124%。四子王旗被命名为“绿水青山就是金山银山”实践创新基地。污染防治纵深推进。扎实做好第三轮中央环保督察反馈问题整改，深入开展生态环境保护“一治三转”攻坚行动。清洁取暖试点圆满完成。中心城区空气质量优良天数比例达94.8%，PM2.5平均浓度降至21微克/立方米。化德、商都地下水超采区水位持续回升，国考断面水质全部达到Ⅲ类及以上。深入开展毁林毁草整治，采取“四个一批”措施解决草原过牧问题。修复矿山5.45平方公里，成功申报国家历史遗留废弃矿山生态修复治理项目。建成工业污水处理厂2座、固废渣场1座，再生水利用率达75%以上。"
+  ],
+  "datePublished": "2026-02-02",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/jjfz/index.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/jjfz/index.html",
+  "documentTitle": "经济发展",
+  "documentTitleEn": "Economic Development",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《经济发展》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "text 字段为源页正文节选，完整正文见 source 原文。",
+    "页内 <title> 为模板值「乌兰察布市人民政府」；本页 <meta name=\"ArticleTitle\"> 缺失，标题退回取自栏目名（<meta name=\"ColumnName\"> / 页内 .title_name）。"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/jjfz/index.html"
+}

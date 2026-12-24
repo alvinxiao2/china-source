@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:nanning-profile:geography-transport",
+  "name": "南宁地理与交通",
+  "alternateName": "Nanning — Geography and Transport",
+  "description": "南宁位于广西中部偏南，面向东南亚，背靠大西南，东邻粤港澳，南临北部湾，是距离东盟国家最近的省会城市。全市总面积2.21万平方千米，地处北回归线南侧，平均海拔76.5米，年均气温21.8℃、年均降雨量1453.4毫米，属亚热带季风气候。交通方面，平陆运河全长约135公里、航道等级为内河I级，建成后将成为西南地区运距最短、最经济、最便捷的出海通道；市域已建成老口航运枢纽、邕宁水利枢纽、南宁至贵港Ⅱ级航道，轨道交通1至5号线开通运营。",
+  "text": [
+    "南宁区位优势突出，位于广西中部偏南，面向东南亚，背靠大西南，东邻粤港澳，南临北部湾，处于“一带一路”的重要节点，是华南经济圈、西南经济圈、中国—东盟经济圈的交汇点。具有近海、近边，沿江、沿线的特点，是距离东盟国家最近的省会城市。平陆运河建成后，将“给南宁带来一片海”，重塑南宁城市形态和产业生态。",
+    "南宁市总面积2.21万平方千米,辖兴宁区、江南区、青秀区、西乡塘区、邕宁区、良庆区、武鸣区7个城区和横州市、宾阳县、上林县、马山县、隆安县5个县（市），建有南宁高新技术产业开发区、南宁经济技术开发区、广西—东盟经济技术开发区3个国家级开发区。",
+    "南宁市地处北回归线南侧，平均海拔76.5米，年均气温21.8℃、年均降雨量1453.4毫米，年均日照时数1480.4小时，属于典型的亚热带季风气候，阳光充足，雨量充沛，夏长冬短，气候温和。",
+    "近五年来，南宁市空气质量优良率稳定保持在94%以上，环境空气质量连续7年稳定达标，“南宁蓝”成为南宁城市名片。南宁先后获评全国首批“国家生态园林城市”、全国首批海绵城市建设优秀试点城市。绿城南宁自然风光秀美，文旅资源丰富，拥有青秀山风景区、大明山风景区等98家国家3A级以上旅游景区，处处呈现出人与自然和谐共处的生态之美。",
+    "释放“海”的潜力。平陆运河是西部陆海新通道骨干工程，起点为南宁横州市西津库区平塘江口，经钦州市灵山县陆屋镇沿钦江进入北部湾，全长约135公里，航道等级为内河I级，建成后将成为我国西南地区运距最短、最经济、最便捷的出海通道。",
+    "激发“江”的活力。依托珠江—西江经济带，水路运输不断升级。已建成老口航运枢纽、邕宁水利枢纽、南宁至贵港Ⅱ级航道等重大水运项目。",
+    "做足“边”的文章。构建大通道、打通大枢纽、织密大网络，加快打造区域性国际物流枢纽，提升开放型经济水平。",
+    "目前，南宁轨道交通1号线、2号线、3号线、4号线、5号线开通运营，形成了“跨江连城、贯穿城市东西南北”的线网新格局。"
+  ],
+  "datePublished": "2026-07-23",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nanning.gov.cn/zjnn/lcjj/t4360717.html",
+  "sourceEn": "https://www.nanning.gov.cn/zjnn/lcjj/t4360717.html",
+  "isBasedOn": "https://www.nanning.gov.cn/zjnn/lcjj/t4360717.html",
+  "documentTitle": "南宁简介_南宁市人民政府",
+  "documentTitleEn": "Nanning Geography and Transport — Municipal Government Portal",
+  "documentIssuers": [
+    "中共南宁市委宣传部、南宁市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中共南宁市委宣传部、南宁市统计局（《南宁简介_南宁市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面标注发布日期：2026-07-23。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nanning.gov.cn/zjnn/lcjj/t4360717.html",
+      "name": "南宁简介_南宁市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/nanning-profile/geography-transport.jsonld",
+      "name": "南宁地理与交通"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

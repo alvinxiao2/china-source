@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-policy:hebei-15th-five-year-outline-interpretation-3",
+  "name": "深入推进京津冀协同发展，激活高质量发展动力源——解读河北“十五五”规划《纲要》之三",
+  "alternateName": "Deepening the Coordinated Development of the Beijing-Tianjin-Hebei Region and Activating the Driving Force of High-Quality Development — Interpretation of the Hebei \"15th Five-Year Plan\" Outline (Part 3)",
+  "description": "河北日报2026年5月1日发布，解读河北“十五五”规划《纲要》之三。解读围绕深入推进京津冀协同发展，提出牢牢牵住疏解北京非首都功能这个“牛鼻子”，推动京津冀协同发展向深度广度拓展。“十四五”时期京津冀地区生产总值由2020年的8.96万亿元增加到2025年的近12万亿元，5年连跨3个万亿元台阶；",
+  "text": [
+    "深入推进京津冀协同发展，激活高质量发展动力源——解读河北“十五五”规划《纲要》之三（河北日报 2026-05-01）",
+    "“十四五”时期京津冀地区生产总值由2020年的8.96万亿元增加到2025年的近12万亿元，5年连跨3个万亿元台阶。"
+  ],
+  "datePublished": "2026-05-01",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "planPeriod": {
+    "start": "2026",
+    "end": "2030"
+  },
+  "source": "https://www.xiongan.gov.cn/20260501/cee06ab6e1314a03a5625877ecae1472/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260501/cee06ab6e1314a03a5625877ecae1472/c.html",
+  "documentTitle": "深入推进京津冀协同发展，激活高质量发展动力源——解读河北“十五五”规划《纲要》之三",
+  "documentTitleEn": "Deepening the Coordinated Development of the Beijing-Tianjin-Hebei Region and Activating the Driving Force of High-Quality Development — Interpretation of the Hebei \"15th Five-Year Plan\" Outline (Part 3)",
+  "documentIssuers": [
+    "河北日报"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：河北日报（《深入推进京津冀协同发展，激活高质量发展动力源——解读河北“十五五”规划《纲要》之三》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260501/cee06ab6e1314a03a5625877ecae1472/c.html"
+}

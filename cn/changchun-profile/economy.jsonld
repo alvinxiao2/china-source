@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:changchun-profile:economy",
+  "name": "长春经济概况",
+  "alternateName": "Changchun Economy",
+  "description": "据长春市统计局2024年统计公报，全年全市实现地区生产总值7632.19亿元，按可比价格计算增长4.8%；第一产业增加值507.3亿元、第二产业2699.15亿元、第三产业4425.74亿元。年末全市总人口908.51万人。",
+  "text": [
+    "一、综合 初步核算，全年全市实现地区生产总值7632.19亿元，按可比价格计算，比上年增长4.8%。",
+    "其中，第一产业增加值507.3亿元，增长4.5%；第二产业增加值2699.15亿元，增长4.3%；第三产业增加值4425.74亿元，增长5.1%。"
+  ],
+  "datePublished": "2025-06-30",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://tjj.changchun.gov.cn/tjgb/202506/t20250630_3412131.html",
+  "sourceEn": "http://tjj.changchun.gov.cn/tjgb/202506/t20250630_3412131.html",
+  "isBasedOn": "http://tjj.changchun.gov.cn/tjgb/202506/t20250630_3412131.html",
+  "documentTitle": "长春市2024年国民经济和社会发展统计公报",
+  "documentTitleEn": "Changchun 2024 Statistical Communique on National Economic and Social Development",
+  "documentIssuers": [
+    "长春市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：长春市统计局（《长春市2024年国民经济和社会发展统计公报》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://tjj.changchun.gov.cn/tjgb/202506/t20250630_3412131.html",
+      "name": "长春市2024年国民经济和社会发展统计公报"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/changchun-profile/economy.jsonld",
+      "name": "长春经济概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

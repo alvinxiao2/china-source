@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:shenzhen-profile:geography",
+  "name": "深圳地理位置",
+  "description": "中国南部海滨城市，毗邻中国香港，地处广东省南部，珠江口东岸，东临大亚湾和大鹏湾，西濒珠江口和伶仃洋，南边深圳河与香港相连，北部与东莞、惠州两城市接壤。深圳位于北回归线以南，东经113°43′至114°38′，北纬22°24′至22°52′之间。全市面积1997.47平方公里，属亚热带季风气候，温润宜人，降水丰富。",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "全市面积",
+      "value": "1997.47平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "海域面积",
+      "value": "1145平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "海岸线",
+      "value": "总长260.5公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "气温",
+      "value": "常年平均气温23.0℃"
+    }
+  ],
+  "source": "https://www.sz.gov.cn/cn/zjsz/gl/content/post_12318788.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://www.sz.gov.cn/en_szgov/aboutsz/profile/content/post_12542766.html",
+  "documentTitle": "地理（深圳概览）",
+  "documentTitleEn": "Geography (Shenzhen Basics)",
+  "documentIssuers": [
+    "深圳市人民政府新闻办公室"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府新闻办公室（《地理（深圳概览）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "深圳语言（原第 14 条「深圳语言」并入本件，不单列）：以普通话为主要交流语言，兼有粤语与英语。部分公共服务机构可提供多语种服务。来自全国各地的市民也使用各地方言作为交流语言。（来源：https://www.sz.gov.cn/cn/zjsz/gl/content/post_12318785.html）"
+  ],
+  "datePublishedBasis": "not-stated",
+  "keywords": [
+    "география Шэньчжэня",
+    "geografía de Shenzhen",
+    "جغرافيا شنتشن",
+    "Geography of Shenzhen"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/cn/zjsz/gl/content/post_12318788.html",
+      "name": "地理（深圳概览）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/geography.jsonld",
+      "name": "深圳地理位置"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

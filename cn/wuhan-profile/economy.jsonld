@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wuhan-profile:economy",
+  "name": "武汉经济与产业",
+  "alternateName": "Wuhan — Economy and Industry",
+  "description": "2024年武汉地区生产总值21106.23亿元，按不变价格计算比上年增长5.2％，三次产业结构为2.4∶31.2∶66.4。人均地区生产总值153037元，社会消费品零售总额7931.87亿元，进出口总额4033.5亿元，居民人均可支配收入59732元。",
+  "text": [
+    "2024年，武汉市实现地区生产总值（GDP）21106.23亿元，按不变价格计算，比上年增长5.2％。",
+    "其中，第一产业增加值506.82亿元，增长2.6％；第二产业增加值6584.45亿元，增长3.5％；第三产业增加值14014.96亿元，增长6.1％。",
+    "三次产业结构由2023年的2.4∶34.0∶63.6调整为2.4∶31.2∶66.4。",
+    "按常住人口计算，全市人均地区生产总值153037元，增长4.9％。",
+    "全市市场主体236.25万户，增长14.7％。",
+    "全年社会消费品零售总额7931.87亿元，增长5.3％。",
+    "全市进出口总额4033.5亿元，增长11.8％。",
+    "全年完成地方一般公共预算收入1667.31亿元，增长4.1％，其中，税收收入1223.56亿元，下降5.8％。",
+    "全市居民人均可支配收入59732元，增长4.6％。"
+  ],
+  "datePublished": "2025-11-17",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "sourceEn": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "isBasedOn": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+  "documentTitle": "武汉市概况 - 武汉市人民政府门户网站",
+  "documentTitleEn": "Wuhan Economy and Industry — Municipal Government Portal",
+  "documentIssuers": [
+    "武汉市人民政府门户网站（来源：武汉年鉴）"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：武汉市人民政府门户网站（来源：武汉年鉴）（《武汉市概况 - 武汉市人民政府门户网站》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面标注发布日期：2025-11-17。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wuhan.gov.cn/zjwh/whgk/202004/t20200414_999422.shtml",
+      "name": "武汉市概况 - 武汉市人民政府门户网站"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wuhan-profile/economy.jsonld",
+      "name": "武汉经济与产业"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

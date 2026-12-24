@@ -1,0 +1,115 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:apec:apec-public-services-guide",
+  "name": "Municipal Public Services and Facilitation during APEC (Foreign Affairs / Health / Tax, etc.)",
+  "alternateName": "APEC 期间市级公共服务与便利（外事/卫健/税务等）",
+  "description": "An aggregate list of public services and facilitation provided by Shenzhen municipal departments to visitors and enterprises during APEC: the Foreign Affairs Office's foreign-affairs services such as \"Shenzhen's APEC momentum keeps rising\" and the APEC bilingual guide; the establishment of the International Medical Department of Shenzhen People's Hospital (medical support for subsequent international meetings such as APEC in Shenzhen); and relevant service information from the Shenzhen Tax Service, the Commerce Bureau, the Culture, Radio, Television, Tourism and Sports Bureau, the State-owned Assets Supervision and Administration Commission, the Public Works Bureau and the Development Research Center.",
+  "numberOfItems": 9,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Foreign Affairs Office - Work Updates (APEC momentum / bilingual guide / foreign affairs services)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "International Medical Department of Shenzhen People's Hospital established 2026-01-11 (medical support for APEC and other international meetings)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Shenzhen Commerce Bureau - Invest in Shenzhen (business environment / industrial services)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Shenzhen Culture, Radio, Television, Tourism and Sports Bureau - cultural services"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Shenzhen SASAC - state-owned enterprise service information"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Shenzhen Public Works Bureau - annual work plan"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Development Research Center of the Shenzhen Municipal People's Government - English news section"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Shenzhen Tax Service, State Taxation Administration - tax service news"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Improvement of Shenzhen's payment services for overseas visitors (Futian APEC section, 2026-08-03)"
+    }
+  ],
+  "source": "https://fao.sz.gov.cn/xxgk/gzdt/index.html",
+  "sourceEn": "https://fao.sz.gov.cn/xxgk/gzdt/index.html",
+  "sourceBasis": "portal",
+  "datePublished": "Not stated on the source page",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official-portal",
+  "dateChecked": "2026-10-16",
+  "documentTitle": "工作动态（深圳市人民政府外事办公室）",
+  "documentTitleEn": "Work Updates (Foreign Affairs Office of the Shenzhen Municipal People's Government)",
+  "documentIssuers": [
+    "Foreign Affairs Office of the Shenzhen Municipal People's Government (深圳市人民政府外事办公室)"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Foreign Affairs Office of the Shenzhen Municipal People's Government (深圳市人民政府外事办公室)（《工作动态（深圳市人民政府外事办公室）》，https://fao.sz.gov.cn/xxgk/gzdt/index.html）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。",
+  "isBasedOn": [
+    "https://fao.sz.gov.cn/xxgk/gzdt/index.html",
+    "https://wjw.sz.gov.cn/gkmlpt/content/12/12599/post_12599920.html",
+    "https://commerce.sz.gov.cn/tzsz/index.html",
+    "https://wtl.sz.gov.cn/xxgk/qt/whsy/",
+    "https://gzw.sz.gov.cn/zwgk/qt/pcgz/index_2.html",
+    "https://szwb.sz.gov.cn/gwszwgk/ghjh/ndgzjhzj/",
+    "https://drc.sz.gov.cn/ywb/index.html",
+    "https://shenzhen.chinatax.gov.cn/",
+    "https://www.szft.gov.cn/en/apec/news/content/post_12921843.html"
+  ],
+  "evidence": [
+    {
+      "fact": "市委外办工作动态含 APEC 相关条目（双语宝典 2026-09-09 / APEC 氛围升温 2026-09-23）",
+      "anchor": "深圳外办推出APEC“双语宝典” 2026-09-09 …… 深圳APEC氛围持续升温 2026-09-23"
+    },
+    {
+      "fact": "深圳市人民医院国际医疗部成立（2026-01-14 发布）",
+      "anchor": "1月11日，深圳市人民医院国际医疗部正式揭牌成立……也为后续在深举办的APEC等国际高端会议提供坚实医疗保障。"
+    },
+    {
+      "fact": "深圳涉外支付服务提升（2026-08-03）",
+      "anchor": "Shenzhen has significantly improved payment services for international visitors as the city ramps up preparations for the upcoming 33rd APEC Economic Leaders' Meeting in November."
+    }
+  ],
+  "notes": [
+    "This entry is an aggregate index of municipal public services and facilitation during APEC; the source is the \"Work Updates\" section page of the foreign affairs department (a section page, not a single content page).",
+    "The source page is a section page with no single publication date, so datePublished is recorded as \"Not stated on the source page\"; see datePublishedBasis."
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "государственные услуги АТЭС",
+    "servicios públicos APEC",
+    "الخدمات العامة خلال أبيك",
+    "APEC municipal public services Shenzhen"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:culture-tourism:visitor-centers-shenzhen",
+  "inLanguage": "en",
+  "name": "List of Visitor Centres in Shenzhen",
+  "description": "The list of visitor centres in Shenzhen published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (dated 2025-01-02), 2 in total: Shenzhen Visitor Centre (Shenzhen North Station) and Shenzhen Visitor Centre (Shekou Cruise Home Port), each with its name, address and service hours, providing enquiry and other services for arriving travellers.",
+  "numberOfItems": 2,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shenzhen Visitor Centre (Shenzhen North Station)",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Visitor Centre (Shenzhen North Station)",
+        "address": "Exit A1, East Square, Shenzhen North Railway Station, No. 28, Zhiyuan Middle Rd., Longhua District, Shenzhen",
+        "description": "Service hours: 8:30-20:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Shenzhen Visitor Centre (Shekou Cruise Home Port)",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Visitor Centre (Shekou Cruise Home Port)",
+        "address": "1st Floor, Shekou Cruise Center, No. 1, Haiyun Rd., Gangwan Blvd., Nanshan District, Shenzhen",
+        "description": "Service hours: 7:00-20:00"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/lyl/dyzxzxylb/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/lyl/dyzxzxylb/index.html",
+  "documentTitle": "游客中心一览表",
+  "documentTitleEn": "List of Visitor Centres in Shenzhen",
+  "alternateName": "深圳游客中心一览表",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. The official directory page (Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports, 2025-01-02) lists 2 visitor centres in the city; this record renders each as a ListItem."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"游客中心一览表\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/lyl/dyzxzxylb/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wtl.sz.gov.cn/ggfw/lyl/dyzxzxylb/index.html",
+      "name": "游客中心一览表"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/visitor-centers-shenzhen.jsonld",
+      "name": "List of Visitor Centres in Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

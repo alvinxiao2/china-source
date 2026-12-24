@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:kunming-tourism:scenic-representative",
+  "name": "Kunming Representative Scenic Areas",
+  "alternateName": "昆明代表性景区",
+  "description": "A September 2025 report on the Kunming municipal government website says the city's culture and tourism bureau launched six golden tourism routes and more than 500 cultural and tourism events: the golden Dianchi shoreline route with its Greenway, wetlands, scenic spots and ancient villages; the Greater Cuihu historical and cultural route recalling the era of the National Southwestern Associated University; the Stone Forest–Jiuxiang geological route with its peak forests and caverns; and the northern-counties nature route featuring Dongchuan's red soil.",
+  "text": [
+    "To see the scenic outline of this great city, follow the golden shoreline of Dianchi Lake and visit the Greenway, like an emerald necklace, along with the wetlands, scenic spots and ancient villages; for history and culture, go to the Greater Cuihu historical and cultural tourism circle, recall the era of the National Southwestern Associated University at the 'Jiuxiang Shisanpo' lanes and Huanggong East Street, experience the slow life of coffee and tea beside Cuihu Park, and savour local life at Nanqiang Lane and Kunming Old Street.",
+    "To explore geological wonders, follow the Stone Forest–Jiuxiang geological route and admire the peak forests and stone formations above ground and the caverns below; and for a wilder experience, take the natural-wildlife route through Kunming's northern counties to see Dongchuan's red soil and search for your 'Altai' at Yegeshan."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://km.gov.cn/c/2025-09-28/5023245.shtml",
+  "sourceEn": "http://km.gov.cn/c/2025-09-28/5023245.shtml",
+  "isBasedOn": "http://km.gov.cn/c/2025-09-28/5023245.shtml",
+  "documentTitle": "昆明加快建设世界级休闲度假旅游目的地 文旅新体验 留下远方客",
+  "documentTitleEn": "Kunming Accelerates Building a World-Class Leisure Resort Destination",
+  "documentIssuers": [
+    "昆明市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：昆明市人民政府（《昆明加快建设世界级休闲度假旅游目的地 文旅新体验 留下远方客》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://km.gov.cn/c/2025-09-28/5023245.shtml",
+      "name": "昆明加快建设世界级休闲度假旅游目的地 文旅新体验 留下远方客"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/kunming-tourism/scenic-representative.jsonld",
+      "name": "Kunming Representative Scenic Areas"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

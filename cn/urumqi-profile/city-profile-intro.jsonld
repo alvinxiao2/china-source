@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:urumqi-profile:city-profile-intro",
+  "name": "乌鲁木齐市情概况",
+  "alternateName": "Urumqi Overview",
+  "description": "乌鲁木齐市政府门户“市情”页载：乌鲁木齐，古准噶尔蒙古语意为“优美的牧场”，是新疆维吾尔自治区首府；现辖7区1县，有3个国家级开发区和1个综合保税区；总面积1.38万平方公里，建成区545.1平方公里，常住人口408.5万人，聚居着56个民族，是方圆1500公里最大的城市。",
+  "text": [
+    "乌鲁木齐，古准噶尔蒙古语意为“优美的牧场”，是新疆维吾尔自治区首府；现辖7区1县（米东区、天山区、沙依巴克区、新市区、水磨沟区、头屯河区、达坂城区、乌鲁木齐县）",
+    "总面积1.38万平方公里，建成区545.1平方公里；常住人口408.5万人，聚居着56个民族，是方圆1500公里最大的城市。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.wlmq.gov.cn/wlmqs/c119048/sq.shtml",
+  "sourceEn": "https://www.wlmq.gov.cn/wlmqs/c119048/sq.shtml",
+  "isBasedOn": "https://www.wlmq.gov.cn/wlmqs/c119048/sq.shtml",
+  "documentTitle": "市情",
+  "documentTitleEn": "City Overview (Urumqi Municipal Government)",
+  "documentIssuers": [
+    "乌鲁木齐市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌鲁木齐市人民政府（《市情》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wlmq.gov.cn/wlmqs/c119048/sq.shtml",
+      "name": "市情"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/urumqi-profile/city-profile-intro.jsonld",
+      "name": "乌鲁木齐市情概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

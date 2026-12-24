@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:beijing-profile:city-profile-intro",
+  "name": "北京市情概况",
+  "alternateName": "Beijing Overview",
+  "description": "北京简称“京”，是中华人民共和国首都，全国的政治中心、文化中心、国际交往中心、科技创新中心。北京位于北纬39度56分、东经116度20分，地处华北平原北部，东与天津市毗连，其余均与河北省相邻。行政辖区总面积16410平方千米，共辖16个市辖区。2025年年末全市常住人口2180.0万人，比上年末减少3.2万人。",
+  "text": [
+    "北京，简称“京”，是中华人民共和国的首都，是全国的政治中心、文化中心、国际交往中心、科技创新中心。",
+    "北京位于北纬39度56分、东经116度20分，地处华北平原北部，东与天津市毗连，其余均与河北省相邻。",
+    "辖区面积：北京市行政辖区总面积为16410平方千米。 区划人口 行政区划：北京市共辖16个市辖区，分别是东城区、西城区、朝阳区、海淀区、丰台区、石景山区、门头沟区、房山区、通州区、顺义区、昌平区、大兴区、怀柔区、平谷区、密云区、延庆区。",
+    "人口：2025年年末全市常住人口2180.0万人，比上年末减少3.2万人。"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.beijing.gov.cn/renwen/index.html",
+  "sourceEn": "https://www.beijing.gov.cn/renwen/index.html",
+  "isBasedOn": "https://www.beijing.gov.cn/renwen/index.html",
+  "documentTitle": "走进北京_首都之窗_北京市人民政府门户网站",
+  "documentTitleEn": "Exploring Beijing (走进北京) - Capital Window - Beijing Municipal People's Government Portal",
+  "documentIssuers": [
+    "北京市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：北京市人民政府（《走进北京_首都之窗_北京市人民政府门户网站》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "16个市辖区名单一字不漏列于页面；面积16410平方千米；2025年末常住人口2180.0万人＝21,800,000人，比上年末减少3.2万人＝32,000人。城市定位为页面所列“四个中心”。",
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.beijing.gov.cn/renwen/index.html",
+      "name": "走进北京_首都之窗_北京市人民政府门户网站"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/beijing-profile/city-profile-intro.jsonld",
+      "name": "北京市情概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

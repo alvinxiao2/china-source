@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:scenic-jining-battle-memorial",
+  "name": "Jining Battle Red Memorial Park (AAAA)",
+  "alternateName": "集宁战役红色纪念园（AAAA）",
+  "description": "The Jining Battle Red Memorial Park is located at No. 1,Ecological Avenue,Quanshan North Street,Jining District,Ulanqab,covering an area of 130,000 square metres. With the Jining Battle Memorial Hall as its main exhibition area,it has built 20 visiting and experience sites including Victory Square,Heroes' Square,Generals' Garden,the Monument to the People's Heroes,the former site of the Jining Battle Command Post.",
+  "text": [
+    "The Jining Battle Red Memorial Park is located at No. 1, Ecological Avenue, Quanshan North Street, Jining District, Ulanqab, covering an area of 130,000 square metres; with the Jining Battle Memorial Hall as its main exhibition area, it has built 20 visiting and experience sites including Victory Square, Heroes' Square, Generals' Garden, the Monument to the People's Heroes, the former site of the Jining Battle Command Post, a national defence education area and a youth science and technology experimental base.",
+    "The memorial hall's exhibition area is divided into two floors and includes 8 parts and 19 units covering the victory of the War of Resistance, the Jining Battle of Contention, the Datong-Jining Campaign, the liberation of Jining and the remembrance of martyrs' deeds, displaying more than 1,200 precious cultural relics, photographs and works of art."
+  ],
+  "datePublished": "2025-12-17",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/jqjd/1911187.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/jqjd/1911187.html",
+  "documentTitle": "集宁战役红色纪念园（AAAA）",
+  "documentTitleEn": "Jining Battle Red Memorial Park (AAAA)",
+  "documentIssuers": [
+    "Ulanqab Municipal Culture, Tourism and Sports Bureau"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Ulanqab Municipal Culture, Tourism and Sports Bureau (\"集宁战役红色纪念园（AAAA）\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "占地面积13万平方米",
+      "anchor": "占地面积13万平方米"
+    },
+    {
+      "fact": "以集宁战役纪念馆为主展区",
+      "anchor": "以集宁战役纪念馆为主展区"
+    },
+    {
+      "fact": "青少年科技实验基地等20个参观体验景点",
+      "anchor": "青少年科技实验基地等20个参观体验景点"
+    }
+  ],
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/jqjd/1911187.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/jqjd/1911187.html",
+      "name": "集宁战役红色纪念园（AAAA）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/scenic-jining-battle-memorial.jsonld",
+      "name": "Jining Battle Red Memorial Park (AAAA)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

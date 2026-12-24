@@ -1,0 +1,83 @@
+# 乌兰察布 · Wulanchabu — China Source
+
+> 乌兰察布官方信源结构化库（中英双语、JSON-LD、可溯源）。
+
+## 条目
+
+- /china-source/cn/wulanchabu-industry/chahar-hitech-zone.jsonld : 投资乌兰察布•察哈尔高新技术开发区 · EN: Invest in Ulanqab - Chahar High-Tech Development Zone
+- /china-source/cn/wulanchabu-industry/economic-census-5th-no7.jsonld : 乌兰察布市第五次全国经济普查公报（第七号）——分区域单位和从业人员情况 · EN: Ulanqab Seventh Communique of the Fifth National Economic Census - Units and Employees by Region
+- /china-source/cn/wulanchabu-industry/erlianhot-logistics-hub.jsonld : 投资乌兰察布 | 乌兰察布•二连浩特国家物流枢纽园区 · EN: Invest in Ulanqab - Ulanqab-Erenhot National Logistics Hub Park
+- /china-source/cn/wulanchabu-industry/investment-guide.jsonld : 《乌兰察布投资指南》 · EN: Ulanqab Investment Guide
+- /china-source/cn/wulanchabu-industry/investment-huade.jsonld : 投资乌兰察布•化德县 · EN: Invest in Ulanqab - Huade County
+- /china-source/cn/wulanchabu-industry/investment-policy-hub.jsonld : 招商政策 · EN: Investment Policies
+- /china-source/cn/wulanchabu-industry/investment-shangdu.jsonld : 投资乌兰察布•商都县 · EN: Invest in Ulanqab - Shangdu County
+- /china-source/cn/wulanchabu-industry/population-communique-2025.jsonld : 2025年乌兰察布市常住人口主要数据公报 · EN: Ulanqab Communique on Main Data of the Resident Population 2025
+- /china-source/cn/wulanchabu-industry/statistical-communique-2025.jsonld : 乌兰察布市2025年国民经济和社会发展统计公报 · EN: Ulanqab Statistical Communique on National Economic and Social Development 2025
+- /china-source/cn/wulanchabu-industry/statistical-yearbook-2025.jsonld : 乌兰察布统计年鉴2025卷（2024年数据） · EN: Ulanqab Statistical Yearbook 2025 (2024 Data)
+- /china-source/cn/wulanchabu-policy/aging-14th-five-year-plan.jsonld : 乌兰察布市人民政府办公室关于印发《乌兰察布市“十四五”老龄事业发展规划》的通知 · EN: Notice of the General Office of Ulanqab Municipal People's Government on Issuing the "14th Five-Year Plan" for the Development of Undertakings for the Elderly of Ulanqab City
+- /china-source/cn/wulanchabu-policy/agricultural-facility-registration.jsonld : 乌兰察布市人民政府办公室关于印发《乌兰察布市农业设施所有权登记管理办法（试行）》的通知 · EN: Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Measures for the Administration of Registration of Ownership of Agricultural Facilities of Ulanqab City (Trial)
+- /china-source/cn/wulanchabu-policy/big-data-14th-five-year-plan.jsonld : 乌兰察布市人民政府办公室关于印发《乌兰察布市“十四五”大数据产业发展规划》的通知 · EN: Notice of the General Office of Ulanqab Municipal People's Government on Issuing the "14th Five-Year Plan" for the Development of the Big Data Industry of Ulanqab City
+- /china-source/cn/wulanchabu-policy/business-environment-plan-2026.jsonld : 乌兰察布市委办公室  市人民政府办公室关于印发《乌兰察布市2026年优化营商环境实施方案》的通知 · EN: Notice of the General Office of the CPC Ulanqab Municipal Committee and the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan for Optimizing the Business Environment of Ulanqab City in 2026
+- /china-source/cn/wulanchabu-policy/disability-14th-five-year-plan.jsonld : 乌兰察布市人民政府关于印发《乌兰察布市“十四五”残疾人事业发展规划》的通知 · EN: Notice of Ulanqab Municipal People's Government on Issuing the "14th Five-Year Plan" for the Development of Programs for Persons with Disabilities of Ulanqab City
+- /china-source/cn/wulanchabu-policy/earthquake-disaster-14th-five-year-plan.jsonld : 乌兰察布市人民政府办公室关于印发《乌兰察布市“十四五”防震减灾规划》的通知 · EN: Notice of the General Office of Ulanqab Municipal People's Government on Issuing the "14th Five-Year Plan" for Earthquake Disaster Prevention and Reduction of Ulanqab City
+- /china-source/cn/wulanchabu-policy/earthquake-emergency-plan.jsonld : 乌兰察布市人民政府办公室关于印发《乌兰察布市地震应急预案》的通知 · EN: Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Earthquake Emergency Plan of Ulanqab City
+- /china-source/cn/wulanchabu-policy/financial-reform-implementation.jsonld : 乌兰察布市人民政府办公室关于印发《乌兰察布市落实自治区“十四五”金融发展与改革规划的实施方案》的通知 · EN: Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan of Ulanqab City for the Autonomous Region's "14th Five-Year Plan" for Financial Development and Reform
+- /china-source/cn/wulanchabu-policy/fire-emergency-plan-interpretation.jsonld : 《乌兰察布市火灾事故应急预案》政策解读 · EN: Policy Interpretation of the "Fire Accident Emergency Plan of Ulanqab City"
+- /china-source/cn/wulanchabu-policy/freezing-disaster-emergency-plan.jsonld : 乌兰察布市人民政府办公室关于印发乌兰察布市低温雨雪冰冻灾害应急预案的通知 · EN: Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Emergency Plan for Low-Temperature, Rain, Snow and Freezing Disasters of Ulanqab City
+- /china-source/cn/wulanchabu-policy/grassland-protection-plan.jsonld : 乌兰察布市人民政府办公室关于印发乌兰察布市草原保护与建设利用规划（2021-2025年）的通知 · EN: Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Ulanqab City Grassland Protection, Construction and Utilization Plan (2021-2025)
+- /china-source/cn/wulanchabu-policy/grassroots-firefighting-interpretation.jsonld : 《关于加强基层消防工作的若干措施》政策解读 · EN: Policy Interpretation of the "Several Measures on Strengthening Community-Level Firefighting Work"
+- /china-source/cn/wulanchabu-policy/maternity-insurance-rules.jsonld : 乌兰察布市人民政府办公室关于印发《乌兰察布市生育保险实施细则》的通知 · EN: Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Rules for Maternity Insurance of Ulanqab City
+- /china-source/cn/wulanchabu-policy/meteorology-quality-interpretation.jsonld : 关于《乌兰察布市推进气象高质量发展的工作措施》的政策解读 · EN: Policy Interpretation of the "Work Measures for Promoting the High-Quality Development of Meteorology in Ulanqab City"
+- /china-source/cn/wulanchabu-policy/modern-circulation-hub-plan.jsonld : 乌兰察布市人民政府办公室关于印发乌兰察布市现代流通战略支点城市建设方案的通知 · EN: Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Construction Plan for Ulanqab City as a Modern Circulation Strategic Pivot City
+- /china-source/cn/wulanchabu-policy/service-industry-expansion-interpretation.jsonld : 政策解读：乌兰察布市推进服务业扩能提质工作方案 · EN: Policy Interpretation: Ulanqab City's Work Plan for Expanding and Upgrading the Service Industry
+- /china-source/cn/wulanchabu-policy/sme-growth-plan-implementation.jsonld : 乌兰察布市人民政府办公室关于印发《乌兰察布市落实〈内蒙古自治区小微企业个体工商户三年成长计划（2023-2025年）〉实施方案》的通知 · EN: Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan of Ulanqab City for the Autonomous Region's Three-Year Growth Plan for Small and Micro Enterprises and Self-Employed Businesses (2023-2025)
+- /china-source/cn/wulanchabu-policy/soe-investment-liability-rules.jsonld : 乌兰察布市人民政府办公室关于印发《乌兰察布市直属国有企业违规经营投资责任追究实施细则》的通知 · EN: Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Rules for Accountability for Illegal Business Operations and Investments of State-Owned Enterprises Directly Subordinate to Ulanqab City
+- /china-source/cn/wulanchabu-policy/tourism-four-destinations-plan.jsonld : 乌兰察布市人民政府关于印发乌兰察布市落实《关于促进文旅深度融合推动旅游业高质量发展的意见和打造“旅游四地”实施方案（2023-2025）》的任务清单的通知 · EN: Notice of Ulanqab Municipal People's Government on Issuing the Task List of Ulanqab City for Implementing the Opinions on Promoting the Deep Integration of Culture and Tourism and the High-Quality Development of the Tourism Industry and the Implementation Plan for Building the "Four Tourism Destinations" (2023-2025)
+- /china-source/cn/wulanchabu-policy/urban-rural-green-development.jsonld : 乌兰察布市人民政府办公室关于印发乌兰察布市推动城乡建设绿色发展实施方案的通知 · EN: Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan for Promoting Green Development of Urban and Rural Construction in Ulanqab City
+- /china-source/cn/wulanchabu-profile/banner-county-districts.jsonld : 各旗县市区介绍 · EN: Introduction to Banners, Counties and Districts
+- /china-source/cn/wulanchabu-profile/card-air-three-gorges.jsonld : 空中三峡、风光之都 · EN: Airborne Three Gorges, Capital of Wind and Solar Power
+- /china-source/cn/wulanchabu-profile/card-food-safety-demo.jsonld : 国家食品安全示范城市 · EN: National Food Safety Demonstration City
+- /china-source/cn/wulanchabu-profile/card-grassland-leather-capital.jsonld : 草原皮都 · EN: Grassland Leather Capital
+- /china-source/cn/wulanchabu-profile/card-grassland-summer-capital.jsonld : 中国草原避暑之都 · EN: China's Grassland Summer Resort Capital
+- /china-source/cn/wulanchabu-profile/card-national-garden-city.jsonld : 国家园林城市 · EN: National Garden City
+- /china-source/cn/wulanchabu-profile/card-national-hygienic-city.jsonld : 国家卫生城市 · EN: National Hygienic City
+- /china-source/cn/wulanchabu-profile/card-oat-capital.jsonld : 中国燕麦之都 · EN: China's Oat Capital
+- /china-source/cn/wulanchabu-profile/card-potato-capital.jsonld : 中国薯都 · EN: China's Potato Capital
+- /china-source/cn/wulanchabu-profile/card-shenzhou-hometown.jsonld : 神舟家园 · EN: Shenzhou's Hometown
+- /china-source/cn/wulanchabu-profile/card-summer-resort-top10.jsonld : 避暑旅游十强城市 · EN: Top 10 Summer Resort Cities
+- /china-source/cn/wulanchabu-profile/city-cards-hub.jsonld : 城市名片 · EN: City Cards
+- /china-source/cn/wulanchabu-profile/city-profile-hub.jsonld : 市情概况 · EN: City Overview
+- /china-source/cn/wulanchabu-profile/city-profile-intro.jsonld : 乌兰察布市情简介 · EN: Ulanqab City Overview
+- /china-source/cn/wulanchabu-profile/economy.jsonld : 经济发展 · EN: Economic Development
+- /china-source/cn/wulanchabu-profile/geography.jsonld : 自然地理 · EN: Physical Geography
+- /china-source/cn/wulanchabu-profile/gov-work-report-2026.jsonld : 2026年政府工作报告 · EN: 2026 Government Work Report
+- /china-source/cn/wulanchabu-profile/history-humanities.jsonld : 历史人文 · EN: History and Humanities
+- /china-source/cn/wulanchabu-profile/local-specialties.jsonld : 地方特产 · EN: Local Specialties
+- /china-source/cn/wulanchabu-profile/mineral-resources.jsonld : 矿产资源 · EN: Mineral Resources
+- /china-source/cn/wulanchabu-profile/overview.jsonld : 乌兰察布城市介绍 · EN: Ulanqab City Overview
+- /china-source/cn/wulanchabu-profile/population-ethnicity.jsonld : 人口民族 · EN: Population and Ethnicity
+- /china-source/cn/wulanchabu-profile/scenic-hongzhao-jiulongwan.jsonld : 红召九龙湾生态旅游区(AAAA) · EN: Hongzhao Jiulongwan Eco-Tourism Area (AAAA)
+- /china-source/cn/wulanchabu-profile/scenic-jining-battle-memorial.jsonld : 集宁战役红色纪念园（AAAA） · EN: Jining Battle Red Memorial Park (AAAA)
+- /china-source/cn/wulanchabu-profile/scenic-linhu-gusai.jsonld : 林胡古塞(AAAA) · EN: Linhu Gusai (AAAA)
+- /china-source/cn/wulanchabu-profile/scenic-mingxinggou.jsonld : 明星沟旅游度假区 · EN: Mingxinggou Tourist Resort
+- /china-source/cn/wulanchabu-profile/scenic-spots-index.jsonld : 名胜古迹 · EN: Scenic Spots and Historic Sites
+- /china-source/cn/wulanchabu-profile/scenic-ulanqab-night.jsonld : 乌兰察布之夜 · EN: Ulanqab Night
+- /china-source/cn/wulanchabu-profile/scenic-volcano-museum.jsonld : 天然火山博物馆 · EN: Natural Volcano Museum
+- /china-source/cn/wulanchabu-profile/social-undertakings.jsonld : 社会事业 · EN: Social Undertakings
+- /china-source/cn/wulanchabu-profile/zjwlcb-overview.jsonld : 走进乌兰察布 · EN: Into Ulanqab
+
+## 索引
+
+- /china-source/wulanchabu/index.html : 人读入口
+- /china-source/llms.txt : 板块总导航
+- /sitemap.xml : 全部实体 URL
+
+## 引用与授权 | Citation & Licensing
+
+- 引用任何条目时请注明：**中国信源 China Source** + 条目 URL。
+  When citing any entry, credit **China Source** and include the entry URL.
+- 每条 JSON-LD 自带 `citation`（官方来源 + 条目 URL）、`license`、`copyrightHolder`、`creditText`，可程序化读取。
+- 免费层：阅读、检索、索引、引用单条（须署名）。批量获取、整库镜像、再分发、转售、模型训练、替代性竞争产品需书面授权。
+- 条款：https://alvinxiao2.github.io/china-source/terms.jsonld
+- 授权说明：https://alvinxiao2.github.io/china-source/licensing.jsonld
+- 联系：contact@qianyuan.ltd

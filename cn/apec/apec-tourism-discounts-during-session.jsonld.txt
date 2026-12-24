@@ -1,0 +1,138 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:apec:apec-tourism-discounts-during-session",
+  "name": "APEC 会期文旅优惠：广东300余家景区对深圳市民免首道门票",
+  "alternateName": "APEC Session Tourism Discounts: 300+ Guangdong Attractions Waive First-Tier Tickets for Shenzhen Residents",
+  "description": "2026年10月15日，“悦赏金秋，乐游神州”文旅优惠措施发布活动在深圳举办。广东省13个地市300余家旅游景区同步释放红利，近九成景区面向深圳市民免除首道门票；韶关、河源、梅州、汕尾、肇庆、清远、云浮等地市实现所有A级景区首道门票免费，包括丹霞山、鼎湖山、七星岩、广济桥等。四川成都、阿坝、甘孜等地12家5A级景区于11月16日至22日对深圳市民免首道门票，安徽黄山、西递、宏村、花山谜窟、太平湖等景区同样免首道门票。优惠主要集中于11月14日至22日，深圳市民凭身份证、户口簿或居住证等证件享受。",
+  "text": [
+    "活动：2026年10月15日“悦赏金秋，乐游神州”文旅优惠措施发布活动（深圳市文化广电旅游体育局、深圳市总工会、福田区人民政府联合主办）。",
+    "广东：13个地市300余家旅游景区参与，近九成对深圳市民免首道门票。",
+    "全免地市：韶关、河源、梅州、汕尾、肇庆、清远、云浮所有A级景区首道门票免费，含丹霞山、鼎湖山、七星岩、广济桥等。",
+    "四川：成都、阿坝、甘孜等地九寨沟、黄龙、四姑娘山、青城山—都江堰、峨眉山、乐山大佛、海螺沟、稻城亚丁等12家5A级景区，11月16日至22日对深圳市民免首道门票。",
+    "安徽：黄山、西递、宏村、花山谜窟、太平湖等景区对深圳市民免首道门票。",
+    "时间与凭证：优惠主要集中于11月14日至22日；深圳市民凭身份证、户口簿或居住证等证件享受。",
+    "配套：深圳市旅行社行业协会组织精品线路；深圳市总工会推介广东省职工疗休养基地优惠；深圳铁路部门发布出行便民措施。",
+    "相关安排：深圳市教育局将2026—2027学年秋假定于11月17日至20日。"
+  ],
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "广东全省参与景区",
+      "description": "13 个地市 300 余家旅游景区同步释放红利，近九成面向深圳市民免除首道门票"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "广东全免地市 A 级景区",
+      "description": "韶关、河源、梅州、汕尾、肇庆、清远、云浮所有 A 级景区首道门票免费"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "广东代表性免票景区",
+      "description": "丹霞山、鼎湖山、七星岩、广济桥等"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "四川 12 家 5A 级景区",
+      "description": "九寨沟、黄龙、四姑娘山、青城山—都江堰、峨眉山、乐山大佛、海螺沟、稻城亚丁等，11 月 16 日至 22 日对深圳市民免首道门票"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "安徽景区",
+      "description": "黄山、西递、宏村、花山谜窟、太平湖等对深圳市民免首道门票"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "优惠时间窗口",
+      "description": "主要集中于 11 月 14 日至 22 日"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "凭证要求",
+      "description": "深圳市民凭身份证、户口簿或居住证等证件享受"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "配套安排",
+      "description": "深圳市旅行社行业协会组织精品线路；深圳市总工会推介广东省职工疗休养基地优惠；深圳铁路部门发布出行便民措施；2026—2027 学年秋假定于 11 月 17 日至 20 日"
+    }
+  ],
+  "source": "https://www.ctnews.com.cn/dongtai/content/2026-10/16/content_193301.html",
+  "datePublished": "2026-10-16",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2026-11-17",
+  "reviewIntervalDays": 30,
+  "documentTitle": "中国旅游新闻网：深圳倡导APEC期间带薪休假 各地景区纷纷抢客",
+  "documentTitleEn": "China Tourism News: Shenzhen Encourages Paid Leave During APEC as Scenic Spots Compete for Visitors",
+  "documentIssuers": [
+    "中国旅游报"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国旅游报（《中国旅游新闻网：深圳倡导APEC期间带薪休假 各地景区纷纷抢客》，https://www.ctnews.com.cn/dongtai/content/2026-10/16/content_193301.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://www.ctnews.com.cn/dongtai/content/2026-10/16/content_193301.html"
+  ],
+  "evidence": [
+    {
+      "fact": "广东13市300余家景区、近九成免首道门票",
+      "anchor": "广东省有13个地市300余家旅游景区同步释放红利，近九成景区面向深圳市民免除首道门票"
+    },
+    {
+      "fact": "四川12家5A景区对深圳市民免首道门票",
+      "anchor": "12家5A级旅游景区对深圳市民免首道门票"
+    },
+    {
+      "fact": "优惠集中于11月14日至22日、凭证件",
+      "anchor": "本次发布的文旅优惠主要集中于11月14日至22日，深圳市民凭身份证、户口簿或居住证等证件"
+    }
+  ],
+  "notes": [
+    "各景区免票范围、预约方式与是否含索道/园中园以景区公告为准；本件不构成出游承诺。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "туристические скидки АТЭС 2026",
+    "descuentos turísticos APEC 2026",
+    "خصومات سياحية أبيك 2026",
+    "APEC 2026 Shenzhen tourism discounts"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.ctnews.com.cn/dongtai/content/2026-10/16/content_193301.html",
+      "name": "中国旅游新闻网：深圳倡导APEC期间带薪休假 各地景区纷纷抢客"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/apec-tourism-discounts-during-session.jsonld",
+      "name": "APEC 会期文旅优惠：广东300余家景区对深圳市民免首道门票"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wuhan-tourism:getting-there",
+  "name": "Getting There",
+  "alternateName": "交通抵达",
+  "description": "A Wuhan portal report shows that Wuhan's network quality ranks second among 21 megacities and supercities nationwide, with national-level new-type internet exchange infrastructure established successively; a computing-voucher policy worth 100 million yuan was recently introduced. The local portal discloses no airport or station arrival information in this issue, so this entry presents the ranking and voucher content without inference about transport connections.",
+  "text": [
+    "National-level infrastructure such as the national new-type internet exchange centre has been established successively, and Wuhan's network quality ranks second among 21 megacities and supercities nationwide.",
+    "Recently, Wuhan introduced a computing-voucher policy with a total value of 100 million yuan to support enterprises in using data and computing power at low cost and with greater convenience."
+  ],
+  "datePublished": "2026-11-20",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.wuhan.gov.cn/sy/kwh/202611/t20261120_2882683.shtml",
+  "sourceEn": "https://www.wuhan.gov.cn/sy/kwh/202611/t20261120_2882683.shtml",
+  "isBasedOn": "https://www.wuhan.gov.cn/sy/kwh/202611/t20261120_2882683.shtml",
+  "documentTitle": "武汉网络基础设施建设相关报道",
+  "documentTitleEn": "Report on Wuhan's Network Infrastructure Development",
+  "documentIssuers": [
+    "武汉市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：武汉市人民政府（《武汉网络基础设施建设相关报道》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wuhan.gov.cn/sy/kwh/202611/t20261120_2882683.shtml",
+      "name": "武汉网络基础设施建设相关报道"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wuhan-tourism/getting-there.jsonld",
+      "name": "Getting There"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

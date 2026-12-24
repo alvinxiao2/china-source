@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-profile:anxin-cluster-regulatory-plan",
+  "name": "Regulatory Detailed Plan for the Anxin Cluster of Hebei Xiongan New Area",
+  "alternateName": "河北雄安新区安新组团控制性详细规划",
+  "description": "Prepared on the basis of the Outline of the Hebei Xiongan New Area Plan,the Master Plan for Hebei Xiongan New Area (2018-2035) and the Plan for the Ecological Treatment and Protection of Baiyangdian Lake (2018-2035),it is the statutory basis for guiding the construction and management of the Anxin cluster,carrying out territorial space development and protection.",
+  "datePublished": "2021-07-15",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/2021-07/15/c_1211241124.htm",
+  "sourceEn": "https://www.xiongan.gov.cn/2021-07/15/c_1211241124.htm",
+  "documentTitle": "河北雄安新区安新组团控制性详细规划",
+  "documentTitleEn": "Regulatory Detailed Plan for the Anxin Cluster of Hebei Xiongan New Area",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"河北雄安新区安新组团控制性详细规划\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/2021-07/15/c_1211241124.htm"
+}

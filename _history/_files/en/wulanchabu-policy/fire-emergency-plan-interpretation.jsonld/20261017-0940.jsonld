@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-policy:fire-emergency-plan-interpretation",
+  "name": "Policy Interpretation of the \"Fire Accident Emergency Plan of Ulanqab City\"",
+  "alternateName": "《乌兰察布市火灾事故应急预案》政策解读",
+  "description": "Published by the Fire and Rescue Detachment of Ulanqab City in August 2026 as the policy interpretation of the Fire Accident Emergency Plan of Ulanqab City. The interpretation states that the Plan is formulated in accordance with the Fire Protection Law,the Emergency Response Law and other provisions;based on casualties,affected households and direct property losses.",
+  "text": [
+    "Policy Interpretation of the \"Fire Accident Emergency Plan of Ulanqab City\" (Fire and Rescue Detachment of Ulanqab City, August 28, 2026)",
+    "Based on casualties, affected households and direct property losses caused by the fire, fire accidents are classified into four levels: especially major fires, major fires, relatively major fires and general fires."
+  ],
+  "datePublished": "2026-08-28",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/zcjd/2022797.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zcjd/2022797.html",
+  "documentTitle": "《乌兰察布市火灾事故应急预案》政策解读",
+  "documentTitleEn": "Policy Interpretation of the \"Fire Accident Emergency Plan of Ulanqab City\"",
+  "documentIssuers": [
+    "Fire and Rescue Detachment of Ulanqab City"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Fire and Rescue Detachment of Ulanqab City (\"《乌兰察布市火灾事故应急预案》政策解读\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/zcjd/2022797.html"
+}

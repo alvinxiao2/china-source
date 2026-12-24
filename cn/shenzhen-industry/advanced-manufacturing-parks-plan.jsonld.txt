@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-industry:advanced-manufacturing-parks-plan",
+  "name": "《深圳市20大先进制造业园区空间布局规划》",
+  "description": "市工信局、市规划和自然资源局2022-06-06联合发布。依据《深圳市人民政府关于发展壮大战略性新兴产业集群和培育发展未来产业的意见》等文件精神制定，以先进制造业为主阵地、聚焦战略性新兴产业，优化产业空间形态、完善产业集群生态。",
+  "source": "https://gxj.sz.gov.cn/xxgk/xxgkml/qt/tzgg/content/post_9861069.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://gxj.sz.gov.cn/xxgk/xxgkml/qt/tzgg/content/post_9861069.html",
+  "documentTitle": "深圳市工业和信息化局 深圳市规划和自然资源局关于发布《深圳市20大先进制造业园区空间布局规划》的通知",
+  "documentTitleEn": "Notice of the Shenzhen Municipal Bureau of Industry and Information Technology and the Shenzhen Municipal Bureau of Planning and Natural Resources on Issuing the Spatial Layout Plan for Shenzhen's 20 Major Advanced Manufacturing Parks",
+  "documentIssuers": [
+    "深圳市工业和信息化局",
+    "深圳市规划和自然资源局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市工业和信息化局、深圳市规划和自然资源局（《深圳市工业和信息化局 深圳市规划和自然资源局关于发布《深圳市20大先进制造业园区空间布局规划》的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "以先进制造业为主阵地",
+      "anchor": "以先进制造业为主阵地"
+    }
+  ],
+  "notes": [
+    "源页信息提供日期 2022-06-06。",
+    "本件为规划发布通知，规划正文以附件形式发布；description 为通知正文要点转写。",
+    "园区空间布局以本规划为准；深圳本级“工业园区名录”独立汇总页查不到（见侦察件）。"
+  ],
+  "isBasedOn": "https://gxj.sz.gov.cn/xxgk/xxgkml/qt/tzgg/content/post_9861069.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://gxj.sz.gov.cn/xxgk/xxgkml/qt/tzgg/content/post_9861069.html",
+      "name": "深圳市工业和信息化局 深圳市规划和自然资源局关于发布《深圳市20大先进制造业园区空间布局规划》的通知"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/advanced-manufacturing-parks-plan.jsonld",
+      "name": "《深圳市20大先进制造业园区空间布局规划》"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

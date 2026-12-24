@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:fuzhou-profile:administrative-divisions",
+  "name": "Fuzhou Administrative Divisions",
+  "alternateName": "福州行政区划",
+  "description": "The Fuzhou government administrative-divisions page states that the city governs 6 districts (Gulou, Taijiang, Cangshan, Jin'an, Mawei and Changle), 6 counties (Minhou, Lianjiang, Luoyuan, Minqing, Yongtai and Pingtan) and 1 county-level city (Fuqing), with 44 subdistricts, 94 towns and 35 townships. The municipal people's government is located at No. 96 Wushan Road, Gulou District.",
+  "text": [
+    "[Administrative divisions] Fuzhou, abbreviated as 'Rong', governs 6 districts — Gulou, Taijiang, Cangshan, Jin'an, Mawei and Changle — 6 counties (Minhou, Lianjiang, Luoyuan, Minqing, Yongtai and Pingtan) and 1 county-level city, Fuqing.",
+    "The city has 44 subdistricts, 94 towns and 35 townships, excluding 1 subdistrict, 3 towns and 3 townships of Pingtan County and Matsu Township of Lianjiang County."
+  ],
+  "datePublished": "2025-08-12",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.fuzhou.gov.cn/zgfzzt/zjrc/qhyg/202508/t20250812_5060595.htm",
+  "sourceEn": "https://www.fuzhou.gov.cn/zgfzzt/zjrc/qhyg/202508/t20250812_5060595.htm",
+  "isBasedOn": "https://www.fuzhou.gov.cn/zgfzzt/zjrc/qhyg/202508/t20250812_5060595.htm",
+  "documentTitle": "2024年福州市行政区划情况",
+  "documentTitleEn": "Fuzhou Administrative Divisions in 2024",
+  "documentIssuers": [
+    "福州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：福州市人民政府（《2024年福州市行政区划情况》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.fuzhou.gov.cn/zgfzzt/zjrc/qhyg/202508/t20250812_5060595.htm",
+      "name": "2024年福州市行政区划情况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/fuzhou-profile/administrative-divisions.jsonld",
+      "name": "Fuzhou Administrative Divisions"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:gmq-home",
+  "name": "深圳市光明区",
+  "alternateName": "Guangming District, Shenzhen",
+  "description": "光明区位于深圳西北部，是深圳最年轻的行政区。2018年2月，国务院批复成立深圳市光明区，同年9月19日揭牌成立。下辖光明、公明、新湖、凤凰、玉塘、马田6个街道，共37个社区；辖区总面积155.38平方公里，常住人口约115.90万人，其中户籍人口约24.33万人。沿革：1958年设光明国营农场，2007年设光明新区，2018年改设行政区。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市光明区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "辖区面积",
+      "value": "155.38 平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "常住人口",
+      "value": "约 115.90 万人"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "户籍人口",
+      "value": "约 24.33 万人"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖街道",
+      "value": "光明、公明、新湖、凤凰、玉塘、马田 6 个街道"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "社区数",
+      "value": "37 个"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "设立",
+      "value": "2018 年 2 月经国务院批复成立，2018 年 9 月 19 日揭牌"
+    }
+  ],
+  "source": "https://www.szgm.gov.cn/zjgm/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/zjgm/",
+  "documentTitle": "光明概况",
+  "documentTitleEn": "Guangming Overview",
+  "documentIssuers": [
+    "深圳市光明区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市光明区人民政府（《光明概况》 https://www.szgm.gov.cn/zjgm/）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "区情数据（面积/人口/街道/社区/设立沿革）取自官方「走进光明 > 光明概况」页，逐字转写。"
+  ],
+  "isBasedOn": "https://www.szgm.gov.cn/zjgm/",
+  "datePublishedBasis": "not-stated"
+}

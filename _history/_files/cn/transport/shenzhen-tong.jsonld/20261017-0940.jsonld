@@ -1,0 +1,85 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:transport:shenzhen-tong",
+  "name": "办理与使用深圳通卡",
+  "description": "深圳通卡由深圳市深圳通有限公司发行管理（公司成立于2004年12月13日，注册资本1亿元人民币），用于公共交通等场景。乘客可办理普通深圳通卡（押金卡，20元押金）或使用“深圳通二维码”乘车。普通卡不记名、不挂失；首次充值最低50元，卡内储值额最高不超过1000元。",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "办理普通深圳通卡：深圳通客服网点、深圳地铁各站点、深圳通便民服务点以及贴有深圳通标识的便利店、社区超市、银行网点、部分地铁沿线的自助售卡机等均可办理；从2014年1月1日起，交纳20元押金即可获得一张押金卡，押金退卡时可按规定退还；纪念卡由深圳通公司按市场需求自主定价发行。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "使用深圳通二维码乘车：打开微信，进入【发现】->【小程序】，在搜索栏输入“深圳通+”，点击进入；输入手机号和验证码登录，首次使用需绑定微信免密支付（扣款方式为零钱或微信已绑定的银行卡），绑定完成后即可看到深圳通二维码，将二维码对准扫码设备进行扫码乘车。该业务采用“先消费、后支付、免密码”的模式。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "充值：可在贴有深圳通充值标识的深圳通代理商人工充值，或到代理深圳通业务的银行自助充值机、地铁自助充值机办理；深圳通卡首次充值最低限额为50元，每次充值额为50元整数倍，储值额最高不得超过1000元。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "退卡：深圳通客服网点以及张贴有深圳通退卡业务标志的其他网点均可办理退卡业务；可读卡退卡在深圳通客服网点及指定网点办理，不可读卡退卡须在深圳通客服网点办理。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "咨询：深圳通服务热线 0755-86699000；深圳通公司邮政编码 518131，传真（86）755 8370 7731。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "深圳通卡（押金卡/纪念卡）"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "微信“深圳通+”小程序"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "银行卡或人民币现金"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "身份证件"
+    }
+  ],
+  "totalTime": "官方原文未列明，建议以办理机构实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以办理机构实时信息为准",
+  "source": "https://www.sz.gov.cn/xxgk/sydwxxgk/jt/szt/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.sz.gov.cn/xxgk/sydwxxgk/jt/szt/",
+  "documentTitle": "深圳通-深圳政府在线",
+  "documentTitleEn": "Shenzhen Tong — Shenzhen Government Online",
+  "documentIssuers": [
+    "深圳市人民政府门户网站",
+    "深圳市深圳通有限公司"
+  ],
+  "documentSection": "公共企事业单位 > 交通 > 深圳通",
+  "documentVersion": "来源页未载版本号（更新日期未返回）",
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府门户网站、深圳市深圳通有限公司（《深圳通-深圳政府在线》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "深圳通卡不记名、不挂失，持卡人应根据自身需要适量充值并妥善保管。",
+    "本件内容取自深圳市人民政府门户网站“深圳通”子站（业务信息·办卡说明/退卡说明/充值说明）；该页未载明编制日期，官方原文未返回更新日期，如实记“未载”。",
+    "学生卡、残疾人乘车卡、儿童乘车卡、优抚对象优待证、后付费卡、银行联名卡、手机深圳通卡等特殊卡种另有办理条件，详见该站“办卡说明”。"
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/xxgk/sydwxxgk/jt/szt/",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-education:higher-education-overview",
+  "name": "Shenzhen Higher Education Overview",
+  "alternateName": "深圳高等教育总览",
+  "description": "Since it was first established, this dream city became famous for the so-called \"Shenzhen Speed.\" In fact, the preparation for and establishment of Shenzhen University, as well as its enrollment of students, also added to the legend of \"Shenzhen Speed.\" Institute by institute, \"Shenzhen Speed\" continues to play out in the development of Shenzhen's education field.",
+  "numberOfItems": 12,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "The \"Shenzhen Speed\" narrative",
+      "description": "Shenzhen Speed refers to how quickly the International Trade Center Building was built, at a rate of \"one story in only three days.\" In fact, the preparation for and establishment of Shenzhen University, as well as its enrollment of students, also added to the legend of \"Shenzhen Speed.\" Institute by institute, \"Shenzhen Speed\" continues to play out in the development of Shenzhen's education field."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Overview data (as of October 2022)",
+      "description": "As of October 2022, Shenzhen had a total of 2,766 schools and kindergartens of all levels and types, with 2.562 million students and 252,000 faculty members (including 166,000 full-time teachers), an increase of 49.03%, 68.73% and 91.76%, respectively, compared to 2012. Shenzhen ranks second in terms of the scale of basic education among the country's first-tier cities. Breakdown: 1,896 kindergartens with 600,000 children; 713 schools for compulsory education with 1.526 million students; 105 regular senior high schools with 170,000 students; 26 secondary vocational schools with 86,000 students; and 14 full-time colleges and universities with 145,000 students."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Faculty quality and special education",
+      "description": "The proportion of primary school teachers holding a bachelor's degree or above jumped from 71.3% in 2012 to 94.5%, and the proportion of kindergarten teachers holding an associate degree or above jumped from 65% in 2012 to 95.5%. Some 34.6% of the city's senior high school teachers have a master's degree or above, the highest in the country. The scale of special education has also been expanding, with the number of special education schools having increased from one to eight, and the number of comprehensive special education schools that meet national standards climbing from one to three. In 2020, the compulsory education enrollment (placement) rate of school-age children and adolescents with disabilities was 96.75%, exceeding the national standard of no less than 95%."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "School placements guaranteed",
+      "description": "During the 13th Five-Year Plan period (2016-2020), school placements for basic education increased by 400,000, up nearly 30%. In 2021, 131,000 additional school slots for basic education were added, a record high. From 2022 to 2025, 777,000 new school placements for basic education will be added, including 93,000 regular public senior high schools, 585,000 school slots for compulsory education, and 99,000 available slots for kindergarteners. The number of children migrating to Shenzhen with their parents amid their nine-year compulsory education period has reached 838,500 in Shenzhen, accounting for 54.9% of the total number of the city's available school slots for children of compulsory education age."
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Preschool education (as of October 2022)",
+      "description": "As of October 2022, there were 1,896 kindergartens in Shenzhen, including 865 public kindergartens and 720 inclusive private schools. There were 597,600 students of this age group in the city, of which 307,800 were in public kindergartens, accounting for 51.5% of the city's total. There were 519,600 children in inclusive kindergartens, accounting for 86.95% of the city's total. There were 42,400 full-time kindergarten teachers."
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Primary and secondary education (as of October 2022)",
+      "description": "As of October 2022, there were 829 primary and secondary schools in Shenzhen, including 343 primary schools, 370 junior high schools, 105 regular senior high schools, and 11 special education and specialized schools. There were 1.6987 million students in these schools, including 1.133 million in primary schools, 393,600 in junior high schools, 169,500 in regular senior high schools, and 2,537 in special education and specialized schools. There were 110,400 full-time teachers."
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Higher education: institutions (as of October 2022)",
+      "description": "As of October 2022, there were 15 colleges and universities in Shenzhen, including six municipal colleges and universities, namely Shenzhen University, the Southern University of Science and Technology, Shenzhen Technology University, Shenzhen Polytechnic, Shenzhen Institute of Information Technology, Shenzhen Open University (part-time). The city also has five domestic cooperative universities: Harbin Institute of Technology, Shenzhen; Sun Yat-sen University Shenzhen Campus; Tsinghua Shenzhen International Graduate School; Peking University Shenzhen Graduate School; Shenzhen Tourism College of Jinan University; and the Chinese University of Hong Kong, Shenzhen. The three higher learning institutions established in cooperation with overseas universities are: Shenzhen MSU-BIT University; and Georgia Tech Shenzhen Institute, Tianjin University. Guangdong Xin'an Polytechnic is the only privately run college in Shenzhen."
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Higher education: past decade and the 14th Five-Year Plan",
+      "description": "Over the past decade, the city has set up eight regular institutions of higher learning, namely the Southern University of Science and Technology; The Chinese University of Hong Kong, Shenzhen; Shenzhen MSU-BIT University; Sun Yat-sen University Shenzhen Campus; Harbin Institute of Technology, Shenzhen; Shenzhen Technology University; Tsinghua Shenzhen International Graduate School; and Georgia Tech Shenzhen Institute, Tianjin University. During the period of the 14th Five-Year Plan (2021-2025), the city will prepare for the establishment of Shenzhen Ocean University, Shenzhen Institute of Design and Innovation, Shenzhen University of Technology under the Chinese Academy of Sciences, and Shenzhen Conservatory of Music. The University of Hong Kong, Shenzhen will also be jointly set up during this period."
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Higher education: students, faculty, rankings and disciplines",
+      "description": "As of October 2022, there were 145,200 full-time students in the city's colleges and universities, including 28,702 graduate students, 56,943 undergraduates and 59,536 junior college students. The number of full-time teachers was 8,426. In February 2022, the Southern University of Science and Technology was included by the Ministry of Education in the plan to set up a series of world-class universities and first-class disciplines, dubbed the \"Double First-Class Initiative.\" In July 2021, seven local universities were selected for the third round of the high-level university construction plan in Guangdong Province: Shenzhen University; the Southern University of Science and Technology; The Chinese University of Hong Kong, Shenzhen; Shenzhen MSU-BIT University; Harbin Institute of Technology, Shenzhen; Tsinghua Shenzhen International Graduate School; and Peking University Shenzhen Graduate School. Shenzhen Technology University was included in the \"Enhancement Program for Universities with Distinguishing Features.\" In the Times Higher Education (THE) World University Rankings 2022, the Southern University of Science and Technology and Shenzhen University ranked 9th and 17th, respectively, among Chinese mainland universities. A total of 44 majors at local universities were selected to cultivate national first-class undergraduate majors, while 40 disciplines were selected as key disciplines of higher education in Guangdong Province, and 25 disciplines joined the top 1% of the Essential Science Indicators (ESI) global rankings. Some 70% of full-time teachers in the city's colleges and universities have doctoral degrees, ranking among the highest rate in the country."
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Shenzhen Virtual University Park",
+      "description": "Established in 1999, Shenzhen Virtual University Park (SZVUP) is China's first innovative demonstration base to facilitate collaboration among universities, industry partners and research institutions, integrating the resources of domestic and foreign institutions. The park is co-sponsored by the Shenzhen Municipal Government and various universities. SZVUP brings together 68 prestigious universities from China and overseas, including 11 universities that rank among the top 100 in the QS World University rankings, as well as all member universities of the C9 League and 30 universities under Project 985. The park covers an area of 284,000 square meters, with the total floor area reaching 500,000 square meters. Seventeen member institutions have built industrialization bases at the park. It has so far incubated a total of 1,709 science and technology enterprises and 39 listed companies. Some 445,000 people have received training of various kinds at the park, including 2,533 who have enrolled in doctoral degree programs, 55,497 who have enrolled in master's degree programs and 77,479 people who have completed bachelor's degree programs. The park boasts four postdoctoral research workstations and 370 postdoctoral fellows. It is home to 13 new types of R&D institutions in Guangdong Province and 78 platforms for innovation such as key labs above the municipal level, which have carried out 1,851 national projects and 3,338 provincial and municipal projects, obtained 2,952 patents and published 8,619 papers."
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Vocational education (as of October 2022)",
+      "description": "As of October 2022, there were 29 vocational schools with 145,600 students in Shenzhen. Among them, three are higher vocational schools with 59,500 full-time students, 15 are secondary vocational schools with 40,200 students, and 11 are technical schools with 45,900 students. In December 2019, Shenzhen Polytechnic and Shenzhen Institute of Information Technology were included in a program for the construction of high-level vocational schools and majors with Chinese characteristics. In December 2020, the Ministry of Education and the Guangdong Provincial Government jointly issued a document on promoting the development of Shenzhen's vocational education, supporting Shenzhen to develop a national hub for this. In July 2021, the city’s experience in vocational education was promoted nationwide."
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Teachers of basic education (as of October 2022)",
+      "description": "As of October 2022, there were 155,658 full-time teachers in the city's primary and secondary schools (including secondary vocational schools) and kindergartens. Of the total, 17,230 full-time teachers were in senior high schools (including secondary vocational schools), 31,526 were in junior high schools, 63,640 in primary schools, 42,408 in kindergartens, and 854 in special education and specialized schools."
+    }
+  ],
+  "source": "https://www.eyeshenzhen.com/content/2023-05/18/content_30233158.htm",
+  "datePublished": "2023-05-18",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished source",
+      "value": "Stated on the source page: 2023-05-18 (https://www.eyeshenzhen.com/content/2023-05/18/content_30233158.htm)"
+    }
+  ],
+  "sourceEn": "https://www.eyeshenzhen.com/content/2023-05/18/content_30233158.htm",
+  "sourceType": "official",
+  "documentTitle": "Shenzhen Higher Education Overview",
+  "documentTitleEn": "Overview",
+  "documentIssuers": [
+    "Shenzhen Municipal Talent Affairs Bureau",
+    "EYESHENZHEN (eyeshenzhen.com English portal)"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Talent Affairs Bureau; EYESHENZHEN (eyeshenzhen.com English portal) (\"Overview\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original source.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Aggregate index; specific content is governed by each entity.",
+    "Source note: eyeshenzhen.com English portal, Education section; the page h1 is \"Overview\" (the page also carries the phrase \"Why choose higher education in Shenzhen\"), credited to the Shenzhen Municipal Talent Affairs Bureau.",
+    "Source publish time: 2023-05-18 16:10:48 (verbatim).",
+    "All figures on the source page are \"as of October 2022\" or as otherwise dated on the page; reproduced as published.",
+    "The \"Higher education\" section says the three higher learning institutions established in cooperation with overseas universities are three, but only lists two (Shenzhen MSU-BIT University; Georgia Tech Shenzhen Institute, Tianjin University); reproduced as published, neither added nor removed.",
+    "The source page states the number of colleges and universities both as \"15\" (Higher education section) and \"14\" (Overview data section); both appear on the source page and are reproduced as published, not reconciled.",
+    "sourceType = official-portal: eyeshenzhen.com is the official English portal guided by the Publicity Department of the CPC Shenzhen Municipal Committee and operated by Shenzhen Daily; not .gov.cn, collected under the apec2026.cn-style exception rule."
+  ],
+  "isBasedOn": "https://www.eyeshenzhen.com/content/2023-05/18/content_30233158.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.eyeshenzhen.com/content/2023-05/18/content_30233158.htm",
+      "name": "Shenzhen Higher Education Overview"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-education/higher-education-overview.jsonld",
+      "name": "Shenzhen Higher Education Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

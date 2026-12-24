@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:lhasa-tourism:scenic-representative",
+  "name": "Representative Scenic Sites in Lhasa",
+  "alternateName": "拉萨代表性景区",
+  "description": "The Potala Palace is a World Cultural Heritage site and a national 5A-level tourist attraction. Located on Red Hill in the northwest of Lhasa, it is the most striking landmark of the city. Norbulingka, situated on Minzu South Road in Chengguan District, Lhasa, is the largest and most beautiful garden in Tibet and a national 4A-level tourist attraction. Namtso is a famous plateau lake in Tibet, and the Tashi Island scenic area is located in Damxung County, about a two-hour drive from downtown Lhasa. The ninth round of the \"Winter Travel to Tibet\" preferential campaign runs from 15 October 2026 to 15 March 2027; during the campaign, all A-level scenic areas in the region except temple scenic areas will waive entrance tickets.",
+  "text": [
+    "The Potala Palace is a World Cultural Heritage site and a national 5A-level tourist attraction. Located on Red Hill in the northwest of Lhasa, it is the most striking landmark of the city.",
+    "Norbulingka is located on Minzu South Road in Chengguan District, Lhasa. It is the largest and most beautiful garden in Tibet and a national 4A-level tourist attraction.",
+    "The ninth round of the \"Winter Travel to Tibet\" preferential campaign runs from 15 October 2026 to 15 March 2027. During the campaign, all A-level scenic areas in the region except temple scenic areas will waive entrance tickets.",
+    "Namtso is a famous plateau lake in Tibet. The Tashi Island scenic area is located in Damxung County, about a two-hour drive from downtown Lhasa."
+  ],
+  "datePublished": "2026-10-16",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://lasa.gov.cn/lasa/tsls/202610/6c78f239b1d14f7bb8d38969f04045c6.shtml",
+  "sourceEn": "https://lasa.gov.cn/lasa/tsls/202610/6c78f239b1d14f7bb8d38969f04045c6.shtml",
+  "isBasedOn": "https://lasa.gov.cn/lasa/tsls/202610/6c78f239b1d14f7bb8d38969f04045c6.shtml",
+  "documentTitle": "冬游拉萨|冬日拉萨，阳光与雪山之约_图说拉萨_拉萨市人民政府",
+  "documentTitleEn": "Winter Travel to Lhasa | Winter Lhasa: A Date with Sunshine and Snow Mountains — Lhasa in Pictures — Lhasa Municipal People's Government",
+  "documentIssuers": [
+    "拉萨市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：拉萨市人民政府（《冬游拉萨|冬日拉萨，阳光与雪山之约_图说拉萨_拉萨市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "拉萨市政府“图说拉萨”页，逐字列明布达拉宫（世界文化遗产、国家5A级，位于拉萨市区西北红山之上）、罗布林卡（国家4A级，城关区民族南路）、纳木错扎西岛（当雄县境内）等景区等级与位置。该页未列拉萨全部 A 级景区完整清单。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://lasa.gov.cn/lasa/tsls/202610/6c78f239b1d14f7bb8d38969f04045c6.shtml",
+      "name": "冬游拉萨|冬日拉萨，阳光与雪山之约_图说拉萨_拉萨市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-tourism/scenic-representative.jsonld",
+      "name": "Representative Scenic Sites in Lhasa"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

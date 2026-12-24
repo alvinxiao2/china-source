@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:yinchuan-profile:economy",
+  "name": "银川经济概况",
+  "alternateName": "Yinchuan Economy",
+  "description": "据银川市统计局发布的2024年统计公报，全年全市实现生产总值2939.53亿元，按不变价格计算增长5.4%；其中第一产业增加值103.15亿元，增长5.0%，第二产业1371.71亿元，增长7.2%，第三产业1464.66亿元，增长3.9%；年末常住人口291.47万人。",
+  "text": [
+    "全年全市实现生产总值2939.53亿元，按不变价格计算，比上年增长5.4%",
+    "其中，第一产业增加值103.15亿元，增长5.0%；第二产业增加值1371.71亿元，增长7.2%；第三产业增加值1464.66亿元，增长3.9%。"
+  ],
+  "datePublished": "2025-04-30",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://yinchuan.gov.cn/xxgk/bmxxgkml/stjj/xxgkml_2517/tjxx_7670/tjgb_7671/202504/t20250430_4897469.html",
+  "sourceEn": "https://yinchuan.gov.cn/xxgk/bmxxgkml/stjj/xxgkml_2517/tjxx_7670/tjgb_7671/202504/t20250430_4897469.html",
+  "isBasedOn": "https://yinchuan.gov.cn/xxgk/bmxxgkml/stjj/xxgkml_2517/tjxx_7670/tjgb_7671/202504/t20250430_4897469.html",
+  "documentTitle": "银川市2024年国民经济和社会发展统计公报",
+  "documentTitleEn": "Yinchuan 2024 Statistical Communique on National Economic and Social Development",
+  "documentIssuers": [
+    "银川市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：银川市统计局（《银川市2024年国民经济和社会发展统计公报》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://yinchuan.gov.cn/xxgk/bmxxgkml/stjj/xxgkml_2517/tjxx_7670/tjgb_7671/202504/t20250430_4897469.html",
+      "name": "银川市2024年国民经济和社会发展统计公报"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/yinchuan-profile/economy.jsonld",
+      "name": "银川经济概况"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

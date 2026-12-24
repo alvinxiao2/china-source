@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:lanzhou-tourism:getting-there",
+  "name": "Lanzhou Getting There",
+  "alternateName": "兰州交通到达",
+  "description": "The Lanzhou government work report states that Phase 3 of Zhongchuan International Airport was completed and put into operation, with passenger throughput exceeding 17 million. The Zhongchuan–Lanzhou high-speed line and the Lanzhou–Zhangye line (Lanzhou–Wuwei section) opened to traffic, adding 150 kilometres of railway. A modern comprehensive transport system that is externally connected and internally smooth, multi-dimensional and green and smart is taking shape, making urban circulation smoother and travel more convenient for residents.",
+  "text": [
+    "In the battle to improve comprehensive transport, Phase 3 of Zhongchuan International Airport was completed and opened, with passenger throughput exceeding 17 million.",
+    "The Zhongchuan–Lanzhou passenger dedicated line and the Lanzhou–Zhangye No.3/No.4 line (Lanzhou–Wuwei section) were opened to operation, adding 150 kilometres of railway."
+  ],
+  "datePublished": "2026-01-30",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://tzcjj.lanzhou.gov.cn/art/2026/1/30/art_264_1677058.html",
+  "sourceEn": "https://tzcjj.lanzhou.gov.cn/art/2026/1/30/art_264_1677058.html",
+  "isBasedOn": "https://tzcjj.lanzhou.gov.cn/art/2026/1/30/art_264_1677058.html",
+  "documentTitle": "兰州市人民政府工作报告（2025）（交通）",
+  "documentTitleEn": "Lanzhou Government Work Report (2025) (Transport)",
+  "documentIssuers": [
+    "兰州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：兰州市人民政府（《兰州市人民政府工作报告（2025）（交通）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tzcjj.lanzhou.gov.cn/art/2026/1/30/art_264_1677058.html",
+      "name": "兰州市人民政府工作报告（2025）（交通）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lanzhou-tourism/getting-there.jsonld",
+      "name": "Lanzhou Getting There"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

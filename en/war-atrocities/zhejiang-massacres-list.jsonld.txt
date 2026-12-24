@@ -1,0 +1,521 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:zhejiang-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Zhejiang (Partial List)",
+  "description": "Massacres committed by the Japanese invading army in Zhejiang as listed in two articles on the War of Resistance memorial website: \"日寇暴行录:1937年8月—1944年12月日军在浙江省的暴行(2)\" and \"日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)\". Recorded case by case under the articles' subheadings: 23 items, each with date, place, death toll and the original account. Both articles are reposted surveys and their cases are illustrative, not a complete count for the province.",
+  "numberOfItems": 23,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Xitang Town Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Xitang Town Massacre",
+        "startDate": "1937年11月11日",
+        "location": {
+          "@type": "Place",
+          "name": "Xitang Town, Jiashan County"
+        },
+        "description": "On 11 November 1937 Japanese shock troops entered Xitang Town in Jiashan County from the direction of Xiangfu Dang and killed everyone they met, some bayoneted and some shot by machine gun; 56 residents were killed in a single day.",
+        "casualtiesEn": "被杀死居民56人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tianning Town Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Tianning Town Massacre",
+        "startDate": "1938年5月1日",
+        "location": {
+          "@type": "Place",
+          "name": "Tianning Town, Jiashan County"
+        },
+        "description": "At dawn on 1 May 1938, dozens of Japanese troops came by three motorboats from Wangjiangjing in Jiaxing to \"mop up\" Tianning Town, first raking it with grenade launchers and machine guns and then killing people and burning houses on entry; the fire burned for two days and two nights and more than 2000 houses were destroyed, while six people including the teahouse keeper Wu Jiashou were shot or burned to death.",
+        "casualtiesEn": "6人被枪杀或烧死，烧毁房屋2000余间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Huangnilü Village Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Huangnilü Village Massacre",
+        "startDate": "1939年农历三月十八日",
+        "location": {
+          "@type": "Place",
+          "name": "Huangnilü Village, Datong Township, Jiashan County"
+        },
+        "description": "On the 18th day of the third lunar month of 1939, 17 people in Huangnilü village were killed and 3 wounded, and the houses of 8 families were burned; the villager Qiao Aqi died screaming after two bayonet thrusts to the chest.",
+        "casualtiesEn": "被杀17人，受伤3人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Dingzha Township Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Dingzha Township Massacre",
+        "startDate": "1942年农历正月二十六日-二十七日",
+        "location": {
+          "@type": "Place",
+          "name": "Dingzha Township, Jiashan County"
+        },
+        "description": "On the 26th day of the first lunar month of 1942, Japanese troops seized more than 20 peasants in Dingzha Township and tortured them in a small room until the evening of the 27th, then dragged them out one by one and killed them — Fei Jinsheng, Fei Fusheng, Jiang Daguan and others; 9 people were killed in succession and the ground outside was covered with bodies and blood.",
+        "casualtiesEn": "接连杀害9人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Longjiagang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Longjiagang Massacre",
+        "startDate": "1942年农历正月十七日",
+        "location": {
+          "@type": "Place",
+          "name": "Longjiagang Village, Fenyu Township, Jiashan County"
+        },
+        "description": "From the 17th day of the first lunar month of 1942, Japanese troops burned, killed and looted in Longjiagang Village, Fenyu Township, Jiashan County, for eight days and eight nights; of the 284 dwellings of the village's 70 households, 245 were burned, and temporary prisons and \"killing pits\" were set up at Pujiadi, Beiku and Shijiagang — in the Pujiadi killing pit alone more than 100 men and women were killed.",
+        "casualtiesEn": "浦家埭杀人坑中被杀害的男女百余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Zhujiabang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Zhujiabang Massacre",
+        "startDate": "1942年农历五月十二日",
+        "location": {
+          "@type": "Place",
+          "name": "Zhujiabang Village, Dayun Township, Jiashan County"
+        },
+        "description": "On the afternoon of the 12th day of the fifth lunar month of 1942, Japanese troops swept the Zhujiabang area of Dayun Township and massacred more than 70 civilians, 15 of them in Zhujiabang village alone; six of the seven members of Shen Azhi's household were shot.",
+        "casualtiesEn": "屠杀平民70多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Wartime Toll of Jiashan County",
+      "item": {
+        "@type": "Event",
+        "name": "Wartime Toll of Jiashan County",
+        "startDate": "1937年11月15日",
+        "location": {
+          "@type": "Place",
+          "name": "Jiashan County"
+        },
+        "description": "On 15 November 1937 Japanese shock troops entered Jiashan County from the Jinshanwei direction of Pinghu and the whole county fell; during the War of Resistance, Japanese atrocities left 22511 civilians dead and 80580 houses destroyed across Jiashan County.",
+        "casualtiesEn": "死亡平民22511人，毁房80580间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Wangjiangjing Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Wangjiangjing Massacre",
+        "startDate": "1937年11月17日",
+        "location": {
+          "@type": "Place",
+          "name": "Wangjiangjing Town, Jiaxing County"
+        },
+        "description": "On 17 November 1937 a unit of the Japanese 6th Division (some sources say the 18th Division) landed from Hangzhou Bay and burned more than 1300 houses in Wangjiangjing Town, killing 20 civilians.",
+        "casualtiesEn": "杀死平民20人，烧毁民房1300余间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Nanxun Town Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Nanxun Town Massacre",
+        "startDate": "1937年11月29日",
+        "location": {
+          "@type": "Place",
+          "name": "Nanxun Town, Wuxing County"
+        },
+        "description": "At 4 p.m. on 29 November 1937 Japanese troops entered Nanxun Town in two columns and burned and killed on a large scale; 4993 dwellings were burned, more than 400 residents were killed, and 7 schools including Nanxun Middle School, Xunxi Primary School and the poor children's home were destroyed.",
+        "casualtiesEn": "被杀害居民400余人，烧房4993间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Huogang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Huogang Massacre",
+        "startDate": "1937年11月22日",
+        "location": {
+          "@type": "Place",
+          "name": "Huogang Town, Wuxing County"
+        },
+        "description": "On 22 November 1937 Japanese troops invaded Wuxing County by water and land from Jiaxing and landed first at Huogang, where the unprepared residents were massacred and bodies lay everywhere; afterwards the eyewitness Ling Yi'an and the town's responsible officer Zhang Canglin counted 41 bodies.",
+        "casualtiesEn": "检点尸体共41具"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Wuxing City Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Wuxing City Massacre",
+        "startDate": "1937年11月24日",
+        "location": {
+          "@type": "Place",
+          "name": "Wuxing County seat"
+        },
+        "description": "On 24 November 1937 the Japanese took Wuxing, where six or seven thousand residents had been unable to evacuate, and killed, burned, raped and looted; according to the body count of the Red Cross and the \"maintenance committee\" of the time, about 300 bodies of victims lay in the streets.",
+        "casualtiesEn": "街上被害人尸体约有300余具"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Pangong Bridge Killings",
+      "item": {
+        "@type": "Event",
+        "name": "Pangong Bridge Killings",
+        "startDate": "1937年11月24日后半年内",
+        "location": {
+          "@type": "Place",
+          "name": "Pangong Bridge, Wuxing County"
+        },
+        "description": "After the Japanese occupied Wuxing on 24 November 1937, sentries were posted at every thoroughfare and pass; at Pangong Bridge the soldier Shimoda struck a passing young man with his rifle butt and threw him into the river to drown, and threw a rice-shop delivery man into the river and shot at him; by local estimate Shimoda killed no fewer than 40 people in half a year.",
+        "casualtiesEn": "杀死的不下40人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Japanese Warships Rampage Across Ningbo",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Warships Rampage Across Ningbo",
+        "startDate": "1941年4月19日",
+        "location": {
+          "@type": "Place",
+          "name": "Zhenhai and Xiangshan County, Ningbo, Zhejiang"
+        },
+        "description": "According to incomplete statistics, 64 fishing boats were sunk within Xiangshan and 56 fishermen and merchants died.",
+        "casualtiesEn": "死难渔民、商人56人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Maoyang Fluorite Mine Massacre, Xiangshan County",
+      "item": {
+        "@type": "Event",
+        "name": "Maoyang Fluorite Mine Massacre, Xiangshan County",
+        "startDate": "1941年4月",
+        "location": {
+          "@type": "Place",
+          "name": "Maoyang Fluorite Mine, Xiangshan County, Ningbo, Zhejiang"
+        },
+        "description": "About 2700 labourers died in the Maoyang fluorite mine.",
+        "casualtiesEn": "在茅洋砩矿中丧生的劳工大约有2700多人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Japanese Bombing of Kanmen Town, Yuhuan County",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Bombing of Kanmen Town, Yuhuan County",
+        "startDate": "1941年4月25日凌晨",
+        "location": {
+          "@type": "Place",
+          "name": "Kanmen Town, Yuhuan County, Taizhou, Zhejiang"
+        },
+        "description": "In this Japanese bombing of Kanmen about 500 houses were destroyed, 4 people were burned to death and more than 10 were wounded.",
+        "casualtiesEn": "烧死4人，伤10余人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Japanese Bombing of the Yongjia County Seat",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Bombing of the Yongjia County Seat",
+        "startDate": "1941年5月1日",
+        "location": {
+          "@type": "Place",
+          "name": "Yongjia County seat, Wenzhou, Zhejiang"
+        },
+        "description": "Zhou Nan's wife, son and maidservant, 3 people, were killed on the spot.",
+        "casualtiesEn": "炸死周南的妻、子、女佣3人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Gushan Town Massacre, Yongkang County",
+      "item": {
+        "@type": "Event",
+        "name": "Gushan Town Massacre, Yongkang County",
+        "startDate": "1941年5月13日",
+        "location": {
+          "@type": "Place",
+          "name": "Gushan Town, Yongkang County, Jinhua, Zhejiang"
+        },
+        "description": "On 13 May 1941 Japanese aircraft bombed Gushan Town in Yongkang County, destroying the homes of 5 households, killing 12 civilians and wounding 9.",
+        "casualtiesEn": "炸死平民12人，炸伤9人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Japanese Bombing of Nübu Town, Lanxi County",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Bombing of Nübu Town, Lanxi County",
+        "startDate": "1941年5月的一天早晨",
+        "location": {
+          "@type": "Place",
+          "name": "Nübu Town, Lanxi County, Jinhua, Zhejiang"
+        },
+        "description": "2 residents were killed by the bombing.",
+        "casualtiesEn": "居民被炸死2人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "The \"Hundred-Person Pit\" Massacre, Pinghu County",
+      "item": {
+        "@type": "Event",
+        "name": "The \"Hundred-Person Pit\" Massacre, Pinghu County",
+        "startDate": "1941年农历五月十三日",
+        "location": {
+          "@type": "Place",
+          "name": "Yaqian Town, Pinghu County, Jiaxing, Zhejiang"
+        },
+        "description": "According to statistics, the \"Hundred-Person Pit\" held 136 victims in all.",
+        "casualtiesEn": "“百人坑”共埋葬了136位被害者",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Japanese Atrocities in Pujiang County",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Atrocities in Pujiang County",
+        "startDate": "1941年6月20日",
+        "location": {
+          "@type": "Place",
+          "name": "Pujiang County, Jinhua, Zhejiang"
+        },
+        "description": "On 20 June 1941 the Pujiang county seat fell again; by the end of the month Japanese troops burned and killed wherever they went, destroying more than 14 ten-thousand houses in town and country, killing and wounding more than 1200 civilians, looting more than 10 ten-thousand dan of grain, and taking countless livestock, poultry and other goods.",
+        "casualtiesEn": "杀死杀伤平民1200余人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "Houcun Village Massacre, Deqing County",
+      "item": {
+        "@type": "Event",
+        "name": "Houcun Village Massacre, Deqing County",
+        "startDate": "1941年",
+        "location": {
+          "@type": "Place",
+          "name": "Houcun Village, Deqing County, Huzhou, Zhejiang"
+        },
+        "description": "According to the investigation, the peasants killed included Lü Xiangyuan, Xia Heshang, Qiu Sifu, Qian Caisheng, Liu Jiuqing, Qiu Zhengfa, Yang Facai, Yang Baoqing, Yu Dongfu, Xia Xingzhi (female) and more than 20 others.",
+        "casualtiesEn": "被杀害的农民等20余人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "Japanese Aircraft Disseminating Plague Bacilli in Yiwu County",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Aircraft Disseminating Plague Bacilli in Yiwu County",
+        "startDate": "1941年8月",
+        "location": {
+          "@type": "Place",
+          "name": "Yiwu County seat, Jinhua, Zhejiang"
+        },
+        "description": "In August 1941 Japanese aircraft dropped plague bacilli over the Yiwu county seat; bubonic and pneumonic plague then spread for half a year, and more than 100 people died of the disease. The whole county seat became a place of terror and passenger trains on the Zhejiang-Jiangxi railway no longer stopped at Yiwu station.",
+        "casualtiesEn": "先后罹病致死者共100余人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "Japanese Aircraft Disseminating Plague Bacilli in Dongyang County",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Aircraft Disseminating Plague Bacilli in Dongyang County",
+        "startDate": "1942年3月间",
+        "location": {
+          "@type": "Place",
+          "name": "Dongyang County, Jinhua, Zhejiang"
+        },
+        "description": "In March 1942 the wife and daughter-in-law of Yu Shuhuo, a resident of Zhuyun Village in Xizhai, died of plague, followed by more than 10 of their relatives and neighbours. Plague spread through Dongyang for 4 months and more than 120 people died of it.",
+        "casualtiesEn": "相继染疫而死者达120余人",
+        "isBasedOn": "https://m.krzzjn.com/show-670-139384.html",
+        "documentTitle": "日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-670-139243.html",
+  "datePublished": "2024-03-24",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-14",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-670-139243.html",
+  "documentTitle": "日寇暴行录:1937年8月—1944年12月日军在浙江省的暴行(2)",
+  "documentTitleEn": "Record of Japanese Atrocities: Japanese Atrocities in Zhejiang Province, August 1937 - December 1944 (Part 2)",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-14",
+  "notes": [
+    "This is Part 2 of the Zhejiang section of the record of atrocities; only this single page is used, with no cross-source stitching.",
+    "The date of the Jiashan County entry is the county's fall on 15 November 1937, while its figures are the source's cumulative wartime totals for the county, not a single incident.",
+    "The source contains OCR errors (for example \"南得镇\", \"库济\"); these are reproduced uncorrected, and lunar-calendar dates are given as written without conversion to the Gregorian calendar.",
+    "Items 13-23 are taken from \"日寇暴行录:1937年8月一1944年12月日军在浙江省的暴行(10)\" (https://m.krzzjn.com/show-670-139384.html, 2024-04-20), a different part of the same series; each such item states its article in isBasedOn."
+  ],
+  "evidence": [
+    {
+      "anchor": "被杀死居民56人之多"
+    },
+    {
+      "anchor": "费家厅茶店店主吴家寿等6人被枪杀或烧死"
+    },
+    {
+      "anchor": "黄泥褛一村就被杀17人，受伤3人"
+    },
+    {
+      "anchor": "日军接连杀了9人"
+    },
+    {
+      "anchor": "单是浦家埭的杀人坑中被杀害的男女就达百余人"
+    },
+    {
+      "anchor": "屠杀平民70多人"
+    },
+    {
+      "anchor": "嘉善全县死亡平民22511人，毁房80580间"
+    },
+    {
+      "anchor": "杀死平民20人"
+    },
+    {
+      "anchor": "被杀害居民400余人"
+    },
+    {
+      "anchor": "检点尸体，共41具"
+    },
+    {
+      "anchor": "街上被害人尸体约有300余具"
+    },
+    {
+      "anchor": "杀死的不下40人"
+    },
+    {
+      "anchor": "据不完全统计，象山境内被日舰击沉渔船64艘，死难渔民、商人56人。"
+    },
+    {
+      "anchor": "在茅洋砩矿中丧生的劳工大约有2700多人。"
+    },
+    {
+      "anchor": "这次日机轰炸坎门，共炸毁房屋约500间，烧死4人，伤10余人。"
+    },
+    {
+      "anchor": "当即炸死周南的妻、子、女佣3人"
+    },
+    {
+      "anchor": "1941年5月13日，日机轰炸永康县古山镇，炸毁民房5户，炸死平民12人，炸伤9人。"
+    },
+    {
+      "anchor": "居民被炸死2人。"
+    },
+    {
+      "anchor": "据统计，“百人坑”共埋葬了136位被害者。"
+    },
+    {
+      "anchor": "1941年6月20日，浦江县城再度沦陷。直至月底，日军铁蹄所及，大肆烧杀，共烧毁城乡民房14万余间，杀死杀伤平民1200余人，抢掠粮食10万余担，抢掠家畜家禽和其他财物不计其数。"
+    },
+    {
+      "anchor": "据调査，当时被杀害的农民有：吕祥元、夏和尚、邱四富、钱采生、柳九卿、邱正法、杨发财、杨宝卿、俞东甫、夏杏芝(女)等20余人。"
+    },
+    {
+      "anchor": "1941年8月，日机在义乌县城投下鼠疫苗，随后“腺鼠疫”和“肺鼠疫”流行，时间延续达半年之久，先后罹病致死者共100余人，整个县城成了恐怖世界，浙赣铁路客车也不在义乌车站停靠。"
+    },
+    {
+      "anchor": "1942年3月间，西宅竹云村居民俞树火之妻和儿媳染疫而死，其亲邻10余人也先后染疫而死。鼠疫蔓延东阳历时4个月，相继染疫而死者达120余人。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Record of Japanese Atrocities: Japanese Atrocities in Zhejiang Province, August 1937 - December 1944 (Part 2)\" (2024-03-24)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-670-139243.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-670-139243.html",
+      "name": "日寇暴行录:1937年8月—1944年12月日军在浙江省的暴行(2)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/zhejiang-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Zhejiang (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

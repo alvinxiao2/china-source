@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:harbin-tourism:scenic-representative",
+  "name": "哈尔滨代表性景区",
+  "alternateName": "Harbin Representative Scenic Spots",
+  "description": "携程2027年度榜单揭晓，黑龙江共有7处景点上榜。哈尔滨冰雪大世界横跨全球、亚洲、中国3个层级，拿下6个必打卡及亲子类榜单；东北虎林园、哈尔滨极地公园、伏尔加庄园、亚布力阳光度假村滑雪场等景点也榜上有名。",
+  "text": [
+    "哈尔滨冰雪大世界横跨全球、亚洲、中国3个层级，拿下6个必打卡及亲子类榜单；东北虎林园、哈尔滨极地公园、伏尔加庄园、亚布力阳光度假村滑雪场",
+    "三条特色线路 共赴冰雪盛宴 2026-11-25 精雕三大滑雪场 绘就文旅画卷"
+  ],
+  "datePublished": "2026-11-24",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.harbin.gov.cn/",
+  "sourceEn": "https://www.harbin.gov.cn/",
+  "isBasedOn": "https://www.harbin.gov.cn/",
+  "documentTitle": "哈尔滨市人民政府网 首页",
+  "documentTitleEn": "Harbin Municipal People's Government Portal Home",
+  "documentIssuers": [
+    "哈尔滨市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：哈尔滨市人民政府（《哈尔滨市人民政府网 首页》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.harbin.gov.cn/",
+      "name": "哈尔滨市人民政府网 首页"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/harbin-tourism/scenic-representative.jsonld",
+      "name": "哈尔滨代表性景区"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

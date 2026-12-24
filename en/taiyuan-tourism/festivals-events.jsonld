@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:taiyuan-tourism:festivals-events",
+  "name": "Taiyuan Festivals and Performing Arts Events",
+  "alternateName": "太原节庆演艺活动",
+  "description": "Taiyuan is fully implementing a culture-and-tourism-plus strategy, linking development with concerts, sports events, exhibitions, wellness, low-altitude and digital industries. It is upgrading support policies for the concert economy with emphasis and continues to polish the golden signboard of the City of Fans. In 2026, Taiyuan's concert market continues to heat up, having successfully introduced 21 large-scale concert projects with 40 shows.",
+  "text": [
+    "Fully implementing the culture-and-tourism-plus strategy, linking development with concerts, sports events, exhibitions, wellness, low-altitude and digital industries. Support policies for the concert economy are being upgraded with emphasis, and the golden signboard of the City of Music Fans continues to be polished.",
+    "In 2026, Taiyuan's concert market continues to heat up, having successfully introduced 21 large-scale concert projects with 40 shows by artists such as Xue Zhiqian and Zhou Huajian, with live audiences expected to surpass 1 million."
+  ],
+  "datePublished": "2026-08-07",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.taiyuan.gov.cn/szfxwbxwfbh/20260807/30323503.html",
+  "sourceEn": "https://www.taiyuan.gov.cn/szfxwbxwfbh/20260807/30323503.html",
+  "isBasedOn": "https://www.taiyuan.gov.cn/szfxwbxwfbh/20260807/30323503.html",
+  "documentTitle": "建设国内外重要文化旅游目的地、国际知名旅游热点门户城市！太原文旅奋力书写“十五五”发展新篇章",
+  "documentTitleEn": "Building an Important Domestic and International Cultural Tourism Destination and an Internationally Renowned Tourism Portal City: Taiyuan Culture and Tourism Writes a New Chapter in the 15th Five-Year Plan",
+  "documentIssuers": [
+    "太原市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：太原市人民政府（《建设国内外重要文化旅游目的地、国际知名旅游热点门户城市！太原文旅奋力书写“十五五”发展新篇章》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.taiyuan.gov.cn/szfxwbxwfbh/20260807/30323503.html",
+      "name": "建设国内外重要文化旅游目的地、国际知名旅游热点门户城市！太原文旅奋力书写“十五五”发展新篇章"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/taiyuan-tourism/festivals-events.jsonld",
+      "name": "Taiyuan Festivals and Performing Arts Events"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "identifier": "howto:en:transport:traffic-violation",
+  "name": "Handling Traffic Violations in Shenzhen",
+  "description": "To handle traffic violations of a motor vehicle in Shenzhen, you can first check violation and demerit-point records online, then handle electronic-monitoring violations and pay fines online via \"Traffic Management 12123\", or go to a vehicle administration office or a traffic police brigade counter for matters that must be handled in person.",
+  "inLanguage": "en",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Check violation records: use the \"Motor Vehicle Traffic Violation Query\" of the \"Online Shenzhen Traffic Police\" (szjj.sz.gov.cn; host: Traffic Management Bureau of the Shenzhen Municipal Public Security Bureau), or the \"Motor Vehicle Violation / Driving Licence Demerit-Point Query\" of the Guangdong Provincial Internet Traffic Safety Comprehensive Service Management Platform (gd.122.gov.cn), to check records and demerit points."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Handle and pay online: log in to \"Traffic Management 12123\" (gd.122.gov.cn or its app) and use \"Violation Handling Services · Electronic Monitoring Violation Handling\" to handle electronic-monitoring violations online and pay fines; business handling on this platform requires user registration and login."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Handle in person: for matters that must be handled on site, bring your ID card, vehicle licence and driving licence to a vehicle administration office counter in Shenzhen or the violation-handling counter of the traffic police brigade in the relevant district (for example, \"status recalculation\" of a vehicle or driving licence)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Consult about traffic violation business: call the \"Shenzhen Traffic Police\" hotline 0755-83333333."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "ID card"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Vehicle licence"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Driving licence"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "\"Traffic Management 12123\" / Online Shenzhen Traffic Police"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Online payment channel"
+    }
+  ],
+  "totalTime": "Not specified in the official source; please refer to the latest information from the processing authority.",
+  "estimatedCost": "Not specified in the official source; please refer to the latest information from the processing authority.",
+  "source": "https://szjj.sz.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://szjj.sz.gov.cn/",
+  "documentTitle": "Online Shenzhen Traffic Police",
+  "documentTitleEn": "Online Shenzhen Traffic Police",
+  "alternateName": "网上深圳交警",
+  "documentIssuers": [
+    "Traffic Management Bureau of the Shenzhen Municipal Public Security Bureau"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Traffic Management Bureau of the Shenzhen Municipal Public Security Bureau (\"Online Shenzhen Traffic Police\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nSelf-translation (machine translation); unofficial compilation; refer to the original official document.",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. Companion source: the Guangdong Provincial Public Security Department Traffic Management Bureau Internet Traffic Safety Comprehensive Service Management Platform (the web version of \"交管12123\"), https://gd.122.gov.cn/, which provides \"electronic-monitoring violation handling, public disclosure of serious traffic violations, and motor-vehicle violation / driving-licence demerit-point queries\"; business handling requires login.",
+    "Demerit-point cycle rule: where a motor-vehicle driver's accumulated demerit points are fewer than 12 at the end of a scoring cycle, the points of that cycle are cleared; where the accumulated points are fewer than 12 but a fine is overdue, the demerit-point value of the violation whose fine is unpaid is carried over to the next scoring cycle (per the \"Online Shenzhen Traffic Police\" Business Knowledge Base · Traffic Violations).",
+    "\"Status recalculation\" handling (original answer in the Business Knowledge Base): bring your ID card, vehicle licence and driving licence to a vehicle administration office counter in Shenzhen or the violation-handling counter of the traffic police brigade in the relevant district; or call the \"Shenzhen Traffic Police\" hotline 0755-83333333.",
+    "This record compiles a general handling path; the specific fine and demerit-point standards for particular violations are governed by the current regulations, including the Regulations of the Shenzhen Special Economic Zone on Penalties for Road Traffic Violations and the Measures for the Administration of Demerit Points for Road Traffic Violations."
+  ],
+  "datePublishedBasis": "not-stated"
+}

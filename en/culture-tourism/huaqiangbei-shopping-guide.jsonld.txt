@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:culture-tourism:huaqiangbei-shopping-guide",
+  "name": "Score a bargain: Your Huaqiangbei quick guide",
+  "alternateName": "华强北购物指南：中国电子第一街淘货攻略",
+  "description": "Known as “China’s No. 1 Electronics Street,” Huaqiangbei is the world’s largest distribution hub for electronic products. What began as an industrial zone in the 1980s has evolved into a comprehensive electronics market and a definitive window into China’s tech industry. This guide covers eight major markets (electronic components and computers,mobile accessories,second-hand cameras,3C accessories,phone cases,cosmetics,phone wholesale and second-hand iPhones).",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "SEG Electronics World",
+      "description": "A paradise for tech lovers; specializes in electronic components and computers. The first floor features high-tech components like capacitors, resistors, chips and sensors. Floors 4–6 house major computer brands, accessories and repair services — perfect for testing models before buying."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "SEG Communications Market",
+      "description": "A haven for mobile accessories, popular for its wide selection of chargers, power banks and speakers. While prices can be steep, the upper floors (2–3F) are a major source for screen protectors, offering quick application and single-digit prices."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Xiandaizhichuang Building",
+      "description": "The go-to spot for second-hand digital cameras — from professional SLRs to compact point-and-shoots. It’s a treasure trove for trendy CCD cameras, allowing you to test different models and haggle for a great price."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Longsheng Accessories City",
+      "description": "For the best deals on data cables, chargers and other 3C accessories, this wholesale market is unbeatable. Many vendors offer retail, and you can snag Apple Watch bands and earphones for single digits. It’s also a great place to find affordable hair dryers, including Dyson styles."
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Huitong Communication Building",
+      "description": "As the source for 90% of the country’s phone cases, this is a wonderland of styles — from minimalist to cartoon, silicone to rugged metal — many under 10 yuan (US$1.45). You’ll also find matching stands and straps to complete your look."
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Mingtong Cosmetics Building",
+      "description": "Split into Zone A (bustling, older) and Zone B (newer, quieter), most stalls here sell retail. However, do your homework beforehand — vendors don’t offer samples or detailed consultations, making authenticity a challenge for the unprepared."
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Yuanwang Digital Mall",
+      "description": "One of China’s largest mobile phone wholesale markets. For the best deals, head to the stalls on the 3rd floor and above, where you can often get wholesale prices even for a single unit. The 2nd-floor AI Robot Life Pavilion offers hands-on trials of robots, VR gear and 3D printers at great prices."
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Feiyang Times Building",
+      "description": "The country’s largest second-hand iPhone hub. The 3rd floor is a goldmine for everything from backup phones to vintage models for photography — all at bargain prices. The first floor offers trendy accessories, while the second provides repair services."
+    }
+  ],
+  "source": "https://www.amazingshenzhen.com.cn/content/2026-04/17/content_32019043.htm",
+  "datePublished": "2026-04-17",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished source",
+      "value": "Stated on the source page: 2026-04-17 (https://www.amazingshenzhen.com.cn/content/2026-04/17/content_32019043.htm)"
+    }
+  ],
+  "sourceEn": "https://www.amazingshenzhen.com.cn/content/2026-04/17/content_32019043.htm",
+  "sourceType": "official",
+  "documentTitle": "Score a bargain: Your Huaqiangbei quick guide",
+  "documentTitleEn": "Score a bargain: Your Huaqiangbei quick guide",
+  "documentIssuers": [
+    "Shenzhen Daily",
+    "Amazing Shenzhen (eyeshenzhen.com English portal)"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Daily; Amazing Shenzhen (eyeshenzhen.com English portal) (\"Score a bargain: Your Huaqiangbei quick guide\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original source.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Aggregate index; specific content is governed by each entity.",
+    "Site structure: eyeshenzhen.com (English portal) ↔ www.amazingshenzhen.com.cn (content host, operated by Shenzhen Daily). The source page states “From: Shenzhen Daily”; its section is Work & Life > Shopping (node_400941).",
+    "Golden rules (verbatim): Compare prices before buying and always keep your receipts.",
+    "Quick tips (verbatim): ▪ Do your homework — know the market price, specs and user reviews of your target product to avoid being misled. ▪ Choose vendors with proper certifications, licenses and after-sales service. ▪ Inspect packaging, manuals and warranty cards for clarity or printing issues; check devices for scratches, and verify model and activation status through the system. ▪ When buying a phone, don’t just check the exterior — ask the seller to test the screen, camera and motherboard for signs of tampering or refurbishing. ▪ Haggling is common, and comparing prices across stalls can score you a better deal. ▪ Always keep your receipt or invoice — it’s your proof for returns or quality disputes.",
+    "Getting there (verbatim): Metro — Line 2 or 7 to Huangqiang North Station (华强北站), Exit D1.",
+    "Spelling note: the source page spells the place name “Huangqiang North”, which differs from the official standard spelling “Huaqiang North”; this entry reproduces the source page verbatim, and this note is added for reference (the official English name is Huaqiang North; the metro station is Huaqiang North Station).",
+    "Source publish time: 2026-04-17 16:07:33 (verbatim).",
+    "sourceType = official-portal: eyeshenzhen.com is the official English portal guided by the Publicity Department of the CPC Shenzhen Municipal Committee and operated by Shenzhen Daily; not .gov.cn, collected under the apec2026.cn-style exception rule."
+  ],
+  "isBasedOn": "https://www.amazingshenzhen.com.cn/content/2026-04/17/content_32019043.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.amazingshenzhen.com.cn/content/2026-04/17/content_32019043.htm",
+      "name": "Score a bargain: Your Huaqiangbei quick guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/huaqiangbei-shopping-guide.jsonld",
+      "name": "Score a bargain: Your Huaqiangbei quick guide"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

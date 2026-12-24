@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:haikou-profile:geography-transport",
+  "name": "Geography and Transport",
+  "alternateName": "地理与交通",
+  "description": "The Haikou portal discloses that the plan consists of 9 chapters and 32 sections, deploying key tasks around the overall positioning as the core carrier of deep-sea industry for the Hainan Free Trade Port; it builds a 5+3+2 modern marine industrial system, accelerating five leading industries including marine services, oil and gas, marine tourism, deep-sea high-end equipment manufacturing and marine fisheries, and strengthening two strategic guarantees: the South China Sea resource development service base and the maritime rescue base.",
+  "text": [
+    "Part Two, Main Contents: the plan consists of 9 chapters and 32 sections and, around the overall positioning as the core carrier of deep-sea industry for the Hainan Free Trade Port, deploys the following key tasks.",
+    "Build a 5+3+2 modern marine industrial system: accelerate five leading industries—marine modern services, marine oil and gas, marine tourism, deep-sea high-end equipment manufacturing and marine fisheries; accelerate three future industries including marine biological manufacturing, AI marine large models and embodied-intelligence marine applications; and strengthen two strategic guarantees—the South China Sea resource development service support base and the maritime rescue base."
+  ],
+  "datePublished": "2026-06-08",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.haikou.gov.cn/zfdt/xwfbhold/202606/t1530891.shtml",
+  "sourceEn": "https://www.haikou.gov.cn/zfdt/xwfbhold/202606/t1530891.shtml",
+  "isBasedOn": "https://www.haikou.gov.cn/zfdt/xwfbhold/202606/t1530891.shtml",
+  "documentTitle": "海南自贸港投资大会报道",
+  "documentTitleEn": "Report on the Hainan Free Trade Port Investment Conference",
+  "documentIssuers": [
+    "海口市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：海口市人民政府（《海南自贸港投资大会报道》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.haikou.gov.cn/zfdt/xwfbhold/202606/t1530891.shtml",
+      "name": "海南自贸港投资大会报道"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/haikou-profile/geography-transport.jsonld",
+      "name": "Geography and Transport"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

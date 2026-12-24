@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:card-air-three-gorges",
+  "name": "Airborne Three Gorges, Capital of Wind and Solar Power",
+  "alternateName": "空中三峡、风光之都",
+  "description": "Ulanqab is very rich in wind and solar resources: the equivalent annual utilisation hours of wind power are 3,000-3,600 hours and those of photovoltaic power 1,500-1,800 hours; China's first hydrogen transport pipeline, the \"Ulanqab-Beijing\" line, is included in the national plan.",
+  "text": [
+    "Ulanqab is very rich in wind and solar resources: the equivalent annual utilisation hours of wind power are 3,000-3,600 hours and those of photovoltaic power 1,500-1,800 hours; China's first hydrogen transport pipeline, the \"Ulanqab-Beijing\" line, is included in the national plan, and with an installed new energy capacity of 20.28 million kilowatts, 67% of total installed capacity, it is known as the \"Airborne Three Gorges, Capital of Wind and Solar Power\".",
+    "Ulanqab's effective wind field covers 6,828 square kilometres, with a technically exploitable capacity of 68 million kilowatts, accounting for one third of Inner Mongolia's and one tenth of the country's total respectively."
+  ],
+  "datePublished": "2021-11-03",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/csmp/67395.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/67395.html",
+  "documentTitle": "空中三峡、风光之都",
+  "documentTitleEn": "Airborne Three Gorges, Capital of Wind and Solar Power",
+  "documentIssuers": [
+    "People's Government of Ulanqab City"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: People's Government of Ulanqab City (\"空中三峡、风光之都\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/67395.html"
+}

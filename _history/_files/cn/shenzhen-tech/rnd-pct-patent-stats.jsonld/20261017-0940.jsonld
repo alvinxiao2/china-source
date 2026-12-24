@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-tech:rnd-pct-patent-stats",
+  "name": "深圳全社会研发投入、研发强度、PCT与专利统计（“十四五”）",
+  "description": "“十四五”期间深圳科技创新核心统计（逐字）：全社会研发投入从2020年的1510.8亿元增长至2024年的2453.1亿元、年均增长12.9%、总量居全国城市第二位；研发投入强度达6.67%、跃居全国城市首位；企业研发投入占比保持在93%以上、总量长期稳居全国第一位；PCT国际专利申请量连续22年居全国城市第一；",
+  "text": [
+    "全社会研发投入从2020年的1510.8亿元增长至2024年的2453.1亿元、年均增长达12.9%、总量居全国城市第二位，研发投入强度达6.67%、跃居全国城市首位，其中：企业研发投入占比保持在93%以上、总量长期稳居全国第一位。",
+    "PCT国际专利申请量连续22年居全国城市第一。研究与试验发展人员全时当量达47.4万人年、居全国城市首位。",
+    "深圳—香港—广州创新集群在《全球创新指数》最新排名中跃居首位。",
+    "刚才覃伟中市长向大家介绍了2024年深圳全社会研发投入2453.1亿元，占全省研发投入总量的48%，总量保持全国城市第二；研发投入占GDP比重提升至6.67%，强度跃升全国大中城市第一位。",
+    "PCT国际专利申请量连续22年、国内专利授权量连续7年居全国首位。",
+    "2024年，深圳全社会研发投入达2453.1亿元，占GDP比重达6.67%，总量保持全国第二。企业研发投入占比高达93.5%，形成了“企业主导、政府引导、社会参与”的多元投入格局。"
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "全社会研发投入（2020年）",
+      "value": "1510.8亿元"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "全社会研发投入（2024年）",
+      "value": "2453.1亿元"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "全社会研发投入年均增长",
+      "value": "12.9%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "研发投入强度（2024年）",
+      "value": "6.67%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "企业研发投入占比",
+      "value": "93%以上（另载93.5%）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "PCT国际专利申请量",
+      "value": "连续22年居全国城市第一"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "国内专利授权量",
+      "value": "连续7年居全国首位"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "R&D人员全时当量",
+      "value": "47.4万人年（居全国城市首位）"
+    }
+  ],
+  "source": "https://www.sz.gov.cn/cn/xxgk/xwfyr/xwtg/content/post_12557595.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/xwfyr/xwtg/content/post_12557595.html",
+  "documentTitle": "“‘十四五’广东成就”深圳专场新闻发布会实录",
+  "documentTitleEn": "Transcript of the Shenzhen Session Press Conference on 'Guangdong's Achievements in the 14th Five-Year Plan Period'",
+  "documentIssuers": [
+    "深圳市人民政府",
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府、深圳市科技创新局（《“‘十四五’广东成就”深圳专场新闻发布会实录》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "三条合一：主引“‘十四五’广东成就”深圳专场新闻发布会实录（https://www.sz.gov.cn/cn/xxgk/xwfyr/xwtg/content/post_12557595.html，发布会时间 2025年12月18日，地点 广东省人民政府新闻办公室）。附：逐“第一”而行 向高质量迈进（https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12640489.html，信息提供日期 2026-02-10）；从应用创新迈向源头突破 深圳上市公司上半年研发投入破千亿（https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_12988829.html，信息提供日期 2026-09-18）。",
+    "政府间互证：深圳市发展和改革委员会转发《从连续四年全国“双第一”看深圳工业发展韧性与活力》（https://fgw.sz.gov.cn/ztzl/qtztzl/szscjmyjjfzzhfwpt/xwzl/content/post_12656460.html，发布时间 2026-02-12），载有研发投入强度6.67%、企业研发投入占全社会比重保持在93%以上等表述。",
+    "口径差异（照源页保留，不合并）：企业研发投入占比在发布会实录中为“93%以上”，在上市公司报道中为“93.5%”；国内专利授权连续年数照发布会实录张林表述记为“连续7年”。",
+    "深圳市科技创新局网站“数据发布”“数据解读”栏均仅见技术合同/技术交易简报，未见研发投入/专利统计专页；市统计局（tjj.sz.gov.cn）本批未核实。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/cn/xxgk/xwfyr/xwtg/content/post_12557595.html",
+  "datePublishedBasis": "not-stated"
+}

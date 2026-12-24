@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-profile:economic-development-data",
+  "name": "Shenzhen's Development Miracle in Statistics",
+  "description": "Over the 45 years,Shenzhen's gross domestic product (GDP) rose from 270 million yuan in 1980 to 3,680.187 billion yuan in 2024,an average annual growth of 18.8% at constant prices,ranking third among mainland Chinese cities. Over the same period,the gross output value of industrial enterprises above designated size rose from 84 million yuan in 1980 to 5,406.445 billion yuan in 2024.",
+  "text": [
+    "Over the 45 years, Shenzhen's gross domestic product rose from 270 million yuan in 1980 to 3,680.187 billion yuan in 2024, an average annual growth of 18.8% at constant prices, ranking third among mainland Chinese cities.",
+    "Over the 45 years, the gross output value of industrial enterprises above designated size rose from 84 million yuan in 1980 to 5,406.445 billion yuan in 2024, an average annual growth of 26.4% on a comparable basis; the industrial added value on a full-caliber basis was 1,240.913 billion yuan in 2024. Both indicators rank first among mainland cities."
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "GDP (1980)",
+      "value": "270 million yuan"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "GDP (2024)",
+      "value": "3,680.187 billion yuan"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Average annual GDP growth",
+      "value": "18.8% (at constant prices)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Gross industrial output above designated size (1980)",
+      "value": "84 million yuan"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Gross industrial output above designated size (2024)",
+      "value": "5,406.445 billion yuan"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Average annual growth of the above",
+      "value": "26.4% (on a comparable basis)"
+    }
+  ],
+  "datePublished": "2025-08-21",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "source": "https://tjj.sz.gov.cn/gkmlpt/content/12/12340/mpost_12340499.html",
+  "sourceEn": "https://tjj.sz.gov.cn/gkmlpt/content/12/12340/mpost_12340499.html",
+  "documentTitle": "Shenzhen's Development Miracle in Statistics",
+  "documentTitleEn": "Shenzhen's Development Miracle in Statistics",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Statistics"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Statistics (\"Shenzhen's Development Miracle in Statistics\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://tjj.sz.gov.cn/gkmlpt/content/12/12340/mpost_12340499.html"
+}

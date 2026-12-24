@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:lhasa-foreigner-life:income-tax",
+  "name": "Self-reporting of Identity Information by Natural Persons",
+  "alternateName": "自然人自主报告身份信息",
+  "description": "Chinese citizens, overseas Chinese, foreign nationals and residents of the Hong Kong, Macao and Taiwan regions who pay tax in the name of a natural person may report their identity information to the tax authority on their own. Foreign nationals who hold a post or are employed shall submit 1 copy of the duplicate of the appointment certificate or appointment proof. The matter may be handled at a tax service hall (premises) or through the Natural Person Electronic Tax Bureau; the specific location may be enquired about in the \"Taxpayer Services\" column of the website of the State Taxation Administration Tibet Autonomous Region Tax Bureau. The handling authority is the competent tax authority, no fee is charged, the matter is completed immediately, and the contact telephone number may be enquired about in the \"Taxpayer Services\" column of that website. Taxpayers are responsible for the authenticity and legality of the materials submitted.",
+  "text": [
+    "Chinese citizens, overseas Chinese, foreign nationals and residents of the Hong Kong, Macao and Taiwan regions who pay tax in the name of a natural person may report their identity information to the tax authority on their own.",
+    "Foreign nationals who hold a post or are employed: 1 copy of the duplicate of the appointment certificate or appointment proof.",
+    "[Place of handling] This may be handled at a tax service hall (premises) or through the Natural Person Electronic Tax Bureau; the specific location may be enquired about in the \"Taxpayer Services\" column of the website of the State Taxation Administration Tibet Autonomous Region Tax Bureau.",
+    "1 copy. [Place of handling] This may be handled at a tax service hall (premises) or through the Natural Person Electronic Tax Bureau; the specific location may be enquired about in the \"Taxpayer Services\" column of the website of the State Taxation Administration Tibet Autonomous Region Tax Bureau. [Handling authority] The competent tax authority. [Fee standard] No fee. [Handling time] Completed immediately. [Contact telephone] The contact telephone number made public by the competent tax authority may be enquired about in the \"Taxpayer Services\" column of the website of the State Taxation Administration Tibet Autonomous Region Tax Bureau. [Handling procedure] [Taxpayer notes] 1. Taxpayers are responsible for the authenticity and legality of the materials submitted."
+  ],
+  "datePublished": "2022-06-09",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://xizang.chinatax.gov.cn/art/2022/6/9/art_5371_412933.html",
+  "sourceEn": "https://xizang.chinatax.gov.cn/art/2022/6/9/art_5371_412933.html",
+  "isBasedOn": "https://xizang.chinatax.gov.cn/art/2022/6/9/art_5371_412933.html",
+  "documentTitle": "国家税务总局西藏自治区税务局 信息报告 1.1.6—006 自然人自主报告身份信息",
+  "documentTitleEn": "State Taxation Administration Tibet Autonomous Region Tax Bureau — Information Reporting 1.1.6–006: Self-reporting of Identity Information by Natural Persons",
+  "documentIssuers": [
+    "国家税务总局西藏自治区税务局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：国家税务总局西藏自治区税务局（《国家税务总局西藏自治区税务局 信息报告 1.1.6—006 自然人自主报告身份信息》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "国家税务总局西藏自治区税务局办税指南，面向外籍人员身份信息报告，含办理材料、地点、机构、时限与联系电话。该页未列居民/非居民判定与183天汇算规则，未跨页补写。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://xizang.chinatax.gov.cn/art/2022/6/9/art_5371_412933.html",
+      "name": "国家税务总局西藏自治区税务局 信息报告 1.1.6—006 自然人自主报告身份信息"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-foreigner-life/income-tax.jsonld",
+      "name": "Self-reporting of Identity Information by Natural Persons"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "verificationStatus": "unverified",
+  "translationType": "machine"
+}

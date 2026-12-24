@@ -1,0 +1,124 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "inLanguage": "en",
+  "identifier": "newsarticle:en:wulanchabu-events:2026-10-16-ulanqab-inspection",
+  "name": "Xi Jinping Inspects Ulanqab, Inner Mongolia",
+  "alternateName": "习近平在内蒙古乌兰察布考察",
+  "description": "On October 16, 2026, Xi Jinping, General Secretary of the CPC Central Committee, President of the People's Republic of China and Chairman of the Central Military Commission, inspected Ulanqab City in the Inner Mongolia Autonomous Region. He stressed that green development is an intrinsic part of high-quality development, that high-quality development must be coordinated with high-level protection, that the integrated protection and systematic management of mountains, rivers, forests, farmlands, lakes, grasslands and deserts must be upheld, and that carbon reduction, pollution reduction, green expansion and growth must be advanced in a coordinated way, unswervingly following a path of ecological priority and green development.",
+  "text": [
+    "Xi Jinping visited the Huangqi Lake Nature Reserve, where he was briefed on Inner Mongolia's efforts to strengthen ecological and environmental protection and on local progress in the comprehensive environmental management of Huangqi Lake and the restoration of its ecosystem. He stressed that the key to wetland protection lies in preserving the original ecology, that nature must be respected, followed and protected, that the Wetland Protection Law must be fully implemented and the red line for ecological protection strictly observed. For degraded wetland ecosystems, natural restoration should be the main approach, supplemented by artificial intervention, and restoration should be carried out in a scientific and reasonable manner.",
+    "Xi Jinping then went to the Chahar High-Tech Development Zone, where at the exhibition hall he learned about Inner Mongolia's progress in advancing the construction of a hub node of the \"East Data, West Computing\" project and in developing the green computing power industry. He pointed out that implementing the \"East Data, West Computing\" project and building a nationally integrated computing power network is an important arrangement of the CPC Central Committee, and that scientific planning, factor support and security safeguards must be strengthened to ensure that completed projects operate efficiently.",
+    "He stressed that the computing power network is one of the \"six networks\" planned and built by the state, and that the computing power industry is at a stage of accelerated development with broad prospects. He expressed the hope that everyone would earnestly implement the requirements of efficiency, greenness and safety, pay attention to the \"coordination of computing and electricity\" and the \"coordination of computing and water\", and do a good job in the construction and operation of computing center projects.",
+    "On the morning of 16 October, accompanied by Inner Mongolia Party Secretary Wang Weizhong and Chairman Bao Gang, Xi travelled to Ulanqab for inspection and research.",
+    "Huangqihai in Chahar Right Front Banner is an inland closed lake that came close to drying up under climate stress; years of integrated treatment have gradually restored and expanded its water area.",
+    "At the reserve Xi heard reports on ecological protection and on local integrated treatment and ecosystem restoration, and inspected the shoreline, mudflats and roosting birds.",
+    "Wetland requirements: respect, accommodate and protect nature; fully implement the Wetland Protection Law; hold the ecological red line; improve ecosystem quality and stability and safeguard biodiversity; prefer natural recovery with supplementary human intervention for degraded wetlands.",
+    "Xi then visited the Chahar High-Tech Development Zone, where he reviewed Inner Mongolia's East-Data-West-Computing hub and green computing industry.",
+    "Computing requirements: strengthen planning, factor support and security; keep completed projects efficient and later phases on schedule; extend the industrial chain and integrate the digital and real economies; coordinate compute with electricity and water.",
+    "Xi also viewed local agricultural and livestock products, learning about varieties and quality, and encouraged better production-marketing linkages to raise rural incomes.",
+    "En route he stressed that regions should build on their own conditions and comparative advantages for high-quality development; He Lifeng and central departments accompanied the visit."
+  ],
+  "about": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/chahar-hitech-zone.jsonld"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/east-data-west-computing-hub.jsonld"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/06-wulanchabu-computing.jsonld"
+    }
+  ],
+  "source": "http://china.chinadaily.com.cn/a/202610/16/WS6ad1fc86e4b09a165c78fc3b.html",
+  "scheme": "http-only",
+  "datePublished": "2026-10-16",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2027-04-16",
+  "reviewIntervalDays": 180,
+  "documentTitle": "习近平在内蒙古乌兰察布考察",
+  "documentTitleEn": "Xi Jinping Inspects Ulanqab, Inner Mongolia",
+  "documentIssuers": [
+    "新华社"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：新华社（《习近平在内蒙古乌兰察布考察》，http://china.chinadaily.com.cn/a/202610/16/WS6ad1fc86e4b09a165c78fc3b.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "http://china.chinadaily.com.cn/a/202610/16/WS6ad1fc86e4b09a165c78fc3b.html",
+  "evidence": [
+    {
+      "fact": "黄旗海为内陆封闭式湖泊、一度濒临干涸",
+      "anchor": "是一个内陆封闭式湖泊，受气候等影响一度濒临干涸"
+    },
+    {
+      "fact": "察看水岸滩涂生态、栖息鸟类",
+      "anchor": "实地察看水岸滩涂生态、栖息鸟类等"
+    },
+    {
+      "fact": "全面实施湿地保护法、严守生态保护红线",
+      "anchor": "全面实施湿地保护法，严守生态保护红线"
+    },
+    {
+      "fact": "察哈尔高新技术开发区了解东数西算",
+      "anchor": "前往察哈尔高新技术开发区"
+    },
+    {
+      "fact": "算力网是“六张网”之一",
+      "anchor": "算力网是国家规划建设的“六张网”之一"
+    },
+    {
+      "fact": "察看特色农牧产品展示",
+      "anchor": "习近平还察看了当地特色农牧产品展示"
+    }
+  ],
+  "notes": [
+    "自译（原报道为中文稿，无官方英文版）",
+    "本件为事件层首批条目，仅摘录官方报道要点，不含评论。",
+    "本件与 2026-10-16-green-computing-instruction 同源（同一篇通稿）：本件为考察全景，绿色算力/“东数西算”细节见该件。"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "newsarticle:en:wulanchabu-events:2026-10-16-green-computing-instruction"
+    }
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "Ulanqab",
+    "East Data West Computing",
+    "green computing power",
+    "Chahar High-Tech Development Zone",
+    "Huangqi Lake",
+    "ecological protection"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://china.chinadaily.com.cn/a/202610/16/WS6ad1fc86e4b09a165c78fc3b.html",
+      "name": "习近平在内蒙古乌兰察布考察"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-events/2026-10-16-ulanqab-inspection.jsonld",
+      "name": "Xi Jinping Inspects Ulanqab, Inner Mongolia"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-emergency:meteorological-warning-class-suspension-guide",
+  "name": "Shenzhen Guide on Class Suspension under Meteorological Disaster Warning Signals",
+  "description": "The \"Shenzhen Guide on Class Suspension under Meteorological Disaster Warning Signals\" issued by the Shenzhen Meteorological Bureau (Observatory). The guide lists the class-suspension and defence arrangements when high-level warning signals take effect,covering five categories:the typhoon yellow warning signal,the typhoon orange warning signal,the typhoon red warning signal.",
+  "source": "https://weather.sz.gov.cn/qixiangfuwu/yujingfuwu/tingkezhiyin/content/post_9572122.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://weather.sz.gov.cn/qixiangfuwu/yujingfuwu/tingkezhiyin/content/post_9572122.html",
+  "documentTitle": "深圳市气象灾害预警信号停课指引",
+  "documentTitleEn": "Shenzhen Guide on Class Suspension under Meteorological Disaster Warning Signals",
+  "documentIssuers": [
+    "Shenzhen Meteorological Bureau (Observatory)"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Meteorological Bureau (Observatory) (\"Shenzhen Guide on Class Suspension under Meteorological Disaster Warning Signals\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Source: Shenzhen Meteorological Bureau; updated on 2022-02-14.",
+    "The guide lists the meaning and defence measures of warning signals level by level; the description cites the meaning of two of the signals and summarizes the class-suspension arrangements, adding nothing beyond the source page."
+  ],
+  "isBasedOn": "https://weather.sz.gov.cn/qixiangfuwu/yujingfuwu/tingkezhiyin/content/post_9572122.html",
+  "datePublishedBasis": "not-stated"
+}

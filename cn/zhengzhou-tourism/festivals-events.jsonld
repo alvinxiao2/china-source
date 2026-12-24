@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:zhengzhou-tourism:festivals-events",
+  "name": "节庆活动",
+  "alternateName": "Festivals and Events",
+  "description": "郑州市举行《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会，2026培育钻石产业大会同期举办。位于二砂文创园的推广中心将在大会上完成20余家产业链头部品牌入驻签约；河南省中原珠宝创新研究院承担标准制定、实验室建设、产业联盟组建、品牌培育等任务，体现产业发布与会展交流活动密集开展。",
+  "text": [
+    "今天，我们在这里举行《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会，与各位共同见证郑州培育钻石产业发展的又一要事、大事。",
+    "位于郑州时尚核心区二砂文创园，占地6300平米，是落实三年行动方案及建设培育钻石之都的核心承载平台，推广中心将在本次大会上集中完成20余家产业链头部品牌入驻签约，补齐产业公共推广与交易服务短板，助力郑州把产能优势转化为品牌优势、市场交易优势。"
+  ],
+  "datePublished": "2026-11-13",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+  "sourceEn": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+  "isBasedOn": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+  "documentTitle": "《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会",
+  "documentTitleEn": "Press Conference on the Zhengzhou Action Plan for High-Quality Development of the Cultivated Diamond Industry (2026-2028)",
+  "documentIssuers": [
+    "郑州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：郑州市人民政府（《《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.zhengzhou.gov.cn/conference3/10348845.jhtml",
+      "name": "《郑州市培育钻石产业高质量发展行动方案（2026—2028年）》新闻发布会"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/zhengzhou-tourism/festivals-events.jsonld",
+      "name": "节庆活动"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

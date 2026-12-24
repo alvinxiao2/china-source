@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:lg-government-services",
+  "name": "龙岗区政务服务",
+  "alternateName": "Longgang Government Services",
+  "description": "龙岗区政府门户网站「政务服务」频道是面向个人和企业的办事总入口。重点办理服务含学位申请、户口办理、保障性住房申请、救助资助。按「人生事件」分类：幼有所长（国（境）内出生登记、国内收养登记、港澳台地区出生登记）；住有所居（抵押权登记（首次登记）、商品房买卖合同备案、房屋租赁登记备案）；",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市龙岗区人民政府办公室",
+    "telephone": "0755-12345"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "重点办理服务",
+      "value": "学位申请、户口办理、保障性住房申请、救助资助"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "人生事件分类",
+      "value": "幼有所长、住有所居、业有所成、行有所载、婚有所系、老有所依"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "企业全流程",
+      "value": "企业开办、准入经营、用工招聘、企业经营、企业变更、企业注销"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "主题服务",
+      "value": "教育、安全生产、社保医保、城市管理、医疗、证件办理、就业、科技创业、招商引资、港澳专题"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "咨询投诉电话",
+      "value": "0755-12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "主办单位",
+      "value": "深圳市龙岗区人民政府办公室"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "承办单位",
+      "value": "深圳市龙岗区政务服务和数据管理局"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "网站标识码",
+      "value": "4403070005"
+    }
+  ],
+  "url": "https://www.lg.gov.cn/zwfw/index.html",
+  "source": "https://www.lg.gov.cn/zwfw/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.lg.gov.cn/zwfw/index.html",
+  "documentTitle": "政务服务-龙岗政府在线",
+  "documentTitleEn": "Government Services - Longgang Government Online",
+  "documentIssuers": [
+    "深圳市龙岗区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市龙岗区人民政府办公室（《政务服务-龙岗政府在线》 https://www.lg.gov.cn/zwfw/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "重点办理服务、「人生事件」分类、企业全流程、主题服务取自龙岗区政府门户网站「政务服务」频道首页，逐字转写。",
+    "咨询投诉电话、主办/承办单位、网站标识码取自同页页脚。"
+  ],
+  "isBasedOn": "https://www.lg.gov.cn/zwfw/index.html",
+  "datePublishedBasis": "not-stated"
+}

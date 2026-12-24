@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-immigration:shenzhen-immigration-profile",
+  "name": "Exit-Entry Administration of the Shenzhen Municipal Public Security Bureau - Institution and Host Domains",
+  "description": "Shenzhen has **no standalone exit-entry administration domain** (crj.szga.gov.cn and szga.gov.cn have no DNS records and do not exist).Shenzhen exit-entry business is hosted on two live sites: the Shenzhen Municipal Public Security Bureau portal ga.sz.gov.cn (government services / exit-entry knowledge base / policies and regulations) and the Shenzhen Police Livelihood Policing Platform msjw.ga.sz.gov.cn (online appointment / foreigner service hall).",
+  "text": [
+    "Host domains: ga.sz.gov.cn (Shenzhen PSB portal, homepage titled \"Shenzhen Municipal Public Security Bureau\"); msjw.ga.sz.gov.cn (Shenzhen Police Livelihood Policing Platform, titled \"Shenzhen Municipal Public Security Bureau\").",
+    "The Livelihood Policing Platform homepage offers entrances for \"Personal Services / Corporate Services / Bureau Chief's Mailbox\" plus \"Hong Kong, Macao and Taiwan Residents' Services\" and \"FOREIGNER\", and lists items such as \"Exit-Entry (Shenzhen hukou)\", \"Exit-Entry (non-Shenzhen hukou)\", \"Electronic Border Management Area Pass\", \"Residence Permit Application\" and \"Residence Registration Information Service\".",
+    "Foreigner entrances (English titles on the homepage): Online Appointment for Visa Application In Shenzhen, Application for Reporting Loss of Passport, Application for Registration of New Born Child in China, and Overseas Personnel Temporary Residence Registration.",
+    "Contact directory (Public telephone numbers and addresses of Shenzhen PSB departments): Exit-Entry Administration Detachment of the Shenzhen Municipal Public Security Bureau - Shenzhen PSB Comprehensive Certificate Service Building, No. 4016 Jiefang Road, Luohu District; public telephone 0755-12367.",
+    "Recorded faithfully: Shenzhen has no standalone exit-entry administration domain (crj.szga.gov.cn does not exist); the National Immigration Administration (including Shenzhen port business) is a separate authority, whose endpoints are covered by other items in this batch."
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Authority",
+      "value": "Shenzhen Municipal Public Security Bureau (Exit-Entry Administration Detachment)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Host domains",
+      "value": "ga.sz.gov.cn (portal); msjw.ga.sz.gov.cn (Livelihood Policing Platform)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Standalone domain",
+      "value": "none (crj.szga.gov.cn does not exist per measurement)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Exit-Entry Administration Detachment address",
+      "value": "Shenzhen PSB Comprehensive Certificate Service Building, No. 4016 Jiefang Road, Luohu District"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Public telephone",
+      "value": "0755-12367"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "English version",
+      "value": "no standalone English site; some msjw column titles are bilingual"
+    }
+  ],
+  "source": "https://ga.sz.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://ga.sz.gov.cn/",
+  "documentTitle": "深圳市公安局（门户网站）",
+  "documentTitleEn": "Shenzhen Municipal Public Security Bureau (portal)",
+  "documentIssuers": [
+    "深圳市公安局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市公安局 (深圳市公安局（门户网站）)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "In this direction all reachable .gov.cn endpoints are reachable over HTTPS (no http-only found), so no scheme field is set.",
+    "This item's source is the Shenzhen PSB portal homepage https://ga.sz.gov.cn/ (200; HTTPS requires --curves prime256v1, otherwise exit code 35 bad ecpoint).",
+    "Business layering: Shenzhen exit-entry = ga.sz.gov.cn (knowledge base/policies/services) + msjw.ga.sz.gov.cn (online appointment/foreigner service hall); Shenzhen port business = nia.gov.cn (National Immigration Administration).",
+    "Recorded faithfully (not found): no standalone Shenzhen Exit-Entry Border Inspection General Station .gov.cn site was found; no dedicated Shenzhen landing page for \"port self-service channels / self-service clearance\" was found (no URL fabricated).",
+    "Login-required, noted only, not included: Shenzhen Exit-Entry Registration and Filing Management System https://gjgzryba.ga.sz.gov.cn/#/login (#/login); Guangdong residence registration/household registration appointment https://gdldrk.gdga.gd.gov.cn/ (titled \"Please open in WeChat\").",
+    "Entrances to the Electronic Border Management Area Pass and Exit-Entry (Shenzhen/non-Shenzhen hukou) items are on the Livelihood Policing Platform homepage https://msjw.ga.sz.gov.cn/ .",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "evidence": [
+    {
+      "fact": "根据广东省政府办公厅集约化工作相关部署",
+      "anchor": "根据广东省政府办公厅集约化工作相关部署，深圳市公安局门户网站已迁移至广东政府网站集约化平台（https://ga.sz.gov.cn/）。"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ga.sz.gov.cn/",
+      "name": "深圳市公安局（门户网站）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-immigration/shenzhen-immigration-profile.jsonld",
+      "name": "Exit-Entry Administration of the Shenzhen Municipal Public Security Bureau - Institution and Host Domains"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

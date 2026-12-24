@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:lhasa-tourism:festivals-events",
+  "name": "2023 Lhasa Shoton Festival",
+  "alternateName": "2023年拉萨雪顿节",
+  "description": "The 2023 Lhasa Shoton Festival is scheduled to be held in Lhasa from 16 August to 22 August 2023, with 7 main events including the opening ceremony of the festival. In accordance with Shoton Festival customs, the Buddha-unveiling ceremony at Drepung Monastery will be held from 8:00 to 14:00 on 16 August, and the ceremony at Sera Monastery will be held from 9:00 to 15:00 on 16 August. The 2023 Lhasa Shoton Festival Investment Promotion Conference and Centralised Project Signing Ceremony is planned to be held on the morning of 17 August 2023 in the Tibet Hall of the Holy Land Paradise InterContinental Hotel, with the following two main activities.",
+  "text": [
+    "The 2023 Lhasa Shoton Festival is scheduled to be held in Lhasa from 16 August to 22 August 2023.",
+    "The 2023 Lhasa Shoton Festival has 7 main events. The first is the opening ceremony of the Shoton Festival.",
+    "The seventh is the traditional Buddha-unveiling ceremony. In accordance with Shoton Festival customs, the Buddha-unveiling ceremony at Drepung Monastery will be held from 8:00 to 14:00 on 16 August, and the ceremony at Sera Monastery will be held from 9:00 to 15:00 on 16 August.",
+    "The 2023 Lhasa Shoton Festival Investment Promotion Conference and Centralised Project Signing Ceremony is planned to be held on the morning of 17 August 2023 in the Tibet Hall of the Holy Land Paradise InterContinental Hotel. Its main activities are the following two:"
+  ],
+  "datePublished": "2023-08-08",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://lasa.gov.cn/lasa/xwfbh/202308/fe6838a96a77406f8fa1930e9872a5dd.shtml",
+  "sourceEn": "https://lasa.gov.cn/lasa/xwfbh/202308/fe6838a96a77406f8fa1930e9872a5dd.shtml",
+  "isBasedOn": "https://lasa.gov.cn/lasa/xwfbh/202308/fe6838a96a77406f8fa1930e9872a5dd.shtml",
+  "documentTitle": "2023年拉萨雪顿节新闻发布会_新闻发布会_拉萨市人民政府",
+  "documentTitleEn": "2023 Lhasa Shoton Festival Press Conference — Press Conference — Lhasa Municipal People's Government",
+  "documentIssuers": [
+    "拉萨市人民政府新闻办公室"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：拉萨市人民政府新闻办公室（《2023年拉萨雪顿节新闻发布会_新闻发布会_拉萨市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "拉萨市政府新闻办雪顿节发布会，含举办日期、7 项主体活动（开幕式、招商引资签约、藏戏展演、赛马大会、藏棋表演赛、研讨会、传统展佛）及时间地点。引文中的空格为页面规范化文本原样，未改动。7项＝7项。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://lasa.gov.cn/lasa/xwfbh/202308/fe6838a96a77406f8fa1930e9872a5dd.shtml",
+      "name": "2023年拉萨雪顿节新闻发布会_新闻发布会_拉萨市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lhasa-tourism/festivals-events.jsonld",
+      "name": "2023 Lhasa Shoton Festival"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

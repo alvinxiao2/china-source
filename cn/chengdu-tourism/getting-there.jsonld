@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:chengdu-tourism:getting-there",
+  "name": "交通抵达",
+  "alternateName": "Getting to Chengdu",
+  "description": "打造国际航空门户枢纽：高质量建成成都天府国际机场，打造国际航空枢纽，实施双流国际机场扩能改造，实现天府国际机场与双流国际机场“两场一体”运营。共建轨道上的双城经济圈：科学规划干线铁路、城际铁路、都市圈市域（郊）铁路和城市轨道交通，完善多层次轨道交通网络体系。现代化多层次轨道交通网络初步建成，出渝出川四向通道基本形成，重庆、成都间1小时可达，铁路网总规模达到9000公里以上、覆盖全部20万以上人口城市；5G网络实现城镇和重点场景全覆盖。",
+  "text": [
+    "打造国际航空门户枢纽。高质量建成成都天府国际机场，打造国际航空枢纽，实施双流国际机场扩能改造，实现天府国际机场与双流国际机场“两场一体”运营。",
+    "共建轨道上的双城经济圈。科学规划干线铁路、城际铁路、都市圈市域（郊）铁路和城市轨道交通，完善多层次轨道交通网络体系。",
+    "现代化多层次轨道交通网络初步建成，出渝出川四向通道基本形成，重庆、成都间1小时可达，铁路网总规模达到9000公里以上、覆盖全部20万以上人口城市，航空枢纽地位更加凸显，长江上游航运中心和物流中心基本建成，5G网络实现城镇和重点场景全覆盖，新型基础设施水平明显提高，能源保障能力进一步增强。"
+  ],
+  "datePublished": "2021-10-21",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.gov.cn/zhengce/2021-10/21/content_5643875.htm",
+  "sourceEn": "https://www.gov.cn/zhengce/2021-10/21/content_5643875.htm",
+  "isBasedOn": "https://www.gov.cn/zhengce/2021-10/21/content_5643875.htm",
+  "documentTitle": "中共中央 国务院印发《成渝地区双城经济圈建设规划纲要》_中央文件_中国政府网",
+  "documentTitleEn": "CPC Central Committee and State Council Issue the Outline of the Plan for Building the Chengdu–Chongqing Twin-City Economic Circle — Central Documents — Chinese Government Website (中共中央 国务院印发《成渝地区双城经济圈建设规划纲要》)",
+  "documentIssuers": [
+    "中共中央",
+    "国务院"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中共中央（《中共中央 国务院印发《成渝地区双城经济圈建设规划纲要》_中央文件_中国政府网》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.gov.cn/zhengce/2021-10/21/content_5643875.htm",
+      "name": "中共中央 国务院印发《成渝地区双城经济圈建设规划纲要》_中央文件_中国政府网"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chengdu-tourism/getting-there.jsonld",
+      "name": "交通抵达"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

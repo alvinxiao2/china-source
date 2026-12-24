@@ -1,0 +1,198 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:liaoning-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Liaoning (Partial List)",
+  "description": "Massacres in Liaoning listed in the article \"Complete Record of Atrocities of the Japanese Invading Army (I): Liaoning\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 7 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Liaoning.",
+  "numberOfItems": 7,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Two Massacres on the Japanese Advance to Baotou",
+      "item": {
+        "@type": "Event",
+        "name": "Two Massacres on the Japanese Advance to Baotou",
+        "startDate": "1937年10月16日",
+        "location": {
+          "@type": "Place",
+          "name": "Saratsi County town and Gongjiban Village (now Baotou, Inner Mongolia)"
+        },
+        "description": "On 16 October 1937 Japanese troops advancing west from Guisui toward Baotou killed and burned along the way. In the morning they entered Saratsi town, searched house to house for young men and killed 70 residents in under two hours, throwing the bodies into a pond behind the Jade Emperor temple from which 47 were later recovered; in the afternoon they surrounded Gongjiban, shelled it and then hunted young men, killing 41 villagers in under an hour and setting dogs on the bodies, and that night raped and killed more than 50 young women.",
+        "casualtiesEn": "萨拉齐县城被杀70人，公积板村被杀41人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Burning of Dadongzhou",
+      "item": {
+        "@type": "Event",
+        "name": "Burning of Dadongzhou",
+        "startDate": "1932年农历八月初十",
+        "location": {
+          "@type": "Place",
+          "name": "Dadongzhou Village, Fushun County, Liaoning"
+        },
+        "description": "In summer 1932 Li Chunrun's volunteer army operated around Dadongzhou. On the eighth day of the eighth lunar month 13 Japanese cavalrymen entered the village to scout and were attacked over lunch at the village head's house by fighters from Xiaodongzhou. On the tenth day more than 500 Japanese troops surrounded Dadongzhou and burned it house by house, killing Feng Laoliu, Na Ming'en's mother, Wang Wantao's grandfather, Meng Qiang, Meng Gang, Wang De'en and others. In under a day 13 villagers were killed and more than 520 of the 520-odd houses of one hundred and thirty to one hundred and forty households burned, leaving only three.",
+        "casualtiesEn": "全村13名无辜百姓被杀，520多间房屋被烧"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Pingdingshan Massacre, Fushun",
+      "item": {
+        "@type": "Event",
+        "name": "Pingdingshan Massacre, Fushun",
+        "startDate": "1932年9月16日",
+        "location": {
+          "@type": "Place",
+          "name": "Pingdingshan Village, Fushun County, Liaoning"
+        },
+        "description": "On 15 September 1932 Li Chunrun's volunteer army attacked Fushun and the Japanese concluded that villagers around Pingdingshan had known and failed to report it. At dawn on 16 September Japanese garrison troops surrounded Pingdingshan, drove more than 3000 villagers into a hollow southwest of the village under the pretext of taking photographs, machine-gunned them and then bayoneted the survivors; the killing lasted over three hours. Next day the troops had more than 3000 bodies dragged beneath the cliff, burned with petrol and buried by blasting the cliff, and also burned Qianjinbao, killing more than 40 and burning over 1000 houses.",
+        "casualtiesEn": "3000多群众被屠杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Burning of Yujiagou, Fushun",
+      "item": {
+        "@type": "Event",
+        "name": "Burning of Yujiagou, Fushun",
+        "startDate": "1933年农历腊月十三",
+        "location": {
+          "@type": "Place",
+          "name": "Yujiagou, Qingyuan County, Liaoning"
+        },
+        "description": "On the 13th day of the twelfth lunar month 1933 the Japanese garrison from Qingyuan raided Yujiagou, burning houses from the mouth of the valley inward and destroying the homes, grain, clothing and bedding of dozens of households. Farmer Yu Zhanshui, too ill to flee, was burned alive; a woman who had given birth seven days earlier lost her baby when her house burned. The villagers were then driven to Aojiabu, where cold, hunger and disease killed more than 100 people, over 50 of them from disease alone.",
+        "casualtiesEn": "于占水被烧死；此后冻饿、疫病死亡上百人（源文未给单一总数）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Nanyingzi Massacre, Chaoyang",
+      "item": {
+        "@type": "Event",
+        "name": "Nanyingzi Massacre, Chaoyang",
+        "startDate": "1934年5月19日",
+        "location": {
+          "@type": "Place",
+          "name": "Nanyingzi Village, Chaoyang County, Liaoning"
+        },
+        "description": "In May 1934 a Japanese cavalry unit was ambushed west of Yangshan in Chaoyang County and its survivors were blocked by militia at Nanyingzi, so the Japanese concluded the village was anti-Japanese. At noon on 19 May a truckload of armed troops arrived north of Nanyingzi and, guided by aircraft, searched house to house and hunted fleeing villagers toward the western hills, killing those found with swords and bayonets. In under three hours 27 people from septuagenarians to a five-year-old were killed and more than 400 houses burned, leaving only the household of the eighty-year-old Wang San on the back street.",
+        "casualtiesEn": "杀死村民27人，烧毁民房400多间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Beipiao Coal Mine Mass Grave",
+      "item": {
+        "@type": "Event",
+        "name": "Beipiao Coal Mine Mass Grave",
+        "startDate": "1933年-1945年",
+        "location": {
+          "@type": "Place",
+          "name": "Beipiao County, Liaoning"
+        },
+        "description": "After occupying Beipiao in 1933 the Japanese set up the Manchukuo Coal Mining Company with the Guanshan, Sanbao and Taiji pits. In 13 years, using \"human-flesh mining\", they took 10518605 tons of high-grade coal; of 56530 recruited labourers 31200 were worked and tortured to death, 55.4 per cent, one death for every 337 tons of coal. More than 6500 skeletons were dug from 1700 square metres near Taiji No. 1 shaft and 240-odd from a pit of under 60 square metres; in the winter of 1943 alone more than 700 labourers' bodies were thrown into the Nanshan mass grave.",
+        "casualtiesEn": "招骗劳工56530人，折磨致死31200人，超过半数"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Bacterial Experiments at Beipiao Coal Mine",
+      "item": {
+        "@type": "Event",
+        "name": "Bacterial Experiments at Beipiao Coal Mine",
+        "startDate": "1941年冬-1942年春",
+        "location": {
+          "@type": "Place",
+          "name": "Taiji, Beipiao County, Liaoning"
+        },
+        "description": "According to the confession of Zhang Shao'en, a doctor at the Taiji hospital of the Beipiao coal mine and a Japanese agent, in the winter of 1941 and spring of 1942 he twice took part in bacterial killing experiments on healthy miners conducted by the Japanese army doctor and hospital head Sakamoto. The first, at the Jianguo dormitory in Taiji, injected 10 cc of blood from two relapsing-fever patients into four healthy miners; three or four days later they had chills and temperatures above 40°C, and on the fifth day muscle samples were taken and Sakamoto declared the experiment \"successful\". More than ten workers experimented on were killed or disabled.",
+        "casualtiesEn": "10几名工人被试验，最后致死致残"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45367.html",
+  "datePublished": "2017-02-12",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45367.html",
+  "documentTitle": "侵华日军暴行总实录（一）——辽宁",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (I): Liaoning",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "Entries follow the source's subheadings, 7 in total. The section on the Iron Ridge dog compound gives no date or total and is not made a separate entry; the section on bacterial experiments at Beipiao states that more than ten workers were killed or disabled and is included as stated.",
+    "The first section records two 1937 massacres at Saratsi and Gongjiban during the Japanese advance on Baotou, in present-day Inner Mongolia; because the source places it in the Liaoning article it is included with the present location noted.",
+    "Figures follow the source; for Pingdingshan the source says \"more than 3,000 bodies\" and the entry gives \"more than 3,000 killed\" without conversion.",
+    "Scope is Liaoning Province plus the cases the source includes, and only the 7 cases in this article. The source is a reposted survey (sourceType=media), not an official archive."
+  ],
+  "evidence": [
+    {
+      "anchor": "惨遭杀害的居民达70人"
+    },
+    {
+      "anchor": "杀害无辜村民41人"
+    },
+    {
+      "anchor": "全村13名无辜百姓被杀"
+    },
+    {
+      "anchor": "把3000多具尸体钩到山崖底下"
+    },
+    {
+      "anchor": "于占水因为有病没有爬出来，被活活烧死"
+    },
+    {
+      "anchor": "共被日军杀死27人，烧毁民房400多间"
+    },
+    {
+      "anchor": "有31200人却被日军折磨而死"
+    },
+    {
+      "anchor": "最后致死致残"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Complete Record of Atrocities of the Japanese Invading Army (I): Liaoning\" (2017-02-12)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45367.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45367.html",
+      "name": "侵华日军暴行总实录（一）——辽宁"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/liaoning-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Liaoning (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

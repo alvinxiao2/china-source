@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:guiyang-tourism:getting-there",
+  "name": "Guiyang Transport and Access",
+  "alternateName": "贵阳交通抵达",
+  "description": "Per the 2024 Guiyang Statistical Communique, Guiyang Airport operated 205 routes, up 1 from the previous year, serving 121 destinations, including 17 international and regional routes to 15 international and regional cities. Passenger throughput by all modes for the year reached 22.3134 million, up 14.6%, while cargo and mail throughput was 106,600 tonnes, up 16.7%.",
+  "text": [
+    "Guiyang Airport has 205 routes, up 1 from the previous year, with 121 destinations, an increase of 7; of these, 17 are international and regional routes, up 11, serving 15 international and regional cities, up 9.",
+    "Passenger throughput by all modes for the year was 22.3134 million, up 14.6%, while cargo and mail throughput was 106,600 tonnes, up 16.7%."
+  ],
+  "datePublished": "2025-04-01",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html",
+  "sourceEn": "https://guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html",
+  "isBasedOn": "https://guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html",
+  "documentTitle": "2024年贵阳市国民经济和社会发展统计公报（交通）",
+  "documentTitleEn": "Guiyang 2024 Statistical Communique (Transport section)",
+  "documentIssuers": [
+    "贵阳市统计局",
+    "国家统计局贵阳调查队"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：贵阳市统计局（《2024年贵阳市国民经济和社会发展统计公报（交通）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://guiyang.gov.cn/zwgk/zfxxgks/fdzdgknr/tjxx/tjgb/202504/t20250401_87326147.html",
+      "name": "2024年贵阳市国民经济和社会发展统计公报（交通）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/guiyang-tourism/getting-there.jsonld",
+      "name": "Guiyang Transport and Access"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

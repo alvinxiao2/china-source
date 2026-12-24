@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:xiongan-policy:policy-documents-portal",
+  "name": "Policy Documents",
+  "alternateName": "政策文件",
+  "description": "Public entry point for policy documents of Hebei Xiongan New Area,gathering documents of the new area and higher-level bodies in reverse chronological order. Key documents issued in 2026 include the notice of the Xiongan Reform and Development Bureau on setting central heating prices (2026-09-01),the notice on the interim measures for construction permit management (2026-06-24).；Outline of the 15th Five-Year Plan for National Economic and Social Development of Hebei Province：2026-04-29；Opinions of the General Offices of the CPC Central Committee and the State Council on Strengthening the Service and Management of New Employment Groups：2026-04-27；Measures for the Comprehensive Evaluation and Assessment of Carbon Peaking and Carbon Neutrality Issued by the General Offices of the CPC Central Committee and the State Council：2026-04-24；Opinions of the General Offices of the CPC Central Committee and the State Council on Doing a Better Job in Energy Conservation and Carbon Reduction at a Higher Level and with Higher Quality：2026-04-23；Opinions of the State Council on Promoting the Expansion and Quality Improvement of the Service Industry：2026-04-22；Several Measures on Promoting the Upgrading of Private Investment：2026-04-20；Opinions of the General Office of the State Council on Improving the Drug Price Formation Mechanism：2026-04-15；Opinions of the General Offices of the CPC Central Committee and the State Council on Accelerating the Establishment of a Long-Term Care Insurance System：2026-03-26；Regulations on the Honest Practice of Leading Personnel of State-Owned Enterprises Issued by the General Offices of the CPC Central Committee and the State Council：2026-03-23；Opinions of the General Office of the State Council on Strengthening Community-Level Firefighting Work：2026-03-23；Opinions of the General Offices of the CPC Central Committee and the State Council on the Pilot Work for Extending the Second Round of Land Contracting by Another 30 Years Upon Expiry：2026-03-19",
+  "numberOfItems": 7,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/central-heating-price-notice.jsonld",
+      "identifier": "creativework:en:xiongan-policy:central-heating-price-notice",
+      "name": "Notice of the Reform and Development Bureau of Hebei Xiongan New Area on Setting the Central Heating Price of Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-policy/central-heating-price-notice"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/construction-permit-interim-measures.jsonld",
+      "identifier": "creativework:en:xiongan-policy:construction-permit-interim-measures",
+      "name": "Notice of the Construction and Transport Management Bureau of Hebei Xiongan New Area on Issuing the Interim Measures for the Administration of Construction Permits for Construction Projects in Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-policy/construction-permit-interim-measures"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/rail-transit-safety-regulation.jsonld",
+      "identifier": "creativework:en:xiongan-policy:rail-transit-safety-regulation",
+      "name": "Regulation on the Safe Operation of the Rail Express Line of Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-policy/rail-transit-safety-regulation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/inclusive-childcare-subsidy-measures.jsonld",
+      "identifier": "creativework:en:xiongan-policy:inclusive-childcare-subsidy-measures",
+      "name": "Measures for the Administration of Subsidies for Inclusive Childcare Institutions in Xiongan New Area (Trial)",
+      "sourceType": "official",
+      "entityPath": "xiongan-policy/inclusive-childcare-subsidy-measures"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/private-investment-funding-support-plan.jsonld",
+      "identifier": "creativework:en:xiongan-policy:private-investment-funding-support-plan",
+      "name": "Implementation Plan on Further Strengthening Funding and Factor Support for Private Investment",
+      "sourceType": "official",
+      "entityPath": "xiongan-policy/private-investment-funding-support-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/private-investment-policy-environment-plan.jsonld",
+      "identifier": "creativework:en:xiongan-policy:private-investment-policy-environment-plan",
+      "name": "Implementation Plan on Further Improving the Policy Environment for Private Investment",
+      "sourceType": "official",
+      "entityPath": "xiongan-policy/private-investment-policy-environment-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/private-investment-expansion-plan.jsonld",
+      "identifier": "creativework:en:xiongan-policy:private-investment-expansion-plan",
+      "name": "Implementation Plan on Further Broadening the Fields of Private Investment",
+      "sourceType": "official",
+      "entityPath": "xiongan-policy/private-investment-expansion-plan"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/zcwj.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.xiongan.gov.cn/zcwj.html",
+  "documentTitle": "政策文件",
+  "documentTitleEn": "Policy Documents",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"政策文件\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "Data taken from the \"Policy Documents\" section page of the official Xiongan website (https://www.xiongan.gov.cn/zcwj.html); document titles and dates are transcribed verbatim."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area, Hebei"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Central heating price notice",
+      "value": "2026-09-01"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Interim measures for construction permits",
+      "value": "2026-06-24"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Rail express operation safety regulations",
+      "value": "2026-06-06"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Inclusive childcare subsidy measures",
+      "value": "2026-05-14"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Private investment implementation plans",
+      "value": "2026-04-20, four documents"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/zcwj.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/zcwj.html",
+      "name": "政策文件"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-policy/policy-documents-portal.jsonld",
+      "name": "Policy Documents"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

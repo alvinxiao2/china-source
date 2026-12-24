@@ -1,0 +1,58 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:wulanchabu-industry:investment-policy-hub",
+  "name": "Investment Policies",
+  "alternateName": "招商政策",
+  "description": "The \"Investment Policies\" (zszn) section page of the portal website of the Ulanqab Municipal People's Government,which collects municipal policy documents related to investment promotion,listed in reverse chronological order. It includes the \"Notice of the General Office of the Ulanqab Municipal People's Government on Issuing the Work Plan for Expanding and Upgrading the Service Industry in Ulanqab\" (2026-07-10).；Notice of the General Office of the Ulanqab Municipal People's Government on Issuing the Work Plan for Expanding and Upgrading the Service Industry in Ulanqab：2026-07-10；Notice of the General Office of the Ulanqab Municipal People's Government on Issuing the Several Measures for Implementing the Project of Stabilizing Jobs, Expanding Capacity and Improving Quality in Ulanqab：2026-06-13；Notice of the Ulanqab Municipal People's Government on Issuing the 2026 Ulanqab Municipal Plan for National Economic and Social Development：2026-03-11；Notice of the General Office of the Ulanqab Municipal People's Government on Issuing the Implementation Plan for the Pilot Project of Digital Transformation of the Manufacturing Industry in Ulanqab：2026-01-19；Notice of the Ulanqab Municipal People's Government on Issuing the Implementation Rules for the Administration of Online Ride-hailing Taxi Operation Services in Ulanqab：2025-11-14；Notice of the General Office of the Ulanqab Municipal People's Government on Issuing the Construction Plan for Ulanqab as a Strategic Pivot City for Modern Circulation：2024-05-02；Notice of the General Office of the Ulanqab Municipal People's Government on Issuing the Implementation Opinions on Promoting High-Quality Development of Logistics in Ulanqab (Revised Edition)：2024-04-16；Notice of the Ulanqab Municipal People's Government on Issuing the Task List for Ulanqab's Implementation of the Opinions on Promoting Deep Integration of Culture and Tourism and High-Quality Development of the Tourism Industry and the Implementation Plan for Building the Four Tourism Destinations (2023-2025)：2024-04-10；Notice of the General Office of the Ulanqab Municipal People's Government on Issuing the Implementation Plan for Building a National Key Undertaking Place for Graded Transfer of Processing Trade：2024-04-02；Notice of the General Office of the Ulanqab Municipal People's Government on Issuing the Construction Plan for the Original Flavor Ulanqab Regional Public Brand of Agricultural and Livestock Products：2024-02-23；Notice of the General Office of the Ulanqab Municipal People's Government on Issuing the Preferential Policies for Promoting the Development of the Big Data Service Outsourcing Industry in Ulanqab (Revised Edition)：2023-07-14；Notice of the General Office of the Ulanqab Municipal People's Government on Issuing the Guiding Opinions on the Implementation of New Cloud Computing Power Center Projects：2023-07-13；Notice of the General Office of the Ulanqab Municipal People's Government on Issuing the Implementation Plan for Building the Culture, Tourism, Sports and Health Care Base in Ulanqab：2023-06-08；Notice of the Ulanqab Municipal Administration for Market Regulation on Issuing the Twelve Measures for Facilitating Market Access and Supporting Investment Promotion：2023-04-12；Notice of the General Office of the Ulanqab Municipal People's Government on Issuing the Development Plan for the Jining Area of the Inner Mongolia Hub of the National Integrated Computing Network National Hub Node (2023-2025)：2023-04-09",
+  "numberOfItems": 0,
+  "hasPart": [],
+  "source": "https://www.wulanchabu.gov.cn/zszn/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zszn/index.html",
+  "documentTitle": "招商政策",
+  "documentTitleEn": "Investment Policies",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 乌兰察布市人民政府 (\"招商政策\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "本件为聚合索引，具体内容以各实体为准",
+    "本件列源页表格全部 15 条。"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/zszn/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/zszn/index.html",
+      "name": "招商政策"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/investment-policy-hub.jsonld",
+      "name": "Investment Policies"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

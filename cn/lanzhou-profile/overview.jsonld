@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:lanzhou-profile:overview",
+  "name": "兰州市情与文旅总览",
+  "description": "兰州（甘肃省）的结构化总览：市情概况、行政区划、经济、地理交通、文化遗产、代表性景区、节庆活动与交通抵达，以及外籍人士办事的本地落地信息。",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.lanzhou.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lanzhou-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:cn:lanzhou-profile:administrative-divisions",
+      "name": "兰州行政区划",
+      "sourceType": "official",
+      "entityPath": "lanzhou-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lanzhou-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:cn:lanzhou-profile:city-profile-intro",
+      "name": "兰州市情概况",
+      "sourceType": "official",
+      "entityPath": "lanzhou-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lanzhou-profile/economy.jsonld",
+      "identifier": "creativework:cn:lanzhou-profile:economy",
+      "name": "兰州经济概况",
+      "sourceType": "official",
+      "entityPath": "lanzhou-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lanzhou-profile/geography-transport.jsonld",
+      "identifier": "creativework:cn:lanzhou-profile:geography-transport",
+      "name": "兰州地理交通",
+      "sourceType": "official",
+      "entityPath": "lanzhou-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lanzhou-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:cn:lanzhou-tourism:culture-heritage",
+      "name": "兰州文化遗产",
+      "sourceType": "official",
+      "entityPath": "lanzhou-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lanzhou-tourism/festivals-events.jsonld",
+      "identifier": "creativework:cn:lanzhou-tourism:festivals-events",
+      "name": "兰州节庆活动",
+      "sourceType": "official",
+      "entityPath": "lanzhou-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lanzhou-tourism/getting-there.jsonld",
+      "identifier": "creativework:cn:lanzhou-tourism:getting-there",
+      "name": "兰州交通到达",
+      "sourceType": "official",
+      "entityPath": "lanzhou-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/lanzhou-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:cn:lanzhou-tourism:scenic-representative",
+      "name": "兰州代表性景区",
+      "sourceType": "official",
+      "entityPath": "lanzhou-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

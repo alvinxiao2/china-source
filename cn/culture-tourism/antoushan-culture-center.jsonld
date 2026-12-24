@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:antoushan-culture-center",
+  "name": "安托山公共文化中心",
+  "description": "安托山公共文化中心位于福田区安托山六路9号，占地面积10609平方米，总建筑面积10.5万平方米。建筑由塔楼＋裙楼，以及独立占地的九班制幼儿园构成，裙楼由1个1000座大剧院、1个500座音乐厅、4个120座黑匣子，以及展览厅等多业态演艺空间组成，塔楼主要为配套服务空间。",
+  "address": "福田区安托山六路9号",
+  "source": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12597198.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12597198.html",
+  "documentTitle": "安托山公共文化中心介绍",
+  "documentTitleEn": "Introduction to the Antoushan Public Culture Center",
+  "documentIssuers": [
+    "福田区公共文化体育发展中心"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "交通方式：①地铁2号线(8号线)/7号线：安托山C出口（距离剧院约167米）；②公交：38、58、高峰专线21至侨乡村（距离剧院约741米），M126、M312至高级中学中心校区北（距离剧院约837米）；③自驾导航搜索“安托山公共文化中心”。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：福田区公共文化体育发展中心（《安托山公共文化中心介绍》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12597198.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12597198.html",
+      "name": "安托山公共文化中心介绍"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/antoushan-culture-center.jsonld",
+      "name": "安托山公共文化中心"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:culture-tourism:park-parking-reservation",
+  "name": "深圳公园线上预约停车服务指引",
+  "description": "深圳公园停车预约系统 24 小时开放；全市已有 70 多家公园可预约车位 10000 余个，其中莲花山公园和皇岗公园有超充站。公园停车须预约：因公园公共停车场的车位划线标准以蓝、绿牌车（小型客车）为准，拖挂式房车以及非蓝绿牌的大巴车、中巴车、货车等车辆不允许进场；",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "原文出处",
+      "value": "深圳公园停车预约服务指引来了（https://wtl.sz.gov.cn/lyfw/lyxw/content/post_11048644.html）"
+    }
+  ],
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "通过关注“美丽深圳”微信公众号，微信搜索“深i公园”小程序进入“预约停车”一键预约，或者登录“i深圳”APP 预约。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "预约成功后系统为用户锁定保留该停车位：保留的车位从出发地到公园停车场的路程时间最多只保留 2 小时。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "注意车辆限制：公园公共停车场车位划线标准以蓝、绿牌车（小型客车）为准，拖挂式房车以及非蓝绿牌的大巴车、中巴车、货车等车辆不允许进场。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "遵守游园守则：公园会劝阻晾晒衣服、做饭、在车上过夜等与游园守则规定不符的不文明、不安全行为，以及在公园停车场开展露营、车尾箱市集、货车装运货物等行为。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "港澳车主可预约：“深i公园”小程序支持来自香港、澳门单牌车牌的车主，在平台注册绑定后预约公园停车。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "“美丽深圳”微信公众号"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "“深i公园”小程序"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "“i深圳”APP"
+    }
+  ],
+  "totalTime": "预约成功后车位保留时间最多 2 小时（自出发地到公园停车场的路程时间）",
+  "estimatedCost": "官方原文未列明，建议以当地办理机构实时信息为准",
+  "source": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_11048644.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_11048644.html",
+  "documentTitle": "深圳公园停车预约服务指引来了",
+  "documentTitleEn": "Shenzhen Park Online Parking Reservation Service Guide",
+  "documentIssuers": [
+    "深圳市文化广电旅游体育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市文化广电旅游体育局（《深圳公园停车预约服务指引来了》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_11048644.html",
+  "datePublishedBasis": "not-stated"
+}

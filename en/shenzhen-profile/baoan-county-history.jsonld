@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-profile:baoan-county-history",
+  "name": "Bao'an County's \"Five Establishments and Five Abolitions\" and the Establishment of Shenzhen",
+  "description": "The history of Bao'an County can be traced back to the sixth year of Xianhe in the Eastern Jin Dynasty (331 AD),more than 1,600 years ago. On March 5,1979,the State Council approved the conversion of Bao'an County into Shenzhen City,with the administrative area of Bao'an County as that of Shenzhen City.",
+  "text": [
+    "The history of Bao'an County can be traced back to the sixth year of Xianhe in the Eastern Jin Dynasty (331 AD), more than 1,600 years ago.",
+    "On March 5, 1979, the State Council approved the conversion of Bao'an County into Shenzhen City (the State Council approved the conversion of Bao'an County into Shenzhen City), with the administrative area of Bao'an County as that of Shenzhen City, under the dual leadership of Guangdong Province and Huiyang Prefecture.",
+    "In October 1981, Bao'an County was re-established, governing the former Bao'an County area outside the Shenzhen Special Economic Zone. In January 1993, Bao'an County was again abolished and divided into the two municipal districts of Bao'an and Longgang."
+  ],
+  "datePublished": "2023-01-30",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "source": "https://www.szdag.gov.cn/dawh/tqssn/content/post_933612.html",
+  "sourceEn": "https://www.szdag.gov.cn/dawh/tqssn/content/post_933612.html",
+  "documentTitle": "Shenzhen Story: The Turbulent \"Five Establishments and Five Abolitions\" of Bao'an County",
+  "documentTitleEn": "Shenzhen Story: The Turbulent \"Five Establishments and Five Abolitions\" of Bao'an County",
+  "documentIssuers": [
+    "Shenzhen Archives"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Archives (\"Shenzhen Story: The Turbulent \"Five Establishments and Five Abolitions\" of Bao'an County\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "迄今已有一千六百多年的历史",
+      "anchor": "迄今已有一千六百多年的历史"
+    },
+    {
+      "fact": "1979年3月5日",
+      "anchor": "1979年3月5日，国务院批复同意宝安县改设为深圳市，以宝安县的行政区域为深圳市的行政区域，由广东省和惠阳地区双重领导"
+    },
+    {
+      "fact": "1981年10月",
+      "anchor": "1981年10月，宝安县恢复建制，辖深圳经济特区以外的原宝安县地"
+    }
+  ],
+  "notes": [
+    "无官方英文版，本件为自译",
+    "The source page's wording is \"国务院批复同意宝安县改设为深圳市\" (the State Council approved the conversion of Bao'an County into Shenzhen City); this item follows it verbatim and does not rephrase it as \"撤县设市\"."
+  ],
+  "isBasedOn": "https://www.szdag.gov.cn/dawh/tqssn/content/post_933612.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szdag.gov.cn/dawh/tqssn/content/post_933612.html",
+      "name": "Shenzhen Story: The Turbulent \"Five Establishments and Five Abolitions\" of Bao'an County"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-profile/baoan-county-history.jsonld",
+      "name": "Bao'an County's \"Five Establishments and Five Abolitions\" and the Establishment of Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

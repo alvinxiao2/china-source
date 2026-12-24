@@ -1,0 +1,458 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "identifier": "itemlist:en:culture-tourism:public-sports-venues",
+  "inLanguage": "en",
+  "name": "Directory of Public Sports Venues and Fitness Facilities in Shenzhen",
+  "description": "The directory of public sports venues and fitness facilities published by the Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports, 38 in total, covering Futian, Luohu, Yantian, Nanshan, Bao'an, Longgang, Longhua, Pingshan, Guangming and the Shenshan Special Cooperation Zone, listing the district, venue name, address and opening hours for each entry.",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Source reference",
+      "value": "Public Sports Venues and Fitness Facilities (https://wtl.sz.gov.cn/ggfw/tyl/zytycgylb/index.html)"
+    }
+  ],
+  "numberOfItems": 38,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Shenzhen Swimming and Diving Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Swimming and Diving Hall",
+        "address": "Shenzhen Swimming & Diving Hall, No. 7, Sungang West Road, Sports Center, Futian District, Shenzhen",
+        "description": "Futian District | Opening hours: Peak season (May to September): 6:30-11:30, 14:30-21:30 (water-play area opens after 14:30). Off-season (October to April of the following year): 6:30-11:30, 14:30-21:30 (water-play area closed)."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Shenzhen Tennis and Badminton Center",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Tennis and Badminton Center",
+        "address": "No. 2012, Nigang West Road, Futian District, Shenzhen",
+        "description": "Futian District | Opening hours: Regular opening hours: 07:00-23:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Futian Seaside Ecological Sports Park",
+      "item": {
+        "@type": "Place",
+        "name": "Futian Seaside Ecological Sports Park",
+        "address": "No. 5, Baishi Road, Shatou Subdistrict, Futian District, Shenzhen",
+        "description": "Futian District | Opening hours: 08:30-22:30"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Futian Sports Park",
+      "item": {
+        "@type": "Place",
+        "name": "Futian Sports Park",
+        "address": "No. 3030, Fuqiang Road, Futian District, Shenzhen",
+        "description": "Futian District | Opening hours: Gymnasium: 7:00-22:30; Swimming pool: 7:00-09:00, 09:30-12:00, 14:00-18:00, 18:30-22:00 (November-December, January-March: 18:30-21:30)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Lianhua Sports Center",
+      "item": {
+        "@type": "Place",
+        "name": "Lianhua Sports Center",
+        "address": "No. 7, Jingtian South 4th Street, Futian District, Shenzhen",
+        "description": "Futian District | Opening hours: Gymnasium: 7:00-22:30; Swimming pool: 7:00-09:00, 09:30-12:00, 14:00-18:00, 18:30-22:00 (November-December, January-March: 18:30-21:30)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Xiangmi Sports Center",
+      "item": {
+        "@type": "Place",
+        "name": "Xiangmi Sports Center",
+        "address": "At the junction of Qiaoxiang Road and Zetian Road, Futian District, Shenzhen (northwest area of Xiangmi Park)",
+        "description": "Futian District | Opening hours: 7:00-22:30"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Huangmugang Tennis Center",
+      "item": {
+        "@type": "Place",
+        "name": "Huangmugang Tennis Center",
+        "address": "No. 3072, Sungang West Road, Futian District, Shenzhen",
+        "description": "Futian District | Opening hours: 7:00-22:30"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Luohu Gymnasium",
+      "item": {
+        "@type": "Place",
+        "name": "Luohu Gymnasium",
+        "address": "No. 48, Jing 2nd Road, Luosha Highway, Luohu District, Shenzhen",
+        "description": "Luohu District | Opening hours: 08:30-23:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Luohu Tennis Center",
+      "item": {
+        "@type": "Place",
+        "name": "Luohu Tennis Center",
+        "address": "No. 48, Jing 2nd Road, Luohu District, Shenzhen",
+        "description": "Luohu District | Opening hours: 09:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Luohu Sports and Leisure Park",
+      "item": {
+        "@type": "Place",
+        "name": "Luohu Sports and Leisure Park",
+        "address": "Donghu 2nd Road, Luohu District, Shenzhen",
+        "description": "Luohu District | Opening hours: 09:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Yuehai Sports and Leisure Park",
+      "item": {
+        "@type": "Place",
+        "name": "Yuehai Sports and Leisure Park",
+        "address": "No. 42, Xinxiu Road, Luohu District, Shenzhen",
+        "description": "Luohu District | Opening hours: 09:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Xiantong Sports Park",
+      "item": {
+        "@type": "Place",
+        "name": "Xiantong Sports Park",
+        "address": "Wutong Mountain, Liantang Community, Liantang Subdistrict, Luohu District, Shenzhen (near Liantang Luohu Public Security Bureau)",
+        "description": "Luohu District | Opening hours: 08:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Cuihu Culture and Sports Park",
+      "item": {
+        "@type": "Place",
+        "name": "Cuihu Culture and Sports Park",
+        "address": "Northwest corner of the intersection of Donghu Road and Shawan Road, Donghu Subdistrict, Luohu District, Shenzhen",
+        "description": "Luohu District | Opening hours: Open all day"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Yantian Sports Center",
+      "item": {
+        "@type": "Place",
+        "name": "Yantian Sports Center",
+        "address": "No. 70, Huanmei Road, Dameisha, Meisha Subdistrict, Yantian District, Shenzhen",
+        "description": "Yantian District | Opening hours: 8:30-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Yantian District Tennis Courts",
+      "item": {
+        "@type": "Place",
+        "name": "Yantian District Tennis Courts",
+        "address": "No. 2002, Wutong Road, Haishan Subdistrict, Yantian District, Shenzhen",
+        "description": "Yantian District | Opening hours: 8:00-11:30, 14:30-22:30"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Yantian District Natatorium",
+      "item": {
+        "@type": "Place",
+        "name": "Yantian District Natatorium",
+        "address": "No. 27, Haitao Road, Yantian District, Shenzhen",
+        "description": "Yantian District | Opening hours: Closed on Mondays. Tuesday to Friday: morning session 07:00-09:00, afternoon session 14:00-17:00, evening session 19:00-22:00; Saturday to Sunday: 07:00-09:00, 14:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Badminton Hall on the Second Floor of Yantian District Natatorium",
+      "item": {
+        "@type": "Place",
+        "name": "Badminton Hall on the Second Floor of Yantian District Natatorium",
+        "address": "No. 27, Haitao Road, Yantian District, Shenzhen",
+        "description": "Yantian District | Opening hours: Monday to Friday: morning session 09:00-12:00, afternoon session 14:00-17:00, evening session 19:00-22:00; Saturday: morning session 09:00-12:00, evening session 19:00-22:00; Sunday: morning session 09:00-12:00, evening session 14:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Shatoujiao Badminton Hall",
+      "item": {
+        "@type": "Place",
+        "name": "Shatoujiao Badminton Hall",
+        "address": "Intersection of Jinrong Road and Haitao Road, Yantian District, Shenzhen",
+        "description": "Yantian District | Opening hours: Monday to Saturday: morning session 09:00-12:00, evening session 19:00-22:00; Sunday: morning session 09:00-12:00, afternoon session 14:00-17:00, evening session 19:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Shenzhen Bay Sports Center",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Bay Sports Center",
+        "address": "No. 3001, Binhai Boulevard, Nanshan District, Shenzhen",
+        "description": "Nanshan District | Opening hours: Stadium: morning 7:00-9:00; badminton hall Monday to Friday 9:30-22:30, weekends 8:30-22:30; swimming pool: morning session 7:00-08:45, evening sessions 15:00-16:45, 17:00-18:45, 19:00-20:45"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Zhongshan Park Baseball Field",
+      "item": {
+        "@type": "Place",
+        "name": "Zhongshan Park Baseball Field",
+        "address": "Zhongshan Park, No. 3109, Nanshan Boulevard, Nanshan District, Shenzhen (northeast corner)",
+        "description": "Nanshan District | Opening hours: 09:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "Shekou Sports Center",
+      "item": {
+        "@type": "Place",
+        "name": "Shekou Sports Center",
+        "address": "No. 45, Gongyuan Road, Nanshan District, Shenzhen",
+        "description": "Nanshan District | Opening hours: 07:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "Nanshan Culture and Sports Center",
+      "item": {
+        "@type": "Place",
+        "name": "Nanshan Culture and Sports Center",
+        "address": "No. 62, Nantou Street, Nanshan Boulevard, Nanshan District, Shenzhen",
+        "description": "Nanshan District | Opening hours: 07:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "Bao'an District Sports Center",
+      "item": {
+        "@type": "Place",
+        "name": "Bao'an District Sports Center",
+        "address": "1/F, Auxiliary Field, Bao'an Stadium, Luotian Road, New Central District, Bao'an District, Shenzhen",
+        "description": "Bao'an District | Opening hours: Bao'an Stadium: main track-and-field ground 6:00-12:00, 14:00-22:30; secondary track-and-field ground 6:00-16:00, 19:30-22:00; second-floor fitness platform 6:00-22:00. Bao'an Gymnasium: outdoor basketball courts 00:00-24:00; indoor badminton hall and table-tennis area 8:00-12:00, 14:00-22:00. Bao'an Swimming Field: 14:30-21:00 (late April to May 31 each year); 7:00-9:00, 14:30-22:00 (June 1 to mid-October each year); perimeter fitness path 00:00-24:00. Bao'an Swimming Pool: 7:00-9:00, 14:30-21:00 (November 1 to May 31 of the following year); 14:30-22:00 (June 1 to October 31 each year); perimeter fitness path 00:00-24:00. Comprehensive Training Hall: 7:00-23:00."
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "Xixiang Sports Center",
+      "item": {
+        "@type": "Place",
+        "name": "Xixiang Sports Center",
+        "address": "No. 18, Yintian Road, Bao'an District, Shenzhen",
+        "description": "Bao'an District | Opening hours: 06:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "Songgang Sports Center",
+      "item": {
+        "@type": "Place",
+        "name": "Songgang Sports Center",
+        "address": "Songgang Sports Center, west side of Songgang Middle School, Dongfang Boulevard, Songgang Subdistrict, Bao'an District, Shenzhen",
+        "description": "Bao'an District | Opening hours: 09:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "name": "Shiyan Gymnasium",
+      "item": {
+        "@type": "Place",
+        "name": "Shiyan Gymnasium",
+        "address": "Near Shunda Road, Bao'an District, Shenzhen",
+        "description": "Bao'an District | Opening hours: 07:30-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "name": "Xinqiao Sports Center",
+      "item": {
+        "@type": "Place",
+        "name": "Xinqiao Sports Center",
+        "address": "No. 275, Zhongxin Road, Xinqiao Subdistrict, Bao'an District, Shenzhen",
+        "description": "Bao'an District | Opening hours: Swimming pool opening hours: 15:00-16:45, 17:00-18:45, 19:00-20:45; football pitch: Monday to Friday 09:00-22:30, Saturday and Sunday 08:30-22:30; badminton hall: Monday to Friday 09:00-22:30, Saturday and Sunday 08:30-22:30"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "name": "Shenzhen Universiade Center",
+      "item": {
+        "@type": "Place",
+        "name": "Shenzhen Universiade Center",
+        "address": "Universiade Center, Longxiang Boulevard, Longgang District, Shenzhen - Stadium: No. 3001, Longxiang Boulevard; Gymnasium: No. 99, Huangge Road; Swimming Hall: No. 200, Qingchun Road.",
+        "description": "Longgang District | Opening hours: Gymnasium/Stadium: 8:30-22:30 (Saturday, Sunday); 9:30-22:30 (Monday to Friday); swimming pool: morning session 7:00-8:45, evening session 15:00-20:45 (October-March), evening session 15:00-21:45 (April-September)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "name": "Huoligu Sports Park above Longcheng Park Metro Station",
+      "item": {
+        "@type": "Place",
+        "name": "Huoligu Sports Park above Longcheng Park Metro Station",
+        "address": "Southwest side of Longcheng Park, Longcheng Subdistrict, Longgang District, Shenzhen",
+        "description": "Longgang District | Opening hours: 9:30-21:30"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "name": "Longgang District Sports Center",
+      "item": {
+        "@type": "Place",
+        "name": "Longgang District Sports Center",
+        "address": "No. 12, International University Park Road, Longcheng Subdistrict, Longgang District, Shenzhen",
+        "description": "Longgang District | Opening hours: 9:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "name": "Pinghu Daling Football Field",
+      "item": {
+        "@type": "Place",
+        "name": "Pinghu Daling Football Field",
+        "address": "Beside Xinnan Daling Bus Stop, Feng'an Road, Pinghu Subdistrict, Longgang District, Shenzhen",
+        "description": "Longgang District | Opening hours: 9:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "name": "Dayu Culture and Sports Center",
+      "item": {
+        "@type": "Place",
+        "name": "Dayu Culture and Sports Center",
+        "address": "No. 88, Xinyuan Road, Yuanshan Subdistrict, Longgang District, Shenzhen",
+        "description": "Longgang District | Opening hours: 8:00-23:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "name": "Kunlun Red Star Ice Hockey Air Dome Arena",
+      "item": {
+        "@type": "Place",
+        "name": "Kunlun Red Star Ice Hockey Air Dome Arena",
+        "address": "Kunlun Red Star Ice Hockey Club, intersection of Baihuiwei 1st Road and Aixin Road, Yuyuan Community, Longcheng Subdistrict, Longgang District, Shenzhen",
+        "description": "Longgang District | Opening hours: Monday to Friday 18:00-22:00; Saturday to Sunday 09:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "name": "Jianshang Sports Complex",
+      "item": {
+        "@type": "Place",
+        "name": "Jianshang Sports Complex",
+        "address": "Southeast corner of the intersection of Xinqu Boulevard and Jianshang Road, Longhua District, Shenzhen",
+        "description": "Longhua District | Opening hours: 08:30-21:30"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "name": "Jiulongshan Sports Park",
+      "item": {
+        "@type": "Place",
+        "name": "Jiulongshan Sports Park",
+        "address": "Southwest corner of the intersection of Guanguang Road and Guanxing East Road, Longhua District, Shenzhen",
+        "description": "Longhua District | Opening hours: Park public areas: 09:00-22:00; swimming pool opening hours: 14:00-17:00, 18:30-21:30; courts: 09:00-22:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "name": "Pingshan International Tennis Center",
+      "item": {
+        "@type": "Place",
+        "name": "Pingshan International Tennis Center",
+        "address": "Pingshan Sports Center, Tiyu 1st Road, Pingshan District, Shenzhen",
+        "description": "Pingshan District | Opening hours: 08:00-17:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "name": "Guangming Mass Sports Center",
+      "item": {
+        "@type": "Place",
+        "name": "Guangming Mass Sports Center",
+        "address": "No. 3115, Guangqiao Road, Guangming District, Shenzhen",
+        "description": "Guangming District | Opening hours: 08:00-21:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "name": "Shenshan West Culture and Sports Center",
+      "item": {
+        "@type": "Place",
+        "name": "Shenshan West Culture and Sports Center",
+        "address": "Intersection of Dade Road and Chuangwen Road, Ebu Subdistrict, Shenshan Special Cooperation Zone, Shenzhen",
+        "description": "Shenshan Special Cooperation Zone | Opening hours: 10:00-22:00"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/tyl/zytycgylb/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/tyl/zytycgylb/index.html",
+  "documentTitle": "Public Sports Venues and Fitness Facilities",
+  "documentTitleEn": "Public Sports Venues and Fitness Facilities",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"Public Sports Venues and Fitness Facilities\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/tyl/zytycgylb/index.html",
+  "datePublishedBasis": "not-stated"
+}

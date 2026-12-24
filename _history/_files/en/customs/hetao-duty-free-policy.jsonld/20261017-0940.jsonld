@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:customs:hetao-duty-free-policy",
+  "name": "Shenzhen Customs Notice on Matters Concerning the Implementation of the Duty-Free Policy for the Shenzhen Park of the Hetao Shenzhen-Hong Kong Science and Technology Innovation Cooperation Zone",
+  "description": "To implement the duty-free policy of the Shenzhen Park of the Hetao Shenzhen-Hong Kong Science and Technology Innovation Cooperation Zone, and pursuant to the Notice of the Ministry of Finance, the General Administration of Customs and the State Taxation Administration on Tax Policies for the Import and Export of Goods in the Shenzhen Park of the Hetao Shenzhen-Hong Kong Science and Technology Innovation Cooperation Zone (Cai Guan Shui [2026] No. 1), the Measures of the Customs of the PRC for the Administration of Duty-Free Imported Goods in the Shenzhen Park of the Hetao Shenzhen-Hong Kong Science and Technology Innovation Cooperation Zone (GACC Announcement No. 19 of 2026) and the GACC Announcement on Issuing the Measures of the Customs of the PRC for the Supervision of the Shenzhen Park of the Hetao Shenzhen-Hong Kong Science and Technology Innovation Cooperation Zone (GACC Announcement No. 20 of 2026), Shenzhen Customs issued a notice on relevant matters (published 2026-04-02). Key points: research institutions and enterprises enjoying the duty-free policy (beneficiary entities) must be recognised by the Shenzhen Park Development Administration and included in the beneficiary \"whitelist\"; duty-free scientific research goods entering the customs-supervised area from Hong Kong (\"first-line\" import) require the declaration place and the entry customs to be filled as \"Hetao Shenzhen Park\" (code 5321); the levy-exemption nature of duty-free imported equipment, instruments, documents and specimens is filled as \"Hetao Research Equipment\" (code 508) and that of consumables, animals and their products as \"Hetao Research Consumables\" (code 509); electronic ledger management is implemented by beneficiary entity; goods under code 508 have a 3-year customs supervision period; beneficiary entities shall, before the 5th working day of each month, submit a use report through the ledger system; \"first-line\" export, \"second-line\" exit from the area and diversion to other uses all require prior reduction lists and specified declaration.",
+  "text": [
+    "To implement the duty-free policy of the Shenzhen Park of the Hetao Shenzhen-Hong Kong Science and Technology Innovation Cooperation Zone (hereinafter the Hetao Shenzhen Park), and pursuant to the Notice of the Ministry of Finance, the General Administration of Customs and the State Taxation Administration on Tax Policies for the Import and Export of Goods in the Shenzhen Park of the Hetao Shenzhen-Hong Kong Science and Technology Innovation Cooperation Zone (Cai Guan Shui [2026] No. 1), the Measures of the Customs of the PRC for the Administration of Duty-Free Imported Goods in the Shenzhen Park of the Hetao Shenzhen-Hong Kong Science and Technology Innovation Cooperation Zone (GACC Announcement No. 19 of 2026) and the GACC Announcement on Issuing the Measures of the Customs of the PRC for the Supervision of the Shenzhen Park of the Hetao Shenzhen-Hong Kong Science and Technology Innovation Cooperation Zone (GACC Announcement No. 20 of 2026), the relevant matters are notified as follows:",
+    "1. Research institutions and enterprises enjoying the duty-free policy (hereinafter beneficiary entities) shall simultaneously meet Shenzhen's recognition standards for beneficiary entities and for scientific research activities, and be included in the beneficiary \"whitelist\" after completing the recognition procedure through the Hetao Shenzhen-Hong Kong Science and Technology Innovation Cooperation Zone Shenzhen Park Development Administration.",
+    "2. Where duty-free scientific research goods enter the customs-supervised area from the Hong Kong Special Administrative Region (hereinafter \"first-line\" import), the beneficiary entity or its entrusted unit shall declare the import declaration form to the competent customs, and fill: (1) the \"declaration place customs\" and \"entry customs\" both as \"Hetao Shenzhen Park\" (code: 5321); (2) the \"consuming unit\" as the beneficiary entity name; (4) the \"levy-exemption nature\" of duty-free imported equipment, instruments, documents and specimens as \"Hetao Research Equipment\" (code: 508), and that of duty-free imported consumables, animals and their products as \"Hetao Research Consumables\" (code: 509).",
+    "4. Customs implements electronic ledger management for duty-free scientific research goods by beneficiary entity; when a beneficiary entity first declares duty-free imported scientific research goods, the Hetao Public ERP System ledger management system establishes an electronic ledger for the beneficiary entity based on the declaration information.",
+    "5. The customs supervision period for duty-free scientific research goods with levy-exemption nature code 508 is 3 years, counted from the date of release of the imported goods.",
+    "6. Duty-free scientific research goods with levy-exemption nature code 509 have no supervision period, and their R&D finished products are also subject to customs supervision.",
+    "8. Beneficiary entities shall, before the 5th working day of each month, submit a use report of duty-free imported scientific research goods to the competent customs through the ledger system, attaching R&D use records and other supporting materials.",
+    "9. Where a beneficiary entity needs to ship duty-free scientific research goods or R&D finished products out of the territory through the customs-supervised area (\"first-line\" export), move them from the customs-supervised area into other areas within the territory of the PRC (\"second-line\" exit from the area), circulate them to other units or individuals within the customs-supervised area, request early release from supervision, or divert duty-free scientific research goods with levy-exemption nature code 509 to other uses within the customs-supervised area, it shall submit a reduction list in advance through the ledger system."
+  ],
+  "source": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-04/02/article_2026060506242841350.html",
+  "scheme": "http-only",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "candidateDate": "2026-04-02",
+  "candidateDateNote": "Derived from the source URL; date not found on the source page (unverified)",
+  "sourceEn": "http://shenzhen.customs.gov.cn/shenzhen_customs/2026-04/02/article_2026060506242841350.html",
+  "documentTitle": "Shenzhen Customs Notice on Matters Concerning the Implementation of the Duty-Free Policy for the Shenzhen Park of the Hetao Shenzhen-Hong Kong Science and Technology Innovation Cooperation Zone",
+  "documentTitleEn": "Shenzhen Customs Notice on Matters Concerning the Implementation of the Duty-Free Policy for the Shenzhen Park of the Hetao Shenzhen-Hong Kong Science and Technology Innovation Cooperation Zone",
+  "documentIssuers": [
+    "中华人民共和国深圳海关"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-11",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 中华人民共和国深圳海关 (Shenzhen Customs Notice on Matters Concerning the Implementation of the Duty-Free Policy for the Shenzhen Park of the Hetao Shenzhen-Hong Kong Science and Technology Innovation Cooperation Zone)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "scheme:\"http-only\" — this government site is currently reachable over HTTP only (HTTPS unavailable), so source records the http address.",
+    "The notice has sixteen articles; this item's text is an excerpt (transcribed from the source page); refer to the source page for the complete text.",
+    "Related column: this notice is also listed under \"Notices\" http://shenzhen.customs.gov.cn/shenzhen_customs/xxgk/zfxxgk15/2966748/tzgg23/tztg79/index.html .",
+    "The body is text (not an image) and is extractable.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified"
+}

@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:apec:apec-shenzhen-land-ports-upgrade-2026",
+  "name": "Shenzhen Land Border Ports Upgraded for APEC 2026 (Huanggang 24-Hour Clearance, Co-location, Multilingual Service)",
+  "alternateName": "深圳陆路口岸迎APEC系统性升级（皇岗24小时通关 / 一地两检 / 多语种服务）",
+  "description": "The Shenzhen Port Office has upgraded land border ports under a one-port-one-plan approach. Huanggang Port officially opened 24-hour clearance one month before APEC, implements co-location border inspection, and has cut self-service clearance to as fast as 20 seconds. Futian Port added one-stop service centres along the arrival flow. Shenzhen Bay Port renewed signage inside and outside the passenger terminal, with APEC lanes physically separated from regular lanes. Luohu Port set up a new reception desk for foreign visitors with English, French, Japanese and Korean language support.",
+  "text": [
+    "Under a one-port-one-plan approach, the Shenzhen Port Office is rolling out dedicated lanes, multilingual signage and volunteer services at each port, and treating onward transport, payment and tax-refund connections after arrival as one service loop.",
+    "Huanggang Port, the 24-hour clearance port, officially opened one month before APEC. Clearance procedures were streamlined, co-location border inspection was implemented, and self-service clearance now takes as fast as 20 seconds. Signage in Chinese, English, Japanese and Korean is posted in zones in the hall, with officers on duty at fixed sections.",
+    "According to the Shenzhen General Station of Exit and Entry Frontier Inspection, on the first day of operation (2026-10-12, 06:30 to 24:00), 7.95 ten-thousand person-trips passed through Huanggang Port, including 4.13 ten-thousand inbound and 3.82 ten-thousand outbound; 0.8 ten-thousand vehicle trips crossed, including 0.42 ten-thousand inbound and 0.38 ten-thousand outbound.",
+    "Futian Port embeds one-stop service centre touchpoints at multiple points along the arrival flow, with multilingual clearance reminders placed progressively along the route, forming a two-port welcome arrangement in the Futian area together with Huanggang Port.",
+    "Shenzhen Bay Port completed a renewal of its signage system inside and outside the passenger terminal, with floor guidance laid continuously along the passenger flow; APEC lanes are physically separated from regular lanes with clear signage. Its APEC-themed decoration was completed first on 2026-04-03.",
+    "APEC elements at Shenzhen Bay Port cover vehicle inbound and outbound lanes, passenger pick-up corridors, the service centre, the departure corridor and the passenger terminal; signage is provided in Chinese, English, Japanese and Korean; APEC ambassadors wearing sashes guide travellers at the information desk.",
+    "Luohu Port has set up a new reception point for foreign visitors, staffed on rotation by a team providing English, French, Japanese and Korean services; the Luohu departure tax-refund point next to the arrival area has seen rising traffic, with inbound tourists commonly completing refunds in minutes."
+  ],
+  "source": "https://ka.sz.gov.cn/xxgk/qt/zyts/content/post_13045726.html",
+  "sourceEn": "https://ka.sz.gov.cn/xxgk/qt/zyts/content/post_13045726.html",
+  "datePublished": "2026-10-29",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-01",
+  "documentTitle": "进入倒计时，深圳多个口岸升级迎盛会",
+  "documentTitleEn": "Countdown to APEC: Shenzhen Upgrades Multiple Border Ports",
+  "documentIssuers": [
+    "深圳市人民政府口岸办公室"
+  ],
+  "retrievedAt": "2026-11-01",
+  "dateModified": "2026-11-01",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府口岸办公室（《进入倒计时，深圳多个口岸升级迎盛会》，https://ka.sz.gov.cn/xxgk/qt/zyts/content/post_13045726.html）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-01\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://ka.sz.gov.cn/xxgk/qt/zyts/content/post_13045726.html"
+  ],
+  "evidence": [
+    {
+      "fact": "Huanggang 24-hour clearance, co-location inspection, self-service clearance as fast as 20 seconds",
+      "anchor": "皇岗口岸作为压轴亮相的24小时通关口岸，在APEC开幕前一个月正式开通。焕新升级的皇岗口岸不仅优化了通关流程，实现真正意义上的“一地两检”，自助通关时间最快压缩至20秒"
+    },
+    {
+      "fact": "First-day figures: 7.95 ten-thousand person-trips and 0.8 ten-thousand vehicle trips",
+      "anchor": "开通运行首日（10月12日6:30至24:00），经皇岗口岸出入境人员7.95万人次，其中入境4.13万人次，出境3.82万人次；出入境车辆0.8万辆次，其中入境0.42万辆次，出境0.38万辆次"
+    },
+    {
+      "fact": "Shenzhen Bay Port: APEC lanes physically separated, signage in four languages",
+      "anchor": "APEC专用通道与常态通道物理隔离、标识分明"
+    },
+    {
+      "fact": "Luohu Port: English, French, Japanese, Korean service team on rotation",
+      "anchor": "口岸现场新设外宾接待服务点位，一支提供英、法、日、韩等语种的服务队伍已上岗轮值"
+    }
+  ],
+  "notes": [
+    "本件依据深圳市人民政府口岸办公室2026-10-29发布稿整理（信息来源：创新南山、21世纪经济报道）。",
+    "口岸通关安排可能随会期调整，出行前请以口岸现场公告及“深圳口岸办”官方渠道为准。"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "creativework:en:apec:apec-huanggang-port-reopening"
+    }
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "Shenzhen border port APEC 2026",
+    "Huanggang port 24-hour clearance",
+    "深圳口岸 APEC 通关",
+    "puerto fronterizo Shenzhen APEC 2026"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ka.sz.gov.cn/xxgk/qt/zyts/content/post_13045726.html",
+      "name": "进入倒计时，深圳多个口岸升级迎盛会"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/apec-shenzhen-land-ports-upgrade-2026.jsonld",
+      "name": "Shenzhen Land Border Ports Upgraded for APEC 2026 (Huanggang 24-Hour Clearance, Co-location, Multilingual Service)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

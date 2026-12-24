@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenyang-profile:overview",
+  "name": "Shenyang — Profile & Tourism Overview",
+  "description": "Structured overview of Shenyang: city profile, administrative divisions, economy, geography and transport, cultural heritage, scenic spots, festivals, and arrival information.",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.shenyang.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenyang-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:en:shenyang-profile:administrative-divisions",
+      "name": "Shenyang Government Bodies and Information",
+      "sourceType": "official",
+      "entityPath": "shenyang-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenyang-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:en:shenyang-profile:city-profile-intro",
+      "name": "Shenyang Overview",
+      "sourceType": "official",
+      "entityPath": "shenyang-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenyang-profile/economy.jsonld",
+      "identifier": "creativework:en:shenyang-profile:economy",
+      "name": "Shenyang Economy and Industries",
+      "sourceType": "official",
+      "entityPath": "shenyang-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenyang-profile/geography-transport.jsonld",
+      "identifier": "creativework:en:shenyang-profile:geography-transport",
+      "name": "Shenyang Geography and Urban Transport",
+      "sourceType": "official",
+      "entityPath": "shenyang-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenyang-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:en:shenyang-tourism:culture-heritage",
+      "name": "Shenyang Cultural Performances and Public Services",
+      "sourceType": "official",
+      "entityPath": "shenyang-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenyang-tourism/festivals-events.jsonld",
+      "identifier": "creativework:en:shenyang-tourism:festivals-events",
+      "name": "Shenyang Winter Tours and Festivals",
+      "sourceType": "official",
+      "entityPath": "shenyang-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenyang-tourism/getting-there.jsonld",
+      "identifier": "creativework:en:shenyang-tourism:getting-there",
+      "name": "Shenyang Urban Transport and Travel Tips",
+      "sourceType": "official",
+      "entityPath": "shenyang-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenyang-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:en:shenyang-tourism:scenic-representative",
+      "name": "Shenyang Representative Attractions",
+      "sourceType": "official",
+      "entityPath": "shenyang-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

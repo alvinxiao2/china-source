@@ -1,0 +1,273 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:shaanxi-massacres-list",
+  "name": "日军轰炸陕西造成的惨案名录（部分）",
+  "description": "抗日战争纪念网《日寇暴行录：1937 年 11 月—— 1945 年 7 月日军在陕西省的暴行（上）》一文所列日军轰炸陕西造成的惨案，按该文小标题逐案收录，共 11 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是陕西全省的完整统计。",
+  "numberOfItems": 11,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "日机轰炸西安",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸西安",
+        "startDate": "1939年5月24日",
+        "location": {
+          "@type": "Place",
+          "name": "陕西省西安市西门内桥梓口"
+        },
+        "description": "1938年10月12日起日机多次轰炸西安。1939年5月24日，市民躲入西门内桥梓口大防空洞，日机三枚炸弹落在洞口将洞炸塌，致使1000余名居民活活闷死在洞内，为抗战时期西安最大的一次惨案；同年10月11日12架日机轰炸大华棉纺织厂，投弹30余枚，炸死工人12名、炸伤4名。",
+        "casualties": "1000余名居民闷死洞内"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "日机轰炸临潼县",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸临潼县",
+        "startDate": "1940年7月3日",
+        "location": {
+          "@type": "Place",
+          "name": "陕西省临潼县城"
+        },
+        "description": "1940年7月3日上午9时，日机轰炸西安返回时轰炸临潼县城，炸死五人。",
+        "casualties": "炸死5人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "日机轰炸高陵县",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸高陵县",
+        "startDate": "1939年10月13日",
+        "location": {
+          "@type": "Place",
+          "name": "陕西省高陵县城"
+        },
+        "description": "1939年10月13日，日军飞机侵袭轰炸高陵县城，北街中和粟店被炸毁，死亡28人，重伤4人，轻伤23人。城内居民纷纷迁避外逃，乡村居民不敢入城。",
+        "casualties": "死亡28人，重伤4人，轻伤23人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "日机轰炸宝鸡县",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸宝鸡县",
+        "startDate": "1939年7月",
+        "location": {
+          "@type": "Place",
+          "name": "陕西省宝鸡县城"
+        },
+        "description": "1939年7月，日机36架连续两天轰炸宝鸡县城：第一天炸车站及城内北崖一带，炸燃姜城堡油库和火药库，死伤600余人；第二天轰炸城南河滩，中国军队某部新兵约300人在一个空院子内全部被炸死。据源文统计，两天死伤共达2000人左右。",
+        "casualties": "死伤共达2000人左右"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "日机轰炸凤翔县",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸凤翔县",
+        "startDate": "1941年8月22日",
+        "location": {
+          "@type": "Place",
+          "name": "陕西省凤翔县城"
+        },
+        "description": "1941年8月22日上午，日军七架轰炸机沿北山东来，飞入凤翔县城上空，向正在作隐蔽练习的中央陆军军官学校第七分校第十五总队学兵连投三颗重型炸弹，其中一颗落在两墙之间，炸死21名军校官兵（另有炸死20人、30人、37人及死伤四五十人、六七十人等异说）。",
+        "casualties": "炸死21名军校官兵"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "日机轰炸渭南县",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸渭南县",
+        "startDate": "1938年4月某日",
+        "location": {
+          "@type": "Place",
+          "name": "陕西省渭南县城老市场"
+        },
+        "description": "1938年4月某日黎明，日机轰炸渭南县城老市场，投弹四枚，炸死八人、伤三人（另说死伤合计12人），炸毁房屋13间。同年10月12日、12月，日机又多次轰炸县城，死伤十余人。",
+        "casualties": "炸死8人，伤3人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "轰炸华县",
+      "item": {
+        "@type": "Event",
+        "name": "轰炸华县",
+        "startDate": "1939年10月13日",
+        "location": {
+          "@type": "Place",
+          "name": "陕西省华县县城"
+        },
+        "description": "1939年10月13日，日机九架轰炸华县县城，投弹20多枚，炸死50余人、伤40余人，炸塌东城门楼和两家商店房屋；同年3月9日日机五架曾侵入县境投弹六七枚，炸伤二人、毁民房八间。",
+        "casualties": "炸死50余人，伤40余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "日军轰炸、炮击潼关县",
+      "item": {
+        "@type": "Event",
+        "name": "日军轰炸、炮击潼关县",
+        "startDate": "1938年2月28日",
+        "location": {
+          "@type": "Place",
+          "name": "陕西省潼关县火车站、西关公路"
+        },
+        "description": "抗战期间日军隔黄河对潼关频繁空袭炮击，仅炮击发弹即达1.76万发。据原潼关县政府上报救济总署统计，仅潼关县城死于空袭和炮击的军民即达358人。1938年2月28日上午10时左右，日机12架侵袭县火车站、西关公路上空投弹，炸燃货场待运的汽油，车站顿成一片火海，12间库房被毁，炸死铁路工人和车夫12人、骡马五匹。",
+        "casualties": "炸死铁路工人和车夫12人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "日机轰炸澄城县",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸澄城县",
+        "startDate": "1941年5月6日",
+        "location": {
+          "@type": "Place",
+          "name": "陕西省澄城县城"
+        },
+        "description": "1941年5月6日上午8时，日机进犯澄城县城上空，先后在端正街、衙门前街、北横街、南街小学、南城墙外大路等处投弹几十枚，并用机枪扫射约半小时，共炸死和平居民14人，炸伤数人，炸毁房屋和窑洞二三十间（孔）、店铺五家。",
+        "casualties": "炸死和平居民14人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "日机轰炸蒲城县",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸蒲城县",
+        "startDate": "1939年10月16日",
+        "location": {
+          "@type": "Place",
+          "name": "陕西省蒲城县城"
+        },
+        "description": "1939年10月16日，日机首次轰炸蒲城，17架（另说15架）飞机自运城来犯，投弹200多枚，炸死和平居民41人、炸伤37人，炸毁房屋300多间，为轰炸最重、损失最大的一次。同年12月9日（另说12月19日）日机八架再炸县城，投弹44枚，炸死八人，毁房158间。",
+        "casualties": "炸死和平居民41人，炸伤37人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "日机轰炸延安",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸延安",
+        "startDate": "1938年11月20日-21日",
+        "location": {
+          "@type": "Place",
+          "name": "陕西省延安"
+        },
+        "description": "1938年至1941年，日机先后17次侵袭轰炸延安。1938年11月20日至21日首次轰炸，连续两天共出动30多架次，投弹150枚（另说159枚），炸死炸伤152人，炸毁房屋309间（另说380间）。1939年9月8日日机43架次投弹200余枚，死伤军民58人；10月15日71架次投弹225枚，炸死10人、炸伤13人。",
+        "casualties": "炸死炸伤152人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-682-130603.html",
+  "datePublished": "2023-03-21",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-682-130603.html",
+  "documentTitle": "日寇暴行录：1937 年 11 月—— 1945 年 7 月日军在陕西省的暴行（上）",
+  "documentTitleEn": "Record of Japanese Atrocities: Japanese Atrocities in Shaanxi Province, November 1937 - July 1945 (Part 1)",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本件只用《日寇暴行录：1937 年 11 月—— 1945 年 7 月日军在陕西省的暴行（上）》一篇源文，按该文县级小标题收 11 条，未与其他篇目拼接。",
+    "源文多数条目标题即为“日机轰炸某县”，各条下按日期分次记述；本件每条取该县死难数最明确的一次，其余次数写入 desc_cn，不另立条。",
+    "源文对同一事件常并列异说（如架次、死伤数），本件取正文主叙数字，异说保留在 desc 括注中，不合并计算。",
+    "源文“日机轰炸平民县”“日机轰炸郃阳县”“日机轰炸榆林县”三条未给出死亡数字，按本批口径不立条。",
+    "数字照源文串写（如 1.76万发、358人），未换算、未合计；源文为 OCR 文本，个别字符残损处本件不引用。",
+    "源文为抗日战争纪念网转载《侵华日军暴行总录》，属媒体类来源（sourceType=media），非官方档案。"
+  ],
+  "evidence": [
+    {
+      "anchor": "致使1000余名居民活活闷死在洞内"
+    },
+    {
+      "anchor": "日机轰炸西安返回时轰炸临潼县城，炸死五人"
+    },
+    {
+      "anchor": "北街中和粟店被炸毁，死亡28人，重伤4人，轻伤23人"
+    },
+    {
+      "anchor": "据统计，两天死伤共达2000人左右"
+    },
+    {
+      "anchor": "炸死21名军校官兵"
+    },
+    {
+      "anchor": "炸死八人，伤三人(另说死伤合计12人)"
+    },
+    {
+      "anchor": "炸死50余人，伤40余人"
+    },
+    {
+      "anchor": "炸死铁路工人和车夫12人、骡马五匹"
+    },
+    {
+      "anchor": "共炸死和平居民14人"
+    },
+    {
+      "anchor": "炸死和平居民41人，炸伤37人，炸毁房屋300多间"
+    },
+    {
+      "anchor": "炸死炸伤152人，炸毁房屋309间(另说380间)"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《日寇暴行录：1937 年 11 月—— 1945 年 7 月日军在陕西省的暴行（上）》（2023-03-21）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-682-130603.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-682-130603.html",
+      "name": "日寇暴行录：1937 年 11 月—— 1945 年 7 月日军在陕西省的暴行（上）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/shaanxi-massacres-list.jsonld",
+      "name": "日军轰炸陕西造成的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

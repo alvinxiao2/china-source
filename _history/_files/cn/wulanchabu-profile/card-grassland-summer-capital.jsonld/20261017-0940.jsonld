@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-profile:card-grassland-summer-capital",
+  "name": "中国草原避暑之都",
+  "alternateName": "China's Grassland Summer Resort Capital",
+  "description": "乌兰察布年平均气温4.3℃，夏季平均气温只有18.8℃，比北京、天津低10℃左右，是国家级避暑气候区，空气指数优良天数350天以上。2014年10月23日，中国气象学会在北京举行专题评审会，评审通过并正式命名乌兰察布为“乌兰察布·中国草原避暑之都”，成为中国北方唯一获此殊荣的城市。",
+  "text": [
+    "乌兰察布年平均气温4.3℃，夏季平均气温只有18.8℃，比北京、天津要低10℃左右，盛夏如秋，清爽宜人，是国家级避暑气候区，空气指数优良天数350天以上，2016年成功创建国家级园林城市，是京津周边避暑避霾的好去处。",
+    "2014年10月23日，中国气象学会在北京举行专题评审会，评审通过并正式命名我市为“乌兰察布·中国草原避暑之都”，成为中国北方唯一获此殊荣的城市。"
+  ],
+  "datePublished": "2023-04-30",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/csmp/75.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/75.html",
+  "documentTitle": "中国草原避暑之都",
+  "documentTitleEn": "China's Grassland Summer Resort Capital",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《中国草原避暑之都》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/75.html"
+}

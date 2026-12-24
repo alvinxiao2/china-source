@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:lanzhou-tourism:culture-heritage",
+  "name": "Lanzhou Cultural Heritage",
+  "alternateName": "兰州文化遗产",
+  "description": "The Lanzhou introduction states that the city has a history of more than 2,200 years as a settled city, where Yellow River, Silk Road, Central Plains and Western Regions cultures shine together. Rare books such as the Siku Quanshu kept in the Wensu Pavilion are held in Lanzhou; Taiping drum, high stilts, the Yellow River waterwheel making technique and Lanzhou drum music are national-level intangible cultural heritage protection projects.",
+  "text": [
+    "With a city-building history of more than 2,200 years, Lanzhou is a land where the long-standing Yellow River, Silk Road, Central Plains and Western Regions cultures shine together.",
+    "The Taiping drum, high stilts, the Yellow River waterwheel making technique and Lanzhou drum music are national-level intangible cultural heritage protection projects."
+  ],
+  "datePublished": "2026-07-16",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://tzcjj.lanzhou.gov.cn/art/2026/7/16/art_220_1702118.html",
+  "sourceEn": "https://tzcjj.lanzhou.gov.cn/art/2026/7/16/art_220_1702118.html",
+  "isBasedOn": "https://tzcjj.lanzhou.gov.cn/art/2026/7/16/art_220_1702118.html",
+  "documentTitle": "兰州市简介（历史文化）",
+  "documentTitleEn": "Introduction to Lanzhou (History and Culture)",
+  "documentIssuers": [
+    "兰州市投资促进局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：兰州市投资促进局（《兰州市简介（历史文化）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tzcjj.lanzhou.gov.cn/art/2026/7/16/art_220_1702118.html",
+      "name": "兰州市简介（历史文化）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/lanzhou-tourism/culture-heritage.jsonld",
+      "name": "Lanzhou Cultural Heritage"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

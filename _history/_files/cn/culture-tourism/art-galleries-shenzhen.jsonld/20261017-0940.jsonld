@@ -1,0 +1,236 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:culture-tourism:art-galleries-shenzhen",
+  "name": "深圳市美术馆一览表",
+  "description": "深圳市文化广电旅游体育局公布的美术馆一览表（日期：2025-01-02）第一页，列出 20 家美术馆/艺术机构的名称与地址，含深圳美术馆、关山月美术馆、何香凝美术馆、深圳市当代艺术与城市规划馆、大芬美术馆等。",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "深圳美术馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳美术馆",
+        "address": "龙华区腾龙路30号1栋"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "深圳美术馆（东湖馆）",
+      "item": {
+        "@type": "Place",
+        "name": "深圳美术馆（东湖馆）",
+        "address": "罗湖区爱国路东湖一街32号（东湖馆）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "深圳市关山月美术馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市关山月美术馆",
+        "address": "福田区红荔路6026号"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "深圳市当代艺术与城市规划馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市当代艺术与城市规划馆",
+        "address": "福田区福中一路184号"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "何香凝美术馆",
+      "item": {
+        "@type": "Place",
+        "name": "何香凝美术馆",
+        "address": "南山区深南大道9013号"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "深圳画院美术馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳画院美术馆",
+        "address": "罗湖区银湖路金湖一街36号"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "深圳大学美术馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳大学美术馆",
+        "address": "南山区深圳大学校内艺术村"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "观澜版画艺术博物馆",
+      "item": {
+        "@type": "Place",
+        "name": "观澜版画艺术博物馆",
+        "address": "龙华区观澜街道裕新路"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "坪山美术馆",
+      "item": {
+        "@type": "Place",
+        "name": "坪山美术馆",
+        "address": "坪山区坪山街道汇德路"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "大芬美术馆",
+      "item": {
+        "@type": "Place",
+        "name": "大芬美术馆",
+        "address": "龙岗区布吉街道大芬油画村"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "罗湖美术馆",
+      "item": {
+        "@type": "Place",
+        "name": "罗湖美术馆",
+        "address": "罗湖区南极路6号罗湖美术馆"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "光明文化艺术中心美术馆",
+      "item": {
+        "@type": "Place",
+        "name": "光明文化艺术中心美术馆",
+        "address": "光明区观光路"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "福田美术馆",
+      "item": {
+        "@type": "Place",
+        "name": "福田美术馆",
+        "address": "福田区梅林二路5号"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "观澜美术馆",
+      "item": {
+        "@type": "Place",
+        "name": "观澜美术馆",
+        "address": "宝安区广场沿河路"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "雅昌艺术中心",
+      "item": {
+        "@type": "Place",
+        "name": "雅昌艺术中心",
+        "address": "南山区深云路雅昌大厦"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "艺之卉新锐美术馆",
+      "item": {
+        "@type": "Place",
+        "name": "艺之卉新锐美术馆",
+        "address": "龙华区大浪时尚小镇艺之卉创意产业园"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "木星美术馆",
+      "item": {
+        "@type": "Place",
+        "name": "木星美术馆",
+        "address": "福田区蓝花道6号"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "新新美术馆",
+      "item": {
+        "@type": "Place",
+        "name": "新新美术馆",
+        "address": "福田区彩田南中深花园裙楼3楼"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "太阳山艺术中心",
+      "item": {
+        "@type": "Place",
+        "name": "太阳山艺术中心",
+        "address": "龙岗区布吉大芬村老围47号"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "华侨城当代艺术中心(华·美术馆)",
+      "item": {
+        "@type": "Place",
+        "name": "华侨城当代艺术中心(华·美术馆)",
+        "address": "南山区华侨城创意文化园北区B10"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/whl/msgylb/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/whl/msgylb/index.html",
+  "documentTitle": "美术馆一览表",
+  "documentTitleEn": "List of Art Galleries in Shenzhen",
+  "documentIssuers": [
+    "深圳市文化广电旅游体育局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "官方名录页（深圳市文化广电旅游体育局，2025-01-02）为分页表，本件收录第一页 20 条；完整名单以官方页面实时信息为准。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市文化广电旅游体育局（《美术馆一览表》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/whl/msgylb/index.html",
+  "datePublishedBasis": "not-stated"
+}

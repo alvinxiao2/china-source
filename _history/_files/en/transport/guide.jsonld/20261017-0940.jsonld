@@ -1,0 +1,139 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:transport:guide",
+  "name": "Shenzhen Transportation Guide",
+  "alternateName": "深圳交通指南",
+  "description": "Shenzhen Transportation Guide,gathering information on metro,bus,cruising taxis,ride-hailing,trains,flights,car rental,provisional driving permits for compact cars,port clearance,the Shenzhen Tong card and traffic violation handling. A total of 55 cities in China have metro lines;foreign passengers can buy single-journey tickets or apply for a transit card with a passport,and some mobile payment apps support QR-code riding. To take a China Railway train.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Shenzhen Municipal Transport Bureau"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Cities with metro lines",
+      "value": "55 cities nationwide"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Train ticket channels",
+      "value": "China Railway 12306 English website, 12306 App, station ticket windows or self-service machines"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Provisional driving permit validity",
+      "value": "3 months for short-term visitors; extendable to no more than 1 year for stays over 3 months"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Shenzhen Tong ordinary card deposit",
+      "value": "20 yuan (minimum first top-up 50 yuan; maximum stored value 1,000 yuan)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Port clearance data source",
+      "value": "\"Port Clearance Services\" section of the Port Office of the Shenzhen Municipal People's Government (published 2026-09-15)"
+    }
+  ],
+  "numberOfItems": 13,
+  "hasPart": [
+    {
+      "@id": "transport/metro",
+      "name": "Taking the Metro",
+      "description": "A total of 55 cities in China have metro lines. Foreign travelers can access the metro by purchasing single-journey tickets or passes at station ticket windows and self-service machines, or by using mobile payment apps, bank cards, or QR codes. In Beijing, Shanghai, Guangzhou, and Chengdu, overseas-issued bank cards can be swiped directly at fare gates."
+    },
+    {
+      "@id": "transport/bus",
+      "name": "Taking the Bus",
+      "description": "Foreign travelers can pay for bus rides using RMB cash, transit cards, mobile payment apps, or bank cards. Cash payments require exact change. Transit cards can be purchased at bus company service outlets with a passport. In Chengdu, bus fares can also be paid by tapping bank cards at the POS terminal."
+    },
+    {
+      "@id": "transport/taxi",
+      "name": "Taking a Cruising Taxi",
+      "description": "Cruising taxi operation and services refer to operations in which a taxi may cruise on roads to solicit passengers and wait at stands, is painted and fitted with taxi markings, provides travel services to passengers with a vehicle of seven seats or fewer together with driving labour, travels according to the passenger's wishes, and charges by distance travelled and time. The driver shall follow the destination designated by the passenger by a reasonable route and shall not refuse a ride, negotiate a price, abandon a passenger en route or deliberately take a detour; where the taximeter is not used as required and in other circumstances, the passenger has the right to refuse to pay."
+    },
+    {
+      "@id": "transport/ride-hailing",
+      "name": "Booking Online Ride-Hailing Services",
+      "description": "Foreign travelers can book rides on apps like Alipay, WeChat, and DiDi Travel, or book airport shuttle services on Trip.com. The DiDi Travel app allows registration using international phone numbers and bank cards, while Trip.com airport shuttle services support payment with international bank cards."
+    },
+    {
+      "@id": "transport/train-ticket",
+      "name": "Taking the Train: Ticket Purchase, Changes, and Refunds",
+      "description": "Foreign travelers can buy, change, and refund China Railway tickets. Valid identity documents such as the Foreign Permanent Resident ID Card are accepted at railway station ticket counters or through the 12306 English website and app. Identity verification is required before purchase; payment may be made with Chinese or foreign bank cards, RMB cash, or mobile payment apps."
+    },
+    {
+      "@id": "transport/flight-ticket",
+      "name": "Taking Flights: Ticket Purchase, Changes, and Refunds",
+      "description": "To take flights in China, foreign travelers can book tickets online through airlines' official websites or apps, WeChat mini programs, or ticketing platforms, paying with Alipay, WeChat Pay, or UnionPay bank cards. Both Chinese and foreign bank cards are accepted online and offline. Tickets can also be bought at airports with RMB cash, WeChat Pay, Alipay, or bank cards."
+    },
+    {
+      "@id": "transport/car-rental",
+      "name": "Car Rental Services",
+      "description": "Foreign travelers can rent cars at international airports and downtown rental locations, or use car rental apps and Alipay or WeChat mini programs to book after registration. Renting requires a passport or Foreign Permanent Resident ID Card, a valid Chinese driving license, and an international or Chinese credit card."
+    },
+    {
+      "@id": "transport/temporary-driving-permit",
+      "name": "Applying for a Chinese Provisional Driving Permit for Compact Cars",
+      "description": "Foreign travelers applying for a Chinese Provisional Driving Permit for compact cars must present a passport, an overseas driving license with a Chinese translation, and recent color photos to traffic management service centers. Short-term travelers can obtain a permit valid for three months, extendable up to one year for longer stays."
+    },
+    {
+      "@id": "transport/port-crossing",
+      "name": "Crossing through Shenzhen Ports",
+      "description": "Shenzhen has several ports open to the outside world, covering road, railway, water (seaport/cruise) and aviation. Shenzhen–Hong Kong land ports mostly adopt the \"two locations, two inspections\" or \"one location, two inspections\" clearance model; travellers should confirm the operating hours and clearance requirements of the target port before travelling. This list records each port's operating hours and basic information, taken from the \"Port Clearance Services\" section of the Port Office of the Shenzhen Municipal People's Government (published 2026-09-15)."
+    },
+    {
+      "@id": "transport/shenzhen-tong",
+      "name": "Getting and Using a Shenzhen Tong Card",
+      "description": "The Shenzhen Tong card is issued and managed by Shenzhen Tong Co., Ltd. (established on 13 December 2004 with registered capital of RMB 100 million) and is used for public transport and other purposes. Passengers may obtain an ordinary Shenzhen Tong card (a deposit card with a RMB 20 deposit) or use the \"Shenzhen Tong QR code\" to ride. Ordinary cards are unregistered and cannot be reported lost; the minimum first top-up is RMB 50, and the maximum stored value is RMB 1,000."
+    },
+    {
+      "@id": "transport/traffic-violation",
+      "name": "Handling Traffic Violations in Shenzhen",
+      "description": "To handle traffic violations of a motor vehicle in Shenzhen, you can first check violation and demerit-point records online, then handle electronic-monitoring violations and pay fines online via \"Traffic Management 12123\", or go to a vehicle administration office or a traffic police brigade counter for matters that must be handled in person. The Guangdong Provincial Internet Traffic Safety Comprehensive Service Management Platform (gd.122.gov.cn, the web version of \"Traffic Management 12123\") provides services including electronic-monitoring violation handling and motor-vehicle violation / driving-licence demerit-point queries; the \"Online Shenzhen Traffic Police\" of the Traffic Management Bureau of the Shenzhen Municipal Public Security Bureau provides services such as motor-vehicle traffic violation queries."
+    },
+    {
+      "@id": "customs/passenger-clearance-guide",
+      "name": "Guide to Customs Clearance and Baggage/Articles Control for Inward and Outward Passengers (GACC English Site)",
+      "description": "This item consolidates three passenger guides on the GACC English site: Customs Clearance Guide for International Passengers, Customs Clearance of Inward/Outward Passengers' Carried Baggage, and Baggage & Postal Items Control. Key points: inward and outward passengers shall enter or leave the territory at places where customs is established, be subject to customs control and declare honestly; except those exempt from examination and those under the age of 16 travelling with adults, passengers must complete the Declaration Form of the PRC Customs for Inward/Outward Passengers' Baggage and Articles and declare truthfully. Passengers with nothing to declare choose the \"Nothing to Declare Channel\" (Green Channel); those carrying articles to declare choose the \"Goods to Declare Channel\" (Red Channel). Inward passengers must choose the Red Channel to declare: self-use articles from overseas valued at RMB 5,000 or above carried by Chinese residents; self-use articles intended to remain in the territory valued at RMB 2,000 or above carried by non-Chinese residents; alcoholic drinks 1,500 ml or above (alcoholic content 12% or above), 400 sticks or above of cigarettes, 100 sticks or above of cigars, 500g or above of tobacco; RMB 20,000 cash or above, or any foreign currencies in cash equivalent to US$5,000 or above; animals and plants, animal and plant products, microbes, biological products, human tissues, blood and blood products, etc. Amounts exceeding reasonable quantities for personal use are subject to duty."
+    },
+    {
+      "@id": "payment/foreign-card-binding",
+      "name": "Adding an Overseas Bank Card to a Mobile Payment App",
+      "description": "Foreign nationals can download and install apps such as WeChat, Alipay, or UnionPay, register accounts using foreign or Chinese phone numbers, and follow the prompts to add bank cards. Cards with Visa, Mastercard, UnionPay, American Express, JCB, Diners Club, and Discover logos can be added, and payments are made by scanning QR codes."
+    }
+  ],
+  "source": "https://jtys.sz.gov.cn/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://jtys.sz.gov.cn/",
+  "documentTitle": "深圳市交通运输局",
+  "documentTitleEn": "Shenzhen Municipal Transport Bureau",
+  "documentIssuers": [
+    "Shenzhen Municipal Transport Bureau"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Transport Bureau (\"深圳市交通运输局\" https://jtys.sz.gov.cn/)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（无官方英文版）",
+    "The transport entries (metro/bus/taxi/ride-hailing/train/flight/car rental/provisional driving permit/port clearance/Shenzhen Tong/traffic violations/customs/payment) are taken from the public pages of the Shenzhen Municipal Transport Bureau, the Port Office, the General Administration of Customs and others and transcribed verbatim."
+  ],
+  "datePublishedBasis": "not-stated",
+  "keywords": [
+    "транспорт Шэньчжэня",
+    "transporte de Shenzhen",
+    "النقل في شنتشن",
+    "Shenzhen Transportation Guide"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:changchun-profile:geography-transport",
+  "name": "长春地理与交通",
+  "alternateName": "Changchun Geography and Transport",
+  "description": "长春市政府“长春概貌”页记：城区台地面积约占总面积的70%，海拔在200米至230米之间，近80%地面坡度在10度以下。境内水系主要由松花江、辽河两大流域和西北部闭流区组成，东辽河在长春市流域面积2813平方千米。",
+  "text": [
+    "城区台地面积约占总面积的70%，海拔在200米至230米之间；浅谷谷坡漫长，市区有近80%地面坡度在10度以下。",
+    "松花江在长春市境内重要支流有饮马河、拉林河、伊通河、卡岔河、新凯河、沐石河、双阳河、雾开河、小南河等；东辽河在长春市流域面积2813平方千米，主要支流有小辽河、公主岭河、兴隆河、朝阳坡河、卡伦河；闭流区有1处，位于农安县西北部。"
+  ],
+  "datePublished": "2026-06-20",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://www.changchun.gov.cn/zjzc/ljzc/zrgk/",
+  "sourceEn": "http://www.changchun.gov.cn/zjzc/ljzc/zrgk/",
+  "isBasedOn": "http://www.changchun.gov.cn/zjzc/ljzc/zrgk/",
+  "documentTitle": "长春概貌",
+  "documentTitleEn": "Changchun Overview (Physical Geography section)",
+  "documentIssuers": [
+    "长春市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：长春市人民政府（《长春概貌》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://www.changchun.gov.cn/zjzc/ljzc/zrgk/",
+      "name": "长春概貌"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/changchun-profile/geography-transport.jsonld",
+      "name": "长春地理与交通"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

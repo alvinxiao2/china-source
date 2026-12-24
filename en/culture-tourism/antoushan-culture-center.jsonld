@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "identifier": "place:en:culture-tourism:antoushan-culture-center",
+  "inLanguage": "en",
+  "name": "Antoushan Public Culture Center",
+  "description": "The Antoushan Public Culture Center is located at No. 9 Antoushan Liu Road,Futian District,occupying 10,609 square metres with a total floor area of 105,000 square metres. The building consists of a tower and a podium plus a separate nine-class kindergarten;the podium comprises a 1,000-seat grand theatre,a 500-seat concert hall,four 120-seat black boxes and an exhibition hall among multi-format performance spaces.",
+  "address": "No. 9, Antuoshan 6th Road, Futian District",
+  "source": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12597198.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12597198.html",
+  "documentTitle": "Introduction to the Antoushan Public Culture Center",
+  "documentTitleEn": "Introduction to the Antoushan Public Culture Center",
+  "alternateName": "安托山公共文化中心介绍",
+  "documentIssuers": [
+    "Futian District Public Culture and Sports Development Center"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. Transport: (1) Metro Lines 2 (8) / 7, Antoushan exit C (about 167 m from the theatre); (2) buses 38, 58 and Peak Express 21 to Qiaoxiangcun (about 741 m from the theatre), M126 and M312 to Senior High School Central Campus North (about 837 m from the theatre); (3) by car navigate to \"Antoushan Public Culture Center\"."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Futian District Public Culture and Sports Development Center (\"Introduction to the Antoushan Public Culture Center\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12597198.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szft.gov.cn/bmxx/qwtzx/cjwt/content/post_12597198.html",
+      "name": "Introduction to the Antoushan Public Culture Center"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/antoushan-culture-center.jsonld",
+      "name": "Antoushan Public Culture Center"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

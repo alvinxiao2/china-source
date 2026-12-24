@@ -1,0 +1,171 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:hunan-yueyang-massacres-list",
+  "name": "侵华日军在湖南岳阳制造的惨案名录",
+  "description": "《中共岳阳市地方史》第一卷「各县遭受深重灾难」一节所记侵华日军在岳阳各县制造的惨案，按原文小标题逐案收录，共 6 项，逐项记载时间、地点、名称与死伤人数。数字与表述均照原文串写，未作换算或归一；原文只给县级的合计数字，不拆分到个案。",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "陆城惨案",
+      "item": {
+        "@type": "Event",
+        "name": "陆城惨案",
+        "startDate": "1938年11月8日",
+        "location": {
+          "@type": "Place",
+          "name": "湖南省临湘县陆城"
+        },
+        "description": "1938年11月8日，湖南省临湘县陆城。日军第六师团今村支队乘汽艇6艘沿长江而上，在临湘新港登陆侵入陆城，打死无辜群众96人，其中丁家山居民49人；次年2月又在陆城先后活埋棉商120人，7月、9月两次在此杀死、活埋24人；旧县衙署、考棚、莼湖书院、文庙等30多座古建筑几天之内被拆毁或焚烧。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "营田惨案",
+      "item": {
+        "@type": "Event",
+        "name": "营田惨案",
+        "startDate": "1939年9月22日",
+        "location": {
+          "@type": "Place",
+          "name": "湖南省湘阴县营田"
+        },
+        "description": "1939年9月22日，湖南省湘阴县营田。日军第三师团上村支队7800人进攻营田，占领后屠杀13天，据不完全统计杀害国民党军官兵600余人、无辜百姓800余人，强奸妇女100余人，烧毁房屋300余栋计1700余间。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "青山惨案",
+      "item": {
+        "@type": "Event",
+        "name": "青山惨案",
+        "startDate": "1941年9月18日",
+        "location": {
+          "@type": "Place",
+          "name": "湖南省湘阴县青山"
+        },
+        "description": "1941年9月18日，湖南省湘阴县青山。日军独立混成第十四旅团平野支队500余人登陆青山，肆虐18天，杀害无辜百姓524人、国民党守军官兵300余人，烧毁房屋51栋计281间，破坏和抢走渔船70余艘。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "洪山惨案",
+      "item": {
+        "@type": "Event",
+        "name": "洪山惨案",
+        "startDate": "1942年10月18日",
+        "location": {
+          "@type": "Place",
+          "name": "湖南省岳阳县洪山、昆山一带"
+        },
+        "description": "1942年10月18日，湖南省岳阳县洪山、昆山一带。日军第十一旅团长池田直三率1200余名日伪军分四路包围洪山、罗坳、昆山、三旗港，从19日至25日的7天里杀死无辜群众1800余人，罗坳、黄土嘴两处被杀绝72户，强奸妇女约600余人，烧毁房屋2180余间，抢走耕牛996头、猪4400多头。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "厂窖惨案",
+      "item": {
+        "@type": "Event",
+        "name": "厂窖惨案",
+        "startDate": "1943年5月8日",
+        "location": {
+          "@type": "Place",
+          "name": "湖南省南县厂窖（原属汉寿县）"
+        },
+        "description": "1943年5月8日，湖南省南县厂窖（原属汉寿县）。日军3000多兵力水陆空并进包围厂窖，5月9日至12日的4天内共有31000多人死于日军屠刀之下，其中华容县难民6400多人；被摧残致伤者3000多人，被强奸妇女2000多人，烧毁房屋3000多间，焚毁船只2500多艘。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "烟家塘、米家庄惨案",
+      "item": {
+        "@type": "Event",
+        "name": "烟家塘、米家庄惨案",
+        "startDate": "1944年10月",
+        "location": {
+          "@type": "Place",
+          "name": "湖南省岳阳荆洲乡米家庄、烟家塘一带"
+        },
+        "description": "1944年10月，湖南省岳阳荆洲乡米家庄、烟家塘一带。日军为强迫百姓修筑临时公路，一次围捕167名群众，均用刺刀捅死。"
+      }
+    }
+  ],
+  "source": "http://www.yysqw.gov.cn/43332/43333/43368/43370/43377/43454/43462/content_1262322.html",
+  "datePublished": "2015-07-09",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official-portal",
+  "dateChecked": "2026-11-05",
+  "reviewByDate": "2027-05-04",
+  "sourceEn": "http://www.yysqw.gov.cn/43332/43333/43368/43370/43377/43454/43462/content_1262322.html",
+  "documentTitle": "三、各县遭受深重灾难（《中共岳阳市地方史》第一卷 第十五章 第一节）",
+  "documentTitleEn": "III. Disasters Suffered by the Counties (History of the CPC in Yueyang, Vol. 1, Ch. 15, Sec. 1)",
+  "documentIssuers": [
+    "中共岳阳市委党史研究室（岳阳市情网）"
+  ],
+  "retrievedAt": "2026-11-05",
+  "dateModified": "2026-11-05",
+  "notes": [
+    "来源为岳阳市情网（.gov.cn 域名）刊载的《中共岳阳市地方史》第一卷正文页，属地方党史正本，按官方门户（official-portal）收录。",
+    "本件覆盖范围为湖南省岳阳市所辖各县（岳阳、临湘、湘阴、平江、华容、南县），**不是湖南省全省名录**；湖南其他市州本件未涉及。",
+    "原文另点名称湘阴县尚有「城关惨案」「新市惨案」「木架坪惨案」多起，但未展开死伤数字，本件不收录，避免只凭案名成条。",
+    "原文给出县级合计：岳阳县杀害群众125685人、临湘县2.5万余人、平江县12850余人、湘阴县74940人、华容县14000余人；抗战胜利后国民政府统计岳阳各县死于战争民众共253439人。这些是县级或地区合计，不等于本件 6 条之和，不得据条数或单条反推总数。",
+    "原文日期存在空格排版（如「19 38年11月8日」），本件仅清除排版空格，未改动数字。"
+  ],
+  "evidence": [
+    {
+      "anchor": "日军第六师团今村支队乘汽艇6艘，沿长江而上，在临湘新港登陆，侵入陆城，打死无辜群众96人"
+    },
+    {
+      "anchor": "杀害的国民党军官兵600余人，无辜百姓800余人"
+    },
+    {
+      "anchor": "日军在青山肆虐横行18天，杀害无辜百姓524人"
+    },
+    {
+      "anchor": "杀死无辜群众1800余人"
+    },
+    {
+      "anchor": "共有31000多人死于日军的屠刀之下"
+    },
+    {
+      "anchor": "一次围捕167名群众，均用刺刀捅死"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：岳阳市情网《中共岳阳市地方史》第一卷第十五章第一节「三、各县遭受深重灾难」（2015-07-09）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-05\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "http://www.yysqw.gov.cn/43332/43333/43368/43370/43377/43454/43462/content_1262322.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://www.yysqw.gov.cn/43332/43333/43368/43370/43377/43454/43462/content_1262322.html",
+      "name": "三、各县遭受深重灾难（《中共岳阳市地方史》第一卷 第十五章 第一节）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/hunan-yueyang-massacres-list.jsonld",
+      "name": "侵华日军在湖南岳阳制造的惨案名录"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

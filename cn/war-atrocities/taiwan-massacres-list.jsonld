@@ -1,0 +1,99 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:taiwan-massacres-list",
+  "name": "日本殖民统治时期在台湾制造的屠杀名录（部分）",
+  "description": "抗日战争纪念网《侵华日军暴行总实录（十一）——台湾》一文所列日本殖民统治时期在台湾制造的屠杀，按该文小标题逐案收录，共 2 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列屠杀为举例性质，不是日据时期台湾死难人数的完整统计。",
+  "numberOfItems": 2,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "云林大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "云林大屠杀",
+        "startDate": "1896年6月19日-23日",
+        "location": {
+          "@type": "Place",
+          "name": "台湾云林县斗六镇及附近70多个村庄"
+        },
+        "description": "1896年6月，台湾中南部人民在柯铁等领导下发动反日起义，以云林县斗六镇东南大坪顶为根据地。6月13日柯铁率部突袭斗六镇日人酒店，次日日军进犯大坪顶遭伏击。日军回到斗六镇后，自6月19日至23日对斗六镇及其附近70多个村庄血腥屠杀达五天，见人即杀、见屋就烧；无辜居民被杀害者达3万以上，4300多户房屋被烧成灰烬。",
+        "casualties": "无辜居民被杀害者达3万以上，4300多户房屋被烧成灰烬"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "日军三期讨伐大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "日军三期讨伐大屠杀",
+        "startDate": "1898年11月12日-12月27日",
+        "location": {
+          "@type": "Place",
+          "name": "台湾云林、淡水溪、高雄一带"
+        },
+        "description": "1898年11月至12月，日本台湾总督儿玉源太郎对抗日义军进行三期大讨伐：第一期11月12日至23日讨伐云林一带，第二期11月27日至12月14日讨伐淡水溪一带，12月20日至27日讨伐高雄一带。日军在讨伐中烧杀抢掠，据日人统计，台湾人民被杀害者达2053人，伤者不计其数，居民房屋全被烧毁者2783户、未完全烧毁者3030户；第三期在阿公店大规模屠杀，遭英国、西班牙传教士投书《香港日报》揭露。",
+        "casualties": "台湾人民被杀害者达2053人，伤者不计其数；房屋全毁2783户、半毁3030户"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45383.html",
+  "datePublished": "2017-02-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45383.html",
+  "documentTitle": "侵华日军暴行总实录（十一）——台湾",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (XI): Taiwan",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本件按源文小标题逐案收录，共 2 条；两案均发生于 1896—1898 年日本殖民统治初期，不属于 1931—1945 年侵华战争时段，收录时照源文保留其年份。",
+    "数字照源文串写：云林案称“无辜居民被杀害者达三万以上”，三期讨伐案称“被杀害者达2053人”，两者口径不同，未作合并或换算。",
+    "本件覆盖范围为台湾地区，且仅限该文所列 2 案；源文为转载综述，属媒体类来源（sourceType=media），非官方档案。"
+  ],
+  "evidence": [
+    {
+      "anchor": "无辜居民被杀害者达三万以上，4300多户房屋被烧成灰烬"
+    },
+    {
+      "anchor": "台湾人民被杀害者达2053人，伤者不计其数"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《侵华日军暴行总实录（十一）——台湾》（2017-02-13）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45383.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45383.html",
+      "name": "侵华日军暴行总实录（十一）——台湾"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-massacres-list.jsonld",
+      "name": "日本殖民统治时期在台湾制造的屠杀名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

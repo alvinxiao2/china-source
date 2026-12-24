@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:guangzhou-profile:city-profile-intro",
+  "name": "City Overview",
+  "alternateName": "城市概况",
+  "description": "Guangzhou government news discloses business-environment cases: 16 cases on protecting the legitimate rights of market entities, including the province's first biomedical and health industry patent pool in Yuexiu District; the Tianhe District Haixinsha science and future island smart-scenario window has introduced core products from 58 leading enterprises and created 50 application scenarios. The local portal presents IP protection and smart-scenario progress through cases.",
+  "text": [
+    "On protecting the legitimate rights and interests of market entities, 16 cases were released, including the province's first biomedical and health industry patent pool built in Yuexiu District, promoting innovative models such as open licensing and pay-after-use.",
+    "Tianhe District is building the Haixinsha science island and future island all-space smart scenario window, having introduced core products from 58 leading enterprises and created 50 application scenarios."
+  ],
+  "datePublished": "2026-11-02",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11081133.html",
+  "sourceEn": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11081133.html",
+  "isBasedOn": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11081133.html",
+  "documentTitle": "广州政务新闻动态",
+  "documentTitleEn": "Guangzhou Government News Update",
+  "documentIssuers": [
+    "广州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：广州市人民政府（《广州政务新闻动态》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11081133.html",
+      "name": "广州政务新闻动态"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/guangzhou-profile/city-profile-intro.jsonld",
+      "name": "City Overview"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

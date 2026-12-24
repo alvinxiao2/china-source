@@ -1,0 +1,103 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "en",
+  "identifier": "howto:en:apec:airport-frictionless-clearance",
+  "name": "Shenzhen Bao'an Airport Customs 'Advance Baggage Inspection' and Frictionless Passenger Clearance",
+  "alternateName": "深圳宝安机场海关“先期机检”与旅客“无感通关”说明",
+  "description": "To prepare for the APEC meeting, Shenzhen Bao'an Airport Customs has applied 'advance baggage inspection' in the international arrival area, embedding X-ray machines and CT-type baggage inspection equipment into the baggage sorting line to conduct non-intrusive screening of every piece of checked-in arrival baggage before passengers collect it. The vast majority of normal baggage is released directly, so passengers need not put bags through machines or queue. Clearance time for ordinary passengers with no anomalies can be compressed to within 15 minutes, raising overall efficiency by more than 60%. A 'single screening' process has also been introduced for departures. During the APEC meeting, Shenzhen Bao'an Airport Customs will set up APEC dedicated channels and signs at both arrival and departure, with multilingual officers on hand.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Arrival 'advance baggage inspection': Shenzhen Customs embeds X-ray machines and CT-type baggage inspection equipment into the baggage sorting line, completing non-intrusive screening of every piece of checked-in arrival baggage before passengers collect it; an intelligent image-review system precisely identifies high-risk baggage, while the vast majority of normal baggage is released directly."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Frictionless clearance: passengers need not put bags through machines or queue and can leave once they have collected their baggage; clearance time for ordinary passengers with no anomalies can be compressed to within 15 minutes, raising overall efficiency by more than 60%."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Departure 'single screening': supervisory equipment and security X-ray machines are deeply integrated, so departing passengers place their baggage once and pass it through once; images are transmitted simultaneously to the customs remote image-review centre and normal baggage is released directly, with no second handling or re-opening."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "APEC dedicated channels: during the APEC meeting, Shenzhen Bao'an Airport Customs will set up APEC dedicated channels and signs at arrival and departure, with multilingual officers on hand."
+    }
+  ],
+  "tool": [],
+  "totalTime": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "estimatedCost": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "source": "http://haikou.customs.gov.cn/shenzhen_customs/2026-08/13/article_2026081403151275814.html",
+  "scheme": "http-only",
+  "datePublished": "2026-08-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "reviewByDate": "2027-01-14",
+  "sourceEn": "http://haikou.customs.gov.cn/shenzhen_customs/2026-08/13/article_2026081403151275814.html",
+  "datePublishedBasis": "page",
+  "documentTitle": "《经济日报》客户端：APEC会议进入百日倒计时 深圳宝安机场海关“先期机检”实现旅客“无感通关”",
+  "documentTitleEn": "Advance Baggage Inspection Enables Frictionless Passenger Clearance at Shenzhen Bao'an Airport Customs",
+  "documentIssuers": [
+    "Shenzhen Customs (深圳海关)"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Shenzhen Customs (深圳海关)（《《经济日报》客户端：APEC会议进入百日倒计时 深圳宝安机场海关“先期机检”实现旅客“无感通关”》，http://haikou.customs.gov.cn/shenzhen_customs/2026-08/13/article_2026081403151275814.html）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "http://haikou.customs.gov.cn/shenzhen_customs/2026-08/13/article_2026081403151275814.html"
+  ],
+  "evidence": [
+    {
+      "fact": "入境“先期机检”嵌入行李分拣线",
+      "anchor": "深圳海关在行李分拣环节就完成的“先期机检”。"
+    },
+    {
+      "fact": "通关时长压缩至15分钟以内、效率提升超60%",
+      "anchor": "无异常普通旅客的入境通关时长可压缩至15分钟以内，整体通关效率提升超60%。"
+    },
+    {
+      "fact": "出境“一次过检”与 APEC 专用通道",
+      "anchor": "APEC会议期间，深圳宝安机场海关还将在入境、出境现场分别设置APEC专用通道和标识，安排多语种关员引导，确保参会政要、代表团及媒体记者享受到高效、得体的通关体验。"
+    }
+  ],
+  "notes": [
+    "The source is a report by the Economic Daily client (《经济日报》客户端, 2026-08-13) republished on a General Administration of Customs website; the subject of the report is Shenzhen Bao'an Airport Customs."
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "досмотр багажа АТЭС 2026",
+    "inspección anticipada de equipaje APEC 2026",
+    "التفتيش المسبق للأمتعة أبيك 2026",
+    "Shenzhen Bao'an Airport frictionless clearance"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://haikou.customs.gov.cn/shenzhen_customs/2026-08/13/article_2026081403151275814.html",
+      "name": "《经济日报》客户端：APEC会议进入百日倒计时 深圳宝安机场海关“先期机检”实现旅客“无感通关”"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/apec/airport-frictionless-clearance.jsonld",
+      "name": "Shenzhen Bao'an Airport Customs 'Advance Baggage Inspection' and Frictionless Passenger Clearance"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

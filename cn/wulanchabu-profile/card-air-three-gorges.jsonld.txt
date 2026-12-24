@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-profile:card-air-three-gorges",
+  "name": "空中三峡、风光之都",
+  "alternateName": "Airborne Three Gorges, Capital of Wind and Solar Power",
+  "description": "乌兰察布风光资源非常丰富：风电等效年利用小时数3000—3600小时，光伏等效年利用小时数1500—1800小时；国内首条输氢管道“乌兰察布—北京”线列入国家规划，新能源装机规模2028万千瓦，占总装机的67%，被誉为“空中三峡、风光之都”。",
+  "text": [
+    "乌兰察布市风光资源非常丰富，风电等效年利用小时数3000—3600小时，光伏等效年利用小时数1500—1800小时，国内首条输氢管道“乌兰察布—北京”线列入国家规划，新能源装机规模2028万千瓦，占总装机的67%，被誉为“空中三峡、风光之都”。",
+    "乌兰察布有效风场面积达6828平方公里，技术可开发量达6800万千瓦，分别占内蒙古的三分之一和全国的十分之一。"
+  ],
+  "datePublished": "2021-11-03",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "source": "https://www.wulanchabu.gov.cn/csmp/67395.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/67395.html",
+  "documentTitle": "空中三峡、风光之都",
+  "documentTitleEn": "Airborne Three Gorges, Capital of Wind and Solar Power",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《空中三峡、风光之都》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "风电等效年利用小时数3000—3600小时",
+      "anchor": "风电等效年利用小时数3000—3600小时"
+    },
+    {
+      "fact": "光伏等效年利用小时数1500—1800小时",
+      "anchor": "光伏等效年利用小时数1500—1800小时"
+    },
+    {
+      "fact": "国内首条输氢管道“乌兰察布—北京”线列入国家规划",
+      "anchor": "国内首条输氢管道“乌兰察布—北京”线列入国家规划，新能源装机规模2028万千瓦，占总装机的67%，被誉为“空中三峡、风光之都”"
+    }
+  ],
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/67395.html",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/csmp/67395.html",
+      "name": "空中三峡、风光之都"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-air-three-gorges.jsonld",
+      "name": "空中三峡、风光之都"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

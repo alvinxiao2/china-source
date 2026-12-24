@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-industry:computing-hub-energy",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "source": "https://www.wulanchabu.gov.cn/tpxw/1971611.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/tpxw/1971611.html",
+  "documentTitle": "从“草原云谷”到“Token之都”——乌兰察布市加快构建全链条数智产业新生态",
+  "documentTitleEn": "From \"Grassland Cloud Valley\" to \"Token Capital\" – Ulanqab Builds a Full-Chain Digital-Intelligence Industry Ecosystem",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "retrievedAt": "2026-10-10",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "dateModified": "2026-10-17",
+  "datePublished": "2026-06-03",
+  "@type": "CreativeWork",
+  "name": "Ulanqab Computing Power Energy and Green Electricity Supply",
+  "alternateName": "Ulanqab Computing Power Energy and Green Electricity Supply",
+  "description": "Ulanqab powers its computing industry with wind and solar: installed renewable capacity is 20.288 GW and green electricity accounts for 67%. The Zhongjin Data green-power direct-connection source-grid-load-storage project produces 848 million kWh of self-generated green power annually.",
+  "dataYear": 2026,
+  "text": [
+    "The city's installed capacity of new energy reached 20.288 million kW, with green electricity accounting for 67%, ranking among the top in the country.",
+    "Zhongjin Data has built the country's first integrated source-grid-load-storage project, which operates stably. The project is equipped with 300,000 kW of green electricity and 45,000 kW of energy storage. After full-capacity commissioning, it can produce 848 million kWh of self-generated, self-consumed green electricity annually, with a renewable energy substitution rate of 38.74%."
+  ],
+  "attribution": "数据来源：Ulanqab Municipal People's Government (source text in Chinese; this is a non-official translation)\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "新能源装机2028.8万千瓦 / 绿电占比67%",
+      "anchor": "全市新能源装机规模达2028.8万千瓦，绿电占比达到67%，位居全国前列。"
+    },
+    {
+      "fact": "中金数据项目年绿电8.48亿千瓦时 / 替代率38.74%",
+      "anchor": "年可产出自发自用绿电8.48亿千瓦时，可再生能源替代率38.74%，有效降低数据中心用电成本、减少碳排放。"
+    }
+  ],
+  "notes": [
+    "‘全国首个’为发布方本地表述，本件按原文照录。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/tpxw/1971611.html",
+      "name": "从“草原云谷”到“Token之都”——乌兰察布市加快构建全链条数智产业新生态"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/computing-hub-energy.jsonld",
+      "name": "Ulanqab Computing Power Energy and Green Electricity Supply"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

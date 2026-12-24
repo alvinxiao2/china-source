@@ -1,0 +1,117 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-industry:shenzhen-industry-authorities",
+  "name": "深圳市工业和信息化局机构与产业服务机构（产业口径）",
+  "description": "深圳市工业和信息化局产业相关的内设机构与直属机构（照源页逐字）。内设机构含产业规划和集群发展处、产业园区处、高新区发展处、人工智能产业发展处(制造业创新处)、软件和信息服务业处（数字产业处）、电子信息处、装备工业处、材料工业处（工业节能和综合利用处）、汽车产业处、工业投资处。",
+  "numberOfItems": 10,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "产业规划和集群发展处",
+      "description": "拟订工业和信息化领域的发展战略和中长期规划并组织实施；牵头工业和信息化领域的战略性新兴产业工作；依职责统筹产业集群工作；牵头推动先进制造业发展。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "产业园区处",
+      "description": "承担产业园区相关职责（见市工信局内设机构）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "高新区发展处",
+      "description": "承担高新区发展相关职责（见市工信局内设机构）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "人工智能产业发展处(制造业创新处)",
+      "description": "承担人工智能产业发展与制造业创新相关职责（见市工信局内设机构）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "软件和信息服务业处（数字产业处）",
+      "description": "承担软件和信息服务业、数字产业相关职责（见市工信局内设机构）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "政策法规处（产融合作处）",
+      "description": "拟订工业和信息化领域的综合性政策措施，牵头建立政策体系，组织起草有关地方性法规、规章草案。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "市中小企业服务局（直属机构）",
+      "description": "统筹指导全市中小企业服务工作；负责本市优质中小企业梯度培育工作的具体实施。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "市产业园区综合服务中心（直属机构）",
+      "description": "承担产业园区（含高新区、自创区、先进制造业园区等）公共配套服务体系建设等工作。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "市工业展览馆（直属机构）",
+      "description": "承担展示我市工业经济成就、组织国内外各类展览展销招商会、推动工业品牌建设等工作。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "市无线电监测管理站（直属机构）",
+      "description": "承担无线电监测与技术审查等工作。"
+    }
+  ],
+  "source": "https://gxj.sz.gov.cn/xxgk/xxgkml/jgzn/nsjg/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://gxj.sz.gov.cn/xxgk/xxgkml/jgzn/nsjg/index.html",
+  "documentTitle": "内设机构（深圳市工业和信息化局）",
+  "documentTitleEn": "Internal Departments (Shenzhen Municipal Bureau of Industry and Information Technology)",
+  "documentIssuers": [
+    "深圳市工业和信息化局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市工业和信息化局（《内设机构（深圳市工业和信息化局）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "source 取自“内设机构”栏目；直属机构（市中小企业服务局等）见“直属机构”栏目 https://gxj.sz.gov.cn/xxgk/xxgkml/jgzn/zsjg/index.html（同 200）。",
+    "本件 itemListElement 为产业相关机构（非全量机构），照源页逐字/忠实转写。"
+  ],
+  "isBasedOn": "https://gxj.sz.gov.cn/xxgk/xxgkml/jgzn/nsjg/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://gxj.sz.gov.cn/xxgk/xxgkml/jgzn/nsjg/index.html",
+      "name": "内设机构（深圳市工业和信息化局）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/shenzhen-industry-authorities.jsonld",
+      "name": "深圳市工业和信息化局机构与产业服务机构（产业口径）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

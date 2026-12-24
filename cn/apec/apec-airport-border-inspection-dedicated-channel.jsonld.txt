@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:apec:apec-airport-border-inspection-dedicated-channel",
+  "name": "深圳机场口岸 APEC 参会代表边检专用通道",
+  "alternateName": "APEC Dedicated Border Inspection Channel at Shenzhen Airport",
+  "description": "深圳机场边检站在口岸现场开通“APEC参会代表专用通道”，同步优化外国人入境卡网上填报系统、升级智能化信息采集设备，并深化“预警测流、分类导流、高峰削流”全链条疏导机制。截至 2026 年 9 月 6 日，经深圳机场口岸入出境的 APEC 成员经济体外国人已超 100 万人次，同比增长 31.1%，较上年提前 65 天达到百万量级；深圳宝安国际机场已与 APEC 成员经济体中的 15 个国家（地区）开通直航客运航线。",
+  "totalTime": "PT15M",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "持 APEC 商务旅行卡或参会证件的代表，抵深后经口岸现场“APEC参会代表专用通道”办理边检手续。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "提前通过网上系统填报外国人入境卡，现场有警力引导填报。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "配合升级后的智能化信息采集设备完成信息采集，缩短通关时间。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "高峰时段按“预警测流、分类导流、高峰削流”机制分流，听从现场引导。"
+    }
+  ],
+  "source": "https://news.cpd.com.cn/n3559/926/t_1249958.html",
+  "datePublished": "2026-09-12",
+  "datePublishedBasis": "page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-10-18",
+  "reviewByDate": "2026-11-17",
+  "reviewIntervalDays": 30,
+  "documentTitle": "深圳机场边检站查验APEC成员经济体外国人超百万人次",
+  "documentTitleEn": "Shenzhen Airport Border Inspection Station Handles Over One Million APEC-Economy Foreign Nationals",
+  "documentIssuers": [
+    "中国警察网"
+  ],
+  "retrievedAt": "2026-10-18",
+  "dateModified": "2026-10-18",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国警察网（《深圳机场边检站查验APEC成员经济体外国人超百万人次》，https://news.cpd.com.cn/n3559/926/t_1249958.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-18\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": [
+    "https://news.cpd.com.cn/n3559/926/t_1249958.html"
+  ],
+  "evidence": [
+    {
+      "fact": "口岸现场开通APEC参会代表专用通道",
+      "anchor": "同时在口岸现场开通APEC参会代表专用通道，优化外国人入境卡网上填报系统，升级智能化信息采集设备，努力提升旅客通关效率。"
+    },
+    {
+      "fact": "截至9月6日，经深圳机场口岸入出境APEC成员经济体外籍旅客超100万人次，同比增31.1%，提前65天",
+      "anchor": "截至9月6日，今年以来经深圳机场口岸入出境、来自APEC成员经济体的外国人超100万人次，同比增长31.1%，较去年提前65天达到百万量级。"
+    },
+    {
+      "fact": "深圳机场与APEC成员经济体15个国家（地区）开通直航客运航线",
+      "anchor": "深圳宝安国际机场目前已与APEC成员经济体中的15个国家（地区）开通了直航客运航线"
+    },
+    {
+      "fact": "商务访问与观光休闲占70.5%，免签入境占65.1%",
+      "anchor": "在入境的APEC成员经济体外籍客流中，以商务访问、观光休闲为目的的占70.5%，同比增长31.7%；通过免签方式入境的占65.1%，同比增长42.3%。"
+    },
+    {
+      "fact": "疏导机制“预警测流、分类导流、高峰削流”",
+      "anchor": "深圳机场边检站进一步深化“预警测流、分类导流、高峰削流”全链条疏导机制，制定专项勤务保障方案"
+    }
+  ],
+  "notes": [
+    "本件专指机场口岸边检环节；海关“先期机检”见 apec-airport-frictionless-clearance。",
+    "专用通道对象为 APEC 参会代表，普通旅客通行安排以边检现场指引为准。"
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "Shenzhen airport APEC dedicated channel",
+    "APEC border inspection fast lane Shenzhen",
+    "АТЭС Шэньчжэнь аэропорт погранконтроль",
+    "canal APEC aeropuerto Shenzhen"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://news.cpd.com.cn/n3559/926/t_1249958.html",
+      "name": "深圳机场边检站查验APEC成员经济体外国人超百万人次"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/apec-airport-border-inspection-dedicated-channel.jsonld",
+      "name": "深圳机场口岸 APEC 参会代表边检专用通道"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

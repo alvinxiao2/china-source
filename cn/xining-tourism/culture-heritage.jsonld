@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xining-tourism:culture-heritage",
+  "name": "西宁历史文化与文物",
+  "alternateName": "Xining — Culture and Heritage",
+  "description": "西宁地处黄土高原和青藏高原结合部，是多民族人口聚居城市，文化艺术具有浓郁的民族特色和地方特色。藏传佛教圣地塔尔寺的酥油花、堆绣、壁画被誉为“艺术三绝”，湟中农民画在国内外享有盛誉。戏剧有眉户剧、平弦剧、藏戏、灯影戏、豫剧、秦腔，曲艺有平弦、越弦、下弦、道情、贤孝；歌舞音乐有汉族社火、土族安昭、回族宴席舞、撒拉族婚礼舞、藏族锅庄舞等，民歌以“花儿”为代表，青海是“花儿”的故乡。",
+  "text": [
+    "西宁地处黄土高原和青藏高原结合部，是一个多民族人口聚居城市，其文化艺术的发展具有浓郁的民族特色和地方特色。",
+    "藏传佛教圣地塔尔寺的酥油花、堆绣、壁画被誉为“艺术三绝”，和湟中农民画等在国内外享有盛誉。",
+    "戏剧主要有眉户剧平弦剧、藏戏、灯影戏、豫剧秦腔;曲艺主要有平弦、越弦下弦、道情、贤孝。",
+    "歌舞音乐主要有汉族的社火、土族的安昭回族的宴席舞、撒拉族的婚礼舞、藏族的锅庄舞以及藏传佛教寺院在祭祀、典礼、法会时演奏的寺庙音乐。",
+    "民歌主要有汉族、回族土族、拉族喜爱的“花儿”和藏族的“伊”等。",
+    "青海是“花儿”的故乡，居住在这里的各族群众，无论在田间耕作、山野放牧、外出打工或路途赶车，只要有闲暇时间，都要“漫”(“唱”的意思)上几句悠扬的“花儿”。"
+  ],
+  "datePublished": "2022-06-09",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.xining.gov.cn/zjxn/xngk/rw/wh/202102/t20210201_72941.html",
+  "sourceEn": "https://www.xining.gov.cn/zjxn/xngk/rw/wh/202102/t20210201_72941.html",
+  "isBasedOn": "https://www.xining.gov.cn/zjxn/xngk/rw/wh/202102/t20210201_72941.html",
+  "documentTitle": "文化_西宁市人民政府",
+  "documentTitleEn": "Xining Culture and Heritage — Municipal Government Portal",
+  "documentIssuers": [
+    "西宁市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西宁市人民政府（《文化_西宁市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面标注发布日期：2022-06-09。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xining.gov.cn/zjxn/xngk/rw/wh/202102/t20210201_72941.html",
+      "name": "文化_西宁市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xining-tourism/culture-heritage.jsonld",
+      "name": "西宁历史文化与文物"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

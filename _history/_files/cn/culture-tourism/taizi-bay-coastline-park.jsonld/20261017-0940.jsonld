@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:taizi-bay-coastline-park",
+  "name": "太子湾滨海岸线公园",
+  "description": "太子湾滨海岸线公园占地约22.85万㎡，山、海、港、城在此完美共生，打造出一幅绵延的滨海城市画卷。公园里的270°环形海景长廊是观海景的绝佳胜地，可以将深圳湾跨海大桥和香港群山尽收眼底；亮橙红色廊亭上的“城市取景框”，将海、灯塔、城市建筑框成一幅画。",
+  "address": "南山区汇海路与太子湾路交叉口280米（太子湾滨海岸线公园）",
+  "source": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12661493.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12661493.html",
+  "documentTitle": "太子湾滨海岸线公园",
+  "documentTitleEn": "Taizi Bay Coastline Park",
+  "documentIssuers": [
+    "深圳艺文惠",
+    "深圳地铁",
+    "ShenzhenLOOK"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "交通：地铁12号线太子湾站C出口，步行10分钟左右。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳艺文惠、深圳地铁、ShenzhenLOOK（《太子湾滨海岸线公园》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/kh/bhgy/content/post_12661493.html",
+  "datePublishedBasis": "not-stated"
+}

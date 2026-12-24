@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-emergency:meteorological-disaster-warning-regulation",
+  "name": "Provisions of Shenzhen Municipality on the Issuance of Meteorological Disaster Warning Signals (Decree No. 334 of the Shenzhen Municipal People's Government)",
+  "description": "The \"Provisions of Shenzhen Municipality on the Issuance of Meteorological Disaster Warning Signals\" (Decree No. 334 of the Shenzhen Municipal People's Government),effective from 1 March 2021. A meteorological disaster warning signal under the Provisions means warning information issued to the public by the Municipal Meteorological Bureau (Observatory),alone or together with the relevant departments.",
+  "source": "https://weather.sz.gov.cn/qixiangfuwu/yujingfuwu/yujingfabuguiding/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://weather.sz.gov.cn/qixiangfuwu/yujingfuwu/yujingfabuguiding/index.html",
+  "documentTitle": "深圳市气象灾害预警信号发布规定",
+  "documentTitleEn": "Provisions of Shenzhen Municipality on the Issuance of Meteorological Disaster Warning Signals",
+  "documentIssuers": [
+    "Shenzhen Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal People's Government (\"Provisions of Shenzhen Municipality on the Issuance of Meteorological Disaster Warning Signals\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Source: Shenzhen Meteorological Bureau; updated on 2021-02-20.",
+    "The Provisions were deliberated and adopted at the 246th executive meeting of the 6th Municipal Government on 15 December 2020, promulgated by the Mayor on 12 January 2021, and effective from 1 March 2021 (verbatim from the source page).",
+    "The 14 warning-signal categories and the phrase \"issued in both Chinese and English\" are rendered verbatim from the source page, adding nothing."
+  ],
+  "isBasedOn": "https://weather.sz.gov.cn/qixiangfuwu/yujingfuwu/yujingfabuguiding/index.html",
+  "datePublishedBasis": "not-stated"
+}

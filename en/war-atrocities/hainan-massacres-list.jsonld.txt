@@ -1,0 +1,182 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:hainan-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Hainan (Partial List)",
+  "description": "Massacres committed by the Japanese invading army in Hainan listed in the article \"Record of Japanese Atrocities in Hainan Province, February 1939 - August 1945 (Part 6)\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 6 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Hainan Island.",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Dongshanyuan and Gaolin Village Massacre, Qiongdong County",
+      "item": {
+        "@type": "Event",
+        "name": "Dongshanyuan and Gaolin Village Massacre, Qiongdong County",
+        "startDate": "1941年12月冬至",
+        "location": {
+          "@type": "Place",
+          "name": "Xianliang Township, Qiongdong County (now Qionghai, Hainan)"
+        },
+        "description": "The Japanese obtained a list of villagers who had delivered grain tax after a captured liaison, Chen Bihua, was killed, and two youth-league members, Liu Zeyi and Chen Mingzhong, defected to them. Two days before the massacre they detained 12 villagers at the Tayang strongpoint and had village head Chen Yiwen urge the fugitives to return. Before dawn on the winter-solstice day of December 1941, troops from Tayang and collaborationist militia, guided by the traitors, rushed the two villages, pushed 47 old people and children into the houses of Chen Degui and Chen Zhixi, piled on firewood and straw, poured petrol and set them alight; none of the 47 survived. The 12 held at the strongpoint were also killed and both villages burned to ashes. On the fifth day of the first lunar month the troops returned and bayoneted 5 villagers who had escaped the first massacre and were hiding in a field shelter. Of more than 80 people in the two villages only 19 survived, and 13 households were wiped out entirely.",
+        "casualtiesEn": "47人被烧死，12人被杀，5人后被刺死；两村80多人仅存19人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Atrocities against Miners at Yangjiaoling, Tunchang County",
+      "item": {
+        "@type": "Event",
+        "name": "Atrocities against Miners at Yangjiaoling, Tunchang County",
+        "startDate": "1942年-1945年7月",
+        "location": {
+          "@type": "Place",
+          "name": "Yangjiaoling, Tunchang County, Hainan"
+        },
+        "description": "While building roads from Yangjiaoling to Huangling and Nankun in early 1942 the Japanese found a crystal deposit and, after surveys by Mitsubishi Mining, began mining. Between 1942 and July 1945 they extracted and shipped to Japan 148.4 tons of ore; during the mining period more than 1600 miners from Tunchang county died from killing, beating, forced labour and workplace injury, out of more than 2000 conscripted over three years — a death rate of 80 per cent. Miners slept on the ground in three wall-less thatched sheds ringed by barbed wire, were given two rice balls and a scrap of salt fish a day, and worked 12-hour shifts in the open pit; those caught after escaping were tied to posts and used for target practice.",
+        "casualtiesEn": "矿工死亡1600多人（3年征工2000多人，死亡率80%）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Meilun Village Massacre, Tingmai County",
+      "item": {
+        "@type": "Event",
+        "name": "Meilun Village Massacre, Tingmai County",
+        "startDate": "1942年3月下旬",
+        "location": {
+          "@type": "Place",
+          "name": "Meilun Village, Tingmai County (now Yaxin Village, Meiting Township), Hainan"
+        },
+        "description": "In late March 1942 Japan massed more than 2000 troops in Tingmai county for a sweep. One day they surrounded Meilun village and forced the villagers into a stone-walled house, searching house to house: those who fled were bayoneted or had their hearts cut out, babies were thrown into the air onto bayonets, and one villager was crushed to pulp in a sugar-cane mill. More than 130 other villagers were driven into the house; the troops sealed the doors, piled on firewood, poured petrol and set it alight, burning the whole building and then the village. The same day they burned and killed in the villages of Quncang, Yatou, Yasong, Yanan, Xincun and Meizhong, killing more than 30 people.",
+        "casualtiesEn": "130多个村民被烧死；附近村庄另被杀死30多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Lingmen Massacre, Qiongzhong County",
+      "item": {
+        "@type": "Event",
+        "name": "Lingmen Massacre, Qiongzhong County",
+        "startDate": "1942年3月",
+        "location": {
+          "@type": "Place",
+          "name": "Lingmen Market Town, Qiongzhong County, Hainan"
+        },
+        "description": "In March 1942 Lingmen market town was bombed day after day, killing more than 20 residents and wounding more than 50. When one of 12 raiding aircraft crashed after its fuel tank exploded and the search for its pilot failed, the Japanese retaliated: at 4 p.m. more than 100 troops from the Sanjiaoling strongpoint drove on Lingmen, shooting more than 100 villagers and raping more than 30 women at Jiju village on the way, and at Aijieyuan hacked 18 captured villagers to death one by one into a fire, villager Chen Qinzhu alone fighting free. That single day more than 300 villagers were killed in the Lingmen area. In 1943, after conscripting more than 1000 labourers from 12 villages, the troops once beheaded more than 100 people into a pit and machine-gunned it. In the four years from 1942 to the Japanese surrender, more than 400 villagers were killed in the Lingmen area.",
+        "casualtiesEn": "一天内屠杀300多人；1942年至1945年共残杀400多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Wupo Massacre, Tunchang County",
+      "item": {
+        "@type": "Event",
+        "name": "Wupo Massacre, Tunchang County",
+        "startDate": "1943年10月中旬",
+        "location": {
+          "@type": "Place",
+          "name": "Cunzai Village, Wupo Market Town, Tunchang County, Hainan"
+        },
+        "description": "In the summer of 1942 twelve Japanese aircraft bombed and strafed Wupo market town, flattening a town of more than 200 shops, and the area was then occupied. In mid-October 1943 four collaborationist soldiers robbing Cunzai village were ambushed and Wang Shenglin killed; the next day more than 100 Japanese troops came from the Nanlü strongpoint with collaborationist units to sweep Cunzai, Nandong and Congliang, Cunzai suffering worst: three elderly, infirm women including Yu Chongling were bayoneted and the wife of Yu Gaoluan, née Wang, was crushed to death with a wooden club, and villagers were sentenced to 15 days of forced labour. That winter another 25 people in Cunzai died of cold and hunger.",
+        "casualtiesEn": "3名老妇被刺死、1名妇女被夹死；村仔村当年冬季死去25人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Wenbei Massacre, Wenchang County",
+      "item": {
+        "@type": "Event",
+        "name": "Wenbei Massacre, Wenchang County",
+        "startDate": "1942年11月初",
+        "location": {
+          "@type": "Place",
+          "name": "Northeastern plain of Wenchang County (Dongge, Luodou, Baofang townships), Hainan"
+        },
+        "description": "In September and October 1942 Japanese forces swept the northeastern plain of Wenchang repeatedly using “net-dragging” and “flea-combing” tactics. In early November they netted Dongge township: more than 300 people from Liukeng, Liucui and other villages were caught and herded onto open ground, machine-guns were set up around them, and when no one named Communist cadres the troops opened fire, so that more than 300 fell in an instant, with the wounded shot or bayoneted where they lay. Another day more than 100 villagers of Xiutian village in Luodou township were locked in two brick houses, firewood piled around them and petrol poured on; more than 10 young men broke down the door and escaped, the rest died in the flames. The Wenbei sweep killed more than 3700 villagers and burned more than 7000 brick-built houses.",
+        "casualtiesEn": "300多人被机枪扫射；文北大“扫荡”共杀害3700多人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-678-149319.html",
+  "datePublished": "2025-10-28",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-678-149319.html",
+  "documentTitle": "日寇暴行录：1939年2月—1945年8月日军在海南省的暴行(6)",
+  "documentTitleEn": "Record of Japanese Atrocities in Hainan Province, February 1939 - August 1945 (Part 6)",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "Taken from part 6 of the Hainan section of a reprinted atrocity compendium; the 6 entries follow that instalment's subheadings. Parts 1-5, 7 and 8 are separate instalments and are not included, so this is not a complete count for the province.",
+    "The opening Dongshanyuan and Gaolin passage has no subheading but gives a date (winter solstice, December 1941), a place and a death toll, so it is entered separately.",
+    "Figures are transcribed exactly as published, with no conversion or summation; the source's own formulations such as “of more than 80 people only 19 survived” and “more than 2000 conscripted over three years, a death rate of 80 per cent” are kept as written and no totals are derived from them.",
+    "The county name “Tingmai” is reproduced as printed in the source."
+  ],
+  "evidence": [
+    {
+      "anchor": "47人无一幸免。据点里扣押的12人也被杀害"
+    },
+    {
+      "anchor": "采矿期间屯昌县被杀、打、服苦役和工伤死亡的矿工有1600多人"
+    },
+    {
+      "anchor": "其他130多个村民全被吓呆了"
+    },
+    {
+      "anchor": "就在这一天，岭门地区被日军屠杀的村民达300多人"
+    },
+    {
+      "anchor": "1942年至日本投降时的4年内，日军在岭门地区共残杀无辜村民400多人"
+    },
+    {
+      "anchor": "村民虞崇龄等3位年老病残的老妇，被刺刀刺死"
+    },
+    {
+      "anchor": "瞬间，300多人全倒在血泊中"
+    },
+    {
+      "anchor": "日军文北大“扫荡”，杀害无辜村民3700多人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Record of Japanese Atrocities in Hainan Province, February 1939 - August 1945 (Part 6)\" (2025-10-28)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-678-149319.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-678-149319.html",
+      "name": "日寇暴行录：1939年2月—1945年8月日军在海南省的暴行(6)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/hainan-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Hainan (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

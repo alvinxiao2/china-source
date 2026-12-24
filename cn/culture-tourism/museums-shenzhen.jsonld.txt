@@ -1,0 +1,276 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:culture-tourism:museums-shenzhen",
+  "name": "深圳市博物馆一览表",
+  "description": "深圳市文化广电旅游体育局公布的博物馆一览表（日期：2026-01-28）第一页，列出 20 家博物馆的名称、地址与开馆时间，含深圳博物馆古代艺术馆、深圳博物馆历史民俗馆、深圳市改革开放展览馆、深圳市南山博物馆、招商局历史博物馆、深圳市中英街历史博物馆等。",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "深圳博物馆古代艺术馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳博物馆古代艺术馆",
+        "address": "福田区深南中路同心路6号",
+        "description": "开馆时间 9:00—18:00，周一闭馆"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "深圳博物馆历史民俗馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳博物馆历史民俗馆",
+        "address": "深圳市福田区福中路市民中心A区",
+        "description": "开馆时间 9:00—18:00，周一闭馆"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "深圳市改革开放展览馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市改革开放展览馆",
+        "address": "深圳市福田区福中路184号（深圳市当代艺术与城市规划馆四楼、五楼）",
+        "description": "开馆时间 9:00—18:00，周一闭馆"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "深圳市福田区华强北博物馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市福田区华强北博物馆",
+        "address": "深圳市福田区华强北路1058号广博现代之窗大厦5楼",
+        "description": "开馆时间 10:00-18:00，17:30停止入馆（逢周一闭馆），国家法定节假日正常开放。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "深圳古生物博物馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳古生物博物馆",
+        "address": "罗湖区莲塘仙湖路160号仙湖植物园内",
+        "description": "开馆时间 闭馆改造，学校团体可预约参观。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "深圳市南山博物馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市南山博物馆",
+        "address": "南山区南山大道2093号",
+        "description": "开馆时间 10:00-18:00（17:30停止入馆，周一闭馆，重大节假日除外）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "深圳市南山区南头古城博物馆（南山博物馆分馆）",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市南山区南头古城博物馆（南山博物馆分馆）",
+        "address": "南山区南头街道较场路2号",
+        "description": "开馆时间 周二至周日10:00-17:00(16:30停止入场) 逢周一闭馆(国家法定重大节假日除外)"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "深圳市南山区天后博物馆（南山博物馆分馆）",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市南山区天后博物馆（南山博物馆分馆）",
+        "address": "南山区赤湾6号",
+        "description": "开馆时间 周二至周日9:00-16:00（15:00停止入场） 每月每逢初一、十五开放时间为8:00-16:00 逢周一闭馆（国家法定重大节假日及传统民俗节庆、初一、十五、十六除外）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "招商局历史博物馆",
+      "item": {
+        "@type": "Place",
+        "name": "招商局历史博物馆",
+        "address": "南山区蛇口沿山路21号",
+        "description": "开馆时间 9:00-12:00，14:00-18:00（周日闭馆，春节及国庆长假后四天，其他小长假第一天闭馆）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "深圳中国钢结构博物馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳中国钢结构博物馆",
+        "address": "南山区中心路3331号中建科工大厦西侧",
+        "description": "开馆时间 09:00-17:00（周一闭馆，除春节外国家法定假日正常开放）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "深圳南山法律文化博物馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳南山法律文化博物馆",
+        "address": "深圳市南山区玉泉路26号",
+        "description": "开馆时间 9:00-12:00，14:00-18:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "深圳市中英街历史博物馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市中英街历史博物馆",
+        "address": "盐田区沙头角镇内环城路9号",
+        "description": "开馆时间 9:00-12:00，14:00-17:00（逢周一闭馆）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "深圳（宝安）劳务工博物馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳（宝安）劳务工博物馆",
+        "address": "宝安区石岩街道上屋社区永和路6号",
+        "description": "开馆时间 9:00-21:00，每周一闭馆（重要节假日期间开放，重要节假日后的第一天闭馆）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "中共宝安县第一次代表大会纪念馆",
+      "item": {
+        "@type": "Place",
+        "name": "中共宝安县第一次代表大会纪念馆",
+        "address": "宝安区燕罗街道公园路24号素白陈公祠",
+        "description": "开馆时间 周一至周五 9:00-12:00，14:00-18:00； 周六 9:00-12:00，14:00-17:30；周日及法定节假日闭馆。"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "深圳市龙岗区客家民俗博物馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市龙岗区客家民俗博物馆",
+        "address": "龙岗区龙岗街道南联社区罗瑞合北街一号",
+        "description": "开馆时间 9:00-17:30（周一闭馆，节假日正常开放）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "深圳市中医药博物馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市中医药博物馆",
+        "address": "龙岗区体育新城大运路1号",
+        "description": "开馆时间 8:00-12:00，14:00-17:00"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "深圳市龙华区白石龙文化名人大营救纪念馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市龙华区白石龙文化名人大营救纪念馆",
+        "address": "龙华区民治街道白石龙老村1号",
+        "description": "开馆时间 9:00-12:00，14:00-17:30（周一闭馆）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "深圳市坪山区东江纵队纪念馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市坪山区东江纵队纪念馆",
+        "address": "深圳市坪山区坪山街道东纵路230-1号",
+        "description": "开馆时间 9:00-17:30（周一闭馆）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "深圳市大鹏新区大鹏古城博物馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳市大鹏新区大鹏古城博物馆",
+        "address": "大鹏新区大鹏街道鹏城社区赖府巷10号",
+        "description": "开馆时间 9:00-17:00（周一闭馆）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "深圳大鹏半岛国家地质公园博物馆",
+      "item": {
+        "@type": "Place",
+        "name": "深圳大鹏半岛国家地质公园博物馆",
+        "address": "大鹏新区南澳街道地质公园路",
+        "description": "开馆时间 周二至周五9:30-16:30休息日、法定节假日9:30-17:30"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/whl/bwgylb/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/whl/bwgylb/index.html",
+  "documentTitle": "博物馆一览表",
+  "documentTitleEn": "List of Museums in Shenzhen",
+  "documentIssuers": [
+    "深圳市文化广电旅游体育局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "官方名录页（深圳市文化广电旅游体育局，2026-01-28）为分页表，本件收录第一页 20 条；完整名单以官方页面实时信息为准。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市文化广电旅游体育局（《博物馆一览表》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/whl/bwgylb/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wtl.sz.gov.cn/ggfw/whl/bwgylb/index.html",
+      "name": "博物馆一览表"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/museums-shenzhen.jsonld",
+      "name": "深圳市博物馆一览表"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xiongan-policy:private-investment-funding-support-plan",
+  "name": "Implementation Plan on Further Strengthening Funding and Factor Support for Private Investment",
+  "alternateName": "关于进一步加强民间投资资金和要素保障的实施方案",
+  "description": "Released by the Reform and Development Bureau of Xiongan New Area on April 20,2026. Based on the new area's phased characteristics of \"two equal emphases\" and \"three simultaneous advances,\" the plan aims to build a funding and factor support system of \"government guidance.",
+  "text": [
+    "Implementation Plan on Further Strengthening Funding and Factor Support for Private Investment (Reform and Development Bureau of Xiongan New Area, 2026-04-20)",
+    "1. Leverage government special bonds to guide and mobilize private investment. Relying on the new area's \"self-review and self-issuance\" policy advantage for government special bonds, explore a coordination mechanism between special bonds and private investment."
+  ],
+  "datePublished": "2026-04-20",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/20260420/1f8cfa98d8864238b0f37f074f03acd5/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260420/1f8cfa98d8864238b0f37f074f03acd5/c.html",
+  "documentTitle": "关于进一步加强民间投资资金和要素保障的实施方案",
+  "documentTitleEn": "Implementation Plan on Further Strengthening Funding and Factor Support for Private Investment",
+  "documentIssuers": [
+    "Reform and Development Bureau of Hebei Xiongan New Area"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Reform and Development Bureau of Hebei Xiongan New Area (\"关于进一步加强民间投资资金和要素保障的实施方案\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译"
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260420/1f8cfa98d8864238b0f37f074f03acd5/c.html"
+}

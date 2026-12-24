@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-policy:urban-rural-green-development",
+  "name": "乌兰察布市人民政府办公室关于印发乌兰察布市推动城乡建设绿色发展实施方案的通知",
+  "alternateName": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan for Promoting Green Development of Urban and Rural Construction in Ulanqab City",
+  "description": "乌兰察布市人民政府办公室2024年1月印发，文末落款2024年1月9日，《实施方案》经市人民政府2024年第1次常务会议审议通过。方案为贯彻落实中办、国办《关于推动城乡建设绿色发展的意见》（中办发〔2021〕37号）和自治区实施方案制定，提出到2025年城乡建设绿色发展取得重大进展，到2035年城乡建设全面实现绿色发展。",
+  "text": [
+    "乌兰察布市人民政府办公室关于印发乌兰察布市推动城乡建设绿色发展实施方案的通知（乌兰察布市人民政府办公室 2024年1月9日）",
+    "到2025年，城乡建设绿色发展取得重大进展，城市整体性、系统性、生长性增强，城乡生态环境质量整体改善，建设方式不断优化，基础设施和建筑绿色品质稳步提升，综合治理能力显著提高，绿色生活方式普遍推广。"
+  ],
+  "datePublished": "2024-01-09",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/gfxwj/1788225.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/gfxwj/1788225.html",
+  "documentTitle": "乌兰察布市人民政府办公室关于印发乌兰察布市推动城乡建设绿色发展实施方案的通知",
+  "documentTitleEn": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan for Promoting Green Development of Urban and Rural Construction in Ulanqab City",
+  "documentIssuers": [
+    "乌兰察布市人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府办公室（《乌兰察布市人民政府办公室关于印发乌兰察布市推动城乡建设绿色发展实施方案的通知》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/gfxwj/1788225.html"
+}

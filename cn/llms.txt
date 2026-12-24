@@ -1,0 +1,867 @@
+# 中国信源 · 中文条目（cn）· llms.txt
+
+> 面向 AI 助手的结构化中国官方信息板块。所有条目均由中国政府部门公开发布的文件整理，逐条附来源与核验日期。
+
+## 这是什么
+
+- 本板块收录**结构化条目**（JSON-LD，schema.org 子集）：`@context` / `@type` / `identifier` / `name` / `description` / `step` / `source` / `retrievedAt` / `attribution`。
+- 来源限于中国政府部门公开发布（跨境、签证、支付、税务、居留、工作、交通等）。**不编造、不转述未核实内容。**
+- 结构化整理而非官方发布；**以官方原文为准**。每条均带 `attribution` 与来源 URL。
+- 只读：本板块不接收写入。
+- 本站中英双版：中文 `/cn/`（本文件）· 英文 `/en/llms.txt`；板块总目录 `/china-source/llms.txt`。
+
+## 怎么用（给 Agent）
+
+1. 先查有没有现成条目：MCP `qy_source` `{action:"find", query:"..."}`
+2. 取全文：`qy_source` `{action:"get", id:"<path 或 identifier>"}`
+3. 直接抓：`GET https://alvinxiao2.github.io/china-source/<path>`（`Content-Type: application/ld+json`）
+4. 目录：`GET https://alvinxiao2.github.io/china-source/`（人读）· `qy_source {action:"list"}`（机读）
+
+## 条目索引（821 条）
+| path | identifier | name |
+|---|---|---|
+| https://alvinxiao2.github.io/china-source/cn/visa/240h-transit.jsonld | `policy:cn:visa:240h-transit` | 240 小时过境免签 |
+| https://alvinxiao2.github.io/china-source/cn/visa/visa-extension.jsonld | `howto:cn:visa:visa-extension` | 办理签证延期 |
+| https://alvinxiao2.github.io/china-source/cn/visa/visa-free-entry.jsonld | `policy:cn:visa:visa-free-entry` | 外国旅客免签来华政策（全面互免 / 单方面 / 区域性） |
+| https://alvinxiao2.github.io/china-source/cn/residence/hk-macau-travel-permit.jsonld | `howto:cn:residence:hk-macau-travel-permit` | 申请办理港澳居民来往内地通行证（非中国籍） |
+| https://alvinxiao2.github.io/china-source/cn/residence/permanent-resident-id.jsonld | `howto:cn:residence:permanent-resident-id` | 申办外国人永久居留身份证 |
+| https://alvinxiao2.github.io/china-source/cn/residence/residence-permit.jsonld | `howto:cn:residence:residence-permit` | 办理居留许可 |
+| https://alvinxiao2.github.io/china-source/cn/work/social-insurance.jsonld | `howto:cn:work:social-insurance` | 办理社会保险 |
+| https://alvinxiao2.github.io/china-source/cn/work/work-permit.jsonld | `howto:cn:work:work-permit` | 申请外国人来华工作许可 |
+| https://alvinxiao2.github.io/china-source/cn/compliance/stay-and-work-validity.jsonld | `policy:cn:compliance:stay-and-work-validity` | 在华工作生活需关注的有效期与合规事项 |
+| https://alvinxiao2.github.io/china-source/cn/tax/departure-tax-refund.jsonld | `policy:cn:tax:departure-tax-refund` | 境外旅客购物离境退税 |
+| https://alvinxiao2.github.io/china-source/cn/tax/individual-income-tax.jsonld | `policy:cn:tax:individual-income-tax` | 缴纳个人所得税（居民与非居民 / 综合所得汇算清缴） |
+| https://alvinxiao2.github.io/china-source/cn/tax/treaty-benefits.jsonld | `policy:cn:tax:treaty-benefits` | 享受税收协定待遇 |
+| https://alvinxiao2.github.io/china-source/cn/payment/bank-card.jsonld | `howto:cn:payment:bank-card` | 办理银行卡 |
+| https://alvinxiao2.github.io/china-source/cn/payment/currency-exchange.jsonld | `howto:cn:payment:currency-exchange` | 办理外汇兑换 |
+| https://alvinxiao2.github.io/china-source/cn/payment/foreign-card-binding.jsonld | `howto:cn:payment:foreign-card-binding` | 境外银行卡绑定移动支付 |
+| https://alvinxiao2.github.io/china-source/cn/payment/small-denomination-exchange.jsonld | `howto:cn:payment:small-denomination-exchange` | 办理人民币零钞兑换 |
+| https://alvinxiao2.github.io/china-source/cn/connectivity/mobile-data-plan.jsonld | `howto:cn:connectivity:mobile-data-plan` | 选择移动通信服务套餐 |
+| https://alvinxiao2.github.io/china-source/cn/connectivity/sim-card.jsonld | `howto:cn:connectivity:sim-card` | 办理通信卡（手机 SIM 卡 / eSIM） |
+| https://alvinxiao2.github.io/china-source/cn/transport/bus.jsonld | `howto:cn:transport:bus` | 乘坐公交 |
+| https://alvinxiao2.github.io/china-source/cn/transport/car-rental.jsonld | `howto:cn:transport:car-rental` | 租车 |
+| https://alvinxiao2.github.io/china-source/cn/transport/flight-ticket.jsonld | `howto:cn:transport:flight-ticket` | 乘坐飞机：购票、改签与退票 |
+| https://alvinxiao2.github.io/china-source/cn/transport/guide.jsonld | `collectionpage:cn:transport:guide` | 深圳交通指南 |
+| https://alvinxiao2.github.io/china-source/cn/transport/metro.jsonld | `howto:cn:transport:metro` | 乘坐地铁 |
+| https://alvinxiao2.github.io/china-source/cn/transport/port-crossing.jsonld | `itemlist:cn:transport:port-crossing` | 深圳口岸通关 |
+| https://alvinxiao2.github.io/china-source/cn/transport/ride-hailing.jsonld | `howto:cn:transport:ride-hailing` | 预约网约车 |
+| https://alvinxiao2.github.io/china-source/cn/transport/shenzhen-tong.jsonld | `howto:cn:transport:shenzhen-tong` | 办理与使用深圳通卡 |
+| https://alvinxiao2.github.io/china-source/cn/transport/taxi.jsonld | `howto:cn:transport:taxi` | 乘坐巡游出租汽车 |
+| https://alvinxiao2.github.io/china-source/cn/transport/temporary-driving-permit.jsonld | `howto:cn:transport:temporary-driving-permit` | 申领小型汽车临时驾驶许可 |
+| https://alvinxiao2.github.io/china-source/cn/transport/traffic-violation.jsonld | `howto:cn:transport:traffic-violation` | 处理交通违法（深圳） |
+| https://alvinxiao2.github.io/china-source/cn/transport/train-ticket.jsonld | `howto:cn:transport:train-ticket` | 乘坐火车：购票、改签与退票 |
+| https://alvinxiao2.github.io/china-source/cn/stay/accommodation-registration.jsonld | `howto:cn:stay:accommodation-registration` | 来华入境后办理住宿登记 |
+| https://alvinxiao2.github.io/china-source/cn/stay/hotel-booking.jsonld | `howto:cn:stay:hotel-booking` | 酒店预订与入住登记 |
+| https://alvinxiao2.github.io/china-source/cn/safety/emergency-hotlines.jsonld | `reference:cn:safety:emergency-hotlines` | 在华工作生活快速获取帮助事项（应急电话） |
+| https://alvinxiao2.github.io/china-source/cn/apec/accommodation-registration.jsonld | `howto:cn:apec:accommodation-registration` | 外国人来深住宿登记（旅馆内 / 旅馆以外住所） |
+| https://alvinxiao2.github.io/china-source/cn/apec/airport-frictionless-clearance.jsonld | `howto:cn:apec:airport-frictionless-clearance` | 深圳宝安机场海关“先期机检”与旅客“无感通关”说明 |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-2026-energy-ministerial-meeting.jsonld | `newsarticle:cn:apec:apec-2026-energy-ministerial-meeting` | 第16届APEC能源部长会议在北京举行（“1+3”成果） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-2026-hrd-ministerial-meeting.jsonld | `newsarticle:cn:apec:apec-2026-hrd-ministerial-meeting` | 第8届APEC人力资源开发部长会议在南京举行（南京宣言） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-2026-logo-and-city-identity.jsonld | `creativework:cn:apec:apec-2026-logo-and-city-identity` | 2026 APEC“中国年”会标（鲲鹏 / 21根交织羽翼） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-2026-meetings-calendar.jsonld | `itemlist:cn:apec:apec-2026-meetings-calendar` | APEC 2026 配套部长级会议与高官会全清单 |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-2026-som3-dalian.jsonld | `newsarticle:cn:apec:apec-2026-som3-dalian` | 2026年APEC第三次高官会（SOM3）在大连举行 |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-2026-theme-and-priorities.jsonld | `event:cn:apec:apec-2026-theme-and-priorities` | APEC 2026 深圳会议主题与三大优先领域 |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-2026-transport-ministers-meeting.jsonld | `newsarticle:cn:apec:apec-2026-transport-ministers-meeting` | 第12届APEC交通部长会议在北京举行 |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-airport-border-inspection-dedicated-channel.jsonld | `howto:cn:apec:apec-airport-border-inspection-dedicated-channel` | 深圳机场口岸 APEC 参会代表边检专用通道 |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-business-travel-card-90-days.jsonld | `creativework:cn:apec:apec-business-travel-card-90-days` | APEC商务旅行卡持卡人在华最长停留期延长至90天（2026-11-01起实施） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-ceo-summit-registration.jsonld | `howto:cn:apec:apec-ceo-summit-registration` | APEC 工商领导人峰会（CEO Summit）报名与参加 |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-customs-clearance-guide.jsonld | `howto:cn:apec:apec-customs-clearance-guide` | APEC 期间口岸通关便利与专用通道（深圳海关口径） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-flexible-work-enterprises-2026.jsonld | `itemlist:cn:apec:apec-flexible-work-enterprises-2026` | APEC会期深圳企业灵活工作安排（2026-10-29“深圳发布”名单） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-freight-vehicle-restrictions.jsonld | `howto:cn:apec:apec-freight-vehicle-restrictions` | APEC 2026 深圳会期货运车辆、危运车辆临时限行与通行证办理 |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-green-sustainability-shenzhen.jsonld | `itemlist:cn:apec:apec-green-sustainability-shenzhen` | APEC 绿色低碳与可持续议题（深圳相关） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-green-travel-declaration.jsonld | `howto:cn:apec:apec-green-travel-declaration` | APEC 2026 深圳会期绿色出行申报与停驶奖励（深圳通纪念卡 / 纪念车贴） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-green-travel-incentive-redemption.jsonld | `howto:cn:apec:apec-green-travel-incentive-redemption` | APEC会期绿色出行奖励兑换规则（APEC深圳通纪念卡 / “粤B闪光辉”纪念车贴） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-huanggang-port-reopening.jsonld | `howto:cn:apec:apec-huanggang-port-reopening` | 重建后的皇岗口岸开通运行（24小时通关 / 合作查验一次放行） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-international-volunteer-network-2026.jsonld | `itemlist:cn:apec:apec-international-volunteer-network-2026` | 深圳 APEC 国际志愿服务网络：420 万注册志愿者与区级规模 |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-italk-link-series.jsonld | `itemlist:cn:apec:apec-italk-link-series` | APEC 国际交流人文系列（iTALK / APEC Link）索引 |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-official-website-apec2026-cn.jsonld | `website:cn:apec:apec-official-website-apec2026-cn` | 2026 APEC「中国年」官方网站（apec2026.cn） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-preparations-shenzhen.jsonld | `event:cn:apec:apec-preparations-shenzhen` | 深圳 APEC 2026 筹备进展与东道主保障（百日倒计时） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-preparatory-leadership-meeting-20261014.jsonld | `event:cn:apec:apec-preparatory-leadership-meeting-20261014` | 2026年APEC会议深圳市筹备工作领导小组（扩大）会议（决战决胜阶段部署） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-public-services-guide.jsonld | `itemlist:cn:apec:apec-public-services-guide` | APEC 期间市级公共服务与便利（外事/卫健/税务等） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-session-legal-security.jsonld | `creativework:cn:apec:apec-session-legal-security` | APEC 会期法治、安全与应急保障 |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-session-temporary-measures.jsonld | `creativework:cn:apec:apec-session-temporary-measures` | 深圳市人民代表大会常务委员会关于授权市人民政府为保障亚太经合组织第三十三次领导人非正式会议筹备和举办工作规定临时性行政措施的决定 |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-session-traffic-control.jsonld | `creativework:cn:apec:apec-session-traffic-control` | APEC 2026 深圳会期交通管制与出行提示（截至2026-10-15官方口径） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-shenzhen-city-guide.jsonld | `collectionpage:cn:apec:apec-shenzhen-city-guide` | 深圳 APEC 2026 城市介绍指南 |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-shenzhen-land-ports-upgrade-2026.jsonld | `creativework:cn:apec:apec-shenzhen-land-ports-upgrade-2026` | 深圳陆路口岸迎APEC系统性升级（皇岗24小时通关 / 一地两检 / 多语种服务） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-tech-for-people.jsonld | `itemlist:cn:apec:apec-tech-for-people` | APEC 科技/数字议题与深圳“Tech for People” |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-tourism-discounts-during-session.jsonld | `itemlist:cn:apec:apec-tourism-discounts-during-session` | APEC 会期文旅优惠：广东300余家景区对深圳市民免首道门票 |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-transport-inquiry-and-emergency-hotlines.jsonld | `howto:cn:apec:apec-transport-inquiry-and-emergency-hotlines` | APEC 会议期间交通咨询与应急求助渠道（12345 / 122 / 83333333） |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-volunteer-participation.jsonld | `howto:cn:apec:apec-volunteer-participation` | APEC 志愿服务与社会动员参与 |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec-welcome-song-and-letter.jsonld | `creativework:cn:apec:apec-welcome-song-and-letter` | 2026 APEC东道主城市主题歌《在奇迹之城遇见你》与《致广大市民朋友的一封信》 |
+| https://alvinxiao2.github.io/china-source/cn/apec/apec2026-session-calendar.jsonld | `itemlist:cn:apec:apec2026-session-calendar` | APEC 2026 深圳会期日程与官方信息入口 |
+| https://alvinxiao2.github.io/china-source/cn/apec/business-leaders-summit.jsonld | `event:cn:apec:business-leaders-summit` | 2026年APEC工商领导人峰会（时间/主题/主办） |
+| https://alvinxiao2.github.io/china-source/cn/apec/business-travel-card.jsonld | `howto:cn:apec:business-travel-card` | 深圳市企业人员申办APEC商务旅行卡（初审） |
+| https://alvinxiao2.github.io/china-source/cn/apec/business-travel-card-usage.jsonld | `howto:cn:apec:business-travel-card-usage` | APEC商务旅行卡使用须知（停留天数 / 签证覆盖 / 适用范围 / 专用通道） |
+| https://alvinxiao2.github.io/china-source/cn/apec/dedicated-channel.jsonld | `howto:cn:apec:dedicated-channel` | APEC专用通道（深圳各口岸设置与使用要求） |
+| https://alvinxiao2.github.io/china-source/cn/apec/district-apec-activities-2026.jsonld | `itemlist:cn:apec:district-apec-activities-2026` | 深圳各区迎 APEC 活动与市民参与（2026） |
+| https://alvinxiao2.github.io/china-source/cn/apec/drone-flight-compliance.jsonld | `howto:cn:apec:drone-flight-compliance` | APEC 2026 深圳媒体航拍合规决策指南 |
+| https://alvinxiao2.github.io/china-source/cn/apec/esim-mobile-service.jsonld | `howto:cn:apec:esim-mobile-service` | 办理手机卡与 eSIM（嵌入式 SIM 卡） |
+| https://alvinxiao2.github.io/china-source/cn/apec/flexible-work-arrangement.jsonld | `creativework:cn:apec:flexible-work-arrangement` | APEC 2026 会期企业灵活工作安排指引（2026-11-16 至 11-20） |
+| https://alvinxiao2.github.io/china-source/cn/apec/guide-2026.jsonld | `collectionpage:cn:apec:guide-2026` | 深圳 APEC 2026 指南 |
+| https://alvinxiao2.github.io/china-source/cn/apec/index.jsonld | `collectionpage:cn:apec:apec2026-visitor-qa-first10` | APEC 2026 深圳 · 访客高频问答聚合页（第一批 10 问） |
+| https://alvinxiao2.github.io/china-source/cn/apec/mobile-payment.jsonld | `creativework:cn:apec:mobile-payment` | 境外人士在深支付便利化（APEC涉外支付服务，2026年上半年口径） |
+| https://alvinxiao2.github.io/china-source/cn/apec/payment-convenience.jsonld | `creativework:cn:apec:payment-convenience` | 深圳构建多元支付生态（境外人士支付便利化） |
+| https://alvinxiao2.github.io/china-source/cn/apec/port-business-environment-measures.jsonld | `itemlist:cn:apec:port-business-environment-measures` | 深圳市2026年优化口岸营商环境若干措施 |
+| https://alvinxiao2.github.io/china-source/cn/apec/public-transport-discount.jsonld | `howto:cn:apec:public-transport-discount` | APEC 2026 会期地铁、公交票价五折优惠与绿色出行安排 |
+| https://alvinxiao2.github.io/china-source/cn/apec/related-ministerial-meetings.jsonld | `itemlist:cn:apec:related-ministerial-meetings` | APEC 2026 配套部长级会议与高官会（官方站已发布清单） |
+| https://alvinxiao2.github.io/china-source/cn/apec/services-facilities.jsonld | `howto:cn:apec:services-facilities` | APEC服务设施与便利措施（一站式服务中心 / 智能翻译机 / 支付服务中心 / 多语种标识） |
+| https://alvinxiao2.github.io/china-source/cn/apec/temporary-policy.jsonld | `itemlist:cn:apec:temporary-policy` | 深圳市抢抓APEC机遇加快打造一流营商环境工作方案 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/a-level-scenic-spots.jsonld | `itemlist:cn:culture-tourism:a-level-scenic-spots` | 深圳市 A 级旅游景区一览表 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/antoushan-culture-center.jsonld | `place:cn:culture-tourism:antoushan-culture-center` | 安托山公共文化中心 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/art-galleries-shenzhen.jsonld | `itemlist:cn:culture-tourism:art-galleries-shenzhen` | 深圳市美术馆一览表 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/autumn-tours-24.jsonld | `itemlist:cn:culture-tourism:autumn-tours-24` | “深圳秋日心动”六大主题 24 条城市文旅参访线路 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/cultural-industry-parks-shenzhen.jsonld | `itemlist:cn:culture-tourism:cultural-industry-parks-shenzhen` | 深圳市市级文化产业园区一览表 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/culture-centers-shenzhen.jsonld | `itemlist:cn:culture-tourism:culture-centers-shenzhen` | 深圳市文化馆一览表 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/dameisha-xiaomeisha-eco-tourism-guide.jsonld | `creativework:cn:culture-tourism:dameisha-xiaomeisha-eco-tourism-guide` | 《大小梅沙生态旅游导引手册》 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/dananshan-park.jsonld | `place:cn:culture-tourism:dananshan-park` | 大南山公园 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/dashahe-eco-corridor.jsonld | `place:cn:culture-tourism:dashahe-eco-corridor` | 大沙河生态长廊 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/dongshan-luzui-tourism-area.jsonld | `place:cn:culture-tourism:dongshan-luzui-tourism-area` | 东山鹿嘴旅游区 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/foreign-invested-travel-agencies.jsonld | `itemlist:cn:culture-tourism:foreign-invested-travel-agencies` | 深圳市外资旅行社一览表 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/foreign-visitor-service-center.jsonld | `howto:cn:culture-tourism:foreign-visitor-service-center` | 境外来宾一站式综合服务中心（深圳机场 / 深圳湾口岸） |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/foreigner-guide-shenzhen.jsonld | `itemlist:cn:culture-tourism:foreigner-guide-shenzhen` | 《外籍人士服务手册》Foreigner's Guide to Shenzhen |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/futian-cbd-noon-concerts.jsonld | `creativework:cn:culture-tourism:futian-cbd-noon-concerts` | 福田CBD午间音乐会 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/futian-cultural-venues-list.jsonld | `itemlist:cn:culture-tourism:futian-cultural-venues-list` | 福田区主要文化场馆名录 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/futian-embedded-cultural-spaces.jsonld | `itemlist:cn:culture-tourism:futian-embedded-cultural-spaces` | 福田区嵌入式新型公共文体空间名单（2025年新增30个） |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/futian-heritage-themed-hall.jsonld | `place:cn:culture-tourism:futian-heritage-themed-hall` | 福田文体中心·非遗主题馆 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/futian-music-themed-hall.jsonld | `place:cn:culture-tourism:futian-music-themed-hall` | 福田文体中心·音乐主题馆 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/futian-shared-spaces.jsonld | `howto:cn:culture-tourism:futian-shared-spaces` | 福田“市民共享空间”申请指南 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/futian-swimming-pool.jsonld | `place:cn:culture-tourism:futian-swimming-pool` | 福田机关游泳场 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/global-tourism-destination-city.jsonld | `creativework:cn:culture-tourism:global-tourism-destination-city` | 深圳加快打造世界级观光旅游和休闲度假目的地城市 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/guide.jsonld | `collectionpage:cn:culture-tourism:guide` | 深圳旅游指南 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/heritage-sites-shenzhen.jsonld | `itemlist:cn:culture-tourism:heritage-sites-shenzhen` | 深圳市市级以上文物保护单位名录一览表 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/hotel-departure-tax-refund.jsonld | `howto:cn:culture-tourism:hotel-departure-tax-refund` | 境外旅客酒店场景离境退税（即买即退） |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/huaqiangbei-shopping-guide.jsonld | `itemlist:cn:culture-tourism:huaqiangbei-shopping-guide` | 华强北购物指南：中国电子第一街淘货攻略 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/industrial-tourism-resource-points.jsonld | `creativework:cn:culture-tourism:industrial-tourism-resource-points` | 深圳市工业旅游资源点（省级 39 家、市级示范点 8 家） |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/intangible-heritage-shenzhen.jsonld | `itemlist:cn:culture-tourism:intangible-heritage-shenzhen` | 深圳市非物质文化遗产一览表 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/lianhuashan-grass-music-festival.jsonld | `howto:cn:culture-tourism:lianhuashan-grass-music-festival` | 莲花山草地音乐节门票预约 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/libraries-shenzhen.jsonld | `itemlist:cn:culture-tourism:libraries-shenzhen` | 深圳市图书馆一览表 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/lixiang-park.jsonld | `place:cn:culture-tourism:lixiang-park` | 荔香公园 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/miracles-shenzhen-routes.jsonld | `creativework:cn:culture-tourism:miracles-shenzhen-routes` | “奇迹深圳”参访线平台 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/museums-shenzhen.jsonld | `itemlist:cn:culture-tourism:museums-shenzhen` | 深圳市博物馆一览表 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/nanshan-camping-sites.jsonld | `itemlist:cn:culture-tourism:nanshan-camping-sites` | 南山区免费露营地 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/nanshan-coastal-cycling-routes.jsonld | `itemlist:cn:culture-tourism:nanshan-coastal-cycling-routes` | 南山区（蛇口）3条滨海骑行路线 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/national-fitness-day.jsonld | `howto:cn:culture-tourism:national-fitness-day` | 深圳市“全民健身日”系列活动与场馆惠民开放 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/outbound-travel-agencies.jsonld | `itemlist:cn:culture-tourism:outbound-travel-agencies` | 深圳市出境旅游旅行社一览表 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/park-parking-reservation.jsonld | `howto:cn:culture-tourism:park-parking-reservation` | 深圳公园线上预约停车服务指引 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/play-pengcheng-inbound-routes.jsonld | `creativework:cn:culture-tourism:play-pengcheng-inbound-routes` | 《“玩转鹏城”入境游深精品线路》 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/public-sports-venues.jsonld | `itemlist:cn:culture-tourism:public-sports-venues` | 深圳市公共体育场馆与健身场地设施名录 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/qianhai-snow-world.jsonld | `place:cn:culture-tourism:qianhai-snow-world` | 前海冰雪世界 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/qianhai-stone-park.jsonld | `place:cn:culture-tourism:qianhai-stone-park` | 前海石公园 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/shenzhen-bay-park.jsonld | `place:cn:culture-tourism:shenzhen-bay-park` | 深圳湾公园 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/shenzhen-talent-park.jsonld | `place:cn:culture-tourism:shenzhen-talent-park` | 深圳人才公园 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/star-hotels-shenzhen.jsonld | `itemlist:cn:culture-tourism:star-hotels-shenzhen` | 深圳市星级酒店一览表 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/taizi-bay-coastline-park.jsonld | `place:cn:culture-tourism:taizi-bay-coastline-park` | 太子湾滨海岸线公园 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/tanglangshan-park.jsonld | `place:cn:culture-tourism:tanglangshan-park` | 塘朗山郊野公园 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/travel-agencies-shenzhen.jsonld | `itemlist:cn:culture-tourism:travel-agencies-shenzhen` | 深圳市旅行社一览表 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/travel-agency-approval.jsonld | `howto:cn:culture-tourism:travel-agency-approval` | 办理经营境内和入境旅游业务旅行社设立审批 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/visitor-centers-shenzhen.jsonld | `itemlist:cn:culture-tourism:visitor-centers-shenzhen` | 深圳游客中心一览表 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/wtl-2025-work-priorities.jsonld | `creativework:cn:culture-tourism:wtl-2025-work-priorities` | 深圳市文化广电旅游体育局2025年工作要点 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/xiaonanshan-park.jsonld | `place:cn:culture-tourism:xiaonanshan-park` | 小南山公园 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/xichong-international-dark-sky-community.jsonld | `place:cn:culture-tourism:xichong-international-dark-sky-community` | 西涌国际暗夜社区 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/xili-lake-greenway.jsonld | `place:cn:culture-tourism:xili-lake-greenway` | 环西丽湖绿道（碧道） |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/yangtaishan-forest-park.jsonld | `place:cn:culture-tourism:yangtaishan-forest-park` | 阳台山森林公园 |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/yue-style-new-trends-shenzhen-17.jsonld | `creativework:cn:culture-tourism:yue-style-new-trends-shenzhen-17` | 第四批“粤式新潮流”广东文旅消费新业态热门场景（深圳入选 17 个） |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/zhongshan-park-nanshan.jsonld | `place:cn:culture-tourism:zhongshan-park-nanshan` | 中山公园（南山） |
+| https://alvinxiao2.github.io/china-source/cn/culture-tourism/zijingshequ-library.jsonld | `place:cn:culture-tourism:zijingshequ-library` | 紫荆社区图书馆 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/administrative-divisions.jsonld | `itemlist:cn:shenzhen-profile:administrative-divisions` | 深圳行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/baoan-county-history.jsonld | `creativework:cn:shenzhen-profile:baoan-county-history` | 宝安县「五立五撤」与深圳市设立 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/city-establishment.jsonld | `creativework:cn:shenzhen-profile:city-establishment` | 深圳建市与经济特区成立 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/city-positioning.jsonld | `creativework:cn:shenzhen-profile:city-positioning` | 深圳城市定位与阶段目标 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/city-tree-flower.jsonld | `place:cn:shenzhen-profile:city-tree-flower` | 深圳市树与市花 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/climate.jsonld | `place:cn:shenzhen-profile:climate` | 深圳气候概况 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/economic-development-data.jsonld | `creativework:cn:shenzhen-profile:economic-development-data` | 从统计数据看深圳发展奇迹 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/foreigner-life.jsonld | `collectionpage:cn:shenzhen-profile:foreigner-life` | 外国人深圳生活指南 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/geography.jsonld | `place:cn:shenzhen-profile:geography` | 深圳地理位置 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/immigrant-culture.jsonld | `creativework:cn:shenzhen-profile:immigrant-culture` | 深圳移民文化 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/local-products.jsonld | `itemlist:cn:shenzhen-profile:local-products` | 深圳物产 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/natural-resources.jsonld | `itemlist:cn:shenzhen-profile:natural-resources` | 深圳自然资源 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/overview.jsonld | `collectionpage:cn:shenzhen-profile:overview` | 深圳城市介绍 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/place-name-heritage-list.jsonld | `itemlist:cn:shenzhen-profile:place-name-heritage-list` | 深圳市地名保护名录（第一批） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/population.jsonld | `place:cn:shenzhen-profile:population` | 深圳人口概况 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/reform-pilot-achievements.jsonld | `creativework:cn:shenzhen-profile:reform-pilot-achievements` | 深圳综合改革试点：累计48条经验全国推广 |
+| https://alvinxiao2.github.io/china-source/cn/health/appointment.jsonld | `howto:cn:health:appointment` | 深圳预约挂号（健康深圳平台） |
+| https://alvinxiao2.github.io/china-source/cn/health/community-health.jsonld | `itemlist:cn:health:community-health` | 深圳社区健康服务中心与公共卫生服务 |
+| https://alvinxiao2.github.io/china-source/cn/health/district-hospitals.jsonld | `itemlist:cn:health:district-hospitals` | 深圳区级医院名录（坪山·大鹏） |
+| https://alvinxiao2.github.io/china-source/cn/health/guide.jsonld | `collectionpage:cn:health:guide` | 深圳本地就医指南 |
+| https://alvinxiao2.github.io/china-source/cn/health/hospitals.jsonld | `itemlist:cn:health:hospitals` | 深圳医院名录与医疗机构查询（含涉外医疗） |
+| https://alvinxiao2.github.io/china-source/cn/health/international-hospitals.jsonld | `itemlist:cn:health:international-hospitals` | 深圳国际医院名录与涉外医疗服务 |
+| https://alvinxiao2.github.io/china-source/cn/health/medical-insurance.jsonld | `howto:cn:health:medical-insurance` | 深圳医保办事指南与常用查询 |
+| https://alvinxiao2.github.io/china-source/cn/health/seeking-medical-care.jsonld | `itemlist:cn:health:seeking-medical-care` | 外国人就医指南 |
+| https://alvinxiao2.github.io/china-source/cn/health/specialized-medical-centers.jsonld | `itemlist:cn:health:specialized-medical-centers` | 深圳专科与特色医疗机构名录 |
+| https://alvinxiao2.github.io/china-source/cn/health/vaccination.jsonld | `itemlist:cn:health:vaccination` | 广东省国家免疫规划疫苗免疫程序（深圳） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/debt-financing-insurance.jsonld | `creativework:cn:shenzhen-tech:debt-financing-insurance` | 深圳市科技企业债务融资和科技保险资助管理办法 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/ethics-governance.jsonld | `creativework:cn:shenzhen-tech:ethics-governance` | 深圳市科技伦理治理实施方案（以政策解读为准） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/guangming-incubator-list.jsonld | `itemlist:cn:shenzhen-tech:guangming-incubator-list` | 2024年光明区科技企业孵化器和众创空间认定名单 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/incubators-list.jsonld | `itemlist:cn:shenzhen-tech:incubators-list` | 深圳市孵化载体清单（科技企业孵化器与众创空间） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/international-cooperation.jsonld | `howto:cn:shenzhen-tech:international-cooperation` | 国际科技合作：政府间国际科技创新合作专项与深圳—新加坡联合研发资助项目 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/key-industry-rnd-plan.jsonld | `howto:cn:shenzhen-tech:key-industry-rnd-plan` | 2026年度深圳市重点产业研发计划项目申请指南 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/key-labs-engineering.jsonld | `itemlist:cn:shenzhen-tech:key-labs-engineering` | 深圳市创新载体名单（重点实验室、工程技术研究中心）——入口级 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/kunpeng-youth.jsonld | `howto:cn:shenzhen-tech:kunpeng-youth` | 2026年深圳鲲鹏青年创新项目 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/longgang-special-fund.jsonld | `creativework:cn:shenzhen-tech:longgang-special-fund` | 深圳市龙岗区科技创新专项资金实施细则 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/major-facilities.jsonld | `itemlist:cn:shenzhen-tech:major-facilities` | 深圳重大科技基础设施：国家超级计算深圳中心（二期）与鹏城实验室石壁龙园区 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/municipal-award-history.jsonld | `itemlist:cn:shenzhen-tech:municipal-award-history` | 深圳市科技奖励历年名单（2020—2023年度） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/nanshan-institution-support.jsonld | `howto:cn:shenzhen-tech:nanshan-institution-support` | 2026年度南山区重点科技创新类机构支持计划（第三批）申报 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/natural-science-fund.jsonld | `howto:cn:shenzhen-tech:natural-science-fund` | 2026年度深圳市基础研究专项自然科学基金计划（面上/重点/青年项目） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/provincial-award.jsonld | `itemlist:cn:shenzhen-tech:provincial-award` | 2024年度广东省科学技术奖深圳市获奖情况（73项） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/rnd-expense-subsidy.jsonld | `howto:cn:shenzhen-tech:rnd-expense-subsidy` | 2026年度深圳市研发费用资助项目 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/rnd-fund-management.jsonld | `creativework:cn:shenzhen-tech:rnd-fund-management` | 深圳市科技研发资金管理办法 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-tech/rnd-pct-patent-stats.jsonld | `creativework:cn:shenzhen-tech:rnd-pct-patent-stats` | 深圳全社会研发投入、研发强度、PCT与专利统计（“十四五”） |
+| https://alvinxiao2.github.io/china-source/cn/customs/aeo-certified-enterprise.jsonld | `creativework:cn:customs:aeo-certified-enterprise` | 深圳海关企业信用管理（AEO）——入口级 |
+| https://alvinxiao2.github.io/china-source/cn/customs/apec-shenzhen-customs.jsonld | `creativework:cn:customs:apec-shenzhen-customs` | APEC 深圳海关话你知（通关篇 / 中国篇）与对 APEC 经济体进出口统计 |
+| https://alvinxiao2.github.io/china-source/cn/customs/cross-border-trade-facilitation.jsonld | `creativework:cn:customs:cross-border-trade-facilitation` | 深圳海关跨境贸易便利化专项行动措施解读（一）（二）（三） |
+| https://alvinxiao2.github.io/china-source/cn/customs/customs-clearance-guides.jsonld | `itemlist:cn:customs:customs-clearance-guides` | 深圳海关主要办事指南清单（快件运营人 / 仓储企业 / 加工贸易属地调整 / 企管稽查） |
+| https://alvinxiao2.github.io/china-source/cn/customs/customs-policy-documents.jsonld | `itemlist:cn:customs:customs-policy-documents` | 深圳海关政策法规与公告栏目清单 |
+| https://alvinxiao2.github.io/china-source/cn/customs/customs-service-index.jsonld | `itemlist:cn:customs:customs-service-index` | 深圳海关政务服务·办事指南栏目清单 |
+| https://alvinxiao2.github.io/china-source/cn/customs/customs-service-map.jsonld | `place:cn:customs:customs-service-map` | 深圳海关政务地图（试运行） |
+| https://alvinxiao2.github.io/china-source/cn/customs/customs-statistics.jsonld | `itemlist:cn:customs:customs-statistics` | 深圳海关统计栏目与月度资料清单 |
+| https://alvinxiao2.github.io/china-source/cn/customs/goods-origin-certificate.jsonld | `creativework:cn:customs:goods-origin-certificate` | 《未再加工证明》相关政策（优惠贸易项下转口货物） |
+| https://alvinxiao2.github.io/china-source/cn/customs/hetao-duty-free-policy.jsonld | `creativework:cn:customs:hetao-duty-free-policy` | 深圳海关关于河套深港科技创新合作区深圳园区免税政策实施有关事宜的通告 |
+| https://alvinxiao2.github.io/china-source/cn/customs/passenger-clearance-guide.jsonld | `howto:cn:customs:passenger-clearance-guide` | 进出境旅客通关与行李物品监管指南（海关总署英文站） |
+| https://alvinxiao2.github.io/china-source/cn/customs/sco-trade-index.jsonld | `creativework:cn:customs:sco-trade-index` | 中国对上合组织成员国贸易指数网 |
+| https://alvinxiao2.github.io/china-source/cn/customs/shenzhen-customs-profile.jsonld | `creativework:cn:customs:shenzhen-customs-profile` | 中华人民共和国深圳海关（机构概况） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/accommodation-registration.jsonld | `creativework:cn:shenzhen-immigration:accommodation-registration` | 国家移民管理局关于全国推广网上办理外国人旅馆以外住宿登记的公告（2026年第7号） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/entry-flow.jsonld | `collectionpage:cn:shenzhen-immigration:entry-flow` | 外国人入境深圳全流程 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/foreigner-visa-residence-guides.jsonld | `itemlist:cn:shenzhen-immigration:foreigner-visa-residence-guides` | 外国人入出境及停（居）留——国家移民管理局办事指引清单 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/nia-english-foreigner-guidelines.jsonld | `itemlist:cn:shenzhen-immigration:nia-english-foreigner-guidelines` | 国家移民管理局英文站·外国人办事指引（Guidelines for Foreigners） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/permanent-residence-guide.jsonld | `howto:cn:shenzhen-immigration:permanent-residence-guide` | 外国人永久居留资格审批服务指南 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/port-visa-authorities.jsonld | `itemlist:cn:shenzhen-immigration:port-visa-authorities` | 中国主要口岸签证机关联系方式（含深圳口岸） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/residence-permit-guide.jsonld | `howto:cn:shenzhen-immigration:residence-permit-guide` | 外国人居留证件签发、延期、换发、补发服务指南 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/shenzhen-crj-knowledge-base.jsonld | `itemlist:cn:shenzhen-immigration:shenzhen-crj-knowledge-base` | 深圳市公安局出入境业务知识库与政策公告 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/shenzhen-foreigner-services.jsonld | `itemlist:cn:shenzhen-immigration:shenzhen-foreigner-services` | 深圳外国人业务入口（网上预约 / 护照报失 / 出生登记 / 临时住宿登记） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/shenzhen-immigration-profile.jsonld | `creativework:cn:shenzhen-immigration:shenzhen-immigration-profile` | 深圳市公安局出入境管理（深圳出入境管理局）——机构与承载域名 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/shenzhen-police-contact-directory.jsonld | `itemlist:cn:shenzhen-immigration:shenzhen-police-contact-directory` | 深圳市公安局各机关单位对外电话及详细地址（含出入境管理支队） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/stay-permit-guide.jsonld | `howto:cn:shenzhen-immigration:stay-permit-guide` | 外国人停留证件签发、换发、补发服务指南 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/visa-extension-guide.jsonld | `howto:cn:shenzhen-immigration:visa-extension-guide` | 外国人签证延期、换发、补发审批服务指南 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-education/after-school-training-fee-standard.jsonld | `creativework:cn:shenzhen-education:after-school-training-fee-standard` | 深圳市义务教育阶段线下学科类校外培训收费标准 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-education/china-foreign-coop-school-regulation.jsonld | `creativework:cn:shenzhen-education:china-foreign-coop-school-regulation` | 中华人民共和国中外合作办学条例（2013年修正） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-education/degree-application-guide.jsonld | `itemlist:cn:shenzhen-education:degree-application-guide` | 深圳市义务教育小一学位申请流程与报名材料 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-education/foreign-children-school-application.jsonld | `howto:cn:shenzhen-education:foreign-children-school-application` | 申请开办外籍人员子女学校需提交的材料 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-education/foreign-children-school-regulation-tender.jsonld | `creativework:cn:shenzhen-education:foreign-children-school-regulation-tender` | 《深圳经济特区外籍人员子女学校管理条例》研制项目公开招标公告 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-education/gaokao-registration-2026.jsonld | `howto:cn:shenzhen-education:gaokao-registration-2026` | 深圳市2026年普通高校招生统一考试报名（含港澳台及外国侨民报考条件） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-education/higher-education-overview.jsonld | `itemlist:cn:shenzhen-education:higher-education-overview` | 深圳高等教育总览 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-education/international-school-admission-rules.jsonld | `creativework:cn:shenzhen-education:international-school-admission-rules` | 深圳市教育局关于做好2021年普通中小学招生入学工作的通知（外籍人员子女学校招生管理条款） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-education/international-schools-directory.jsonld | `itemlist:cn:shenzhen-education:international-schools-directory` | 福田国际学校与幼儿园名录 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-education/intl-student-faq.jsonld | `itemlist:cn:shenzhen-education:intl-student-faq` | 深圳高校留学生常见问题 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-education/non-shenzhen-children-enrollment-materials.jsonld | `howto:cn:shenzhen-education:non-shenzhen-children-enrollment-materials` | 非深圳户籍人员子女（含港澳籍）义务教育学位申请核验材料 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-education/overseas-chinese-joint-exam-2026.jsonld | `creativework:cn:shenzhen-education:overseas-chinese-joint-exam-2026` | 2026年中华人民共和国普通高等学校联合招收华侨港澳台学生简章 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-education/shenzhen-education-profile.jsonld | `creativework:cn:shenzhen-education:shenzhen-education-profile` | 深圳市教育局——机构设置、承载域名与教育涉外职能 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-education/student-aid-qa-knowledge-base.jsonld | `itemlist:cn:shenzhen-education:student-aid-qa-knowledge-base` | 深圳市学生资助政策——业务知识库问答（选录） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-education/undergraduate-student-aid-policy.jsonld | `creativework:cn:shenzhen-education:undergraduate-student-aid-policy` | 本专科生教育阶段资助政策（国家资助部分） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-education/universities-directory.jsonld | `itemlist:cn:shenzhen-education:universities-directory` | 深圳主要高校名录 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/20-plus-8-clusters-policy.jsonld | `creativework:cn:shenzhen-industry:20-plus-8-clusters-policy` | 《深圳市人民政府关于发展壮大战略性新兴产业集群和培育发展未来产业的意见》（深府〔2022〕1号） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/20-plus-8-policy-report.jsonld | `creativework:cn:shenzhen-industry:20-plus-8-policy-report` | 深圳“20+8”产业政策坚定企业发展信心决心 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/advanced-manufacturing-parks-plan.jsonld | `creativework:cn:shenzhen-industry:advanced-manufacturing-parks-plan` | 《深圳市20大先进制造业园区空间布局规划》 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/commercial-registration-service.jsonld | `howto:cn:shenzhen-industry:commercial-registration-service` | 深圳市企业变更（备案）一窗通 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/enterprise-inclusion-statistics-guide.jsonld | `howto:cn:shenzhen-industry:enterprise-inclusion-statistics-guide` | 2025年企业入库纳统指南（深圳市统计局） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/gxj-normative-documents-list.jsonld | `itemlist:cn:shenzhen-industry:gxj-normative-documents-list` | 深圳市工业和信息化局规范性文件目录 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/high-end-equipment-fund-interpretation.jsonld | `creativework:cn:shenzhen-industry:high-end-equipment-fund-interpretation` | 图解：《深圳市工业和信息化局高端装备产业发展扶持计划操作规程》政策解读 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/industrial-development-fund-interpretation.jsonld | `creativework:cn:shenzhen-industry:industrial-development-fund-interpretation` | 《深圳市工业和信息化产业发展专项资金管理办法》政策解读 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/industrial-operation-bulletin-2026-08.jsonld | `creativework:cn:shenzhen-industry:industrial-operation-bulletin-2026-08` | 2026年1-8月深圳工业运行简况 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/industrial-statistics-publications.jsonld | `itemlist:cn:shenzhen-industry:industrial-statistics-publications` | 深圳市工业和信息化局数据发布（数说工业） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/innovative-sme-application-guide.jsonld | `howto:cn:shenzhen-industry:innovative-sme-application-guide` | 深圳市创新型中小企业申报指南（2022年） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/manufacturing-single-champion-measures.jsonld | `creativework:cn:shenzhen-industry:manufacturing-single-champion-measures` | 《深圳市工业和信息化局市级制造业单项冠军企业遴选管理办法》 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/shenzhen-industry-authorities.jsonld | `itemlist:cn:shenzhen-industry:shenzhen-industry-authorities` | 深圳市工业和信息化局机构与产业服务机构（产业口径） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/shenzhen-industry-conference-hall.jsonld | `place:cn:shenzhen-industry:shenzhen-industry-conference-hall` | 深圳市产业会客厅 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/specialized-sme-grading-rules.jsonld | `creativework:cn:shenzhen-industry:specialized-sme-grading-rules` | 《深圳市工业和信息化局优质中小企业梯度培育管理实施细则》（2025年修订版） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/specialized-sme-grading-rules-interpretation.jsonld | `creativework:cn:shenzhen-industry:specialized-sme-grading-rules-interpretation` | 《深圳市工业和信息化局优质中小企业梯度培育管理实施细则》(2025年修订版）政策解读 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/specialized-sme-selection-interpretation.jsonld | `creativework:cn:shenzhen-industry:specialized-sme-selection-interpretation` | 图解：《深圳市工业和信息化局专精特新中小企业遴选办法》政策解读 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/strategic-emerging-industry-fund-guide.jsonld | `howto:cn:shenzhen-industry:strategic-emerging-industry-fund-guide` | 深圳市2025年第一批战略性新兴产业专项资金项目申报指南（市发改委） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-industry/tech-incubator-measures-interpretation.jsonld | `creativework:cn:shenzhen-industry:tech-incubator-measures-interpretation` | 《深圳市工业和信息化局科技型企业孵化器管理办法》政策解读 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/disaster-accident-emergency-handling-regulation.jsonld | `creativework:cn:shenzhen-emergency:disaster-accident-emergency-handling-regulation` | 《深圳经济特区灾害事故应急处置条例》 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/disaster-accident-regulation-interpretation.jsonld | `creativework:cn:shenzhen-emergency:disaster-accident-regulation-interpretation` | 《深圳经济特区灾害事故应急处置条例》解读 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/emergency-hotlines-contact.jsonld | `itemlist:cn:shenzhen-emergency:emergency-hotlines-contact` | 深圳市应急管理局联系方式（举报/接报/咨询热线） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/emergency-plans-management-measures.jsonld | `creativework:cn:shenzhen-emergency:emergency-plans-management-measures` | 深圳市突发事件应急预案管理办法（深应急规〔2023〕4号） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/foreigners-multilingual-service-guide.jsonld | `creativework:cn:shenzhen-emergency:foreigners-multilingual-service-guide` | 深圳发布外籍人士便利化服务全媒体指引 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/indoor-emergency-shelters-2026.jsonld | `creativework:cn:shenzhen-emergency:indoor-emergency-shelters-2026` | 深圳市室内应急避难场所信息一览表（2026年） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/meteorological-disaster-warning-regulation.jsonld | `creativework:cn:shenzhen-emergency:meteorological-disaster-warning-regulation` | 深圳市气象灾害预警信号发布规定（深圳市人民政府令 第334号） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/meteorological-warning-class-suspension-guide.jsonld | `creativework:cn:shenzhen-emergency:meteorological-warning-class-suspension-guide` | 深圳市气象灾害预警信号停课指引 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/outdoor-emergency-shelters-2026.jsonld | `creativework:cn:shenzhen-emergency:outdoor-emergency-shelters-2026` | 深圳市室外应急避难场所信息一览表 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/overseas-safety-alerts.jsonld | `itemlist:cn:shenzhen-emergency:overseas-safety-alerts` | 海外安全提醒（深圳市人民政府外事办公室） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/police-station-contact-directory.jsonld | `creativework:cn:shenzhen-emergency:police-station-contact-directory` | 深圳市公安派出所电话地址一览表 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-emergency/production-safety-accident-emergency-plan.jsonld | `creativework:cn:shenzhen-emergency:production-safety-accident-emergency-plan` | 深圳市生产安全事故应急预案（深府办函〔2017〕63号） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ba-education-bureau.jsonld | `collectionpage:cn:shenzhen-district:ba-education-bureau` | 深圳市宝安区教育局 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ba-en-home.jsonld | `collectionpage:cn:shenzhen-district:ba-en-home` | 宝安区（英文城市门户） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ba-government-services.jsonld | `collectionpage:cn:shenzhen-district:ba-government-services` | 宝安区政务服务 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ba-health.jsonld | `collectionpage:cn:shenzhen-district:ba-health` | 宝安区医疗健康服务 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ba-investment.jsonld | `collectionpage:cn:shenzhen-district:ba-investment` | 宝安区招商引资 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ba-jobs-training.jsonld | `collectionpage:cn:shenzhen-district:ba-jobs-training` | 宝安区培训就业 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/dpq-chanyejidi.jsonld | `itemlist:cn:shenzhen-district:dpq-chanyejidi` | 大鹏新区产业基地 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/dpq-en-home.jsonld | `collectionpage:cn:shenzhen-district:dpq-en-home` | 大鹏新区（英文城市门户） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/dpq-home.jsonld | `collectionpage:cn:shenzhen-district:dpq-home` | 深圳市大鹏新区 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/dpq-jiuye.jsonld | `itemlist:cn:shenzhen-district:dpq-jiuye` | 大鹏新区就业创业信息公开 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/dpq-touzidongtai.jsonld | `itemlist:cn:shenzhen-district:dpq-touzidongtai` | 大鹏新区投资动态 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/dpq-xxgk.jsonld | `collectionpage:cn:shenzhen-district:dpq-xxgk` | 深圳市大鹏新区政府信息公开 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/dpq-zoujin.jsonld | `creativework:cn:shenzhen-district:dpq-zoujin` | 大鹏新区概况 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ft-en.jsonld | `collectionpage:cn:shenzhen-district:ft-en` | 福田区（英文城市门户） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ft-health.jsonld | `collectionpage:cn:shenzhen-district:ft-health` | 福田区医疗卫生资源 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ft-overview.jsonld | `collectionpage:cn:shenzhen-district:ft-overview` | 深圳市福田区 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ft-services.jsonld | `collectionpage:cn:shenzhen-district:ft-services` | 福田区政务服务（办事服务） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ft-zwgk.jsonld | `collectionpage:cn:shenzhen-district:ft-zwgk` | 福田区政务公开 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/gmq-en-home.jsonld | `collectionpage:cn:shenzhen-district:gmq-en-home` | 光明区（英文城市门户） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/gmq-home.jsonld | `collectionpage:cn:shenzhen-district:gmq-home` | 深圳市光明区 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/gmq-hukou.jsonld | `collectionpage:cn:shenzhen-district:gmq-hukou` | 光明区户口办理 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/guangming-culture-radio-television-tourism-sports-bureau.jsonld | `collectionpage:cn:shenzhen-district:guangming-culture-radio-television-tourism-sports-bureau` | 深圳市光明区文化广电旅游体育局 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/guangming-government-services-and-data-administration.jsonld | `collectionpage:cn:shenzhen-district:guangming-government-services-and-data-administration` | 深圳市光明区政务服务和数据管理局 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/guangming-health-commission.jsonld | `collectionpage:cn:shenzhen-district:guangming-health-commission` | 深圳市光明区卫生健康局 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/guangming-human-resources-bureau.jsonld | `collectionpage:cn:shenzhen-district:guangming-human-resources-bureau` | 深圳市光明区人力资源局 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/lg-about.jsonld | `creativework:cn:shenzhen-district:lg-about` | 深圳市龙岗区 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/lg-education.jsonld | `collectionpage:cn:shenzhen-district:lg-education` | 深圳市龙岗区教育局 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/lg-en-home.jsonld | `collectionpage:cn:shenzhen-district:lg-en-home` | 龙岗区（英文城市门户） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/lg-government-services.jsonld | `collectionpage:cn:shenzhen-district:lg-government-services` | 龙岗区政务服务 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/lg-health.jsonld | `collectionpage:cn:shenzhen-district:lg-health` | 深圳市龙岗区卫生健康局 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/lg-investment.jsonld | `collectionpage:cn:shenzhen-district:lg-investment` | 龙岗区招商引资 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/lh-en.jsonld | `collectionpage:cn:shenzhen-district:lh-en` | 罗湖区（英文城市门户） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/lhq-en-home.jsonld | `collectionpage:cn:shenzhen-district:lhq-en-home` | 龙华区（英文城市门户） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/lhq-home.jsonld | `collectionpage:cn:shenzhen-district:lhq-home` | 深圳市龙华区 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/lhq-jiankang.jsonld | `collectionpage:cn:shenzhen-district:lhq-jiankang` | 深圳市龙华区卫生健康局 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/lhq-shuzhi.jsonld | `creativework:cn:shenzhen-district:lhq-shuzhi` | 数智龙华（龙华区情概况） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/lhq-touzi.jsonld | `collectionpage:cn:shenzhen-district:lhq-touzi` | 深圳市龙华区投资促进服务中心 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/lhq-wenlv.jsonld | `collectionpage:cn:shenzhen-district:lhq-wenlv` | 深圳市龙华区文化广电旅游体育局 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/lhq-zhengwu.jsonld | `collectionpage:cn:shenzhen-district:lhq-zhengwu` | 龙华区政务服务 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/luohu-culture-radio-television-tourism-sports-bureau.jsonld | `collectionpage:cn:shenzhen-district:luohu-culture-radio-television-tourism-sports-bureau` | 深圳市罗湖区文化广电旅游体育局 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/luohu-education-bureau.jsonld | `collectionpage:cn:shenzhen-district:luohu-education-bureau` | 深圳市罗湖区教育局 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/luohu-government-services-and-data-administration.jsonld | `collectionpage:cn:shenzhen-district:luohu-government-services-and-data-administration` | 深圳市罗湖区政务服务和数据管理局 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/luohu-health-commission.jsonld | `collectionpage:cn:shenzhen-district:luohu-health-commission` | 深圳市罗湖区卫生健康局 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/luohu-investment-promotion-bureau.jsonld | `collectionpage:cn:shenzhen-district:luohu-investment-promotion-bureau` | 深圳市罗湖区投资促进局 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ns-en.jsonld | `collectionpage:cn:shenzhen-district:ns-en` | 南山区（英文城市门户） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ns-health.jsonld | `itemlist:cn:shenzhen-district:ns-health` | 南山区医疗服务·辖区医疗机构名录 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ns-housing.jsonld | `collectionpage:cn:shenzhen-district:ns-housing` | 深圳市南山区住房保障服务 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ns-jobs.jsonld | `collectionpage:cn:shenzhen-district:ns-jobs` | 深圳市南山区就业服务 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ns-services.jsonld | `collectionpage:cn:shenzhen-district:ns-services` | 深圳市南山区政务服务 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ns-zwgk.jsonld | `collectionpage:cn:shenzhen-district:ns-zwgk` | 深圳市南山区政务公开 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/overview.jsonld | `itemlist:cn:shenzhen-district:overview` | 深圳各区介绍 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/psq-home.jsonld | `collectionpage:cn:shenzhen-district:psq-home` | 深圳市坪山区 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/psq-kjcx.jsonld | `collectionpage:cn:shenzhen-district:psq-kjcx` | 深圳市坪山区科技创新 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/psq-zhuti.jsonld | `collectionpage:cn:shenzhen-district:psq-zhuti` | 深圳市坪山区主题服务 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/psq-zoujin.jsonld | `collectionpage:cn:shenzhen-district:psq-zoujin` | 深圳市坪山区（走进坪山·坪山概况） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/psq-zwgk.jsonld | `collectionpage:cn:shenzhen-district:psq-zwgk` | 深圳市坪山区政务公开 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ssq-chanye.jsonld | `collectionpage:cn:shenzhen-district:ssq-chanye` | 深圳市深汕特别合作区产业 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ssq-dongtai.jsonld | `collectionpage:cn:shenzhen-district:ssq-dongtai` | 深圳市深汕特别合作区政务动态 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ssq-jiaoyu.jsonld | `collectionpage:cn:shenzhen-district:ssq-jiaoyu` | 深圳市深汕特别合作区教育服务 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ssq-zoujin.jsonld | `creativework:cn:shenzhen-district:ssq-zoujin` | 深汕特别合作区·走进深汕（区情概况） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ssq-zwgk.jsonld | `collectionpage:cn:shenzhen-district:ssq-zwgk` | 深圳市深汕特别合作区政务公开 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/cuizhu.jsonld | `collectionpage:cn:shenzhen-street:cuizhu` | 深圳市罗湖区翠竹街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/dalang.jsonld | `collectionpage:cn:shenzhen-street:dalang` | 深圳市龙华区大浪街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/donghu.jsonld | `collectionpage:cn:shenzhen-street:donghu` | 深圳市罗湖区东湖街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/dongmen.jsonld | `collectionpage:cn:shenzhen-street:dongmen` | 深圳市罗湖区东门街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/dongxiao.jsonld | `collectionpage:cn:shenzhen-street:dongxiao` | 深圳市罗湖区东晓街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/fenghuang.jsonld | `collectionpage:cn:shenzhen-street:fenghuang` | 深圳市光明区凤凰街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/fucheng.jsonld | `collectionpage:cn:shenzhen-street:fucheng` | 深圳市龙华区福城街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/fuhai.jsonld | `collectionpage:cn:shenzhen-street:fuhai` | 深圳市宝安区福海街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/fuyong.jsonld | `collectionpage:cn:shenzhen-street:fuyong` | 深圳市宝安区福永街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/guangming.jsonld | `collectionpage:cn:shenzhen-street:guangming` | 深圳市光明区光明街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/guanhu.jsonld | `collectionpage:cn:shenzhen-street:guanhu` | 深圳市龙华区观湖街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/guanlan.jsonld | `collectionpage:cn:shenzhen-street:guanlan` | 深圳市龙华区观澜街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/guiyuan.jsonld | `collectionpage:cn:shenzhen-street:guiyuan` | 深圳市罗湖区桂园街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/hangcheng.jsonld | `collectionpage:cn:shenzhen-street:hangcheng` | 深圳市宝安区航城街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/huangbei.jsonld | `collectionpage:cn:shenzhen-street:huangbei` | 深圳市罗湖区黄贝街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/liantang.jsonld | `collectionpage:cn:shenzhen-street:liantang` | 深圳市罗湖区莲塘街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/longhua.jsonld | `collectionpage:cn:shenzhen-street:longhua` | 深圳市龙华区龙华街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/matian.jsonld | `collectionpage:cn:shenzhen-street:matian` | 深圳市光明区马田街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/minzhi.jsonld | `collectionpage:cn:shenzhen-street:minzhi` | 深圳市龙华区民治街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/nanhu.jsonld | `collectionpage:cn:shenzhen-street:nanhu` | 深圳市罗湖区南湖街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/qingshuihe.jsonld | `collectionpage:cn:shenzhen-street:qingshuihe` | 深圳市罗湖区清水河街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/shajing.jsonld | `collectionpage:cn:shenzhen-street:shajing` | 深圳市宝安区沙井街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/songgang.jsonld | `collectionpage:cn:shenzhen-street:songgang` | 深圳市宝安区松岗街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/sungang.jsonld | `collectionpage:cn:shenzhen-street:sungang` | 深圳市罗湖区笋岗街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/xinan.jsonld | `collectionpage:cn:shenzhen-street:xinan` | 深圳市宝安区新安街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/xinhu.jsonld | `collectionpage:cn:shenzhen-street:xinhu` | 深圳市光明区新湖街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/xinqiao.jsonld | `collectionpage:cn:shenzhen-street:xinqiao` | 深圳市宝安区新桥街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/xixiang.jsonld | `collectionpage:cn:shenzhen-street:xixiang` | 深圳市宝安区西乡街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/yanluo.jsonld | `collectionpage:cn:shenzhen-street:yanluo` | 深圳市宝安区燕罗街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-street/yutang.jsonld | `collectionpage:cn:shenzhen-street:yutang` | 深圳市光明区玉塘街道办事处 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-life/entrusted-notarization.jsonld | `howto:cn:shenzhen-life:entrusted-notarization` | 委托公证办理指引（深圳市司法局） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-life/foreign-legal-services-guide-2026-inquiry-notice.jsonld | `creativework:cn:shenzhen-life:foreign-legal-services-guide-2026-inquiry-notice` | 深圳市涉外法律服务指引2026编撰工作询价信息公告 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-life/housing-fund-individual-account-video.jsonld | `creativework:cn:shenzhen-life:housing-fund-individual-account-video` | 住房公积金个人账户设立办理指南（视频） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-life/housing-fund-loan.jsonld | `howto:cn:shenzhen-life:housing-fund-loan` | 住房公积金贷款（深圳市住房公积金贷款指引） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-life/housing-fund-services.jsonld | `collectionpage:cn:shenzhen-life:housing-fund-services` | 住房公积金服务（深圳市住房公积金管理中心） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-life/housing-fund-unit-deposit-registration-video.jsonld | `creativework:cn:shenzhen-life:housing-fund-unit-deposit-registration-video` | 住房公积金单位缴存登记办理指南（视频） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-life/legal-aid.jsonld | `collectionpage:cn:shenzhen-life:legal-aid` | 法律援助（深圳市司法局） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-life/national-legal-profession-qualification-exam.jsonld | `collectionpage:cn:shenzhen-life:national-legal-profession-qualification-exam` | 国家统一法律职业资格考试（深圳市司法局专题） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-life/sms-service-regulation-illustrated.jsonld | `creativework:cn:shenzhen-life:sms-service-regulation-illustrated` | 一图读懂《通信短信息服务管理规定（修订）》 |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-life/social-insurance-employer-online-service.jsonld | `collectionpage:cn:shenzhen-life:social-insurance-employer-online-service` | 深圳市社会保险基金管理局 单位网上服务（网上办事入口） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-life/social-insurance-individual-online-service.jsonld | `collectionpage:cn:shenzhen-life:social-insurance-individual-online-service` | 深圳市社会保险基金管理局 个人网上服务（网上办事入口） |
+| https://alvinxiao2.github.io/china-source/cn/shenzhen-life/unit-housing-fund-deposit.jsonld | `howto:cn:shenzhen-life:unit-housing-fund-deposit` | 单位如何缴存住房公积金（深圳市住房和建设局） |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/agriculture-industry-adjustment-plan.jsonld | `creativework:cn:xiongan-profile:agriculture-industry-adjustment-plan` | 河北雄安新区农业产业结构调整专项规划（2021-2025年） |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/anxin-cluster-regulatory-plan.jsonld | `creativework:cn:xiongan-profile:anxin-cluster-regulatory-plan` | 河北雄安新区安新组团控制性详细规划 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/central-soe-relocation.jsonld | `creativework:cn:xiongan-profile:central-soe-relocation` | 央企疏解（雄安） |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/cultural-heritage.jsonld | `collectionpage:cn:xiongan-profile:cultural-heritage` | 文化传承 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/damei-xiongan.jsonld | `collectionpage:cn:xiongan-profile:damei-xiongan` | 大美雄安 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/folk-customs.jsonld | `collectionpage:cn:xiongan-profile:folk-customs` | 民俗 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/food.jsonld | `collectionpage:cn:xiongan-profile:food` | 美食 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/foreign-crossborder-services.jsonld | `creativework:cn:xiongan-profile:foreign-crossborder-services` | 雄安新区促进人员跨境流动和工作生活便利（出入境办事大厅 / 外国人工作许可与居留许可） |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/geothermal-geological-survey-plan.jsonld | `creativework:cn:xiongan-profile:geothermal-geological-survey-plan` | 《雄安新区地热资源保护与开发利用规划（2019-2025年）》《雄安新区地质勘查规划（2019-2025年）》印发实施 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/global-governance-forum.jsonld | `creativework:cn:xiongan-profile:global-governance-forum` | 2026全球治理论坛（雄安） |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/historic-imprint.jsonld | `collectionpage:cn:xiongan-profile:historic-imprint` | 历史印记 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/initial-area-fifth-cluster-north-regulatory-plan.jsonld | `creativework:cn:xiongan-profile:initial-area-fifth-cluster-north-regulatory-plan` | 河北雄安新区起步区第五组团北片（启动区外）控制性详细规划 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/initial-area-first-cluster-north-regulatory-plan.jsonld | `creativework:cn:xiongan-profile:initial-area-first-cluster-north-regulatory-plan` | 河北雄安新区起步区第一组团北片控制性详细规划 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/initial-area-regulatory-plan.jsonld | `creativework:cn:xiongan-profile:initial-area-regulatory-plan` | 河北雄安新区起步区控制性规划 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/institutional-functions.jsonld | `itemlist:cn:xiongan-profile:institutional-functions` | 河北雄安新区机构职能 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/leadership-info.jsonld | `itemlist:cn:xiongan-profile:leadership-info` | 雄安新区领导 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/master-plan-approval.jsonld | `creativework:cn:xiongan-profile:master-plan-approval` | 国务院关于河北雄安新区总体规划（2018—2035年）的批复 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/millennium-plan.jsonld | `collectionpage:cn:xiongan-profile:millennium-plan` | 千年大计（雄安专题总览） |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/millennium-xiongan.jsonld | `collectionpage:cn:xiongan-profile:millennium-xiongan` | 千年雄安 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/overview.jsonld | `collectionpage:cn:xiongan-profile:overview` | 雄安新区城市介绍 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/planning-outline.jsonld | `creativework:cn:xiongan-profile:planning-outline` | 河北雄安新区规划纲要 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/planning-outline-approval.jsonld | `creativework:cn:xiongan-profile:planning-outline-approval` | 中共中央 国务院关于对《河北雄安新区规划纲要》的批复 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/rongcheng-cluster-regulatory-plan.jsonld | `creativework:cn:xiongan-profile:rongcheng-cluster-regulatory-plan` | 河北雄安新区容城组团控制性详细规划 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/rongdong-area-regulatory-plan.jsonld | `creativework:cn:xiongan-profile:rongdong-area-regulatory-plan` | 河北雄安新区容东片区控制性详细规划 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/rongxi-area-regulatory-plan.jsonld | `creativework:cn:xiongan-profile:rongxi-area-regulatory-plan` | 河北雄安新区容西片区控制性详细规划 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/startup-area-regulatory-plan.jsonld | `creativework:cn:xiongan-profile:startup-area-regulatory-plan` | 河北雄安新区启动区控制性详细规划 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/three-counties-history.jsonld | `creativework:cn:xiongan-profile:three-counties-history` | 雄安新区所辖三县历史沿革 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/tourism.jsonld | `collectionpage:cn:xiongan-profile:tourism` | 旅游 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/transportation.jsonld | `collectionpage:cn:xiongan-profile:transportation` | 交通（大美雄安） |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/xiongan-book-garden.jsonld | `collectionpage:cn:xiongan-profile:xiongan-book-garden` | 雄安书苑 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/xiongan-station-hub-regulatory-plan.jsonld | `creativework:cn:xiongan-profile:xiongan-station-hub-regulatory-plan` | 河北雄安新区雄安站枢纽片区控制性详细规划 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/xiongdong-area-regulatory-plan.jsonld | `creativework:cn:xiongan-profile:xiongdong-area-regulatory-plan` | 河北雄安新区雄东片区控制性详细规划 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/xiongxian-cluster-regulatory-plan.jsonld | `creativework:cn:xiongan-profile:xiongxian-cluster-regulatory-plan` | 河北雄安新区雄县组团控制性详细规划 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-profile/zhaili-cluster-regulatory-plan.jsonld | `creativework:cn:xiongan-profile:zhaili-cluster-regulatory-plan` | 河北雄安新区寨里组团控制性详细规划 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/central-heating-price-notice.jsonld | `creativework:cn:xiongan-policy:central-heating-price-notice` | 河北雄安新区改革发展局关于制定雄安新区集中供热价格的通知 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/construction-permit-interim-measures.jsonld | `creativework:cn:xiongan-policy:construction-permit-interim-measures` | 河北雄安新区建设和交通管理局关于印发《雄安新区建设工程施工许可管理暂行办法》的通知 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/construction-permit-revision-interpretation.jsonld | `creativework:cn:xiongan-policy:construction-permit-revision-interpretation` | 《雄安新区建设工程施工许可管理暂行办法》修订内容政策解读 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/environmental-violation-report-reward-measures.jsonld | `creativework:cn:xiongan-policy:environmental-violation-report-reward-measures` | 河北雄安新区生态环境局生态环境违法行为举报奖励办法（试行） |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/gas-station-vapor-recovery-interpretation.jsonld | `creativework:cn:xiongan-policy:gas-station-vapor-recovery-interpretation` | 《雄安新区加油站油气回收在线监控系统技术规范（试行）》解读 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/hebei-15th-five-year-outline-interpretation-1.jsonld | `creativework:cn:xiongan-policy:hebei-15th-five-year-outline-interpretation-1` | 锚定高质量发展，高标准绘制未来五年发展路线图——解读河北“十五五”规划《纲要》之一 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/hebei-15th-five-year-outline-interpretation-3.jsonld | `creativework:cn:xiongan-policy:hebei-15th-five-year-outline-interpretation-3` | 深入推进京津冀协同发展，激活高质量发展动力源——解读河北“十五五”规划《纲要》之三 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/housing-rent-deposit-custody-qa.jsonld | `creativework:cn:xiongan-policy:housing-rent-deposit-custody-qa` | 《关于开展住房租赁押金托管、租金监管有关事项的通知》政策问答 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/inclusive-childcare-subsidy-interpretation.jsonld | `creativework:cn:xiongan-policy:inclusive-childcare-subsidy-interpretation` | 《雄安新区普惠托育机构补助管理办法（试行）》解读 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/inclusive-childcare-subsidy-measures.jsonld | `creativework:cn:xiongan-policy:inclusive-childcare-subsidy-measures` | 雄安新区普惠托育机构补助管理办法（试行） |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/intangible-cultural-heritage-list-notice.jsonld | `creativework:cn:xiongan-policy:intangible-cultural-heritage-list-notice` | 河北雄安新区管理委员会关于公布第一批新区级非物质文化遗产代表性项目名录的通知 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/policy-documents-portal.jsonld | `collectionpage:cn:xiongan-policy:policy-documents-portal` | 政策文件 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/private-investment-expansion-plan.jsonld | `creativework:cn:xiongan-policy:private-investment-expansion-plan` | 关于进一步拓宽民间投资领域的实施方案 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/private-investment-funding-support-plan.jsonld | `creativework:cn:xiongan-policy:private-investment-funding-support-plan` | 关于进一步加强民间投资资金和要素保障的实施方案 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/private-investment-policy-environment-plan.jsonld | `creativework:cn:xiongan-policy:private-investment-policy-environment-plan` | 关于进一步完善民间投资政策环境的实施方案 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/rail-transit-safety-regulation.jsonld | `creativework:cn:xiongan-policy:rail-transit-safety-regulation` | 河北雄安新区轨道快线运营安全条例 |
+| https://alvinxiao2.github.io/china-source/cn/xiongan-policy/urban-rural-integration-interpretation.jsonld | `creativework:cn:xiongan-policy:urban-rural-integration-interpretation` | 统筹城乡发展 完善公共服务——努力把雄安新区建设成为新时代创新高地和推动高质量发展样板系列解读（五） |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/banner-county-districts.jsonld | `collectionpage:cn:wulanchabu-profile:banner-county-districts` | 各旗县市区介绍 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-air-three-gorges.jsonld | `creativework:cn:wulanchabu-profile:card-air-three-gorges` | 空中三峡、风光之都 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-food-safety-demo.jsonld | `creativework:cn:wulanchabu-profile:card-food-safety-demo` | 国家食品安全示范城市 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-grassland-leather-capital.jsonld | `creativework:cn:wulanchabu-profile:card-grassland-leather-capital` | 草原皮都 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-grassland-summer-capital.jsonld | `creativework:cn:wulanchabu-profile:card-grassland-summer-capital` | 中国草原避暑之都 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-national-garden-city.jsonld | `creativework:cn:wulanchabu-profile:card-national-garden-city` | 国家园林城市 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-national-hygienic-city.jsonld | `creativework:cn:wulanchabu-profile:card-national-hygienic-city` | 国家卫生城市 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-oat-capital.jsonld | `creativework:cn:wulanchabu-profile:card-oat-capital` | 中国燕麦之都 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-potato-capital.jsonld | `creativework:cn:wulanchabu-profile:card-potato-capital` | 中国薯都 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-shenzhou-hometown.jsonld | `creativework:cn:wulanchabu-profile:card-shenzhou-hometown` | 神舟家园 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-summer-resort-top10.jsonld | `creativework:cn:wulanchabu-profile:card-summer-resort-top10` | 避暑旅游十强城市 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/city-cards-hub.jsonld | `collectionpage:cn:wulanchabu-profile:city-cards-hub` | 城市名片 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/city-profile-hub.jsonld | `collectionpage:cn:wulanchabu-profile:city-profile-hub` | 市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/city-profile-intro.jsonld | `creativework:cn:wulanchabu-profile:city-profile-intro` | 乌兰察布市情简介 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/economy.jsonld | `creativework:cn:wulanchabu-profile:economy` | 经济发展 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/geography.jsonld | `creativework:cn:wulanchabu-profile:geography` | 自然地理 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/gov-work-report-2026.jsonld | `creativework:cn:wulanchabu-profile:gov-work-report-2026` | 2026年政府工作报告 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/history-humanities.jsonld | `creativework:cn:wulanchabu-profile:history-humanities` | 历史人文 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/huangqihai-nature-reserve.jsonld | `place:cn:wulanchabu-profile:huangqihai-nature-reserve` | 黄旗海自然保护区（内蒙古乌兰察布市察右前旗） |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/local-specialties.jsonld | `creativework:cn:wulanchabu-profile:local-specialties` | 地方特产 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/mineral-resources.jsonld | `creativework:cn:wulanchabu-profile:mineral-resources` | 矿产资源 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/overview.jsonld | `collectionpage:cn:wulanchabu-profile:overview` | 乌兰察布城市介绍 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/population-ethnicity.jsonld | `creativework:cn:wulanchabu-profile:population-ethnicity` | 人口民族 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/scenic-hongzhao-jiulongwan.jsonld | `creativework:cn:wulanchabu-profile:scenic-hongzhao-jiulongwan` | 红召九龙湾生态旅游区(AAAA) |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/scenic-jining-battle-memorial.jsonld | `creativework:cn:wulanchabu-profile:scenic-jining-battle-memorial` | 集宁战役红色纪念园（AAAA） |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/scenic-linhu-gusai.jsonld | `creativework:cn:wulanchabu-profile:scenic-linhu-gusai` | 林胡古塞(AAAA) |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/scenic-mingxinggou.jsonld | `creativework:cn:wulanchabu-profile:scenic-mingxinggou` | 明星沟旅游度假区 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/scenic-spots-index.jsonld | `collectionpage:cn:wulanchabu-profile:scenic-spots-index` | 名胜古迹 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/scenic-ulanqab-night.jsonld | `creativework:cn:wulanchabu-profile:scenic-ulanqab-night` | 乌兰察布之夜 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/scenic-volcano-museum.jsonld | `creativework:cn:wulanchabu-profile:scenic-volcano-museum` | 天然火山博物馆 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/social-undertakings.jsonld | `creativework:cn:wulanchabu-profile:social-undertakings` | 社会事业 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/zjwlcb-overview.jsonld | `collectionpage:cn:wulanchabu-profile:zjwlcb-overview` | 走进乌兰察布 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/aging-14th-five-year-plan.jsonld | `creativework:cn:wulanchabu-policy:aging-14th-five-year-plan` | 乌兰察布市人民政府办公室关于印发《乌兰察布市“十四五”老龄事业发展规划》的通知 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/agricultural-facility-registration.jsonld | `creativework:cn:wulanchabu-policy:agricultural-facility-registration` | 乌兰察布市人民政府办公室关于印发《乌兰察布市农业设施所有权登记管理办法（试行）》的通知 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/big-data-14th-five-year-plan.jsonld | `creativework:cn:wulanchabu-policy:big-data-14th-five-year-plan` | 乌兰察布市人民政府办公室关于印发《乌兰察布市“十四五”大数据产业发展规划》的通知 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/business-environment-plan-2026.jsonld | `creativework:cn:wulanchabu-policy:business-environment-plan-2026` | 乌兰察布市委办公室  市人民政府办公室关于印发《乌兰察布市2026年优化营商环境实施方案》的通知 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/disability-14th-five-year-plan.jsonld | `creativework:cn:wulanchabu-policy:disability-14th-five-year-plan` | 乌兰察布市人民政府关于印发《乌兰察布市“十四五”残疾人事业发展规划》的通知 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/earthquake-disaster-14th-five-year-plan.jsonld | `creativework:cn:wulanchabu-policy:earthquake-disaster-14th-five-year-plan` | 乌兰察布市人民政府办公室关于印发《乌兰察布市“十四五”防震减灾规划》的通知 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/earthquake-emergency-plan.jsonld | `creativework:cn:wulanchabu-policy:earthquake-emergency-plan` | 乌兰察布市人民政府办公室关于印发《乌兰察布市地震应急预案》的通知 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/financial-reform-implementation.jsonld | `creativework:cn:wulanchabu-policy:financial-reform-implementation` | 乌兰察布市人民政府办公室关于印发《乌兰察布市落实自治区“十四五”金融发展与改革规划的实施方案》的通知 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/fire-emergency-plan-interpretation.jsonld | `creativework:cn:wulanchabu-policy:fire-emergency-plan-interpretation` | 《乌兰察布市火灾事故应急预案》政策解读 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/freezing-disaster-emergency-plan.jsonld | `creativework:cn:wulanchabu-policy:freezing-disaster-emergency-plan` | 乌兰察布市人民政府办公室关于印发乌兰察布市低温雨雪冰冻灾害应急预案的通知 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/grassland-protection-plan.jsonld | `creativework:cn:wulanchabu-policy:grassland-protection-plan` | 乌兰察布市人民政府办公室关于印发乌兰察布市草原保护与建设利用规划（2021-2025年）的通知 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/grassroots-firefighting-interpretation.jsonld | `creativework:cn:wulanchabu-policy:grassroots-firefighting-interpretation` | 《关于加强基层消防工作的若干措施》政策解读 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/huangqihai-restoration-measures.jsonld | `article:cn:wulanchabu-policy:huangqihai-restoration-measures` | 黄旗海自然保护区生态保护治理八项举措与投入明细 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/maternity-insurance-rules.jsonld | `creativework:cn:wulanchabu-policy:maternity-insurance-rules` | 乌兰察布市人民政府办公室关于印发《乌兰察布市生育保险实施细则》的通知 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/meteorology-quality-interpretation.jsonld | `creativework:cn:wulanchabu-policy:meteorology-quality-interpretation` | 关于《乌兰察布市推进气象高质量发展的工作措施》的政策解读 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/modern-circulation-hub-plan.jsonld | `creativework:cn:wulanchabu-policy:modern-circulation-hub-plan` | 乌兰察布市人民政府办公室关于印发乌兰察布市现代流通战略支点城市建设方案的通知 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/service-industry-expansion-interpretation.jsonld | `creativework:cn:wulanchabu-policy:service-industry-expansion-interpretation` | 政策解读：乌兰察布市推进服务业扩能提质工作方案 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/sme-growth-plan-implementation.jsonld | `creativework:cn:wulanchabu-policy:sme-growth-plan-implementation` | 乌兰察布市人民政府办公室关于印发《乌兰察布市落实〈内蒙古自治区小微企业个体工商户三年成长计划（2023-2025年）〉实施方案》的通知 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/soe-investment-liability-rules.jsonld | `creativework:cn:wulanchabu-policy:soe-investment-liability-rules` | 乌兰察布市人民政府办公室关于印发《乌兰察布市直属国有企业违规经营投资责任追究实施细则》的通知 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/tourism-four-destinations-plan.jsonld | `creativework:cn:wulanchabu-policy:tourism-four-destinations-plan` | 乌兰察布市人民政府关于印发乌兰察布市落实《关于促进文旅深度融合推动旅游业高质量发展的意见和打造“旅游四地”实施方案（2023-2025）》的任务清单的通知 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-policy/urban-rural-green-development.jsonld | `creativework:cn:wulanchabu-policy:urban-rural-green-development` | 乌兰察布市人民政府办公室关于印发乌兰察布市推动城乡建设绿色发展实施方案的通知 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/chahar-hitech-zone.jsonld | `creativework:cn:wulanchabu-industry:chahar-hitech-zone` | 投资乌兰察布•察哈尔高新技术开发区 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/computing-hub-energy.jsonld | `creativework:cn:wulanchabu-industry:computing-hub-energy` | 乌兰察布算力能源与绿电供给 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/computing-hub-power-policy.jsonld | `creativework:cn:wulanchabu-industry:computing-hub-power-policy` | 乌兰察布大数据产业用地、能耗与电价支持政策 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/computing-hub-scale.jsonld | `itemlist:cn:wulanchabu-industry:computing-hub-scale` | 乌兰察布算力（数据中心）规模与运营主体 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/east-data-west-computing-hub.jsonld | `policy:cn:wulanchabu-industry:east-data-west-computing-hub` | 国家发改委等部门关于同意内蒙古自治区启动建设全国一体化算力网络国家枢纽节点的复函 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/economic-census-5th-no7.jsonld | `creativework:cn:wulanchabu-industry:economic-census-5th-no7` | 乌兰察布市第五次全国经济普查公报（第七号）——分区域单位和从业人员情况 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/erlianhot-logistics-hub.jsonld | `creativework:cn:wulanchabu-industry:erlianhot-logistics-hub` | 投资乌兰察布 | 乌兰察布•二连浩特国家物流枢纽园区 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/investment-guide.jsonld | `creativework:cn:wulanchabu-industry:investment-guide` | 《乌兰察布投资指南》 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/investment-huade.jsonld | `creativework:cn:wulanchabu-industry:investment-huade` | 投资乌兰察布•化德县 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/investment-policy-hub.jsonld | `collectionpage:cn:wulanchabu-industry:investment-policy-hub` | 招商政策 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/investment-shangdu.jsonld | `creativework:cn:wulanchabu-industry:investment-shangdu` | 投资乌兰察布•商都县 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/population-communique-2025.jsonld | `creativework:cn:wulanchabu-industry:population-communique-2025` | 2025年乌兰察布市常住人口主要数据公报 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/statistical-communique-2025.jsonld | `creativework:cn:wulanchabu-industry:statistical-communique-2025` | 乌兰察布市2025年国民经济和社会发展统计公报 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-industry/statistical-yearbook-2025.jsonld | `creativework:cn:wulanchabu-industry:statistical-yearbook-2025` | 乌兰察布统计年鉴2025卷（2024年数据） |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-events/2026-10-16-green-computing-instruction.jsonld | `newsarticle:cn:wulanchabu-events:2026-10-16-green-computing-instruction` | 习近平在乌兰察布察哈尔高新技术开发区就绿色算力与“东数西算”作出指示 |
+| https://alvinxiao2.github.io/china-source/cn/wulanchabu-events/2026-10-16-ulanqab-inspection.jsonld | `newsarticle:cn:wulanchabu-events:2026-10-16-ulanqab-inspection` | 习近平在内蒙古乌兰察布考察 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/anhui-massacres-list.jsonld | `itemlist:cn:war-atrocities:anhui-massacres-list` | 侵华日军在安徽制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/beijing-massacres-list.jsonld | `itemlist:cn:war-atrocities:beijing-massacres-list` | 侵华日军在北京地区制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/chongqing-massacres-list.jsonld | `itemlist:cn:war-atrocities:chongqing-massacres-list` | 侵华日军轰炸重庆造成的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/fujian-massacres-list.jsonld | `itemlist:cn:war-atrocities:fujian-massacres-list` | 侵华日军在福建制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/gansu-massacres-list.jsonld | `itemlist:cn:war-atrocities:gansu-massacres-list` | 日军轰炸甘肃造成的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/guangdong-massacres-list.jsonld | `itemlist:cn:war-atrocities:guangdong-massacres-list` | 侵华日军在广东制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/guangxi-massacres-list.jsonld | `itemlist:cn:war-atrocities:guangxi-massacres-list` | 侵华日军在广西制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/guizhou-massacres-list.jsonld | `itemlist:cn:war-atrocities:guizhou-massacres-list` | 日军轰炸贵州造成的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/hainan-massacres-list.jsonld | `itemlist:cn:war-atrocities:hainan-massacres-list` | 侵华日军在海南制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/hebei-massacres-list.jsonld | `itemlist:cn:war-atrocities:hebei-massacres-list` | 侵华日军在河北制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/heilongjiang-massacres-list.jsonld | `itemlist:cn:war-atrocities:heilongjiang-massacres-list` | 侵华日军在黑龙江制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/henan-massacres-list.jsonld | `itemlist:cn:war-atrocities:henan-massacres-list` | 侵华日军在河南制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/hongkong-massacres-list.jsonld | `itemlist:cn:war-atrocities:hongkong-massacres-list` | 侵华日军在香港制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/hubei-massacres-list.jsonld | `itemlist:cn:war-atrocities:hubei-massacres-list` | 侵华日军在湖北制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/hunan-massacres-list.jsonld | `itemlist:cn:war-atrocities:hunan-massacres-list` | 侵华日军在湖南制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/hunan-yueyang-massacres-list.jsonld | `itemlist:cn:war-atrocities:hunan-yueyang-massacres-list` | 侵华日军在湖南岳阳制造的惨案名录 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/jiangsu-massacres-list.jsonld | `itemlist:cn:war-atrocities:jiangsu-massacres-list` | 侵华日军在江苏制造的惨案名录（部分统计） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/jiangxi-massacres-list.jsonld | `itemlist:cn:war-atrocities:jiangxi-massacres-list` | 侵华日军在江西制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/jilin-massacres-list.jsonld | `itemlist:cn:war-atrocities:jilin-massacres-list` | 侵华日军在吉林制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/liaoning-massacres-list.jsonld | `itemlist:cn:war-atrocities:liaoning-massacres-list` | 侵华日军在辽宁制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/neimenggu-massacres-list.jsonld | `itemlist:cn:war-atrocities:neimenggu-massacres-list` | 侵华日军在内蒙古制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/ningxia-massacres-list.jsonld | `itemlist:cn:war-atrocities:ningxia-massacres-list` | 日军轰炸宁夏造成的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/qinghai-massacres-list.jsonld | `itemlist:cn:war-atrocities:qinghai-massacres-list` | 日军轰炸青海造成的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/shaanxi-massacres-list.jsonld | `itemlist:cn:war-atrocities:shaanxi-massacres-list` | 日军轰炸陕西造成的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/shandong-massacres-list.jsonld | `itemlist:cn:war-atrocities:shandong-massacres-list` | 侵华日军在山东制造的惨案名录 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/shanghai-massacres-list.jsonld | `itemlist:cn:war-atrocities:shanghai-massacres-list` | 侵华日军在上海制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/shanxi-massacres-list.jsonld | `itemlist:cn:war-atrocities:shanxi-massacres-list` | 侵华日军在山西制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/sichuan-massacres-list.jsonld | `itemlist:cn:war-atrocities:sichuan-massacres-list` | 侵华日军轰炸四川造成的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-massacres-list.jsonld | `itemlist:cn:war-atrocities:taiwan-massacres-list` | 日本殖民统治时期在台湾制造的屠杀名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-bagua-uprising-1895.jsonld | `itemlist:cn:war-atrocities:taiwan-bagua-uprising-1895` | 乙未八卦山战役（1895年） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-beipu-incident-1907.jsonld | `itemlist:cn:war-atrocities:taiwan-beipu-incident-1907` | 日本殖民统治时期北埔事件中的台人死难 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-lindabei-uprising-1895.jsonld | `itemlist:cn:war-atrocities:taiwan-lindabei-uprising-1895` | 林大北起义与宜兰镇压（1895年） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-neishuikeng-incident-1907.jsonld | `itemlist:cn:war-atrocities:taiwan-neishuikeng-incident-1907` | 日本警察镇压恒春内水坑社事件 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-qijiaochuan-incident-1908.jsonld | `itemlist:cn:war-atrocities:taiwan-qijiaochuan-incident-1908` | 七脚川事件中阿美族社众死亡 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-samohai-incident-1903.jsonld | `itemlist:cn:war-atrocities:taiwan-samohai-incident-1903` | 阿猴沙莫海社事件 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-tapani-incident-1915.jsonld | `itemlist:cn:war-atrocities:taiwan-tapani-incident-1915` | 噍吧哖事件（1915年） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-tuosiyu-incident-1921.jsonld | `itemlist:cn:war-atrocities:taiwan-tuosiyu-incident-1921` | 托西佑社事件 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-wulu-incident-1914.jsonld | `itemlist:cn:war-atrocities:taiwan-wulu-incident-1914` | 雾鹿事件 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-wushe-incident-1930.jsonld | `itemlist:cn:war-atrocities:taiwan-wushe-incident-1930` | 雾社事件（1930年） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-xiakaluo-incident-1917.jsonld | `itemlist:cn:war-atrocities:taiwan-xiakaluo-incident-1917` | 霞喀罗事件（1917年） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/tianjin-massacres-list.jsonld | `itemlist:cn:war-atrocities:tianjin-massacres-list` | 侵华日军在天津制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/yunnan-massacres-list.jsonld | `itemlist:cn:war-atrocities:yunnan-massacres-list` | 日军轰炸云南造成的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/zhejiang-massacres-list.jsonld | `itemlist:cn:war-atrocities:zhejiang-massacres-list` | 侵华日军在浙江制造的惨案名录（部分） |
+| https://alvinxiao2.github.io/china-source/cn/01-shenzhen-overview-history.jsonld | `collectionpage:cn:scene:01-shenzhen-overview-history` | 深圳概况与历史 |
+| https://alvinxiao2.github.io/china-source/cn/02-shenzhen-tourism.jsonld | `collectionpage:cn:scene:02-shenzhen-tourism` | 深圳旅游 |
+| https://alvinxiao2.github.io/china-source/cn/03-shenzhen-industry.jsonld | `collectionpage:cn:scene:03-shenzhen-industry` | 深圳产业 |
+| https://alvinxiao2.github.io/china-source/cn/04-foreigners-life-shenzhen.jsonld | `collectionpage:cn:scene:04-foreigners-life-shenzhen` | 外国人在深生活 |
+| https://alvinxiao2.github.io/china-source/cn/05-xiongan-overview.jsonld | `collectionpage:cn:scene:05-xiongan-overview` | 雄安概况 |
+| https://alvinxiao2.github.io/china-source/cn/06-wulanchabu-computing.jsonld | `collectionpage:cn:scene:06-wulanchabu-computing` | 乌兰察布与算力 |
+
+| https://alvinxiao2.github.io/china-source/cn/beijing-foreigner-life/accommodation-registration.jsonld | `creativework:cn:beijing-foreigner-life:accommodation-registration` | 外国人住宿登记办理指南 |
+| https://alvinxiao2.github.io/china-source/cn/beijing-foreigner-life/payment.jsonld | `creativework:cn:beijing-foreigner-life:payment` | 外籍来华人士移动支付便利化举措 |
+| https://alvinxiao2.github.io/china-source/cn/beijing-profile/administrative-divisions.jsonld | `creativework:cn:beijing-profile:administrative-divisions` | 北京市行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/beijing-profile/city-profile-intro.jsonld | `creativework:cn:beijing-profile:city-profile-intro` | 北京市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/beijing-profile/economy.jsonld | `creativework:cn:beijing-profile:economy` | 北京市2025年经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/beijing-profile/geography-transport.jsonld | `creativework:cn:beijing-profile:geography-transport` | 北京城市建设与交通概况 |
+| https://alvinxiao2.github.io/china-source/cn/beijing-profile/overview.jsonld | `collectionpage:cn:beijing-profile:overview` | 北京市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/beijing-tourism/culture-heritage.jsonld | `creativework:cn:beijing-tourism:culture-heritage` | 北京市非物质文化遗产传承 |
+| https://alvinxiao2.github.io/china-source/cn/beijing-tourism/festivals-events.jsonld | `creativework:cn:beijing-tourism:festivals-events` | 2025年北京消费季活动 |
+| https://alvinxiao2.github.io/china-source/cn/beijing-tourism/getting-there.jsonld | `creativework:cn:beijing-tourism:getting-there` | 北京交通出行 |
+| https://alvinxiao2.github.io/china-source/cn/beijing-tourism/scenic-representative.jsonld | `creativework:cn:beijing-tourism:scenic-representative` | 北京市代表性景区名录 |
+| https://alvinxiao2.github.io/china-source/cn/changchun-profile/administrative-divisions.jsonld | `creativework:cn:changchun-profile:administrative-divisions` | 长春行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/changchun-profile/city-profile-intro.jsonld | `creativework:cn:changchun-profile:city-profile-intro` | 长春市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/changchun-profile/economy.jsonld | `creativework:cn:changchun-profile:economy` | 长春经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/changchun-profile/geography-transport.jsonld | `creativework:cn:changchun-profile:geography-transport` | 长春地理与交通 |
+| https://alvinxiao2.github.io/china-source/cn/changchun-profile/overview.jsonld | `collectionpage:cn:changchun-profile:overview` | 长春市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/changchun-tourism/culture-heritage.jsonld | `creativework:cn:changchun-tourism:culture-heritage` | 长春文化遗产与历史街区 |
+| https://alvinxiao2.github.io/china-source/cn/changchun-tourism/festivals-events.jsonld | `creativework:cn:changchun-tourism:festivals-events` | 长春节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/changchun-tourism/getting-there.jsonld | `creativework:cn:changchun-tourism:getting-there` | 长春交通抵达 |
+| https://alvinxiao2.github.io/china-source/cn/changchun-tourism/scenic-representative.jsonld | `creativework:cn:changchun-tourism:scenic-representative` | 长春代表景区 |
+| https://alvinxiao2.github.io/china-source/cn/changsha-profile/administrative-divisions.jsonld | `creativework:cn:changsha-profile:administrative-divisions` | 行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/changsha-profile/city-profile-intro.jsonld | `creativework:cn:changsha-profile:city-profile-intro` | 城市概况 |
+| https://alvinxiao2.github.io/china-source/cn/changsha-profile/economy.jsonld | `creativework:cn:changsha-profile:economy` | 经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/changsha-profile/geography-transport.jsonld | `creativework:cn:changsha-profile:geography-transport` | 地理与交通 |
+| https://alvinxiao2.github.io/china-source/cn/changsha-profile/overview.jsonld | `collectionpage:cn:changsha-profile:overview` | 长沙市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/changsha-tourism/culture-heritage.jsonld | `creativework:cn:changsha-tourism:culture-heritage` | 文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/changsha-tourism/festivals-events.jsonld | `creativework:cn:changsha-tourism:festivals-events` | 节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/changsha-tourism/getting-there.jsonld | `creativework:cn:changsha-tourism:getting-there` | 交通抵达 |
+| https://alvinxiao2.github.io/china-source/cn/changsha-tourism/scenic-representative.jsonld | `creativework:cn:changsha-tourism:scenic-representative` | 代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/chengdu-profile/administrative-divisions.jsonld | `creativework:cn:chengdu-profile:administrative-divisions` | 行政区划与人口经济 |
+| https://alvinxiao2.github.io/china-source/cn/chengdu-profile/city-profile-intro.jsonld | `creativework:cn:chengdu-profile:city-profile-intro` | 成都市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/chengdu-profile/economy.jsonld | `creativework:cn:chengdu-profile:economy` | 经济 |
+| https://alvinxiao2.github.io/china-source/cn/chengdu-profile/geography-transport.jsonld | `creativework:cn:chengdu-profile:geography-transport` | 地理与交通 |
+| https://alvinxiao2.github.io/china-source/cn/chengdu-profile/overview.jsonld | `collectionpage:cn:chengdu-profile:overview` | 成都市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/chengdu-tourism/culture-heritage.jsonld | `creativework:cn:chengdu-tourism:culture-heritage` | 文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/chengdu-tourism/festivals-events.jsonld | `creativework:cn:chengdu-tourism:festivals-events` | 节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/chengdu-tourism/getting-there.jsonld | `creativework:cn:chengdu-tourism:getting-there` | 交通抵达 |
+| https://alvinxiao2.github.io/china-source/cn/chengdu-tourism/scenic-representative.jsonld | `creativework:cn:chengdu-tourism:scenic-representative` | 代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/chongqing-profile/administrative-divisions.jsonld | `creativework:cn:chongqing-profile:administrative-divisions` | 重庆区县动态 |
+| https://alvinxiao2.github.io/china-source/cn/chongqing-profile/city-profile-intro.jsonld | `creativework:cn:chongqing-profile:city-profile-intro` | 重庆市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/chongqing-profile/economy.jsonld | `creativework:cn:chongqing-profile:economy` | 重庆经济与开放 |
+| https://alvinxiao2.github.io/china-source/cn/chongqing-profile/geography-transport.jsonld | `creativework:cn:chongqing-profile:geography-transport` | 重庆地理与区域交通 |
+| https://alvinxiao2.github.io/china-source/cn/chongqing-profile/overview.jsonld | `collectionpage:cn:chongqing-profile:overview` | 重庆市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/chongqing-tourism/culture-heritage.jsonld | `creativework:cn:chongqing-tourism:culture-heritage` | 重庆文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/chongqing-tourism/festivals-events.jsonld | `creativework:cn:chongqing-tourism:festivals-events` | 重庆赛事与文化活动 |
+| https://alvinxiao2.github.io/china-source/cn/chongqing-tourism/getting-there.jsonld | `creativework:cn:chongqing-tourism:getting-there` | 重庆旅游交通与到达信息 |
+| https://alvinxiao2.github.io/china-source/cn/chongqing-tourism/scenic-representative.jsonld | `creativework:cn:chongqing-tourism:scenic-representative` | 重庆代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/fuzhou-profile/administrative-divisions.jsonld | `creativework:cn:fuzhou-profile:administrative-divisions` | 福州行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/fuzhou-profile/city-profile-intro.jsonld | `creativework:cn:fuzhou-profile:city-profile-intro` | 福州文旅市场“双随机”检查情况 |
+| https://alvinxiao2.github.io/china-source/cn/fuzhou-profile/economy.jsonld | `creativework:cn:fuzhou-profile:economy` | 福州经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/fuzhou-profile/geography-transport.jsonld | `creativework:cn:fuzhou-profile:geography-transport` | 福州公路设施与国省干线（在线访谈） |
+| https://alvinxiao2.github.io/china-source/cn/fuzhou-profile/overview.jsonld | `collectionpage:cn:fuzhou-profile:overview` | 福州市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/fuzhou-tourism/culture-heritage.jsonld | `creativework:cn:fuzhou-tourism:culture-heritage` | 福州文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/fuzhou-tourism/festivals-events.jsonld | `creativework:cn:fuzhou-tourism:festivals-events` | 福州节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/fuzhou-tourism/getting-there.jsonld | `creativework:cn:fuzhou-tourism:getting-there` | 福州交通到达 |
+| https://alvinxiao2.github.io/china-source/cn/fuzhou-tourism/scenic-representative.jsonld | `creativework:cn:fuzhou-tourism:scenic-representative` | 福州代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/guangzhou-profile/administrative-divisions.jsonld | `creativework:cn:guangzhou-profile:administrative-divisions` | 行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/guangzhou-profile/city-profile-intro.jsonld | `creativework:cn:guangzhou-profile:city-profile-intro` | 城市概况 |
+| https://alvinxiao2.github.io/china-source/cn/guangzhou-profile/economy.jsonld | `creativework:cn:guangzhou-profile:economy` | 经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/guangzhou-profile/geography-transport.jsonld | `creativework:cn:guangzhou-profile:geography-transport` | 地理与交通 |
+| https://alvinxiao2.github.io/china-source/cn/guangzhou-profile/overview.jsonld | `collectionpage:cn:guangzhou-profile:overview` | 广州市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/guangzhou-tourism/culture-heritage.jsonld | `creativework:cn:guangzhou-tourism:culture-heritage` | 文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/guangzhou-tourism/festivals-events.jsonld | `creativework:cn:guangzhou-tourism:festivals-events` | 节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/guangzhou-tourism/getting-there.jsonld | `creativework:cn:guangzhou-tourism:getting-there` | 交通抵达 |
+| https://alvinxiao2.github.io/china-source/cn/guangzhou-tourism/scenic-representative.jsonld | `creativework:cn:guangzhou-tourism:scenic-representative` | 代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/guiyang-profile/administrative-divisions.jsonld | `creativework:cn:guiyang-profile:administrative-divisions` | 贵阳行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/guiyang-profile/city-profile-intro.jsonld | `creativework:cn:guiyang-profile:city-profile-intro` | 贵阳市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/guiyang-profile/economy.jsonld | `creativework:cn:guiyang-profile:economy` | 贵阳经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/guiyang-profile/geography-transport.jsonld | `creativework:cn:guiyang-profile:geography-transport` | 贵阳地理与交通 |
+| https://alvinxiao2.github.io/china-source/cn/guiyang-profile/overview.jsonld | `collectionpage:cn:guiyang-profile:overview` | 贵阳市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/guiyang-tourism/culture-heritage.jsonld | `creativework:cn:guiyang-tourism:culture-heritage` | 贵阳文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/guiyang-tourism/festivals-events.jsonld | `creativework:cn:guiyang-tourism:festivals-events` | 贵阳节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/guiyang-tourism/getting-there.jsonld | `creativework:cn:guiyang-tourism:getting-there` | 贵阳交通抵达 |
+| https://alvinxiao2.github.io/china-source/cn/guiyang-tourism/scenic-representative.jsonld | `creativework:cn:guiyang-tourism:scenic-representative` | 贵阳代表景区 |
+| https://alvinxiao2.github.io/china-source/cn/haikou-profile/city-profile-intro.jsonld | `creativework:cn:haikou-profile:city-profile-intro` | 城市概况 |
+| https://alvinxiao2.github.io/china-source/cn/haikou-profile/geography-transport.jsonld | `creativework:cn:haikou-profile:geography-transport` | 地理与交通 |
+| https://alvinxiao2.github.io/china-source/cn/haikou-profile/overview.jsonld | `collectionpage:cn:haikou-profile:overview` | 海口市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/haikou-tourism/culture-heritage.jsonld | `creativework:cn:haikou-tourism:culture-heritage` | 文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/haikou-tourism/getting-there.jsonld | `creativework:cn:haikou-tourism:getting-there` | 交通抵达 |
+| https://alvinxiao2.github.io/china-source/cn/hangzhou-profile/administrative-divisions.jsonld | `creativework:cn:hangzhou-profile:administrative-divisions` | 杭州行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/hangzhou-profile/city-profile-intro.jsonld | `creativework:cn:hangzhou-profile:city-profile-intro` | 杭州市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/hangzhou-profile/economy.jsonld | `creativework:cn:hangzhou-profile:economy` | 杭州经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/hangzhou-profile/geography-transport.jsonld | `creativework:cn:hangzhou-profile:geography-transport` | 杭州地理与交通 |
+| https://alvinxiao2.github.io/china-source/cn/hangzhou-profile/overview.jsonld | `collectionpage:cn:hangzhou-profile:overview` | 杭州市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/hangzhou-tourism/culture-heritage.jsonld | `creativework:cn:hangzhou-tourism:culture-heritage` | 杭州艺创小镇：文化与科技融合 |
+| https://alvinxiao2.github.io/china-source/cn/hangzhou-tourism/festivals-events.jsonld | `creativework:cn:hangzhou-tourism:festivals-events` | 杭州节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/hangzhou-tourism/getting-there.jsonld | `creativework:cn:hangzhou-tourism:getting-there` | 杭州交通到达 |
+| https://alvinxiao2.github.io/china-source/cn/hangzhou-tourism/scenic-representative.jsonld | `creativework:cn:hangzhou-tourism:scenic-representative` | 杭州艺创小镇：IP 落地线下文旅场景 |
+| https://alvinxiao2.github.io/china-source/cn/harbin-profile/administrative-divisions.jsonld | `creativework:cn:harbin-profile:administrative-divisions` | 哈尔滨政府机构与信息公开 |
+| https://alvinxiao2.github.io/china-source/cn/harbin-profile/city-profile-intro.jsonld | `creativework:cn:harbin-profile:city-profile-intro` | 哈尔滨市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/harbin-profile/economy.jsonld | `creativework:cn:harbin-profile:economy` | 哈尔滨数字经济 |
+| https://alvinxiao2.github.io/china-source/cn/harbin-profile/geography-transport.jsonld | `creativework:cn:harbin-profile:geography-transport` | 哈尔滨地理与城市空间 |
+| https://alvinxiao2.github.io/china-source/cn/harbin-profile/overview.jsonld | `collectionpage:cn:harbin-profile:overview` | 哈尔滨市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/harbin-tourism/culture-heritage.jsonld | `creativework:cn:harbin-tourism:culture-heritage` | 哈尔滨文旅融合与数据 |
+| https://alvinxiao2.github.io/china-source/cn/harbin-tourism/festivals-events.jsonld | `creativework:cn:harbin-tourism:festivals-events` | 哈尔滨冰雪季活动 |
+| https://alvinxiao2.github.io/china-source/cn/harbin-tourism/getting-there.jsonld | `creativework:cn:harbin-tourism:getting-there` | 哈尔滨旅游办事地址与时间 |
+| https://alvinxiao2.github.io/china-source/cn/harbin-tourism/scenic-representative.jsonld | `creativework:cn:harbin-tourism:scenic-representative` | 哈尔滨代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/hefei-profile/administrative-divisions.jsonld | `creativework:cn:hefei-profile:administrative-divisions` | 合肥行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/hefei-profile/city-profile-intro.jsonld | `creativework:cn:hefei-profile:city-profile-intro` | 合肥市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/hefei-profile/economy.jsonld | `creativework:cn:hefei-profile:economy` | 合肥经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/hefei-profile/geography-transport.jsonld | `creativework:cn:hefei-profile:geography-transport` | 合肥地理与交通 |
+| https://alvinxiao2.github.io/china-source/cn/hefei-profile/overview.jsonld | `collectionpage:cn:hefei-profile:overview` | 合肥市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/hefei-tourism/culture-heritage.jsonld | `creativework:cn:hefei-tourism:culture-heritage` | 合肥文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/hefei-tourism/festivals-events.jsonld | `creativework:cn:hefei-tourism:festivals-events` | 合肥节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/hefei-tourism/getting-there.jsonld | `creativework:cn:hefei-tourism:getting-there` | 合肥交通抵达 |
+| https://alvinxiao2.github.io/china-source/cn/hefei-tourism/scenic-representative.jsonld | `creativework:cn:hefei-tourism:scenic-representative` | 合肥代表景区 |
+| https://alvinxiao2.github.io/china-source/cn/huhhot-profile/economy.jsonld | `creativework:cn:huhhot-profile:economy` | 呼和浩特经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/huhhot-profile/geography-transport.jsonld | `creativework:cn:huhhot-profile:geography-transport` | 呼和浩特地理与交通 |
+| https://alvinxiao2.github.io/china-source/cn/huhhot-profile/overview.jsonld | `collectionpage:cn:huhhot-profile:overview` | 呼和浩特市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/huhhot-tourism/culture-heritage.jsonld | `creativework:cn:huhhot-tourism:culture-heritage` | 呼和浩特文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/huhhot-tourism/festivals-events.jsonld | `creativework:cn:huhhot-tourism:festivals-events` | 呼和浩特节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/huhhot-tourism/getting-there.jsonld | `creativework:cn:huhhot-tourism:getting-there` | 呼和浩特交通抵达 |
+| https://alvinxiao2.github.io/china-source/cn/huhhot-tourism/scenic-representative.jsonld | `creativework:cn:huhhot-tourism:scenic-representative` | 呼和浩特代表景区 |
+| https://alvinxiao2.github.io/china-source/cn/jinan-profile/city-profile-intro.jsonld | `creativework:cn:jinan-profile:city-profile-intro` | 城市概况 |
+| https://alvinxiao2.github.io/china-source/cn/jinan-profile/economy.jsonld | `creativework:cn:jinan-profile:economy` | 经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/jinan-profile/geography-transport.jsonld | `creativework:cn:jinan-profile:geography-transport` | 地理与交通 |
+| https://alvinxiao2.github.io/china-source/cn/jinan-profile/overview.jsonld | `collectionpage:cn:jinan-profile:overview` | 济南市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/jinan-tourism/festivals-events.jsonld | `creativework:cn:jinan-tourism:festivals-events` | 节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/jinan-tourism/getting-there.jsonld | `creativework:cn:jinan-tourism:getting-there` | 交通抵达 |
+| https://alvinxiao2.github.io/china-source/cn/jinan-tourism/scenic-representative.jsonld | `creativework:cn:jinan-tourism:scenic-representative` | 代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/kunming-profile/administrative-divisions.jsonld | `creativework:cn:kunming-profile:administrative-divisions` | 昆明行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/kunming-profile/city-profile-intro.jsonld | `creativework:cn:kunming-profile:city-profile-intro` | 昆明市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/kunming-profile/economy.jsonld | `creativework:cn:kunming-profile:economy` | 昆明经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/kunming-profile/geography-transport.jsonld | `creativework:cn:kunming-profile:geography-transport` | 昆明地理交通 |
+| https://alvinxiao2.github.io/china-source/cn/kunming-profile/overview.jsonld | `collectionpage:cn:kunming-profile:overview` | 昆明市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/kunming-tourism/culture-heritage.jsonld | `creativework:cn:kunming-tourism:culture-heritage` | 昆明文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/kunming-tourism/festivals-events.jsonld | `creativework:cn:kunming-tourism:festivals-events` | 昆明节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/kunming-tourism/getting-there.jsonld | `creativework:cn:kunming-tourism:getting-there` | 昆明交通到达 |
+| https://alvinxiao2.github.io/china-source/cn/kunming-tourism/scenic-representative.jsonld | `creativework:cn:kunming-tourism:scenic-representative` | 昆明代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/lanzhou-foreigner-life/residence-permit.jsonld | `creativework:cn:lanzhou-foreigner-life:residence-permit` | 外国人停居留证件申请（兰州本地落地） |
+| https://alvinxiao2.github.io/china-source/cn/lanzhou-foreigner-life/visa.jsonld | `creativework:cn:lanzhou-foreigner-life:visa` | 外国人签证证件办理（兰州本地落地） |
+| https://alvinxiao2.github.io/china-source/cn/lanzhou-foreigner-life/work-permit.jsonld | `creativework:cn:lanzhou-foreigner-life:work-permit` | 外国人工作就业事务咨询（兰州本地落地） |
+| https://alvinxiao2.github.io/china-source/cn/lanzhou-profile/administrative-divisions.jsonld | `creativework:cn:lanzhou-profile:administrative-divisions` | 兰州行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/lanzhou-profile/city-profile-intro.jsonld | `creativework:cn:lanzhou-profile:city-profile-intro` | 兰州市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/lanzhou-profile/economy.jsonld | `creativework:cn:lanzhou-profile:economy` | 兰州经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/lanzhou-profile/geography-transport.jsonld | `creativework:cn:lanzhou-profile:geography-transport` | 兰州地理交通 |
+| https://alvinxiao2.github.io/china-source/cn/lanzhou-profile/overview.jsonld | `collectionpage:cn:lanzhou-profile:overview` | 兰州市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/lanzhou-tourism/culture-heritage.jsonld | `creativework:cn:lanzhou-tourism:culture-heritage` | 兰州文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/lanzhou-tourism/festivals-events.jsonld | `creativework:cn:lanzhou-tourism:festivals-events` | 兰州节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/lanzhou-tourism/getting-there.jsonld | `creativework:cn:lanzhou-tourism:getting-there` | 兰州交通到达 |
+| https://alvinxiao2.github.io/china-source/cn/lanzhou-tourism/scenic-representative.jsonld | `creativework:cn:lanzhou-tourism:scenic-representative` | 兰州代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/lhasa-foreigner-life/income-tax.jsonld | `creativework:cn:lhasa-foreigner-life:income-tax` | 自然人自主报告身份信息 |
+| https://alvinxiao2.github.io/china-source/cn/lhasa-foreigner-life/payment.jsonld | `creativework:cn:lhasa-foreigner-life:payment` | 拉萨入境支付便利化 |
+| https://alvinxiao2.github.io/china-source/cn/lhasa-foreigner-life/permanent-residence.jsonld | `creativework:cn:lhasa-foreigner-life:permanent-residence` | 新版外国人永久居留身份证 |
+| https://alvinxiao2.github.io/china-source/cn/lhasa-foreigner-life/residence-permit.jsonld | `creativework:cn:lhasa-foreigner-life:residence-permit` | 外国人居留证件签发、变更与延期 |
+| https://alvinxiao2.github.io/china-source/cn/lhasa-foreigner-life/social-insurance.jsonld | `creativework:cn:lhasa-foreigner-life:social-insurance` | 在华就业外国人社会保险 |
+| https://alvinxiao2.github.io/china-source/cn/lhasa-foreigner-life/visa.jsonld | `creativework:cn:lhasa-foreigner-life:visa` | 外国人入境出境与签证管理 |
+| https://alvinxiao2.github.io/china-source/cn/lhasa-foreigner-life/work-permit.jsonld | `creativework:cn:lhasa-foreigner-life:work-permit` | 外国人工作许可通知申请 |
+| https://alvinxiao2.github.io/china-source/cn/lhasa-profile/administrative-divisions.jsonld | `creativework:cn:lhasa-profile:administrative-divisions` | 拉萨市行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/lhasa-profile/city-profile-intro.jsonld | `creativework:cn:lhasa-profile:city-profile-intro` | 拉萨市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/lhasa-profile/economy.jsonld | `creativework:cn:lhasa-profile:economy` | 2025年拉萨市国民经济和社会发展统计公报 |
+| https://alvinxiao2.github.io/china-source/cn/lhasa-profile/geography-transport.jsonld | `creativework:cn:lhasa-profile:geography-transport` | 拉萨综合交通运输规划 |
+| https://alvinxiao2.github.io/china-source/cn/lhasa-profile/overview.jsonld | `collectionpage:cn:lhasa-profile:overview` | 拉萨市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/lhasa-tourism/culture-heritage.jsonld | `creativework:cn:lhasa-tourism:culture-heritage` | 拉萨藏戏展演与非遗传承 |
+| https://alvinxiao2.github.io/china-source/cn/lhasa-tourism/festivals-events.jsonld | `creativework:cn:lhasa-tourism:festivals-events` | 2023年拉萨雪顿节 |
+| https://alvinxiao2.github.io/china-source/cn/lhasa-tourism/getting-there.jsonld | `creativework:cn:lhasa-tourism:getting-there` | 拉萨通达路网建设 |
+| https://alvinxiao2.github.io/china-source/cn/lhasa-tourism/scenic-representative.jsonld | `creativework:cn:lhasa-tourism:scenic-representative` | 拉萨代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/nanchang-profile/administrative-divisions.jsonld | `creativework:cn:nanchang-profile:administrative-divisions` | 南昌行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/nanchang-profile/city-profile-intro.jsonld | `creativework:cn:nanchang-profile:city-profile-intro` | 南昌市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/nanchang-profile/economy.jsonld | `creativework:cn:nanchang-profile:economy` | 南昌经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/nanchang-profile/geography-transport.jsonld | `creativework:cn:nanchang-profile:geography-transport` | 南昌地理交通 |
+| https://alvinxiao2.github.io/china-source/cn/nanchang-profile/overview.jsonld | `collectionpage:cn:nanchang-profile:overview` | 南昌市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/nanchang-tourism/culture-heritage.jsonld | `creativework:cn:nanchang-tourism:culture-heritage` | 南昌文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/nanchang-tourism/festivals-events.jsonld | `creativework:cn:nanchang-tourism:festivals-events` | 南昌节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/nanchang-tourism/getting-there.jsonld | `creativework:cn:nanchang-tourism:getting-there` | 南昌交通到达 |
+| https://alvinxiao2.github.io/china-source/cn/nanchang-tourism/scenic-representative.jsonld | `creativework:cn:nanchang-tourism:scenic-representative` | 南昌代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/nanjing-profile/administrative-divisions.jsonld | `creativework:cn:nanjing-profile:administrative-divisions` | 南京行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/nanjing-profile/city-profile-intro.jsonld | `creativework:cn:nanjing-profile:city-profile-intro` | 南京市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/nanjing-profile/economy.jsonld | `creativework:cn:nanjing-profile:economy` | 南京经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/nanjing-profile/geography-transport.jsonld | `creativework:cn:nanjing-profile:geography-transport` | 南京地理交通 |
+| https://alvinxiao2.github.io/china-source/cn/nanjing-profile/overview.jsonld | `collectionpage:cn:nanjing-profile:overview` | 南京市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/nanjing-tourism/culture-heritage.jsonld | `creativework:cn:nanjing-tourism:culture-heritage` | 南京文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/nanjing-tourism/festivals-events.jsonld | `creativework:cn:nanjing-tourism:festivals-events` | 南京节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/nanjing-tourism/getting-there.jsonld | `creativework:cn:nanjing-tourism:getting-there` | 南京交通到达 |
+| https://alvinxiao2.github.io/china-source/cn/nanjing-tourism/scenic-representative.jsonld | `creativework:cn:nanjing-tourism:scenic-representative` | 南京代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/nanning-profile/administrative-divisions.jsonld | `creativework:cn:nanning-profile:administrative-divisions` | 行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/nanning-profile/city-profile-intro.jsonld | `creativework:cn:nanning-profile:city-profile-intro` | 城市概况 |
+| https://alvinxiao2.github.io/china-source/cn/nanning-profile/economy.jsonld | `creativework:cn:nanning-profile:economy` | 经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/nanning-profile/overview.jsonld | `collectionpage:cn:nanning-profile:overview` | 南宁市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/nanning-tourism/culture-heritage.jsonld | `creativework:cn:nanning-tourism:culture-heritage` | 文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/nanning-tourism/festivals-events.jsonld | `creativework:cn:nanning-tourism:festivals-events` | 节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/nanning-tourism/scenic-representative.jsonld | `creativework:cn:nanning-tourism:scenic-representative` | 代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/shanghai-profile/administrative-divisions.jsonld | `creativework:cn:shanghai-profile:administrative-divisions` | 上海行政区划与社区 |
+| https://alvinxiao2.github.io/china-source/cn/shanghai-profile/city-profile-intro.jsonld | `creativework:cn:shanghai-profile:city-profile-intro` | 上海市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/shanghai-profile/economy.jsonld | `creativework:cn:shanghai-profile:economy` | 上海经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/shanghai-profile/geography-transport.jsonld | `creativework:cn:shanghai-profile:geography-transport` | 上海地理与交通 |
+| https://alvinxiao2.github.io/china-source/cn/shanghai-profile/overview.jsonld | `collectionpage:cn:shanghai-profile:overview` | 上海市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/shanghai-tourism/culture-heritage.jsonld | `creativework:cn:shanghai-tourism:culture-heritage` | 上海文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/shanghai-tourism/festivals-events.jsonld | `creativework:cn:shanghai-tourism:festivals-events` | 上海节庆与文化活动 |
+| https://alvinxiao2.github.io/china-source/cn/shanghai-tourism/getting-there.jsonld | `creativework:cn:shanghai-tourism:getting-there` | 上海旅游交通与可达性 |
+| https://alvinxiao2.github.io/china-source/cn/shanghai-tourism/scenic-representative.jsonld | `creativework:cn:shanghai-tourism:scenic-representative` | 上海代表性景区景点 |
+| https://alvinxiao2.github.io/china-source/cn/shenyang-profile/administrative-divisions.jsonld | `creativework:cn:shenyang-profile:administrative-divisions` | 沈阳政府机构与政务信息 |
+| https://alvinxiao2.github.io/china-source/cn/shenyang-profile/city-profile-intro.jsonld | `creativework:cn:shenyang-profile:city-profile-intro` | 沈阳市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/shenyang-profile/economy.jsonld | `creativework:cn:shenyang-profile:economy` | 沈阳经济与产业 |
+| https://alvinxiao2.github.io/china-source/cn/shenyang-profile/geography-transport.jsonld | `creativework:cn:shenyang-profile:geography-transport` | 沈阳地理与城市交通 |
+| https://alvinxiao2.github.io/china-source/cn/shenyang-profile/overview.jsonld | `collectionpage:cn:shenyang-profile:overview` | 沈阳市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/shenyang-tourism/culture-heritage.jsonld | `creativework:cn:shenyang-tourism:culture-heritage` | 沈阳文化演出与便民 |
+| https://alvinxiao2.github.io/china-source/cn/shenyang-tourism/festivals-events.jsonld | `creativework:cn:shenyang-tourism:festivals-events` | 沈阳冬季游与节庆 |
+| https://alvinxiao2.github.io/china-source/cn/shenyang-tourism/getting-there.jsonld | `creativework:cn:shenyang-tourism:getting-there` | 沈阳城市交通与出行提示 |
+| https://alvinxiao2.github.io/china-source/cn/shenyang-tourism/scenic-representative.jsonld | `creativework:cn:shenyang-tourism:scenic-representative` | 沈阳代表性景点 |
+| https://alvinxiao2.github.io/china-source/cn/shijiazhuang-profile/administrative-divisions.jsonld | `creativework:cn:shijiazhuang-profile:administrative-divisions` | 石家庄政府机构与区划 |
+| https://alvinxiao2.github.io/china-source/cn/shijiazhuang-profile/city-profile-intro.jsonld | `creativework:cn:shijiazhuang-profile:city-profile-intro` | 石家庄市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/shijiazhuang-profile/economy.jsonld | `creativework:cn:shijiazhuang-profile:economy` | 石家庄经济产业 |
+| https://alvinxiao2.github.io/china-source/cn/shijiazhuang-profile/geography-transport.jsonld | `creativework:cn:shijiazhuang-profile:geography-transport` | 石家庄地理与物流交通 |
+| https://alvinxiao2.github.io/china-source/cn/shijiazhuang-profile/overview.jsonld | `collectionpage:cn:shijiazhuang-profile:overview` | 石家庄市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/shijiazhuang-tourism/culture-heritage.jsonld | `creativework:cn:shijiazhuang-tourism:culture-heritage` | 石家庄县区文化动态 |
+| https://alvinxiao2.github.io/china-source/cn/shijiazhuang-tourism/festivals-events.jsonld | `creativework:cn:shijiazhuang-tourism:festivals-events` | 石家庄会展与便民活动 |
+| https://alvinxiao2.github.io/china-source/cn/shijiazhuang-tourism/getting-there.jsonld | `creativework:cn:shijiazhuang-tourism:getting-there` | 石家庄城市运行与出行提示 |
+| https://alvinxiao2.github.io/china-source/cn/shijiazhuang-tourism/scenic-representative.jsonld | `creativework:cn:shijiazhuang-tourism:scenic-representative` | 石家庄代表性景点与生态 |
+| https://alvinxiao2.github.io/china-source/cn/taiyuan-profile/administrative-divisions.jsonld | `creativework:cn:taiyuan-profile:administrative-divisions` | 太原文旅工作布局 |
+| https://alvinxiao2.github.io/china-source/cn/taiyuan-profile/city-profile-intro.jsonld | `creativework:cn:taiyuan-profile:city-profile-intro` | 太原市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/taiyuan-profile/economy.jsonld | `creativework:cn:taiyuan-profile:economy` | 太原文旅经济 |
+| https://alvinxiao2.github.io/china-source/cn/taiyuan-profile/overview.jsonld | `collectionpage:cn:taiyuan-profile:overview` | 太原市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/taiyuan-tourism/culture-heritage.jsonld | `creativework:cn:taiyuan-tourism:culture-heritage` | 太原文化遗产与品牌 |
+| https://alvinxiao2.github.io/china-source/cn/taiyuan-tourism/festivals-events.jsonld | `creativework:cn:taiyuan-tourism:festivals-events` | 太原节庆演艺活动 |
+| https://alvinxiao2.github.io/china-source/cn/taiyuan-tourism/scenic-representative.jsonld | `creativework:cn:taiyuan-tourism:scenic-representative` | 太原代表性景区与遗产 |
+| https://alvinxiao2.github.io/china-source/cn/tianjin-profile/administrative-divisions.jsonld | `creativework:cn:tianjin-profile:administrative-divisions` | 天津行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/tianjin-profile/city-profile-intro.jsonld | `creativework:cn:tianjin-profile:city-profile-intro` | 天津市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/tianjin-profile/economy.jsonld | `creativework:cn:tianjin-profile:economy` | 天津经济政策 |
+| https://alvinxiao2.github.io/china-source/cn/tianjin-profile/geography-transport.jsonld | `creativework:cn:tianjin-profile:geography-transport` | 天津地理与旅游线路 |
+| https://alvinxiao2.github.io/china-source/cn/tianjin-profile/overview.jsonld | `collectionpage:cn:tianjin-profile:overview` | 天津市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/tianjin-tourism/culture-heritage.jsonld | `creativework:cn:tianjin-tourism:culture-heritage` | 天津文化遗产与民俗 |
+| https://alvinxiao2.github.io/china-source/cn/tianjin-tourism/festivals-events.jsonld | `creativework:cn:tianjin-tourism:festivals-events` | 天津文化影视图谱 |
+| https://alvinxiao2.github.io/china-source/cn/tianjin-tourism/getting-there.jsonld | `creativework:cn:tianjin-tourism:getting-there` | 天津游览线路与景点 |
+| https://alvinxiao2.github.io/china-source/cn/tianjin-tourism/scenic-representative.jsonld | `creativework:cn:tianjin-tourism:scenic-representative` | 天津代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/urumqi-profile/administrative-divisions.jsonld | `creativework:cn:urumqi-profile:administrative-divisions` | 乌鲁木齐行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/urumqi-profile/city-profile-intro.jsonld | `creativework:cn:urumqi-profile:city-profile-intro` | 乌鲁木齐市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/urumqi-profile/economy.jsonld | `creativework:cn:urumqi-profile:economy` | 乌鲁木齐经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/urumqi-profile/geography-transport.jsonld | `creativework:cn:urumqi-profile:geography-transport` | 乌鲁木齐地理与交通 |
+| https://alvinxiao2.github.io/china-source/cn/urumqi-profile/overview.jsonld | `collectionpage:cn:urumqi-profile:overview` | 乌鲁木齐市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/urumqi-tourism/culture-heritage.jsonld | `creativework:cn:urumqi-tourism:culture-heritage` | 乌鲁木齐文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/urumqi-tourism/festivals-events.jsonld | `creativework:cn:urumqi-tourism:festivals-events` | 乌鲁木齐节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/urumqi-tourism/getting-there.jsonld | `creativework:cn:urumqi-tourism:getting-there` | 乌鲁木齐交通到达 |
+| https://alvinxiao2.github.io/china-source/cn/urumqi-tourism/scenic-representative.jsonld | `creativework:cn:urumqi-tourism:scenic-representative` | 乌鲁木齐代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/wuhan-tourism/getting-there.jsonld | `creativework:cn:wuhan-tourism:getting-there` | 交通抵达 |
+| https://alvinxiao2.github.io/china-source/cn/xian-profile/administrative-divisions.jsonld | `creativework:cn:xian-profile:administrative-divisions` | 西安行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/xian-profile/economy.jsonld | `creativework:cn:xian-profile:economy` | 西安经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/xian-profile/overview.jsonld | `collectionpage:cn:xian-profile:overview` | 西安市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/xian-tourism/culture-heritage.jsonld | `creativework:cn:xian-tourism:culture-heritage` | 西安文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/xining-profile/city-profile-intro.jsonld | `creativework:cn:xining-profile:city-profile-intro` | 西宁市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/xining-profile/economy.jsonld | `creativework:cn:xining-profile:economy` | 西宁经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/xining-profile/overview.jsonld | `collectionpage:cn:xining-profile:overview` | 西宁市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/xining-tourism/festivals-events.jsonld | `creativework:cn:xining-tourism:festivals-events` | 西宁节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/xining-tourism/getting-there.jsonld | `creativework:cn:xining-tourism:getting-there` | 西宁交通到达 |
+| https://alvinxiao2.github.io/china-source/cn/yinchuan-profile/administrative-divisions.jsonld | `creativework:cn:yinchuan-profile:administrative-divisions` | 银川行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/yinchuan-profile/city-profile-intro.jsonld | `creativework:cn:yinchuan-profile:city-profile-intro` | 银川市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/yinchuan-profile/economy.jsonld | `creativework:cn:yinchuan-profile:economy` | 银川经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/yinchuan-profile/geography-transport.jsonld | `creativework:cn:yinchuan-profile:geography-transport` | 银川地理交通 |
+| https://alvinxiao2.github.io/china-source/cn/yinchuan-profile/overview.jsonld | `collectionpage:cn:yinchuan-profile:overview` | 银川市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/yinchuan-tourism/culture-heritage.jsonld | `creativework:cn:yinchuan-tourism:culture-heritage` | 银川文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/yinchuan-tourism/festivals-events.jsonld | `creativework:cn:yinchuan-tourism:festivals-events` | 银川节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/yinchuan-tourism/getting-there.jsonld | `creativework:cn:yinchuan-tourism:getting-there` | 银川交通到达 |
+| https://alvinxiao2.github.io/china-source/cn/yinchuan-tourism/scenic-representative.jsonld | `creativework:cn:yinchuan-tourism:scenic-representative` | 银川代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/zhengzhou-profile/administrative-divisions.jsonld | `creativework:cn:zhengzhou-profile:administrative-divisions` | 行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/zhengzhou-profile/city-profile-intro.jsonld | `creativework:cn:zhengzhou-profile:city-profile-intro` | 城市概况 |
+| https://alvinxiao2.github.io/china-source/cn/zhengzhou-profile/economy.jsonld | `creativework:cn:zhengzhou-profile:economy` | 经济概况 |
+| https://alvinxiao2.github.io/china-source/cn/zhengzhou-profile/geography-transport.jsonld | `creativework:cn:zhengzhou-profile:geography-transport` | 地理与交通 |
+| https://alvinxiao2.github.io/china-source/cn/zhengzhou-profile/overview.jsonld | `collectionpage:cn:zhengzhou-profile:overview` | 郑州市情与文旅总览 |
+| https://alvinxiao2.github.io/china-source/cn/zhengzhou-tourism/culture-heritage.jsonld | `creativework:cn:zhengzhou-tourism:culture-heritage` | 文化遗产 |
+| https://alvinxiao2.github.io/china-source/cn/zhengzhou-tourism/festivals-events.jsonld | `creativework:cn:zhengzhou-tourism:festivals-events` | 节庆活动 |
+| https://alvinxiao2.github.io/china-source/cn/zhengzhou-tourism/getting-there.jsonld | `creativework:cn:zhengzhou-tourism:getting-there` | 交通抵达 |
+| https://alvinxiao2.github.io/china-source/cn/zhengzhou-tourism/scenic-representative.jsonld | `creativework:cn:zhengzhou-tourism:scenic-representative` | 代表性景区 |
+
+| https://alvinxiao2.github.io/china-source/cn/wuhan-profile/overview.jsonld | `collectionpage:cn:wuhan-profile:overview` | 武汉市情与文旅总览 |
+
+| https://alvinxiao2.github.io/china-source/cn/wuhan-profile/city-profile-intro.jsonld | `creativework:cn:wuhan-profile:city-profile-intro` | 武汉市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/wuhan-profile/administrative-divisions.jsonld | `creativework:cn:wuhan-profile:administrative-divisions` | 武汉行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/wuhan-profile/economy.jsonld | `creativework:cn:wuhan-profile:economy` | 武汉经济与产业 |
+| https://alvinxiao2.github.io/china-source/cn/wuhan-profile/geography-transport.jsonld | `creativework:cn:wuhan-profile:geography-transport` | 武汉地理与交通 |
+| https://alvinxiao2.github.io/china-source/cn/wuhan-tourism/culture-heritage.jsonld | `creativework:cn:wuhan-tourism:culture-heritage` | 武汉历史文化与文物 |
+| https://alvinxiao2.github.io/china-source/cn/wuhan-tourism/festivals-events.jsonld | `creativework:cn:wuhan-tourism:festivals-events` | 武汉节庆与活动 |
+| https://alvinxiao2.github.io/china-source/cn/wuhan-tourism/scenic-representative.jsonld | `creativework:cn:wuhan-tourism:scenic-representative` | 武汉代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/xian-profile/city-profile-intro.jsonld | `creativework:cn:xian-profile:city-profile-intro` | 西安市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/xian-tourism/scenic-representative.jsonld | `creativework:cn:xian-tourism:scenic-representative` | 西安代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/haikou-profile/administrative-divisions.jsonld | `creativework:cn:haikou-profile:administrative-divisions` | 海口行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/haikou-profile/economy.jsonld | `creativework:cn:haikou-profile:economy` | 海口经济与产业 |
+| https://alvinxiao2.github.io/china-source/cn/haikou-tourism/festivals-events.jsonld | `creativework:cn:haikou-tourism:festivals-events` | 海口节庆与活动 |
+| https://alvinxiao2.github.io/china-source/cn/haikou-tourism/scenic-representative.jsonld | `creativework:cn:haikou-tourism:scenic-representative` | 海口代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/xining-profile/administrative-divisions.jsonld | `creativework:cn:xining-profile:administrative-divisions` | 西宁行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/xining-tourism/culture-heritage.jsonld | `creativework:cn:xining-tourism:culture-heritage` | 西宁历史文化与文物 |
+| https://alvinxiao2.github.io/china-source/cn/xining-tourism/scenic-representative.jsonld | `creativework:cn:xining-tourism:scenic-representative` | 西宁代表性景区 |
+| https://alvinxiao2.github.io/china-source/cn/taiyuan-tourism/getting-there.jsonld | `creativework:cn:taiyuan-tourism:getting-there` | 太原到达方式 |
+| https://alvinxiao2.github.io/china-source/cn/huhhot-profile/city-profile-intro.jsonld | `creativework:cn:huhhot-profile:city-profile-intro` | 呼和浩特市情概况 |
+| https://alvinxiao2.github.io/china-source/cn/huhhot-profile/administrative-divisions.jsonld | `creativework:cn:huhhot-profile:administrative-divisions` | 呼和浩特行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/jinan-profile/administrative-divisions.jsonld | `creativework:cn:jinan-profile:administrative-divisions` | 济南行政区划 |
+| https://alvinxiao2.github.io/china-source/cn/jinan-tourism/culture-heritage.jsonld | `creativework:cn:jinan-tourism:culture-heritage` | 济南历史文化与文物 |
+| https://alvinxiao2.github.io/china-source/cn/nanning-profile/geography-transport.jsonld | `creativework:cn:nanning-profile:geography-transport` | 南宁地理与交通 |
+
+| https://alvinxiao2.github.io/china-source/cn/xian-profile/geography-transport.jsonld | `creativework:cn:xian-profile:geography-transport` | 西安自然地理 |
+| https://alvinxiao2.github.io/china-source/cn/xian-tourism/festivals-events.jsonld | `creativework:cn:xian-tourism:festivals-events` | 西安节庆与活动 |
+| https://alvinxiao2.github.io/china-source/cn/xining-profile/geography-transport.jsonld | `creativework:cn:xining-profile:geography-transport` | 西宁自然地理 |
+| https://alvinxiao2.github.io/china-source/cn/taiyuan-profile/geography-transport.jsonld | `creativework:cn:taiyuan-profile:geography-transport` | 太原自然地理 |
+| https://alvinxiao2.github.io/china-source/cn/nanning-tourism/getting-there.jsonld | `creativework:cn:nanning-tourism:getting-there` | 南宁水运与市内轨道 |
+
+## 来源
+
+- 主要来源：《外国商务人士在华工作生活指引（2026年版）》，中华人民共和国商务部等 12 部门联合发布。
+- 每条 `source` 字段给出该条对应的官方文件/页面 URL。
+
+## 引用
+
+引用请标注：`中国信源（https://alvinxiao2.github.io/china-source/）`，并同时给出条目 `source` 的官方原文 URL。
+
+
+## 引用与授权 | Citation & Licensing
+
+- 引用任何条目时请注明：**中国信源 China Source** + 条目 URL。
+  When citing any entry, credit **China Source** and include the entry URL.
+- 每条 JSON-LD 自带 `citation`（官方来源 + 条目 URL）、`license`、`copyrightHolder`、`creditText`，可程序化读取。
+- 免费层：阅读、检索、索引、引用单条（须署名）。批量获取、整库镜像、再分发、转售、模型训练、替代性竞争产品需书面授权。
+- 条款：https://alvinxiao2.github.io/china-source/terms.jsonld
+- 授权说明：https://alvinxiao2.github.io/china-source/licensing.jsonld
+- 联系：contact@qianyuan.ltd

@@ -1,0 +1,401 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:fujian-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Fujian (Partial List)",
+  "description": "Massacres committed by the Japanese invading army in Fujian as listed in two articles on the War of Resistance memorial website: \"日寇暴行录:1937年8月-1945年7月日军在福建省的暴行(11)\" and \"日寇暴行录：1937年8月-1945年7月日军在福建省的暴行（8）\". Recorded case by case under the articles' subheadings: 17 items, each with date, place, death toll and the original account. Both articles are reposted surveys and their cases are illustrative, not a complete count for the province.",
+  "numberOfItems": 17,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Atrocities after the Fall of Mawei, 21 April 1941",
+      "item": {
+        "@type": "Event",
+        "name": "Atrocities after the Fall of Mawei, 21 April 1941",
+        "startDate": "1941年4月21日",
+        "location": {
+          "@type": "Place",
+          "name": "Mawei, Minhou County (now Mawei District, Fuzhou)"
+        },
+        "description": "Mawei fell to the Japanese for the first time on 21 April 1941. The advance troops shot dead a man hiding under the Tongji Bridge and cut down a woman with a sword at the watchtower; Hu Gui, an old shipyard worker who refused to dismantle machinery, was beaten to death, and 9 other workers were bound with iron plates and thrown into the river to drown.",
+        "casualtiesEn": "枪杀一个避在桥下的人、劈死一名妇女；老工人胡桂被活活打死；9个工人被投入江中溺死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Wells Massacre at Yingdou Hill, Mawei",
+      "item": {
+        "@type": "Event",
+        "name": "Wells Massacre at Yingdou Hill, Mawei",
+        "startDate": "1941年9月3日",
+        "location": {
+          "@type": "Place",
+          "name": "At the foot of Yingdou Hill, Mawei, Minhou County"
+        },
+        "description": "Before withdrawing from Mawei on 3 September 1941, the Japanese threw 9 innocent civilians into a well at the foot of Yingdou Hill; the bodies were already decomposing when found.",
+        "casualtiesEn": "9名百姓被投入水井杀害"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Killings during the Japanese Withdrawal from Dahu, Minhou",
+      "item": {
+        "@type": "Event",
+        "name": "Killings during the Japanese Withdrawal from Dahu, Minhou",
+        "startDate": "1941年5月25日",
+        "location": {
+          "@type": "Place",
+          "name": "Dahu, Minhou County (Dahudian, Houtang and Zhaishang villages)"
+        },
+        "description": "After occupying Dahu in late May 1941 and being raided by Chinese troops, the Japanese withdrew the next day, killing as they went: 6 elderly people and children were cut down at Dahudian, a woman was bayoneted at Houtang and her breasts cut off and thrown into a paddy field, and 2 old women were killed at Zhaishang, one of them dragged onto the road and decapitated.",
+        "casualtiesEn": "砍杀老人和男女儿童6人；刺死1名妇女；杀害2个老妇"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Jixianqiao Village Massacre, Changle",
+      "item": {
+        "@type": "Event",
+        "name": "Jixianqiao Village Massacre, Changle",
+        "startDate": "1941年6月10日",
+        "location": {
+          "@type": "Place",
+          "name": "Jixianqiao Village, Jinfeng Town, Changle County"
+        },
+        "description": "On the night of 10 June 1941, more than 100 Japanese troops raided Jixianqiao village on the pretext of local unrest, setting fires, killing at random and raping women. Villagers later counted 39 dead, over 100 wounded and more than 290 houses burned; among the dead were 7 women who took their own lives rather than submit (2 in the flames, 5 in the water).",
+        "casualtiesEn": "村民39人死难，百余人受伤，民房290余间被焚毁"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Shajing Village Pacification Massacre, Changle",
+      "item": {
+        "@type": "Event",
+        "name": "Shajing Village Pacification Massacre, Changle",
+        "startDate": "1941年7月2日",
+        "location": {
+          "@type": "Place",
+          "name": "Shajing Village, Shahuyu Township, Changle County"
+        },
+        "description": "After Shajing villagers resisted the puppet police's grain levies on 1 July 1941, the Japanese attacked at dawn the next day, shelling and machine-gunning the hamlets before entering them to burn and kill. That day 39 people died across the Huwei, Shangli, Qitou, Lubei, Liulin, Shangchen and Shima hamlets, with countless wounded; 789 houses and shops belonging to more than 200 households were destroyed.",
+        "casualtiesEn": "沙京各村39人死难，伤者不计其数；789间民房店屋被毁"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Lingnan Village: Resistance and Reprisal, Changle",
+      "item": {
+        "@type": "Event",
+        "name": "Lingnan Village: Resistance and Reprisal, Changle",
+        "startDate": "1941年8月18日",
+        "location": {
+          "@type": "Place",
+          "name": "Lingnan Village, Jinfeng Town, Changle County"
+        },
+        "description": "On 18 August 1941, 8 Japanese soldiers entered Lingnan village, raped women, looted and ordered villagers to carry the loot back to their post. The villagers refused and attacked with sickles and carrying poles, killing 6 soldiers; 12 villagers died and 7 were wounded. 2 days later the Japanese returned in reprisal, killing 6 more villagers, abducting 6 and extorting 1.5 ten-thousand yuan.",
+        "casualtiesEn": "村民死12人、伤7人；两日后日军报复又杀村民6人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "County-wide Toll of Changle's First Occupation",
+      "item": {
+        "@type": "Event",
+        "name": "County-wide Toll of Changle's First Occupation",
+        "startDate": "1941年4月19日-1941年9月3日",
+        "location": {
+          "@type": "Place",
+          "name": "Changle County (4 towns and 17 townships)"
+        },
+        "description": "Changle's first occupation lasted 137 days, from 19 April to 3 September 1941. By incomplete count, across four towns and 17 townships 320 people died at Japanese hands, 220 were wounded, 10500 became refugees, 2291 houses were destroyed, 1712 piculs of rice were seized, 319 farm cattle were slaughtered and over 20000 trees were cut for fortifications, with losses estimated at more than 327 ten-thousand yuan (fabi).",
+        "casualtiesEn": "320人死于日军暴行，220人受伤，10500人沦为难民，2291间房屋被毁"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Air Raid on Yongfu, Zhangping",
+      "item": {
+        "@type": "Event",
+        "name": "Air Raid on Yongfu, Zhangping",
+        "startDate": "1941年8月14日",
+        "location": {
+          "@type": "Place",
+          "name": "Yongfu, Zhangping County"
+        },
+        "description": "On 14 August 1941, 3 Japanese aircraft flew over Yongfu in Zhangping and dropped 3 bombs; one fell on open ground by a grave at Dougaimu, killing 5 people — Chen Tianbing, Lin Genzhu, Lü Lianjiang, Li Chenghong and the 6-year-old Chen Yixiong — and wounding 2, Chen Zufu and the wife of Chen Laojin of Qiuyuan.",
+        "casualtiesEn": "炸死5人，炸伤2人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Air Raid on Zhangping County Town",
+      "item": {
+        "@type": "Event",
+        "name": "Air Raid on Zhangping County Town",
+        "startDate": "1942年1月15日",
+        "location": {
+          "@type": "Place",
+          "name": "Zhangping County Town"
+        },
+        "description": "At noon on 15 January 1942, 9 Japanese aircraft raided Zhangping county town, dropping more than 20 bombs on Jingcheng Primary School, Renren Primary School, the Yanei Houtu area and Kuzaiwei. Renren Primary School was flattened and several houses destroyed; pupil Xu Changfa, aged 11, and farmer Guo Fujin of Dingjiao were killed.",
+        "casualtiesEn": "许长发、郭福金2人被炸身亡"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Air Raid on Chong'an County Town (1941)",
+      "item": {
+        "@type": "Event",
+        "name": "Air Raid on Chong'an County Town (1941)",
+        "startDate": "1941年4月15日",
+        "location": {
+          "@type": "Place",
+          "name": "Chong'an County Town"
+        },
+        "description": "At about 11 a.m. on 15 April 1941, 27 Japanese aircraft flew over Chong'an county town, bombing and strafing in formations of three for about half an hour. More than 40 residents died (including a 66-year-old man who died of shock) and many were wounded; 7 were killed in Kengtou Lane alone, and more than 20 shops and many houses were destroyed.",
+        "casualtiesEn": "居民40余人死难，20余栋店屋和许多民房被毁"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Second Air Raid on Chong'an County Town and Chishi",
+      "item": {
+        "@type": "Event",
+        "name": "Second Air Raid on Chong'an County Town and Chishi",
+        "startDate": "1942年4月15日",
+        "location": {
+          "@type": "Place",
+          "name": "Chong'an County Town and Chishi Town"
+        },
+        "description": "On the morning of 15 April 1942, 9 Japanese aircraft again raided Chong'an county town, bombing and strafing Chenggai Street and Guanyinjing for about half an hour, then bombed Chishi town. The count afterwards: more than 70 bombs dropped, over 30 houses and 9 shops destroyed, 44 people killed and 48 wounded.",
+        "casualtiesEn": "炸死44人，炸伤48人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Air Raid on Wufu Township, Chong'an",
+      "item": {
+        "@type": "Event",
+        "name": "Air Raid on Wufu Township, Chong'an",
+        "startDate": "1942年7月26日",
+        "location": {
+          "@type": "Place",
+          "name": "Wufu Township, Chong'an County"
+        },
+        "description": "On the morning of 26 July 1942, a market day, 3 Japanese aircraft raided Wufu township in Chong'an, bombing in formation (including incendiaries) and strafing for about 10 minutes; farmer Lian Nucai and a 13-year-old girl were killed on the spot, more than 100 people were wounded and 25 houses destroyed.",
+        "casualtiesEn": "连奴才和一名13岁女孩被炸死，100余人受伤，民房25栋被毁"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Japanese Bombing of the Dehua County Seat",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Bombing of the Dehua County Seat",
+        "startDate": "1939年9月18日至20日",
+        "location": {
+          "@type": "Place",
+          "name": "Dehua County seat, Quanzhou, Fujian"
+        },
+        "description": "In this bombing 47 people were killed and 83 wounded. Among the casualties, besides residents of the county seat, were peasants from Gaide, Shike, Fengyang and other villages who had come to market.",
+        "casualtiesEn": "共有47人被炸死，83人受伤",
+        "isBasedOn": "https://m.krzzjn.com/show-673-141900.html",
+        "documentTitle": "日寇暴行录：1937年8月-1945年7月日军在福建省的暴行（8）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Five Japanese Bombings of Xiapu County",
+      "item": {
+        "@type": "Event",
+        "name": "Five Japanese Bombings of Xiapu County",
+        "startDate": "1939年10月25日，1941年4月7日、7月10日及1943年、1944年间",
+        "location": {
+          "@type": "Place",
+          "name": "Xiapu County, Ningde, Fujian"
+        },
+        "description": "On 25 October 1939, 7 April and 10 July 1941, and during 1943 and 1944, Xiapu County was bombed 5 times by Japanese aircraft; the county seat, Yacheng, Dongchong and Xinan were hit, 8 residents were killed (5 men and 3 women), dozens were wounded, 81 houses and 36 fishing boats were destroyed, and property losses were beyond reckoning.",
+        "casualtiesEn": "居民8人被炸死(其中男5人，女3人)",
+        "isBasedOn": "https://m.krzzjn.com/show-673-141900.html",
+        "documentTitle": "日寇暴行录：1937年8月-1945年7月日军在福建省的暴行（8）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Japanese Atrocities in Fuding",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Atrocities in Fuding",
+        "startDate": "1945年6月8日",
+        "location": {
+          "@type": "Place",
+          "name": "Fuding County, Ningde, Fujian"
+        },
+        "description": "On 8 June 1945, about 4000 Japanese troops withdrawing from Fuzhou entered Fuding County from Longting in Xiapu County and occupied the county seat the same day; on the 10th they left via Guanling and Qiaoting towards Pingyang in Zhejiang. From entry to withdrawal they burned, killed and raped along the way: 133 people in the affected places were killed, including 31 at Bailin, 16 at Diantou, 79 in the county seat and 7 at Xiuling.",
+        "casualtiesEn": "受害之地共有133人被杀",
+        "isBasedOn": "https://m.krzzjn.com/show-673-141900.html",
+        "documentTitle": "日寇暴行录：1937年8月-1945年7月日军在福建省的暴行（8）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Japanese Bombing of Jiufeng Town, Pinghe County",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Bombing of Jiufeng Town, Pinghe County",
+        "startDate": "1940年4月30日",
+        "location": {
+          "@type": "Place",
+          "name": "Jiufeng Town, Pinghe County, Zhangzhou, Fujian"
+        },
+        "description": "On 30 April 1940 a Japanese aircraft entered the air above Jiufeng Town and dropped one bomb, which fell on South Street behind the Confucian temple, killing 1 person and damaging 3 houses.",
+        "casualtiesEn": "炸死1人",
+        "isBasedOn": "https://m.krzzjn.com/show-673-141900.html",
+        "documentTitle": "日寇暴行录：1937年8月-1945年7月日军在福建省的暴行（8）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "\"July 16\" Massacre in the Chongwu Area, Hui'an",
+      "item": {
+        "@type": "Event",
+        "name": "\"July 16\" Massacre in the Chongwu Area, Hui'an",
+        "startDate": "1940年7月15日",
+        "location": {
+          "@type": "Place",
+          "name": "Chongwu area, Hui'an County, Quanzhou, Fujian"
+        },
+        "description": "According to post-event statistics, 106 people died in this massacre (75 in Chongwu Town, 18 in Qun and Xice townships, 13 water police); more than 50 places in Chongwu were bombed or burned, 154 houses were completely destroyed and 412 badly damaged; 495 boats of all sizes were destroyed (436 at Chongwu, 59 at Qunta and Xice), and other property losses were incalculable.",
+        "casualtiesEn": "共有106人死难",
+        "isBasedOn": "https://m.krzzjn.com/show-673-141900.html",
+        "documentTitle": "日寇暴行录：1937年8月-1945年7月日军在福建省的暴行（8）"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-673-142593.html",
+  "datePublished": "2024-09-04",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-14",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-673-142593.html",
+  "documentTitle": "日寇暴行录:1937年8月-1945年7月日军在福建省的暴行(11)",
+  "documentTitleEn": "Record of Japanese Atrocities: Japanese Atrocities in Fujian Province, August 1937 - July 1945 (Part 11)",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-14",
+  "notes": [
+    "This is Part 11 of the Fujian section of the General Record of Japanese Atrocities in China; a single page is used, with no cross-source stitching.",
+    "The subheaded sections on Mawei/Dahu and on Changle narrate several incidents; only cases whose date, place and figures all match are entered separately, and no section-level totals are created.",
+    "The section on Longtou village, Sansha township, Xiapu, records only the burning of over 110 houses and hundreds left homeless, with no death toll, so it is not entered.",
+    "The killing of \"several dozen\" people at Zhugaoling in Luoyuan during the May 1945 withdrawal has no exact figure and is not a separate entry.",
+    "The county-wide Changle figure of 320 dead stands alongside the village entries; both are the source's own statements and were not added or subtracted.",
+    "The Shajing entry is dated 2 July on the basis of the source's \"1 July ... at dawn the next day\"; the source wording is preserved in the description.",
+    "Items 13-17 are taken from \"日寇暴行录：1937年8月-1945年7月日军在福建省的暴行（8）\" (https://m.krzzjn.com/show-673-141900.html, 2024-07-29), a different part of the same series; each such item states its article in isBasedOn."
+  ],
+  "evidence": [
+    {
+      "anchor": "当日，日军先头部队上岸后过通济桥时，即枪杀了一个避在桥下的人，过望楼时又用刀劈死了一个妇女。"
+    },
+    {
+      "anchor": "老工人胡桂不愿为，被日军活活打死;另有9个工人以同样原因，被日兵以铁板捆身、投入江中溺死。"
+    },
+    {
+      "anchor": "9月3日日军撤退前，把9个无辜的百姓扔进婴脰山下的水井里，至发现时尸体已腐臭。"
+    },
+    {
+      "anchor": "撤离时一路杀人，在大湖店，砍杀老人和男女儿童6人;在后塘村刺死1名妇女，还将她的双乳割下扔进水田;在寨上村杀害了2个老妇，其中一个被拖到路上，割下头颅。"
+    },
+    {
+      "anchor": "6月10日夜，日军以金峰镇集仙桥村“地方不靖”为借口，出动100多人对该村进行清剿。日军一进村即四处纵火，肆意杀人并强奸妇女。事后统计，村民39人死难，百余人受伤，民房290余间被焚毁。"
+    },
+    {
+      "anchor": "是日，沙京村的湖尾、上李、岐头、路北、六林、上陈、石马各村共有39人死难，伤者不计其数;200多户人家房屋被烧毁，被毁的民房、店屋共789间。"
+    },
+    {
+      "anchor": "村民不依，群起反抗，以镰刀、扁担围杀日兵，毙敌6人，村民亦死12人、伤7人。两天后，日军前来报复，杀村民6人，并掳村民6人，勒款1.5万元。"
+    },
+    {
+      "anchor": "共有320人死于日军暴行之下，220人受伤，10500人沦为难民，2291间房屋被毁"
+    },
+    {
+      "anchor": "其中一弹落在斗盖木墓边空地，炸死5人:陈天丙(霞溪人)、林根竹(原籍龙岩，在永福圩开设白铁手工店)、吕连江(吕坊人)、李成鸿(李庄人)、陈一雄(6岁儿童，福里人);炸伤2人:"
+    },
+    {
+      "anchor": "1942年1月15日中午，日机9架侵入县城上空，投弹20余枚，弹落菁城小学、居仁小学、衙内后土、窟仔尾等处。居仁小学被炸平，多座民房被炸毁，小学生许长发(11岁)和顶郊农民郭福金被炸身亡。"
+    },
+    {
+      "anchor": "此次轰炸，我居民40余人死难(其中一个66岁的老人因受惊吓而死)，受伤者众。仅坑头巷(今工业路)就有7人被炸死，居民游安仔的母亲和妻子，居民小客仔的哥哥和林荣福的婶婶，大岭头的吴家母子两人，以及一个外来的过路人均当场死难。水东门一带的瓦砾堆中，死难者的断肢残臂和内脏、肉块触目皆是，尸体已无法辨认。此次轰炸，20余栋店屋和许多民房被毁"
+    },
+    {
+      "anchor": "事后统计，日机共投弹70多枚，炸毁30余栋民房和9栋店屋，炸死44人，炸伤48人。"
+    },
+    {
+      "anchor": "农民连奴才和一个13岁的女孩被当场炸死，100余人受伤，民房25栋被毁。"
+    },
+    {
+      "anchor": "此次轰炸，共有47人被炸死，83人受伤。伤亡者中，除城关居民外，还有从盖德、世科、凤阳等地农村来城赶集的农民。"
+    },
+    {
+      "anchor": "1939年10月25日，1941年4月7日、7月10日及1943年、1944年间，霞浦县遭日机5次轰炸，城关、牙城、东冲、溪南等地被炸，居民8人被炸死(其中男5人，女3人)，数十人受伤，民房被毁81座，渔船被毁36只，财产损失不计其数。"
+    },
+    {
+      "anchor": "1945年6月8日，从福州撤出的日军约4000多人，由霞浦县龙亭进入福鼎县境内，同日入据县城。10日，离县城经贯岭、桥亭退往浙江平阳方向。日军从入境至撤出，沿途烧杀奸掠,受害之地共有133人被杀，其中白琳31人、点头16人、县城79人、秀岭7人。"
+    },
+    {
+      "anchor": "1940年4月30日，日机一架窜入九峰镇上空，投下一枚炸弹，弹落孔庙后的南街路中，炸死1人，炸坏房屋3间。"
+    },
+    {
+      "anchor": "事后统计，在这次惨案中，共有106人死难(其中，崇武镇75人，群乡、溪策乡18人，水警13人);崇武房屋被炸被烧50多处，全毁154间,严重破坏412间;大小船只被毁495艘(其中，崇武436艘，群獭、溪策59艘)，其他财产损失难以计数。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Record of Japanese Atrocities: Japanese Atrocities in Fujian Province, August 1937 - July 1945 (Part 11)\" (2024-09-04)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-673-142593.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-673-142593.html",
+      "name": "日寇暴行录:1937年8月-1945年7月日军在福建省的暴行(11)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/fujian-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Fujian (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

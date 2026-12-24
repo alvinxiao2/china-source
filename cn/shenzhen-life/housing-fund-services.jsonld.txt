@@ -1,0 +1,106 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-life:housing-fund-services",
+  "name": "住房公积金服务（深圳市住房公积金管理中心）",
+  "alternateName": "Housing Provident Fund Services",
+  "description": "深圳市住房公积金由深圳市住房和建设局（深圳市住房公积金管理中心）管理，缴存单位和职工可在线或到业务网点办理住房公积金缴存、提取和贷款业务。在线办理入口为 https://gjj-zxbl.zjj.sz.gov.cn/ish#/login，办事指南见 http://zjj.sz.gov.cn/ztfw/zfgjj/gjjbszn/jclqz/，业务网点见 http://zjj.sz.gov.cn/xxgk/ywwd/jctq/，另设柜台预约办事入口；住房公积金缴存、提取与贷款在线办理：缴存单位和职工办理住房公积金缴存、提取、贷款业务的在线办理入口（https://gjj-zxbl.zjj.sz.gov.cn/ish#/login）；办事指南入口 http://zjj.sz.gov.cn/ztfw/zfgjj/gjjbszn/jclqz/；业务网点 http://zjj.sz.gov.cn/xxgk/ywwd/jctq/；另设柜台预约办事入口。；公积金贷款利率：首套房：5 年（含）以下 2.1%，5 年以上 2.6%；第二套房：5 年（含）以下 2.525%，5 年以上 3.075%。页面另提供贷款计算器。；政策法规：含《住房公积金管理条例》（国务院关于修改《住房公积金管理条例》的决定，2026-09-20）、《深圳市住房公积金管理办法》（深圳市人民政府印发，2026-03-16）、《深圳市住房公积金提取管理规定》等。；通知公告：含《深圳市住房公积金管理中心关于2026年中秋节和国庆节放假安排的通知》（09-18）、《深圳市住房公积金管理中心关于2026年度结息及系统维护的通告》（06-17）等。；执法文书：含《责令限期缴存决定书》《核查通知书》《催告书》等送达公告。；业务知识库与办事专题：业务知识库含“公积金业务自助查询和办理的平台有哪些？”等问答；另设“手把手教你申请住房公积金贷款”“深圳住房公积金人人可提”“单位如何缴存住房公积金”“非深户离深销户提取”“公积金贷后变更自助办”等专题。；咨询与办公信息：咨询电话 0755-12345；信访投诉、执法投诉电话 0755-83788218，执法投诉邮箱 zcfgc@zjj.sz.gov.cn；工作时间 9:00-12:00、14:00-18:00（工作日）；通讯地址：深圳市福田区振兴路1号住建科研楼附楼一楼。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市住房和建设局（深圳市住房公积金管理中心）",
+    "telephone": "0755-12345",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市福田区振兴路1号住建科研楼附楼一楼",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "咨询电话",
+      "value": "0755-12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "信访投诉、执法投诉电话",
+      "value": "0755-83788218"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "执法投诉邮箱",
+      "value": "zcfgc@zjj.sz.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "工作时间",
+      "value": "9:00-12:00、14:00-18:00（工作日）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "通讯地址",
+      "value": "深圳市福田区振兴路1号住建科研楼附楼一楼"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "首套房贷款利率",
+      "value": "5 年（含）以下 2.1%，5 年以上 2.6%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "第二套房贷款利率",
+      "value": "5 年（含）以下 2.525%，5 年以上 3.075%"
+    }
+  ],
+  "numberOfItems": 0,
+  "hasPart": [],
+  "source": "https://zjj.sz.gov.cn/ztfw/zfgjj/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://zjj.sz.gov.cn/ztfw/zfgjj/",
+  "documentTitle": "住房公积金服务",
+  "documentTitleEn": "Housing Provident Fund Services",
+  "documentIssuers": [
+    "深圳市住房和建设局",
+    "深圳市住房公积金管理中心"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市住房和建设局、深圳市住房公积金管理中心（《住房公积金服务》 https://zjj.sz.gov.cn/ztfw/zfgjj/）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "住房公积金业务入口、贷款利率、政策法规、通知公告、咨询与办公信息均取自深圳市住房和建设局《住房公积金服务》页（https://zjj.sz.gov.cn/ztfw/zfgjj/），逐字转写。",
+    "源页未标注发布/更新日期；各业务办理时限见对应事项办事指南。"
+  ],
+  "isBasedOn": "https://zjj.sz.gov.cn/ztfw/zfgjj/",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://zjj.sz.gov.cn/ztfw/zfgjj/",
+      "name": "住房公积金服务"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-life/housing-fund-services.jsonld",
+      "name": "住房公积金服务（深圳市住房公积金管理中心）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

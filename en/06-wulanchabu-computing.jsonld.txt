@@ -1,0 +1,281 @@
+{
+  "@context": "https://schema.org",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "sourceLanguage": "zh-Hans",
+  "identifier": "collectionpage:en:scene:06-wulanchabu-computing",
+  "name": "Ulanqab and Computing Power",
+  "documentTitle": "Ulanqab and Computing Power",
+  "alternateName": "乌兰察布与算力",
+  "description": "Ulanqab, in central Inner Mongolia, covers 54,500 km2 with a cool climate and abundant wind/solar resources (about one-tenth of China's effective wind sites; nicknamed the 'Aerial Three Gorges, Capital of Wind and Light'), making it a natural host for national integrated computing-network nodes, branded the 'Grassland Cloud Valley' big-data (computing) industry.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Ulanqab"
+  },
+  "aggregationNote": "Draft scene-aggregation page: references existing entities (hasPart / @id pointing to entity URLs) without rewriting their content; entity text defers to the official source.",
+  "sourceTypeDefinition": {
+    "official": "Published by government/official bodies (.gov.cn and party-guided official portals)",
+    "corporate": "Self-published by a company (must be attributed as 'the company states...')",
+    "thirdParty": "Non-official third-party sources (not collected by default)"
+  },
+  "sourceTypeSummary": {
+    "official": 27,
+    "corporate": 0,
+    "thirdParty": 0
+  },
+  "numberOfItems": 27,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:city-profile-intro",
+      "name": "Ulanqab City Overview",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/geography.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:geography",
+      "name": "Physical Geography",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/geography"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/history-humanities.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:history-humanities",
+      "name": "History and Humanities",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/history-humanities"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/mineral-resources.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:mineral-resources",
+      "name": "Mineral Resources",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/mineral-resources"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/population-ethnicity.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:population-ethnicity",
+      "name": "Population and Ethnicity",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/population-ethnicity"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/economy.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:economy",
+      "name": "Economic Development",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/gov-work-report-2026.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:gov-work-report-2026",
+      "name": "2026 Government Work Report",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/gov-work-report-2026"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/social-undertakings.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:social-undertakings",
+      "name": "Social Undertakings",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/social-undertakings"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/local-specialties.jsonld",
+      "identifier": "creativework:en:wulanchabu-profile:local-specialties",
+      "name": "Local Specialties",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/local-specialties"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/banner-county-districts.jsonld",
+      "identifier": "collectionpage:en:wulanchabu-profile:banner-county-districts",
+      "name": "Introduction to Banners, Counties and Districts",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/banner-county-districts"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/city-cards-hub.jsonld",
+      "identifier": "collectionpage:en:wulanchabu-profile:city-cards-hub",
+      "name": "City Cards",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/city-cards-hub"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/zjwlcb-overview.jsonld",
+      "identifier": "collectionpage:en:wulanchabu-profile:zjwlcb-overview",
+      "name": "Into Ulanqab",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/zjwlcb-overview"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-profile/scenic-spots-index.jsonld",
+      "identifier": "collectionpage:en:wulanchabu-profile:scenic-spots-index",
+      "name": "Scenic Spots and Historic Sites",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/scenic-spots-index"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/investment-guide.jsonld",
+      "identifier": "creativework:en:wulanchabu-industry:investment-guide",
+      "name": "Ulanqab Investment Guide",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/investment-guide"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/investment-policy-hub.jsonld",
+      "identifier": "collectionpage:en:wulanchabu-industry:investment-policy-hub",
+      "name": "Investment Policies",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/investment-policy-hub"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/investment-huade.jsonld",
+      "identifier": "creativework:en:wulanchabu-industry:investment-huade",
+      "name": "Invest in Ulanqab - Huade County",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/investment-huade"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/investment-shangdu.jsonld",
+      "identifier": "creativework:en:wulanchabu-industry:investment-shangdu",
+      "name": "Invest in Ulanqab - Shangdu County",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/investment-shangdu"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/chahar-hitech-zone.jsonld",
+      "identifier": "creativework:en:wulanchabu-industry:chahar-hitech-zone",
+      "name": "Invest in Ulanqab - Chahar High-Tech Development Zone",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/chahar-hitech-zone"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/erlianhot-logistics-hub.jsonld",
+      "identifier": "creativework:en:wulanchabu-industry:erlianhot-logistics-hub",
+      "name": "Invest in Ulanqab - Ulanqab-Erenhot National Logistics Hub Park",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/erlianhot-logistics-hub"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/statistical-communique-2025.jsonld",
+      "identifier": "creativework:en:wulanchabu-industry:statistical-communique-2025",
+      "name": "Ulanqab Statistical Communique on National Economic and Social Development 2025",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/statistical-communique-2025"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/statistical-yearbook-2025.jsonld",
+      "identifier": "creativework:en:wulanchabu-industry:statistical-yearbook-2025",
+      "name": "Ulanqab Statistical Yearbook 2025 (2024 Data)",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/statistical-yearbook-2025"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/population-communique-2025.jsonld",
+      "identifier": "creativework:en:wulanchabu-industry:population-communique-2025",
+      "name": "Ulanqab Communique on Main Data of the Resident Population 2025",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/population-communique-2025"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-industry/economic-census-5th-no7.jsonld",
+      "identifier": "creativework:en:wulanchabu-industry:economic-census-5th-no7",
+      "name": "Ulanqab Seventh Communique of the Fifth National Economic Census - Units and Employees by Region",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-industry/economic-census-5th-no7"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-policy/big-data-14th-five-year-plan.jsonld",
+      "identifier": "creativework:en:wulanchabu-policy:big-data-14th-five-year-plan",
+      "name": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the \"14th Five-Year Plan\" for the Development of the Big Data Industry of Ulanqab City",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-policy/big-data-14th-five-year-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-policy/modern-circulation-hub-plan.jsonld",
+      "identifier": "creativework:en:wulanchabu-policy:modern-circulation-hub-plan",
+      "name": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Construction Plan for Ulanqab City as a Modern Circulation Strategic Pivot City",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-policy/modern-circulation-hub-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-policy/business-environment-plan-2026.jsonld",
+      "identifier": "creativework:en:wulanchabu-policy:business-environment-plan-2026",
+      "name": "Notice of the General Office of the CPC Ulanqab Municipal Committee and the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan for Optimizing the Business Environment of Ulanqab City in 2026",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-policy/business-environment-plan-2026"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-events/2026-10-16-ulanqab-inspection.jsonld",
+      "identifier": "newsarticle:en:wulanchabu-events:2026-10-16-ulanqab-inspection",
+      "name": "Xi Jinping Inspects Ulanqab, Inner Mongolia",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-events/2026-10-16-ulanqab-inspection"
+    }
+  ],
+  "hasPartOf": {
+    "@type": "AdministrativeArea",
+    "name": "Ulanqab"
+  },
+  "isBasedOn": "https://alvinxiao2.github.io/china-source/en/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-16",
+  "attribution": "Sources: official publishers of each referenced entity (see the source field of each entity @id page)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nDraft aggregation; not an official publication; defer to the official original.\n\nContent produced by this project (structuring, organization, and translation) is licensed under CC BY 4.0. Official source texts and excerpts are not covered by this license; copyright in them remains with their original publishers.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "T16 draft aggregation; not deployed, no HTML generated.",
+    "27 referenced entities; sourceType derived from each entity's source domain."
+  ],
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "datePublished": "Not stated on the source page",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/06-wulanchabu-computing.jsonld",
+      "name": "Ulanqab and Computing Power"
+    }
+  ],
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

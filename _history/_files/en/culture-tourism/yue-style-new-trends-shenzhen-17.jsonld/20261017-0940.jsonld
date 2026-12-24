@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "identifier": "creativework:en:culture-tourism:yue-style-new-trends-shenzhen-17",
+  "inLanguage": "en",
+  "name": "Fourth Batch of \"Guangdong-Style New Trends\" Popular Venues for New Culture-and-Tourism Consumption Formats (17 Shenzhen Selections)",
+  "description": "The Department of Culture and Tourism of Guangdong Province has officially released the fourth batch of \"Guangdong-Style New Trends\" popular venues for new culture-and-tourism consumption formats; 120 new-format venues combining cultural heritage and innovation stood out, up 50% over the third batch.",
+  "source": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_13007922.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_13007922.html",
+  "documentTitle": "“粤式新潮流”再上新120个场景 深圳新添17个文旅打卡地",
+  "documentTitleEn": "\"Guangdong-Style New Trends\" Adds 120 More Venues: Shenzhen Gains 17 New Culture-and-Tourism Hotspots",
+  "alternateName": "第四批“粤式新潮流”广东文旅消费新业态热门场景（深圳入选 17 个）",
+  "documentIssuers": [
+    "Shenzhen Special Zone Daily"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. The official report (Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports travel news, source: Shenzhen Special Zone Daily, 2026-10-02) states that the Department of Culture and Tourism of Guangdong Province released the fourth batch of \"Guangdong-Style New Trends\" with 120 venues, of which 17 are in Shenzhen; it names Shenzhen venues such as Shenzhen Bay Eye (湾区之眼), Qianhai Snow World, the Jinpifang Art Block, PARTYDAY MEGA, 舞台间, 光盒世界, INZLAB, APark Digital Art Park, Nanshan Energy Eco-Park, the Bay Cruise \"Bay Pearl Twin-City Sea Tour\", the Century Amber Museum, Shenzhen Science and Technology Museum, the Meisha Cultural and Creative Park (\"Star Sea Era\" water tech show) and the Guangming International Equestrian Centre, but does not list all 17 names, so this record is typed as CreativeWork. The releasing body is provincial (Department of Culture and Tourism of Guangdong Province); this record is the Shenzhen-level official page's report of that provincial release, while the provincial primary source (gd.gov.cn / gdzwfw.gov.cn, etc.) is not Shenzhen-level and is therefore not collected in this batch, only noted here."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Special Zone Daily (\"“粤式新潮流”再上新120个场景 深圳新添17个文旅打卡地\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_13007922.html",
+  "datePublishedBasis": "not-stated"
+}

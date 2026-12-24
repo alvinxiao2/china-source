@@ -1,0 +1,217 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:shanxi-massacres-list",
+  "name": "侵华日军在山西制造的惨案名录（部分）",
+  "description": "抗日战争纪念网《侵华日军暴行总实录（六）——山西》一文所列日军在山西制造的惨案，按该文小标题逐案收录，共 8 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是山西惨案的完整统计。",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "阳高城惨案",
+      "item": {
+        "@type": "Event",
+        "name": "阳高城惨案",
+        "startDate": "1937年9月9日",
+        "location": {
+          "@type": "Place",
+          "name": "山西省阳高县城"
+        },
+        "description": "1937年9月9日拂晓前，日军侵入阳高城，先在南瓮圈用机枪扫射被驱赶聚集的居民，除幸存的14人外，近600名无辜百姓遭屠杀；9月12日又挨户搜捕男青壮年，仅在关帝庙、眼光庙和南金道三处屠杀的居民足有300人。日军在阳高两次大屠杀，被害致死的和平居民逾千人。",
+        "casualties": "死难逾千人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "天镇城惨案",
+      "item": {
+        "@type": "Event",
+        "name": "天镇城惨案",
+        "startDate": "1937年9月12日",
+        "location": {
+          "@type": "Place",
+          "name": "山西省天镇县城"
+        },
+        "description": "1937年9月12日，日军东条旅团和伪蒙军从天镇城东北角豁口侵入城中，兵分三股赶杀居民：在北门月城奶奶庙用刺刀捅死300多名居民，在南街马王庙分批屠杀，在西街云金店前用机枪扫射200多人。两天中，日军在天镇城残杀和平居民2000余人。",
+        "casualties": "死难2000余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "左云城惨案",
+      "item": {
+        "@type": "Event",
+        "name": "左云城惨案",
+        "startDate": "1937年9月18日",
+        "location": {
+          "@type": "Place",
+          "name": "山西省左云县城"
+        },
+        "description": "1937年9月18日夜11点，日军攻破左云城，进城后以东、西两巷为重点进行大屠杀，从18日晚上11时到次日上午的半天时间，该城惨遭日军杀害的和平居民共有287人。",
+        "casualties": "死难287人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "灵丘城惨案",
+      "item": {
+        "@type": "Event",
+        "name": "灵丘城惨案",
+        "startDate": "1937年9月22日-10月23日",
+        "location": {
+          "@type": "Place",
+          "name": "山西省灵丘县城"
+        },
+        "description": "1937年9月22日，日军坂垣师团侵占灵丘城，23日晨封锁城门并挨门逐户搜捕，将男子集中到城内多处用机枪扫射，当日即枪杀600余人；此后天天抓人、以砍杀和刺杀为“杀人比赛”。从9月23日至10月23日，日军在灵丘城共杀害和平居民1000余人。",
+        "casualties": "死难1000余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "朔县惨案",
+      "item": {
+        "@type": "Event",
+        "name": "朔县惨案",
+        "startDate": "1937年9月28日",
+        "location": {
+          "@type": "Place",
+          "name": "山西省朔县城（今朔州市朔城区）"
+        },
+        "description": "1937年9月28日凌晨4点左右，两路日军入侵朔县城，将未及逃走的居民押到瓮圈和南街，下午四五点钟南城门外已跪有2000余人，日军用刺刀刺死、机枪扫射，直至城壕被填平，又用坦克在死尸上反复碾压、浇汽油焚烧。日军在三天里杀害无辜居民3800多人，绝户的有160多家，连同外地商贩与走亲访友及失去战斗力的中国士兵，总计残杀4000余人。",
+        "casualties": "死难3800多人，总计4000余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "宁武县城大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "宁武县城大屠杀",
+        "startDate": "1937年10月2日-13日",
+        "location": {
+          "@type": "Place",
+          "name": "山西省宁武县城"
+        },
+        "description": "1937年10月2日晚，日军独立第一混成旅团一部侵占宁武县城，10月5日凌晨开始在城内大屠杀：闯入延庆寺杀死方丈与七位和尚及三名住庙善人，将居民押到文庙用机枪扫射，把青壮年用铁丝串起刺死抛于城墙外。日军这次侵占宁武县城共杀害无辜居民2200余人，烧毁宅院80处、寺庙八座。",
+        "casualties": "死难2200余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "怀仁刘晏庄惨案",
+      "item": {
+        "@type": "Event",
+        "name": "怀仁刘晏庄惨案",
+        "startDate": "1937年11月3日",
+        "location": {
+          "@type": "Place",
+          "name": "山西省怀仁县刘晏庄"
+        },
+        "description": "1937年11月3日下午2时左右，日本陆军工程队一部300余人乘20辆汽车进犯刘晏庄进行报复，兵分三路由东、北、南三面杀来，见人即杀、逢房就烧。日军在刘晏庄一个下午杀害无辜村民108人，烧毁院落63处计民房500余间。",
+        "casualties": "死难108人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "太原晋阳堡惨案",
+      "item": {
+        "@type": "Event",
+        "name": "太原晋阳堡惨案",
+        "startDate": "1937年11月8日",
+        "location": {
+          "@type": "Place",
+          "name": "山西省太原县晋阳堡村"
+        },
+        "description": "1937年11月8日午时，日军在太原县城东晋阳堡村附近围歼晋绥军后包围村庄，先向打谷场上干活的村民扫射，当场打死六人，随后搜抓26名男青壮年押到村西空地用机枪射杀。近傍晚时，日军杀死无辜村民29人，重伤3人，又将抢来的门扇、木板、家具等物一把火烧尽。",
+        "casualties": "死难29人，重伤3人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45374.html",
+  "datePublished": "2017-02-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-06",
+  "reviewByDate": "2027-05-05",
+  "sourceEn": "https://m.krzzjn.com/show-608-45374.html",
+  "documentTitle": "侵华日军暴行总实录（六）——山西",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (VI): Shanxi",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-06",
+  "dateModified": "2026-11-06",
+  "notes": [
+    "本件按源文小标题逐案收录，共 8 条；源文未列小标题者（如大同煤矿万人坑、崞县等）不擅自补入。",
+    "数字与表述照源文串写，未作换算或归一；朔县案源文同时给出“3800多人”与“总计4000余人”，两者均保留，不取平均。",
+    "宁武案在源文中正文出现重复段落，本件按一次事件收录，未重复计条。",
+    "本件覆盖范围为山西省，且仅限该文所列 8 案，不是山西全省名录；源文为转载综述，属媒体类来源（sourceType=media），非官方档案。"
+  ],
+  "evidence": [
+    {
+      "anchor": "日军在阳高两次大屠杀，被害致死的和平居民逾千人"
+    },
+    {
+      "anchor": "两天中，日军在天镇城残杀和平居民2000余人"
+    },
+    {
+      "anchor": "该城惨遭日军杀害的和平居民共有287人"
+    },
+    {
+      "anchor": "日军在灵丘城共杀害和平居民1000余人"
+    },
+    {
+      "anchor": "日军在三天里杀害无辜居民3800多人，绝户的有160多家"
+    },
+    {
+      "anchor": "总计残杀4000余人"
+    },
+    {
+      "anchor": "日军这次侵占宁武县城共杀害无辜居民2200余人"
+    },
+    {
+      "anchor": "日军在刘晏庄一个下午杀害无辜村民108人"
+    },
+    {
+      "anchor": "日军杀死无辜村民29人，重伤3人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《侵华日军暴行总实录（六）——山西》（2017-02-13）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-06\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45374.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45374.html",
+      "name": "侵华日军暴行总实录（六）——山西"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/shanxi-massacres-list.jsonld",
+      "name": "侵华日军在山西制造的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

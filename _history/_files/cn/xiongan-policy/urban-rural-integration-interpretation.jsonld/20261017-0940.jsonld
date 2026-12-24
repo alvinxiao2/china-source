@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:xiongan-policy:urban-rural-integration-interpretation",
+  "name": "统筹城乡发展 完善公共服务——努力把雄安新区建设成为新时代创新高地和推动高质量发展样板系列解读（五）",
+  "alternateName": "Coordinating Urban and Rural Development and Improving Public Services — Series Interpretation (5) of Building Xiongan New Area into an Innovation Highland of the New Era and a Model of High-Quality Development",
+  "description": "河北日报2026年9月4日发布，“努力把雄安新区建设成为新时代创新高地和推动高质量发展样板”系列解读（五）。解读提出加快提升公共服务水平，让群众住得稳、过得安、有奔头；强化产城融合、职住平衡理念，完善租售并举的住房供给体系，积极引入京津优质教育、医疗、文化、体育等资源。",
+  "text": [
+    "统筹城乡发展 完善公共服务——努力把雄安新区建设成为新时代创新高地和推动高质量发展样板系列解读（五）（河北日报 2026-09-04）"
+  ],
+  "datePublished": "2026-09-04",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.xiongan.gov.cn/20260904/77779b8f275c4c25a96cee2469e2ee7e/c.html",
+  "sourceEn": "https://www.xiongan.gov.cn/20260904/77779b8f275c4c25a96cee2469e2ee7e/c.html",
+  "documentTitle": "统筹城乡发展 完善公共服务——努力把雄安新区建设成为新时代创新高地和推动高质量发展样板系列解读（五）",
+  "documentTitleEn": "Coordinating Urban and Rural Development and Improving Public Services — Series Interpretation (5) of Building Xiongan New Area into an Innovation Highland of the New Era and a Model of High-Quality Development",
+  "documentIssuers": [
+    "河北日报"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：河北日报（《统筹城乡发展 完善公共服务——努力把雄安新区建设成为新时代创新高地和推动高质量发展样板系列解读（五）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [],
+  "isBasedOn": "https://www.xiongan.gov.cn/20260904/77779b8f275c4c25a96cee2469e2ee7e/c.html"
+}

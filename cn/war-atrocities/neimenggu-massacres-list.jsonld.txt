@@ -1,0 +1,289 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:neimenggu-massacres-list",
+  "name": "侵华日军在内蒙古制造的惨案名录（部分）",
+  "description": "抗日战争纪念网《日寇暴行录：1932年1月—1945年8月日军在内蒙古自治区的暴行》一文所列日军在内蒙古制造的惨案，按该文小标题逐案收录，共 11 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是内蒙古地区的完整统计。",
+  "numberOfItems": 11,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "科尔沁左翼后旗吉尔嘎朗惨案",
+      "item": {
+        "@type": "Event",
+        "name": "科尔沁左翼后旗吉尔嘎朗惨案",
+        "startDate": "1932年1月",
+        "location": {
+          "@type": "Place",
+          "name": "科尔沁左翼后旗王府吉尔嘎朗（原文亦作吉尔口戈朗、吉尔咬朗）"
+        },
+        "description": "1932年1月，日军从科尔沁左翼后旗南部边境地区逮捕平民60多人，分押康平县、科尔沁左翼前旗和科尔沁左翼后旗王府吉尔嘎朗监狱；关在吉尔嘎朗监狱的15人受毒打、绑吊、压杠、灌辣椒水、火烤、铁烙等酷刑，余者被拉到吉尔嘎朗西南沙坨里活埋，时隔二年人们在这里发现了13具尸骨。",
+        "casualties": "逮捕平民60多人；关入吉尔嘎朗监狱15人；两年后发现13具尸骨"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "海拉尔要塞残害劳工惨案",
+      "item": {
+        "@type": "Event",
+        "name": "海拉尔要塞残害劳工惨案",
+        "startDate": "1934年春—1944年8月",
+        "location": {
+          "@type": "Place",
+          "name": "海拉尔北山、敖包山及伊敏河北岸"
+        },
+        "description": "日军自1934年春至1944年8月在海拉尔修筑要塞，用中国劳工的血肉之躯筑成工事；劳工每批400名被押往北山，饥饿、劳累、疾病、事故与监工的刀鞭随时夺命，病号房每天死三四个、多至七八个，三四天用卡车拉一次尸体扔进伊敏河北岸“万人坑”；完工后日军为杀人灭口，把海拉尔西山、敖包山的几万劳工全部活埋在“万人坑”中。",
+        "casualties": "几万劳工全部活埋在“万人坑”中；每批劳工400名；病号房每天死三四人至七八人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "王爷庙惨案",
+      "item": {
+        "@type": "Event",
+        "name": "王爷庙惨案",
+        "startDate": "1935年12月31日",
+        "location": {
+          "@type": "Place",
+          "name": "王爷庙（今乌兰浩特市）"
+        },
+        "description": "1935年12月31日午夜，驻王爷庙伪陆军兴安军官学校校兵队白音那木拉、小喇嘛、万宝等八人武装暴动，夺取武器后出逃，1936年1月4日在科右前旗满族屯被围捕，押回王爷庙审讯后，日本侵略者将白音那木拉等八人处死。",
+        "casualties": "8人（白音那木拉、小喇嘛、万宝、海柱、乌日滚布等）被处死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "萨拉齐县城大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "萨拉齐县城大屠杀",
+        "startDate": "1937年10月16日",
+        "location": {
+          "@type": "Place",
+          "name": "萨拉齐县城"
+        },
+        "description": "1937年10月16日上午，日军进犯萨拉齐县城，挨门搜捕男性青壮年，不到两小时惨遭杀害的居民达70人；被抓者被集中到玉皇庙后大水坑边枪击刀挑，午后百姓打捞尸体，共捞出死尸47具。",
+        "casualties": "不到两小时杀害居民70人；当日从水坑捞出死尸47具"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "公积板村大屠杀",
+      "item": {
+        "@type": "Event",
+        "name": "公积板村大屠杀",
+        "startDate": "1937年10月16日",
+        "location": {
+          "@type": "Place",
+          "name": "包头东公积板村"
+        },
+        "description": "1937年10月16日下午，西进的日军包围包头东的公积板村，先发炮轰击，继而入村搜捕青壮年，抓到即枪杀或刺死，不到1小时杀害无辜村民41人，并放狼狗啃食尸体；当晩全村50多名青少年妇女被日军侮辱糟踏，有的被强奸、轮奸后杀害。",
+        "casualties": "不到1小时杀害无辜村民41人；50多名青少年妇女被侮辱糟踏"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "“归还兵”惨案",
+      "item": {
+        "@type": "Event",
+        "name": "“归还兵”惨案",
+        "startDate": "1939年11月—1940年1月",
+        "location": {
+          "@type": "Place",
+          "name": "通辽、查卜干庙（今内蒙古科尔沁左翼中旗、阿鲁科尔沁旗一带）"
+        },
+        "description": "1939年诺门罕战争后，伪兴安军大批士兵脱离战场；聚宝率部起义后被招抚，1939年11月上旬在通辽被解除武装，小喇嘛为首的17人被提交军法处审判，1940年1月判决死刑；聚宝等18名领头人于查卜干庙被立即枪决。",
+        "casualties": "聚宝等18名领头人被枪决；小喇嘛为首的17人被判死刑"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "包头捕杀“抗日嫌疑人员”",
+      "item": {
+        "@type": "Event",
+        "name": "包头捕杀“抗日嫌疑人员”",
+        "startDate": "1940年旧历正月初八—二月初三",
+        "location": {
+          "@type": "Place",
+          "name": "包头市"
+        },
+        "description": "1940年旧历正月初八起，日伪宪兵队在包头全城戒严抓捕“抗日嫌疑人员”，正月初八抓30余人、正月初十抓20余人、二月初三又抓20余人，总计前后抓捕85人；王文质、董世昌、王旭卿、刘莱、王明、邳相国、娄耀东、秦可志、贺煜功、裴会等9人被押解到张家口东山坡刑场秘密枪杀，另有9人在狱中被折磨致死。",
+        "casualties": "前后抓捕85人；9人被秘密枪杀；9人在狱中被折磨致死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "林西县叶来盖残害劳工惨案",
+      "item": {
+        "@type": "Event",
+        "name": "林西县叶来盖残害劳工惨案",
+        "startDate": "1940年春—1943年8月",
+        "location": {
+          "@type": "Place",
+          "name": "林西县叶来盖屯（今赤峰市林西县兴隆乡九连三村）南山"
+        },
+        "description": "1940年春日军进驻林西县叶来盖屯，强征劳工在南山打山洞修工事，工程至1943年8月完工；完工后留下的人分两批被日军用刀砍死，仅两人逃出，1965年春在南山沟发现被害者尸骨，两坑深度不等，内有30几具尸骨；1943年夏两名逃跑劳工被抓回，一人被放进水坑活活泡死，一人被绑在石柱上连饿带晒不到一天死去。",
+        "casualties": "两坑内30几具尸骨；1943年两名逃跑劳工被残杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "通辽县城区惨案",
+      "item": {
+        "@type": "Event",
+        "name": "通辽县城区惨案",
+        "startDate": "1943年",
+        "location": {
+          "@type": "Place",
+          "name": "通辽县城区"
+        },
+        "description": "1943年伪满洲国第九宪兵团特高课在通辽县城区大肆捕杀，城区张木匠、蒙古族居民吴铁旦及另一名一起谈天的无辜居民被指为“散布不满情绪”，捕后严刑拷打，张木匠逃出后又被抓回，连同吴铁旦及另一居民一起杀害；城东娄姓居民以抗日嫌疑罪入狱，受刑不过悬梁自尽；卍字会一会员被刑讯逼供，遍体鳞伤后气绝身亡。",
+        "casualties": "张木匠、吴铁旦及另一居民3人被杀；娄姓居民狱中自尽；卍字会一会员被刑讯致死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "通辽县钱家店镇惨案",
+      "item": {
+        "@type": "Event",
+        "name": "通辽县钱家店镇惨案",
+        "startDate": "1945年8月15日",
+        "location": {
+          "@type": "Place",
+          "name": "通辽县钱家店镇"
+        },
+        "description": "1945年8月15日，钱家店镇秫秸公司一名40多岁收购员因听闻日本投降后当众议论，被“德昌盛”老板密报日本指导官机野实一；日军爪牙抓走该收购员、肖玉贵、李二虎和自卫团团员石宝贵，押到东大营严刑拷打后惨遭杀害。",
+        "casualties": "秫秸公司收购员、肖玉贵、李二虎、石宝贵4人被杀害"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "日军制造的鼠疫灾难",
+      "item": {
+        "@type": "Event",
+        "name": "日军制造的鼠疫灾难",
+        "startDate": "1945年8月",
+        "location": {
+          "@type": "Place",
+          "name": "王爷庙（今乌兰浩特市）及内蒙古东部区"
+        },
+        "description": "1945年8月日军从王爷庙溃退时，由伪兴安总省白浜参与官、福地加久警务厅长指挥，伪兴安总省保健科长小松经手，从兴安医学院细菌库取出大量感染鼠疫的老鼠放入大米、白面等食物库，造成鼠疫流行；1945年冬至1946年春，乌兰浩特(王爷庙)及其周围因食用带菌米面死亡约3000余人；内蒙古东部区1945年至1948年共发病47522人，死亡39097人，波及18个旗县，其中通辽一个县发病15710人、死亡12771人。",
+        "casualties": "王爷庙及周围死亡约3000余人；内蒙古东部区1945—1948年发病47522人、死亡39097人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-665-130585.html",
+  "datePublished": "2023-03-21",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-665-130585.html",
+  "documentTitle": "日寇暴行录：1932年1月—1945年8月日军在内蒙古自治区的暴行",
+  "documentTitleEn": "Record of Japanese Atrocities: Japanese Atrocities in the Inner Mongolia Autonomous Region, January 1932 - August 1945",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "来源为抗日战争图书馆《侵华日军暴行总录》所收《日寇暴行录：1932年1月—1945年8月日军在内蒙古自治区的暴行》，抗日战争纪念网「日寇暴行·惨案实录·内蒙古惨案」栏目（2023-03-21）。",
+    "本件按源文小标题逐案立条，共 11 项（源文 10 个小标题，其中《日军进犯包关途中的两起大屠杀》一节含萨拉齐县城与公积板村两案）；各行时间、地点、伤亡数字照原文串写，原文的“60多人”“几万劳工”“30几具”等表述原样保留，未换算、未合计。",
+    "源文《日军进犯包关途中的两起大屠杀》一节含萨拉齐县城与公积板村两案，本件按案分为两条；“归还兵”惨案一节同时记载小喇嘛部17人判死刑与聚宝部18人枪决，两项数字并列保留。",
+    "源文个别段落为叙述体、未给总数（如通辽县城区惨案只记具体被害个人），本件按原文可核的人数列条，不补足、不推算；原文“几万劳工”“约3000余人”等约数不折算为确数。"
+  ],
+  "evidence": [
+    {
+      "anchor": "1932年1月，日军从科尔沁左翼后旗南部边境地区，逮捕平民60多人"
+    },
+    {
+      "anchor": "时隔二年，人们在这里发现了13具尸骨"
+    },
+    {
+      "anchor": "在完工后把海拉尔西山、敖包山的几万劳工，全部活埋在“万人坑”中"
+    },
+    {
+      "anchor": "将白音那木拉等八人处死"
+    },
+    {
+      "anchor": "惨遭杀害的居民达70人"
+    },
+    {
+      "anchor": "共捞岀死尸47具"
+    },
+    {
+      "anchor": "杀害无辜村民41人"
+    },
+    {
+      "anchor": "将聚宝等18名领头人徒步赶到查卜干庙警察署，德永恭助上校立即命令枪决"
+    },
+    {
+      "anchor": "最后在1940年1月判决死刑"
+    },
+    {
+      "anchor": "总计前后抓捕85人"
+    },
+    {
+      "anchor": "等9人被押解到张家口东山坡刑场秘密枪杀"
+    },
+    {
+      "anchor": "其中有9人在狱中被折磨致死"
+    },
+    {
+      "anchor": "两坑深度不等，内有30几具尸骨"
+    },
+    {
+      "anchor": "连同吴铁旦及三人谈话的另一位无辜居民一起杀害"
+    },
+    {
+      "anchor": "这些人被抓到了东大营后，被严刑拷打，惨遭杀害"
+    },
+    {
+      "anchor": "死亡的人数约3000余人"
+    },
+    {
+      "anchor": "共发病47522人，死亡39097人，波及到18个旗县"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《日寇暴行录：1932年1月—1945年8月日军在内蒙古自治区的暴行》（2023-03-21）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-665-130585.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-665-130585.html",
+      "name": "日寇暴行录：1932年1月—1945年8月日军在内蒙古自治区的暴行"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/neimenggu-massacres-list.jsonld",
+      "name": "侵华日军在内蒙古制造的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

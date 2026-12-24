@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:lh-en",
+  "name": "Luohu District (English City Portal)",
+  "alternateName": "罗湖政府在线英文门户",
+  "description": "The official English portal of the People's Government of Luohu District, Shenzhen.It offers About, Services, News, Exploring, Specials, Govt, APEC 2026 Luohu and Investment.Service entries include Visa, Transportation, Education, Career, Healthcare, Marriage, Cultural & sports facilities and Emergency Services.The Investment section covers Preferential Policies, Investment Guide, Business Environment, Key Investors, Attractions, and Shopping & Dining.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "People's Government of Luohu District, Shenzhen",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Luohu Management Center Building, No. 1008 Wenjin Middle Road, Luohu District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Sections",
+      "value": "About, Services, News, Exploring, Specials, Govt, APEC 2026 Luohu, Investment"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Services",
+      "value": "Visa, Transportation, Education, Career, Healthcare, Marriage, Cultural & sports facilities, Emergency Services"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Investment",
+      "value": "Preferential Policies, Investment Guide, Business Environment, Key Investors, Attractions, Shopping & Dining"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Area",
+      "value": "78.79 sq km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Administrative divisions",
+      "value": "10 subdistricts, 81 community work stations, 109 neighborhood committees"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Resident population",
+      "value": "1.045004 million (end of 2024)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Government hotline",
+      "value": "12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Law-enforcement complaint hotline",
+      "value": "0755-88160915"
+    }
+  ],
+  "source": "https://www.szlh.gov.cn/English/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szlh.gov.cn/lhlh/zjlh/lhgk/content/post_12970007.html",
+  "documentTitle": "LUOHU GOVERNMENT ONLINE",
+  "documentTitleEn": "LUOHU GOVERNMENT ONLINE",
+  "documentIssuers": [
+    "General Office of the People's Government of Luohu District, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the People's Government of Luohu District, Shenzhen (\"LUOHU GOVERNMENT ONLINE\" https://www.szlh.gov.cn/English/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Source page is the official English portal of the Luohu District Government; section and service names are transcribed verbatim from the source.",
+    "District figures transcribed verbatim from Luohu's 'Luohu Overview' (https://www.szlh.gov.cn/lhlh/zjlh/lhgk/content/post_12970007.html)."
+  ],
+  "isBasedOn": "https://www.szlh.gov.cn/English/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szlh.gov.cn/English/index.html",
+      "name": "LUOHU GOVERNMENT ONLINE"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/lh-en.jsonld",
+      "name": "Luohu District (English City Portal)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

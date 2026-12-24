@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:guangzhou-profile:administrative-divisions",
+  "name": "Administrative Divisions",
+  "alternateName": "行政区划",
+  "description": "Guangzhou government news on land supply involves township units such as Hualong Town and Shilou Town in Panyu District: the second parcel south of Jinxuan Third Road in Hualong Town covers about 80 mu and plans to introduce modern logistics and supply-chain management; Parcels One and Three east of Fulian Road in Shilou Town total about 65 mu and plan to introduce ship and related equipment manufacturing. The portal thus presents the link between township units and industry orientation.",
+  "text": [
+    "The second parcel south of Jinxuan Third Road in Hualong Town covers about 80 mu and is planned for modern logistics and supply-chain management services, providing a solid base for industrial logistics and transport in the area.",
+    "Parcels One and Three east of Fulian Road in Shilou Town total about 65 mu and are planned for the manufacture of ships and related equipment, providing land support for park construction and marine equipment clustering."
+  ],
+  "datePublished": "2026-11-25",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11119990.html",
+  "sourceEn": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11119990.html",
+  "isBasedOn": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11119990.html",
+  "documentTitle": "广州政务新闻动态",
+  "documentTitleEn": "Guangzhou Government News Update",
+  "documentIssuers": [
+    "广州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：广州市人民政府（《广州政务新闻动态》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.gz.gov.cn/ysgz/xwdt/ysdt/content/post_11119990.html",
+      "name": "广州政务新闻动态"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/guangzhou-profile/administrative-divisions.jsonld",
+      "name": "Administrative Divisions"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

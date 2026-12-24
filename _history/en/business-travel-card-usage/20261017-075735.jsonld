@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "en",
+  "identifier": "howto:en:apec:business-travel-card-usage",
+  "name": "Using the APEC Business Travel Card (Stay Duration / Visa Overriding / Scope of Application / Dedicated Channels)",
+  "description": "The APEC Business Travel Card provides holders with visa and border-clearance conveniences,but economies differ in stay duration,visa overriding,scope of application and use of dedicated channels:the maximum single stay allowed by each economy varies (60 days / 90 days / 180 days);some economies allow an applicant to hold only one valid entry visa.",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Confirm the maximum stay allowed by the economy to be visited: 60 days — Indonesia, Papua New Guinea, the Philippines, Singapore; 90 days — Australia, Brunei, Chile, Japan, the Republic of Korea, Malaysia, New Zealand, Peru, Russia, Thailand, Viet Nam; 180 days — Mexico."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Watch out for \"visa overriding\": Australia, New Zealand and Papua New Guinea allow an applicant to hold only one valid entry visa. That is, if a person who has obtained an APEC Business Travel Card applies for and obtains a visa of any of these economies during the card's validity, the visa with the shorter validity will override the five-year APEC Business Travel Card, causing the APEC card to become invalid."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Use dedicated channels for fast clearance: every economy has opened dedicated channels at its major ports and clearly marks them; when entering or leaving an approved economy, a card holder must present both the valid APEC Business Travel Card and the valid passport used at the time of application, and some economies additionally require arrival/departure cards, so travellers should check with the economy to be visited before departure."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "When using dedicated channels in an economy that has not granted approval, or at ports of the United States and Canada (transition members of the ABTC scheme), the entry visa and other documents must be presented as required; otherwise the holder may not be allowed to use the channel, or may even be refused entry."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Confirm the boundary between the card and a visa: in approved economies, holders enjoy visa and clearance conveniences with the card and the valid passport used at application; but in economies that have not granted approval, or at ports of the United States and Canada (transition members of the ABTC scheme), the holder must present the entry visa and other documents as required, failing which the channel may not be usable or entry may even be refused — that is, the card does not by itself replace an entry visa in those cases. In addition, if a holder applies for and obtains a visa of Australia, New Zealand or Papua New Guinea during the card's validity, the visa with the shorter validity will override the five-year APEC Business Travel Card, causing the APEC card to become invalid."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Valid APEC Business Travel Card"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "The valid passport used at the time of application"
+    }
+  ],
+  "totalTime": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "estimatedCost": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "source": "https://fao.sz.gov.cn/xxgk/tzgg/content/post_967323.html",
+  "datePublished": "2023-05-05",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://fao.sz.gov.cn/xxgk/tzgg/content/post_967323.html",
+  "documentTitle": "Update on APEC Business Travel Card Information",
+  "documentTitleEn": "Update on APEC Business Travel Card Information",
+  "documentIssuers": [
+    "Foreign Affairs Office of the Shenzhen Municipal People's Government"
+  ],
+  "documentSection": "I. Permitted Stay Duration / II. \"Visa Overriding\" / III. Scope of Application / IV. Dedicated Channels",
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Foreign Affairs Office of the Shenzhen Municipal People's Government (\"Update on APEC Business Travel Card Information\", https://fao.sz.gov.cn/xxgk/tzgg/content/post_967323.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "Scope of application: the APEC Business Travel Card does not apply to students, the spouses and children of business people, employment or working-holiday situations, professional athletes, journalists, and persons in the entertainment, music and art sectors, among others.",
+    "This page is an update released by the Foreign Affairs Office of the Shenzhen Municipal People's Government on 5 May 2023, based on a notification from the Department of Consular Affairs of the Ministry of Foreign Affairs, for reference."
+  ],
+  "isBasedOn": "https://fao.sz.gov.cn/xxgk/tzgg/content/post_967323.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "unverified",
+  "evidence": [
+    {
+      "fact": "未获批经济体/美国加拿大口岸须出示入境签证（卡不当然替代签证）",
+      "anchor": "持卡人在未获批经济体或APEC商务旅行卡计划过渡成员美国、加拿大口岸使用专用通道时，须按要求出示入境签证及其他文件，否则可能不被允许使用通道，甚至被拒入境。"
+    },
+    {
+      "fact": "签证覆盖致 APEC 卡失效",
+      "anchor": "已获APEC商务旅行卡人员如在旅行卡有效期内申请上述经济体签证并获批，其有效期较短的签证将覆盖有效期五年的APEC商务旅行卡，导致APEC卡失效。"
+    }
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "howto:cn:apec:business-travel-card"
+    }
+  ]
+}

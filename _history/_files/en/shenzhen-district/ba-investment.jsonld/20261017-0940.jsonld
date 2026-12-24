@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:ba-investment",
+  "name": "Bao'an District — Investment Promotion",
+  "alternateName": "Bao'an investment promotion (investment services)",
+  "description": "The \"Government Services > Investment Promotion\" section of the Bao'an District People's Government portal publishes investment and business-promotion information,with sub-sections for Investment News,Business Environment,Industrial Policies and Investment Services. Investment service entries include an Overview of Bao'an,Awards for Quality Enterprises,Subsidies for Key Enterprises,FAQs,Business Environment,Business Environment Videos,Investment Guide,Main Investment Service Departments,Bao'an Comprehensive Planning,Industrial Carriers,Industrial Carriers Showcase,Investment Intentions and Service Agencies.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Bao'an District Investment Promotion Agency, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Sections",
+      "value": "Investment News, Business Environment, Industrial Policies, Investment Services"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Investment services",
+      "value": "Overview of Bao'an, Awards for Quality Enterprises, Subsidies for Key Enterprises, FAQs, Business Environment, Business Environment Videos, Investment Guide, Main Investment Service Departments, Bao'an Comprehensive Planning, Industrial Carriers, Investment Intentions, Service Agencies"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Related link",
+      "value": "Bao'an District Investment Promotion Agency"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sample investment news",
+      "value": "825 Bao'an specialised and innovative enterprises selected, first in the city; Leading Interconnect Phase 2 advanced IC substrate project landed; 20 third-quarter 2026 key projects commenced and 31 showcased; Shenzhen aerospace industry incubation base landed in Bao'an"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Portal consultation hotlines",
+      "value": "0755-12345 (government services), 0755-29998100 (petitions/reports), 0755-29998309 (administrative reconsideration)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Portal office address",
+      "value": "No. 1 Chuangye 1st Road, Bao'an District, Shenzhen"
+    }
+  ],
+  "url": "https://www.baoan.gov.cn/zxbs/zsyz/index.html",
+  "source": "https://www.baoan.gov.cn/zxbs/zsyz/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.baoan.gov.cn/zxbs/zsyz/index.html",
+  "documentTitle": "招商引资-宝安区人民政府门户网站",
+  "documentTitleEn": "Investment Promotion - Bao'an District People's Government Portal",
+  "documentIssuers": [
+    "General Office of the Bao'an District People's Government, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Bao'an District People's Government, Shenzhen (\"Investment Promotion - Bao'an District People's Government Portal\" https://www.baoan.gov.cn/zxbs/zsyz/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The sections, investment service entries, related link and sample investment news are rendered verbatim from the \"Government Services > Investment Promotion\" section of the Bao'an District Government portal.",
+    "The hotlines and office address come from the footer of the same page."
+  ],
+  "isBasedOn": "https://www.baoan.gov.cn/zxbs/zsyz/index.html",
+  "datePublishedBasis": "not-stated"
+}

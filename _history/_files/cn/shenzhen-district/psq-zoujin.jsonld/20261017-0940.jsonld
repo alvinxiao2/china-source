@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:psq-zoujin",
+  "name": "深圳市坪山区（走进坪山·坪山概况）",
+  "alternateName": "About Pingshan District (District Profile)",
+  "description": "深圳市坪山区位于广东省深圳市东北部，东靠惠州市惠阳区和大亚湾经济技术开发区，南连深圳市盐田区、大鹏新区，西、北接龙岗区，是深莞惠合作的重要区域，也是深圳东部中心、深圳国家高新区核心园区和未来产业试验区；2024年总面积166.31平方千米。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市坪山区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "总面积",
+      "value": "166.31 平方千米（2024 年）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖街道",
+      "value": "坪山、坑梓、龙田、石井、马峦、碧岭 6 个街道"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "社区",
+      "value": "24 个社区、24 个社区居民委员会、171 个居民小组"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "设立",
+      "value": "2016 年 9 月 14 日经国务院批准组建，2017 年 1 月 7 日挂牌成为行政区"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "常住人口",
+      "value": "61.61 万人（2023 年）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "风景名胜",
+      "value": "马峦山瀑布、金龟露营小镇、大万世居、龙田世居、曾生故居、东江纵队纪念馆"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "非物质文化遗产",
+      "value": "深圳麒麟舞、大万祭祖（省、市级）"
+    }
+  ],
+  "source": "https://www.szpsq.gov.cn/zjps/psgk/content/post_12839544.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szpsq.gov.cn/zjps/psgk/content/post_12839544.html",
+  "documentTitle": "坪山概况",
+  "documentTitleEn": "Pingshan Overview",
+  "documentIssuers": [
+    "中共深圳市坪山区委办公室（深圳市坪山区人民政府办公室、深圳市坪山区外事局、深圳市坪山区档案局）"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中共深圳市坪山区委办公室（深圳市坪山区人民政府办公室、深圳市坪山区外事局、深圳市坪山区档案局）（《坪山概况》 https://www.szpsq.gov.cn/zjps/psgk/content/post_12839544.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "位置、面积、行政区划、沿革、风景名胜、特色公园取自坪山区人民政府「走进坪山 > 坪山概况」页（节选自《坪山年鉴2025》），逐字转写；常住人口采用 2023 年财政公开文件数据。"
+  ],
+  "isBasedOn": "https://www.szpsq.gov.cn/zjps/psgk/content/post_12839544.html",
+  "datePublishedBasis": "not-stated"
+}

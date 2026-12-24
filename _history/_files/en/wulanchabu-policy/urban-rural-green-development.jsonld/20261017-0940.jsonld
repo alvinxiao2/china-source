@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-policy:urban-rural-green-development",
+  "name": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan for Promoting Green Development of Urban and Rural Construction in Ulanqab City",
+  "alternateName": "乌兰察布市人民政府办公室关于印发乌兰察布市推动城乡建设绿色发展实施方案的通知",
+  "description": "Issued by the General Office of Ulanqab Municipal People's Government in January 2024 (dated January 9, 2024); the Implementation Plan was reviewed and adopted at the 1st executive meeting of the Municipal People's Government in 2024. It is formulated to implement the Opinions on Promoting Green Development of Urban and Rural Construction of the CPC Central Committee and the State Council (Zhong Ban Fa [2021] No. 37) and the autonomous region's implementation plan. By 2025 major progress will be made in green development of urban and rural construction; by 2035 green development will be fully realized in urban and rural construction.",
+  "text": [
+    "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan for Promoting Green Development of Urban and Rural Construction in Ulanqab City (General Office of Ulanqab Municipal People's Government, January 9, 2024)",
+    "By 2025, major progress will be made in green development of urban and rural construction; the integrity, systematicness and growth of cities will be enhanced, the overall urban and rural ecological environment will improve, construction methods will be continuously optimized, the green quality of infrastructure and buildings will steadily improve, and green lifestyles will be widely promoted."
+  ],
+  "datePublished": "2024-01-09",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/gfxwj/1788225.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/gfxwj/1788225.html",
+  "documentTitle": "乌兰察布市人民政府办公室关于印发乌兰察布市推动城乡建设绿色发展实施方案的通知",
+  "documentTitleEn": "Notice of the General Office of Ulanqab Municipal People's Government on Issuing the Implementation Plan for Promoting Green Development of Urban and Rural Construction in Ulanqab City",
+  "documentIssuers": [
+    "General Office of Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of Ulanqab Municipal People's Government (\"乌兰察布市人民政府办公室关于印发乌兰察布市推动城乡建设绿色发展实施方案的通知\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/gfxwj/1788225.html"
+}

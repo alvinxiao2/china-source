@@ -1,0 +1,45 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-education:after-school-training-fee-standard",
+  "name": "Shenzhen Fee Standards for Offline Off-Campus Subject-Based Training at the Compulsory Education Stage",
+  "description": "Notice of the Shenzhen Municipal Development and Reform Commission and the Shenzhen Municipal Education Bureau (based on the Notice on Strengthening the Fee Regulation of Subject-Based Off-Campus Training at the Compulsory Education Stage,Fa Gai Jia Ge [2021] No. 1279). Within Shenzhen (including the Shenshan Special Cooperation Zone).",
+  "text": [
+    "Within Shenzhen (including the Shenshan Special Cooperation Zone), fees for offline off-campus subject-based training at the compulsory education stage are subject to government-guided pricing; the subjects are Morality and the Rule of Law, Chinese, History, Geography, Mathematics, Foreign Languages (English, Japanese, Russian), Physics, Chemistry and Biology. (verbatim)",
+    "The benchmark standards for offline off-campus subject-based training fees at the compulsory education stage are: RMB 70 per class-hour per person for classes of 10 or fewer, RMB 50 for classes of 11-20, RMB 40 for classes of 21-30, and RMB 35 for classes of 31 or more. Institutions may set specific fee standards up to 10% above the benchmark with no lower limit. (verbatim)",
+    "A standard class-hour for offline off-campus subject-based training is 45 minutes; where the actual duration differs, it is converted proportionally. (verbatim)",
+    "Fees for offline off-campus subject-based training for ordinary senior high school students are handled by reference. (verbatim)",
+    "This notice takes effect from 14 February 2022."
+  ],
+  "source": "https://szeb.sz.gov.cn/home/xxgk/zthd/sjzt/xwpxzl/content/post_11293079.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://szeb.sz.gov.cn/home/xxgk/zthd/sjzt/xwpxzl/content/post_11293079.html",
+  "documentTitle": "深圳市发展和改革委员会深圳市教育局关于义务教育阶段线下学科类校外培训收费标准的通知",
+  "documentTitleEn": "Notice of the Shenzhen Municipal Development and Reform Commission and the Shenzhen Municipal Education Bureau on the Fee Standards for Offline Off-Campus Subject-Based Training at the Compulsory Education Stage",
+  "documentIssuers": [
+    "深圳市发展和改革委员会",
+    "深圳市教育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市发展和改革委员会; 深圳市教育局 (深圳市发展和改革委员会深圳市教育局关于义务教育阶段线下学科类校外培训收费标准的通知)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "All reachable .gov.cn endpoints in this direction are **HTTPS** (no http-only found), so no scheme field is set. *.sz.gov.cn uses wildcard DNS (a successful DNS lookup does NOT prove a site exists).",
+    "Source section \"Information Disclosure > Special Activities > Shenzhen Double Reduction > Off-Campus Training Governance\"; issuing bodies Shenzhen Municipal Development and Reform Commission and Shenzhen Municipal Education Bureau.",
+    "This item covers the government-guided price standards for offline off-campus subject-based training at the compulsory education stage (and, by reference, the senior high school stage); fees for schools for children of foreign personnel are governed by a separate policy (the fee items and standards of privately-run primary and secondary schools enrolling children of foreign personnel are set by the schools themselves, see Fa Gai Jia Ge [2014] No. 2828).",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/home/xxgk/zthd/sjzt/xwpxzl/content/post_11293079.html",
+  "datePublishedBasis": "not-stated"
+}

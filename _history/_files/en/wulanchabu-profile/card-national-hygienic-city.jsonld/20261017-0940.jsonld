@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-profile:card-national-hygienic-city",
+  "name": "National Hygienic City",
+  "alternateName": "国家卫生城市",
+  "description": "On July 14, 2017, the National Patriotic Health Campaign Committee issued the Decision on Naming the National Hygienic Cities (Districts) for the 2015-2017 Cycle (Quan Ai Wei Fa [2017] No.3), formally naming Ulanqab as a National Hygienic City.\"National Hygienic City\" is the highest honour in China's urban health work.",
+  "text": [
+    "On July 14, 2017, the National Patriotic Health Campaign Committee issued the Decision on Naming the National Hygienic Cities (Districts) for the 2015-2017 Cycle (Quan Ai Wei Fa [2017] No. 3), formally naming Ulanqab as a National Hygienic City.",
+    "In July 2016, our city stood out from 72 applicant cities to become one of the 9 cities that passed the committee's documentation review for creating a hygienic city in one go; in August it passed the unannounced inspection in one go with a high score of 855.8 points."
+  ],
+  "datePublished": "2021-11-05",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/csmp/16113.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/16113.html",
+  "documentTitle": "国家卫生城市",
+  "documentTitleEn": "National Hygienic City",
+  "documentIssuers": [
+    "People's Government of Ulanqab City"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: People's Government of Ulanqab City (\"国家卫生城市\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/16113.html"
+}

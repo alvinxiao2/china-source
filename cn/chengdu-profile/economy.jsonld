@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:chengdu-profile:economy",
+  "name": "经济",
+  "alternateName": "Economy",
+  "description": "2025年，成渝地区双城经济圈经济总量迈上新台阶，地区生产总值达90536.09亿元，占全国、西部地区的比重分别为6.5%、30.3%，分别比上年提高0.1个、0.3个百分点；三次产业结构由2024年的7.1:35.2:57.7调整为6.8:34.5:58.7。2025年，成都经济总量24763.6亿元，占四川省比重36.6%、占成渝地区双城经济圈比重27.4%。成都都市圈经济总量突破3万亿元、达到31310.3亿元，重庆都市圈经济总量达到27620.0亿元，分别占成渝地区双城经济圈的34.6%、30.5%。",
+  "text": [
+    "2025年，成渝地区双城经济圈经济总量迈上新台阶，地区生产总值达90536.09亿元，占全国、西部地区的比重分别为6.5%、30.3%，分别比上年提高0.1个、0.3个百分点；",
+    "三次产业结构由2024年的7.1:35.2:57.7调整为6.8:34.5:58.7。",
+    "四、区域格局加快重塑  双核能级不断提升， 2025年，成都经济总量24763.6亿元，占四川省的比重为36.6%、占成渝地区双城经济圈的比重为27.4%；",
+    "双圈持续相向发展，成都都市圈经济总量突破 3万亿元、达到31310.3亿元，重庆都市圈经济总量达到27620.0亿元，分别占成渝地区双城经济圈的34.6%、30.5%。"
+  ],
+  "datePublished": "2026-06-01",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://tjj.sc.gov.cn/scstjj/c112117/2026/6/1/7e428bb99d744752a0f513f472f2c1cd.shtml",
+  "sourceEn": "https://tjj.sc.gov.cn/scstjj/c112117/2026/6/1/7e428bb99d744752a0f513f472f2c1cd.shtml",
+  "isBasedOn": "https://tjj.sc.gov.cn/scstjj/c112117/2026/6/1/7e428bb99d744752a0f513f472f2c1cd.shtml",
+  "documentTitle": "成渝地区双城经济圈：经济总量突破九万亿 发展能级实现新提升_四川省统计局",
+  "documentTitleEn": "Chengdu–Chongqing Twin-City Economic Circle: Economic Aggregate Exceeds Nine Trillion Yuan, Development Level Reaches a New Height — Sichuan Provincial Bureau of Statistics (成渝地区双城经济圈：经济总量突破九万亿 发展能级实现新提升)",
+  "documentIssuers": [
+    "四川省统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：四川省统计局（《成渝地区双城经济圈：经济总量突破九万亿 发展能级实现新提升_四川省统计局》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tjj.sc.gov.cn/scstjj/c112117/2026/6/1/7e428bb99d744752a0f513f472f2c1cd.shtml",
+      "name": "成渝地区双城经济圈：经济总量突破九万亿 发展能级实现新提升_四川省统计局"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/chengdu-profile/economy.jsonld",
+      "name": "经济"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

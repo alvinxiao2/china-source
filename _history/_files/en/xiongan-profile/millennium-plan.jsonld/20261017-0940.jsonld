@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:xiongan-profile:millennium-plan",
+  "name": "Millennium Plan (Xiongan Special Topic Overview)",
+  "alternateName": "千年大计（雄安专题总览）",
+  "description": "The \"Millennium Plan\" topic on the official Xiongan website,a chronological summary of milestones in the establishment and construction of Xiongan New Area:on 1 April 2017 the CPC Central Committee and the State Council decided to establish Hebei Xiongan New Area;on 22 February 2018 the Standing Committee of the CPC Central Political Bureau heard a report on Xiongan's planning;.",
+  "numberOfItems": 3,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Audio-visual records",
+      "description": "Including Xi Jinping's inspection tour of Hebei Xiongan New Area and the symposium on high-standard and high-quality promotion of Xiongan New Area's construction, Xi Jinping's chairing of a meeting of the Standing Committee of the Political Bureau to hear a report on Xiongan's planning, and the CPC Central Committee and State Council's decision to establish Hebei Xiongan New Area."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Central deployments",
+      "description": "Including the meeting of the Political Bureau of the CPC Central Committee (chaired by Xi Jinping), the State Council's reply on the Master Plan for Hebei Xiongan New Area (2018-2035), and the reply of the CPC Central Committee and the State Council on the Outline of the Xiongan New Area Plan."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Major moments",
+      "description": "A reverse-chronological list of important time points from February 2014 to the present (e.g., June 30, 2023, when the Political Bureau of the CPC Central Committee met to review the \"Opinions on Several Policies and Measures to Support the High-Standard and High-Quality Construction of Xiongan New Area\")."
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/strategy/mobile.htm",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.xiongan.gov.cn/strategy/mobile.htm",
+  "documentTitle": "千年大计",
+  "documentTitleEn": "Millennium Plan",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"千年大计\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "Data taken from the \"Millennium Plan\" topic page of the official Xiongan website (https://www.xiongan.gov.cn/strategy/mobile.htm); milestones are transcribed verbatim."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area, Hebei"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Establishment",
+      "value": "1 April 2017, decided by the CPC Central Committee and the State Council"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Planning Outline",
+      "value": "April 2018, Hebei Xiongan New Area Planning Outline"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Master Plan approval",
+      "value": "January 2019, Master Plan for 2018-2035"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Inspection and symposium",
+      "value": "May 2023, Xi Jinping inspected Xiongan New Area"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Policy measures",
+      "value": "30 June 2023, reviewed by the CPC Central Political Bureau meeting"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/strategy/mobile.htm",
+  "datePublishedBasis": "not-stated"
+}

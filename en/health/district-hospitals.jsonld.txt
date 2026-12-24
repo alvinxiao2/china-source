@@ -1,0 +1,132 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:health:district-hospitals",
+  "name": "Hospitals in Pingshan & Dapeng, Shenzhen",
+  "alternateName": "深圳区级医院名录（坪山·大鹏）",
+  "description": "Aggregates the district-level hospital directories of Pingshan District and Dapeng New Area:six in Pingshan and four in Dapeng,with hospital nature,scale,specialties,addresses and metro directions. Pingshan covers the district People’s Hospital,the district Central Hospital,The Fourth People’s Hospital of Shenzhen (Samii),Pingle Orthopedic Hospital,the district Maternal and Child Health Hospital and Shenzhen Kangning Hospital;Dapeng covers Dapeng Hospital of Shenzhen Second People’s Hospital,Kuichong People’s Hospital.",
+  "numberOfItems": 10,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Pingshan District People's Hospital of Shenzhen",
+      "description": "Established in 1958, Pingshan District People’s Hospital of Shenzhen has grown into a comprehensive medical institution providing clinical and emergency care, disease prevention and public health services, rehabilitation, education, scientific research and community health programs. Add: 19 Renmin Street, Pingshan District (No. 19, Renmin Street, Pingshan District, Shenzhen Pingshan District People's Hospital). Metro: Line 16 to Pinghuan Station, Exit D."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Pingshan District Central Hospital",
+      "description": "The Pingshan District Central Hospital of Shenzhen is a research-oriented comprehensive hospital, now with 800 beds. Leveraging the top medical resources from the Second Xiangya Hospital of Central South University in Changsha, Hunan Province, the Pingshan District Central Hospital provides citizens with comprehensive and personalized medical services. In the future, the hospital will explore areas such as technological innovation, talent development and medical services, aiming to be an excellent hospital in Guangdong and east Shenzhen. Add: 51 Julongshan Road, Pingshan District (No. 51, Julongshan Road, Pingshan District, Shenzhen Pingshan District Central Hospital). Metro: Line 14 to Shatian Station, Exit A."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "The Fourth People's Hospital of Shenzhen (Shenzhen Samii Medical Center)",
+      "description": "The Fourth People’s Hospital of Shenzhen (Shenzhen Samii Medical Center) is a municipal hospital jointly operated by the Shenzhen Municipal Health Commission and a team led by Prof. Madjid Samii, Honorary President for Life of the World Federation of Neurosurgical Societies (WFNS). As a public hospital, it integrates medical services, research, education, disease prevention, public health and rehabilitation. Its staff includes international physicians and specialized personnel. The hospital adopts international management models and service standards, offering high-quality care to patients both at home and abroad. Add: 1 Jinniu West Road, Pingshan District (No. 1, Jinniu West Road, Pingshan District, Shenzhen Fourth People's Hospital (Shenzhen Samii Medical Center)). Metro: Line 16 to Shijing Station, Exit B, and then take a taxi."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Shenzhen Pingle Orthopedic Hospital (Shenzhen Pingshan Traditional Chinese Medicine Hospital)",
+      "description": "Built in 1986, Shenzhen Pingle Orthopedic Hospital is a government-funded comprehensive Chinese medicine hospital that integrates medical services, education, scientific research, disease prevention and healthcare. The hospital has set up departments in orthopedic trauma, spine orthopedics, joint health, pain treatment, acupuncture, medical rehabilitation, Chinese massage, internal medicine, surgeries, Chinese gynecology, pediatrics, preventive treatment of disease, ophthalmology, stomatology, otorhinolaryngology, rehabilitation, medical imaging, laboratory medicine and cardiopulmonary function examinations, surgery rooms, pharmacies and administrative departments. Add 1: 9 Pingle Road, Pingshan District (No. 9, Pingle Road, Pingshan District, Shenzhen Pingle Orthopedic Hospital (Shenzhen Pingshan District Hospital of Traditional Chinese Medicine)); Add 2: 6100 Pingshan Boulevard, Pingshan District (No. 6100, Pingshan Boulevard, Pingshan District); Add 3: 30 Dongyuan Road, Futian District (No. 30, Dongyuan Road, Futian District)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Shenzhen Pingshan Maternal and Child Health Hospital",
+      "description": "Established in 1987, Shenzhen Pingshan Maternal and Child Health Hospital serves as a district-level comprehensive intervention center for birth defects and a district-level neonatal intensive care center. Currently, the hospital has developed into a secondary maternal and child health hospital that integrates prevention, healthcare, medical treatment, education, and research, with a focus on the diagnosis and treatment of common illnesses in women and children, as well as providing maternal and child health services. Add: 6 Longtian South Road, Pingshan District, (No. 6, Longtian South Road, Pingshan District, Shenzhen Pingshan District Maternal and Child Health Hospital). Metro: Line 14 to Kengzi Station, Exit D."
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Shenzhen Mental Health Center/Shenzhen Kangning Hospital",
+      "description": "Established in 1980, Shenzhen Kangning Hospital, overseen by the Public Hygiene and Health Commission of Shenzhen Municipality, stands as Shenzhen's sole Grade A tertiary psychiatric hospital. It is distinguished by its comprehensive approach encompassing disease prevention, medical treatment, recovery, research, and education. In 2007, the hospital was renamed Shenzhen Mental Health Center/Shenzhen Kangning Hospital, shouldering responsibilities in mental disease prevention and recovery technical guidance, aiding and treating homeless psychiatric individuals, and implementing compulsory treatment programs for those with psychiatric conditions. The hospital comprises the Pingshan general facility and the Luohu branch, providing a spectrum of services in clinical care, public health, and research. The Pingshan site, occupying 96,000 square meters and with a floor area of 134,000 square meters, prioritizes the diagnosis, treatment, and rehabilitation of severe mental illnesses, as well as mandatory medical interventions and aids. The Luohu branch specializes in treating mild mental disorders, fostering mental well-being, crisis intervention, psychological counseling, and psychotherapy. Add 1: 77 Zhenbi Road, Pingshan District (No. 77, Zhenbi Road, Pingshan District); Add 2: 1080 Cuizhu Road, Luohu District (No. 1080, Cuizhu Road, Luohu District)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Dapeng Hospital of Shenzhen Second People's Hospital",
+      "description": "Dapeng Hospital of Shenzhen Second People’s Hospital is Shenzhen’s first comprehensive public hospital with a dedicated rehabilitation specialty. It was designed to serve multiple roles, including rehabilitation medicine research, aviation and maritime emergency medical rescue, emergency response to nuclear and radiation incidents, international medical services, and hospice care. The facility covers about 97,000 square meters, with a total floor area of 417,400 square meters. The hospital is operated by Shenzhen Second People’s Hospital, one of the city’s earliest Level 3 Grade A hospitals — China’s highest hospital tier. It is known for its strengths in neurosurgery, orthopedics, and burn treatment. The facility is equipped with advanced technologies, such as rehabilitation robots, and plans to implement brain–computer interface applications comprehensively. Add: 26 Kuixin Road North, Dapeng New Area (Dapeng New Area, No. 38, Kuipeng Road, Dapeng Hospital of Shenzhen Second People's Hospital). (Note: the source’s English and Chinese addresses differ; reproduced verbatim, not corrected.)"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Kuichong People's Hospital",
+      "description": "Kuichong People's Hospital is the only public comprehensive hospital in Dapeng New Area. Add: 26 Kuixin Road North, Dapeng New Area (Dapeng New Area, No. 26, Kuixin North Road, Kuichong People's Hospital)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Dapeng New Area Maternity and Child Health Hospital",
+      "description": "Located on the Dapeng Peninsula, the Dapeng New Area Maternal and Child Care Service Center is the only maternity and child hospital in Dapeng New Area. Add: 29 Buxin Road, Dapeng New Area (Dapeng New Area, No. 29, Buxin Road, Dapeng New Area Maternal and Child Health Hospital)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Nan'ao People's Hospital",
+      "description": "Nan’ao People’s Hospital is a hospital integrating the functions of medical treatment, emergency treatment, teaching, research, disease prevention, healthcare and rehabilitation. Add: 6 Renmin Road, Dapeng New Area (Dapeng New Area, No. 6, Renmin Road, Nan'ao People's Hospital of Dapeng New Area)."
+    }
+  ],
+  "source": "https://www.eyeshenzhen.com/content/2026-01/22/content_31911979.htm",
+  "datePublished": "2026-01-22",
+  "sourceLanguage": "en",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "datePublished source",
+      "value": "Stated on the source page: 2026-01-22 (https://www.eyeshenzhen.com/content/2026-01/22/content_31911979.htm)"
+    }
+  ],
+  "sourceEn": "https://www.eyeshenzhen.com/content/2026-01/22/content_31911979.htm",
+  "sourceType": "official",
+  "documentTitle": "Hospitals in Pingshan",
+  "documentTitleEn": "Hospitals in Pingshan",
+  "documentIssuers": [
+    "Shenzhen Daily",
+    "EYESHENZHEN (eyeshenzhen.com English portal)"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Daily; EYESHENZHEN (eyeshenzhen.com English portal) (\"Hospitals in Pingshan\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original source.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "Source: EYESHENZHEN (eyeshenzhen.com English portal, operated by Shenzhen Daily), section Work & Life > Hospitals.",
+    "This entry is an aggregate; the primary source is “Hospitals in Pingshan” (https://www.eyeshenzhen.com/content/2026-01/22/content_31911979.htm).",
+    "Other source(s), listed one by one: “Hospitals in Dapeng” https://www.eyeshenzhen.com/content/2026-01/22/content_31911943.htm.",
+    "Source publish time: Pingshan 2026-01-22 10:49:19; Dapeng 2026-01-22 10:24:20 (verbatim).",
+    "sourceType = official-portal: eyeshenzhen.com is the official English portal guided by the Publicity Department of the CPC Shenzhen Municipal Committee and operated by Shenzhen Daily; not .gov.cn, collected under the apec2026.cn-style exception rule.",
+    "The source pages are in English but give the Chinese institution names and addresses in parentheses after the English names; this entry reproduces both verbatim from the source.",
+    "⚠️ Address discrepancy (reproduced verbatim, not corrected): for Dapeng Hospital of Shenzhen Second People’s Hospital the English address is “26 Kuixin Road North, Dapeng New Area” while the Chinese address is “大鹏新区 葵鹏路38号” — the two differ, exactly as in the source page.",
+    "The Fourth People’s Hospital of Shenzhen (Shenzhen Samii Medical Center) appears in both the Pingshan directory and the “International medical services in SZ hospitals” article with consistent content (it is included in both this entry and the international-hospitals entry, for different indexes).",
+    "No metro directions are given for Kuichong People’s Hospital, Dapeng New Area Maternity and Child Health Hospital or Nan’ao People’s Hospital in the source (addresses only)."
+  ],
+  "isBasedOn": "https://www.eyeshenzhen.com/content/2026-01/22/content_31911979.htm",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.eyeshenzhen.com/content/2026-01/22/content_31911979.htm",
+      "name": "Hospitals in Pingshan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/health/district-hospitals.jsonld",
+      "name": "Hospitals in Pingshan & Dapeng, Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

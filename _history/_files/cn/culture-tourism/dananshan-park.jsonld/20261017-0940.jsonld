@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "inLanguage": "zh-Hans",
+  "identifier": "place:cn:culture-tourism:dananshan-park",
+  "name": "大南山公园",
+  "description": "南山公园位于深圳市南山区蛇口半岛南端，东邻南海大道，西接青青世界和月亮湾公园，南临兴海大道，北靠西部通道；总面积约351.06公顷，由两座山峰组成，主峰大南山海拔336米，次峰龟山海拔275米，属低山丘陵地貌，山脉呈南北走向。山上树木茂密，景色宜人，登高远望，整个深圳湾畔尽收眼底。",
+  "address": "深圳市南山区蛇口半岛南端",
+  "source": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12590902.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12590902.html",
+  "documentTitle": "大南山公园",
+  "documentTitleEn": "Dananshan Park",
+  "documentIssuers": [
+    "深圳市城市管理和综合执法局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "交通指引：距离海上世界地铁站-D口560米，步行约9分钟。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市城市管理和综合执法局（《大南山公园》，深圳市福田区政府在线 / 南山区政府网站）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12590902.html",
+  "datePublishedBasis": "not-stated"
+}

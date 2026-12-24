@@ -1,0 +1,209 @@
+{
+  "@context": "https://schema.org",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "sourceLanguage": "zh-Hans",
+  "identifier": "collectionpage:en:scene:03-shenzhen-industry",
+  "name": "Shenzhen Industry",
+  "documentTitle": "Shenzhen Industry",
+  "alternateName": "深圳产业",
+  "description": "Shenzhen's industrial framework is the '20+8' strategic emerging industry clusters and future industries, supported by advanced-manufacturing park spatial planning, special funds and support programmes, graded cultivation of quality SMEs (innovative / specialised-and-sophisticated / single-champion), and incubator rules; industrial operation data and statistics publications give periodic readings.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Shenzhen"
+  },
+  "aggregationNote": "Draft scene-aggregation page: references existing entities (hasPart / @id pointing to entity URLs) without rewriting their content; entity text defers to the official source.",
+  "sourceTypeDefinition": {
+    "official": "Published by government/official bodies (.gov.cn and party-guided official portals)",
+    "corporate": "Self-published by a company (must be attributed as 'the company states...')",
+    "thirdParty": "Non-official third-party sources (not collected by default)"
+  },
+  "sourceTypeSummary": {
+    "official": 19,
+    "corporate": 0,
+    "thirdParty": 0
+  },
+  "numberOfItems": 19,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/20-plus-8-clusters-policy.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:20-plus-8-clusters-policy",
+      "name": "Opinions of the Shenzhen Municipal People's Government on Developing and Strengthening Strategic Emerging Industry Clusters and Cultivating Future Industries (Shen Fu [2022] No. 1)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/20-plus-8-clusters-policy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/20-plus-8-policy-report.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:20-plus-8-policy-report",
+      "name": "Shenzhen's \"20+8\" Industrial Policy Strengthens Enterprises' Confidence and Determination to Develop",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/20-plus-8-policy-report"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/advanced-manufacturing-parks-plan.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:advanced-manufacturing-parks-plan",
+      "name": "Spatial Layout Plan for Shenzhen's 20 Major Advanced Manufacturing Parks",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/advanced-manufacturing-parks-plan"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/commercial-registration-service.jsonld",
+      "identifier": "howto:cn:shenzhen-industry:commercial-registration-service",
+      "name": "Shenzhen One-Stop Service for Enterprise Change (Filing)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/commercial-registration-service"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/enterprise-inclusion-statistics-guide.jsonld",
+      "identifier": "howto:cn:shenzhen-industry:enterprise-inclusion-statistics-guide",
+      "name": "2025 Guide for Enterprise Inclusion in Statistical Reporting (Shenzhen Municipal Bureau of Statistics)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/enterprise-inclusion-statistics-guide"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/gxj-normative-documents-list.jsonld",
+      "identifier": "itemlist:cn:shenzhen-industry:gxj-normative-documents-list",
+      "name": "Catalogue of Normative Documents of the Shenzhen Municipal Bureau of Industry and Information Technology",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/gxj-normative-documents-list"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/high-end-equipment-fund-interpretation.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:high-end-equipment-fund-interpretation",
+      "name": "Illustrated: Policy Interpretation of the Operating Rules of the Shenzhen Municipal Bureau of Industry and Information Technology for the High-End Equipment Industry Development Support Plan",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/high-end-equipment-fund-interpretation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/industrial-development-fund-interpretation.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:industrial-development-fund-interpretation",
+      "name": "Policy Interpretation of the Measures for the Management of the Shenzhen Industrial Development Special Fund for Industry and Information Technology",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/industrial-development-fund-interpretation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/industrial-operation-bulletin-2026-08.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:industrial-operation-bulletin-2026-08",
+      "name": "Brief Report on Shenzhen Industrial Operation, January-August 2026",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/industrial-operation-bulletin-2026-08"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/industrial-statistics-publications.jsonld",
+      "identifier": "itemlist:cn:shenzhen-industry:industrial-statistics-publications",
+      "name": "Data Releases of the Shenzhen Municipal Bureau of Industry and Information Technology (Data on Industry)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/industrial-statistics-publications"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/innovative-sme-application-guide.jsonld",
+      "identifier": "howto:cn:shenzhen-industry:innovative-sme-application-guide",
+      "name": "Application Guide for Shenzhen Innovative SMEs (2022)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/innovative-sme-application-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/manufacturing-single-champion-measures.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:manufacturing-single-champion-measures",
+      "name": "Measures for the Selection and Management of Municipal-Level Manufacturing Single Champion Enterprises",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/manufacturing-single-champion-measures"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/shenzhen-industry-authorities.jsonld",
+      "identifier": "itemlist:cn:shenzhen-industry:shenzhen-industry-authorities",
+      "name": "Industry-Related Bodies of the Shenzhen Municipal Bureau of Industry and Information Technology",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/shenzhen-industry-authorities"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/shenzhen-industry-conference-hall.jsonld",
+      "identifier": "place:cn:shenzhen-industry:shenzhen-industry-conference-hall",
+      "name": "Shenzhen Industry Conference Hall",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/shenzhen-industry-conference-hall"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/specialized-sme-grading-rules-interpretation.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:specialized-sme-grading-rules-interpretation",
+      "name": "Policy Interpretation of the Implementation Rules of the Shenzhen Municipal Bureau of Industry and Information Technology for the Tiered Cultivation and Management of High-Quality SMEs (2025 Revision)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/specialized-sme-grading-rules-interpretation"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/specialized-sme-grading-rules.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:specialized-sme-grading-rules",
+      "name": "Implementation Rules of the Shenzhen Municipal Bureau of Industry and Information Technology for the Tiered Cultivation and Management of High-Quality SMEs (2025 Revision)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/specialized-sme-grading-rules"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/specialized-sme-selection-interpretation.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:specialized-sme-selection-interpretation",
+      "name": "Illustrated: Policy Interpretation of the Selection Measures for Specialized and Sophisticated SMEs of the Shenzhen Municipal Bureau of Industry and Information Technology",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/specialized-sme-selection-interpretation"
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/strategic-emerging-industry-fund-guide.jsonld",
+      "identifier": "howto:cn:shenzhen-industry:strategic-emerging-industry-fund-guide",
+      "name": "Application Guidelines for the First Batch of 2025 Special Funds for Strategic Emerging Industries (Shenzhen Municipal Development and Reform Commission)",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/strategic-emerging-industry-fund-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-industry/tech-incubator-measures-interpretation.jsonld",
+      "identifier": "creativework:cn:shenzhen-industry:tech-incubator-measures-interpretation",
+      "name": "Policy Interpretation of the Measures for the Management of Technology-Based Business Incubators of the Shenzhen Municipal Bureau of Industry and Information Technology",
+      "sourceType": "official",
+      "entityPath": "shenzhen-industry/tech-incubator-measures-interpretation"
+    }
+  ],
+  "hasPartOf": {
+    "@type": "AdministrativeArea",
+    "name": "Shenzhen"
+  },
+  "isBasedOn": "https://alvinxiao2.github.io/china-source/en/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "attribution": "Sources: official publishers of each referenced entity (see the source field of each entity @id page)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nDraft aggregation; not an official publication; defer to the official original.\n\nContent produced by this project (structuring, organization, and translation) is licensed under CC BY 4.0. Official source texts and excerpts are not covered by this license; copyright in them remains with their original publishers.",
+  "notes": [
+    "T16 draft aggregation; not deployed, no HTML generated.",
+    "19 referenced entities; sourceType derived from each entity's source domain."
+  ],
+  "dateChecked": "2026-10-10",
+  "datePublished": "Not stated on the source page",
+  "datePublishedBasis": "not-stated",
+  "keywords": [
+    "промышленность Шэньчжэня",
+    "industria de Shenzhen",
+    "صناعة شنتشن",
+    "Shenzhen Industry"
+  ]
+}

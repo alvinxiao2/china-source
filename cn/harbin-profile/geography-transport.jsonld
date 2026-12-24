@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:harbin-profile:geography-transport",
+  "name": "哈尔滨地理与城市空间",
+  "alternateName": "Harbin Geography and Urban Space",
+  "description": "哈尔滨市政府门户首页报道城市空间更新与冰雪场景。闲置边角地变身停车场和休闲广场，冰雪景观迭代焕新，多元场景活力迸发。百年街区不只“好看”，江畔冰雪更添“新玩”；门户还推出3条特色线路、精雕3大雪场，绘就文旅画卷。",
+  "text": [
+    "百年街区不只“好看” 江畔冰雪更添“新玩” 2026-11-25 三条特色线路 共赴冰雪盛宴 2026-11-25 精雕三大滑雪场 绘就文旅画卷",
+    "闲置边角地变身停车场和休闲广场 2026-11-25 冰雪景观迭代焕新 多元场景活力迸发"
+  ],
+  "datePublished": "2026-11-24",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.harbin.gov.cn/",
+  "sourceEn": "https://www.harbin.gov.cn/",
+  "isBasedOn": "https://www.harbin.gov.cn/",
+  "documentTitle": "哈尔滨市人民政府网 首页",
+  "documentTitleEn": "Harbin Municipal People's Government Portal Home",
+  "documentIssuers": [
+    "哈尔滨市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：哈尔滨市人民政府（《哈尔滨市人民政府网 首页》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.harbin.gov.cn/",
+      "name": "哈尔滨市人民政府网 首页"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/harbin-profile/geography-transport.jsonld",
+      "name": "哈尔滨地理与城市空间"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

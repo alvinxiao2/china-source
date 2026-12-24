@@ -1,0 +1,107 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:wulanchabu-profile:zjwlcb-overview",
+  "name": "Into Ulanqab",
+  "alternateName": "走进乌兰察布",
+  "description": "\"Into Ulanqab\": Ulanqab lies in the central part of the Inner Mongolia Autonomous Region, with a total area of 54,500 sq km and a registered population of 2.551 million; its permanent resident population at the end of 2025 was 1.557 million, and it governs 11 banners, counties and urban districts.",
+  "numberOfItems": 11,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "City Overview"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "History and Humanities"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Physical Geography"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Mineral Resources"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Population and Ethnicity"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Economic Development"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Local Specialties"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Culture and Arts"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Social Undertakings"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "City Cards"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Introduction to Banners, Counties and Districts"
+    }
+  ],
+  "source": "https://www.wulanchabu.gov.cn/zjwlcb/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.wulanchabu.gov.cn/zjwlcb/index.html",
+  "documentTitle": "走进乌兰察布",
+  "documentTitleEn": "Into Ulanqab",
+  "documentIssuers": [
+    "Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: Ulanqab Municipal People's Government (\"走进乌兰察布\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）",
+    "Data taken from the \"Into Ulanqab\" overview page of the Ulanqab government portal (https://www.wulanchabu.gov.cn/zjwlcb/index.html); figures are transcribed verbatim."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Ulanqab City"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Total area",
+      "value": "54,500 sq km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Registered population",
+      "value": "2.551 million"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Permanent population",
+      "value": "1.557 million (end of 2025)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Administrative divisions",
+      "value": "11 banners, counties and urban districts"
+    }
+  ],
+  "datePublishedBasis": "not-stated"
+}

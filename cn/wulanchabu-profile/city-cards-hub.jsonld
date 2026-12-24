@@ -1,0 +1,176 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:wulanchabu-profile:city-cards-hub",
+  "name": "城市名片",
+  "alternateName": "City Cards",
+  "description": "乌兰察布市城市名片（荣誉称号）：国家食品安全示范城市（2023年11月28日国务院食安办授牌）、中国薯都（马铃薯种植面积稳定在400万亩左右）、避暑旅游十强城市（2019年评定）、中国草原避暑之都（2014年10月23日中国气象学会命名）、国家园林城市（2016年5月28日授牌）、国家卫生城市（2017年7月14日全国爱卫会命名）、中国燕麦之都。",
+  "numberOfItems": 9,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-food-safety-demo.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:card-food-safety-demo",
+      "name": "国家食品安全示范城市",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-food-safety-demo"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-potato-capital.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:card-potato-capital",
+      "name": "中国薯都",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-potato-capital"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-summer-resort-top10.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:card-summer-resort-top10",
+      "name": "避暑旅游十强城市",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-summer-resort-top10"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-grassland-summer-capital.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:card-grassland-summer-capital",
+      "name": "中国草原避暑之都",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-grassland-summer-capital"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-national-garden-city.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:card-national-garden-city",
+      "name": "国家园林城市",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-national-garden-city"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-national-hygienic-city.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:card-national-hygienic-city",
+      "name": "国家卫生城市",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-national-hygienic-city"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-oat-capital.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:card-oat-capital",
+      "name": "中国燕麦之都",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-oat-capital"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-air-three-gorges.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:card-air-three-gorges",
+      "name": "空中三峡、风光之都",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-air-three-gorges"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/card-grassland-leather-capital.jsonld",
+      "identifier": "creativework:cn:wulanchabu-profile:card-grassland-leather-capital",
+      "name": "草原皮都",
+      "sourceType": "official",
+      "entityPath": "wulanchabu-profile/card-grassland-leather-capital"
+    }
+  ],
+  "source": "https://www.wulanchabu.gov.cn/csmp/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/index.html",
+  "documentTitle": "城市名片",
+  "documentTitleEn": "City Cards",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《城市名片》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "数据取自乌兰察布市人民政府门户「城市名片」（https://www.wulanchabu.gov.cn/csmp/index.html）及各名片详情页，称号名称、日期与数字逐字转写。",
+    "源页分页 totalcount=10，静态首屏渲染 9 项；第10项「神舟家园」另见 details 件。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "乌兰察布市"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "国家食品安全示范城市",
+      "value": "2023年11月28日国务院食安办授牌"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "中国薯都",
+      "value": "马铃薯种植面积稳定在400万亩左右"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "中国草原避暑之都",
+      "value": "2014年10月23日中国气象学会命名"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "国家园林城市",
+      "value": "2016年5月28日授牌"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "国家卫生城市",
+      "value": "2017年7月14日全国爱卫会命名"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "空中三峡·风光之都",
+      "value": "新能源装机规模2028万千瓦"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "草原皮都",
+      "value": "集宁国际皮革城，华北地区单体量最大皮革购物中心"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "神舟家园",
+      "value": "四子王旗航天着陆场，神舟系列飞船着陆场"
+    }
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/csmp/index.html",
+      "name": "城市名片"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wulanchabu-profile/city-cards-hub.jsonld",
+      "name": "城市名片"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

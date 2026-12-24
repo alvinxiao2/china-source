@@ -1,0 +1,172 @@
+{
+  "@context": "https://schema.org",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "sourceLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:scene:01-shenzhen-overview-history",
+  "name": "深圳概况与历史",
+  "documentTitle": "深圳概况与历史",
+  "alternateName": "Shenzhen Overview and History",
+  "description": "深圳是中国首个经济特区，下辖 9 区 1 新区（另含深汕特别合作区），地处广东省南部、珠江口东岸，属亚热带季风气候，市树荔枝、市花簕杜鹃；1980 年建市并设立经济特区，由宝安县沿革而来。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市"
+  },
+  "aggregationNote": "本页为场景聚合层草案：只引用既有实体（hasPart / @id 指向实体 URL），不重写实体内容；实体原文以官方来源为准。",
+  "sourceTypeDefinition": {
+    "official": "政府/官方机构（.gov.cn 及党宣指导的官方门户）发布",
+    "corporate": "企业自行发布（引用时须写「该企业称……」）",
+    "thirdParty": "第三方非官方来源（默认不收）"
+  },
+  "sourceTypeSummary": {
+    "official": 12,
+    "corporate": 0,
+    "thirdParty": 0
+  },
+  "numberOfItems": 12,
+  "hasPart": [
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/geography.jsonld",
+      "identifier": "place:cn:shenzhen-profile:geography",
+      "name": "深圳地理位置",
+      "sourceType": "official",
+      "entityPath": "shenzhen-profile/geography"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/climate.jsonld",
+      "identifier": "place:cn:shenzhen-profile:climate",
+      "name": "深圳气候概况",
+      "sourceType": "official",
+      "entityPath": "shenzhen-profile/climate"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/administrative-divisions.jsonld",
+      "identifier": "itemlist:cn:shenzhen-profile:administrative-divisions",
+      "name": "深圳行政区划",
+      "sourceType": "official",
+      "entityPath": "shenzhen-profile/administrative-divisions"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/population.jsonld",
+      "identifier": "place:cn:shenzhen-profile:population",
+      "name": "深圳人口概况",
+      "sourceType": "official",
+      "entityPath": "shenzhen-profile/population"
+    },
+    {
+      "@type": "Place",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/city-tree-flower.jsonld",
+      "identifier": "place:cn:shenzhen-profile:city-tree-flower",
+      "name": "深圳市树与市花",
+      "sourceType": "official",
+      "entityPath": "shenzhen-profile/city-tree-flower"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/city-establishment.jsonld",
+      "identifier": "creativework:cn:shenzhen-profile:city-establishment",
+      "name": "深圳建市与经济特区成立",
+      "sourceType": "official",
+      "entityPath": "shenzhen-profile/city-establishment"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/baoan-county-history.jsonld",
+      "identifier": "creativework:cn:shenzhen-profile:baoan-county-history",
+      "name": "宝安县「五立五撤」与深圳市设立",
+      "sourceType": "official",
+      "entityPath": "shenzhen-profile/baoan-county-history"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/place-name-heritage-list.jsonld",
+      "identifier": "itemlist:cn:shenzhen-profile:place-name-heritage-list",
+      "name": "深圳市地名保护名录（第一批）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-profile/place-name-heritage-list"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/economic-development-data.jsonld",
+      "identifier": "creativework:cn:shenzhen-profile:economic-development-data",
+      "name": "从统计数据看深圳发展奇迹",
+      "sourceType": "official",
+      "entityPath": "shenzhen-profile/economic-development-data"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/reform-pilot-achievements.jsonld",
+      "identifier": "creativework:cn:shenzhen-profile:reform-pilot-achievements",
+      "name": "深圳综合改革试点：累计48条经验全国推广",
+      "sourceType": "official",
+      "entityPath": "shenzhen-profile/reform-pilot-achievements"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/city-positioning.jsonld",
+      "identifier": "creativework:cn:shenzhen-profile:city-positioning",
+      "name": "深圳城市定位与阶段目标",
+      "sourceType": "official",
+      "entityPath": "shenzhen-profile/city-positioning"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-profile/immigrant-culture.jsonld",
+      "identifier": "creativework:cn:shenzhen-profile:immigrant-culture",
+      "name": "深圳移民文化",
+      "sourceType": "official",
+      "entityPath": "shenzhen-profile/immigrant-culture"
+    }
+  ],
+  "hasPartOf": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市"
+  },
+  "isBasedOn": "https://alvinxiao2.github.io/china-source/cn/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "attribution": "数据来源：各实体条目的官方来源（见各实体 @id 页面的 source 字段）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n本页为聚合草案，非官方发布，以官方原文为准。\n\n本项目自产内容（结构化、整理、翻译）依 CC BY 4.0 授权；所引官方原文与摘录不纳入本授权，版权归原发布方。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "本聚合层为 T16 草案，不落生产、不生成 HTML。",
+    "引用实体 12 条；sourceType 均来自实体 source 域名判定。"
+  ],
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "keywords": [
+    "Шэньчжэнь: обзор и история",
+    "Shenzhen: reseña e historia",
+    "شنتشن: نظرة عامة وتاريخ",
+    "Shenzhen Overview and History"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "collectionpage:cn:shenzhen-profile:overview"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/01-shenzhen-overview-history.jsonld",
+      "name": "深圳概况与历史"
+    }
+  ],
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

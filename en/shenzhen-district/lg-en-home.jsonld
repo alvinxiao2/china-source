@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:lg-en-home",
+  "name": "Longgang District (English City Portal)",
+  "alternateName": "English portal of the Longgang District Government",
+  "description": "The English-language homepage of the official portal of the Longgang District Government in Shenzhen,serving as an entry point for foreign residents to learn about the district and its services. The navigation bar reads Home / Govt (Government Departments) / News (Latest News) / About Longgang / Investment / Business Environment / Policies / Key Areas / Industries / Travel (Attractions,Shopping,Food.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Longgang District, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "English portal navigation",
+      "value": "Home / Govt / News / About Longgang / Investment / Business Environment / Policies / Key Areas / Industries / Travel / Culture / Services"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Sample news",
+      "value": "Robotics event sparks youth creativity in Longgang (2026-09-16); Longgang's night-school programme fuels lifelong learning (09-15); Shenzhen revamps gateway to ancient Hakka village (10-09); New park-commercial hub debuts in Shenzhen (10-08)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Class-A tertiary hospitals",
+      "value": "7 in total, 4 of which are district-level (first among Shenzhen's districts)"
+    }
+  ],
+  "url": "https://www.lg.gov.cn/english/index.html",
+  "source": "https://www.lg.gov.cn/english/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.lg.gov.cn/english/index.html",
+  "documentTitle": "Longgang Government Online",
+  "documentTitleEn": "Longgang Government Online",
+  "documentIssuers": [
+    "General Office of the Longgang District People's Government, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Longgang District People's Government, Shenzhen (\"Longgang Government Online\" https://www.lg.gov.cn/english/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The navigation, news headlines and the figure \"7 Class-A tertiary hospitals, 4 of which are district-level\" are rendered verbatim from the source page.",
+    "The source page is the English portal homepage of the Longgang District Government."
+  ],
+  "isBasedOn": "https://www.lg.gov.cn/english/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.lg.gov.cn/english/index.html",
+      "name": "Longgang Government Online"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/lg-en-home.jsonld",
+      "name": "Longgang District (English City Portal)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

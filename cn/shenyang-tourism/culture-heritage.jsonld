@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenyang-tourism:culture-heritage",
+  "name": "沈阳文化演出与便民",
+  "alternateName": "Shenyang Cultural Performances and Public Services",
+  "description": "沈阳市政府门户首页报道文化演出与便民服务。沈阳都市圈推出10大冬季游主题线路，沈阳市小剧场联盟成立，串珠成链让“满城有戏”。门户还提供无犯罪记录证明开具指南、殡仪96144小程序及小雪节气养生要点等便民信息。",
+  "text": [
+    "沈阳都市圈推出10大冬季游主题线路 沈阳市小剧场联盟成立 串珠成链让“满城有戏” 沈阳秋菜疏导点的幕后保障账本",
+    "无犯罪记录证明怎么开？沈阳公安这份指南请收好 电子版火化证明上线“沈阳殡仪96144”小程序 小雪节气养生要点：温补脾肾、散寒祛湿、滋阴润燥"
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.shenyang.gov.cn/",
+  "sourceEn": "https://www.shenyang.gov.cn/",
+  "isBasedOn": "https://www.shenyang.gov.cn/",
+  "documentTitle": "沈阳市人民政府网 首页 百姓关注",
+  "documentTitleEn": "Shenyang Municipal Government Portal Home — Public Focus",
+  "documentIssuers": [
+    "沈阳市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：沈阳市人民政府（《沈阳市人民政府网 首页 百姓关注》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.shenyang.gov.cn/",
+      "name": "沈阳市人民政府网 首页 百姓关注"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenyang-tourism/culture-heritage.jsonld",
+      "name": "沈阳文化演出与便民"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

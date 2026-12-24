@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-profile:immigrant-culture",
+  "name": "深圳移民文化",
+  "description": "深圳的移民文化，古而有之。龙岗被誉为“珠三角客家之都”，最早见于清乾隆四十八年（1783）《归善县志》记载神龙从梧桐山腾飞后降落于“龙冈墟”。",
+  "text": [
+    "深圳的移民文化，古而有之。龙岗被誉为“珠三角客家之都”，最早见于清乾隆四十八年（1783）《归善县志》记载神龙从梧桐山腾飞后降落于“龙冈墟”。牛湖、三洲田、对面喊、固戍、湖贝、甲岸、兰水壆、半天云、西湖塘、鹤湖新居、大万世居、龙田世居等地名，充满乡土气息，承载了村民开基立村又不忘先祖故地的深情，是民俗研究的“活化石”。"
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "平均年龄",
+      "value": "32.5岁（第七次全国人口普查）"
+    }
+  ],
+  "datePublished": "2023-10-09",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/mpost_10869208.html",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/mpost_10869208.html",
+  "documentTitle": "首批地名保护名录藏着一部“编年史”",
+  "documentTitleEn": "The First Batch of Protected Place Names Holds a \"Chronicle\"",
+  "documentIssuers": [
+    "深圳特区报"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳特区报（《首批地名保护名录藏着一部“编年史”》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "「平均年龄 32.5 岁」取自第七次全国人口普查；本件源页正文未列该数值（另见 https://www.sz.gov.cn/en_szgov/aboutsz/profile/content/post_12542766.html POPULATION 节）。"
+  ]
+}

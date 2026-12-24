@@ -1,0 +1,176 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:guangxi-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Guangxi (Partial List)",
+  "description": "Massacres committed by the Japanese invading army in Guangxi listed in the article \"Japanese Atrocities in Guangxi, July 1939 - July 1945 (Part 2)\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 6 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Guangxi.",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Daji Cave Massacre, Guilin",
+      "item": {
+        "@type": "Event",
+        "name": "Daji Cave Massacre, Guilin",
+        "startDate": "1944年11月6日",
+        "location": {
+          "@type": "Place",
+          "name": "Daji Cave, Wutang Village, Yanshan Town, Guilin, Guangxi Province"
+        },
+        "description": "On 30 October 1944, as Chinese troops withdrew from Yanshan, more than 300 elderly, women and children of Wutang village took shelter in Daji Cave together with dozens from other villages. At 9 a.m. on 6 November the Matsui unit based at Yanshan Town searched the hills, broke down the cave's wooden door, and — unable to go deep into the dark — piled up villagers' chests, clothing and tobacco at the entrance, doused them with kerosene and set them alight, driving smoke into the cave. In all 206 people were suffocated, 168 from Dongshang village and 48 from neighbouring villages and refugee families.",
+        "casualtiesEn": "熏死206人（垌上村168人，邻村及外地难民48人）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Dayang Village Massacre, Hechi County",
+      "item": {
+        "@type": "Event",
+        "name": "Dayang Village Massacre, Hechi County",
+        "startDate": "1944年11月",
+        "location": {
+          "@type": "Place",
+          "name": "Dayang Village, Hechi County, Guangxi Province"
+        },
+        "description": "In November 1944 Japanese forces entered Hechi county town. Before the town fell they shelled Dayang village; several houses rented by Chinese troops to store grenades were hit and exploded, reducing more than 50 houses to ashes and killing villager Yang Yunqing and others along with more than 100 refugees. Between 28 November and 14 December the village was looted twice more: more than 50 plough oxen were taken and more than 100 houses burned, while the nearby villages of Huaizhu, Lagan, Lajin and Poling suffered at the same time.",
+        "casualtiesEn": "村民及难民百余人被炸死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Xiaoyan Cave Massacre, Yantang Village, Yangshuo",
+      "item": {
+        "@type": "Event",
+        "name": "Xiaoyan Cave Massacre, Yantang Village, Yangshuo",
+        "startDate": "1944年11月4日",
+        "location": {
+          "@type": "Place",
+          "name": "Xiaoyan Cave, Yantang Village, Yangshuo County, Guangxi Province"
+        },
+        "description": "At dusk on 4 November 1944 a dozen Japanese soldiers searching the hills found Xiaoyan Cave, where more than 100 villagers of Yantang had taken shelter. Finding grain, clothing and quilts stored inside, they set them on fire and threw in 20 jin of dried chillies the villagers had brought for cooking, fanning the smoke into the cave with a winnowing machine. Twenty-seven people trapped in dead-end side chambers were suffocated, all of them from Yantang village.",
+        "casualtiesEn": "熏死27人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Yanyan Cave Massacre, Guilin",
+      "item": {
+        "@type": "Event",
+        "name": "Yanyan Cave Massacre, Guilin",
+        "startDate": "1944年11月11日",
+        "location": {
+          "@type": "Place",
+          "name": "Yanyan Cave, Mabujiang Village, outskirts of Guilin, Guangxi Province"
+        },
+        "description": "Japanese troops searched the hills on 7 and 9 November 1944 without entering Yanyan Cave. At noon on the 11th they returned, piled up the villagers' supplies in the outer chamber and set them alight; with a strong early-winter north wind the smoke poured into the inner cave and the fire burned until the 18th. In all 111 people were suffocated — 94 from Mabujiang village, including 9 households wiped out entirely, and 17 from neighbouring villages — leaving only a handful of survivors in the village.",
+        "casualtiesEn": "熏死111人（马埠江村94人，邻村17人）"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Huayan Cave Massacre, Chaoyangzhong Village, Yongfu",
+      "item": {
+        "@type": "Event",
+        "name": "Huayan Cave Massacre, Chaoyangzhong Village, Yongfu",
+        "startDate": "1944年11月21日",
+        "location": {
+          "@type": "Place",
+          "name": "Huayan Cave, Chaoyangzhong Village, Yongfu County, Guangxi Province"
+        },
+        "description": "Yongfu county fell in mid-November 1944. On 21 November more than 80 refugees from around Shoucheng and elsewhere hid in Huayan Cave; passing Japanese foragers heard a child crying, surrounded the cave and fired into it. The refugees withdrew to the inner chamber; the troops occupied the outer one and poured kerosene and cooking oil over the stored grain and cloth, setting it alight so that smoke filled the cave. After the fire died they found 8 young women still barely alive among the bodies and gang-raped them, killing 5. In all 32 people died, including the entire family of 8 of Mo Si, and more than 30000 jin of grain was lost.",
+        "casualtiesEn": "32人惨死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Jizai and Niubi Caves Massacre, Rong'an",
+      "item": {
+        "@type": "Event",
+        "name": "Jizai and Niubi Caves Massacre, Rong'an",
+        "startDate": "1944年11月24日-1944年11月25日",
+        "location": {
+          "@type": "Place",
+          "name": "Jizai and Niubi Caves, Rong'an County, Guangxi Province"
+        },
+        "description": "Japanese forces invaded Rong'an county on 19 November 1944. On 24 November a search party found people sheltering in the Jizai and Niubi caves and attacked both: the lower Niubi cave's weak door gave way, and inside men were beaten and women raped, one young woman surnamed Wu jumping to her death after being assaulted. The next day the troops attacked Jizai Cave; unable to break its strong door, they piled straw, chillies and leaves at the entrance, set them ablaze and fanned the smoke inside. Apart from 4 people who escaped through the smoke, the remaining 24 villagers were suffocated in the cave.",
+        "casualtiesEn": "24名群众被熏死"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-677-138274.html",
+  "datePublished": "2023-11-25",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-677-138274.html",
+  "documentTitle": "日寇暴行：1939年7月—1945年7月日军在广西壮族自治区的暴行（2）",
+  "documentTitleEn": "Japanese Atrocities in Guangxi, July 1939 - July 1945 (Part 2)",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "Taken from part 2 of the Guangxi section of a reprinted atrocity compendium; the 6 entries follow that instalment's subheadings and are not a complete count for the province. Entries in parts 1 and 3 are outside this file.",
+    "The opening passage continues the previous instalment's Zhongshan County Huangzhu Cave case and gives no date, so it is not entered separately.",
+    "Figures are transcribed exactly, with no conversion or summation. Within the Hechi County section only the Dayang village shelling gives a death toll; the other incidents (Meidong, Dongkou, Youdong, Gonghua, Tianqiao Cave, Lilong Pass, No. 5 tunnel) describe killings without a total and are not separate entries.",
+    "The subheading reads “Shengbi Cave” while the body reads “Niubi Cave”; both are reproduced as published."
+  ],
+  "evidence": [
+    {
+      "anchor": "这次大吉岩里一共被熏死206人，其中垌上村168人，邻村及外地难民48人"
+    },
+    {
+      "anchor": "村民杨云青等及难民百余人被炸死"
+    },
+    {
+      "anchor": "被熏死27人，全是岩塘村人"
+    },
+    {
+      "anchor": "洞中一共被熏死111人，其中马埠江村94人，全家死绝的有9户"
+    },
+    {
+      "anchor": "总计共有32人惨死"
+    },
+    {
+      "anchor": "其余24名群众全部被浓烟活活熏死在岩洞里"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Japanese Atrocities in Guangxi, July 1939 - July 1945 (Part 2)\" (2023-11-25)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-677-138274.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-677-138274.html",
+      "name": "日寇暴行：1939年7月—1945年7月日军在广西壮族自治区的暴行（2）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/guangxi-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Guangxi (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

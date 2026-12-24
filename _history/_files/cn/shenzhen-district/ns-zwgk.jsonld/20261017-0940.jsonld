@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:ns-zwgk",
+  "name": "深圳市南山区政务公开",
+  "alternateName": "Government Information Disclosure of Nanshan District, Shenzhen",
+  "description": "深圳市南山区政务公开涵盖政府信息公开、政务“五公开”与重点领域信息公开。区政府领导：区长李小宁（南山区委副书记，区政府区长、党组书记，主持区政府全面工作，负责审计工作，分管区审计局）；副区长黄云、郭晓宁、于红军、李志娜、唐征勋、倪至嘉、杨丹。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市南山区人民政府",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "桃园路2号（区委大楼）",
+      "addressLocality": "深圳市南山区",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "区长",
+      "value": "李小宁（南山区委副书记，区政府区长、党组书记）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "副区长",
+      "value": "黄云、郭晓宁、于红军、李志娜、唐征勋、倪至嘉、杨丹"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖街道",
+      "value": "南头、南山、西丽、沙河、蛇口、招商、粤海、桃源 8 个街道办事处"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "承办单位",
+      "value": "深圳市南山区政务服务和数据管理局"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "网站标识码",
+      "value": "4403050037"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "网络报障",
+      "value": "0755-88168287"
+    }
+  ],
+  "source": "https://www.szns.gov.cn/xxgk/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szns.gov.cn/xxgk/index.html",
+  "documentTitle": "政务公开",
+  "documentTitleEn": "Government Information Disclosure of Nanshan District",
+  "documentIssuers": [
+    "深圳市南山区人民政府办公室",
+    "深圳市南山区政务服务和数据管理局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市南山区人民政府办公室、深圳市南山区政务服务和数据管理局（《政务公开》 https://www.szns.gov.cn/xxgk/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "区政府领导、工作部门、下辖街道办事处与重点领域公开事项取自南山区政府「政务公开」页，逐字转写。"
+  ],
+  "isBasedOn": "https://www.szns.gov.cn/xxgk/index.html",
+  "datePublishedBasis": "not-stated"
+}

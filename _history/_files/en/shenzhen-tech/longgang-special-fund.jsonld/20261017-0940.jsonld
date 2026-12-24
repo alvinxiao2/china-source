@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-tech:longgang-special-fund",
+  "name": "Implementation Rules for the Longgang District Special Fund for Science and Technology Innovation",
+  "description": "The Implementation Rules for the Longgang District Special Fund for Science and Technology Innovation consist of six chapters and 37 articles:Chapter 1 General Provisions (3 articles),Chapter 2 Support Conditions and Standards (22 articles),Chapter 3 Application and Acceptance (4 articles),Chapter 4 Review and Public Notice (2 articles),Chapter 5 Follow-up Supervision (4 articles).",
+  "text": [
+    "Article 2 The funds required by these Rules are allocated from the district special fund for science and technology innovation, subject to overall control, with appropriately increased support for projects in strategic emerging industries and future industries that Longgang District focuses on developing.",
+    "Article 4 Support for national, provincial and municipal innovation platforms: eligible projects receive a reward of 30% of the municipal subsidy amount. Of this, the maximum is RMB 10 million at national level and RMB 3 million at provincial and municipal levels.",
+    "Article 5 Support for district-level key laboratories: newly recognised district-level key laboratories receive a subsidy of RMB 1 million; those rated \"excellent\" and \"good\" in periodic assessment receive RMB 300,000 and RMB 200,000 respectively.",
+    "Article 11 Support for enterprise R&D investment: national high-tech enterprises that have filed the R&D expense super-deduction with the tax authority, had R&D investment above RMB 3 million in the previous year and meet the R&D-to-revenue ratio requirement receive up to RMB 3 million.",
+    "Article 16 Support for innovation space: operators of newly recognised district-level excellent-class and standard-class incubators receive rewards of RMB 200,000 and RMB 100,000 respectively; operators that obtained ministry, provincial or municipal incubator recognition in the previous year receive RMB 2 million, RMB 1 million and RMB 300,000 respectively."
+  ],
+  "source": "https://www.lg.gov.cn/xxgk/zwgk/flfg/bmgfxwj/content/post_12599313.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.lg.gov.cn/xxgk/zwgk/flfg/bmgfxwj/content/post_12599313.html",
+  "documentTitle": "Notice on Issuing the Implementation Rules for the Longgang District Special Fund for Science and Technology Innovation",
+  "documentTitleEn": "Notice on Issuing the Implementation Rules for the Longgang District Special Fund for Science and Technology Innovation",
+  "documentIssuers": [
+    "深圳市龙岗区人民政府"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市龙岗区人民政府 (Notice on Issuing the Implementation Rules for the Longgang District Special Fund for Science and Technology Innovation)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Policy interpretation: https://www.lg.gov.cn/gkmlpt/content/12/12599/post_12599725.html (2026-01-13, index number 114403070075514700/2026-00061).",
+    "Revision background (as stated on the source page): since 2024 the district's special support policies for science and technology innovation have faced new situations and problems in implementation, while the building of a unified national market has accelerated and the fair competition review system has been rolled out across the board. The drafting bases include the Fair Competition Review Regulation, the Guangdong Provincial Measures for the Administration of Provincial Special Fiscal Funds (Revised), the Shenzhen Longgang District Measures for the Administration of District-level Special Fiscal Funds (Revised) and the Shenzhen Longgang District Measures for the Administration of the Special Fund for Science and Technology Innovation.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://www.lg.gov.cn/xxgk/zwgk/flfg/bmgfxwj/content/post_12599313.html",
+  "datePublishedBasis": "not-stated"
+}

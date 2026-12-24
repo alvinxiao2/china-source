@@ -1,0 +1,64 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wuhan-tourism:festivals-events",
+  "name": "Wuhan — Festivals and Events",
+  "alternateName": "武汉节庆与活动",
+  "description": "The 15th Qintai Music Festival ran from 16 October to 13 November, bringing more than 2,000 musicians from 30 countries and regions to Wuhan for over 70 concerts and public music events that served more than 40,000 people. Centred on the Qintai Concert Hall and Qintai Grand Theatre by Moon Lake, the festival extended to landmarks such as the Wuchang riverside, Xian'anfang in Hankou and the ancient Guqin Terrace in Hanyang, with 7 free public music salons.",
+  "text": [
+    "On the evening of 13 November the Qintai Concert Hall and Qintai Grand Theatre by Moon Lake in Wuhan were brightly lit.",
+    "The 15th Qintai Music Festival ran from 16 October to 13 November; more than 2,000 musicians from 30 countries and regions gathered in Wuhan and presented over 70 high-quality concerts and public music events, serving more than 40,000 spectators, residents and visitors.",
+    "The shores of Moon Lake are home to the ancient Guqin Terrace, where the tale of Boya and Ziqi, the quintessential story of understanding music, took place more than 2,000 years ago.",
+    "In recent years Wuhan has continued to build the 'City of Music Lovers' cultural brand, lighting up cultural tourism scenes with concerts and arts events.",
+    "During the festival performances moved beyond the theatres to landmarks such as the Wuchang riverside, Xian'anfang in Hankou and the Guqin Terrace in Hanyang; the Qintai Concert Hall held 7 free public music salons.",
+    "Official data show that for some theatre concerts, visitors from outside the city accounted for half of the audience."
+  ],
+  "datePublished": "2026-11-17",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "translationType": "machine",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://wlj.wuhan.gov.cn/zwgk_27/zwdt/jdxw/202611/t20261117_2881105.shtml",
+  "sourceEn": "http://wlj.wuhan.gov.cn/zwgk_27/zwdt/jdxw/202611/t20261117_2881105.shtml",
+  "isBasedOn": "http://wlj.wuhan.gov.cn/zwgk_27/zwdt/jdxw/202611/t20261117_2881105.shtml",
+  "documentTitle": "新华社：来武汉，遇见一座“爱乐之城”--武汉市文化和旅游局",
+  "documentTitleEn": "Wuhan Festivals and Events — Municipal Government Portal",
+  "documentIssuers": [
+    "武汉市文化和旅游局（来源：新华社）"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：武汉市文化和旅游局（来源：新华社）（《新华社：来武汉，遇见一座“爱乐之城”--武汉市文化和旅游局》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "English text is a machine translation of the official Chinese page; the Chinese original prevails."
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://wlj.wuhan.gov.cn/zwgk_27/zwdt/jdxw/202611/t20261117_2881105.shtml",
+      "name": "新华社：来武汉，遇见一座“爱乐之城”--武汉市文化和旅游局"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wuhan-tourism/festivals-events.jsonld",
+      "name": "Wuhan — Festivals and Events"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

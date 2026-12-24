@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:nanjing-profile:overview",
+  "name": "Nanjing — Profile & Tourism Overview",
+  "description": "Structured overview of Nanjing: city profile, administrative divisions, economy, geography and transport, cultural heritage, scenic spots, festivals, and arrival information.",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.nanjing.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanjing-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:en:nanjing-profile:administrative-divisions",
+      "name": "Nanjing Administrative Divisions",
+      "sourceType": "official",
+      "entityPath": "nanjing-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanjing-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:en:nanjing-profile:city-profile-intro",
+      "name": "Nanjing Overview",
+      "sourceType": "official",
+      "entityPath": "nanjing-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanjing-profile/economy.jsonld",
+      "identifier": "creativework:en:nanjing-profile:economy",
+      "name": "Nanjing Economy",
+      "sourceType": "official",
+      "entityPath": "nanjing-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanjing-profile/geography-transport.jsonld",
+      "identifier": "creativework:en:nanjing-profile:geography-transport",
+      "name": "Nanjing Geography and Transport",
+      "sourceType": "official",
+      "entityPath": "nanjing-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanjing-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:en:nanjing-tourism:culture-heritage",
+      "name": "Nanjing Cultural Heritage",
+      "sourceType": "official",
+      "entityPath": "nanjing-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanjing-tourism/festivals-events.jsonld",
+      "identifier": "creativework:en:nanjing-tourism:festivals-events",
+      "name": "Nanjing Festivals and Events",
+      "sourceType": "official",
+      "entityPath": "nanjing-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanjing-tourism/getting-there.jsonld",
+      "identifier": "creativework:en:nanjing-tourism:getting-there",
+      "name": "Nanjing Transport and Access",
+      "sourceType": "official",
+      "entityPath": "nanjing-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/nanjing-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:en:nanjing-tourism:scenic-representative",
+      "name": "Nanjing Representative Scenic Areas",
+      "sourceType": "official",
+      "entityPath": "nanjing-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

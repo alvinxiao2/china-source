@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-street:liantang",
+  "name": "Liantang Subdistrict Office, Luohu District, Shenzhen",
+  "alternateName": "深圳市罗湖区莲塘街道办事处",
+  "description": "Liantang Subdistrict Office stands at the foot of Wutong Mountain in eastern Luohu District. Its area runs from the western tunnel mouth of Wutong Mountain in the east to the Luofang Road junction in the west,borders Xianhu Botanical Garden to the north and the Shenzhen–Hong Kong boundary Liantang River to the south.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Liantang Subdistrict Office, Luohu District, Shenzhen",
+    "telephone": "0755-25700352",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2/F, Songyuan Building, No. 152 Guowei Road, Liantang, Luohu District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong Province"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "2/F, Songyuan Building, No. 152 Guowei Road, Liantang, Luohu District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Telephone",
+      "value": "0755-25700352"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Complaints",
+      "value": "0755-25703235"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Email",
+      "value": "lh_ltb@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "Mon–Fri 9:00–12:00, 14:00–18:00 (except public holidays)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Bus",
+      "value": "Liantang Subdistrict Office stop: routes 113, 214, 218, 220, 27, 311, 333, 336, 381, 57, B704, K113, N15"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "罗湖区莲塘街道办事处",
+  "documentTitleEn": "Liantang Subdistrict Office, Luohu District",
+  "documentIssuers": [
+    "深圳市罗湖区人民政府办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Data source: 深圳市罗湖区人民政府办公室 (罗湖区莲塘街道办事处, https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; the official original prevails.",
+  "notes": [
+    "Boundaries, address, contact details, working hours and bus guidance are taken verbatim from the official \"Government Agencies > Subdistrict Offices\" page; the page does not state the district area or number of communities, so they are not included."
+  ],
+  "datePublishedBasis": "not-stated"
+}

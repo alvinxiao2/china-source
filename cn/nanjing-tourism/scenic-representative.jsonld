@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:nanjing-tourism:scenic-representative",
+  "name": "南京代表性景区",
+  "alternateName": "Nanjing Representative Scenic Areas",
+  "description": "据南京市政府“风景名胜”页，南京地处宁镇扬丘陵地区，低山缓岗、龙蟠虎踞，万里长江穿城而过，栖霞山、牛首山、幕府山、狮子山、清凉山、鸡笼山环峙城区，秦淮河、玄武湖、莫愁湖星罗棋布。至2025年年底，南京有国家等级旅游景区50家，其中AAAA级及以上景区32家；钟山风景名胜区—中山陵园风景区、夫子庙—秦淮风光带风景名胜区为国家AAAAA级旅游景区。",
+  "text": [
+    "南京地处宁镇扬丘陵地区，低山缓岗、龙蟠虎踞，万里长江穿城而过，栖霞山、牛首山、幕府山、狮子山、清凉山、鸡笼山环峙城区，秦淮河、玄武湖、莫愁湖星罗棋布，造就以山、水、城、林为大格局的奇致景观。",
+    "至2025年年底，南京有国家等级旅游景区50家，其中AAAA级及以上景区32家，钟山风景名胜区—中山陵园风景区、夫子庙—秦淮风光带风景名胜区为国家AAAAA级旅游景区和中国旅游胜地“四十佳”，夫子庙步行街为国家级旅游休闲街区。"
+  ],
+  "datePublished": "2026-09-29",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.nanjing.gov.cn/zgnjsjb/csgk/202609/t20260929_5919779.html",
+  "sourceEn": "https://www.nanjing.gov.cn/zgnjsjb/csgk/202609/t20260929_5919779.html",
+  "isBasedOn": "https://www.nanjing.gov.cn/zgnjsjb/csgk/202609/t20260929_5919779.html",
+  "documentTitle": "风景名胜",
+  "documentTitleEn": "Scenic Spots and Historic Sites (Nanjing Municipal Government)",
+  "documentIssuers": [
+    "南京市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南京市人民政府（《风景名胜》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.nanjing.gov.cn/zgnjsjb/csgk/202609/t20260929_5919779.html",
+      "name": "风景名胜"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/nanjing-tourism/scenic-representative.jsonld",
+      "name": "南京代表性景区"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

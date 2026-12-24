@@ -1,0 +1,102 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-education:degree-application-guide",
+  "name": "Shenzhen Compulsory-Education Primary 1 School Place Application Process and Application Materials",
+  "description": "Shenzhen Municipal Education Bureau \"Key Services > School Place Application\" section. It collects pages for each online school place application stage and the \"Preparing Application Materials\" pages. This list includes only retrievable entries; the source page also lists two links, \"Waiting for a Place\" and \"Freshman Notification and Registration\", both of which could not be retrieved (recorded as-is, not included).",
+  "numberOfItems": 7,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Check the school district of residence",
+      "description": "URL: https://szeb.sz.gov.cn/home/zdyw/xwsq/xyxwsq/content/post_2993963.html."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Online school place application",
+      "description": "URL: https://szeb.sz.gov.cn/home/zdyw/xwsq/xyxwsq/content/post_2993966.html."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Material verification",
+      "description": "URL: https://szeb.sz.gov.cn/home/zdyw/xwsq/xyxwsq/content/post_2994008.html."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Check verification result",
+      "description": "URL: https://szeb.sz.gov.cn/home/zdyw/xwsq/xyxwsq/content/post_2993982.html."
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Check admission result",
+      "description": "URL: https://szeb.sz.gov.cn/home/zdyw/xwsq/xyxwsq/content/post_2993988.html."
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Children with Shenzhen household registration (preparing application materials)",
+      "description": "URL: https://szeb.sz.gov.cn/home/zdyw/xwsq/xyxwsq/xyzbcl/content/post_10301676.html."
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Children of persons with non-Shenzhen household registration (preparing application materials)",
+      "description": "URL: https://szeb.sz.gov.cn/home/zdyw/xwsq/xyxwsq/xyzbcl/content/post_2948385.html. See also the non-shenzhen-children-enrollment-materials entity in this batch."
+    }
+  ],
+  "source": "https://szeb.sz.gov.cn/home/zdyw/xwsq/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://szeb.sz.gov.cn/home/zdyw/xwsq/index.html",
+  "documentTitle": "学位申请（深圳市教育局）",
+  "documentTitleEn": "School Place Application (Shenzhen Municipal Education Bureau)",
+  "documentIssuers": [
+    "深圳市教育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市教育局 (学位申请（深圳市教育局）)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "All reachable .gov.cn endpoints in this direction are **HTTPS** (no http-only found), so no scheme field is set. *.sz.gov.cn uses wildcard DNS (a successful DNS lookup does NOT prove a site exists).",
+    "The source is the \"School Place Application\" section index page; every itemListElement is a page in that section.",
+    "Recorded as-is: the two links listed on the source page, \"Waiting for a Place\" (post_2994018) and \"Freshman Notification and Registration\" (post_2993997), both could not be retrieved and are not included.",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/home/zdyw/xwsq/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://szeb.sz.gov.cn/home/zdyw/xwsq/index.html",
+      "name": "学位申请（深圳市教育局）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-education/degree-application-guide.jsonld",
+      "name": "Shenzhen Compulsory-Education Primary 1 School Place Application Process and Application Materials"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

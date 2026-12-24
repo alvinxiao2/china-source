@@ -1,0 +1,242 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:guangming-health-commission",
+  "name": "深圳市光明区卫生健康局",
+  "description": "深圳市光明区卫生健康局是深圳市光明区政府主管卫生健康的工作部门，负责辖区卫生健康资源配置与规划、深化医药卫生体制改革、重大疾病防治与卫生应急、老年健康与医养结合、公共卫生（职业卫生、放射卫生、环境卫生、学校卫生、公共场所卫生、传染病防治等）监督管理。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市光明区卫生健康局",
+    "telephone": "0755-88211358"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "内设机构",
+      "value": "办公室（工委办公室）、政策法规和卫生应急科、公共卫生科、体制改革和基层健康科、规划信息和财务科、医政和中医科（区红十字会）、家庭发展和妇幼健康科"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系方式（信访）",
+      "value": "0755-88211358"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公室",
+      "value": "0755-88212720"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "卫生监督投诉热线",
+      "value": "0755-81733385"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "扫黑除恶举报热线",
+      "value": "0755-88211764"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "卫生执法投诉热线",
+      "value": "0755-88211940"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "领导班子",
+      "value": "谢宇航（党组书记、局长）、王铁强（党组成员、副局长）、罗珍胄（党组成员、副局长）、程才（党组成员、副局长）、张殿萍（二级调研员）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公地址",
+      "value": "查不到（源页未载）"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/index",
+  "source": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12132/post_12132567.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12132/post_12132567.html",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市光明区卫生健康局（《光明区卫生健康局领导及机构设置》 https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12132/post_12132567.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "光明区医师、护士执业证书核发事项审批结果的公告",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12994/post_12994265.html",
+      "datePublished": "2026-09-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "深圳理工大学总医院2026年1月公开选聘事业单位工作人员拟聘人员公示（第一批）",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12991/post_12991636.html",
+      "datePublished": "2026-09-20"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "光明区卫生健康局关于托育机构深圳市牧思宝贝托育有限公司潤曜府分公司备案信息的公示",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12989/post_12989395.html",
+      "datePublished": "2026-09-18"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "行政执法证遗失公告",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12985/post_12985042.html",
+      "datePublished": "2026-09-17"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "光明区医疗机构执业许可及医师、护士执业证书核发事项审批结果的公告",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12985/post_12985074.html",
+      "datePublished": "2026-09-17"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "深圳市光明区卫生健康局关于2026年广东省中医医术确有专长人员医师资格考核报名审核通过人员名单的公示",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12981/post_12981755.html",
+      "datePublished": "2026-09-15"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "关于2026年第三季度用户水龙头水质监测结果的通告",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12981/post_12981947.html",
+      "datePublished": "2026-09-15"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "光明区卫生健康局关于托育机构深圳市牧思宝贝托育有限公司御棠上府分公司备案信息的公示",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12980/post_12980295.html",
+      "datePublished": "2026-09-14"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "光明区医疗机构执业许可及医师、护士执业证书核发事项审批结果的公告",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12975/post_12975241.html",
+      "datePublished": "2026-09-10"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "深圳理工大学总医院2026年9月公开选聘事业单位工作人员公告",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12975/post_12975698.html",
+      "datePublished": "2026-09-10"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "关于开展光明区全民全生命周期健康管理计划健康大讲堂（第九十五期）活动的通知",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12973/post_12973405.html",
+      "datePublished": "2026-09-09"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "深圳理工大学总医院2026年住院医师和全科医师一次性生活补助人员名单公示",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12967/post_12967651.html",
+      "datePublished": "2026-09-04"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "光明区医师、护士执业证书核发事项审批结果的公告",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12965/post_12965043.html",
+      "datePublished": "2026-09-03"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "关于开展光明区全民全生命周期健康管理计划健康大讲堂（第九十四期）活动的通知",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12965/post_12965271.html",
+      "datePublished": "2026-09-03"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "光明区卫生健康局关于深圳理工大学总医院托育中心备案信息的公示",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12962/post_12962669.html",
+      "datePublished": "2026-09-01"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "光明区卫生健康局关于托育机构深圳宝田托育有限公司润珑苑园分公司备案信息的公示",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12960/post_12960538.html",
+      "datePublished": "2026-08-31"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "光明区医疗机构执业许可及医师、护士执业证书核发事项审批结果的公告",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12955/post_12955992.html",
+      "datePublished": "2026-08-27"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "关于开展光明区全民全生命周期健康管理计划健康大讲堂（第九十三期）活动的通知",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12956/post_12956387.html",
+      "datePublished": "2026-08-27"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "光明区卫生健康局关于托育机构深业托育（深圳）有限公司安居瑾华庭分公司备案信息的公示",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12944/post_12944401.html",
+      "datePublished": "2026-08-20"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "光明区医师、护士执业证书核发事项审批结果的公告",
+      "url": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12941/post_12941928.html",
+      "datePublished": "2026-08-19"
+    }
+  ],
+  "notes": [
+    "机构职责、内设机构与领导班子取自该局官网机构职责（含机构设置、机构领导）页，逐字转写；联系方式取自该局官网机构信息页。",
+    "办公地址：查不到（源页未载）。"
+  ],
+  "alternateName": "Health Commission of Guangming District, Shenzhen",
+  "documentTitle": "光明区卫生健康局领导及机构设置",
+  "documentTitleEn": "Leadership and Internal Units of the Health Commission of Guangming District",
+  "isBasedOn": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12132/post_12132567.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szgm.gov.cn/gmwsjs/gkmlpt/content/12/12132/post_12132567.html",
+      "name": "光明区卫生健康局领导及机构设置"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/guangming-health-commission.jsonld",
+      "name": "深圳市光明区卫生健康局"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

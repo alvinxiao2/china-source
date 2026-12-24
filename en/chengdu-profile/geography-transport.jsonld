@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:chengdu-profile:geography-transport",
+  "name": "Geography and Transport",
+  "alternateName": "地理与交通",
+  "description": "Taking the hosting of the World University Games as an opportunity, Chengdu is accelerating the building of a comprehensive, multi-dimensional transport network and is moving from an inland hinterland to the forefront of opening up. Tianfu International Airport has been completed and put into operation, making Chengdu the third city in mainland China to have two international airports. Chengdu has opened 131 international (regional) routes, and the high-speed railway and expressway corridors entering and leaving Sichuan have reached 42. Sichuan has been approved to establish 23 consular institutions, and Chengdu has become the third city for consulates after Shanghai and Guangzhou, having established economic and trade ties with more than 220 countries (regions), with more than 5,300 foreign-invested enterprises in Sichuan and 377 Fortune 500 companies.",
+  "text": [
+    "In particular, taking the hosting of these World University Games as an opportunity, we are accelerating the building of a comprehensive, multi-dimensional transport network and are moving from an inland hinterland to the forefront of opening up.",
+    "We have completed and put into operation Tianfu International Airport, and Chengdu has become the third city in mainland China to have two international airports.",
+    "We have opened 131 international (regional) routes, and the high-speed railway and expressway corridors entering and leaving Sichuan have reached 42.",
+    "Sichuan has been approved to establish 23 consular institutions, Chengdu has become the third city for consulates after Shanghai and Guangzhou, we have established economic and trade ties with more than 220 countries (regions), there are more than 5,300 foreign-invested enterprises in Sichuan, and 377 Fortune 500 companies."
+  ],
+  "datePublished": "2023-04-19",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.gov.cn/lianbo/2023-04/19/content_5752260.htm",
+  "sourceEn": "https://www.gov.cn/lianbo/2023-04/19/content_5752260.htm",
+  "isBasedOn": "https://www.gov.cn/lianbo/2023-04/19/content_5752260.htm",
+  "documentTitle": "国务院新闻办就成都大运会筹办情况举行发布会__中国政府网",
+  "documentTitleEn": "State Council Information Office Holds Press Conference on Preparations for the Chengdu World University Games — Chinese Government Website",
+  "documentIssuers": [
+    "国务院新闻办公室"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：国务院新闻办公室（《国务院新闻办就成都大运会筹办情况举行发布会__中国政府网》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.gov.cn/lianbo/2023-04/19/content_5752260.htm",
+      "name": "国务院新闻办就成都大运会筹办情况举行发布会__中国政府网"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/chengdu-profile/geography-transport.jsonld",
+      "name": "Geography and Transport"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

@@ -1,0 +1,202 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:hubei-massacres-list",
+  "name": "侵华日军在湖北制造的惨案名录（部分）",
+  "description": "抗日战争纪念网《日寇暴行录:1937年9月-1945年4月日军在湖北省的暴行(8)》一文所列日军在湖北制造的惨案，按该文小标题逐案收录，共 7 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是湖北全省的完整统计。",
+  "numberOfItems": 7,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "咸宁大屋万村惨案",
+      "item": {
+        "@type": "Event",
+        "name": "咸宁大屋万村惨案",
+        "startDate": "1939年5月7日",
+        "location": {
+          "@type": "Place",
+          "name": "咸宁大屋万、畈背万等9个万姓村庄"
+        },
+        "description": "1939年5月7日拂晓，日军天谷师团从咸宁官埠、马桥和大冶金牛出发，包围大屋万村一带9个万姓村庄报复前一日遭伏击之愤。大万村44人被集中在村东桅杆场机枪射杀后焚尸，畈背万6户29人除1人外出幸免外均被狼狗撕咬后烧死，山老万村32人被分批杀死。9个村庄共杀死108人，烧毁房屋820余间，有两个村的人被杀绝。",
+        "casualties": "杀死108人，烧毁房屋820余间，两个村被杀绝"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "通山城关惨案",
+      "item": {
+        "@type": "Event",
+        "name": "通山城关惨案",
+        "startDate": "1939年5月22日",
+        "location": {
+          "@type": "Place",
+          "name": "通山县城"
+        },
+        "description": "1939年5月22日，十来个日军闯入通山县城到处捉人。未及逃走的老弱病残、妇女和婴儿40余人被抓至东门外唐家地哈蟆塘崖地，被刺刀乱戳后推入河中，仅几人未丧命；日军又窜入多宝寺杀死慈善会程慈屏等3位出家人。当日下午日军满城搜捕，抓住管坤榜等36人，捆成一串押至山背管家村，先当场残杀3人，其余各刺一刀后堆入门板柴草中浇煤油焚烧。这次日军在通山县城共残杀70余人。",
+        "casualties": "共残杀70余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "咸宁中田畈惨案",
+      "item": {
+        "@type": "Event",
+        "name": "咸宁中田畈惨案",
+        "startDate": "1939年5月24日",
+        "location": {
+          "@type": "Place",
+          "name": "咸宁县中田畈村"
+        },
+        "description": "1939年5月24日，汉奸维持会长钱朗卿向驻马桥日军密报中田畈有中共游击队，日军40余人乘車至柏墩跑步冲进村中，开枪打死田间多人，又对被抓住的村民施以火烧、刀砍、石滚碾、木桶罩压焚烧等酷刑，将另外50人捆至禾场四周堆家具农具后点火烧死。此次惨案日军共杀死村民72人，18户被杀绝，195间房屋被烧毁。",
+        "casualties": "杀死村民72人，18户被杀绝，195间房屋被烧毁"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "崇阳白霓区后溪惨案",
+      "item": {
+        "@type": "Event",
+        "name": "崇阳白霓区后溪惨案",
+        "startDate": "1939年5月24日-1939年5月28日",
+        "location": {
+          "@type": "Place",
+          "name": "崇阳县白霓区后溪一带"
+        },
+        "description": "1939年5月24日，后溪村民打死3名前来奸掠的日军。次日拂晓日军大队开到索尸，第四日起一连三天见人就杀、见屋就烧。5月28日清晨，日军将搜捕到的青壮年32人押至三八冲跪地屠杀，除1人未死外31人全部遇难。后溪一带被杀害的青壮年男丁共计73人，其中3家被杀绝，外地路过后溪遭屠杀者17人，被烧毁房屋达687间。",
+        "casualties": "青壮年男丁共73人被杀，其中31人于5月28日遇难；过路者17人被杀；烧毁房屋687间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "随县城关惨案",
+      "item": {
+        "@type": "Event",
+        "name": "随县城关惨案",
+        "startDate": "1939年5月底",
+        "location": {
+          "@type": "Place",
+          "name": "随县城关"
+        },
+        "description": "1939年5月底某日正值城关赶集，日军18架飞机飞临城关俯冲扫射并投炸弹、燃烧弹100余枚，另有日机9架投弹四五十枚，多落于青城内和大十字街附近。何宝富家九间三层楼房被一弹炸毁，周围炸死30余人；城隍庙附近炸死炸伤30余人；大十字街口两个山货行内躲藏者被炸死300余人。抗战胜利后调查，此次轰炸死亡近800人。",
+        "casualties": "死亡近800人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "黄陂沈家田湾惨案",
+      "item": {
+        "@type": "Event",
+        "name": "黄陂沈家田湾惨案",
+        "startDate": "1939年6月16日",
+        "location": {
+          "@type": "Place",
+          "name": "黄陂县沈家田湾"
+        },
+        "description": "1939年6月16日上午，3名日军闯进沈家田湾掳掠财物妇女，游击队员吴厚才搏斗中被刺死，村民打死打伤日军各一名。日军当夜进村纵火，将全村化为火海，并从附近湾子抓来4名农民抬运死伤日兵，随后将这4人全部杀害。翌日清晨，避居附近的13名农民摸进村里被日军抓获，绑在板凳上用枪托猛打、刺刀乱戳后逐个杀害；一名外地农民路过也被捉去杀掉。",
+        "casualties": "4名农民被杀；13名农民被逐个杀害；1名过路农民被杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "黄陂王家河惨案",
+      "item": {
+        "@type": "Event",
+        "name": "黄陂王家河惨案",
+        "startDate": "1939年7月19日",
+        "location": {
+          "@type": "Place",
+          "name": "黄陂县王家河镇"
+        },
+        "description": "1939年7月18日深夜，日军门协中队长纠集700余兵力分3路袭击王家河。19日晨三路合围，在要道布岗搜捕：19岁青年被系于马尾拖死，产妇熊清英被刺死，王家大湾26栋房屋被焚，镇内枪杀商贩及行商20多人，并施放毒瓦斯弹。下午2时起将抓获群众分批捆绑跪地，由日兵举刀劈杀、机枪扫射，屠杀历时5小时；仅石丘及道士刘塘边等处就集中屠杀480余人。",
+        "casualties": "仅石丘及道士刘塘边等处即集中屠杀480余人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-675-146442.html",
+  "datePublished": "2025-06-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-675-146442.html",
+  "documentTitle": "日寇暴行录:1937年9月-1945年4月日军在湖北省的暴行(8)",
+  "documentTitleEn": "Record of Japanese Atrocities: Japanese Atrocities in Hubei Province, September 1937 - April 1945 (Part 8)",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本篇为《侵华日军暴行总录》湖北部分之八，仅采用本页一文，未跨源拼接。",
+    "“日军在襄阳纵火烧房的暴行”一节只记烧房与“1000多人无家可归”，无死难数字，按硬约束不立条。",
+    "黄陂沈家田湾一节源文未给合计死难数，本表按源文分别记“4名农民”“13名农民”与1名过路农民，未自行合计。",
+    "咸宁大屋万村条中“大万村44人”“畈背万6户29人”“山老万村32人”系分村数字，源文合计为9个村庄杀死108人，本表照录合计口径，未另相加。",
+    "随县城关条源文为“死亡近800人”，属调查估计数，照原文串写。"
+  ],
+  "evidence": [
+    {
+      "anchor": "日军在大屋万、畈背万、山老万、张铺万、月亮万、下脚万、钱铺万、旺稼万、万家山9个村庄共杀死108人，烧毁房屋820余间。"
+    },
+    {
+      "anchor": "这次日军在通山县城共残杀 70余人。"
+    },
+    {
+      "anchor": "此次惨案，日军共杀死村民72人，18户被杀绝，195间房屋被烧毁。"
+    },
+    {
+      "anchor": "杀人最多的一天是5月28日那天清晨，日军大队人马窜到后溪，将搜捕到的青壮年32人，全部押到三八冲，用刀枪通着他们统统跪在地上，然后一个个进行屠杀。日军给每个被杀者首先当头一棍，打得头昏脑胀，接着就是一刀，身首分家。这32人除一人未死外，其他31人，全部遇难。"
+    },
+    {
+      "anchor": "经过这场灾难，后溪一带被日军杀害的青壮年男丁共计73人，其中，有尧少侯、尧大毛、尧志坚等3家被杀绝，外地路过后溪而遭到屠杀的有17人。被烧毁的房屋达687间。"
+    },
+    {
+      "anchor": "抗日战争胜利后，有关部门曾对这次日机的轰炸作过调查，死亡近800人。"
+    },
+    {
+      "anchor": "日军另外从附近湾子抓到4个无辜的农民，强迫他们将一死一伤的日本兵抬回据点。而后将这4个农民全部杀害。"
+    },
+    {
+      "anchor": "翌日清晨，避居在附近湾中的13个农民趁早上大雾笼罩之际，悄悄地摸进村里。他们一进去就被日军抓获。日军用刺刀逼着把他们赶到村后的一块空地上，一个个绑在板凳上用枪托猛打，用刺刀乱刺乱戳。然后逐个杀害。"
+    },
+    {
+      "anchor": "仅石丘及道士刘塘边等处就集中屠杀了480余人。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《日寇暴行录:1937年9月-1945年4月日军在湖北省的暴行(8)》（2025-06-13）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-675-146442.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-675-146442.html",
+      "name": "日寇暴行录:1937年9月-1945年4月日军在湖北省的暴行(8)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/hubei-massacres-list.jsonld",
+      "name": "侵华日军在湖北制造的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

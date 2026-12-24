@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:dpq-xxgk",
+  "name": "Government Information Disclosure of Dapeng New District, Shenzhen",
+  "alternateName": "政府信息公开目录-大鹏新区政府在线",
+  "description": "The system and entry point for government information disclosure of Dapeng New District,Shenzhen. Under the Regulations of the People's Republic of China on Open Government Information (State Council Decree No. 711),the \"Guide to Government Information Disclosure of Dapeng New District,Shenzhen\" (revised in 2025,issued on July 18,2025) has been formulated.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "General Office of Dapeng New District, Shenzhen",
+    "telephone": "0755-12345"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Disclosing body",
+      "value": "General Office of Dapeng New District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Legal basis",
+      "value": "Regulations of the PRC on Open Government Information (State Council Decree No. 711)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Disclosure guide",
+      "value": "revised in 2025, issued on July 18, 2025"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Disclosure platform",
+      "value": "https://www.dpxq.gov.cn/gkmlpt/guide"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Government service hotline",
+      "value": "0755-12345"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Catalogue categories",
+      "value": "26 categories (Leaders, Organisational Structure, Government Developments, Departmental Updates, Notices, Government Gazettes, Government Documents, Policies and Regulations, Policy Interpretations, Execution Disclosure, Personnel Information, Funding Information, Audit Reports, Government Procurement, Statistical Data, Administrative Charges, Planning, Emergency Management, Major Projects, Executive Meetings, Government Work Reports, Rule-of-Law Government Work Reports, Replies to People's Congress Suggestions, Replies to CPPCC Proposals, Website Work Annual Reports, Archived Historical Documents)"
+    }
+  ],
+  "url": "https://www.dpxq.gov.cn/xxgk/xxgk/index.html",
+  "source": "https://www.dpxq.gov.cn/xxgk/xxgk/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.dpxq.gov.cn/xxgk/xxgk/index.html",
+  "documentTitle": "政府信息公开目录-大鹏新区政府在线",
+  "documentTitleEn": "Government Information Disclosure Directory - Dapeng New District Government Online",
+  "documentIssuers": [
+    "General Office of the Dapeng New District, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the Dapeng New District, Shenzhen (\"Government Information Disclosure Directory - Dapeng New District Government Online\", https://www.dpxq.gov.cn/xxgk/xxgk/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official text.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（无官方英文版）",
+    "Disclosing body, legal basis, guide revision date, platform URL and the 26 catalogue categories are rendered verbatim from the official \"Government Information Disclosure Directory\" page."
+  ],
+  "isBasedOn": "https://www.dpxq.gov.cn/xxgk/xxgk/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.dpxq.gov.cn/xxgk/xxgk/index.html",
+      "name": "政府信息公开目录-大鹏新区政府在线"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/dpq-xxgk.jsonld",
+      "name": "Government Information Disclosure of Dapeng New District, Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

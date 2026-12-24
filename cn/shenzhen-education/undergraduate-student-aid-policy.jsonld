@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-education:undergraduate-student-aid-policy",
+  "name": "本专科生教育阶段资助政策（国家资助部分）",
+  "description": "国家在高等教育本专科阶段建立起国家奖学金、国家励志奖学金、国家助学金、国家助学贷款等多种形式有机结合的高校学生资助政策体系。要点：本专科生国家奖学金每生每年 8000 元（每年奖励 6 万名）；国家励志奖学金每生每年 5000 元；",
+  "text": [
+    "国家在高等教育本专科阶段建立起国家奖学金、国家励志奖学金、国家助学金、国家助学贷款等多种形式有机结合的高校学生资助政策体系。（原文逐字）",
+    "1. 本专科生国家奖学金：奖励纳入全国招生计划内的特别优秀的全日制本专科（含高职、第二学士学位）在校生，每年奖励 6 万名，每生每年 8000 元，颁发国家统一印制的荣誉证书。",
+    "2. 本专科生国家励志奖学金：奖励纳入全国招生计划内的品学兼优的家庭经济困难全日制本专科（含高职、第二学士学位）在校生，每生每年 5000 元。",
+    "3. 本专科生国家助学金：资助纳入全国招生计划内的家庭经济困难全日制本专科生（含预科、高职、第二学士学位学生，不含退役士兵学生），平均资助标准为每生每年 3300 元，具体标准由高校在每生每年 2000—4500 元范围内自主确定，可以分为 2—3 档。全日制在校退役士兵学生全部享受本专科生国家助学金，资助标准为每生每年 3300 元。",
+    "4. 国家助学贷款：由政府主导，金融机构向高校家庭经济困难学生提供的信用贷款，优先用于支付在校期间学费和住宿费，超出部分可用于弥补日常生活费，每人每年最高不超过 16000 元，在校期间利息由国家承担。助学贷款期限为学制加 15 年，最长不超过 22 年。助学贷款利率按照同期同档次贷款市场报价利率（LPR）减 60 个基点执行。分为生源地信用助学贷款和校园地国家助学贷款；借款学生同一学年内不能同时申请两者。",
+    "5. 服兵役高等学校学生国家教育资助：对应征入伍服义务兵役、招收为军士（原士官）的高校学生，入伍时对其在校期间缴纳的学费实行一次性补偿或用于学费的国家助学贷款实行代偿；对退役后复学或入学的实行学费减免。学费补偿、国家助学贷款代偿以及学费减免的标准，每生每年最高不超过 16000 元。",
+    "6. 基层就业学费补偿贷款代偿：中央高校应届毕业生，自愿到中西部地区、艰苦边远地区和老工业基地县以下（不含县级）基层单位就业、服务期在 3 年以上（含 3 年）的，补偿学费或代偿用于学费的国家助学贷款，每生每年不超过 16000 元。地方高校毕业生学费补偿贷款代偿由各地参照中央政策制定执行。"
+  ],
+  "source": "https://szeb.sz.gov.cn/home/jyfw/fwxsjz/jyjz/zkzcwj/content/post_11567545.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://szeb.sz.gov.cn/home/jyfw/fwxsjz/jyjz/zkzcwj/content/post_11567545.html",
+  "documentTitle": "本专科生教育阶段资助政策（深圳市教育局）",
+  "documentTitleEn": "Financial Aid Policies for the Undergraduate and Junior College Education Stage (Shenzhen Municipal Education Bureau)",
+  "documentIssuers": [
+    "深圳市教育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市教育局（《本专科生教育阶段资助政策（深圳市教育局）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "国家助学贷款等多种形式有机结合的高校学生资助政策体系",
+      "anchor": "国家助学贷款等多种形式有机结合的高校学生资助政策体系"
+    }
+  ],
+  "notes": [
+    "本方向涉及的 .gov.cn 站点均可通过 HTTPS 访问。*.sz.gov.cn 为**泛解析**（DNS 解析成功不代表站点存在）。",
+    "源页栏目「教育服务 > 服务学生（家长）> 学生资助 > 政策文件」；来源 深圳市教育局。",
+    "该件为国家资助政策（全国适用），经深圳市教育局网站发布；本批收录其「本专科生教育阶段资助政策」全文要点。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/home/jyfw/fwxsjz/jyjz/zkzcwj/content/post_11567545.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://szeb.sz.gov.cn/home/jyfw/fwxsjz/jyjz/zkzcwj/content/post_11567545.html",
+      "name": "本专科生教育阶段资助政策（深圳市教育局）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-education/undergraduate-student-aid-policy.jsonld",
+      "name": "本专科生教育阶段资助政策（国家资助部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

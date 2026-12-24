@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-education:student-aid-qa-knowledge-base",
+  "name": "深圳市学生资助政策——业务知识库问答（选录）",
+  "description": "深圳市教育局「业务知识库 > 服务学生（家长）> 深圳市学生资助政策」专栏，按月列出资助政策问答（第 1 页共 21 条），涉及国家助学贷款、服兵役国家教育资助、学费补偿贷款代偿、免学费政策等。本清单为选录，仅收录可取回的条目。",
+  "numberOfItems": 6,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "什么是国家助学贷款？",
+      "description": "URL：https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxsjz/szsxszzzc/content/post_11961703.html。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "哪些学生可以申请国家助学贷款？",
+      "description": "URL：https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxsjz/szsxszzzc/content/post_11998993.html。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "国家助学贷款的用途是什么？",
+      "description": "URL：https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxsjz/szsxszzzc/content/post_12065910.html。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "哪些服兵役高校学生可以享受资助？可以享受什么样的资助？",
+      "description": "URL：https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxsjz/szsxszzzc/content/post_12481718.html。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "研究生「三助」如何设定？",
+      "description": "URL：https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxsjz/szsxszzzc/content/post_12423466.html。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "学校给我免除了在校期间学费，我还能享受国家资助政策吗？",
+      "description": "URL：https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxsjz/szsxszzzc/content/post_12581342.html。"
+    }
+  ],
+  "source": "https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxsjz/szsxszzzc/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxsjz/szsxszzzc/index.html",
+  "documentTitle": "深圳市学生资助政策（业务知识库·深圳市教育局）",
+  "documentTitleEn": "Shenzhen Student Financial Aid Policies (Business Knowledge Base - Shenzhen Municipal Education Bureau)",
+  "documentIssuers": [
+    "深圳市教育局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市教育局（《深圳市学生资助政策（业务知识库·深圳市教育局）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "本方向实测可达的 .gov.cn 落点均为 **HTTPS**（未发现 http-only），故本批不设 scheme 字段。*.sz.gov.cn 为**泛解析**（DNS 解析成功 ≠ 站点存在）。",
+    "source 为专栏索引页；itemListElement 各条均为该专栏内页面。",
+    "本清单为选录（源页第 1 页共 21 条，分页第 2—4 页未逐条实测）。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxsjz/szsxszzzc/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://szeb.sz.gov.cn/home/gzcy/ywzsk/fwxsjz/szsxszzzc/index.html",
+      "name": "深圳市学生资助政策（业务知识库·深圳市教育局）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-education/student-aid-qa-knowledge-base.jsonld",
+      "name": "深圳市学生资助政策——业务知识库问答（选录）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

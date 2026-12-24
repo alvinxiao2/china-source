@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:haikou-tourism:festivals-events",
+  "name": "Haikou — Festivals and Events",
+  "alternateName": "海口节庆与活动",
+  "description": "Haikou's major traditional folk events include the Lantern Festival lantern fair, the Flower Exchange Festival, dragon and lion dances and the Junpo Festival commemorating Lady Xian; major festivals include the Carnival and the Wanchun Fair. The Flower Exchange Festival derives from the incense-exchange custom of Fucheng in Qiongshan District and switched to flowers in 1984. The Hainan Island Carnival has been held every year since the first edition in November 2000 and was renamed the Hainan International Tourism Island Carnival in 2015. The Wanchun Fair has been held at Wanlv Park every Spring Festival since 2006.",
+  "text": [
+    "In recent years folk festivals have become a highlight of Haikou, drawing visitors to watch and take part and further integrating culture with tourism.",
+    "Haikou's major traditional folk events include the Lantern Festival lantern fair, the Flower Exchange Festival, dragon and lion dances and the Junpo Festival commemorating Lady Xian; major festivals include the Carnival and the Wanchun Fair.",
+    "The Lantern Festival Flower Exchange Festival, formerly the incense-exchange festival, was originally a traditional event in Fucheng, Qiongshan District.",
+    "Every Lantern Festival large crowds go to Fucheng for the incense-exchange festival.",
+    "In 1984 the folk incense-exchange custom was changed to flower exchange, which gradually became a main Lantern Festival activity and a new custom for young people pursuing love.",
+    "From 25 February to 3 March 2023 the 22nd Haikou Lady Xian Cultural Festival was held.",
+    "In November 2000 Hainan Province held the first China Hainan Island Carnival in Haikou, lasting one month.",
+    "From 2015 the China Hainan Island Carnival was renamed the Hainan International Tourism Island Carnival.",
+    "In 2023 the 24th Hainan International Tourism Island Carnival ran from 1 to 31 December with Haikou as the main venue and 12 supporting activities.",
+    "The Wanchun Fair began on 29 January 2006 as a Spring Festival mass cultural programme and has been held at Wanlv Park every Spring Festival since."
+  ],
+  "datePublished": "2025-05-20",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "translationType": "machine",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.haikou.gov.cn/sq/hkgk/wzmj/202203/t690889.shtml",
+  "sourceEn": "https://www.haikou.gov.cn/sq/hkgk/wzmj/202203/t690889.shtml",
+  "isBasedOn": "https://www.haikou.gov.cn/sq/hkgk/wzmj/202203/t690889.shtml",
+  "documentTitle": "节庆_海口市人民政府",
+  "documentTitleEn": "Haikou Festivals and Events — Municipal Government Portal",
+  "documentIssuers": [
+    "海口市人民政府（来源：《海口年鉴2024》）"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：海口市人民政府（来源：《海口年鉴2024》）（《节庆_海口市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "English text is a machine translation of the official Chinese page; the Chinese original prevails."
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.haikou.gov.cn/sq/hkgk/wzmj/202203/t690889.shtml",
+      "name": "节庆_海口市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/haikou-tourism/festivals-events.jsonld",
+      "name": "Haikou — Festivals and Events"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

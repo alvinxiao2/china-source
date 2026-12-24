@@ -1,0 +1,210 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:apec:drone-flight-compliance",
+  "name": "APEC 2026 深圳媒体航拍合规决策指南",
+  "alternateName": "APEC 2026 Shenzhen Media Aerial Photography Compliance Guide",
+  "description": "面向 APEC 注册媒体记者的无人机航拍合规决策树，覆盖机型分类、飞手证件、外国飞手资质、设备入境、飞行区域、APEC 临时管控。",
+  "validUntil": "2026-11-23T24:00:00+08:00",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "name": "第一步：确认飞手身份与设备来源",
+      "text": "判断飞手是中国籍还是外籍、设备是境内携带还是境外携带。若飞手为外籍且设备为境外携带，进入“外国媒体专用路径”；若为中国籍或使用境内设备，进入“常规路径”。",
+      "evidence": [
+        {
+          "@type": "PropertyValue",
+          "name": "整理者综合（无原文锚点）",
+          "value": "第 1 步「飞手身份/设备来源 → 外国媒体专用路径 vs 常规路径」的分流为本件（中国信源）综合编排，官方文件无对应单句。"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "name": "第二步：确认机型",
+      "text": "无人机按性能分为微型、轻型、小型、中型、大型五类。微型：空机重量<0.25kg，真高≤50m；轻型：空机重量≤4kg 且最大起飞重量≤7kg；小型：空机重量≤15kg 或最大起飞重量≤25kg；中型：最大起飞重量 25–150kg；大型：最大起飞重量>150kg。（依据《无人驾驶航空器飞行管理暂行条例》）",
+      "evidence": [
+        {
+          "@type": "PropertyValue",
+          "name": "《无人驾驶航空器飞行管理暂行条例》第二条（zh 原文）",
+          "value": "无人驾驶航空器按照性能指标分为微型、轻型、小型、中型和大型。",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "《无人驾驶航空器飞行管理暂行条例》（国务院令第761号）第六十二条（zh 原文）",
+          "value": "（二）微型无人驾驶航空器，是指空机重量小于0.25千克，最大飞行真高不超过50米，最大平飞速度不超过40千米/小时，无线电发射设备符合微功率短距离技术要求，全程可以随时人工介入操控的无人驾驶航空器。（三）轻型无人驾驶航空器，是指空机重量不超过4千克且最大起飞重量不超过7千克……但不包括微型无人驾驶航空器。（四）小型无人驾驶航空器，是指空机重量不超过15千克且最大起飞重量不超过25千克……但不包括微型、轻型无人驾驶航空器。（五）中型无人驾驶航空器，是指最大起飞重量不超过150千克的无人驾驶航空器……（六）大型无人驾驶航空器，是指最大起飞重量超过150千克的无人驾驶航空器。",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "name": "第三步：确认飞手证件与资质（含外国飞手）",
+      "text": "微型：无需持证，需实名登记；轻型娱乐飞行：需 UOM 线上理论合格证；轻型商用或小型及以上：必须持 CAAC 操控员执照；管制空域飞行：无论机型均需提前申请获批；夜间飞行：需特批并加装避障灯。持境外执照者需按 CCAR-92 办理资质确认，具体路径以民航局官方答复为准。（依据《无人驾驶航空器飞行管理暂行条例》、《民用无人驾驶航空器运行安全管理规则》第 92 部）",
+      "evidence": [
+        {
+          "@type": "PropertyValue",
+          "name": "《无人驾驶航空器飞行管理暂行条例》第十六条（zh 原文）",
+          "value": "操控小型、中型、大型民用无人驾驶航空器飞行的人员应当具备下列条件，并向国务院民用航空主管部门申请取得相应民用无人驾驶航空器操控员（以下简称操控员）执照……",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "《无人驾驶航空器飞行管理暂行条例》第十七条（zh 原文）",
+          "value": "操控微型、轻型民用无人驾驶航空器飞行的人员，无需取得操控员执照，但应当熟练掌握有关机型操作方法，了解风险警示信息和有关管理制度。",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "查不到原文（CCAR-92 境外执照资质确认具体路径）",
+          "value": "《民用无人驾驶航空器运行安全管理规则》（CCAR-92）正文以 PDF 附件形式发布，本机未取到正文语句；持境外执照的资质确认具体路径查不到原文，照实标注，不编造（红线：不得写入无官方信源的文书名或资质承诺）。",
+          "url": "https://www.caac.gov.cn/XXGK/XXGK/MHGZ/202401/t20240103_222566.html"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "name": "第四步：设备入境手续（外国媒体路径）",
+      "text": "携带无人机入境必须主动向海关如实申报。推荐办理 ATA 单证册（货物通关护照），可免关税、免增值税临时进口，有效期通常一年；办理周期约 5 个工作日（贸促会口径），建议提前预留，通过贸促会／商会申领。（依据海关总署 ATA 单证册及相关暂时进出境货物监管规定）",
+      "evidence": [
+        {
+          "@type": "PropertyValue",
+          "name": "查不到原文（ATA 单证册办理周期）",
+          "value": "「ATA 单证册办理周期约 5 个工作日（贸促会口径）」未在本次取到的官方原文中核到；照实标注查不到原文，不出原文锚点（红线：查不到禁止写入）。"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "name": "第五步：确认飞行区域",
+      "text": "判断计划飞行的区域属于“适飞空域”还是“管控／禁飞区域”，在“圳在飞”小程序地图上确认。若位于东起新洲路沿线、西至农林路沿线、北起北环大道沿线、南至滨河大道沿线所组成的围合区域内，属于 APEC 从严管控区。（依据深圳市公安局通告，2026-07-24 发布，管控至 2026-11-23 24 时）",
+      "evidence": [
+        {
+          "@type": "PropertyValue",
+          "name": "深圳市公安局通告 · 二、从严管控时间和区域（发布日期 2026-07-24，zh 原文）",
+          "value": "即日起至2026年11月23日24时，对东起新洲路沿线、西至农林路沿线、北起北环大道沿线、南至滨河大道沿线所组成的围合区域进行从严管控。",
+          "url": "https://ga.sz.gov.cn/ZWGK/QT/GZDT_1/content/post_12908605.html"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "深圳市公安局通告 · 三、从严管控要求（zh 原文）",
+          "value": "在上述管控时段和区域内，严禁违规放飞低空飞行物。",
+          "url": "https://ga.sz.gov.cn/ZWGK/QT/GZDT_1/content/post_12908605.html"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "name": "第六步：执行对应路径",
+      "text": "根据前五步判断执行对应路径。路径A（在适飞空域飞行）：1. 在 UOM 平台完成实名登记；2. 在“圳在飞”小程序完成飞行报备（提交后即时报备成功）；3. 飞行。路径B（在管控区域因航拍需要飞行）：1. 提前至少 1 日向空中交通管理机构提交飞行活动申请；2. 获得空域批复；3. 在“圳在飞”提交批复文件待验证；4. 验证通过后飞行。路径C（外国媒体专用路径）：1. 按 CCAR-92 办理境外执照资质确认；2. 办理 ATA 单证册并海关申报；3. 按路径A或B执行飞行报备。",
+      "evidence": [
+        {
+          "@type": "PropertyValue",
+          "name": "《无人驾驶航空器飞行管理暂行条例》第二十六条（zh 原文）",
+          "value": "组织无人驾驶航空器飞行活动的单位或者个人应当在拟飞行前1日12时前向空中交通管理机构提出飞行活动申请。空中交通管理机构应当在飞行前1日21时前作出批准或者不予批准的决定。",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "整理者综合（路径 A/C 编排、「圳在飞」即时报备）",
+          "value": "路径 A/C 的编排与「提交后即时报备成功」为我方综合/「圳在飞」模块口径，未取到官方原文单句；照实标注，不出原文锚点。",
+          "url": "https://ga.sz.gov.cn/gkmlpt/content/12/12954/post_12954451.html"
+        }
+      ]
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "name": "第七步：起飞前确认",
+      "text": "起飞前再次确认无临时禁飞／限飞通告；涉及管制空域的，按空中交通管理机构要求报告或申请。（依据深圳市公安局通告与《无人驾驶航空器飞行管理暂行条例》）",
+      "evidence": [
+        {
+          "@type": "PropertyValue",
+          "name": "《无人驾驶航空器飞行管理暂行条例》第十九条（zh 原文）",
+          "value": "未经空中交通管理机构批准，不得在管制空域内实施无人驾驶航空器飞行活动。管制空域范围以外的空域为微型、轻型、小型无人驾驶航空器的适飞空域。",
+          "url": "https://www.gov.cn/zhengce/content/202306/content_6888799.htm"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "深圳市公安局通告 · 三、从严管控要求（zh 原文）",
+          "value": "在上述管控时段和区域内，严禁违规放飞低空飞行物。",
+          "url": "https://ga.sz.gov.cn/ZWGK/QT/GZDT_1/content/post_12908605.html"
+        }
+      ]
+    }
+  ],
+  "totalTime": "ATA 单证册办理周期约 5 个工作日（贸促会口径），建议提前预留",
+  "estimatedCost": "官方原文未列明，以办理机构实时信息为准",
+  "source": "https://ga.sz.gov.cn/ZWGK/QT/GZDT_1/content/post_12908605.html",
+  "validFrom": "2026-07-24",
+  "sourceLanguage": "zh-Hans",
+  "documentTitle": "深圳市公安局对相关区域低空飞行活动实施从严管控的通告",
+  "documentIssuers": [
+    "深圳市公安局",
+    "中国民用航空局",
+    "中华人民共和国海关总署"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "中国信源（https://alvinxiao2.github.io/china-source/）· 结构化整理，非官方发布，以官方原文为准\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [
+    {
+      "fact": "二、 从严 管控时间和区域 即日起至2026年11月23",
+      "anchor": "二、 从严 管控时间和区域 即日起至2026年11月23日24时，对东起新洲路沿线、西至农林路沿线、北起北环大道沿线、南至滨河大道沿线所组成的围合区域进行从严管控"
+    }
+  ],
+  "notes": "本件为决策规则实体（HowTo），基于《无人驾驶航空器飞行管理暂行条例》（https://www.gov.cn/zhengce/content/202306/content_6888799.htm）、民航局 CCAR-92（https://www.caac.gov.cn/XXGK/XXGK/MHGZ/202401/t20240103_222566.html）、深圳市公安局低空管控通告（https://ga.sz.gov.cn/ZWGK/QT/GZDT_1/content/post_12908605.html）、“圳在飞”报备模块（https://ga.sz.gov.cn/gkmlpt/content/12/12954/post_12954451.html）、UOM 平台（https://uom.caac.gov.cn）及海关 ATA 单证册规定串联推导。具体执行以官方实时批复为准。若期间出台新临时办法，本件将被标记为“已被覆盖”，并引用新办法。深圳市公安局通告页发布日为 2026-07-24；同站另有“7 月 16 日发布”口径，以官方页发布日 2026-07-24 为准。",
+  "isBasedOn": "https://ga.sz.gov.cn/ZWGK/QT/GZDT_1/content/post_12908605.html",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "整理者综合",
+      "value": "本件为「整理者综合」决策树（HowTo），非任何单一官方文件原文：路径编排与分流为我方综合推导。官方原文 vs 我方综合的区分以各 step 的 evidence 为准：evidence 含官方原句者为原文锚点；evidence 标注「整理者综合」或「查不到原文」者无原文直引，不得据以引用。"
+    }
+  ],
+  "datePublished": "2026-07-24",
+  "datePublishedBasis": "page",
+  "verificationStatus": "unverified",
+  "keywords": [
+    "правила полётов дронов в Шэньчжэне",
+    "normas de drones en Shenzhen",
+    "قواعد الطائرات بدون طيار",
+    "APEC 2026 Shenzhen Media Drone Flight Compliance Guide"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ga.sz.gov.cn/ZWGK/QT/GZDT_1/content/post_12908605.html",
+      "name": "深圳市公安局对相关区域低空飞行活动实施从严管控的通告"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/apec/drone-flight-compliance.jsonld",
+      "name": "APEC 2026 深圳媒体航拍合规决策指南"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:shenzhen-industry:20-plus-8-clusters-policy",
+  "name": "Opinions of the Shenzhen Municipal People's Government on Developing and Strengthening Strategic Emerging Industry Clusters and Cultivating Future Industries (Shen Fu [2022] No. 1)",
+  "description": "The source document of Shenzhen's \"20+8\" industrial cluster policy:develop 20 strategic emerging industry clusters with advanced manufacturing as the mainstay,and prospectively plan 8 future industries,treating strategic emerging industries as the top priority of the real economy,vigorously developing advanced,intelligent,green and service-oriented manufacturing,cultivating a number of strategic emerging industry clusters with world-class competitiveness.",
+  "source": "https://www.sz.gov.cn/zfgb/2022/gb1248/content/post_9918806.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://www.sz.gov.cn/zfgb/2022/gb1248/content/post_9918806.html",
+  "documentTitle": "深圳市人民政府关于发展壮大战略性新兴产业集群和培育发展未来产业的意见",
+  "documentTitleEn": "Opinions of the Shenzhen Municipal People's Government on Developing and Strengthening Strategic Emerging Industry Clusters and Cultivating Future Industries",
+  "documentIssuers": [
+    "Shenzhen Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal People's Government (\"Opinions of the Shenzhen Municipal People's Government on Developing and Strengthening Strategic Emerging Industry Clusters and Cultivating Future Industries\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "The source page is the Shenzhen Municipal People's Government Gazette, 2022 Issue No. 24 (cumulative No. 1248); document number Shen Fu [2022] No. 1; provided on 2022-06-28.",
+    "This item is at the level of the policy text; the description faithfully renders the key points of the source page and adds nothing beyond it.",
+    "The goal \"by 2025 Shenzhen's added value of strategic emerging industries will exceed RMB 1.5 trillion\" is the source's own wording (see also 20-plus-8-policy-report in the same batch)."
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/zfgb/2022/gb1248/content/post_9918806.html",
+  "datePublishedBasis": "not-stated",
+  "isRelatedTo": [
+    {
+      "@id": "collectionpage:cn:scene:03-shenzhen-industry"
+    }
+  ]
+}

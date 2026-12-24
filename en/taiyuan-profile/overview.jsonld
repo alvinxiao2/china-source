@@ -1,0 +1,103 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:taiyuan-profile:overview",
+  "name": "Taiyuan — Profile & Tourism Overview",
+  "description": "Structured overview of Taiyuan: city profile, administrative divisions, economy, geography and transport, cultural heritage, scenic spots, festivals, and arrival information.",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.taiyuan.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-28",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/taiyuan-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:en:taiyuan-profile:administrative-divisions",
+      "name": "Taiyuan Culture and Tourism Work Layout",
+      "sourceType": "official",
+      "entityPath": "taiyuan-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/taiyuan-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:en:taiyuan-profile:city-profile-intro",
+      "name": "Taiyuan Overview",
+      "sourceType": "official",
+      "entityPath": "taiyuan-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/taiyuan-profile/economy.jsonld",
+      "identifier": "creativework:en:taiyuan-profile:economy",
+      "name": "Taiyuan Culture and Tourism Economy",
+      "sourceType": "official",
+      "entityPath": "taiyuan-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/taiyuan-profile/geography-transport.jsonld",
+      "identifier": "creativework:en:taiyuan-profile:geography-transport",
+      "name": "Taiyuan Natural Geography",
+      "sourceType": "official",
+      "entityPath": "taiyuan-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/taiyuan-profile/overview.jsonld",
+      "identifier": "collectionpage:en:taiyuan-profile:overview",
+      "name": "Taiyuan — Profile & Tourism Overview",
+      "sourceType": "official",
+      "entityPath": "taiyuan-profile/overview"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/taiyuan-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:en:taiyuan-tourism:culture-heritage",
+      "name": "Taiyuan Cultural Heritage and Branding",
+      "sourceType": "official",
+      "entityPath": "taiyuan-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/taiyuan-tourism/festivals-events.jsonld",
+      "identifier": "creativework:en:taiyuan-tourism:festivals-events",
+      "name": "Taiyuan Festivals and Performing Arts Events",
+      "sourceType": "official",
+      "entityPath": "taiyuan-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/taiyuan-tourism/getting-there.jsonld",
+      "identifier": "creativework:en:taiyuan-tourism:getting-there",
+      "name": "Taiyuan — Getting There",
+      "sourceType": "official",
+      "entityPath": "taiyuan-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/taiyuan-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:en:taiyuan-tourism:scenic-representative",
+      "name": "Taiyuan Representative Scenic Spots and Heritage",
+      "sourceType": "official",
+      "entityPath": "taiyuan-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

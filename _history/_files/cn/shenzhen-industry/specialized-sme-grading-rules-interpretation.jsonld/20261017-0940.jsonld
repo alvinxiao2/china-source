@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-industry:specialized-sme-grading-rules-interpretation",
+  "name": "《深圳市工业和信息化局优质中小企业梯度培育管理实施细则》(2025年修订版）政策解读",
+  "description": "2025-10-14发布。对2022年11月印发的《深圳市工业和信息化局优质中小企业梯度培育管理实施细则》（深工信规〔2022〕7号）修订后的解读。修订目的：进一步完善我市中小企业梯度培育工作体系，提升专精特新中小企业培育质量，引导中小企业走专精特新发展道路。",
+  "source": "https://gxj.sz.gov.cn/xxgk/xxgkml/zcfgjzcjd/zcjd/content/post_12433310.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://gxj.sz.gov.cn/xxgk/xxgkml/zcfgjzcjd/zcjd/content/post_12433310.html",
+  "documentTitle": "《深圳市工业和信息化局优质中小企业梯度培育管理实施细则》(2025年修订版）政策解读",
+  "documentTitleEn": "Policy Interpretation of the Implementation Rules of the Shenzhen Municipal Bureau of Industry and Information Technology for the Tiered Cultivation and Management of High-Quality SMEs (2025 Revision)",
+  "documentIssuers": [
+    "深圳市工业和信息化局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市工业和信息化局（《《深圳市工业和信息化局优质中小企业梯度培育管理实施细则》(2025年修订版）政策解读》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "源页信息提供日期 2025-10-14。",
+    "本件为政策解读，非政策原文；原文见同批 specialized-sme-grading-rules。"
+  ],
+  "isBasedOn": "https://gxj.sz.gov.cn/xxgk/xxgkml/zcfgjzcjd/zcjd/content/post_12433310.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,307 @@
+{
+  "@context": "https://schema.org",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "sourceLanguage": "zh-Hans",
+  "identifier": "collectionpage:en:scene:05-xiongan-overview",
+  "name": "Xiongan Overview",
+  "documentTitle": "Xiongan Overview",
+  "alternateName": "雄安概况",
+  "description": "Xiongan New Area sits in the Hebei hinterland, formed from Xiongxian, Rongcheng and Anxin counties and surroundings, established in 2017 as a concentrated host for Beijing's non-capital functions; governed by the Planning Outline and master plan, developed cluster-by-cluster with the startup area first, over a Baiyangdian-lake and geothermal base.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area"
+  },
+  "aggregationNote": "Draft scene-aggregation page: references existing entities (hasPart / @id pointing to entity URLs) without rewriting their content; entity text defers to the official source.",
+  "sourceTypeDefinition": {
+    "official": "Published by government/official bodies (.gov.cn and party-guided official portals)",
+    "corporate": "Self-published by a company (must be attributed as 'the company states...')",
+    "thirdParty": "Non-official third-party sources (not collected by default)"
+  },
+  "sourceTypeSummary": {
+    "official": 32,
+    "corporate": 0,
+    "thirdParty": 0
+  },
+  "numberOfItems": 32,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/agriculture-industry-adjustment-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:agriculture-industry-adjustment-plan",
+      "name": "Special Plan for the Adjustment of the Agricultural Industry Structure of Hebei Xiongan New Area (2021-2025)",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/agriculture-industry-adjustment-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/anxin-cluster-regulatory-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:anxin-cluster-regulatory-plan",
+      "name": "Regulatory Detailed Plan for the Anxin Cluster of Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/anxin-cluster-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/central-soe-relocation.jsonld",
+      "identifier": "creativework:en:xiongan-profile:central-soe-relocation",
+      "name": "Central SOE Relocation (Xiongan)",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/central-soe-relocation"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/cultural-heritage.jsonld",
+      "identifier": "collectionpage:en:xiongan-profile:cultural-heritage",
+      "name": "Cultural Heritage",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/cultural-heritage"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/damei-xiongan.jsonld",
+      "identifier": "collectionpage:en:xiongan-profile:damei-xiongan",
+      "name": "Beautiful Xiongan",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/damei-xiongan"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/folk-customs.jsonld",
+      "identifier": "collectionpage:en:xiongan-profile:folk-customs",
+      "name": "Folk Customs",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/folk-customs"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/food.jsonld",
+      "identifier": "collectionpage:en:xiongan-profile:food",
+      "name": "Food",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/food"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/geothermal-geological-survey-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:geothermal-geological-survey-plan",
+      "name": "The Plan for the Protection and Development of Geothermal Resources (2019-2025) and the Geological Survey Plan (2019-2025) of Xiongan New Area Are Issued for Implementation",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/geothermal-geological-survey-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/global-governance-forum.jsonld",
+      "identifier": "creativework:en:xiongan-profile:global-governance-forum",
+      "name": "2026 Global Governance Forum (Xiongan)",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/global-governance-forum"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/historic-imprint.jsonld",
+      "identifier": "collectionpage:en:xiongan-profile:historic-imprint",
+      "name": "Historical Imprint",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/historic-imprint"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/initial-area-fifth-cluster-north-regulatory-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:initial-area-fifth-cluster-north-regulatory-plan",
+      "name": "Regulatory Detailed Plan for the North Part of the Fifth Cluster of the Initial Development Area (Outside the Startup Area), Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/initial-area-fifth-cluster-north-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/initial-area-first-cluster-north-regulatory-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:initial-area-first-cluster-north-regulatory-plan",
+      "name": "Regulatory Detailed Plan for the North Part of the First Cluster of the Initial Development Area, Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/initial-area-first-cluster-north-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/initial-area-regulatory-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:initial-area-regulatory-plan",
+      "name": "Regulatory Plan for the Initial Development Area of Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/initial-area-regulatory-plan"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/institutional-functions.jsonld",
+      "identifier": "itemlist:en:xiongan-profile:institutional-functions",
+      "name": "Institutional Functions of Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/institutional-functions"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/leadership-info.jsonld",
+      "identifier": "itemlist:en:xiongan-profile:leadership-info",
+      "name": "Leadership of Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/leadership-info"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/master-plan-approval.jsonld",
+      "identifier": "creativework:en:xiongan-profile:master-plan-approval",
+      "name": "Reply of the State Council on the Master Plan for Hebei Xiongan New Area (2018-2035)",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/master-plan-approval"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/millennium-plan.jsonld",
+      "identifier": "collectionpage:en:xiongan-profile:millennium-plan",
+      "name": "Millennium Plan (Xiongan Special Topic Overview)",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/millennium-plan"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/millennium-xiongan.jsonld",
+      "identifier": "collectionpage:en:xiongan-profile:millennium-xiongan",
+      "name": "Millennium Xiongan",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/millennium-xiongan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/planning-outline-approval.jsonld",
+      "identifier": "creativework:en:xiongan-profile:planning-outline-approval",
+      "name": "Reply of the CPC Central Committee and the State Council on the Outline of the Hebei Xiongan New Area Plan",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/planning-outline-approval"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/planning-outline.jsonld",
+      "identifier": "creativework:en:xiongan-profile:planning-outline",
+      "name": "Outline of the Hebei Xiongan New Area Plan",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/planning-outline"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/rongcheng-cluster-regulatory-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:rongcheng-cluster-regulatory-plan",
+      "name": "Regulatory Detailed Plan for the Rongcheng Cluster of Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/rongcheng-cluster-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/rongdong-area-regulatory-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:rongdong-area-regulatory-plan",
+      "name": "Regulatory Detailed Plan for the Rongdong Area of Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/rongdong-area-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/rongxi-area-regulatory-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:rongxi-area-regulatory-plan",
+      "name": "Regulatory Detailed Plan for the Rongxi Area of Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/rongxi-area-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/startup-area-regulatory-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:startup-area-regulatory-plan",
+      "name": "Regulatory Detailed Plan for the Startup Area of Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/startup-area-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/three-counties-history.jsonld",
+      "identifier": "creativework:en:xiongan-profile:three-counties-history",
+      "name": "Historical Evolution of the Three Counties under Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/three-counties-history"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/tourism.jsonld",
+      "identifier": "collectionpage:en:xiongan-profile:tourism",
+      "name": "Tourism",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/tourism"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/transportation.jsonld",
+      "identifier": "collectionpage:en:xiongan-profile:transportation",
+      "name": "Transportation (Beautiful Xiongan)",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/transportation"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/xiongan-book-garden.jsonld",
+      "identifier": "collectionpage:en:xiongan-profile:xiongan-book-garden",
+      "name": "Xiongan Book Garden",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/xiongan-book-garden"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/xiongan-station-hub-regulatory-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:xiongan-station-hub-regulatory-plan",
+      "name": "Regulatory Detailed Plan for the Xiongan Station Hub Area of Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/xiongan-station-hub-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/xiongdong-area-regulatory-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:xiongdong-area-regulatory-plan",
+      "name": "Regulatory Detailed Plan for the Xiongdong Area of Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/xiongdong-area-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/xiongxian-cluster-regulatory-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:xiongxian-cluster-regulatory-plan",
+      "name": "Regulatory Detailed Plan for the Xiongxian Cluster of Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/xiongxian-cluster-regulatory-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xiongan-profile/zhaili-cluster-regulatory-plan.jsonld",
+      "identifier": "creativework:en:xiongan-profile:zhaili-cluster-regulatory-plan",
+      "name": "Regulatory Detailed Plan for the Zhaili Cluster of Hebei Xiongan New Area",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/zhaili-cluster-regulatory-plan"
+    }
+  ],
+  "hasPartOf": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area"
+  },
+  "isBasedOn": "https://alvinxiao2.github.io/china-source/en/",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "attribution": "Sources: official publishers of each referenced entity (see the source field of each entity @id page)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nDraft aggregation; not an official publication; defer to the official original.\n\nContent produced by this project (structuring, organization, and translation) is licensed under CC BY 4.0. Official source texts and excerpts are not covered by this license; copyright in them remains with their original publishers.",
+  "notes": [
+    "T16 draft aggregation; not deployed, no HTML generated.",
+    "32 referenced entities; sourceType derived from each entity's source domain."
+  ],
+  "dateChecked": "2026-10-10",
+  "datePublished": "Not stated on the source page",
+  "datePublishedBasis": "not-stated"
+}

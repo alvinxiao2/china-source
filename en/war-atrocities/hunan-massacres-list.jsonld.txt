@@ -1,0 +1,216 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:hunan-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Hunan (Partial List)",
+  "description": "Massacres committed by the Japanese invading army in Hunan listed in the article \"Complete Record of Japanese Atrocities in China (Part 5) — Hunan\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 8 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Hunan Province.",
+  "numberOfItems": 8,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Changsha Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Changsha Massacre",
+        "startDate": "1944年6月19日-1945年9月",
+        "location": {
+          "@type": "Place",
+          "name": "Changsha City"
+        },
+        "description": "In June 1944 the Japanese attacked Changsha again with a force of 200000; the city fell on 19 June 1944 and was recovered in September 1945, with 68147 dead and 146224 wounded in the interval. Changsha had been bombed since 24 November 1937; on 17 August 1938 eighteen Japanese aircraft dropped over 100 bombs in one raid, destroying more than 300 houses and wounding more than 800 people.",
+        "casualtiesEn": "死亡68147人，受伤146224人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Bombing of Hunan University",
+      "item": {
+        "@type": "Event",
+        "name": "Bombing of Hunan University",
+        "startDate": "1938年4月10日",
+        "location": {
+          "@type": "Place",
+          "name": "Hunan University at Yuelu Mountain, Changsha"
+        },
+        "description": "At about 2 p.m. on 10 April 1938, 27 Japanese aircraft raided Changsha and dropped more than 30 bombs, over 10 of them incendiaries, on the Hunan University area at Yuelu Mountain; 38 people were killed and more than 20 wounded, the university library was destroyed and two-thirds of the science building wrecked.",
+        "casualtiesEn": "炸死38人，伤20余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Zhuzhou Air-raid Shelter Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Zhuzhou Air-raid Shelter Massacre",
+        "startDate": "1941年7月",
+        "location": {
+          "@type": "Place",
+          "name": "Zhuzhou North Railway Station"
+        },
+        "description": "In July 1941 a wave of Japanese aircraft bombed the north railway station, dropping nearly 100 bombs and collapsing the station air-raid shelter; all more than 300 men, women and children inside were killed.",
+        "casualtiesEn": "洞中300多人全部遇难"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Hengyang Bombing",
+      "item": {
+        "@type": "Event",
+        "name": "Hengyang Bombing",
+        "startDate": "1939年4月6日",
+        "location": {
+          "@type": "Place",
+          "name": "Hengyang"
+        },
+        "description": "On 6 April 1939, 18 Japanese aircraft raided Hengyang and dropped large numbers of bombs and incendiaries on Wanshougong, Taizi Wharf, Nanzheng Street, Tielumen, Donghuamen, Siqian Street, Beizheng Street and Kalu Lane off Xiachang Street, turning the city into a sea of fire; later investigation found nearly 10000 residents killed or wounded and about 500 buildings destroyed, of them about 200 factories and shops.",
+        "casualtiesEn": "炸死炸伤居民近万人，炸毁房屋约500栋"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Yiyang 3 November Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Yiyang 3 November Massacre",
+        "startDate": "1941年11月3日",
+        "location": {
+          "@type": "Place",
+          "name": "Yiyang urban district"
+        },
+        "description": "At 1 p.m. on 3 November 1941, ten Japanese aircraft appeared over Yiyang and circled low over Jiangjunmiao, Xiongjiaping, Muguayuan, Echeng Yishan and Baiguta, bombing savagely; houses collapsed and bodies lay everywhere — more than 1300 bodies could be counted and identified, with countless wounded. The event is known as the 3 November Massacre.",
+        "casualtiesEn": "有尸、可查者1300多具"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Ningxiang Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Ningxiang Massacre",
+        "startDate": "1938年9月6日-1944年6月",
+        "location": {
+          "@type": "Place",
+          "name": "Ningxiang County"
+        },
+        "description": "Ningxiang was first bombed on 6 September 1938; by June 1944 Japanese aircraft had flown 64 sorties against the county, dropping 221 bombs and killing 105 and wounding 197 people. On 14 June 1944 the Japanese 11th Army invaded Ningxiang and on 29 July more than 800 troops of the 10th Army entered the county seat; incomplete county statistics record 3451 killed, 73231 wounded and 62460 abducted.",
+        "casualtiesEn": "3451人被杀害，73231人受伤"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Poison Gas at the Xinqiang River, Yueyang",
+      "item": {
+        "@type": "Event",
+        "name": "Poison Gas at the Xinqiang River, Yueyang",
+        "startDate": "1939年9月19日-1939年10月上旬",
+        "location": {
+          "@type": "Place",
+          "name": "Xinqiang River, Yueyang"
+        },
+        "description": "At 1:30 a.m. on 19 September 1939 the Japanese 6th Division released poison-gas smoke against Chinese positions on the Xinqiang River; at 4 a.m. on 23 September it gassed the positions of the 12th Regiment at Qibutang, Wangjiefang, west of Xinqiang, killing more than 400 defenders by poison; in early October the Japanese released 10000 \"red cylinders\" and special gas canisters with the northeast wind, poisoning more than 700 defenders to death.",
+        "casualtiesEn": "守军400余名中毒死亡，毒死守军700余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Atrocities in Nanyue",
+      "item": {
+        "@type": "Event",
+        "name": "Atrocities in Nanyue",
+        "startDate": "1944年农历五月初-1945年9月",
+        "location": {
+          "@type": "Place",
+          "name": "Nanyue"
+        },
+        "description": "Nanyue fell in early May 1944 by the lunar calendar, and Okamura Yasuji moved the headquarters of the Japanese 6th Area Army to Bailongtan in Nanyue; on 8 September troops raided Shangfeng Temple and killed the monk Junxiu; the Japanese also demolished the provincial industrial college, Zhongshan Hall and the provincial Nanyue Library, and continued the destruction in late August and early September 1945 after Japan had announced its surrender; in the Nanyue area they shot more than 100 innocent civilians.",
+        "casualtiesEn": "枪杀无辜百姓在百人以上"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45371.html",
+  "datePublished": "2017-02-12",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45371.html",
+  "documentTitle": "侵华日军暴行总实录（五）——湖南",
+  "documentTitleEn": "Complete Record of Japanese Atrocities in China (Part 5) — Hunan",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "This is the Hunan section of the General Record; only this single page is used, with no cross-source stitching.",
+    "The source contains OCR errors (for example \"19％年\", \"17D3架\", \"1945年9月：日光复\"); figures are reproduced as written, with no conversion or correction.",
+    "Sections such as the bombing of Zhuzhou and Hengyang narrate several raids together; only cases with a matching date, place and figure are listed, and no aggregate entries are created."
+  ],
+  "evidence": [
+    {
+      "anchor": "其间死亡68147人，受伤146224人"
+    },
+    {
+      "anchor": "炸死38人，伤20余人"
+    },
+    {
+      "anchor": "洞中男女者幼300多人全部遇难"
+    },
+    {
+      "anchor": "炸死炸伤居民近万人，炸毁房屋约500栋"
+    },
+    {
+      "anchor": "有尸、可查者1300多具"
+    },
+    {
+      "anchor": "3451人被杀害，73231人受伤"
+    },
+    {
+      "anchor": "守军400余名中毒死亡"
+    },
+    {
+      "anchor": "毒死守军700余人"
+    },
+    {
+      "anchor": "枪杀无辜百姓在百人以上"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Complete Record of Japanese Atrocities in China (Part 5) — Hunan\" (2017-02-12)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45371.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45371.html",
+      "name": "侵华日军暴行总实录（五）——湖南"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/hunan-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Hunan (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,79 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "identifier": "howto:en:culture-tourism:hotel-departure-tax-refund",
+  "inLanguage": "en",
+  "name": "Hotel-Scenario Departure Tax Refund for Overseas Visitors (Buy Now, Refund Now)",
+  "description": "Shenzhen has added a hotel-scenario “buy now,refund now” departure tax refund service:the city's first hotel-scenario centralized departure tax refund payout point was set up by the Shenzhen Branch of the Bank of China together with the Shenzhen Bay Kapok Hotel,and can accept departure tax refund application forms from “buy now,refund now” merchants citywide.",
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Source reference",
+      "value": "Departure Tax Refund Now Available at Hotels for Overseas Visitors (https://wtl.sz.gov.cn/ztzl_78228/tszl/xjfdpd/fdzxzx/content/post_12973128.html)"
+    }
+  ],
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Shop at merchants supporting “buy now, refund now” and obtain a departure tax refund application form."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Go to the hotel departure tax refund “buy now, refund now” centralized payout point (the city's first, set up by the Shenzhen Branch of the Bank of China together with the Shenzhen Bay Kapok Hotel)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Submit the departure tax refund application form: this centralized payout point can accept application forms from “buy now, refund now” merchants citywide, without restriction by consumption area or store."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Choose the refund channel: the processing channels suit the payment habits of overseas visitors and support refunds via six major international bank cards as well as third-party payments such as WeChat and Alipay."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Departure tax refund application form"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Six major international bank cards"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "WeChat"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Alipay"
+    }
+  ],
+  "totalTime": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "estimatedCost": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "source": "https://wtl.sz.gov.cn/ztzl_78228/tszl/xjfdpd/fdzxzx/content/post_12973128.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://wtl.sz.gov.cn/ztzl_78228/tszl/xjfdpd/fdzxzx/content/post_12973128.html",
+  "documentTitle": "Departure Tax Refund Now Available at Hotels for Overseas Visitors",
+  "documentTitleEn": "Departure Tax Refund Now Available at Hotels for Overseas Visitors",
+  "documentIssuers": [
+    "Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Municipal Bureau of Culture, Radio, Television, Tourism and Sports (\"Departure Tax Refund Now Available at Hotels for Overseas Visitors\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ztzl_78228/tszl/xjfdpd/fdzxzx/content/post_12973128.html",
+  "datePublishedBasis": "not-stated"
+}

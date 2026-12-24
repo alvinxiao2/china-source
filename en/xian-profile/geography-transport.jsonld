@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:xian-profile:geography-transport",
+  "name": "Xi'an Natural Geography",
+  "alternateName": "西安自然地理",
+  "description": "Xi'an lies in the middle of the Guanzhong Plain in the Yellow River basin, stretching 204 km east-west and 116 km north-south, with a total area of 10,097.01 square km. Landforms are dominated by the Qinling mountains and the Weihe plain; the main Qinling ridge stands at 2,000–2,800 m and the Taibai peak at 3,867 m, while the Weihe plain lies at 400–700 m. The climate is warm-temperate semi-humid continental monsoon, with a dense river network of 55 larger rivers, and the Yellow River basin covers 98.46 percent of the city.",
+  "text": [
+    "Xi'an is located in the middle of the Guanzhong Plain in the Yellow River basin, between 33°42′–34°45′ N and 107°40′–109°49′ E.",
+    "It borders Weinan, Shangzhou and Luonan to the east; Meixian, Taibai and Liuba to the west; Foping, Ningshan and Zhashui beyond the main Qinling ridge to the south; and Xianyang, Yangling and Sanyuan, Jingyang, Xingping, Wugong and Fufeng across the Weihe to the north.",
+    "The territory stretches 204 km east-west and 116 km north-south, with a total area of 10,097.01 square km.",
+    "The elevation range is among the widest of any Chinese city.",
+    "The Weihe plain lies at 400–700 m, with the lowest point at the Weihe riverbed in the northeast at 345 m.",
+    "The Qinling main ridge stands at 2,000–2,800 m and the Taibai peak at 3,867 m.",
+    "The city has a warm-temperate semi-humid continental monsoon climate, with distinct seasons and rain and heat in the same period.",
+    "There are 55 larger rivers in the city, and the Yellow River basin accounts for 98.46 percent of the total area.",
+    "Note: the municipal transport bureau site was unreachable when checked, so this entry covers natural geography only and makes no transport claims."
+  ],
+  "datePublished": "2026-04-27",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "translationType": "machine",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.xa.gov.cn/sq/csgk/zrdl/1.html",
+  "sourceEn": "https://www.xa.gov.cn/sq/csgk/zrdl/1.html",
+  "isBasedOn": "https://www.xa.gov.cn/sq/csgk/zrdl/1.html",
+  "documentTitle": "自然地理--西安市人民政府",
+  "documentTitleEn": "Xi'an Geography and Transport — Municipal Government Portal",
+  "documentIssuers": [
+    "西安市人民政府门户网站（来源：西安市地方志办公室）"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：西安市人民政府门户网站（来源：西安市地方志办公室）（《自然地理--西安市人民政府》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "English text is a machine translation of the official Chinese page; the Chinese original prevails."
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xa.gov.cn/sq/csgk/zrdl/1.html",
+      "name": "自然地理--西安市人民政府"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/xian-profile/geography-transport.jsonld",
+      "name": "Xi'an — Natural Geography"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

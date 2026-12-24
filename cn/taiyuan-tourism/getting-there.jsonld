@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:taiyuan-tourism:getting-there",
+  "name": "太原到达方式",
+  "alternateName": "Taiyuan — Getting There",
+  "description": "进入太原的对外通道以航空、高铁、高速与城市轨道为主：太原航空已落地运营，国际航线拓展至13条，机场旅客年吞吐量达到1478万人次；武宿机场第二跑道正式投用。城市路网跨入三环时代（东二环、西北二环相继通车），地铁2号、1号线相继运行，轨道交通进入换乘时代。铁路方面正推进太绥高铁、大西高铁项目前期，并建设古娄方、青银二广太原联络线及国道108线、208线过境线，打造连接四市1小时交通圈。",
+  "text": [
+    "太原航空正式落地运营，国际航线拓展至13条，机场旅客年吞吐量达到1478万人次，货邮吞吐量增长50%。",
+    "东二环、西北二环相继通车，城市路网跨入三环时代。",
+    "地铁2号、1号线相继运行，轨道交通进入换乘时代。",
+    "新改建“四好农村路”及旅游公路1196公里，建成精品示范村46个、提档升级村168个，社会帮扶太原样板入选全国典型案例。",
+    "武宿机场第二跑道正式投用，国道108过境改线开工建设，太绥高铁规划加快推进，全国性综合交通枢纽城市地位更加突出。",
+    "完善综合交通体系。",
+    "加快“两站一场”提标改造，做好枢纽更新和周边道路织补完善，擦亮城市窗口形象。",
+    "扎实推进太绥高铁、大西高铁项目前期，加快古娄方、青银二广太原联络线、国道108线、208线过境线建设，打造连接四市1小时交通圈。"
+  ],
+  "datePublished": "2026-01-29",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.taiyuan.gov.cn/zfgzbg/20260129/30280713.html",
+  "sourceEn": "https://www.taiyuan.gov.cn/zfgzbg/20260129/30280713.html",
+  "isBasedOn": "https://www.taiyuan.gov.cn/zfgzbg/20260129/30280713.html",
+  "documentTitle": "太原市人民政府门户网站-2026年政府工作报告",
+  "documentTitleEn": "Taiyuan Getting There — Municipal Government Portal",
+  "documentIssuers": [
+    "太原市人民政府办公室"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：太原市人民政府办公室（《太原市人民政府门户网站-2026年政府工作报告》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面标注发布日期：2026-01-29。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.taiyuan.gov.cn/zfgzbg/20260129/30280713.html",
+      "name": "太原市人民政府门户网站-2026年政府工作报告"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/taiyuan-tourism/getting-there.jsonld",
+      "name": "太原到达方式"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

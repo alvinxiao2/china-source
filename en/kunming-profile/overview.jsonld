@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:kunming-profile:overview",
+  "name": "Kunming — Profile & Tourism Overview",
+  "description": "Structured overview of Kunming: city profile, administrative divisions, economy, geography and transport, cultural heritage, scenic spots, festivals, and arrival information.",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.km.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/kunming-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:en:kunming-profile:administrative-divisions",
+      "name": "Kunming Administrative Divisions",
+      "sourceType": "official",
+      "entityPath": "kunming-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/kunming-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:en:kunming-profile:city-profile-intro",
+      "name": "Kunming Overview",
+      "sourceType": "official",
+      "entityPath": "kunming-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/kunming-profile/economy.jsonld",
+      "identifier": "creativework:en:kunming-profile:economy",
+      "name": "Kunming Economy",
+      "sourceType": "official",
+      "entityPath": "kunming-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/kunming-profile/geography-transport.jsonld",
+      "identifier": "creativework:en:kunming-profile:geography-transport",
+      "name": "Kunming Geography and Transport",
+      "sourceType": "official",
+      "entityPath": "kunming-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/kunming-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:en:kunming-tourism:culture-heritage",
+      "name": "Kunming Cultural Heritage",
+      "sourceType": "official",
+      "entityPath": "kunming-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/kunming-tourism/festivals-events.jsonld",
+      "identifier": "creativework:en:kunming-tourism:festivals-events",
+      "name": "Kunming Festivals and Events",
+      "sourceType": "official",
+      "entityPath": "kunming-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/kunming-tourism/getting-there.jsonld",
+      "identifier": "creativework:en:kunming-tourism:getting-there",
+      "name": "Kunming Transport and Access",
+      "sourceType": "official",
+      "entityPath": "kunming-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/kunming-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:en:kunming-tourism:scenic-representative",
+      "name": "Kunming Representative Scenic Areas",
+      "sourceType": "official",
+      "entityPath": "kunming-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:chongqing-massacres-list",
+  "name": "Massacres Caused by Japanese Bombing in Chongqing (Partial List)",
+  "description": "Massacres caused by Japanese bombing in Chongqing listed in the article \"Complete Record of Atrocities of the Japanese Invading Army (X): Chongqing\" on the War of Resistance memorial website, recorded under the article's subheading: 1 item, covering the duration of the bombing, its main waves and the casualty figures given. The article is a reposted survey and its figures are illustrative, not a complete count of casualties in the Chongqing bombing.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Japanese Air Raids on Chongqing",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Air Raids on Chongqing",
+        "startDate": "1938年10月4日-1943年",
+        "location": {
+          "@type": "Place",
+          "name": "Chongqing"
+        },
+        "description": "From 4 October 1938 Japanese aircraft bombed Chongqing repeatedly. In the great raid of 3-4 May 1939 bombs fell densely, fires swept the commercial and residential districts and more than 1000 buildings were destroyed; by incomplete count one raid killed about 2000 residents and wounded more than 3300, with more than 1200 buildings destroyed in the city alone. From afternoon to evening on 12 June 1940, 154 aircraft in six waves dropped more than 480 bombs, killing and wounding more than 270 residents and destroying over 300 buildings.",
+        "casualtiesEn": "一次轰炸居民死亡2000人左右、伤3300余人；1940年6月12日市民死伤270余人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45382.html",
+  "datePublished": "2017-02-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45382.html",
+  "documentTitle": "侵华日军暴行总实录（十）——重庆",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (X): Chongqing",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "The source has a single heading, \"Atrocities of Japanese Air Raids on Chongqing\", recounting raids year by year; it is recorded as one entry following the source structure and not split arbitrarily.",
+    "The source gives separate figures for many raids; two explicit sets are retained (about 2,000 residents killed and more than 3,300 wounded in one raid; more than 270 killed and wounded on 12 June 1940), without adding them up.",
+    "Scope is Chongqing municipality and only what this article records. The source is a reposted survey (sourceType=media), not an official archive."
+  ],
+  "evidence": [
+    {
+      "anchor": "这次轰炸居民死亡2000人左右"
+    },
+    {
+      "anchor": "本埠市民死伤270余人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Complete Record of Atrocities of the Japanese Invading Army (X): Chongqing\" (2017-02-13)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45382.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45382.html",
+      "name": "侵华日军暴行总实录（十）——重庆"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/chongqing-massacres-list.jsonld",
+      "name": "Massacres Caused by Japanese Bombing in Chongqing (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

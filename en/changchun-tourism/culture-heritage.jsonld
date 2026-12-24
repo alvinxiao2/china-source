@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:changchun-tourism:culture-heritage",
+  "name": "Changchun Cultural Heritage and Historic Streets",
+  "alternateName": "长春文化遗产与历史街区",
+  "description": "A tourism-route page of the Changchun Culture and Tourism Bureau describes Ximin Street Historical and Cultural Block as the core origin of the city's culture and tourism, with 'one institute, four ministries and one yamen' in Imperial Japanese style lining both sides; the Changchun Film Studio Site Museum is the 'cradle of New China's cinema', preserving original factory buildings, sound stages and old props.",
+  "text": [
+    "The Ximin Street historical and cultural block is the core origin of Changchun's culture and tourism; along both sides stand Imperial Japanese style historical buildings known as 'one institute, four ministries and one yamen', showing a distinctive character.",
+    "Next, visit the Changchun Film Studio Site Museum, the 'cradle of New China's cinema', which preserves original factory buildings, sound stages and old props; strolling here one looks back on the golden age of film."
+  ],
+  "datePublished": "2026-09-29",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://wglj.changchun.gov.cn/zjwgl_44812/wlzy/lyxl/202609/t20260929_3515606.html",
+  "sourceEn": "http://wglj.changchun.gov.cn/zjwgl_44812/wlzy/lyxl/202609/t20260929_3515606.html",
+  "isBasedOn": "http://wglj.changchun.gov.cn/zjwgl_44812/wlzy/lyxl/202609/t20260929_3515606.html",
+  "documentTitle": "速速收藏！长春假期两日游路线！赏秋逛玩，安排",
+  "documentTitleEn": "Changchun Holiday Two-Day Tour Routes",
+  "documentIssuers": [
+    "长春市文化广播电视和旅游局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：长春市文化广播电视和旅游局（《速速收藏！长春假期两日游路线！赏秋逛玩，安排》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://wglj.changchun.gov.cn/zjwgl_44812/wlzy/lyxl/202609/t20260929_3515606.html",
+      "name": "速速收藏！长春假期两日游路线！赏秋逛玩，安排"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/changchun-tourism/culture-heritage.jsonld",
+      "name": "Changchun Cultural Heritage and Historic Streets"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

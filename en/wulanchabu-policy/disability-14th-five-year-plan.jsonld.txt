@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:wulanchabu-policy:disability-14th-five-year-plan",
+  "name": "Notice of Ulanqab Municipal People's Government on Issuing the \"14th Five-Year Plan\" for the Development of Programs for Persons with Disabilities of Ulanqab City",
+  "alternateName": "乌兰察布市人民政府关于印发《乌兰察布市“十四五”残疾人事业发展规划》的通知",
+  "description": "Issued by Ulanqab Municipal People's Government on June 2,2022;the Plan was reviewed and adopted at the 10th executive meeting of the Municipal People's Government in 2022. It is formulated in accordance with the Outline of the 14th Five-Year Plan for National Economic and Social Development of Ulanqab City and the 2035 Long-Range Objectives.",
+  "text": [
+    "Notice of Ulanqab Municipal People's Government on Issuing the \"14th Five-Year Plan\" for the Development of Programs for Persons with Disabilities of Ulanqab City (Ulanqab Municipal People's Government, June 2, 2022)",
+    "The city has 96,700 certificate-holding persons with disabilities, accounting for 5.67% of the city's resident population."
+  ],
+  "datePublished": "2022-06-02",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "planPeriod": {
+    "start": "2021",
+    "end": "2025"
+  },
+  "source": "https://www.wulanchabu.gov.cn/gfxwj/1395091.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/gfxwj/1395091.html",
+  "documentTitle": "乌兰察布市人民政府关于印发《乌兰察布市“十四五”残疾人事业发展规划》的通知",
+  "documentTitleEn": "Notice of Ulanqab Municipal People's Government on Issuing the \"14th Five-Year Plan\" for the Development of Programs for Persons with Disabilities of Ulanqab City",
+  "documentIssuers": [
+    "Ulanqab Municipal People's Government"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Ulanqab Municipal People's Government (\"乌兰察布市人民政府关于印发《乌兰察布市“十四五”残疾人事业发展规划》的通知\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "自译（乌兰察布无官方英文源）"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/gfxwj/1395091.html",
+  "evidence": [
+    {
+      "fact": "2022年6月2日 (此件公开发布） 乌兰察布市“十四五”残疾人事业发展规划 为进一步保障和改善残疾人民生",
+      "anchor": "2022年6月2日 (此件公开发布） 乌兰察布市“十四五”残疾人事业发展规划 为进一步保障和改善残疾人民生，推动全市残疾人事业高质量发展，根据《乌兰察布市国民经济和社会发展第十四个五年规划和2035年远景目标纲要》和《内蒙古自治区“十四五”残疾人事业发展规划》，结合我市实际，制定本规划。"
+    },
+    {
+      "fact": "各旗县市区人民政府",
+      "anchor": "各旗县市区人民政府，市直各委、办、局，各企事业单位： 《乌兰察布市“十四五”残疾人事业发展规划》已经市人民政府2022年第10次常务会议审议通过，现印发给你们，请结合实际，认真贯彻落实。"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wulanchabu.gov.cn/gfxwj/1395091.html",
+      "name": "乌兰察布市人民政府关于印发《乌兰察布市“十四五”残疾人事业发展规划》的通知"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/wulanchabu-policy/disability-14th-five-year-plan.jsonld",
+      "name": "Notice of Ulanqab Municipal People's Government on Issuing the \"14th Five-Year Plan\" for the Development of Programs for Persons with Disabilities of Ulanqab City"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

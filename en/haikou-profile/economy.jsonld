@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:haikou-profile:economy",
+  "name": "Haikou — Economy and Industry",
+  "alternateName": "海口经济与产业",
+  "description": "In the first three quarters the city's gross regional product was 182.535 billion yuan, up 0.5 percent at constant prices: 8.513 billion yuan in the primary sector, 24.435 billion yuan in the secondary sector and 149.587 billion yuan in the tertiary sector. Industrial value added above designated size fell 13.6 percent, while total goods trade reached 139.926 billion yuan, up 1.1 times.",
+  "text": [
+    "2026 economic performance of Haikou in the first three quarters",
+    "In the first three quarters the city's gross regional product was 182.535 billion yuan, up 0.5 percent at constant prices.",
+    "By sector, value added was 8.513 billion yuan in the primary sector (up 3.0 percent), 24.435 billion yuan in the secondary sector (down 14.1 percent) and 149.587 billion yuan in the tertiary sector (up 3.2 percent).",
+    "In the first three quarters gross output of agriculture, forestry, animal husbandry and fisheries was 13.369 billion yuan, up 3.3 percent.",
+    "Industrial value added above designated size fell 13.6 percent year on year.",
+    "Passenger turnover rose 2.2 percent, of which air passenger turnover rose 2.1 percent and accounted for 91.9 percent of total passenger turnover.",
+    "Total goods turnover rose 6.4 percent, of which waterborne goods turnover rose 6.4 percent.",
+    "In the first three quarters total goods trade reached 139.926 billion yuan, up 1.1 times; imports were 55.392 billion yuan (up 31.1 percent) and exports 84.534 billion yuan (up 2.5 times)."
+  ],
+  "datePublished": "2026-10-28",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "translationType": "machine",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://tjj.haikou.gov.cn/hkstjj/dqfx/202610/b07fa7dbeb3f404bba8d968419d5112f.shtml",
+  "sourceEn": "https://tjj.haikou.gov.cn/hkstjj/dqfx/202610/b07fa7dbeb3f404bba8d968419d5112f.shtml",
+  "isBasedOn": "https://tjj.haikou.gov.cn/hkstjj/dqfx/202610/b07fa7dbeb3f404bba8d968419d5112f.shtml",
+  "documentTitle": "2026年前三季度海口市经济运行情况_地区分析",
+  "documentTitleEn": "Haikou Economy and Industry — Municipal Government Portal",
+  "documentIssuers": [
+    "海口市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：海口市统计局（《2026年前三季度海口市经济运行情况_地区分析》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "English text is a machine translation of the official Chinese page; the Chinese original prevails."
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tjj.haikou.gov.cn/hkstjj/dqfx/202610/b07fa7dbeb3f404bba8d968419d5112f.shtml",
+      "name": "2026年前三季度海口市经济运行情况_地区分析"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/haikou-profile/economy.jsonld",
+      "name": "Haikou — Economy and Industry"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

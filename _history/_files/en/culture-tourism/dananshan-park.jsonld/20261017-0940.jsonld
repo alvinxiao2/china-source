@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "identifier": "place:en:culture-tourism:dananshan-park",
+  "inLanguage": "en",
+  "name": "Dananshan Park",
+  "description": "Nanshan Park is located at the southern end of the Shekou Peninsula in Nanshan District, Shenzhen: it borders Nanhai Avenue to the east, Qingqing World and Yueliangwan Park to the west, Xinghai Avenue to the south and the Western Corridor to the north.",
+  "address": "Southern end of Shekou Peninsula, Nanshan District, Shenzhen",
+  "source": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12590902.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12590902.html",
+  "documentTitle": "Dananshan Park",
+  "documentTitleEn": "Dananshan Park",
+  "alternateName": "大南山公园",
+  "documentIssuers": [
+    "Urban Management and Comprehensive Law Enforcement Bureau of Shenzhen Municipality"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. Transport: 560 m from Sea World Metro Station exit D, about a 9-minute walk."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Urban Management and Comprehensive Law Enforcement Bureau of Shenzhen Municipality (\"Dananshan Park\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12590902.html",
+  "datePublishedBasis": "not-stated"
+}

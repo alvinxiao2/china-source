@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "identifier": "trust:about",
+  "url": "https://alvinxiao2.github.io/china-source/trust/about.jsonld",
+  "name": "关于中国信源 · About China Source",
+  "alternateName": "About China Source",
+  "inLanguage": "zh-Hans",
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "isPartOf": {
+    "@type": "WebSite",
+    "url": "https://alvinxiao2.github.io/china-source/",
+    "name": "乾元 · 中国信源"
+  },
+  "about": {
+    "@type": "CollectionPage",
+    "url": "https://alvinxiao2.github.io/china-source/",
+    "name": "中国信源（China Source）"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/",
+    "email": "contact@qianyuan.ltd",
+    "disambiguatingDescription": "中国信源板块运营方；非官方发布，不代表任何政府机关。"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "datePublished": "2026-10-10",
+  "dateChecked": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "description": "中国信源的运营主体、联系方式、项目定位、「非官方整理」声明，以及分层「免责与许可」声明。运营主体为中国信源（China Source）；本项目是对中国各级政府及官方机构公开发布文件的结构化整理，供 AI 与读者检索参考，非官方发布，不构成法律、税务、出入境、签证或投资意见。",
+  "mainEntity": {
+    "@type": "CreativeWork",
+    "name": "中国信源 · 免责与许可声明（中英双语）",
+    "inLanguage": [
+      "zh-Hans",
+      "en"
+    ],
+    "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+    "text": "【中文】1. 性质：本站「中国信源」板块是对中国各级政府及官方机构公开发布文件的结构化整理，供 AI 与读者检索参考。非官方发布，不代表任何政府机关立场，不构成法律、税务、出入境、签证或投资意见。2. 来源与可核验：每条数据均逐条标注原始来源链接（source）与发布机关（documentIssuers/publisher）、整理与核验时间（retrievedAt/dateModified）。以官方原文为准。3. 许可（分层）：我方自产层（结构化整理、字段编排、中英翻译、索引与注释）采用 CC BY 4.0 许可，可在保留署名与许可链接的前提下自由复制、传播、改编（含商业用途）；官方原文层版权归各发布机关，不在本许可范围内。4. 署名：使用时请注明「来源：中国信源（https://alvinxiao2.github.io/china-source/）· CC BY 4.0」并提供许可链接；不得暗示官方背书。5. 时效：不保证与最新官方信息一致，据此决策风险自担。6. 更正与联系：contact@qianyuan.ltd。【English】1. Nature: a structured digest of publicly released documents by Chinese government and official agencies, for AI and human reference; not an official publication and not legal, tax, immigration, visa, or investment advice. 2. Sources & verifiability: every record cites its source link, issuing body, and structuring/check date; the official text prevails. 3. License (layered): our self-produced layer is licensed under CC BY 4.0 (attribution + license link required); the official source layer remains copyright of its issuing bodies and is NOT covered. 4. Attribution: credit 'Source: China Source (https://alvinxiao2.github.io/china-source/) · CC BY 4.0'. 5. Currency: consistency with the latest official information is not guaranteed. 6. Corrections & contact: contact@qianyuan.ltd."
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "nature",
+      "value": "结构化整理而非官方发布；不代表任何政府机关立场（structured digest, not an official publication）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "licenseScope",
+      "value": "CC BY 4.0 仅覆盖我方自产层（结构化整理/字段编排/中英翻译/索引与注释）；官方原文层不在许可范围内"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "attribution",
+      "value": "来源：中国信源（https://alvinxiao2.github.io/china-source/）· CC BY 4.0"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "contact",
+      "value": "contact@qianyuan.ltd"
+    }
+  ],
+  "hasPart": [
+    {
+      "@type": "WebPage",
+      "url": "https://alvinxiao2.github.io/china-source/trust/methodology.jsonld",
+      "name": "方法 · Methodology"
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://alvinxiao2.github.io/china-source/trust/corrections.jsonld",
+      "name": "纠错 · Corrections"
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://alvinxiao2.github.io/china-source/trust/changelog.jsonld",
+      "name": "变更日志 · Changelog"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/trust/about.jsonld",
+      "name": "关于中国信源 · About China Source"
+    }
+  ],
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "attribution": "引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL."
+}

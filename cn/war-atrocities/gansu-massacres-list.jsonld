@@ -1,0 +1,334 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:gansu-massacres-list",
+  "name": "日军轰炸甘肃造成的惨案名录（部分）",
+  "description": "抗日战争纪念网《日军轰炸兰州及甘肃各地实录》一文所列日军轰炸甘肃造成的惨案，按该文小标题逐案收录，共 14 项，逐项记载时间、地点、死难人数与原文记述。该文为转载综述，所列惨案为举例性质，不是甘肃全省的完整统计。",
+  "numberOfItems": 14,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "兰州拱星墩飞机场轰炸",
+      "item": {
+        "@type": "Event",
+        "name": "兰州拱星墩飞机场轰炸",
+        "startDate": "1937年12月4日",
+        "location": {
+          "@type": "Place",
+          "name": "兰州市拱星墩飞机场及其附近地区"
+        },
+        "description": "1937年12月4日10点50分至12点之间，11架日机空袭兰州拱星墩飞机场及其附近地区，共投弹12枚，炸死3人，炸伤2人，炸毁房屋3间。",
+        "casualties": "炸死3人，炸伤2人，炸毁房屋3间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "兰州拱星墩飞机场再次被炸",
+      "item": {
+        "@type": "Event",
+        "name": "兰州拱星墩飞机场再次被炸",
+        "startDate": "1937年12月21日",
+        "location": {
+          "@type": "Place",
+          "name": "兰州市拱星墩飞机场及其附近地区"
+        },
+        "description": "1937年12月21日11点至12点45分之间，9架日机再次空袭兰州拱星墩飞机场及其附近地区，共投弹14枚，炸死3人，炸伤4人，震倒房屋30间。",
+        "casualties": "炸死3人，炸伤4人，震倒房屋30间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "平凉县城轰炸",
+      "item": {
+        "@type": "Event",
+        "name": "平凉县城轰炸",
+        "startDate": "1939年2月9日",
+        "location": {
+          "@type": "Place",
+          "name": "平凉县城"
+        },
+        "description": "1939年2月9日，平凉两次遭11架日机空袭，共投弹73枚，炸死126人，炸伤51人，炸毁房屋156间，骆驼牛马死伤甚多。",
+        "casualties": "炸死126人，炸伤51人，炸毁房屋156间，骆驼牛马死伤甚多"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "靖远县城轰炸",
+      "item": {
+        "@type": "Event",
+        "name": "靖远县城轰炸",
+        "startDate": "1939年2月12日",
+        "location": {
+          "@type": "Place",
+          "name": "靖远县城内"
+        },
+        "description": "1939年2月12日，9架日机空袭靖远县城内，投弹44枚，炸死3人，炸伤30人，炸毁房屋25间。",
+        "casualties": "投弹44枚，炸死3人，炸伤30人，炸毁房屋25间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "兰州机场及市区轰炸",
+      "item": {
+        "@type": "Event",
+        "name": "兰州机场及市区轰炸",
+        "startDate": "1939年2月20日",
+        "location": {
+          "@type": "Place",
+          "name": "兰州拱星墩及西固城飞机场、城内市区"
+        },
+        "description": "1939年2月20日，30架日机三次空袭兰州拱星墩及西固城飞机场、城内市区，投弹100枚，炸死25人，炸伤17人，炸毁房屋100间，震倒房屋57间，并炸毁机场待修理的飞机3架。",
+        "casualties": "炸死25人，炸伤17人，炸毁房屋100间，震倒房屋57间，炸毁机场待修理的飞机3架"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "兰州城内外轰炸",
+      "item": {
+        "@type": "Event",
+        "name": "兰州城内外轰炸",
+        "startDate": "1939年2月23日",
+        "location": {
+          "@type": "Place",
+          "name": "兰州城内外市区"
+        },
+        "description": "1939年2月23日，20架日机空袭兰州城内外市区，投弹58枚，炸死4人，炸伤26人，炸毁房屋780间。",
+        "casualties": "炸死4人，炸伤26人，炸毁房屋780间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "平凉县城及东关轰炸",
+      "item": {
+        "@type": "Event",
+        "name": "平凉县城及东关轰炸",
+        "startDate": "1939年2月23日",
+        "location": {
+          "@type": "Place",
+          "name": "平凉县城内及东关"
+        },
+        "description": "1939年2月23日，35架日机三次空袭平凉县城内及东关，投弹30枚，炸死1人，炸伤10人，炸毁房屋10间。",
+        "casualties": "炸死1人，炸伤10人，炸毁房屋10间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "平凉县城再次被炸",
+      "item": {
+        "@type": "Event",
+        "name": "平凉县城再次被炸",
+        "startDate": "1939年3月7日",
+        "location": {
+          "@type": "Place",
+          "name": "平凉县城内外"
+        },
+        "description": "1939年3月7日，15架日机两次空袭平凉县城内外，投弹60枚，炸死7人，炸伤1人，炸毁房屋300间，震倒40间，并散发传单。",
+        "casualties": "炸死7人，炸伤1人，炸毁房屋300间，震倒40间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "永昌县城轰炸",
+      "item": {
+        "@type": "Event",
+        "name": "永昌县城轰炸",
+        "startDate": "1939年3月7日",
+        "location": {
+          "@type": "Place",
+          "name": "永昌县城内"
+        },
+        "description": "1939年3月7日，12架日机空袭永昌县城内，投弹40枚，炸死22人，炸伤11人，炸毁房屋35间，炸死牲畜17头。",
+        "casualties": "炸死22人，炸伤11人，炸毁房屋35间，炸死牲畜17头"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "泾川县第一区轰炸",
+      "item": {
+        "@type": "Event",
+        "name": "泾川县第一区轰炸",
+        "startDate": "1939年3月15日",
+        "location": {
+          "@type": "Place",
+          "name": "泾川县属第一区"
+        },
+        "description": "1939年3月15日，26架日机空袭泾川县属第一区，投弹4枚，炸死6人，炸伤2人，炸毁房屋(窑洞)2间。",
+        "casualties": "炸死6人，炸伤2人，炸毁房屋(窑洞)2间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "兰州十一月末至十二月初连续轰炸",
+      "item": {
+        "@type": "Event",
+        "name": "兰州十一月末至十二月初连续轰炸",
+        "startDate": "1939年11月27日、29日、12月1日",
+        "location": {
+          "@type": "Place",
+          "name": "兰州红山根、拱星墩飞机场及省会防护总团各分团所在地"
+        },
+        "description": "1939年11月27日、29日、12月1日，日机在省会防护总团第一至第六分团所在地及红山根、拱星墩飞机场共投弹308枚，炸死男63人、女19人，伤男34人、女21人，损毁房屋1756间。",
+        "casualties": "共投弹308枚，炸死男63人、女19人，伤男34人、女21人，损毁房屋1756间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "兰州“一二·二六”大轰炸",
+      "item": {
+        "@type": "Event",
+        "name": "兰州“一二·二六”大轰炸",
+        "startDate": "1939年12月26日—28日",
+        "location": {
+          "@type": "Place",
+          "name": "兰州城内外、机场及市中心区"
+        },
+        "description": "1939年12月26、27、28三日，日机轰炸兰州，炸死市民男女共75名，伤市民男女共45名，损毁房屋7053间(略被震损者未在其内)，当时被炸无家可归贫苦市民计517户、合计1835名。",
+        "casualties": "炸死市民男女共75名，伤市民男女共45名，损毁房屋7053间，无家可归市民517户计1835名"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "兰州八月三十一日轰炸",
+      "item": {
+        "@type": "Event",
+        "name": "兰州八月三十一日轰炸",
+        "startDate": "1941年8月31日",
+        "location": {
+          "@type": "Place",
+          "name": "兰州市区（含萃英门内各学校、机关及中山市场一带）"
+        },
+        "description": "1941年8月31日10点30分，10架日机分3批侵入兰州市上空，投弹65枚，共炸死男7人，炸伤男8人、女2人，炸毁房屋400间。",
+        "casualties": "投弹65枚，炸死男7人，炸伤男8人、女2人，炸毁房屋400间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "武威县城轰炸",
+      "item": {
+        "@type": "Event",
+        "name": "武威县城轰炸",
+        "startDate": "1941年6月22日、8月31日",
+        "location": {
+          "@type": "Place",
+          "name": "武威县"
+        },
+        "description": "1941年6月22日和8月31日，武威县两次遭共52架(每次26架)日机轰炸，投弹300枚，共炸死243人，炸伤187人。",
+        "casualties": "2次共52架（每次26架），投弹300枚，炸死243人，炸伤187人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-2905-146126.html",
+  "datePublished": "2025-05-25",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-2905-146126.html",
+  "documentTitle": "日军轰炸兰州及甘肃各地实录",
+  "documentTitleEn": "A Verbatim Record of Japanese Air Raids on Lanzhou and Other Parts of Gansu",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "来源为甘肃省档案馆编《晚清以来甘肃印象》所收《日军轰炸兰州及甘肃各地实录》，抗日战争纪念网「日寇暴行·惨案实录·甘肃惨案」栏目转载（2025-05-25）。",
+    "甘肃未遭日军地面部队侵占，本件全部为日机空袭个案；按原文逐次空袭记载立条，行内时间、地点、伤亡数字均照原文串写，未作换算或合计。",
+    "原文另有按年度、按市县的汇总数（如全省1937—1941年空袭71次、死亡821人、受伤605人），属汇总口径，不单独立条；原文只给年份未给具体日期或日机的个案（如陇西全县死亡67人、西和县无投弹）亦不立条。",
+    "1939年12月26—28日一项，原文并存两套统计（警察局呈文75死45伤／同卷另记41男14女死），本件取有明确分项与房屋数的一套，另一口径在 notes 中不作合并。"
+  ],
+  "evidence": [
+    {
+      "anchor": "1937年12月4日10点50分至12点之间，兰州拱星墩飞机场及其附近地区遭受11架日机的空袭，共投弹12枚，炸死3人，炸伤2人，炸毁房屋3间"
+    },
+    {
+      "anchor": "同年12月21日11点至12点45分之间，兰州拱星墩飞机场及其附近地区又遭受9架日机的空袭，共投弹14枚，炸死3人，炸伤4人，震倒房屋30间"
+    },
+    {
+      "anchor": "1939年2月9日10点50分至15点之间，平凉2次遭受日机共11架的空袭，共投弹73枚，炸死126人，炸伤51人，炸毁房屋156间"
+    },
+    {
+      "anchor": "同年2月12日11点55分至14点40分之间，靖远县城内遭受9架日机的空袭，投弹44枚，炸死3人，炸伤30人，炸毁房屋25间"
+    },
+    {
+      "anchor": "同年2月20日13点20分至16点04分之间，兰州拱星墩及西固城飞机场、城内市区3次遭受日机共30架的空袭，投弹100枚，炸死25人，炸伤17人"
+    },
+    {
+      "anchor": "同年2月23日11点04分至14点49分之间，兰州城内外市区遭受20架日机的空袭，投弹58枚，炸死4人，炸伤26人，炸毁房屋780间"
+    },
+    {
+      "anchor": "同年2月23日11点04分至14点49分之间，平凉县城内及东关3次遭受日机共35架的空袭，投弹30枚，炸死1人，炸伤10人，炸毁房屋10间"
+    },
+    {
+      "anchor": "同年3月7日10点50分至15点30分之间，平凉县城内外2次遭受日机共15架的空袭，投弹60枚，炸死7人，炸伤1人，炸毁房屋300间"
+    },
+    {
+      "anchor": "同年3月7日10点50分至15点30分之间，永昌县城内遭受12架日机的空袭，共投弹40枚，炸死22人，炸伤11人，炸毁房屋35间"
+    },
+    {
+      "anchor": "同年3月15日8点39分之后，泾川县属第一区遭受26架日机的空袭，共投弹4枚，炸死6人，炸伤2人"
+    },
+    {
+      "anchor": "共投弹308枚，炸死男63人、女19人，伤男34人、女21人，损毁房屋1756间"
+    },
+    {
+      "anchor": "炸死市民男女共75名，伤市民男女共45名"
+    },
+    {
+      "anchor": "损毁房屋7053间(略被震损者，未在其内)"
+    },
+    {
+      "anchor": "计517户，合计1835名"
+    },
+    {
+      "anchor": "投弹65枚，共炸死男7人炸伤男8人女2人炸毁房层400间"
+    },
+    {
+      "anchor": "1941年6月22日和8月31日，该县2次遭受共52架(每次26架)日机的轰炸，投弹300枚，共炸死243人，炸伤187人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《日军轰炸兰州及甘肃各地实录》（2025-05-25）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-2905-146126.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-2905-146126.html",
+      "name": "日军轰炸兰州及甘肃各地实录"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/gansu-massacres-list.jsonld",
+      "name": "日军轰炸甘肃造成的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

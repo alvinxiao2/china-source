@@ -1,0 +1,233 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-immigration:entry-flow",
+  "name": "外国人入境深圳全流程",
+  "alternateName": "Foreigner Entry Flow to Shenzhen",
+  "description": "外国人入境深圳全流程，覆盖签证、居留、口岸通关、支付、通信、住宿登记与合规事项。签证方面：55 国公民可享 240 小时过境免签；中国已与 29 个国家签订全面互免签证协定、对 50 个国家实行单方面免签（过境不超过 30 日）；持签证入境的外国人可在停留期限届满前申请延长停留期限。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "过境免签",
+      "value": "240 小时过境免签（55 国公民）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "免签政策",
+      "value": "全面互免 29 国；单方面免签 50 国（过境不超过 30 日）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "居留许可申办期限",
+      "value": "自入境之日起 30 日内"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "住宿登记",
+      "value": "酒店前台办理；其他住所在 24 小时内向公安派出所申报"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "深圳口岸",
+      "value": "涵盖公路、铁路、水运（港口/邮轮）与航空口岸"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "应急与咨询",
+      "value": "110 / 119 / 120；移民与出入境事务咨询 12367"
+    }
+  ],
+  "numberOfItems": 16,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/visa/240h-transit.jsonld",
+      "identifier": "creativework:cn:visa:240h-transit",
+      "name": "240 小时过境免签",
+      "sourceType": "official",
+      "entityPath": "visa/240h-transit"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/visa/visa-extension.jsonld",
+      "identifier": "creativework:cn:visa:visa-extension",
+      "name": "办理签证延期",
+      "sourceType": "official",
+      "entityPath": "visa/visa-extension"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/visa/visa-free-entry.jsonld",
+      "identifier": "creativework:cn:visa:visa-free-entry",
+      "name": "外国旅客免签来华政策（全面互免 / 单方面 / 区域性）",
+      "sourceType": "official",
+      "entityPath": "visa/visa-free-entry"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/residence/hk-macau-travel-permit.jsonld",
+      "identifier": "creativework:cn:residence:hk-macau-travel-permit",
+      "name": "申请办理港澳居民来往内地通行证（非中国籍）",
+      "sourceType": "official",
+      "entityPath": "residence/hk-macau-travel-permit"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/residence/permanent-resident-id.jsonld",
+      "identifier": "creativework:cn:residence:permanent-resident-id",
+      "name": "申办外国人永久居留身份证",
+      "sourceType": "official",
+      "entityPath": "residence/permanent-resident-id"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/residence/residence-permit.jsonld",
+      "identifier": "creativework:cn:residence:residence-permit",
+      "name": "办理居留许可",
+      "sourceType": "official",
+      "entityPath": "residence/residence-permit"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/foreigner-visa-residence-guides.jsonld",
+      "identifier": "creativework:cn:shenzhen-immigration:foreigner-visa-residence-guides",
+      "name": "外国人入出境及停（居）留——国家移民管理局办事指引清单",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/foreigner-visa-residence-guides"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/port-visa-authorities.jsonld",
+      "identifier": "creativework:cn:shenzhen-immigration:port-visa-authorities",
+      "name": "中国主要口岸签证机关联系方式（含深圳口岸）",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/port-visa-authorities"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/stay-permit-guide.jsonld",
+      "identifier": "creativework:cn:shenzhen-immigration:stay-permit-guide",
+      "name": "外国人停留证件签发、换发、补发服务指南",
+      "sourceType": "official",
+      "entityPath": "shenzhen-immigration/stay-permit-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/customs/passenger-clearance-guide.jsonld",
+      "identifier": "creativework:cn:customs:passenger-clearance-guide",
+      "name": "进出境旅客通关与行李物品监管指南（海关总署英文站）",
+      "sourceType": "official",
+      "entityPath": "customs/passenger-clearance-guide"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/transport/port-crossing.jsonld",
+      "identifier": "creativework:cn:transport:port-crossing",
+      "name": "深圳口岸通关",
+      "sourceType": "official",
+      "entityPath": "transport/port-crossing"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/payment/foreign-card-binding.jsonld",
+      "identifier": "creativework:cn:payment:foreign-card-binding",
+      "name": "境外银行卡绑定移动支付",
+      "sourceType": "official",
+      "entityPath": "payment/foreign-card-binding"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/stay/accommodation-registration.jsonld",
+      "identifier": "creativework:cn:stay:accommodation-registration",
+      "name": "来华入境后办理住宿登记",
+      "sourceType": "official",
+      "entityPath": "stay/accommodation-registration"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/connectivity/sim-card.jsonld",
+      "identifier": "creativework:cn:connectivity:sim-card",
+      "name": "办理通信卡（手机 SIM 卡 / eSIM）",
+      "sourceType": "official",
+      "entityPath": "connectivity/sim-card"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/connectivity/mobile-data-plan.jsonld",
+      "identifier": "creativework:cn:connectivity:mobile-data-plan",
+      "name": "选择移动通信服务套餐",
+      "sourceType": "official",
+      "entityPath": "connectivity/mobile-data-plan"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/compliance/stay-and-work-validity.jsonld",
+      "identifier": "creativework:cn:compliance:stay-and-work-validity",
+      "name": "在华工作生活需关注的有效期与合规事项",
+      "sourceType": "official",
+      "entityPath": "compliance/stay-and-work-validity"
+    }
+  ],
+  "source": "https://ga.sz.gov.cn/",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://ga.sz.gov.cn/",
+  "documentTitle": "深圳市公安局",
+  "documentTitleEn": "Shenzhen Municipal Public Security Bureau",
+  "documentIssuers": [
+    "深圳市公安局",
+    "国家移民管理局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市公安局、国家移民管理局（《深圳市公安局》 https://ga.sz.gov.cn/）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "入境全流程条目（签证/居留/口岸通关/支付/通信/住宿登记/合规）取自国家移民管理局、深圳市公安局及海关总署等公开页，逐字转写。"
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "keywords": [
+    "въезд иностранцев в Шэньчжэнь",
+    "entrada de extranjeros a Shenzhen",
+    "دخول الأجانب إلى شنتشن",
+    "别名：Entry Flow for Foreigners Arriving in Shenzhen（英文名待核）"
+  ],
+  "isRelatedTo": [
+    {
+      "@id": "howto:cn:apec:accommodation-registration"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ga.sz.gov.cn/",
+      "name": "深圳市公安局"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-immigration/entry-flow.jsonld",
+      "name": "外国人入境深圳全流程"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

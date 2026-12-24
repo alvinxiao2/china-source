@@ -1,0 +1,119 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:guizhou-massacres-list",
+  "name": "Massacres Caused by Japanese Bombing in Guizhou (Partial List)",
+  "description": "Massacres caused by Japanese bombing in Guizhou listed in the article \"Japanese Atrocities: Japanese Atrocities in Guizhou Province, February 1939 - December 1944 (Part 1)\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 3 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Guizhou Province.",
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "February 4 Bombing of Guiyang",
+      "item": {
+        "@type": "Event",
+        "name": "February 4 Bombing of Guiyang",
+        "startDate": "1939年2月4日",
+        "location": {
+          "@type": "Place",
+          "name": "Guiyang, Guizhou"
+        },
+        "description": "At about 11 a.m. on 4 February 1939, 18 Japanese heavy bombers entered Guiyang from Dongshanyakou and bombed in three columns along Zhongshan East Road, DashiZi, Zhongshan West Road, Fushui Middle Road and Dayu Street, dropping nearly 200 bombs, many of them incendiaries. More than 200 people were killed or wounded on the square where thousands were assembled for air-defence instruction; more than 40 were killed in a courtyard at Taipingqiao; 3 policemen died at the DashiZi traffic post. Across the city 488 people were killed, 735 seriously wounded, 1326 buildings destroyed, with property losses above 33800000 yuan.",
+        "casualtiesEn": "炸死488人，重伤735人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Libo Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Libo Massacre",
+        "startDate": "1944年11月下旬",
+        "location": {
+          "@type": "Place",
+          "name": "Libo County, Guizhou"
+        },
+        "description": "In late November 1944 the Japanese 11th Army invaded Libo from Guangxi in two columns; more than 1000 troops entered the county seat through the south gate on 3 December, withdrew at dawn on the 4th and left the county by the 8th. They shot unarmed civilians at will, used poison gas against people hiding in caves, raped women and then killed them, killing nearly 2000 people and wounding more than 3000; houses of more than 7000 households in 13 townships were burned or bombed, more than 7000 farm cattle and 15000 pigs were slaughtered, and more than 20000 people were left homeless.",
+        "casualtiesEn": "屠杀群众近2000人，打伤3000多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Japanese Atrocities in Sandu County",
+      "item": {
+        "@type": "Event",
+        "name": "Japanese Atrocities in Sandu County",
+        "startDate": "1944年11月27日",
+        "location": {
+          "@type": "Place",
+          "name": "Sandu County, Guizhou"
+        },
+        "description": "On 27 November 1944 more than 1500 troops of the 6th Regiment, Japanese 3rd Division advanced from Jiarong Township in Libo into Jiuqian, occupying it on the 28th and killing 13 villagers, wounding 7 and burning 253 houses; on the 29th they entered Sandong Township, firing on and gassing people hiding in Banli Cave, killing and gassing more than 30; on the 30th they advanced on Sandu, burning 84 houses of 28 households on the way and killing 15 people along the six li from Sanhe to Danyao. Returning on 5 December they burned more than 80 houses at Shangjiang. In about five days in Sandu they killed 119 innocent civilians and wounded 180.",
+        "casualtiesEn": "打死无辜群众119人，打伤180人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-680-151406.html",
+  "datePublished": "2026-02-10",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-680-151406.html",
+  "documentTitle": "日寇暴行：1939年2月-1944年12月日军在贵州省的暴行（上）",
+  "documentTitleEn": "Japanese Atrocities: Japanese Atrocities in Guizhou Province, February 1939 - December 1944 (Part 1)",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "This list uses a single source, \"Japanese Atrocities in Guizhou Province, February 1939 - December 1944 (Part 1)\", with 3 entries whose sections give independent death tolls; no other article was spliced in.",
+    "The source's section 'Japanese Air Bombing of Guizhou' is a year-by-year chronology of raids for 1938-1942; its 4 February 1939 item duplicates the 'February 4 Bombing of Guiyang' section, so it is not listed separately.",
+    "Figures are transcribed exactly as in the source, without conversion or summing; where the source records variant accounts, the main narrative figure is used.",
+    "The source is a repost by the War of Resistance Memorial website of 'A General Record of Japanese Atrocities in China'; it is a media source (sourceType=media), not an official archive."
+  ],
+  "evidence": [
+    {
+      "anchor": "被炸死者488人，重伤735人"
+    },
+    {
+      "anchor": "屠杀群众近2000人，打伤3000多人"
+    },
+    {
+      "anchor": "打死无辜群众119人，打伤180人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Japanese Atrocities: Japanese Atrocities in Guizhou Province, February 1939 - December 1944 (Part 1)\" (2026-02-10)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-680-151406.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-680-151406.html",
+      "name": "日寇暴行：1939年2月-1944年12月日军在贵州省的暴行（上）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/guizhou-massacres-list.jsonld",
+      "name": "Massacres Caused by Japanese Bombing in Guizhou (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

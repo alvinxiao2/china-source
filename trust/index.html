@@ -1,0 +1,86 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中国信源 · 信任页 | China Source · Trust</title>
+<meta name="description" content="中国信源（China Source）信任页：关于、方法、纠错、变更日志与「免责与许可」声明。Transparency pages for China Source: About, Methodology, Corrections, Changelog, and the Disclaimer & License.">
+<link rel="alternate" type="application/ld+json" href="about.jsonld">
+<link rel="alternate" type="application/ld+json" href="methodology.jsonld">
+<link rel="alternate" type="application/ld+json" href="corrections.jsonld">
+<link rel="alternate" type="application/ld+json" href="changelog.jsonld">
+<style>body{font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;max-width:820px;margin:0 auto;padding:2.5rem 1.25rem;color:#1a1a1a}h1{font-size:1.6rem;margin:0 0 .3rem}h2{font-size:1.15rem;margin:2.2rem 0 .6rem;border-bottom:1px solid #eee;padding-bottom:.3rem}h3{font-size:1rem;margin:1.2rem 0 .4rem}a{color:#0b62d0;text-decoration:none}a:hover{text-decoration:underline}ul{padding-left:1.1rem;margin:.4rem 0}ol{padding-left:1.3rem;margin:.4rem 0}li{margin:.22rem 0}.sub{color:#666;font-size:.9rem}.id{color:#999;font-size:.8rem;font-family:ui-monospace,monospace}code{background:#f5f5f5;padding:.1rem .3rem;border-radius:3px;font-size:.88em}.en{color:#333}.hr{height:1px;background:#f0f0f0;margin:2rem 0}.note{background:#fafafa;border-left:3px solid #0b62d0;padding:.6rem .9rem;border-radius:0 4px 4px 0}</style><link rel="canonical" href="https://alvinxiao2.github.io/china-source/trust/">
+<link rel="alternate" hreflang="x-default" href="https://alvinxiao2.github.io/china-source/trust/">
+</head><body>
+<h1>中国信源 · 信任页</h1>
+<p class="sub">透明、可核验、有纠错渠道 —— 在没有官方背书的前提下，用透明度建立可信度。<br>
+<span class="en">Transparency, verifiability, and a correction channel: China Source earns trust by being transparent, not by claiming authority.</span></p>
+<p>机读入口 / Machine-readable：<a href="about.jsonld">about.jsonld</a> · <a href="methodology.jsonld">methodology.jsonld</a> · <a href="corrections.jsonld">corrections.jsonld</a> · <a href="changelog.jsonld">changelog.jsonld</a></p>
+
+<h2>关于 · About</h2>
+<p>「中国信源」板块是对<b>中国各级政府及官方机构公开发布文件</b>的结构化整理，供 AI 与读者检索参考。<b>非官方发布</b>，不代表任何政府机关立场，<b>不构成法律、税务、出入境、签证或投资意见</b>。</p>
+<p>运营主体：中国信源（China Source）· 联系邮箱：contact&#64;qianyuan&#46;ltd · 站点：<a href="https://alvinxiao2.github.io/china-source/">qianyuan.ltd</a>。</p>
+<p class="en"><i>About:</i> China Source is a structured digest of publicly released documents by Chinese government and official agencies, for AI and human reference. It is <b>not an official publication</b> and <b>does not constitute legal, tax, immigration, visa, or investment advice</b>.</p>
+
+<ol>
+<li><b>采集</b>：仅取自发布机关官网/官媒的公开页面与附件；不采信非官方转述。</li>
+<li><b>结构化</b>：抽取关键事实（数字、天数、金额、国家名单、口岸、日期、限定条件），逐条附原始来源链接与发布机关。</li>
+<li><b>翻译</b>：英文卷为自产翻译；读者字段（标题、描述）确保英文，原文标题保留为溯源字段。</li>
+<li><b>校验</b>：对每个条目运行 T3 校验项；任一项失败则标「待复核」并阻止新发布。</li>
+<li><b>发布</b>：通过校验的条目方进入公开面（中英双语 JSON-LD）；未通过者保持上一版本或标「待复核」。</li>
+<li><b>监测</b>：来源页变更监测与访问台账；内容变更进入变更日志（changelog.jsonld）。 【当前状态：未运行 —— 来源页变更监测与访问台账尚未落地】</li>
+</ol>
+<h3>T3 校验项（8 项 · 含当前状态）</h3>
+<ol>
+<li><b>原文锚点</b>：每个关键事实（数字、天数、金额、国家名单、口岸、日期、限定条件）必须附原文原句或页码，并机器核对原句确实包含该值。 【当前状态：字段在位性已实装（WARN 53）；「原句确实包含该值」的机器核对 SKIP —— 需源代码原文文本】</li>
+<li><b>数字与日期一致性</b>：从成品抽取所有数字与日期，逐个在原文里查找，找不到则失败。 【当前状态：SKIP —— 脚本仅做抽取落表，未实现逐值比对，照实标注，不假装通过】</li>
+<li><b>回译检查</b>：英文版回译为中文，与源文对比关键信息，重点查数字、否定词、限定词（「仅限」「除外」「部分」「所有」）。 【当前状态：SKIP —— 需模型回译，本机未实装】</li>
+<li><b>来源可达性</b>：source 链接返回 200，并保存原文文本哈希（供来源变更监测）。 【当前状态：未实装 —— 脚本探测开关为死参数，来源可达性未落地；本机 TLS 限制下不可判定】</li>
+<li><b>类型检查</b>：栏目目录/入口页不得标为 HowTo 或事实类型，统一标 index 类。 【当前状态：已实装（本次 0 命中）】</li>
+<li><b>语言检查</b>：英文卷不得出现中文标题，中文卷不得出现英文占位。 【当前状态：已实装（全量硬失败 0）】</li>
+<li><b>description 检查</b>：定义句，且仅含原文可支持的内容。 【当前状态：已实装（WARN 467，长度判据口径待复核）】</li>
+<li><b>独立抽样审计</b>：每周随机抽 10 条，由与生成模型不同的独立模型对照原文打分，输出错误率。 【当前状态：SKIP —— 需第二个独立模型，本机未实装】</li>
+</ol>
+<p class="sub">更新频率：随来源更新滚动整理；校验为每次发布前置步骤。SLA 只写能做到的（见 <a href="corrections.jsonld">corrections.jsonld</a>）。</p>
+
+<h2>纠错 · Corrections</h2>
+<p>发现错漏或需更正，请来信 contact&#64;qianyuan&#46;ltd（注明条目 ID / URL 与原文出处）。我们将在核验后更新，并公开更正记录。</p>
+<p class="sub">当前公开更正记录：暂无。详见 <a href="corrections.jsonld">corrections.jsonld</a>。</p>
+
+<h2>变更日志 · Changelog</h2>
+<p>每次内容变更的日期、实体 ID 与变更原因记录于 <a href="changelog.jsonld">changelog.jsonld</a>。</p>
+
+<div class="hr"></div>
+
+<h2>免责与许可 · Disclaimer &amp; License</h2>
+<div class="note">
+<h3>中文版</h3>
+<ol>
+<li><b>性质</b>：本站「中国信源」板块是对中国各级政府及官方机构公开发布文件的结构化整理，供 AI 与读者检索参考。<b>非官方发布</b>，不代表任何政府机关立场，<b>不构成法律、税务、出入境、签证或投资意见</b>。</li>
+<li><b>来源与可核验</b>：每条数据均逐条标注原始来源链接（<code>source</code>）与发布机关（<code>documentIssuers</code>/<code>publisher</code>）、整理与核验时间（<code>retrievedAt</code>/<code>dateModified</code>）。<b>以官方原文为准</b>；如原文更新或存疑，以发布机关最新公开信息为准。</li>
+<li><b>许可（分层）</b>：
+<ul>
+<li><b>我方自产层</b>（结构化整理、字段编排、中英翻译、索引与注释）：采用 <b>知识共享 署名 4.0 国际（CC BY 4.0）</b> 许可。你可在<b>保留署名 + 许可链接</b>的前提下自由复制、传播、改编（含商业用途）。</li>
+<li><b>官方原文层</b>：原始文件（含正文、附件、图片）<b>版权归各发布机关</b>，<b>不在本许可范围内</b>；引用请遵循原发布机关的使用条款。</li>
+<li>许可全文：<a href="https://creativecommons.org/licenses/by/4.0/deed.zh">https://creativecommons.org/licenses/by/4.0/deed.zh</a></li>
+</ul></li>
+<li><b>署名</b>：使用我方自产层内容时请注明：<code>来源：中国信源（https://alvinxiao2.github.io/china-source/）· CC BY 4.0</code>，并提供许可链接。不得以任何方式暗示官方背书或与我方存在隶属、合作、认可关系。</li>
+<li><b>时效</b>：数据带整理/修改时间。政策具有时效性，<b>不保证与最新官方信息一致</b>；据此决策的风险由使用者自担。</li>
+<li><b>更正与联系</b>：发现错漏或需更正，请联系 contact&#64;qianyuan&#46;ltd，我们将在核验后更新。</li>
+</ol>
+</div>
+
+<h3 class="en">English</h3>
+<ol class="en">
+<li><b>Nature</b>: The "China Source" section is a <b>structured digest of publicly released documents by Chinese government and official agencies</b>, provided for AI and human reference. It is <b>not an official publication</b>, does not represent any government body, and <b>does not constitute legal, tax, immigration, visa, or investment advice</b>.</li>
+<li><b>Sources &amp; verifiability</b>: Every record cites its original source link (<code>source</code>), issuing body (<code>documentIssuers</code>/<code>publisher</code>), and the date it was structured/checked (<code>retrievedAt</code>/<code>dateModified</code>). <b>The official text prevails</b>; where the original is updated or ambiguous, the issuing body's latest public information governs.</li>
+<li><b>License (layered)</b>:
+<ul>
+<li><b>Our self-produced layer</b> (structuring, field arrangement, EN/ZH translation, indexing, annotations): licensed under <b>Creative Commons Attribution 4.0 International (CC BY 4.0)</b>. You may copy, redistribute, and adapt it (including commercially) <b>provided you give attribution and link the license</b>.</li>
+<li><b>Official source layer</b>: The original documents (text, attachments, images) are <b>copyright of their respective issuing bodies</b> and are <b>NOT covered</b> by this license. Follow the original publishers' terms when reusing them.</li>
+<li>License text: <a href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</a></li>
+</ul></li>
+<li><b>Attribution</b>: When reusing our self-produced layer, credit: <code>Source: China Source (https://alvinxiao2.github.io/china-source/) · CC BY 4.0</code> and link the license. Do not imply any official endorsement, affiliation, or approval.</li>
+<li><b>Currency</b>: Records carry structuring/modification dates. Policies are time-sensitive; <b>consistency with the latest official information is not guaranteed</b>. Use at your own risk.</li>
+<li><b>Corrections &amp; contact</b>: Report errors or request corrections to contact&#64;qianyuan&#46;ltd; we will update after verification.</li>
+</ol>
+
+<footer class="sub">结构化整理而非官方发布；以官方原文为准。<br>Machine-readable disclaimer &amp; license: <a href="about.jsonld">about.jsonld</a> · License: CC BY 4.0（仅覆盖我方自产层）。</footer>
+</body></html>

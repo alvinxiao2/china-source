@@ -1,0 +1,41 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wulanchabu-profile:social-undertakings",
+  "name": "社会事业",
+  "alternateName": "Social Undertakings",
+  "description": "乌兰察布社会事业栏目页，长正文直接嵌入栏目页，记述2025年民生保障情况。含城镇新增就业6577人、开展职业技能培训1.95万人次，学前一年免费政策惠及8356名幼儿、新增学位1620个，获批国家级临床重点专科1个，建成乡镇区域养老服务中心15个、村级养老服务站122个，开展「北疆文化神州行」乌兰牧骑全国巡演155场次等。",
+  "text": [
+    "2025年，我们发展为民、服务于民，尽心竭力增福祉，民生保障水平不断提升。",
+    "就业优先战略深入实施。城镇新增就业6577人，完成任务的131.5%。开展职业技能培训1.95万人次，完成任务的195%。高校毕业生、农牧民工等重点群体就业工作扎实推进。乌兰察布职业学院获评国家级高技能人才培训基地。",
+    "教育强市建设加快推进。学前一年免费政策落地兑现，惠及8356名幼儿。建成幼儿园2所、高中1所，新增学位1620个。全面推广普及国家通用语言文字，全面推行使用国家统编教材。北京八中乌兰察布分校前旗校区建成投用，首师大乌兰察布附小、集宁一中商都分校挂牌招生。中小学幼儿园食堂全部实现自办自营。",
+    "卫生健康工作稳步提升。获批国家级临床重点专科1个、自治区级6个，建设自治区专科区域医疗中心1个。深入推进医药集中带量采购，减轻群众就医负担1.6亿元。355名、2282人次北京专家赴我市开展“名医带培”工作，老百姓在家门口就享受到了优质医疗服务。启动发放首批育儿补贴，近亿元资金精准直达3.5万户婴幼儿家庭。",
+    "养老服务体系不断健全。建成乡镇区域养老服务中心15个、村级养老服务站122个，新增老年助餐点57个。实施特殊困难家庭适老化改造2197户，改造提升幸福院48处。4个社区被评为全国示范性老年友好型社区，2个集体荣获全国“敬老文明号”，4人获评全国敬老爱老助老模范，乌兰美入选“中国养老十大品牌”。",
+    "文化体育事业成果丰硕。开展“北疆文化神州行”乌兰牧骑全国巡演155场次。音乐剧《人民楷模都贵玛》、舞蹈《幸福家园》入选自治区精神文明建设“五个一工程”优秀作品。从《旧轨还乡》到《集宁的初雪》，文旅融合硕果累累。市广播电视发展中心荣获全国宣传系统先进集体称号。第四次全国文物普查深入推进，“皇帝北巡之碑”被自治区列入普查重大新发现。承办“蒙超”“蒙BA”等赛事，举办马拉松、“马超”等活动210余项，参与人数超120万人次。"
+  ],
+  "datePublished": "2026-02-02",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "source": "https://www.wulanchabu.gov.cn/shsy/index.html",
+  "sourceEn": "https://www.wulanchabu.gov.cn/shsy/index.html",
+  "documentTitle": "社会事业",
+  "documentTitleEn": "Social Undertakings",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《社会事业》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。",
+  "notes": [
+    "页内 <title> 为模板值「乌兰察布市人民政府」；本页 <meta name=\"ArticleTitle\"> 缺失，标题退回取自栏目名（<meta name=\"ColumnName\"> / 页内 .title_name）。"
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/shsy/index.html"
+}

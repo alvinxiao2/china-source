@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:apec:flexible-work-arrangement",
+  "name": "APEC 2026 Flexible Work Arrangements Guidance for Employers and Employees (16-20 November 2026)",
+  "alternateName": "APEC 2026 会期企业灵活工作安排指引（2026-11-16 至 11-20）",
+  "description": "The Human Resources and Social Security Bureau of Shenzhen Municipality said at a press conference that during the APEC meeting (November 16-20, 2026), enterprises are encouraged, according to their production and work situation and location, to actively create conditions to arrange remote work from home for employees. For posts that must be on site, enterprises should fully consult employees and encourage staggered or flexible commuting, giving priority to public transport such as buses and the metro. Flexible work arrangements include remote work, paid leave, staggered commuting and other forms.",
+  "text": [
+    "During the meeting (November 16-20), enterprises are encouraged, according to their production and work situation and location, to actively create conditions to arrange remote work from home for employees; for posts that must be on site, enterprises should fully consult employees and encourage staggered or flexible commuting, giving priority to public transport such as buses and the metro.",
+    "Flexible work arrangements include remote work, paid leave, staggered commuting and other forms. Enterprises may, on the basis of full consultation with employees, adopt measures suited to the enterprise, the post, the time and the location. Enterprises must strictly comply with the Labour Law and the Labour Contract Law and protect employees' lawful rights and interests."
+  ],
+  "source": "https://www.stcn.com/article/detail/4219651.html",
+  "datePublished": "2026-10-15",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-16",
+  "sourceEn": "https://www.stcn.com/article/detail/4219651.html",
+  "datePublishedBasis": "page",
+  "documentTitle": "地铁公交五折、倡导灵活办公……APEC会议临近，深圳这样保障出行",
+  "documentTitleEn": "Metro and Bus Fares Halved, Flexible Work Encouraged: Shenzhen's Travel Arrangements as APEC Approaches",
+  "documentIssuers": [
+    "Securities Times (证券时报)"
+  ],
+  "retrievedAt": "2026-10-16",
+  "dateModified": "2026-10-16",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：Securities Times (证券时报)（《地铁公交五折、倡导灵活办公……APEC会议临近，深圳这样保障出行》，https://www.stcn.com/article/detail/4219651.html）（source text in Chinese; this is a non-official translation）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-16\n非官方整理，以官方原文为准。",
+  "isBasedOn": [
+    "https://www.stcn.com/article/detail/4219651.html"
+  ],
+  "evidence": [
+    {
+      "fact": "灵活工作安排时段 2026-11-16 至 11-20 与倡导居家远程办公",
+      "anchor": "会议期间（11月16日至20日），倡导企业根据生产、工作的具体情况及所在区域，积极创造条件，安排职工居家远程办公。"
+    },
+    {
+      "fact": "错峰/弹性上下班与绿色出行",
+      "anchor": "鼓励职工错峰上下班、弹性上下班，并优先采用公交、地铁等方式绿色出行。"
+    }
+  ],
+  "notes": [
+    "This entry is an advocacy arrangement, not a mandatory requirement; enterprises should fully consult employees and comply with the Labour Law and the Labour Contract Law."
+  ],
+  "verificationStatus": "unverified",
+  "keywords": [
+    "гибкий график работы АТЭС 2026",
+    "trabajo flexible APEC 2026",
+    "العمل المرن خلال أبيك 2026",
+    "APEC 2026 Shenzhen flexible work arrangement"
+  ]
+}

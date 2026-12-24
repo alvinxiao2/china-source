@@ -1,0 +1,114 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "identifier": "howto:en:transport:shenzhen-tong",
+  "name": "Getting and Using a Shenzhen Tong Card",
+  "description": "The Shenzhen Tong card is issued and managed by Shenzhen Tong Co., Ltd.(established on 13 December 2004 with registered capital of RMB 100 million) and is used for public transport and other purposes.Passengers may obtain an ordinary Shenzhen Tong card (a deposit card with a RMB 20 deposit) or use the \"Shenzhen Tong QR code\" to ride.",
+  "inLanguage": "en",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Obtain an ordinary Shenzhen Tong card: cards can be obtained at Shenzhen Tong service outlets, metro stations, Shenzhen Tong convenience service points, and convenience stores, community supermarkets, bank branches and self-service card machines at some metro lines that display the Shenzhen Tong logo. From 1 January 2014, paying a RMB 20 deposit gives a deposit card, and the deposit is refundable upon card return as stipulated; commemorative cards are priced and issued by Shenzhen Tong at its own discretion according to market demand."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Use the Shenzhen Tong QR code to ride: open WeChat, go to Discover -> Mini Programs, search for \"Shenzhen Tong+\", and enter it. Enter your mobile number and verification code to log in; first-time use requires binding WeChat password-free payment (deducted from the WeChat balance or a bound bank card). After binding, the Shenzhen Tong QR code is shown; present the QR code to the scanning device to ride. This service uses a \"consume first, pay later, no password\" model."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Top up: top up in person at Shenzhen Tong agents displaying the top-up logo, or at bank self-service top-up machines handling Shenzhen Tong business or metro self-service top-up machines. The minimum first top-up is RMB 50, and each top-up must be a multiple of RMB 50; the maximum stored value must not exceed RMB 1,000."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Return the card: card return is available at Shenzhen Tong service outlets and other outlets displaying the card-return logo. Readable cards can be returned at Shenzhen Tong service outlets and designated outlets, while unreadable cards can only be returned at Shenzhen Tong service outlets."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Enquiries: Shenzhen Tong service hotline 0755-86699000; postal code 518131; fax (86)755 8370 7731."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Shenzhen Tong card (deposit/commemorative card)"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "WeChat \"Shenzhen Tong+\" Mini Program"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Bank card or RMB cash"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Identity document"
+    }
+  ],
+  "totalTime": "Not specified in the official source; please refer to the latest information from the processing authority.",
+  "estimatedCost": "Not specified in the official source; please refer to the latest information from the processing authority.",
+  "source": "https://www.sz.gov.cn/xxgk/sydwxxgk/jt/szt/",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://www.sz.gov.cn/xxgk/sydwxxgk/jt/szt/",
+  "documentTitle": "Shenzhen Tong — Shenzhen Government Online",
+  "documentTitleEn": "Shenzhen Tong — Shenzhen Government Online",
+  "alternateName": "深圳通-深圳政府在线",
+  "documentIssuers": [
+    "Shenzhen Government Online",
+    "Shenzhen Tong Co., Ltd."
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Government Online; Shenzhen Tong Co., Ltd. (\"Shenzhen Tong — Shenzhen Government Online\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nSelf-translation (machine translation); unofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. The Shenzhen Tong card is unregistered and cannot be reported lost; cardholders should top up as needed and keep the card safe.",
+    "The content is taken from the \"Shenzhen Tong\" subsite of the Shenzhen Government Online (Business Information: Card Application / Card Return / Top-up). The page does not state a compilation date and did not return an update date; it is recorded as \"not stated\".",
+    "Special cards such as the student card, the passenger card for persons with disabilities, the children's card, the preferential card for entitled groups, the post-paid card, bank co-branded cards and the mobile Shenzhen Tong card have separate application conditions; see the \"Card Application\" section of the same page."
+  ],
+  "isBasedOn": "https://www.sz.gov.cn/xxgk/sydwxxgk/jt/szt/",
+  "datePublishedBasis": "not-stated",
+  "evidence": [
+    {
+      "fact": "公司成立于2004年12月13日",
+      "anchor": "公司成立于2004年12月13日，注册资本1亿元人民币，由地铁集团、巴士集团、运发集团和深圳深港集团等4家股东单位组建。"
+    },
+    {
+      "fact": "第二条 本细则所称的深圳通乘车码",
+      "anchor": "第二条 本细则所称的深圳通乘车码，是指由深圳市深圳通有限公司（以下简称“深圳通公司”）基于中华人民共和国交通运输部发布的交通一卡通二维码支付技术规范标准发行的用二进制数据相对应的图形来表示数据信息的几何形体。"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/xxgk/sydwxxgk/jt/szt/",
+      "name": "Shenzhen Tong — Shenzhen Government Online"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/transport/shenzhen-tong.jsonld",
+      "name": "Getting and Using a Shenzhen Tong Card"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,118 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:sichuan-massacres-list",
+  "name": "侵华日军轰炸四川造成的惨案名录（部分）",
+  "description": "抗日战争纪念网《侵华日军暴行总实录（九）——四川》一文所列日军轰炸四川造成的惨案，按该文小标题逐案收录，共 3 项，逐项记载时间、地点、死伤人数与原文记述。该文为转载综述，所列惨案为举例性质，不是四川全省伤亡的完整统计。",
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "日机轰炸成都",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸成都",
+        "startDate": "1938年11月8日-1941年8月11日",
+        "location": {
+          "@type": "Place",
+          "name": "四川省成都市"
+        },
+        "description": "1938年11月8日起日机多次轰炸成都。1939年6月11日27架日机在盐市口一带投弹111枚，炸死市民226人、炸伤432人，焚毁房屋4709间；1940年7月24日36架日机投弹138枚，死102人、伤133人，毁房638间；1941年7月27日108架日机投弹446枚，全城82条街巷被炸被烧，毁房3205间，死594人、伤1368人。",
+        "casualties": "1941年7月27日死594人、伤1368人；1939年6月11日死226人、伤432人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "乐山“八·一九”惨案",
+      "item": {
+        "@type": "Event",
+        "name": "乐山“八·一九”惨案",
+        "startDate": "1939年8月19日",
+        "location": {
+          "@type": "Place",
+          "name": "四川省乐山县城"
+        },
+        "description": "1939年8月19日11时50分，日军侦察机一架侵入乐山城上空侦察，12时36架轰炸机低空进入，在一平方多公里的闹市区投下炸弹和烧夷弹100余枚，并用机枪扫射居民。大火中49户成为绝户，东大街王饲堂罗家6口在私人防空洞内全部闷死，较场坝街苟子言全家5口被炸死。据当时统计，被炸死838人，炸伤380人，毁房3000多幢，27条街道被炸毁，占全城四分之三面积。",
+        "casualties": "炸死838人，炸伤380人，毁房3000多幢"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "日机轰炸涪陵",
+      "item": {
+        "@type": "Event",
+        "name": "日机轰炸涪陵",
+        "startDate": "1939年7月6日-1944年6月16日",
+        "location": {
+          "@type": "Place",
+          "name": "四川省涪陵县"
+        },
+        "description": "1939年7月6日夜起日机多次空袭涪陵。1940年5月30日3架日机突袭，共投弹87枚，造成200余人死亡、120余人受伤，毁损房屋1000余幢；1940年8月19日及次日9架次投弹10枚，造成31人死亡、25人受伤，毁损房屋2000余幢；1940年10月25日投弹8枚，炸死3人、重伤5人；1944年6月16日9架日机路过龙潭镇投弹2枚，炸死7人、炸伤13人。",
+        "casualties": "1940年5月30日死200余人、伤120余人；1940年8月19日至20日死31人、伤25人"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45381.html",
+  "datePublished": "2017-02-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45381.html",
+  "documentTitle": "侵华日军暴行总实录（九）——四川",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (IX): Sichuan",
+  "documentIssuers": [
+    "抗日战争纪念网（长沙市抗战文化研究会主办）"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "本件按源文小标题逐案收录，共 3 条；源文“成都”一节按年逐次记载多次轰炸，本件作为一个条目收录，并保留其中数次明确给出的死伤数字，不拆分为多条。",
+    "数字照源文串写；成都条目同时保留 1939 年 6 月 11 日、1940 年 7 月 24 日、1941 年 7 月 27 日等各次数字，不用合计或平均数替代。",
+    "本件覆盖范围为四川省，且仅限该文所列 3 案；源文为转载综述，属媒体类来源（sourceType=media），非官方档案。"
+  ],
+  "evidence": [
+    {
+      "anchor": "死亡人数594人，包括救护人员死亡19人"
+    },
+    {
+      "anchor": "被炸死838人，炸伤380人"
+    },
+    {
+      "anchor": "这次日机共倾弹87枚，造成20Q余人死亡，伤120余人"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：抗日战争纪念网《侵华日军暴行总实录（九）——四川》（2017-02-13）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-07\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45381.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45381.html",
+      "name": "侵华日军暴行总实录（九）——四川"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/sichuan-massacres-list.jsonld",
+      "name": "侵华日军轰炸四川造成的惨案名录（部分）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

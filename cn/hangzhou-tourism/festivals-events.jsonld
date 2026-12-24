@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:hangzhou-tourism:festivals-events",
+  "name": "杭州节庆活动",
+  "alternateName": "Hangzhou Festivals and Events",
+  "description": "杭州市政府报道，5月19日中国旅游日当天，杭州文旅在千岛湖畔设主会场，串联西湖、千岛湖、黄山与东海，推出24条经典旅游线路、10个经典景观、16个经典景区和12个经典文旅活动，并同步上线“寻迹吴越游杭甬”主题线路。",
+  "text": [
+    "24条经典旅游线路、10个经典景观、16个经典景区、12个经典文旅活动（赛事），以及40余个特色乡村、特色古道、特色民宿、特色美食被重新打包成一份“文旅盲盒”。",
+    "当天，借由历史剧《太平年》的热度，一场以吴越文化为主题的“湖海对话”在活动现场展开。"
+  ],
+  "datePublished": "2026-05-20",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.hangzhou.gov.cn/col/col812269/art/2026/art_ad0f60f9a7c74580ad04c6831c4b6493.html",
+  "sourceEn": "https://www.hangzhou.gov.cn/col/col812269/art/2026/art_ad0f60f9a7c74580ad04c6831c4b6493.html",
+  "isBasedOn": "https://www.hangzhou.gov.cn/col/col812269/art/2026/art_ad0f60f9a7c74580ad04c6831c4b6493.html",
+  "documentTitle": "用一条线串起杭黄的山水、杭甬的文脉",
+  "documentTitleEn": "A Route Linking the Landscapes of Hangzhou–Huangshan and the Culture of Hangzhou–Ningbo",
+  "documentIssuers": [
+    "杭州市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：杭州市人民政府（《用一条线串起杭黄的山水、杭甬的文脉》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.hangzhou.gov.cn/col/col812269/art/2026/art_ad0f60f9a7c74580ad04c6831c4b6493.html",
+      "name": "用一条线串起杭黄的山水、杭甬的文脉"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/hangzhou-tourism/festivals-events.jsonld",
+      "name": "杭州节庆活动"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

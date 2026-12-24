@@ -1,0 +1,112 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:songgang",
+  "name": "深圳市宝安区松岗街道办事处",
+  "alternateName": "Songgang Subdistrict Office, Bao'an District, Shenzhen",
+  "description": "松岗街道位于珠江口东岸，东临公明街道，南与沙井、新桥街道接壤，西北与长安镇相邻，东北与燕罗街道相接，处在广深港澳科技创新走廊、广深“双城联动”地理中心、深圳西部城市中心；现有1条国家主干道（107国道）、2条高速路（广深、外环）、3条地铁（11号线、6号线开通，12号线二期在建）；",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市宝安区松岗街道办事处",
+    "telephone": "0755-27088000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市宝安区松岗街道广深公路428号",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "辖区面积",
+      "value": "27.66 平方公里"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下辖社区",
+      "value": "东方、潭头、红星、松岗、楼岗、溪头、沙浦、沙浦围、江边、朗下、碧头、松涛、花果山 13 个社区"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "股份合作公司",
+      "value": "41 家"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "交通",
+      "value": "1 条国家主干道（107 国道）、2 条高速（广深、外环）、3 条地铁（11、6 号线开通，12 号线二期在建）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "非遗项目",
+      "value": "七星狮舞（国家级）、赛龙舟（省级）、粤式酥点制作技艺（市级）、木器农具制作技艺（区级）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公地址",
+      "value": "深圳市宝安区松岗街道广深公路428号"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系电话",
+      "value": "0755-27088000（政务大厅）、0755-29693108（行政执法）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "政务邮箱",
+      "value": "sgjd@baoan.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公时间",
+      "value": "法定工作日上午 9:00-12:00，下午 2:00-6:00"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "深圳市宝安区松岗街道办事处机构概况",
+  "documentTitleEn": "Institutional overview of Songgang Sub-district Office, Bao'an District, Shenzhen",
+  "documentIssuers": [
+    "深圳市宝安区松岗街道办事处"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市宝安区松岗街道办事处（《深圳市宝安区松岗街道办事处机构概况》 https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "辖区范围、面积、社区、交通、非遗、办公地址、联系方式与工作时间，取自官方「机构职能 > 机构概况」页，逐字转写。"
+  ],
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+      "name": "深圳市宝安区松岗街道办事处机构概况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-street/songgang.jsonld",
+      "name": "深圳市宝安区松岗街道办事处"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,276 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:culture-tourism:star-hotels-shenzhen",
+  "name": "深圳市星级酒店一览表",
+  "description": "深圳市文化广电旅游体育局公布的星级酒店一览表（日期：2026-06-09）第一页，列出 20 家五星级酒店的名称、星级与地址，含阳光酒店、深圳香格里拉大酒店、观澜湖度假酒店、华侨城洲际大酒店、大梅沙京基洲际度假酒店、星河丽思卡尔顿酒店、前海 JW 万豪酒店等。",
+  "numberOfItems": 20,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "阳光酒店",
+      "item": {
+        "@type": "Place",
+        "name": "阳光酒店",
+        "address": "罗湖区嘉宾路1号",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "深圳香格里拉大酒店",
+      "item": {
+        "@type": "Place",
+        "name": "深圳香格里拉大酒店",
+        "address": "罗湖区建设路火车站东侧",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "富苑皇冠假日套房酒店",
+      "item": {
+        "@type": "Place",
+        "name": "富苑皇冠假日套房酒店",
+        "address": "罗湖区南湖路3018号",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "观澜湖度假酒店",
+      "item": {
+        "@type": "Place",
+        "name": "观澜湖度假酒店",
+        "address": "龙华区观澜镇高尔夫大道侧",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "彭年酒店",
+      "item": {
+        "@type": "Place",
+        "name": "彭年酒店",
+        "address": "罗湖区嘉宾路2002#",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "威尼斯酒店",
+      "item": {
+        "@type": "Place",
+        "name": "威尼斯酒店",
+        "address": "南山区深南大道9026号华侨城",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "华侨城洲际大酒店",
+      "item": {
+        "@type": "Place",
+        "name": "华侨城洲际大酒店",
+        "address": "南山区华侨城深南大道9009号",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "大梅沙京基洲际度假酒店",
+      "item": {
+        "@type": "Place",
+        "name": "大梅沙京基洲际度假酒店",
+        "address": "盐田区大梅沙盐葵路9号",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "深航国际酒店",
+      "item": {
+        "@type": "Place",
+        "name": "深航国际酒店",
+        "address": "福田区深南大道6035号深航大厦",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "好日子皇冠假日酒店",
+      "item": {
+        "@type": "Place",
+        "name": "好日子皇冠假日酒店",
+        "address": "福田区民田路168号特美思大厦",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "宝利来国际大酒店",
+      "item": {
+        "@type": "Place",
+        "name": "宝利来国际大酒店",
+        "address": "宝安区福永街道福永大道",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "东方银座酒店",
+      "item": {
+        "@type": "Place",
+        "name": "东方银座酒店",
+        "address": "福田区深南大道竹子林",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "大中华喜来登酒店",
+      "item": {
+        "@type": "Place",
+        "name": "大中华喜来登酒店",
+        "address": "福田区福华路大中华国际交易广场",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "星河丽思卡尔顿酒店",
+      "item": {
+        "@type": "Place",
+        "name": "星河丽思卡尔顿酒店",
+        "address": "福田区福华三路116号",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "中海凯骊酒店",
+      "item": {
+        "@type": "Place",
+        "name": "中海凯骊酒店",
+        "address": "龙岗区大运路体育新城168号",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "雅邦朗悦大酒店",
+      "item": {
+        "@type": "Place",
+        "name": "雅邦朗悦大酒店",
+        "address": "龙岗区中心城吉祥中路588号",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "宝亨达国际大酒店",
+      "item": {
+        "@type": "Place",
+        "name": "宝亨达国际大酒店",
+        "address": "龙岗区布澜路35号",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "珠江皇冠假日酒店",
+      "item": {
+        "@type": "Place",
+        "name": "珠江皇冠假日酒店",
+        "address": "龙岗区龙翔大道9009号",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "观澜格兰云天酒店",
+      "item": {
+        "@type": "Place",
+        "name": "观澜格兰云天酒店",
+        "address": "观澜街道新城社区观澜大道",
+        "description": "星级 五"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "前海JW万豪酒店",
+      "item": {
+        "@type": "Place",
+        "name": "前海JW万豪酒店",
+        "address": "深圳市宝安区宝新路8号",
+        "description": "星级 五"
+      }
+    }
+  ],
+  "source": "https://wtl.sz.gov.cn/ggfw/lyl/xjbgjdylb/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://wtl.sz.gov.cn/ggfw/lyl/xjbgjdylb/index.html",
+  "documentTitle": "星级酒店一览表",
+  "documentTitleEn": "List of Star-Rated Hotels in Shenzhen",
+  "documentIssuers": [
+    "深圳市文化广电旅游体育局"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "官方名录页（深圳市文化广电旅游体育局，2026-06-09）为分页表，本件收录第一页 20 条；完整名单以官方页面实时信息为准。"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市文化广电旅游体育局（《星级酒店一览表》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-09\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://wtl.sz.gov.cn/ggfw/lyl/xjbgjdylb/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://wtl.sz.gov.cn/ggfw/lyl/xjbgjdylb/index.html",
+      "name": "星级酒店一览表"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/culture-tourism/star-hotels-shenzhen.jsonld",
+      "name": "深圳市星级酒店一览表"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

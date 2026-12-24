@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:urumqi-profile:economy",
+  "name": "Urumqi Economy",
+  "alternateName": "乌鲁木齐经济概况",
+  "description": "Per the Urumqi Statistics Bureau 2025 communique, GDP was 465.819 billion yuan, up 4.5% at comparable prices; value added was 3.613 billion yuan in the primary industry (up 6.0%), 129.746 billion yuan in the secondary industry (up 1.4%) and 332.46 billion yuan in the tertiary industry (up 5.6%). Per-capita GDP was 112,485 yuan, up 3.6%.",
+  "text": [
+    "I. General. According to unified GDP accounting, GDP in 2025 was 465.819 billion yuan, up 4.5% over the previous year at comparable prices.",
+    "Of this, value added in the primary industry was 3.613 billion yuan, up 6.0%; the secondary industry 129.746 billion yuan, up 1.4%; and the tertiary industry 332.46 billion yuan, up 5.6%."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.wlmq.gov.cn/wlmqs/c119359/202604/6070ed21632343cca95db20395862469.shtml",
+  "sourceEn": "https://www.wlmq.gov.cn/wlmqs/c119359/202604/6070ed21632343cca95db20395862469.shtml",
+  "isBasedOn": "https://www.wlmq.gov.cn/wlmqs/c119359/202604/6070ed21632343cca95db20395862469.shtml",
+  "documentTitle": "乌鲁木齐市2025年国民经济和社会发展统计公报",
+  "documentTitleEn": "Urumqi 2025 Statistical Communique on National Economic and Social Development",
+  "documentIssuers": [
+    "乌鲁木齐市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌鲁木齐市统计局（《乌鲁木齐市2025年国民经济和社会发展统计公报》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.wlmq.gov.cn/wlmqs/c119359/202604/6070ed21632343cca95db20395862469.shtml",
+      "name": "乌鲁木齐市2025年国民经济和社会发展统计公报"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/urumqi-profile/economy.jsonld",
+      "name": "Urumqi Economy"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

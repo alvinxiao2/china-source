@@ -1,0 +1,91 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "howto:cn:apec:business-travel-card-usage",
+  "name": "APEC商务旅行卡使用须知（停留天数 / 签证覆盖 / 适用范围 / 专用通道）",
+  "description": "APEC商务旅行卡为持卡人提供签证和通关便利，但各经济体在停留天数、签证覆盖、适用范围及专用通道使用方面有不同规定：各经济体允许持卡人单次停留的最长期限不等（60 天／90 天／180 天）；",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "确认拟前往经济体的最长停留期：60 天——印度尼西亚、巴布亚新几内亚、菲律宾、新加坡；90 天——澳大利亚、文莱、智利、日本、韩国、马来西亚、新西兰、秘鲁、俄罗斯、泰国、越南；180 天——墨西哥。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "注意“签证覆盖”：澳大利亚、新西兰、巴布亚新几内亚只允许申请人持一种有效入境签证，即已获 APEC 商务旅行卡人员如在旅行卡有效期内申请上述经济体签证并获批，其有效期较短的签证将覆盖有效期五年的 APEC 商务旅行卡，导致 APEC 卡失效。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "使用专用通道快速通关：各经济体均在其主要口岸开设专用通道并予明确标识；持卡人在已获批经济体入出境时，须同时出示有效 APEC 商务旅行卡和申办时使用的有效护照，部分经济体会额外要求出示抵、离卡等，具体需出发前向拟前往经济体了解。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "在未获批经济体或美国、加拿大口岸使用专用通道时，须按要求出示入境签证及其他文件，否则可能不被允许使用通道，甚至被拒入境。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "确认卡与签证的适用边界：在已获批经济体，持卡人可凭旅行卡及申办时使用的有效护照享有签证和通关便利；但在未获批经济体，或APEC商务旅行卡计划过渡成员美国、加拿大口岸，持卡人须按要求出示入境签证及其他文件，否则可能不被允许使用通道，甚至被拒入境——即旅行卡并不当然替代上述情形的入境签证。此外，若持卡人在旅行卡有效期内申请澳大利亚、新西兰、巴布亚新几内亚签证并获批，有效期较短的签证将覆盖有效期五年的APEC商务旅行卡，导致APEC卡失效。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "有效 APEC 商务旅行卡"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "申办时使用的有效护照"
+    }
+  ],
+  "totalTime": "官方原文未列明，建议以当地办理机构实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以当地办理机构实时信息为准",
+  "source": "https://fao.sz.gov.cn/xxgk/tzgg/content/post_967323.html",
+  "datePublished": "2023-05-05",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://fao.sz.gov.cn/xxgk/tzgg/content/post_967323.html",
+  "documentTitle": "关于更新APEC商务旅行卡相关信息事",
+  "documentTitleEn": "Update on APEC Business Travel Card Information",
+  "documentIssuers": [
+    "深圳市人民政府外事办公室"
+  ],
+  "documentSection": "一、持卡停留天数 / 二、“签证覆盖”情况 / 三、适用范围 / 四、专用通道",
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市人民政府外事办公室（《关于更新APEC商务旅行卡相关信息事》，https://fao.sz.gov.cn/xxgk/tzgg/content/post_967323.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "适用范围：APEC商务旅行卡不适用于学生、商务人员的配偶和子女、就业或工作假期情形、职业运动员、新闻从业者、娱乐、音乐、艺术界人士等。",
+    "本页为深圳市人民政府外事办公室 2023 年 5 月 5 日发布的更新信息，接外交部领事司通报，供参考。"
+  ],
+  "isBasedOn": "https://fao.sz.gov.cn/xxgk/tzgg/content/post_967323.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "unverified",
+  "evidence": [
+    {
+      "fact": "未获批经济体/美国加拿大口岸须出示入境签证（卡不当然替代签证）",
+      "anchor": "持卡人在未获批经济体或APEC商务旅行卡计划过渡成员美国、加拿大口岸使用专用通道时，须按要求出示入境签证及其他文件，否则可能不被允许使用通道，甚至被拒入境。"
+    },
+    {
+      "fact": "签证覆盖致 APEC 卡失效",
+      "anchor": "已获APEC商务旅行卡人员如在旅行卡有效期内申请上述经济体签证并获批，其有效期较短的签证将覆盖有效期五年的APEC商务旅行卡，导致APEC卡失效。"
+    }
+  ],
+  "keywords": [
+    "как пользоваться картой АТЭС",
+    "uso de la tarjeta APEC",
+    "استخدام بطاقة أبيك",
+    "Using the APEC Business Travel Card"
+  ]
+}

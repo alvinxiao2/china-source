@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:wuhan-tourism:festivals-events",
+  "name": "武汉节庆与活动",
+  "alternateName": "Wuhan — Festivals and Events",
+  "description": "第十五届琴台音乐节于10月16日至11月13日举办，来自30个国家及地区、2000余名音乐家齐聚武汉，奉上70余场音乐会和群众音乐活动，累计服务4万余人次。音乐节以月湖畔琴台音乐厅、琴台大剧院为主场，并延伸至武昌江滩、汉口咸安坊、汉阳古琴台等地标，举办7场公益市民音乐沙龙。",
+  "text": [
+    "13日晚，位于武汉月湖畔的琴台音乐厅和琴台大剧院灯火通明。",
+    "据了解，本届琴台音乐节于10月16日至11月13日举办，期间来自世界各地30个国家及地区、2000余名音乐家齐聚武汉，为乐迷朋友奉上了70余场高品质音乐会及群众音乐活动，累计服务观众、市民及游客4万余人次。",
+    "月湖之滨，便是古琴台。",
+    "两千多年前，伯牙鼓琴、子期知音的佳话发生于此，这座城市“爱乐”的传统古已有之。",
+    "如今，琴台音乐厅、琴台大剧院临水而立，作为面向世界的“知音会客厅”，让五洲四海的音乐家与乐迷相遇，继续奏响今天的“知音故事”。",
+    "不仅如此，近年来武汉持续打造“爱乐之城”城市文化品牌，以音乐演出、艺术活动点亮城市文旅场景。",
+    "音乐节期间，演出不止于剧场，还延伸至武昌江滩、汉口咸安坊、汉阳古琴台等地标，琴台音乐厅共举办7场公益市民音乐沙龙，音乐流淌于江城的大街小巷，融入城市生活。",
+    "官方数据显示，本届音乐节剧场音乐板块部分场次的外地观众人数占观演总人数的一半。"
+  ],
+  "datePublished": "2026-11-17",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "http://wlj.wuhan.gov.cn/zwgk_27/zwdt/jdxw/202611/t20261117_2881105.shtml",
+  "sourceEn": "http://wlj.wuhan.gov.cn/zwgk_27/zwdt/jdxw/202611/t20261117_2881105.shtml",
+  "isBasedOn": "http://wlj.wuhan.gov.cn/zwgk_27/zwdt/jdxw/202611/t20261117_2881105.shtml",
+  "documentTitle": "新华社：来武汉，遇见一座“爱乐之城”--武汉市文化和旅游局",
+  "documentTitleEn": "Wuhan Festivals and Events — Municipal Government Portal",
+  "documentIssuers": [
+    "武汉市文化和旅游局（来源：新华社）"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：武汉市文化和旅游局（来源：新华社）（《新华社：来武汉，遇见一座“爱乐之城”--武汉市文化和旅游局》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "页面标注发布日期：2026-11-17。"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://wlj.wuhan.gov.cn/zwgk_27/zwdt/jdxw/202611/t20261117_2881105.shtml",
+      "name": "新华社：来武汉，遇见一座“爱乐之城”--武汉市文化和旅游局"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/wuhan-tourism/festivals-events.jsonld",
+      "name": "武汉节庆与活动"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

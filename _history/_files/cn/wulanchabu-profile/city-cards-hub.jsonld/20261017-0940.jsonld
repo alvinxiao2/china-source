@@ -1,0 +1,120 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:wulanchabu-profile:city-cards-hub",
+  "name": "城市名片",
+  "alternateName": "City Cards",
+  "description": "乌兰察布市城市名片（荣誉称号）：国家食品安全示范城市（2023年11月28日国务院食安办授牌）、中国薯都（马铃薯种植面积稳定在400万亩左右）、避暑旅游十强城市（2019年评定）、中国草原避暑之都（2014年10月23日中国气象学会命名）、国家园林城市（2016年5月28日授牌）、国家卫生城市（2017年7月14日全国爱卫会命名）、中国燕麦之都。",
+  "numberOfItems": 9,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "国家食品安全示范城市"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "中国薯都"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "避暑旅游十强城市"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "中国草原避暑之都"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "国家园林城市"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "国家卫生城市"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "中国燕麦之都"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "空中三峡、风光之都"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "草原皮都"
+    }
+  ],
+  "source": "https://www.wulanchabu.gov.cn/csmp/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.wulanchabu.gov.cn/csmp/index.html",
+  "documentTitle": "城市名片",
+  "documentTitleEn": "City Cards",
+  "documentIssuers": [
+    "乌兰察布市人民政府"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：乌兰察布市人民政府（《城市名片》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "数据取自乌兰察布市人民政府门户「城市名片」（https://www.wulanchabu.gov.cn/csmp/index.html）及各名片详情页，称号名称、日期与数字逐字转写。",
+    "源页分页 totalcount=10，静态首屏渲染 9 项；第10项「神舟家园」另见 details 件。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "乌兰察布市"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "国家食品安全示范城市",
+      "value": "2023年11月28日国务院食安办授牌"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "中国薯都",
+      "value": "马铃薯种植面积稳定在400万亩左右"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "中国草原避暑之都",
+      "value": "2014年10月23日中国气象学会命名"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "国家园林城市",
+      "value": "2016年5月28日授牌"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "国家卫生城市",
+      "value": "2017年7月14日全国爱卫会命名"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "空中三峡·风光之都",
+      "value": "新能源装机规模2028万千瓦"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "草原皮都",
+      "value": "集宁国际皮革城，华北地区单体量最大皮革购物中心"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "神舟家园",
+      "value": "四子王旗航天着陆场，神舟系列飞船着陆场"
+    }
+  ],
+  "isBasedOn": "https://www.wulanchabu.gov.cn/csmp/index.html",
+  "datePublishedBasis": "not-stated"
+}

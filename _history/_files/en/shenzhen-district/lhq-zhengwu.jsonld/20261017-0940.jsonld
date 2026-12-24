@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:lhq-zhengwu",
+  "name": "Government Services of Longhua District",
+  "alternateName": "龙华区政务服务",
+  "description": "The Government Services channel of the Longhua District Government portal.Recommended services include replacement and renewal of resident ID cards, employment subsidies, high-level talent reward subsidies, unemployment insurance claims and no-criminal-record certificates.Lookup tools include traffic-violation, education-record, housing-provident-fund, social-insurance and electricity-bill queries.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "People's Government of Longhua District, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Recommended services",
+      "value": "replacement/renewal of resident ID cards, employment subsidies, high-level talent reward subsidies, unemployment insurance claims, no-criminal-record certificates"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Lookup tools",
+      "value": "traffic violations, education records, housing provident fund, social insurance, electricity bills"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Special service zones",
+      "value": "livelihood services, Hong Kong & Macao zone, foreign-related service items, apply-free services, 'One Thing' services, unobtrusive handling, policy AI calculator, instant approval, 'video handling' zone, business permit notification-and-commitment, shortage-tolerance handling, city-wide service zone, online approval & supervision platform"
+    }
+  ],
+  "source": "https://www.szlhq.gov.cn/bsfw/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlhq.gov.cn/bsfw/index.html",
+  "documentTitle": "Government Services - Longhua Government Online",
+  "documentTitleEn": "Government Services - Longhua Government Online",
+  "documentIssuers": [
+    "General Office of the People's Government of Longhua District, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the People's Government of Longhua District, Shenzhen (\"Government Services - Longhua Government Online\" https://www.szlhq.gov.cn/bsfw/index.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "Service information is transcribed verbatim from the Government Services channel homepage of the Longhua District Government portal."
+  ],
+  "isBasedOn": "https://www.szlhq.gov.cn/bsfw/index.html",
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,122 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "inLanguage": "zh-Hans",
+  "identifier": "policy:cn:tax:individual-income-tax",
+  "name": "缴纳个人所得税（居民与非居民 / 综合所得汇算清缴）",
+  "description": "外国人个人所得税身份判定：在中国境内有住所，或无住所而一个纳税年度内在中国境内居住累计满 183 天的，为中国税收居民，从中国境内和境外取得的所得依法缴纳个人所得税；",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "判断身份：在中国境内有住所，或者无住所而一个纳税年度内在中国境内居住累计满 183 天的，为中国税收居民，居民个人从中国境内和境外取得的所得依照中国个人所得税法及相关规定缴纳个人所得税；在中国境内无住所又不居住，或者无住所而一个纳税年度内在中国境内居住累计不满 183 天的个人，为非居民个人，非居民个人从中国境内取得的所得依照中国个人所得税法及相关规定缴纳个人所得税。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "办理汇算清缴：外国人士为中国税收居民的，在取得综合所得的次年三月一日至六月三十日内填报《个人所得税年度自行纳税申报表》及相关资料，向税务机关办理个人所得税综合所得汇算清缴。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "免于办理情形：已依法预缴个人所得税且符合汇算清缴需补税但综合所得收入全年不超过规定金额的、汇算清缴需补税但不超过规定金额的、已预缴税额与汇算清缴实际应纳税额一致的、符合汇算清缴退税条件但不申请退税的四种情形之一的，无需办理汇算清缴。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "办理方式：可至当地政务服务大厅或税务机关办税服务厅办理，也可下载手机个人所得税 App 或通过自然人电子税务局网页端办理；首次使用个人所得税 App 或自然人电子税务局网页端的，需要到当地办税服务厅申请获取注册码。"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "非居民个人：外国人士为非居民个人的，不办理综合所得汇算清缴。"
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "个人所得税 App"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "自然人电子税务局网页端"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "注册码"
+    }
+  ],
+  "totalTime": "官方原文未列明，建议以当地办理机构实时信息为准",
+  "estimatedCost": "官方原文未列明，建议以当地办理机构实时信息为准",
+  "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/rencairenshi/zcwj/wzgz/202607/P020260703609640260245.pdf",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "candidateDate": "2026-07-03",
+  "candidateDateNote": "由 source URL 推得；来源页正文未核到该日期（未核验）",
+  "sourceEn": "https://www.mohrss.gov.cn/SYrlzyhshbzb/rencairenshi/zcwj/wzgz/202607/P020260703609640370529.pdf",
+  "documentTitle": "外国商务人士在华工作生活指引（2026年版）",
+  "documentTitleEn": "A Guide to Working and Living in China for Business Expatriates (2026 Edition)",
+  "documentIssuers": [
+    "商务部",
+    "外交部",
+    "工业和信息化部",
+    "人力资源和社会保障部",
+    "文化和旅游部",
+    "中国人民银行",
+    "国家税务总局",
+    "国家金融监督管理总局",
+    "国家移民管理局",
+    "中国民用航空局",
+    "国家外汇管理局",
+    "国家铁路集团"
+  ],
+  "documentSection": "在华工作相关服务 十六、缴纳个人所得税",
+  "documentPage": "14",
+  "documentVersion": "2026年版",
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-11",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中华人民共和国商务部等 12 部门（《外国商务人士在华工作生活指引（2026年版）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "综合所得指工资薪金、劳务报酬、稿酬、特许权使用费等四项所得。",
+    "国家税务总局网站自然人电子税务局网址：https://etax.chinatax.gov.cn"
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "evidence": [
+    {
+      "fact": "住累计不满 183 天的个人",
+      "anchor": "住累计不满 183 天的个人，为非居民个人。"
+    },
+    {
+      "fact": "依照中国个人所得税法及相关规定缴纳个人所得税",
+      "anchor": "依照中国个人所得税法及相关规定缴纳个人所得税。"
+    }
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.mohrss.gov.cn/SYrlzyhshbzb/rencairenshi/zcwj/wzgz/202607/P020260703609640260245.pdf",
+      "name": "外国商务人士在华工作生活指引（2026年版）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/tax/individual-income-tax.jsonld",
+      "name": "缴纳个人所得税（居民与非居民 / 综合所得汇算清缴）"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

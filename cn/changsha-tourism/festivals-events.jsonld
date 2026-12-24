@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:changsha-tourism:festivals-events",
+  "name": "节庆活动",
+  "alternateName": "Festivals and Events",
+  "description": "长沙市统计局便民日历按经营单位所在地与消费类型披露1至8月数据：城镇消费品零售额3345.35亿元、同比增长0.5％，乡村消费品零售额359.14亿元、增长2.1％；商品零售额3320.42亿元、增长0.4％，餐饮收入384.07亿元、增长3.6％。本地门户本期未披露节庆活动安排，本条依据原文呈现消费结构数据。",
+  "text": [
+    "按经营单位所在地分， 1-8 月，城镇消费品零售额 3345.35 亿元，同比增长 0.5％ ；乡村消费品零售额 359.14 亿元，增长 2.1％ 。",
+    "按消费类型分， 1-8 月，商品零售额 3320.42 亿元，同比增长 0.4％ ；餐饮收入 384.07 亿元，增长 3.6％ 。"
+  ],
+  "datePublished": "2026-09-24",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.changsha.gov.cn/bmrl/bmrlcsjj/202609/t20260929_12579876.html",
+  "sourceEn": "https://www.changsha.gov.cn/bmrl/bmrlcsjj/202609/t20260929_12579876.html",
+  "isBasedOn": "https://www.changsha.gov.cn/bmrl/bmrlcsjj/202609/t20260929_12579876.html",
+  "documentTitle": "便民日历·长沙经济运行情况",
+  "documentTitleEn": "Convenience Calendar · Changsha Economic Performance",
+  "documentIssuers": [
+    "长沙市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：长沙市统计局（《便民日历·长沙经济运行情况》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.changsha.gov.cn/bmrl/bmrlcsjj/202609/t20260929_12579876.html",
+      "name": "便民日历·长沙经济运行情况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/changsha-tourism/festivals-events.jsonld",
+      "name": "节庆活动"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

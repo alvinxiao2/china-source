@@ -1,0 +1,78 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-tech:key-labs-engineering",
+  "name": "List of Shenzhen Innovation Carriers (Key Laboratories, Engineering Technology Research Centres) - entry level",
+  "description": "The Shenzhen Science and Technology Innovation Bureau's \"Technology Services > Innovation Carriers > List of Shenzhen Innovation Carriers\" is the entry point to the innovation carrier directory. The page notes:\"This list is for reference only;the relevant recognition shall be subject to documents such as carrier project assignment and acceptance.",
+  "numberOfItems": 3,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "List of Shenzhen Innovation Carriers (entry)",
+      "description": "URL: https://stic.sz.gov.cn/kjfw/cxzt/szscxztmd/index.html; the page notes \"This list is for reference only; the relevant recognition shall be subject to documents such as carrier project assignment and acceptance, and shall be verified by the competent project department.\" The list body is a JS shell (8441B, styles only) and no entries were obtained."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Measures for the Administration of Shenzhen Key Laboratories",
+      "description": "Document number Shen Ke Chuang Gui [2024] No. 2; issuing authority: Shenzhen Science and Technology Innovation Bureau; signed 2024-11-27; effective 2024-12-09. Divided into basic research and applied research categories; at least 20 permanent staff; laboratory space of at least 700 square metres and original value of scientific instruments and equipment of at least RMB 7 million (at least RMB 4 million for software laboratories); ex-ante grants up to a maximum of RMB 5 million per project, with the grant for enterprise-based units not exceeding 50% of the total project budget; implementation period generally 3 years (4 or 5 years may be chosen); uniformly named \"Shenzhen ×× Key Laboratory\"."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Measures for the Recognition and Operation Administration of Shenzhen Engineering Technology Research Centres",
+      "description": "Document number Shen Ke Chuang Xin Gui [2020] No. 9; issuing authority: Shenzhen Science and Technology Innovation Commission; signed 2020-06-29; effective 2020-07-01. Relies on national or Shenzhen high-tech enterprises; sales of at least RMB 50 million in the previous year and R&D expenses of at least RMB 10 million per year in the past 2 years; at least 20 full-time R&D staff; subsidy calculated at 50% of the sum of R&D expenses in the previous two years after deducting contemporaneous fiscal subsidies, capped at RMB 3 million; assessment awards of up to RMB 2 million for \"excellent\", RMB 1 million for \"good\", none for \"qualified\", and rectification or cancellation for \"unqualified\"; units that automatically give up or have their qualification cancelled may not apply for recognition for 5 years."
+    }
+  ],
+  "source": "https://stic.sz.gov.cn/kjfw/cxzt/szscxztmd/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://stic.sz.gov.cn/kjfw/cxzt/szscxztmd/index.html",
+  "documentTitle": "List of Shenzhen Innovation Carriers (Shenzhen Science and Technology Innovation Bureau)",
+  "documentTitleEn": "List of Shenzhen Innovation Carriers (Shenzhen Science and Technology Innovation Bureau)",
+  "documentIssuers": [
+    "深圳市科技创新局"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 深圳市科技创新局 (List of Shenzhen Innovation Carriers (Shenzhen Science and Technology Innovation Bureau))\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译（机器翻译）",
+    "Downgraded to entry level: the list page (source) returns 200 but its body is a JS shell (8441B, styles only), and no item-by-item recognised list was obtained; the list body awaits a second crawl.",
+    "Measures for the Administration of Shenzhen Key Laboratories: https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12826912.html (published 2024-11-28).",
+    "Measures for the Recognition and Operation Administration of Shenzhen Engineering Technology Research Centres: https://stic.sz.gov.cn/xxgk/ztzl/gfxwj/content/post_12826828.html (published 2020-06-29).",
+    "dateModified is the compilation date (2026-10-08), not the source site's publication date."
+  ],
+  "isBasedOn": "https://stic.sz.gov.cn/kjfw/cxzt/szscxztmd/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://stic.sz.gov.cn/kjfw/cxzt/szscxztmd/index.html",
+      "name": "List of Shenzhen Innovation Carriers (Shenzhen Science and Technology Innovation Bureau)"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-tech/key-labs-engineering.jsonld",
+      "name": "List of Shenzhen Innovation Carriers (Key Laboratories, Engineering Technology Research Centres) - entry level"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

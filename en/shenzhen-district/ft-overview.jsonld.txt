@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:ft-overview",
+  "name": "Futian District, Shenzhen",
+  "alternateName": "深圳市福田区",
+  "description": "Futian District was established in January 1990 and is the central urban district of Shenzhen and the seat of the municipal Party and government organs,serving as the city's administrative,cultural,financial,business and international-exchange center. It lies in the south-central part of Shenzhen,bordering Luohu District to the east,Nanshan District to the west,Hong Kong's New Territories across the Shenzhen River to the south.",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Futian District, Shenzhen"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Established",
+      "value": "January 1990"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Area",
+      "value": "78.66 sq km (about 4% of Shenzhen's total area)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Location",
+      "value": "South-central Shenzhen; borders Luohu (E), Nanshan (W), Hong Kong's New Territories (S) and Longhua (N)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Subdistricts",
+      "value": "Yuanling, Nanyuan, Futian, Shatou, Meilin, Huafu, Xiangmihu, Lianhua, Huaqiangbei and Fubao (10)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Communities",
+      "value": "92"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Resident population",
+      "value": "about 1.5363 million"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2025 GDP",
+      "value": "642.022 billion yuan"
+    }
+  ],
+  "source": "https://www.szft.gov.cn/zjft/ftgk/content/post_12655608.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.szft.gov.cn/zjft/ftgk/content/post_12655608.html",
+  "documentTitle": "Futian Overview",
+  "documentTitleEn": "Futian Overview",
+  "documentIssuers": [
+    "General Office of the People's Government of Futian District, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: General Office of the People's Government of Futian District, Shenzhen (\"Futian Overview\" https://www.szft.gov.cn/zjft/ftgk/content/post_12655608.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "District profile transcribed verbatim from the official 'Futian Overview' article under 'About Futian > Futian Overview'; the source states an information date of 2026-02-26.",
+    "No official English version exists; this entry is a machine translation."
+  ],
+  "isBasedOn": "https://www.szft.gov.cn/zjft/ftgk/content/post_12655608.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szft.gov.cn/zjft/ftgk/content/post_12655608.html",
+      "name": "Futian Overview"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-district/ft-overview.jsonld",
+      "name": "Futian District, Shenzhen"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

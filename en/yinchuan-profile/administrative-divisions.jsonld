@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "en",
+  "identifier": "creativework:en:yinchuan-profile:administrative-divisions",
+  "name": "Yinchuan Administrative Divisions",
+  "alternateName": "银川行政区划",
+  "description": "The Yinchuan government introduction lists 3 districts (Xingqing, Jinfeng and Xixia) and 2 counties (Yongning and Helan) under its jurisdiction, plus 1 county-level city (Lingwu) administered on its behalf. It is the capital of the Ningxia Hui Autonomous Region and an important window for the region's opening to the west. At the end of 2025 the city's resident population was 2.9426 million, up 27,900 from the previous year-end.",
+  "text": [
+    "It governs three districts — Xingqing, Jinfeng and Xixia — and two counties, Yongning and Helan, and administers one county-level city, Lingwu.",
+    "At the end of 2025, the city's resident population was 2.9426 million, an increase of 27,900 over the previous year-end."
+  ],
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "sourceLanguage": "en",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://yinchuan.gov.cn/sshc/ycgk/ycjj/",
+  "sourceEn": "https://yinchuan.gov.cn/sshc/ycgk/ycjj/",
+  "isBasedOn": "https://yinchuan.gov.cn/sshc/ycgk/ycjj/",
+  "documentTitle": "银川简介（区划人口）",
+  "documentTitleEn": "Yinchuan Overview (Divisions and Population)",
+  "documentIssuers": [
+    "银川市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：银川市人民政府（《银川简介（区划人口）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [
+    "官方页面未标注发布日期，datePublished 省略，datePublishedBasis=not-stated。",
+    "自译（无官方英文源；译文与中文件同源）"
+  ],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://yinchuan.gov.cn/sshc/ycgk/ycjj/",
+      "name": "银川简介（区划人口）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/yinchuan-profile/administrative-divisions.jsonld",
+      "name": "Yinchuan Administrative Divisions"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "translationType": "machine"
+}

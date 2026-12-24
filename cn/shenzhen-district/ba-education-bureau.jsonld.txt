@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:ba-education-bureau",
+  "name": "深圳市宝安区教育局",
+  "alternateName": "Education Bureau of Bao'an District, Shenzhen",
+  "description": "深圳市宝安区教育局是宝安区政府主管教育的工作部门，负责编制全区教育事业发展规划和年度计划，规划管理义务教育、职业教育、成人教育、中等职业教育，组织义务教育阶段招生及中考、会考、高考、成人高考，并指导监督民办教育机构和幼儿园。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市宝安区教育局",
+    "telephone": "0755-29601185",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市宝安区新安街道洪文路1号",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "负责人",
+      "value": "刘新华"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公地址",
+      "value": "深圳市宝安区新安街道洪文路1号"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公时间",
+      "value": "法定工作日上午 9:00-12:00、下午 2:00-6:00"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系电话",
+      "value": "0755-29601185"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "政务邮箱",
+      "value": "jyjxfb@baoan.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "内设机构",
+      "value": "办公室（督查室）、党工委办公室、人力资源科、基础教育科、民办教育管理科、法制科（政务服务科）、职业成人教育科、学前教育科、纪检审计科、学校安全管理科、督导科（区政府教育督导室）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "便民查询",
+      "value": "学籍查询、学位房查询、学校名录、招生信息、初一报名、小一报名"
+    }
+  ],
+  "url": "https://www.baoan.gov.cn/jyj/zwgk/jggk/jggk/index.html",
+  "source": "https://www.baoan.gov.cn/jyj/zwgk/jggk/jggk/index.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.baoan.gov.cn/jyj/zwgk/jggk/jggk/index.html",
+  "documentTitle": "区教育局-机构概况",
+  "documentTitleEn": "Education Bureau - Institutional Profile",
+  "documentIssuers": [
+    "深圳市宝安区教育局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市宝安区教育局（《区教育局-机构概况》 https://www.baoan.gov.cn/jyj/zwgk/jggk/jggk/index.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "机构职能、负责人、办公地址、办公时间、联系电话、政务邮箱、内设机构取自宝安区教育局「政务公开 > 机构职能 > 机构概况」页，逐字转写。",
+    "便民查询项取自宝安区教育局门户网站首页。"
+  ],
+  "isBasedOn": "https://www.baoan.gov.cn/jyj/zwgk/jggk/jggk/index.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.baoan.gov.cn/jyj/zwgk/jggk/jggk/index.html",
+      "name": "区教育局-机构概况"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/shenzhen-district/ba-education-bureau.jsonld",
+      "name": "深圳市宝安区教育局"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

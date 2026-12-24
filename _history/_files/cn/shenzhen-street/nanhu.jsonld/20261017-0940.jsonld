@@ -1,0 +1,77 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-street:nanhu",
+  "name": "深圳市罗湖区南湖街道办事处",
+  "alternateName": "Nanhu Subdistrict Office, Luohu District, Shenzhen",
+  "description": "南湖街道办事处为深圳市罗湖区人民政府派出机关，机构地址为深圳市罗湖区南极路南华大厦附楼（党政办）及深圳市罗湖区沿河南路1122号（便民服务中心），联系方式0755-82172094（南湖街道便民服务中心），咨询投诉渠道：0755-82227063（执法投诉电话），邮箱nhdzb@szlh.gov.cn、lhnhzzbzx@szlh.gov.cn（执法监督投诉信箱）；工作时间周一至周五上午9:00—12:00、14:00—18:00（法定节假日除外）。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市罗湖区南湖街道办事处",
+    "telephone": "0755-82172094",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市罗湖区南极路南华大厦附楼（党政办）；深圳市罗湖区沿河南路1122号（便民服务中心）",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "机构地址（党政办）",
+      "value": "深圳市罗湖区南极路南华大厦附楼"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "机构地址（便民服务中心）",
+      "value": "深圳市罗湖区沿河南路1122号"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系方式",
+      "value": "0755-82172094（便民服务中心）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "执法投诉电话",
+      "value": "0755-82227063"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "投诉邮箱",
+      "value": "nhdzb@szlh.gov.cn、lhnhzzbzx@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "工作时间",
+      "value": "周一至周五 9:00—12:00、14:00—18:00（法定节假日除外）"
+    }
+  ],
+  "url": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "source": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html",
+  "documentTitle": "罗湖区南湖街道办事处",
+  "documentTitleEn": "Nanhu Sub-district Office, Luohu District",
+  "documentIssuers": [
+    "深圳市罗湖区南湖街道办事处"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市罗湖区南湖街道办事处（《罗湖区南湖街道办事处》 https://www.szgm.gov.cn/gmytbsc/gkmlpt/content/11/11160/post_11160147.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "机构名称、机构地址、联系方式、投诉渠道、工作时间取自官方「机构职能 > 机构概况」页，逐字转写；该页未列辖区面积与社区数，故不收录。"
+  ],
+  "datePublishedBasis": "not-stated"
+}

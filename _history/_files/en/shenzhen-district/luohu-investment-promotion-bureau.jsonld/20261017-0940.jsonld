@@ -1,0 +1,225 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:shenzhen-district:luohu-investment-promotion-bureau",
+  "name": "Investment Promotion Bureau of Luohu District, Shenzhen",
+  "alternateName": "深圳市罗湖区投资促进局",
+  "description": "The Investment Promotion Bureau of Luohu District,Shenzhen is a working department of the Luohu District Government. It formulates and implements the district’s investment-promotion development strategies,plans,programmes and policies;coordinates and assesses the district’s investment-promotion work;promotes the district’s investment environment and organises domestic and overseas investment-promotion and investment-attraction activities;expands investment-attraction channels and maintains communication mechanisms with key enterprises;and guides foreign-investment work.",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "Investment Promotion Bureau of Luohu District, Shenzhen",
+    "telephone": "0755-88162238",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "22/F, Luohu Administration Centre Building, Wenjin Middle Road, Luohu District, Shenzhen",
+      "addressLocality": "Shenzhen",
+      "addressRegion": "Guangdong"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Office address",
+      "value": "22/F, Luohu Administration Centre Building, Wenjin Middle Road, Luohu District, Shenzhen"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Office hours",
+      "value": "Monday to Friday 9:00-12:00 and 14:00-18:00 (except public holidays)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Contact",
+      "value": "0755-88162238; lh_tzcjj@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Enquiry and complaint channels",
+      "value": "0755-88162238; lh_tzcjj@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Principal leader",
+      "value": "Huang Tuo (Party Secretary and Director, responsible for overall work)"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Internal units",
+      "value": "Office 0755-88162238; Investment Attraction Coordination Division 0755-88162281; Foreign Investment Promotion Division 0755-88162248; Major Project Investment Division 0755-25669785"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Subordinate body",
+      "value": "Luohu District Investment Service Centre 0755-88162243"
+    }
+  ],
+  "source": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12888/post_12888130.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12888/post_12888130.html",
+  "documentTitle": "Organisation Overview of the Investment Promotion Bureau of Luohu District",
+  "documentTitleEn": "Organisation Overview of the Investment Promotion Bureau of Luohu District",
+  "documentIssuers": [
+    "Investment Promotion Bureau of Luohu District, Shenzhen"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Investment Promotion Bureau of Luohu District, Shenzhen (\"Organisation Overview of the Investment Promotion Bureau of Luohu District\", https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12888/post_12888130.html)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified on: 2026-10-10\nUnofficial compilation; refer to the official original text.",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Notice of the Investment Promotion Bureau of Luohu District, Shenzhen, on the Preliminary Review of the Accreditation of the Thirteenth Batch of Multinational Corporation Regional Headquarters in Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/13/13001/post_13001127.html",
+      "datePublished": "2026-09-28"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Public Notice of the Investment Promotion Bureau of Luohu District on Proposed Projects to Be Supported",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12982/post_12982225.html",
+      "datePublished": "2026-09-15"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Policy Interpretation of the Measures of Shenzhen on Accelerating the Development of the Debut Economy and Promoting Consumption",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12955/post_12955260.html",
+      "datePublished": "2026-08-26"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Notice of the Commerce Bureau of Shenzhen on Issuing the Measures of Shenzhen on Accelerating the Development of the Debut Economy and Promoting Consumption",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12949/post_12949388.html",
+      "datePublished": "2026-08-25"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Major Project Investment Promotion Section of the Investment Promotion Bureau of Luohu District",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12906/post_12906264.html",
+      "datePublished": "2026-07-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Investment Promotion Coordination Section of the Investment Promotion Bureau of Luohu District",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12906/post_12906265.html",
+      "datePublished": "2026-07-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Foreign Investment Promotion Section of the Investment Promotion Bureau of Luohu District",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12906/post_12906266.html",
+      "datePublished": "2026-07-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Office of the Investment Promotion Bureau of Luohu District",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12906/post_12906267.html",
+      "datePublished": "2026-07-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Luohu District Investment Promotion Service Center",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12906/post_12906268.html",
+      "datePublished": "2026-07-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Notice of the Investment Promotion Bureau of Shenzhen on Accepting Applications for the 2026 Shenzhen Foreign Investment Utilisation Reward Programme",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12893/post_12893062.html",
+      "datePublished": "2026-07-15"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Investment Promotion Bureau of Luohu District",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12888/post_12888130.html",
+      "datePublished": "2026-07-13"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Guide to Government Information Disclosure of the Investment Promotion Bureau of Luohu District",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12879/post_12879428.html",
+      "datePublished": "2026-07-06"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Basic Catalogue of Proactive Disclosure of the Investment Promotion Bureau of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12852/post_12852614.html",
+      "datePublished": "2026-06-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Notice of the Investment Promotion Bureau of Luohu District on Soliciting Opinions and Suggestions from Enterprises in the Jurisdiction (First Half of 2026)",
+      "url": "https://www.szlh.gov.cn/hdjlpt/yjzj/answer/50862",
+      "datePublished": "2026-06-08"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Huang Tuo",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12819/post_12819523.html",
+      "datePublished": "2026-06-02"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Public Notice of the Investment Promotion Bureau of Luohu District on Proposed Projects to Be Supported at the Fifth Joint Conference on District Industrial Development in 2026",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12740/post_12740683.html",
+      "datePublished": "2026-04-16"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "2026 Work Plan of the Investment Promotion Bureau of Luohu District",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12724/post_12724602.html",
+      "datePublished": "2026-04-07"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Notice of the Investment Promotion Bureau of Luohu District, Shenzhen, on the Preliminary Review of the Accreditation of the Twelfth Batch of Multinational Corporation Regional Headquarters in Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12715/post_12715976.html",
+      "datePublished": "2026-04-01"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Notice of the Commerce Bureau of Shenzhen on Issuing the 2026 Shenzhen Implementation Guide for Subsidies for Trade-in of Home Appliances and Purchase of Digital and Smart Products",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12684/post_12684898.html",
+      "datePublished": "2026-03-16"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "2025 Annual Report on Building a Law-Based Government of the Investment Promotion Bureau of Luohu District, Shenzhen",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12652/post_12652964.html",
+      "datePublished": "2026-02-25"
+    }
+  ],
+  "notes": [
+    "Organisational name, office address, office hours, enquiry and complaint channels, functions, principal leader and internal units are taken verbatim from the bureau’s official organisation-overview, leadership and internal-units pages."
+  ],
+  "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12888/post_12888130.html",
+  "isBasedOn": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12888/post_12888130.html",
+  "datePublishedBasis": "not-stated"
+}

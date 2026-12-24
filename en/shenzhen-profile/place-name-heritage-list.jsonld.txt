@@ -1,0 +1,321 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:shenzhen-profile:place-name-heritage-list",
+  "name": "Shenzhen Place-Name Protection List (First Batch)",
+  "description": "The Shenzhen Municipal Planning and Natural Resources Bureau published the Shenzhen Place-Name Protection List (First Batch) for public comment. A total of 112 place names are proposed for inclusion,assessed under the Regulations on the Administration of Place Names (2022) for long history,rich cultural connotations,and revolutionary or reform-and-opening-up characteristics,and formed through online voting.",
+  "numberOfItems": 44,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Xiantouling Site",
+      "description": "Dating back about 6,000-7,000 years, it is not only the source of Shenzhen's ancient culture, but the artifacts of its Section I are also the earliest accurately dated Neolithic artifacts found so far in the Pearl River Delta region."
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Bao'an",
+      "description": "The earliest ancient county name in the Shenzhen area, traceable to the sixth year of Xianhe in the Eastern Jin Dynasty (331 AD)."
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Shenzhen",
+      "description": "\"Shenzhen\" was an ancient river, identified by textual research as today's Buji River; Shenzhen Xu, Shenzhen Duntai and, later, Shenzhen Station, Shenzhen Town and Shenzhen City all derive their names from it."
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Shenzhen River",
+      "description": "Formerly called Luoxi and Jiaoshui, first recorded in the supplementary map of the 1898 Convention for the Extension of Hong Kong Territory signed between the Qing government and Britain."
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Longgang",
+      "description": "Known as the \"capital of Hakka in the Pearl River Delta,\" first recorded in the 1783 (48th year of Qianlong) Guishan County Gazetteer, which says a divine dragon soared from Wutong Mountain and landed at \"Longgang Xu.\""
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Niuhu",
+      "description": "They are full of rustic flavor, carry the deep affection of villagers for founding their villages without forgetting their ancestral homes, and are a \"living fossil\" for folklore studies."
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Sanzhoutian",
+      "description": "They are full of rustic flavor, carry the deep affection of villagers for founding their villages without forgetting their ancestral homes, and are a \"living fossil\" for folklore studies."
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Duimianhan",
+      "description": "They are full of rustic flavor, carry the deep affection of villagers for founding their villages without forgetting their ancestral homes, and are a \"living fossil\" for folklore studies."
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Gushu",
+      "description": "They are full of rustic flavor, carry the deep affection of villagers for founding their villages without forgetting their ancestral homes, and are a \"living fossil\" for folklore studies."
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Hubei",
+      "description": "They are full of rustic flavor, carry the deep affection of villagers for founding their villages without forgetting their ancestral homes, and are a \"living fossil\" for folklore studies."
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Jia'an",
+      "description": "They are full of rustic flavor, carry the deep affection of villagers for founding their villages without forgetting their ancestral homes, and are a \"living fossil\" for folklore studies."
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "Lanshuibao",
+      "description": "They are full of rustic flavor, carry the deep affection of villagers for founding their villages without forgetting their ancestral homes, and are a \"living fossil\" for folklore studies."
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Bantianyun",
+      "description": "They are full of rustic flavor, carry the deep affection of villagers for founding their villages without forgetting their ancestral homes, and are a \"living fossil\" for folklore studies."
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Xihutang",
+      "description": "They are full of rustic flavor, carry the deep affection of villagers for founding their villages without forgetting their ancestral homes, and are a \"living fossil\" for folklore studies."
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Hehu Xinju (Hehu New Residence)",
+      "description": "They are full of rustic flavor, carry the deep affection of villagers for founding their villages without forgetting their ancestral homes, and are a \"living fossil\" for folklore studies."
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Dawan Shiju (Dawan Ancestral Residence)",
+      "description": "They are full of rustic flavor, carry the deep affection of villagers for founding their villages without forgetting their ancestral homes, and are a \"living fossil\" for folklore studies."
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Longtian Shiju (Longtian Ancestral Residence)",
+      "description": "They are full of rustic flavor, carry the deep affection of villagers for founding their villages without forgetting their ancestral homes, and are a \"living fossil\" for folklore studies."
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Neilingding Island",
+      "description": "They leave behind a scroll of glory and decline, weathered by wind and frost."
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Mausoleum of the Last Emperor of the Song Dynasty",
+      "description": "They leave behind a scroll of glory and decline, weathered by wind and frost."
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "Left Fort",
+      "description": "They leave behind a scroll of glory and decline, weathered by wind and frost."
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "Chung Ying Street",
+      "description": "They leave behind a scroll of glory and decline, weathered by wind and frost."
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "Luohu Bridge",
+      "description": "They leave behind a scroll of glory and decline, weathered by wind and frost."
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "Baishilong",
+      "description": "The Memorial Hall of the Rescue of Chinese Cultural Celebrities is located at No. 1 Baishilong Old Village, Minzhi Subdistrict, Longhua District. It is the only red-culture memorial hall in China themed on the rescue of Chinese cultural celebrities, and the themed memorial hall holding the most historical materials and artifacts on the \"Great Rescue\" in the Lingnan region."
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "Shayuchong",
+      "description": "They leave behind red marks such as the \"Eastern Expedition of the Whampoa Army,\" the \"Bloody Battle of Shayuyong,\" the \"Rescue of Chinese Cultural Celebrities\" and the \"Tuyang Meeting of the East River Column\" — revolutionary ballads running from 1921 to 1949."
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "Pingshan",
+      "description": "They leave behind red marks such as the \"Eastern Expedition of the Whampoa Army,\" the \"Bloody Battle of Shayuyong,\" the \"Rescue of Chinese Cultural Celebrities\" and the \"Tuyang Meeting of the East River Column\" — revolutionary ballads running from 1921 to 1949."
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "name": "Xinwuxia",
+      "description": "They leave behind red marks such as the \"Eastern Expedition of the Whampoa Army,\" the \"Bloody Battle of Shayuyong,\" the \"Rescue of Chinese Cultural Celebrities\" and the \"Tuyang Meeting of the East River Column\" — revolutionary ballads running from 1921 to 1949."
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "name": "Shanxia",
+      "description": "They leave behind red marks such as the \"Eastern Expedition of the Whampoa Army,\" the \"Bloody Battle of Shayuyong,\" the \"Rescue of Chinese Cultural Celebrities\" and the \"Tuyang Meeting of the East River Column\" — revolutionary ballads running from 1921 to 1949."
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "name": "Wangmuwei",
+      "description": "They leave behind red marks such as the \"Eastern Expedition of the Whampoa Army,\" the \"Bloody Battle of Shayuyong,\" the \"Rescue of Chinese Cultural Celebrities\" and the \"Tuyang Meeting of the East River Column\" — revolutionary ballads running from 1921 to 1949."
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "name": "Yangtaishan (Yangtai Mountain)",
+      "description": "They leave behind red marks such as the \"Eastern Expedition of the Whampoa Army,\" the \"Bloody Battle of Shayuyong,\" the \"Rescue of Chinese Cultural Celebrities\" and the \"Tuyang Meeting of the East River Column\" — revolutionary ballads running from 1921 to 1949."
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "name": "Former Site of the East River Guerrilla Headquarters",
+      "description": "They leave behind red marks such as the \"Eastern Expedition of the Whampoa Army,\" the \"Bloody Battle of Shayuyong,\" the \"Rescue of Chinese Cultural Celebrities\" and the \"Tuyang Meeting of the East River Column\" — revolutionary ballads running from 1921 to 1949."
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "name": "Former Site of the East River Column Headquarters in Tuyang Village",
+      "description": "They leave behind red marks such as the \"Eastern Expedition of the Whampoa Army,\" the \"Bloody Battle of Shayuyong,\" the \"Rescue of Chinese Cultural Celebrities\" and the \"Tuyang Meeting of the East River Column\" — revolutionary ballads running from 1921 to 1949."
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "name": "Former Residence of Zeng Sheng",
+      "description": "They leave behind red marks such as the \"Eastern Expedition of the Whampoa Army,\" the \"Bloody Battle of Shayuyong,\" the \"Rescue of Chinese Cultural Celebrities\" and the \"Tuyang Meeting of the East River Column\" — revolutionary ballads running from 1921 to 1949."
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "name": "Shekou",
+      "description": "They are landmarks of reform and opening up, places where major reform events took place, or names associated with important figures of reform and opening up."
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "name": "Caiwuwei",
+      "description": "They are landmarks of reform and opening up, places where major reform events took place, or names associated with important figures of reform and opening up."
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "name": "Yumin Village (Fishermen's Village)",
+      "description": "They are landmarks of reform and opening up, places where major reform events took place, or names associated with important figures of reform and opening up."
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "name": "Nanling Village",
+      "description": "They are landmarks of reform and opening up, places where major reform events took place, or names associated with important figures of reform and opening up."
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "name": "Shanghai Hotel",
+      "description": "They are landmarks of reform and opening up, places where major reform events took place, or names associated with important figures of reform and opening up."
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "name": "Guomao Building",
+      "description": "They are landmarks of reform and opening up, places where major reform events took place, or names associated with important figures of reform and opening up."
+    },
+    {
+      "@type": "ListItem",
+      "position": 39,
+      "name": "Diwang Building",
+      "description": "They are landmarks of reform and opening up, places where major reform events took place, or names associated with important figures of reform and opening up."
+    },
+    {
+      "@type": "ListItem",
+      "position": 40,
+      "name": "Deng Xiaoping Bronze Statue",
+      "description": "They are landmarks of reform and opening up, places where major reform events took place, or names associated with important figures of reform and opening up."
+    },
+    {
+      "@type": "ListItem",
+      "position": 41,
+      "name": "Ruziniu (Willing Ox) Statue",
+      "description": "They are landmarks of reform and opening up, places where major reform events took place, or names associated with important figures of reform and opening up."
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
+      "name": "Qianhai Stone",
+      "description": "They are landmarks of reform and opening up, places where major reform events took place, or names associated with important figures of reform and opening up."
+    },
+    {
+      "@type": "ListItem",
+      "position": 43,
+      "name": "Shennan Boulevard",
+      "description": "They are landmarks of reform and opening up, places where major reform events took place, or names associated with important figures of reform and opening up."
+    },
+    {
+      "@type": "ListItem",
+      "position": 44,
+      "name": "Shenzhen University",
+      "description": "They are landmarks of reform and opening up, places where major reform events took place, or names associated with important figures of reform and opening up."
+    }
+  ],
+  "source": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/mpost_10869208.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "reviewByDate": "2027-01-06",
+  "sourceEn": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/mpost_10869208.html",
+  "documentTitle": "The First Batch of Protected Place Names Holds a \"Chronicle\"",
+  "documentTitleEn": "The First Batch of Protected Place Names Holds a \"Chronicle\"",
+  "documentIssuers": [
+    "Shenzhen Special Zone Daily"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Shenzhen Special Zone Daily (\"The First Batch of Protected Place Names Holds a \"Chronicle\"\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "This item's itemListElement only enumerates the place names cited as examples on the source page; the Shenzhen Place-Name Protection List (First Batch) contains 112 place names in total (63 traditional-cultural and historical, 17 red historical, and 32 reform-and-opening-up place names), which the source page does not list individually.",
+    "Proper names (place names) are kept verbatim in Chinese."
+  ],
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/mpost_10869208.html",
+      "name": "The First Batch of Protected Place Names Holds a \"Chronicle\""
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/shenzhen-profile/place-name-heritage-list.jsonld",
+      "name": "Shenzhen Place-Name Protection List (First Batch)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

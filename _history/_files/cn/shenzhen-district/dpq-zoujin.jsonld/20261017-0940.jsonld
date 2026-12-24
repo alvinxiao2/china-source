@@ -1,0 +1,99 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:shenzhen-district:dpq-zoujin",
+  "name": "大鹏新区概况",
+  "alternateName": "Overview of Dapeng New District",
+  "description": "大鹏新区是国家生态文明建设示范区、国家生态文明先行示范区、国家级海洋生态文明建设示范区、国家级海洋牧场示范区、国家“绿水青山就是金山银山”实践创新基地。",
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "深圳市大鹏新区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "森林覆盖率",
+      "value": "超 77%"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2025年PM2.5年均浓度",
+      "value": "13.5 微克/立方米"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "沙滩资源",
+      "value": "全市 50 个沙滩中的 48 个"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "近岸海域水质",
+      "value": "长期保持Ⅰ类标准"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "空气质量综合指数",
+      "value": "连续 14 年全市最优"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "国际暗夜社区",
+      "value": "西涌社区（全国首个、亚洲第二个）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2025年接待游客",
+      "value": "2100 万人次"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "2025年旅游收入",
+      "value": "150 亿元"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "美宿酒店",
+      "value": "46 家、3092 间客房"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "国家级重点文物保护单位",
+      "value": "2 处（大鹏所城、土洋村东江纵队司令部旧址）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "省级文物保护单位",
+      "value": "1 处（咸头岭遗址）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "非物质文化遗产",
+      "value": "省级 4 项、市级 4 项"
+    }
+  ],
+  "source": "https://www.dpxq.gov.cn/zjdp/dpgl/content/post_12828393.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.dpxq.gov.cn/zjdp/dpgl/content/post_12828393.html",
+  "documentTitle": "大鹏概况",
+  "documentTitleEn": "Overview of Dapeng",
+  "documentIssuers": [
+    "深圳市大鹏新区综合办公室"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市大鹏新区综合办公室（《大鹏概况》 https://www.dpxq.gov.cn/zjdp/dpgl/content/post_12828393.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "notes": [
+    "生态环境、文体旅游、历史人文数据取自官方「走进大鹏 > 大鹏概况」页，逐字转写。"
+  ],
+  "datePublishedBasis": "not-stated"
+}

@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:taiwan-wushe-incident-1930",
+  "name": "Wushe Incident (1930)",
+  "description": "On 27 October 1930, Mona Rudao led the six communities of Mahebo, Bo'alun, Siku, Hege, Taluowan and Luoluofu in an uprising, attacking police stations, the Wushe police office, post office, Japanese residences and shops in the Wushe area. The Japanese Governor-General mobilized troops and police, using friendly indigenous scouts as guides; Japanese forces shelled the area, bombed it from aircraft and released poison gas. The source states that more than nine hundred men, women and children of the six communities died, and only about two hundred survived.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Wushe Incident (1930)",
+      "item": {
+        "@type": "Event",
+        "name": "Wushe Incident (1930)",
+        "startDate": "1930年10月27日",
+        "location": {
+          "@type": "Place",
+          "name": "Wushe, Nantou, Taichung Prefecture (present-day Ren'ai Township, Nantou County), Taiwan, China"
+        },
+        "description": "On 27 October 1930, Mona Rudao led the six communities of Mahebo, Bo'alun, Siku, Hege, Taluowan and Luoluofu in an uprising, attacking police stations, the Wushe police office, post office, Japanese residences and shops in the Wushe area. The Japanese Governor-General mobilized troops and police, using friendly indigenous scouts as guides; Japanese forces shelled the area, bombed it from aircraft and released poison gas. The source states that more than nine hundred men, women and children of the six communities died, and only about two hundred survived.",
+        "casualtiesEn": "More than nine hundred killed across the six communities; about two hundred survived"
+      }
+    }
+  ],
+  "source": "https://tm.ncl.edu.tw/article?u=016_002_0000294894&lang=chn",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "library",
+  "dateChecked": "2026-12-22",
+  "reviewByDate": "2027-06-20",
+  "documentTitle": "莫那魯道",
+  "documentTitleEn": "Mona Rudao",
+  "documentIssuers": [
+    "National Central Library (Taiwan Memory)"
+  ],
+  "retrievedAt": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "notes": [
+    "This entry follows the National Central Library Taiwan Memory biography of Mona Rudao for the Wushe Incident; figures are reproduced as given without conversion.",
+    "The source's 134 deaths refer to Japanese killed in the initial attack, not Taiwanese victims, and are not counted as the victim toll here."
+  ],
+  "evidence": [
+    {
+      "anchor": "1930年（昭和五年）10月7日，莫那魯道為族中青年烏頓．魯比和同社少女魯比巴萬主持婚禮。"
+    },
+    {
+      "anchor": "是役也，霧社馬赫坡等六社男婦老幼死者共九百餘人，其倖存者僅約兩百人，事後被強制遷往川中島（今清流）。"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: National Central Library (Taiwan Memory), \"Mona Rudao\" (https://tm.ncl.edu.tw/article?u=016_002_0000294894&lang=chn)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-12-22\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://tm.ncl.edu.tw/article?u=016_002_0000294894&lang=chn",
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tm.ncl.edu.tw/article?u=016_002_0000294894&lang=chn",
+      "name": "莫那魯道"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-wushe-incident-1930.jsonld",
+      "name": "Wushe Incident (1930)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "sourceEn": "https://tm.ncl.edu.tw/article?u=016_002_0000294894&lang=chn",
+  "translationType": "machine"
+}

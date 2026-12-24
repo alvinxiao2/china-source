@@ -1,0 +1,1031 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:heilongjiang-massacres-list",
+  "name": "Massacres Committed by the Japanese Invading Army in Heilongjiang (Partial List)",
+  "description": "Massacres in Heilongjiang listed in the article \"Complete Record of Atrocities of the Japanese Invading Army (XII): Heilongjiang\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 51 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count for Heilongjiang.",
+  "numberOfItems": 51,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Xujiatun Massacre, Longjiang County",
+      "item": {
+        "@type": "Event",
+        "name": "Xujiatun Massacre, Longjiang County",
+        "startDate": "1931年12月23日",
+        "location": {
+          "@type": "Place",
+          "name": "Xujiatun, Lisandian District, Longjiang County, Heilongjiang"
+        },
+        "description": "On the morning of 23 December 1931 four aircraft of the Japanese Tamon Division flew over Xujiatun and dropped dozens of bombs within half an hour. Every house, pigsty and stable in the village was destroyed and more than 30 villagers who had not fled were killed.",
+        "casualtiesEn": "未逃离的村民30余人被炸死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Tonghe County Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Tonghe County Massacre",
+        "startDate": "1932年4月30日",
+        "location": {
+          "@type": "Place",
+          "name": "Tonghe County town, Heilongjiang"
+        },
+        "description": "On 30 April 1932 the Japanese Sixty-first Regiment entered Tonghe county town and killed at will; heads were hung on the city gate and on tree branches, and eight captured soldiers of the Lao Wu Regiment were tied up and sunk in the Songhua River. More than 100 resistance fighters and over 300 civilians died, a commercial street was reduced to rubble and over a thousand houses were destroyed.",
+        "casualtiesEn": "百余名抗日将士和无辜居民300多人罹难"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Atrocities in Suihua",
+      "item": {
+        "@type": "Event",
+        "name": "Atrocities in Suihua",
+        "startDate": "1932年4月-6月",
+        "location": {
+          "@type": "Place",
+          "name": "Shuanghe Town, Dongchangfa, Tengjiaweizi and Wangjiawobao, Suihua, Heilongjiang"
+        },
+        "description": "In April 1932 Japanese aircraft dropped 21 bombs at seven places in Suihua including Shuanghe Town, destroying more than 10 houses and killing 14 residents and wounding 10. On 27 May 96 Japanese cavalry entered through the south gate and seized and killed residents; in June, under the pretext of suppressing bandits, troops shelled Wangjiawobao, Wujiawobao and Xiaomiaojiaogou, burning more than 40 houses and killing 60 villagers.",
+        "casualtiesEn": "炸死中国居民14人、炸伤10人；王家窝堡一带杀死村民60人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Haibei Town Massacre, Hailun County",
+      "item": {
+        "@type": "Event",
+        "name": "Haibei Town Massacre, Hailun County",
+        "startDate": "1932年6月11日",
+        "location": {
+          "@type": "Place",
+          "name": "Haibei Town, Hailun County, Heilongjiang"
+        },
+        "description": "At dawn on 11 June 1932 more than 300 troops of the Japanese 19th Regiment marched from Hailun county town and raided Haibei Town, herding more than 100 men, women and children into the north town ditch and shooting them; the three nephews of the Catholic Bu Huaicai were tied to a telegraph pole and bayoneted. In all 108 residents of Haibei Town were killed.",
+        "casualtiesEn": "海北镇民众共遇害108人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Lan Family Compound Massacre, Tonghe County",
+      "item": {
+        "@type": "Event",
+        "name": "Lan Family Compound Massacre, Tonghe County",
+        "startDate": "1932年7月2日",
+        "location": {
+          "@type": "Place",
+          "name": "Lan family compound, Tonghe County, Heilongjiang"
+        },
+        "description": "Before dawn on 2 July 1932 a cavalry squad of the Japanese Tonghe detachment surrounded the Lan family compound, dragged out Lan Shoufu, Lan Shouen, Lan Shourong, Lan Zhongxiao and 23 other men sheltering there, forced them to kneel and machine-gunned them, then burned the bodies and the east wing. Twenty-five people were shot and the bodies and the east wing set on fire.",
+        "casualtiesEn": "25人被机枪射杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Guanjiawobao Massacre, Qing'an County",
+      "item": {
+        "@type": "Event",
+        "name": "Guanjiawobao Massacre, Qing'an County",
+        "startDate": "1932年8月5日",
+        "location": {
+          "@type": "Place",
+          "name": "Guanjiawobao, Qing'an County, Heilongjiang"
+        },
+        "description": "On the afternoon of 5 August 1932 about 20 Japanese infantry attacked Guanjiawobao and, after a stray soldier fired one shot, took revenge on the villagers house by house. Twelve people died, including Yu Delin, three members of Ren Fucai's family, Zhao Xingtai and Wang Degui; the troops then set fire to the west end, burning more than 120 houses and leaving over 200 people homeless.",
+        "casualtiesEn": "12人丧生，烧毁房屋120余间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Baochuankou Massacre, Tonghe County",
+      "item": {
+        "@type": "Event",
+        "name": "Baochuankou Massacre, Tonghe County",
+        "startDate": "1932年中秋节",
+        "location": {
+          "@type": "Place",
+          "name": "Baochuankou, Tonghe County, Heilongjiang"
+        },
+        "description": "At the Mid-Autumn Festival of 1932 a Japanese squad was routed at Baochuankou, losing an officer and 14 men. The troops stormed the village in reprisal and bayoneted all 15 elderly people, women and children who had not fled; 68-year-old Mrs Jiang was dragged from a sorghum-stalk stack and cut open.",
+        "casualtiesEn": "15名老人、妇女和儿童被刺死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Gaojiatun Massacre, Qiqihar",
+      "item": {
+        "@type": "Event",
+        "name": "Gaojiatun Massacre, Qiqihar",
+        "startDate": "1932年旧历十月二十五日",
+        "location": {
+          "@type": "Place",
+          "name": "Gaojiatun, Qiqihar, Heilongjiang"
+        },
+        "description": "On the 25th day of the tenth lunar month of 1932 about 50 Japanese cavalry attacked Gaojiatun, setting up machine guns against the five households and burning every house. In Gao Ying's family of 22, nine were burned and eight shot; 18 villagers in all were killed.",
+        "casualtiesEn": "村民18人被杀害"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Mazhongxian Bridge Massacre, Huachuan County",
+      "item": {
+        "@type": "Event",
+        "name": "Mazhongxian Bridge Massacre, Huachuan County",
+        "startDate": "1932年11月17日-19日",
+        "location": {
+          "@type": "Place",
+          "name": "Xibaobao and Mazhongxian Bridge, Huachuan County, Heilongjiang"
+        },
+        "description": "From 17 to 19 November 1932 more than 1000 Japanese and puppet troops attacked the Huangqianghui militia at Xibaobao and hunted fugitives village by village as far as Mazhongxian Bridge, leaving the banks of the Lingdangmai River strewn with bodies. More than 1900 militia members and seven ordinary farmers were killed.",
+        "casualtiesEn": "杀害黄枪会群众1900多人，另杀害普通农民七人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Atrocities at the Tuoyaozi Gold Mine",
+      "item": {
+        "@type": "Event",
+        "name": "Atrocities at the Tuoyaozi Gold Mine",
+        "startDate": "1933年2月-1942年",
+        "location": {
+          "@type": "Place",
+          "name": "Tuoyaozi Gold Mine (now in Huanan County), Heilongjiang"
+        },
+        "description": "After seizing the Tuoyaozi gold mine in February 1933 the Japanese brought in more than twenty thousand miners, housed them in mat sheds, locked the wells and sold water at high prices. With no sanitation, the 1938 epidemic was left untreated and at Shitouhezi alone seventy or eighty bodies were carried out in a single day. In the nine years to 1942 some two hundred and fifty thousand taels of gold were extracted, most shipped to Tokyo.",
+        "casualtiesEn": "1938年瘟疫流行时石头河子一地一天抬出七八十口死人；9年采金25万两"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "Hekou Village Massacre, Lanxi County",
+      "item": {
+        "@type": "Event",
+        "name": "Hekou Village Massacre, Lanxi County",
+        "startDate": "1933年8月",
+        "location": {
+          "@type": "Place",
+          "name": "Hekou Village, Lanxi County, Heilongjiang"
+        },
+        "description": "In August 1933 a Japanese squad of about 20 came up the Hulan River by motorboat and, landing at Hekou, broke into the homes of Li Guangshan, Cui Jingshun, Deng Laowu and Wang Daguozi and shot the inhabitants; a pregnant woman was cut open and a child's leg broken. Twenty-one villagers were killed and two crippled.",
+        "casualtiesEn": "杀害无辜村民21人，重伤致残二人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "The Torture of Zhang Wenda",
+      "item": {
+        "@type": "Event",
+        "name": "The Torture of Zhang Wenda",
+        "startDate": "1933年9月",
+        "location": {
+          "@type": "Place",
+          "name": "Japanese military police station, Pingyang Town, Heilongjiang"
+        },
+        "description": "In September 1933 the Japanese military policeman Tsuchiya Yoshio arrested 33-year-old villager Zhang Wenda without evidence and tortured him for days with clubs, hanging weights, red-hot irons, water torture, a triangular rack and needles driven under his fingernails. Zhang never confessed and was finally handed to Lieutenant Ogone of the puppet army and beheaded at the graveyard west of Pingyang Town.",
+        "casualtiesEn": "1人遭连日酷刑后被斩首"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "Two Massacres of Surrendered Troops, Tonghe County",
+      "item": {
+        "@type": "Event",
+        "name": "Two Massacres of Surrendered Troops, Tonghe County",
+        "startDate": "1933年秋-1933年底",
+        "location": {
+          "@type": "Place",
+          "name": "Hou family compound, Xiangyangchuan, and the Dongshagouzi river mouth, Tonghe County, Heilongjiang"
+        },
+        "description": "In the autumn of 1933 the Japanese took more than 40 surrendered men of the “Jixing” force to the Hou family compound at Xiangyangchuan, tied them in groups of five and shot them, with only one survivor. At the end of the year the remaining 80-odd surrendered men were bound with wire, taken in batches to the Dongshagouzi river mouth southeast of Tonghe and shot, their bodies stuffed into ice holes in the Songhua River.",
+        "casualtiesEn": "第一次40余人仅1人幸免；第二次80多人被杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "Zhangjingfang Village Massacre, Bei'an",
+      "item": {
+        "@type": "Event",
+        "name": "Zhangjingfang Village Massacre, Bei'an",
+        "startDate": "1933年旧历十月十六日",
+        "location": {
+          "@type": "Place",
+          "name": "Zhangjingfang Village (now Shihua Township, Bei'an), Heilongjiang"
+        },
+        "description": "On the morning of the 16th day of the tenth lunar month of 1933, troops under the Japanese officer Kuroda arrived in eight truckloads at Zhangjingfang, bound every man and drove them into the landlord's compound, then bayoneted them and burned the bodies under bean and hemp stalks. According to the survivor Shi Huan, more than 100 civilians were killed.",
+        "casualtiesEn": "无辜百姓百余人被杀害"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "Prison Massacre in Zhaodong County",
+      "item": {
+        "@type": "Event",
+        "name": "Prison Massacre in Zhaodong County",
+        "startDate": "1933年11月4日",
+        "location": {
+          "@type": "Place",
+          "name": "Changwu Town, Zhaodong County, Heilongjiang"
+        },
+        "description": "On the afternoon of 4 November 1933 a jailbreak at Changwu, seat of the puppet Zhaodong county government, let some 20 serious offenders escape. The Japanese trucked the roughly 30 remaining petty offenders to the pit outside the west gate of Changwu and bayoneted them; about 30 people died.",
+        "casualtiesEn": "约30名在押人员全部遇害"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "Xiajiuliu Village Massacre, Huanan County",
+      "item": {
+        "@type": "Event",
+        "name": "Xiajiuliu Village Massacre, Huanan County",
+        "startDate": "1934年3月19日",
+        "location": {
+          "@type": "Place",
+          "name": "Xiajiuliu Village, Huanan County, Heilongjiang"
+        },
+        "description": "On 19 March 1934 more than 1000 troops of the Japanese Pinggang unit came in over 50 trucks to Xiajiuliu and, after fighting the rearguard of the people's salvation army, slaughtered the villagers: 12 of Liang Junfeng's family, all 13 of Yu Yonglu's family, 28 villagers who fled to the southern slope and 80 who hid in Wang's four-room house. More than 400 villagers were killed and over 700 houses burned.",
+        "casualtiesEn": "杀害村民400多人，焚毁房屋700余间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "Massacres at Xushuang, Sihe and the Liang Xichun Compound, Huanan",
+      "item": {
+        "@type": "Event",
+        "name": "Massacres at Xushuang, Sihe and the Liang Xichun Compound, Huanan",
+        "startDate": "1934年3月12日",
+        "location": {
+          "@type": "Place",
+          "name": "Xushuang, Sihe and the Liang Xichun compound, Huanan County, Heilongjiang"
+        },
+        "description": "On 12 March 1934 a Japanese burial detail of the Yokoyama unit, sniped at on the way, took revenge on villagers: at Xushuang it machine-gunned the inhabitants and set fires, wounding and killing more than 90 people and destroying all 50-odd houses; at Sihe it poured petrol on the houses and burned more than 70 to the ground; at the Liang Xichun compound it shot three old men, Liang Zhendong, Liang Zhenguang and another, and burned 15 rooms.",
+        "casualtiesEn": "徐爽屯村民死伤90余人、50多间房屋被烧；四合屯70多间房屋被焚；梁喜春院套三位老人被杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "Beibanjiehezi Massacre, Huanan County",
+      "item": {
+        "@type": "Event",
+        "name": "Beibanjiehezi Massacre, Huanan County",
+        "startDate": "1934年3月12日",
+        "location": {
+          "@type": "Place",
+          "name": "Houjiyuan and neighbouring villages and the Han Guowen compound, Huanan County, Heilongjiang"
+        },
+        "description": "At dawn on 12 March 1934 a Japanese punitive column set out from Mirong vowing to wash Banjiehe in blood in revenge for Colonel Iizuka, wiped out Houjiyuan and then four neighbouring villages, killing more than 100 villagers and burning every house, before storming the Han Guowen compound and killing all the refugees and the 216 members of Han's household.",
+        "casualtiesEn": "五个村屯百余名村民被杀；韩国文大院216人全部被杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "Dalengchang Massacre, Tonghe County",
+      "item": {
+        "@type": "Event",
+        "name": "Dalengchang Massacre, Tonghe County",
+        "startDate": "1936年正月初五",
+        "location": {
+          "@type": "Place",
+          "name": "Dalengchang, Fengshan Town, Tonghe County, Heilongjiang"
+        },
+        "description": "On the morning of the fifth day of the first lunar month of 1936 more than 2000 Japanese and puppet troops drove loggers and trappers from the surrounding valleys into Dalengchang at Fengshan and, accusing them of aiding the resistance, machine-gunned the crowd and then bayoneted the survivors one by one. More than 200 people died.",
+        "casualtiesEn": "遇害者200余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "The Wiping Out of Zhang Wanfu's Family, Wuchang County",
+      "item": {
+        "@type": "Event",
+        "name": "The Wiping Out of Zhang Wanfu's Family, Wuchang County",
+        "startDate": "1936年6月19日",
+        "location": {
+          "@type": "Place",
+          "name": "Shitouhezi and Naoteng, Shahezi Township, Wuchang County, Heilongjiang"
+        },
+        "description": "At noon on 19 June 1936 the Japanese seized 21 members of Zhang Wanfu's family and took them to the barracks at Naoteng; after sunset they were marched to woods, made to dig their own pit and bayoneted one by one into it, the last a four-year-old boy torn in half by two soldiers. Zhang himself was tied to a post and savaged to death by army dogs.",
+        "casualtiesEn": "全家21口人被杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "name": "The 13 June Incident in Qiqihar",
+      "item": {
+        "@type": "Event",
+        "name": "The 13 June Incident in Qiqihar",
+        "startDate": "1936年6月13日起",
+        "location": {
+          "@type": "Place",
+          "name": "Qiqihar, Heilongjiang"
+        },
+        "description": "From 13 June 1936 the Japanese and puppet authorities, targeting the Heilongjiang People's Daily, arrested 172 people including its director Wang Zhenhai, editors Jin Jianxiao and Yan Dasheng and puppet education department head Wang Binzhang, and tortured them with electric shocks, rib-cropping and water torture. On 15 August a military court sentenced 31 patriots, five of them to death: Wang Zhenhai, Jin Jianxiao, Yan Dasheng, Wang Zhuhua and Ma Bingjun.",
+        "casualtiesEn": "先后172人被逮捕，多人被判处死刑或死于酷刑"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "name": "Lumindian Massacre, Tongjiang",
+      "item": {
+        "@type": "Event",
+        "name": "Lumindian Massacre, Tongjiang",
+        "startDate": "1936年阴历六月二十六日",
+        "location": {
+          "@type": "Place",
+          "name": "Lumindian, eight li east of Tongjiang county town, Heilongjiang"
+        },
+        "description": "On the night of the 26th day of the sixth lunar month of 1936 more than 100 Japanese troops swept Lumindian, herded the villagers into a threshing yard where cavalry rode among them slashing and trampling, then dragged out two men and bayoneted them on the spot and burned the village. More than 10 residents were killed and Lumindian was left in ruins.",
+        "casualtiesEn": "被杀害百姓10多人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "name": "Weitanggou Massacre, Bin County",
+      "item": {
+        "@type": "Event",
+        "name": "Weitanggou Massacre, Bin County",
+        "startDate": "1936年农历八月二十日",
+        "location": {
+          "@type": "Place",
+          "name": "Weitanggou, Baidu Township, Bin County, Heilongjiang"
+        },
+        "description": "On the 20th day of the eighth lunar month of 1936 some 20 Japanese cavalry attacked Weitanggou and returned the next day with a machine gun and a mortar, luring the hidden villagers back with a promise that they could salvage their belongings before the houses were burned, then lined them up and machine-gunned them. Of the village's nine households and 22 people, four were away; of the other 18, sixteen died and two were wounded.",
+        "casualtiesEn": "全屯22口中16人死亡、二人受伤"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "name": "Jiangjiatun Massacre, Tangyuan County",
+      "item": {
+        "@type": "Event",
+        "name": "Jiangjiatun Massacre, Tangyuan County",
+        "startDate": "1936年7月末",
+        "location": {
+          "@type": "Place",
+          "name": "Jiangjiatun (now Rongchun Village), Tangyuan County, Heilongjiang"
+        },
+        "description": "At the end of July 1936 fifty or sixty Japanese military police came to Jiangjiatun with torches and burned the houses one by one; Mrs Teng, nearly 70, knocked down a soldier and was bayoneted, and widow Liu hanged herself that night after her house burned. More than 50 houses were destroyed and over 200 villagers left homeless.",
+        "casualtiesEn": "烧毁民房50余座，200多名村民无家可归"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "name": "The Forced Village Consolidation at Taipingchuan, Tangyuan County",
+      "item": {
+        "@type": "Event",
+        "name": "The Forced Village Consolidation at Taipingchuan, Tangyuan County",
+        "startDate": "1936年11月-1937年",
+        "location": {
+          "@type": "Place",
+          "name": "Taipingchuan, Tangyuan County, Heilongjiang"
+        },
+        "description": "In November 1936 the first consolidation swept up more than 30 resistance members and innocent villagers, over 10 of whom were killed; on New Year's Day 1937 a second sweep seized 108 villagers, 68 of them denounced as anti-Manchu and anti-Japanese and sent to the military police, 37 dying in Huangyou village alone. The two consolidations and scattered killings cost 110 villagers of the Taipingchuan area their lives and destroyed more than 4400 rooms.",
+        "casualtiesEn": "两次归屯并户及零散杀害村民110人，损毁房屋4400多间"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "name": "Prison Break in Qiqihar",
+      "item": {
+        "@type": "Event",
+        "name": "Prison Break in Qiqihar",
+        "startDate": "1936年12月31日夜",
+        "location": {
+          "@type": "Place",
+          "name": "Qiqihar army prison, Heilongjiang"
+        },
+        "description": "On the night of 31 December 1936, 115 prisoners in the Qiqihar army prison killed their guards, seized rifles and broke out. The military police hunted them down overnight, shooting more than 20, losing two or three, and retaking 92, all of whom were shot on the grassland at Beidaying outside Qiqihar.",
+        "casualtiesEn": "115人越狱，追捕中枪杀20多人，捕回92人全部枪杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "name": "Bianganpu Massacre, Tangyuan County",
+      "item": {
+        "@type": "Event",
+        "name": "Bianganpu Massacre, Tangyuan County",
+        "startDate": "1937年7月下旬",
+        "location": {
+          "@type": "Place",
+          "name": "Li's Bianganpu, Datun Village, Xianglan Town, Tangyuan County, Heilongjiang"
+        },
+        "description": "In late July 1937 the 9th Division of the 3rd Route Army ambushed and killed 21 Japanese soldiers near Li's Bianganpu. At noon the next day seventy or eighty troops stormed Datun village in reprisal, seized eight men, tied them together, blindfolded them and bayoneted them one by one, then burned the shop.",
+        "casualtiesEn": "8名男子被刺死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "name": "Pingdingshu Massacre, Sunwu County",
+      "item": {
+        "@type": "Event",
+        "name": "Pingdingshu Massacre, Sunwu County",
+        "startDate": "1937年农历八月",
+        "location": {
+          "@type": "Place",
+          "name": "Pingdingshu, Sunwu County, Heilongjiang"
+        },
+        "description": "In the eighth lunar month of 1937 the Japanese began building a military airfield at Pingdingshu with 2000 labourers conscripted from across the region. When the labourers struck, troops surrounded the site and picked out six “instigators” from more than 200 men, bayoneting four on the spot; days later more than 500 fled, and the roughly 300 recaptured were killed at the foot of the hill.",
+        "casualtiesEn": "强征2000名劳工；罢工后300来人被杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "name": "Xierbao Massacre, Tangyuan County",
+      "item": {
+        "@type": "Event",
+        "name": "Xierbao Massacre, Tangyuan County",
+        "startDate": "1937年12月14日",
+        "location": {
+          "@type": "Place",
+          "name": "Shangjiajie, Yujiagou and Maojiajie, Xierbao, Tangyuan County, Heilongjiang"
+        },
+        "description": "At midnight on 14 December 1937 Japanese troops advanced in two columns on Shangjiajie, Yujiagou and Maojiajie in Xierbao. At dawn they penned more than 70 villagers into three houses, stacked firewood around them, sealed the doors with machine guns and set them alight; 32 more seized from the three hamlets were bayoneted at the Dongjia well and thrown in. More than 100 villagers were killed.",
+        "casualtiesEn": "共杀害无辜村民100余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "name": "Abuse of Labourers Building Airfields in Huanan",
+      "item": {
+        "@type": "Event",
+        "name": "Abuse of Labourers Building Airfields in Huanan",
+        "startDate": "1937年-1941年",
+        "location": {
+          "@type": "Place",
+          "name": "Hunan Ying (now Huanan Town) and Tushanlong, Huanan County, Heilongjiang"
+        },
+        "description": "From 1937 to 1941 the Japanese built two airfields at Hunan Ying and Tushanlong in Huanan, recruiting more than 2500 labourers from Shandong, Hebei and Liaoning by deception and conscripting over 2200 more in Yilan and Huachuan. Labourers worked fourteen or fifteen hours a day on mouldy cornmeal, housed in mat sheds and denied medical care; more than 3000 died of disease, exhaustion and cold during the works.",
+        "casualtiesEn": "因病、累、冻死的劳工达3000人以上"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "name": "The Forced Village Consolidation in Huanan",
+      "item": {
+        "@type": "Event",
+        "name": "The Forced Village Consolidation in Huanan",
+        "startDate": "1937年冬至",
+        "location": {
+          "@type": "Place",
+          "name": "Huanan County, Heilongjiang"
+        },
+        "description": "In 1937 the Japanese imposed village consolidation in Huanan, planning 170 “group tribes” absorbing 120 villages and ordering the move completed before the lunar new year, burning out anyone who delayed. By incomplete count more than 6000 houses were burned that winter and over 4000 people died of cold and hunger for want of shelter.",
+        "casualtiesEn": "烧毁民房6000余间，冻饿而死者达4000人以上"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 32,
+      "name": "Wangshoukai Village Massacre, Mulan County",
+      "item": {
+        "@type": "Event",
+        "name": "Wangshoukai Village Massacre, Mulan County",
+        "startDate": "1937年旧历八月",
+        "location": {
+          "@type": "Place",
+          "name": "South ridge of Wangshoukai Village, Mulan County, Heilongjiang"
+        },
+        "description": "In the eighth lunar month of 1937 more than 20 Japanese soldiers surrounded a wedding compound looking for Sun Hongde; failing to find him they seized 20-odd men from Liuxin and Lifang villages, tortured them, and took 18 to the south ridge of Wangshoukai, tied them to a line of trees and bayoneted them one by one.",
+        "casualtiesEn": "18名农民被刺死"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 33,
+      "name": "Heart-Cutting Massacre in Zhaoyuan County",
+      "item": {
+        "@type": "Event",
+        "name": "Heart-Cutting Massacre in Zhaoyuan County",
+        "startDate": "1938年2月",
+        "location": {
+          "@type": "Place",
+          "name": "Outside the west gate of Zhaoyuan county town, Heilongjiang"
+        },
+        "description": "In February 1938 a Japanese calling himself Dr Yamada Tateki, a “Chiba medical doctor”, had 11 innocent people arrested by the puppet police secret service tied up outside the west gate and cut open one by one, their hearts put in a bucket. A dog ate one of the hearts overnight and the next day Yamada cut out the heart of a sick old woman to make up the number.",
+        "casualtiesEn": "11名百姓被剖心，另1名老妇被挖心凑数"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 34,
+      "name": "Burning of the Dead in Zhaoyuan County Town",
+      "item": {
+        "@type": "Event",
+        "name": "Burning of the Dead in Zhaoyuan County Town",
+        "startDate": "1941年农历三月二十四日",
+        "location": {
+          "@type": "Place",
+          "name": "Great pit outside the west gate of Zhaoyuan county town, Heilongjiang"
+        },
+        "description": "On the 24th day of the third lunar month of 1941 the Japanese and puppet police trucked 42 innocent people seized in the sweeps to the great pit outside the west gate of Zhaoyuan, guarded by the Soma mountain forest police, shot them and burned the bodies with petrol. Some who were not killed outright tried to crawl out and were shot again and thrown back into the fire.",
+        "casualtiesEn": "42名无辜百姓被集体枪杀并焚尸"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 35,
+      "name": "The Tian-Bai Incident in Qiqihar",
+      "item": {
+        "@type": "Event",
+        "name": "The Tian-Bai Incident in Qiqihar",
+        "startDate": "1941年9月-12月",
+        "location": {
+          "@type": "Place",
+          "name": "Qiqihar, Heilongjiang"
+        },
+        "description": "On 20 September 1941 the Japanese Tanaka and Baiwan punitive units surrounded the 9th Detachment of the 3rd Route Army at Guoni village west of the Nen River, killing almost all 30-odd men and finding documents of the North Manchuria Executive Committee on commissar Guo Tiejian. A 149-man special search unit was formed and by mid-December 114 people had been arrested in Qiqihar and tortured with electric shocks and rib-cropping; Wan Xianqi and Lin Guojun died, and in November 1942 Wang Yaojun, Shi Lusheng and Zhou Shan'en were hanged.",
+        "casualtiesEn": "先后逮捕114人，万先琦、林国俊死于酷刑，多人被判死刑或徒刑"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 36,
+      "name": "Sihe Village Massacre, Huachuan County",
+      "item": {
+        "@type": "Event",
+        "name": "Sihe Village Massacre, Huachuan County",
+        "startDate": "1943年3月13日",
+        "location": {
+          "@type": "Place",
+          "name": "Yanzhuzi hill south of Anle and Sihe Village, Huachuan County, Heilongjiang"
+        },
+        "description": "On 13 March 1943 more than 300 Japanese cavalry attacked Yanzhuzi hill south of Anle in Huachuan, cut off the head of the resistance fighter Jiang Yongmao and took it to Jiamusi for display, and shot 17 captured insurgents on the slope at Sihe. More than 40 resistance members and villagers were killed.",
+        "casualtiesEn": "抗日志士和村民共40余人被杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 37,
+      "name": "The Mulan Arrests and Torture Killings",
+      "item": {
+        "@type": "Event",
+        "name": "The Mulan Arrests and Torture Killings",
+        "startDate": "1943年3月15日-5月25日",
+        "location": {
+          "@type": "Place",
+          "name": "Mulan County, Heilongjiang"
+        },
+        "description": "From the night of 15 March 1943 the Mulan arrest teams seized 130 people at Wuzhan, Shihe, Liuhe, Lidong and Dagui, and on 25 May a second sweep took 121 more. The 251 were black-hooded, handcuffed and shackled and sent in batches to the “model” prison in Harbin after torture at the Mulan Beidaying camp with electric shocks, chilli water and suspension. Of the 251, 125 died under torture or were executed and 84 were sentenced to prison terms.",
+        "casualtiesEn": "两次共捕251人，刑讯死亡和死刑125人，判刑84人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 38,
+      "name": "The Bamu-Dong Arrests and Torture Killings",
+      "item": {
+        "@type": "Event",
+        "name": "The Bamu-Dong Arrests and Torture Killings",
+        "startDate": "1943年3月7日",
+        "location": {
+          "@type": "Place",
+          "name": "Bayan, Mulan and Dongxing counties, Heilongjiang"
+        },
+        "description": "On the night of 7 March 1943 more than 500 Japanese and puppet police in dozens of trucks swept Bayan, Mulan and Dongxing, taking prisoners in handcuffs and black hoods to the Japanese barracks and the Harbin prison, where they were tortured by suspension, electric shocks and chilli water; 26 were taken from Yangliping village and 14 of the 15 households at Jiancaogou. Of the 662 patriots arrested, 344 died, 224 were sentenced and 94 released.",
+        "casualtiesEn": "被捕662名，死亡344名，判刑224名"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 39,
+      "name": "Fuyuan County Massacre",
+      "item": {
+        "@type": "Event",
+        "name": "Fuyuan County Massacre",
+        "startDate": "1943年8、9月-1944年",
+        "location": {
+          "@type": "Place",
+          "name": "Dong'an, Guofu and Haiqing towns, Fuyuan County, Heilongjiang"
+        },
+        "description": "From 1938 the Japanese ran a “pacification” policy in the border counties including Fuyuan, compiling blacklists, and in August-September 1943 and again in 1944 carried out two sweeps under Sato, head of the special higher police at Jiamusi, seizing people in Dong'an, Guofu and Haiqing. Sixty-five ordinary farmers and villagers were taken to the water cells of the Jiamusi military police for torture or germ tests, and 43 of them were killed.",
+        "casualtiesEn": "两次大逮捕被捕65人，43人惨遭杀害"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 40,
+      "name": "The Luring and Killing of Labourers at Fuminzhuang, Mudanjiang",
+      "item": {
+        "@type": "Event",
+        "name": "The Luring and Killing of Labourers at Fuminzhuang, Mudanjiang",
+        "startDate": "1942年-1943年",
+        "location": {
+          "@type": "Place",
+          "name": "Labour association training centre, Fumin Street, Mudanjiang, Heilongjiang"
+        },
+        "description": "In 1942-43 the Japanese conscripted labourers household by household, taking several thousand in four batches over two years and killing them collectively once the work was done. On an evening in mid-October 1943 more than 70 labourers were brought back to the training centre on Fumin Street where carbon monoxide had been released; guards in gas masks beat to death those still alive with clubs and rifle butts and trucked the bodies to the mass grave northwest of Mijiatun.",
+        "casualtiesEn": "两年抓走劳工四批达数千人；一次诱杀70多名"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 41,
+      "name": "The 18 February Massacre, Tangyuan County",
+      "item": {
+        "@type": "Event",
+        "name": "The 18 February Massacre, Tangyuan County",
+        "startDate": "1944年2月18日",
+        "location": {
+          "@type": "Place",
+          "name": "Tangyuan County, Heilongjiang"
+        },
+        "description": "In February 1944 Kawashima, commander of the Tangyuan garrison, and Nishimura, head of the puppet police, sent troops into the mountains and on 18 February arrested more than 200 hunters, jailing them at Hegang; more than 100 were killed.",
+        "casualtiesEn": "逮捕山里猎人200余人，100余人被杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 42,
+      "name": "The Dongshan and Dalu Mass Graves at Hegang",
+      "item": {
+        "@type": "Event",
+        "name": "The Dongshan and Dalu Mass Graves at Hegang",
+        "startDate": "1931年-1945年",
+        "location": {
+          "@type": "Place",
+          "name": "Dongshan and Dalu, Hegang, Heilongjiang"
+        },
+        "description": "Under Japanese occupation from 1931 to 1945 Hegang ran a policy of “men for coal”, with constant accidents and, from 1943, two “reformatories” and a prison feeding labourers seized across Manchuria, Shandong and Hebei into the pits. By the recollection of veteran miners, 6000-7000 miners killed were dumped in the Dongshan grave and nearly thirty thousand bodies buried in the Dalu grave.",
+        "casualtiesEn": "东山扔弃矿工6000-7000人；大陆埋尸近三万具"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 43,
+      "name": "A Brutal Human Experiment",
+      "item": {
+        "@type": "Event",
+        "name": "A Brutal Human Experiment",
+        "startDate": "1945年6月中旬",
+        "location": {
+          "@type": "Place",
+          "name": "North Manchuria Resources Survey Office, Qiqihar, Heilongjiang"
+        },
+        "description": "In mid-June 1945 officers of the puppet Longjiang police secret service received a new drug and decided to test it on a Korean man of about 30 held for over a year. Araki told him he was being inoculated against an epidemic and Narita, dressed as a doctor, injected him; before half the syringe was empty the man collapsed and died, and the body was sent to the crematorium with a certificate of death from heart failure.",
+        "casualtiesEn": "1名朝鲜人被注射毒品杀害"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 44,
+      "name": "The Niqiu River Massacre, Baoqing County",
+      "item": {
+        "@type": "Event",
+        "name": "The Niqiu River Massacre, Baoqing County",
+        "startDate": "1945年8月16日",
+        "location": {
+          "@type": "Place",
+          "name": "Niqiu River on the Baoqing-Boli border, Heilongjiang"
+        },
+        "description": "On 16 August 1945 Kasahara Eiketsu, the Japanese deputy county head of Baoqing, police chief Yasuda Shotaro and others gathered 70-odd Japanese police, officials and settlers on the east bank of the Niqiu River and, under pretext of an address, made the 3rd Company of the 11th Transport Regiment stack arms and fall in before opening fire with machine guns and rifles. In under three hours more than 200 labourers, bearers and puppet soldiers were killed.",
+        "casualtiesEn": "屠杀劳工、民夫及伪军200余人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 45,
+      "name": "The Mishima Institute Massacre, Jiamusi",
+      "item": {
+        "@type": "Event",
+        "name": "The Mishima Institute Massacre, Jiamusi",
+        "startDate": "1945年8月12日",
+        "location": {
+          "@type": "Place",
+          "name": "Mishima Institute, western outskirts of Jiamusi, Heilongjiang"
+        },
+        "description": "On 12 August 1945 the Japanese Mishima Institute on the western outskirts of Jiamusi was evacuated with the retreating army, and to silence witnesses its prisoners were killed: 30 shackled inmates died in 14 locked cells on the north and west sides, 14 headless bodies were piled in a pit at the northwest corner and four Soviet bodies lay in a cell on the south side. Nearly 50 people were killed before the withdrawal.",
+        "casualtiesEn": "近50人遇害"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 46,
+      "name": "Sanjiazi Village Massacre, Longjiang County",
+      "item": {
+        "@type": "Event",
+        "name": "Sanjiazi Village Massacre, Longjiang County",
+        "startDate": "1945年8月19日",
+        "location": {
+          "@type": "Place",
+          "name": "Sanjiazi Village, Touzhan Township, Longjiang County, Heilongjiang"
+        },
+        "description": "On 19 August 1945 about 100 routed Japanese soldiers passing Sanjiazi were provoked by an old man feeding pigs from a Japanese helmet, surrounded the village that night and drove the people into a courtyard. Old Liu was beheaded and Tao Yongfu's mother, wife and four-year-old child were bayoneted; all 83 inhabitants were killed in about an hour.",
+        "casualtiesEn": "全屯老少83口人全部被杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 47,
+      "name": "The Japanese Mass Suicide at Dongxing",
+      "item": {
+        "@type": "Event",
+        "name": "The Japanese Mass Suicide at Dongxing",
+        "startDate": "1945年8月19日夜",
+        "location": {
+          "@type": "Place",
+          "name": "Official residence behind the puppet Dongxing county office, Heilongjiang"
+        },
+        "description": "On the night of 19 August 1945 Nakano Shoichi, head of the Japanese secret service, gathered 56 Japanese officials and their families in the residence behind the Dongxing county office for a “farewell drinking party”; the adults hanged or poisoned themselves, the children who fled were hunted down, and after setting the building alight Nakano was shot by a night patrol as he climbed the wall. Fifty bodies were found the next morning and only six survived.",
+        "casualtiesEn": "发现尸体50具，幸存仅六人"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 48,
+      "name": "Sanjiazi Village Massacre near Qiqihar",
+      "item": {
+        "@type": "Event",
+        "name": "Sanjiazi Village Massacre near Qiqihar",
+        "startDate": "1945年9月24日",
+        "location": {
+          "@type": "Place",
+          "name": "Sanjiazi Village about 80 li south of Fulaerji, Qiqihar, Heilongjiang"
+        },
+        "description": "On 24 September 1945 about 100 routed Japanese troops surrounded Sanjiazi, drove more than 80 men, women and children into a courtyard and forced them to walk a gauntlet of bayonets before going from house to house killing the rest; Tao Yongfu survived seven wounds. More than 80 villagers died by the blade.",
+        "casualtiesEn": "80多名男女老少村民被杀"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 49,
+      "name": "The Japanese Army's Final Atrocities in Qiqihar",
+      "item": {
+        "@type": "Event",
+        "name": "The Japanese Army's Final Atrocities in Qiqihar",
+        "startDate": "1945年8月16日",
+        "location": {
+          "@type": "Place",
+          "name": "Qiqihar, Heilongjiang"
+        },
+        "description": "After the Japanese surrender on 15 August 1945 the Qiqihar garrison still mined its barracks and depots, and on 16 August General Tsuchiya of the Longxing district command sent nine aircraft to drop dozens of bombs on the city, killing and wounding many residents and driving more than thirty thousand to flee west of the Nen River.",
+        "casualtiesEn": "炸死炸伤市民多人，三万多市民流离失所"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 50,
+      "name": "Shenjiadifangzi Massacre near Qiqihar",
+      "item": {
+        "@type": "Event",
+        "name": "Shenjiadifangzi Massacre near Qiqihar",
+        "startDate": "1945年9月25日",
+        "location": {
+          "@type": "Place",
+          "name": "Shenjiadifangzi Village, Qiqihar, Heilongjiang"
+        },
+        "description": "On 25 September 1945 the same routed Japanese troops who had wiped out Sanjiazi moved to neighbouring Shenjiadifangzi, surrounded the hamlet in the small hours and went house to house with bayonets. Of more than 70 inhabitants only two survived after rescue.",
+        "casualtiesEn": "全屯九家70余口人被杀，仅两人幸存"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 51,
+      "name": "Human Germ Warfare Experiments by Unit 731",
+      "item": {
+        "@type": "Event",
+        "name": "Human Germ Warfare Experiments by Unit 731",
+        "startDate": "1932年-1945年",
+        "location": {
+          "@type": "Place",
+          "name": "Pingfang, Harbin, and Hailar, Sunwu, Mudanjiang and Linkou, Heilongjiang"
+        },
+        "description": "In autumn 1932 Unit 731, the Seven-Three-One unit, set up a germ research base at Beiyinhe village in Wuchang County, later moved to a 120-square-kilometre compound at Pingfang in Harbin, and experimented on living people on a large scale: draining blood, injecting plague, cholera and gangrene, vivisection, and dropping germ and gas bombs. In one 1940-42 exercise at Dongning more than 100 Chinese were driven into a valley and bombed, two-thirds dying within hours. By incomplete count more than 3000 Chinese patriots, captured resistance fighters, labourers, civilians and Soviet and other foreign prisoners died in Unit 731's experiments.",
+        "casualtiesEn": "3000多名中国爱国者、被俘抗联战士、劳工、无辜百姓及他国战俘惨死"
+      }
+    }
+  ],
+  "source": "https://m.krzzjn.com/show-608-45384.html",
+  "datePublished": "2017-02-13",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "media",
+  "dateChecked": "2026-11-07",
+  "reviewByDate": "2027-05-06",
+  "sourceEn": "https://m.krzzjn.com/show-608-45384.html",
+  "documentTitle": "侵华日军暴行总实录（十二）——黑龙江",
+  "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (XII): Heilongjiang",
+  "documentIssuers": [
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+  ],
+  "retrievedAt": "2026-11-07",
+  "dateModified": "2026-11-07",
+  "notes": [
+    "Entries follow the source's subheadings, 51 in total.",
+    "Two places in the source print a letter l for the digit 1 (l08人, l00余人); the casualties field keeps the source string unchanged, while descriptions write 108 and 100 for readability, with the figures otherwise identical.",
+    "After the Pingdingshu section the source carries an unheaded paragraph on a massacre of surrendered troops at a shrine in Tonghe County (more than 70 killed); lacking its own subheading it is not made into a separate entry and is noted here so it is not overlooked.",
+    "Scope is the present Heilongjiang province and only the 51 cases in this article. The source is a reposted survey (sourceType=media), not an official archive."
+  ],
+  "evidence": [
+    {
+      "anchor": "未逃离的村民30余人被炸死"
+    },
+    {
+      "anchor": "共有百余名抗日将士和无辜居民300多人罹难"
+    },
+    {
+      "anchor": "杀死村民60人"
+    },
+    {
+      "anchor": "共遇害l08人"
+    },
+    {
+      "anchor": "日军将25个人枪杀后又放火焚烧了尸体和兰家的东厢房"
+    },
+    {
+      "anchor": "共计12人在这场劫难中丧生"
+    },
+    {
+      "anchor": "15名老人、妇女和儿童全部用刺刀挑死"
+    },
+    {
+      "anchor": "这个屯子有村民18人被杀害"
+    },
+    {
+      "anchor": "纪世恩、罗胜云等1900多人"
+    },
+    {
+      "anchor": "仅石头河子一地，一天就抬出七八十口死人"
+    },
+    {
+      "anchor": "这次惨案日军共杀害无辜村民21人，重伤致残二人"
+    },
+    {
+      "anchor": "一刀就将张的头砍了下来"
+    },
+    {
+      "anchor": "将降队40余人带到祥顺乡向阳川侯家大院"
+    },
+    {
+      "anchor": "共有无辜百姓百余人惨遭杀害"
+    },
+    {
+      "anchor": "30来名无辜者就这样全部遇害"
+    },
+    {
+      "anchor": "这次被日军杀害的村民有400多人"
+    },
+    {
+      "anchor": "村民被机枪打死打伤90余人"
+    },
+    {
+      "anchor": "韩国文一家216人全部杀死"
+    },
+    {
+      "anchor": "大楞场惨案遇害者共有200余人"
+    },
+    {
+      "anchor": "日军把张万富家的21口人抓到闹藤屯日本兵营"
+    },
+    {
+      "anchor": "这次事件，先后有172人被逮捕"
+    },
+    {
+      "anchor": "在这起惨案中被杀害的百姓有10多人"
+    },
+    {
+      "anchor": "其余的18人，有16人死亡，二人受伤"
+    },
+    {
+      "anchor": "日军共烧毁民房50余座"
+    },
+    {
+      "anchor": "太平川区村民就达110人之多"
+    },
+    {
+      "anchor": "全部枪杀在齐齐哈尔郊外北大营的草原上"
+    },
+    {
+      "anchor": "搜查拉出八个男人"
+    },
+    {
+      "anchor": "把抓回来的300来人，全部杀死在平顶树山下"
+    },
+    {
+      "anchor": "日军共杀害无辜村民100余人"
+    },
+    {
+      "anchor": "冻死的劳工达3000人以上"
+    },
+    {
+      "anchor": "因无处安身冻饿而死者达4000人以上"
+    },
+    {
+      "anchor": "日军将这18人带到王守开屯南岗"
+    },
+    {
+      "anchor": "逮捕的11名无辜百姓"
+    },
+    {
+      "anchor": "将抓去的42名无辜百姓载上了刑车"
+    },
+    {
+      "anchor": "到12月中旬，日军先后在齐齐哈尔逮捕了114人"
+    },
+    {
+      "anchor": "抗日志士和村民共40余人"
+    },
+    {
+      "anchor": "两次共捕251人"
+    },
+    {
+      "anchor": "被捕爱国志士共662名"
+    },
+    {
+      "anchor": "65名无辜者中43人惨遭杀害"
+    },
+    {
+      "anchor": "将惨死的70多具尸体抬上汽车"
+    },
+    {
+      "anchor": "逮捕了山里猎人200余人，拘押在鹤岗监狱，其中l00余人惨遭杀害"
+    },
+    {
+      "anchor": "被日寇残害而死扔在这里的矿工有6000－7000人"
+    },
+    {
+      "anchor": "将已拘捕一年有余的一名30岁左右的朝鲜人做为试验品"
+    },
+    {
+      "anchor": "连续屠杀我劳工、民夫及伪军200余人"
+    },
+    {
+      "anchor": "这次日军撤离前的屠杀，有近50人遇害"
+    },
+    {
+      "anchor": "将全屯老少83口人全部杀死"
+    },
+    {
+      "anchor": "发现尸体50具"
+    },
+    {
+      "anchor": "使三家子屯80多位男女老少村民惨死在屠刀下"
+    },
+    {
+      "anchor": "致使三万多市民流离失所"
+    },
+    {
+      "anchor": "又屠杀了全屯共九家70余口人"
+    },
+    {
+      "anchor": "3000多名中国爱国者、被俘抗联战士、劳工、无辜百姓"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Memorial website of the War of Resistance Against Japanese Aggression, \"Complete Record of Atrocities of the Japanese Invading Army (XII): Heilongjiang\" (2017-02-13)\nStructured by China Source (https://alvinxiao2.github.io/china-source/)\nChecked: 2026-11-07\nUnofficial compilation; the original text prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://m.krzzjn.com/show-608-45384.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://m.krzzjn.com/show-608-45384.html",
+      "name": "侵华日军暴行总实录（十二）——黑龙江"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/heilongjiang-massacres-list.jsonld",
+      "name": "Massacres Committed by the Japanese Invading Army in Heilongjiang (Partial List)"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:nanjing-tourism:getting-there",
+  "name": "南京交通到达",
+  "alternateName": "Nanjing Transport and Access",
+  "description": "据南京市统计局《南京市2024年国民经济和社会发展统计公报》，2024年全年公路旅客运输量7502.60万人次，增长11.7%；铁路旅客发送量8666.69万人次，增长11.8%；机场旅客吞吐量3117.97万人，增长14.0%。全市已建成轨道交通线路15条，运营里程483.3公里，全年地铁实现客运量10.96亿人次。",
+  "text": [
+    "全年公路旅客运输量7502.60万人次，比上年增长11.7%；铁路旅客发送量8666.69万人次，增长11.8%；水路旅客运输量75.62万人次，下降4.3%；民航旅客运输量1351.41万人次，增长15.3%。机场旅客吞吐量3117.97万人，增长14.0%。",
+    "已建成轨道交通线路15条（含有轨电车2条）、运营里程483.3公里（含有轨电车16.8公里）。全年地铁实现客运量10.96亿人次，比上年增长8.6%。"
+  ],
+  "datePublished": "2025-04-01",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://tjj.nanjing.gov.cn/bmfw/njsj/202504/t20250401_5108490.html",
+  "sourceEn": "https://tjj.nanjing.gov.cn/bmfw/njsj/202504/t20250401_5108490.html",
+  "isBasedOn": "https://tjj.nanjing.gov.cn/bmfw/njsj/202504/t20250401_5108490.html",
+  "documentTitle": "南京市2024年国民经济和社会发展统计公报（交通）",
+  "documentTitleEn": "Nanjing 2024 Statistical Communique (Transport section)",
+  "documentIssuers": [
+    "南京市统计局"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：南京市统计局（《南京市2024年国民经济和社会发展统计公报（交通）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tjj.nanjing.gov.cn/bmfw/njsj/202504/t20250401_5108490.html",
+      "name": "南京市2024年国民经济和社会发展统计公报（交通）"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/nanjing-tourism/getting-there.jsonld",
+      "name": "南京交通到达"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:xiongan-profile:historic-imprint",
+  "name": "历史印记",
+  "alternateName": "Historical Imprint",
+  "description": "雄安新区的历史印记：涵盖雄安古州城遗址唐代龙首考古发掘复原、第一批雄安新区级非物质文化遗产名录、从千年遗址到未来「地标」、「华北明珠」白洋淀初夏风光等内容；2025年5月雄安新区亮相深圳文博会，雄安AI科技大厦被授予「融合创新中心」；科技考古重现龙首真容——雄安古州城遗址唐代龙首发掘复原记：2025-06-30；第一批雄安新区级非物质文化遗产代表性项目名录来了：2025-06-13；从千年遗址到未来“地标”：2025-06-11；雄安AI科技大厦被授予“融合创新中心”：2025-06-10；雄安新区安新县举办白洋淀首届龙舟竞赛：2025-06-04；聚焦启动区——重点项目引领未来发展：2025-05-30；雄安建设进行时丨雄安的花开好了！：2025-05-27；雄安新区惊艳亮相深圳文博会：2025-05-24；雄安新区第二届全民健身大赛龙舟挑战赛即将开赛：2025-05-23；“未来之城”里的中式美学：2025-05-22；“华北明珠”白洋淀初夏风光旖旎：2025-05-20",
+  "numberOfItems": 1,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/damei-xiongan.jsonld",
+      "identifier": "creativework:cn:xiongan-profile:damei-xiongan",
+      "name": "大美雄安丨灯光璀璨启动区",
+      "sourceType": "official",
+      "entityPath": "xiongan-profile/damei-xiongan"
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/info/lsyj02.htm",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "reviewByDate": "2027-01-08",
+  "sourceEn": "https://www.xiongan.gov.cn/info/lsyj02.htm",
+  "documentTitle": "历史印记",
+  "documentTitleEn": "Historical Imprint",
+  "documentIssuers": [
+    "中国雄安官网"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-17",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：中国雄安官网（《历史印记》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "notes": [
+    "数据取自中国雄安官网「大美雄安—古韵雄安—历史印记」栏目页（https://www.xiongan.gov.cn/info/lsyj02.htm），条目名与日期逐字转写。"
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "河北雄安新区"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "历史考古",
+      "value": "雄安古州城遗址唐代龙首发掘复原"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "文化传承",
+      "value": "第一批雄安新区级非物质文化遗产代表性项目名录"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "相关活动",
+      "value": "雄安新区亮相深圳文博会（2025年5月）"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/info/lsyj02.htm",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.xiongan.gov.cn/info/lsyj02.htm",
+      "name": "历史印记"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/xiongan-profile/historic-imprint.jsonld",
+      "name": "历史印记"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

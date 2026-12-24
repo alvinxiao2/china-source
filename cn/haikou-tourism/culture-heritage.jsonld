@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "inLanguage": "zh-Hans",
+  "identifier": "creativework:cn:haikou-tourism:culture-heritage",
+  "name": "文化遗产",
+  "alternateName": "Culture and Heritage",
+  "description": "海口市政府门户投资大会报道显示，大会构建一站式政策服务体系，设置主会场及海口万豪酒店、海口国宾馆、海口西海岸大酒店3个酒店驻点咨询专区，专业团队现场解读政策、解答疑问；复星集团深耕海南20年，累计投资超过300亿元、创造6000多个就业岗位、累计纳税超过百亿元（100亿元）。本地门户本期未披露文物非遗名录，本条依据原文呈现企业与会展服务内容。",
+  "text": [
+    "复星国际董事长郭广昌提到，复星集团深耕海南20年，累计在海南投资超过300亿元，创造了6000多个就业岗位，累计纳税超过百亿元。",
+    "为护航企业投资落地自贸港，本届大会还构建了一站式政策服务体系，设置主会场及海口万豪酒店、海口国宾馆、海口西海岸大酒店3个酒店驻点咨询专区，专业团队现场解读政策、解答疑问，全方位解决企业投资落地的后顾之忧，持续打造市场化、法治化、国际化营商环境。"
+  ],
+  "datePublished": "2026-04-15",
+  "datePublishedBasis": "official",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "source": "https://www.haikou.gov.cn/tzhk/tzhj/cyys/202604/t1520521.shtml",
+  "sourceEn": "https://www.haikou.gov.cn/tzhk/tzhj/cyys/202604/t1520521.shtml",
+  "isBasedOn": "https://www.haikou.gov.cn/tzhk/tzhj/cyys/202604/t1520521.shtml",
+  "documentTitle": "海南自贸港投资大会报道",
+  "documentTitleEn": "Report on the Hainan Free Trade Port Investment Conference",
+  "documentIssuers": [
+    "海口市人民政府"
+  ],
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：海口市人民政府（《海南自贸港投资大会报道》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-11-25\n非官方整理，以官方原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "evidence": [],
+  "notes": [],
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.haikou.gov.cn/tzhk/tzhj/cyys/202604/t1520521.shtml",
+      "name": "海南自贸港投资大会报道"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/cn/haikou-tourism/culture-heritage.jsonld",
+      "name": "文化遗产"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

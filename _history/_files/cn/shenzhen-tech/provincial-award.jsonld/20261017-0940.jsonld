@@ -1,0 +1,81 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:shenzhen-tech:provincial-award",
+  "name": "2024年度广东省科学技术奖深圳市获奖情况（73项）",
+  "description": "2024年度广东省科学技术奖共227个项目（人）获奖，深圳市获奖项目共73项，占省奖获奖数的32.2%。深圳共获得突出贡献奖1名，自然科学奖13项（一等奖6项、二等奖7项），技术发明奖3项（二等奖3项），科技进步奖41项（特等奖1项、一等奖10项、二等奖30项），科技合作奖1名，青年科技创新奖8名，科技成果推广奖6项。",
+  "numberOfItems": 7,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "突出贡献奖",
+      "description": "1名：香港中文大学（深圳）唐本忠院士，成为深圳首位突出贡献奖得主，主要从事高分子化学和先进功能材料研究，是聚集诱导发光（AIE）概念的提出者和研究的引领者。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "自然科学奖",
+      "description": "13项（一等奖6项、二等奖7项）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "技术发明奖",
+      "description": "3项（二等奖3项）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "科技进步奖",
+      "description": "41项（特等奖1项、一等奖10项、二等奖30项）；比亚迪旗下两家企业同日获奖，“高性能智能插电式混合动力乘用车关键技术及产业化”项目再夺科技进步奖特等奖（继2021年后第二次）。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "科技合作奖",
+      "description": "1名。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "青年科技创新奖",
+      "description": "8名。"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "科技成果推广奖",
+      "description": "6项。"
+    }
+  ],
+  "source": "https://fgw.sz.gov.cn/ztzl/qtztzl/szscjmyjjfzzhfwpt/mqfc/myqyfzdt/content/post_12527594.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "sourceEn": "https://fgw.sz.gov.cn/ztzl/qtztzl/szscjmyjjfzzhfwpt/mqfc/myqyfzdt/content/post_12527594.html",
+  "documentTitle": "2024年度广东省科学技术奖揭晓 比亚迪再夺科技进步奖特等奖（深圳市发展和改革委员会转发）",
+  "documentTitleEn": "2024 Guangdong Provincial Science and Technology Awards Announced: BYD Wins the Special Prize for Science and Technology Progress Again (forwarded by the Shenzhen Development and Reform Commission)",
+  "documentIssuers": [
+    "深圳市发展和改革委员会"
+  ],
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-08",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市发展和改革委员会（《2024年度广东省科学技术奖揭晓 比亚迪再夺科技进步奖特等奖（深圳市发展和改革委员会转发）》）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-08\n非官方整理，以官方原文为准。",
+  "notes": [
+    "来源：深圳市发展和改革委员会民营企业发展动态转发《2024年度广东省科学技术奖揭晓 比亚迪再夺科技进步奖特等奖》（https://fgw.sz.gov.cn/ztzl/qtztzl/szscjmyjjfzzhfwpt/mqfc/myqyfzdt/content/post_12527594.html，发布时间 2025-11-24），含“深圳市获奖项目共73项，占省奖获奖数的32.2%”。",
+    "深圳提名公示：《深圳市科技创新局关于公示2024年度广东省科学技术奖拟提名项目的通知（公示已结束）》（https://stic.sz.gov.cn/xxgk/tzgg/content/post_11946303.html，2025-01-07）——240个深圳市科技创新局拟提名项目以及2个专家拟提名项目予以公示。",
+    "说明：省奖全名单在广东省人民政府／广东省科学技术厅（省级）发布；本件以 .gov.cn 深圳侧落点为准。",
+    "dateModified 为整理日（2026-10-08），非源站发布日期。"
+  ],
+  "isBasedOn": "https://fgw.sz.gov.cn/ztzl/qtztzl/szscjmyjjfzzhfwpt/mqfc/myqyfzdt/content/post_12527594.html",
+  "datePublishedBasis": "not-stated"
+}

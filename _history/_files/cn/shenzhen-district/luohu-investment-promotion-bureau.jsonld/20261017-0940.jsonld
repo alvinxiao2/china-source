@@ -1,0 +1,225 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "zh-Hans",
+  "identifier": "collectionpage:cn:shenzhen-district:luohu-investment-promotion-bureau",
+  "name": "深圳市罗湖区投资促进局",
+  "alternateName": "Investment Promotion Bureau of Luohu District, Shenzhen",
+  "description": "深圳市罗湖区投资促进局是深圳市罗湖区政府工作部门，负责拟订并组织实施全区投资促进发展战略、规划、计划和政策，统筹协调、督促考核全区投资促进工作，宣传推介辖区投资环境并组织境内外投资推广与招商引资活动，拓展招商引资渠道并建立与重点企业的沟通联络合作机制。",
+  "about": {
+    "@type": "GovernmentOffice",
+    "name": "深圳市罗湖区投资促进局",
+    "telephone": "0755-88162238",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "深圳市罗湖区文锦中路罗湖管理中心大厦22楼",
+      "addressLocality": "深圳市",
+      "addressRegion": "广东省"
+    }
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "机构地址",
+      "value": "深圳市罗湖区文锦中路罗湖管理中心大厦22楼"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "办公时间",
+      "value": "周一至周五 上午9:00-12:00、下午2:00-6:00（节假日除外）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "联系方式",
+      "value": "0755-88162238；lh_tzcjj@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "咨询投诉渠道",
+      "value": "0755-88162238；lh_tzcjj@szlh.gov.cn"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "主要领导",
+      "value": "黄拓（党组书记、局长，主持全面工作）"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "内设机构",
+      "value": "办公室 0755-88162238、招商引资统筹科 0755-88162281、外商投资促进科 0755-88162248、重大项目招商科 0755-25669785"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "下属单位",
+      "value": "罗湖区招商投资服务中心 0755-88162243"
+    }
+  ],
+  "source": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12888/post_12888130.html",
+  "datePublished": "未标注",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12888/post_12888130.html",
+  "documentTitle": "罗湖区投资促进局机构概况",
+  "documentTitleEn": "Organisation Overview of the Investment Promotion Bureau of Luohu District",
+  "documentIssuers": [
+    "深圳市罗湖区投资促进局"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：深圳市罗湖区投资促进局（《罗湖区投资促进局机构概况》 https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12888/post_12888130.html）\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-10-10\n非官方整理，以官方原文为准。",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "深圳市罗湖区投资促进局关于开展深圳市第十三批跨国公司总部企业认定初审工作的通知",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/13/13001/post_13001127.html",
+      "datePublished": "2026-09-28"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "罗湖区投资促进局关于拟扶持项目的公示",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12982/post_12982225.html",
+      "datePublished": "2026-09-15"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "《深圳市关于加快推动首发经济促进消费的若干措施》政策解读",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12955/post_12955260.html",
+      "datePublished": "2026-08-26"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "深圳市商务局关于印发《深圳市关于加快推动首发经济促进消费的若干措施》的通知",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12949/post_12949388.html",
+      "datePublished": "2026-08-25"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "罗湖区投资促进局重大项目招商科",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12906/post_12906264.html",
+      "datePublished": "2026-07-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "罗湖区投资促进局招商引资统筹科",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12906/post_12906265.html",
+      "datePublished": "2026-07-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "罗湖区投资促进局外商投资促进科",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12906/post_12906266.html",
+      "datePublished": "2026-07-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "罗湖区投资促进局办公室",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12906/post_12906267.html",
+      "datePublished": "2026-07-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "罗湖区招商投资服务中心",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12906/post_12906268.html",
+      "datePublished": "2026-07-23"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "深圳市投资促进局关于受理深圳市2026年利用外资奖励计划的通知",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12893/post_12893062.html",
+      "datePublished": "2026-07-15"
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "name": "罗湖区投资促进局",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12888/post_12888130.html",
+      "datePublished": "2026-07-13"
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "name": "罗湖区投资促进局政府信息公开指南",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12879/post_12879428.html",
+      "datePublished": "2026-07-06"
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "name": "深圳市罗湖区投资促进局主动公开基本目录",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12852/post_12852614.html",
+      "datePublished": "2026-06-22"
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "name": "罗湖区投资促进局关于征求辖区广大企业意见和建议的通知（2026年上半年）",
+      "url": "https://www.szlh.gov.cn/hdjlpt/yjzj/answer/50862",
+      "datePublished": "2026-06-08"
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "name": "黄拓",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12819/post_12819523.html",
+      "datePublished": "2026-06-02"
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "name": "罗湖区投资促进局关于区产业发展2026年第五次联席会议拟扶持项目的公示",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12740/post_12740683.html",
+      "datePublished": "2026-04-16"
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "name": "罗湖区投资促进局2026年工作计划",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12724/post_12724602.html",
+      "datePublished": "2026-04-07"
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "name": "深圳市罗湖区投资促进局关于开展深圳市第十二批跨国公司总部企业认定初审工作的通知",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12715/post_12715976.html",
+      "datePublished": "2026-04-01"
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "name": "深圳市商务局关于印发《深圳市2026年家电以旧换新、数码和智能产品购新补贴实施指引》的通知",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12684/post_12684898.html",
+      "datePublished": "2026-03-16"
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "name": "深圳市罗湖区投资促进局2025年法治政府建设年度报告",
+      "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12652/post_12652964.html",
+      "datePublished": "2026-02-25"
+    }
+  ],
+  "notes": [
+    "机构名称、机构地址、办公时间、咨询投诉渠道、机构职能、主要领导与内设机构取自该局官网机构概况、机构领导及内设机构页，逐字转写。"
+  ],
+  "url": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12888/post_12888130.html",
+  "isBasedOn": "https://www.szlh.gov.cn/lhqtzcjj/gkmlpt/content/12/12888/post_12888130.html",
+  "datePublishedBasis": "not-stated"
+}

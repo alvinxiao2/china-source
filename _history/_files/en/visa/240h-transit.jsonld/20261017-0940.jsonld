@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "identifier": "policy:en:visa:240h-transit",
+  "name": "240-Hour Visa-Free Transit",
+  "description": "Citizens of 55 countries holding valid international travel documents and interline tickets with confirmed dates and seats may transit the Chinese mainland without a visa to a third country or region, entering via any of the 65 open ports in 24 provinces such as Beijing and staying in designated areas up to 10 days.",
+  "inLanguage": "en",
+  "step": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Confirm eligibility: citizens of 55 countries holding valid international travel documents and interline passenger tickets with confirmed dates and seats, transiting the Chinese mainland to a third country (region)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Enter the Chinese mainland through any of the 65 open ports in 24 provinces (autonomous regions and municipalities directly under the central government) such as Beijing."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Stay in designated areas for up to 10 days; during the stay you may engage in tourism, business, exchange visits, or family visits. Activities requiring prior approval, such as work, study, and news reporting, still require corresponding visas."
+    }
+  ],
+  "tool": [
+    {
+      "@type": "HowToTool",
+      "name": "Valid international travel documents"
+    },
+    {
+      "@type": "HowToTool",
+      "name": "Interline passenger tickets with confirmed dates and seats"
+    }
+  ],
+  "totalTime": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "estimatedCost": "Not specified in the official source; please refer to the latest information from the local processing authority.",
+  "source": "https://www.mohrss.gov.cn/SYrlzyhshbzb/rencairenshi/zcwj/wzgz/202607/P020260703609640370529.pdf",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-08",
+  "candidateDate": "2026-07-03",
+  "candidateDateNote": "Derived from the source URL; date not found on the source page (unverified)",
+  "documentTitle": "A Guide to Working and Living in China for Business Expatriates (2026 Edition)",
+  "documentIssuers": [
+    "Ministry of Commerce",
+    "Ministry of Foreign Affairs",
+    "Ministry of Industry and Information Technology",
+    "Ministry of Human Resources and Social Security",
+    "Ministry of Culture and Tourism",
+    "The People's Bank of China",
+    "State Taxation Administration",
+    "National Financial Regulatory Administration",
+    "National Immigration Administration",
+    "Civil Aviation Administration of China",
+    "State Administration of Foreign Exchange",
+    "China State Railway Group Co., Ltd."
+  ],
+  "documentSection": "Entry, Stay, and Residence Services · IX. China's Visa-Free Policy for Foreign Travelers (iii) 240-hour visa-free transit",
+  "documentPage": "09",
+  "documentVersion": "2026 Edition",
+  "retrievedAt": "2026-10-08",
+  "dateModified": "2026-10-11",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Ministry of Commerce et al. (A Guide to Working and Living in China for Business Expatriates, 2026 Edition)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-08\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "The third countries (regions) include the Hong Kong Special Administrative Region, the Macao Special Administrative Region, and the Taiwan region of China.",
+    "Activities which require prior approval, such as work, study, and news reporting, still require corresponding visas.",
+    "For detailed information, please refer to the \"Policy Interpretation\" section at the website of the National Immigration Administration."
+  ],
+  "datePublishedBasis": "not-stated",
+  "verificationStatus": "unverified",
+  "isRelatedTo": [
+    {
+      "@id": "policy:cn:visa:visa-free-entry"
+    }
+  ]
+}

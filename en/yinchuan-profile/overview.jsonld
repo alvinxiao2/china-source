@@ -1,0 +1,95 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:yinchuan-profile:overview",
+  "name": "Yinchuan — Profile & Tourism Overview",
+  "description": "Structured overview of Yinchuan: city profile, administrative divisions, economy, geography and transport, cultural heritage, scenic spots, festivals, and arrival information.",
+  "datePublished": "未标注",
+  "datePublishedBasis": "not-stated",
+  "source": "https://www.yinchuan.gov.cn/",
+  "sourceType": "official",
+  "dateChecked": "2026-11-25",
+  "reviewByDate": "2027-02-23",
+  "retrievedAt": "2026-11-25",
+  "dateModified": "2026-11-25",
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/yinchuan-profile/administrative-divisions.jsonld",
+      "identifier": "creativework:en:yinchuan-profile:administrative-divisions",
+      "name": "Yinchuan Administrative Divisions",
+      "sourceType": "official",
+      "entityPath": "yinchuan-profile/administrative-divisions"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/yinchuan-profile/city-profile-intro.jsonld",
+      "identifier": "creativework:en:yinchuan-profile:city-profile-intro",
+      "name": "Yinchuan Overview",
+      "sourceType": "official",
+      "entityPath": "yinchuan-profile/city-profile-intro"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/yinchuan-profile/economy.jsonld",
+      "identifier": "creativework:en:yinchuan-profile:economy",
+      "name": "Yinchuan Economy",
+      "sourceType": "official",
+      "entityPath": "yinchuan-profile/economy"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/yinchuan-profile/geography-transport.jsonld",
+      "identifier": "creativework:en:yinchuan-profile:geography-transport",
+      "name": "Yinchuan Geography and Transport",
+      "sourceType": "official",
+      "entityPath": "yinchuan-profile/geography-transport"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/yinchuan-tourism/culture-heritage.jsonld",
+      "identifier": "creativework:en:yinchuan-tourism:culture-heritage",
+      "name": "Yinchuan Cultural Heritage",
+      "sourceType": "official",
+      "entityPath": "yinchuan-tourism/culture-heritage"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/yinchuan-tourism/festivals-events.jsonld",
+      "identifier": "creativework:en:yinchuan-tourism:festivals-events",
+      "name": "Yinchuan Festivals and Events",
+      "sourceType": "official",
+      "entityPath": "yinchuan-tourism/festivals-events"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/yinchuan-tourism/getting-there.jsonld",
+      "identifier": "creativework:en:yinchuan-tourism:getting-there",
+      "name": "Yinchuan Getting There",
+      "sourceType": "official",
+      "entityPath": "yinchuan-tourism/getting-there"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/yinchuan-tourism/scenic-representative.jsonld",
+      "identifier": "creativework:en:yinchuan-tourism:scenic-representative",
+      "name": "Yinchuan Representative Scenic Areas",
+      "sourceType": "official",
+      "entityPath": "yinchuan-tourism/scenic-representative"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

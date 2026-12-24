@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Place",
+  "identifier": "place:en:culture-tourism:tanglangshan-park",
+  "inLanguage": "en",
+  "name": "Tanglangshan Country Park",
+  "description": "Tanglangshan Country Park is located in Nanshan District, Shenzhen, built in 2002, covering about 10 square kilometres.It is hilly and mountainous, its highest peak Tanglangding at 430 m, overlooking Hong Kong in the distance and Shenzhen up close — a natural green barrier of the bustling metropolis.",
+  "address": "No. 51, Longzhu 6th Rd., Longzhu Blvd., Nanshan District, Shenzhen",
+  "telephone": "0755-26798753",
+  "source": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12595488.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-09",
+  "reviewByDate": "2027-01-07",
+  "sourceEn": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12595488.html",
+  "documentTitle": "Tanglangshan Country Park",
+  "documentTitleEn": "Tanglangshan Country Park",
+  "alternateName": "塘朗山郊野公园",
+  "documentIssuers": [
+    "Urban Management and Comprehensive Law Enforcement Bureau of Shenzhen Municipality"
+  ],
+  "retrievedAt": "2026-10-09",
+  "dateModified": "2026-10-09",
+  "notes": [
+    "No official English version; this record is a self-translation（无官方英文版，本件为自译）. Transport: 500 m from Taoyuancun Metro Station exit D, about an 8-minute walk."
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Urban Management and Comprehensive Law Enforcement Bureau of Shenzhen Municipality (\"Tanglangshan Country Park\", published on the Futian District Government Online / Nanshan District Government website)\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-09\nUnofficial compilation; refer to the original official document.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12595488.html",
+  "datePublishedBasis": "not-stated",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.szns.gov.cn/mlns/stns/ts/gy/content/post_12595488.html",
+      "name": "Tanglangshan Country Park"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://alvinxiao2.github.io/china-source/en/culture-tourism/tanglangshan-park.jsonld",
+      "name": "Tanglangshan Country Park"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+}

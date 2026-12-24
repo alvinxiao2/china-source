@@ -1,0 +1,114 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "inLanguage": "en",
+  "identifier": "collectionpage:en:xiongan-profile:damei-xiongan",
+  "name": "Beautiful Xiongan",
+  "alternateName": "大美雄安",
+  "description": "Location and administrative scope of Xiongan New Area: it lies in the hinterland of Beijing, Tianjin and Baoding, 105 km from both Beijing and Tianjin, 155 km from Shijiazhuang, 30 km from Baoding and 55 km from Beijing's new airport.",
+  "numberOfItems": 7,
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": "Overview",
+      "description": "Xiongan New Area lies in the hinterland of Beijing, Tianjin and Baoding, 105 km from both Beijing and Tianjin, 155 km from Shijiazhuang, 30 km from Baoding and 55 km from Beijing's new airport, with an obvious locational advantage, convenient transport, stable geological conditions, an excellent ecological environment, a strong resource and environmental carrying capacity and ample development space."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Administrative divisions",
+      "description": "The planned scope of Xiongan New Area covers the administrative areas of the three counties of Xiongxian, Rongcheng and Anxin (including the Baiyangdian waters), plus Mozhou Town, Gougezhuang Town and Qijianfang Township of Renqiu City and Longhua Township of Gaoyang County, with a planned area of 1,770 square kilometers."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Cultural heritage",
+      "description": "Sub-section; see xiongan-profile/cultural-heritage."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Transportation",
+      "description": "Sub-section; see xiongan-profile/transportation."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Tourism",
+      "description": "Sub-section; see xiongan-profile/tourism."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Food",
+      "description": "Sub-section; see xiongan-profile/food."
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Historical evolution",
+      "description": "Including information on the period since the founding of the People's Republic of China (2017, when Hebei Xiongan New Area was established, to the present), the Republic of China period, and the Qing, Ming, Yuan, Jin, Song, Five Dynasties and Tang."
+    }
+  ],
+  "source": "https://www.xiongan.gov.cn/dmxa/index.html",
+  "datePublished": "Not stated on the source page",
+  "sourceLanguage": "zh-Hans",
+  "sourceType": "official",
+  "dateChecked": "2026-10-10",
+  "sourceEn": "https://www.xiongan.gov.cn/dmxa/index.html",
+  "documentTitle": "大美雄安",
+  "documentTitleEn": "Beautiful Xiongan",
+  "documentIssuers": [
+    "Xiongan New Area Official Website (China Xiongan)"
+  ],
+  "retrievedAt": "2026-10-10",
+  "dateModified": "2026-10-10",
+  "publisher": {
+    "@type": "Organization",
+    "name": "China Source",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: Xiongan New Area Official Website (China Xiongan) (\"大美雄安\")\nStructured by: China Source (https://alvinxiao2.github.io/china-source/)\nVerified: 2026-10-10\nUnofficial compilation; refer to the original official document.",
+  "notes": [
+    "无官方英文版，本件为自译",
+    "Data taken from the \"Beautiful Xiongan\" section page of the official Xiongan website (https://www.xiongan.gov.cn/dmxa/index.html); location and administrative figures are transcribed verbatim."
+  ],
+  "about": {
+    "@type": "AdministrativeArea",
+    "name": "Xiongan New Area, Hebei"
+  },
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "name": "Distance to Beijing",
+      "value": "105 km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Distance to Tianjin",
+      "value": "105 km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Distance to Shijiazhuang",
+      "value": "155 km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Distance to Baoding",
+      "value": "30 km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Distance to Beijing's new airport",
+      "value": "55 km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Planned area",
+      "value": "1,770 sq km"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Planned scope",
+      "value": "Xiongxian, Rongcheng and Anxin counties (incl. Baiyangdian) plus part of Renqiu City and Gaoyang County"
+    }
+  ],
+  "isBasedOn": "https://www.xiongan.gov.cn/dmxa/index.html",
+  "datePublishedBasis": "not-stated"
+}
