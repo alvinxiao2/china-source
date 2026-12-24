@@ -4,7 +4,7 @@
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:full-survey-1902-renzhiguan",
   "name": "Renzhiguan Incident (1902)",
-  "description": "On 29 April 1902, a Japanese garrison unit from Puli forcibly entered the territories of the Seediq communities of Duogan, Xipo and Balan, imposing military coercion and provoking an armed clash during the colonial 'mountain pacification' expansion. The Japanese side recorded approximately twenty-plus Seediq killed or wounded.",
+  "description": "On 29 April 1902, a Japanese garrison unit from Puli forcibly entered the territories of the Seediq communities of Duogan, Xipo and Balan, imposing military coercion and provoking an armed clash during the occupation-era 'mountain pacification' expansion. The Japanese side recorded approximately twenty-plus Seediq killed or wounded.",
   "numberOfItems": 1,
   "itemListElement": [
     {
@@ -17,9 +17,9 @@
         "startDate": "1902年4月29日",
         "location": {
           "@type": "Place",
-          "name": "日治臺灣埔里社與霧社之間人止關附近（今南投縣仁愛鄉）"
+          "name": "日军侵占台湾时期埔里社與霧社之間人止關附近（今南投縣仁愛鄉）"
         },
-        "description": "On 29 April 1902, a Japanese garrison unit from Puli forcibly entered the territories of the Seediq communities of Duogan, Xipo and Balan, imposing military coercion and provoking an armed clash during the colonial 'mountain pacification' expansion. The Japanese side recorded approximately twenty-plus Seediq killed or wounded.",
+        "description": "On 29 April 1902, a Japanese garrison unit from Puli forcibly entered the territories of the Seediq communities of Duogan, Xipo and Balan, imposing military coercion and provoking an armed clash during the occupation-era 'mountain pacification' expansion. The Japanese side recorded approximately twenty-plus Seediq killed or wounded.",
         "casualtiesEn": "Approximately 20+ Seediq killed or wounded (Japanese estimate, not an exact death count)"
       }
     }
@@ -40,7 +40,7 @@
   "retrievedAt": "2026-12-24",
   "dateModified": "2026-12-24",
   "notes": [
-    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：「二十餘名」為日方估計原住民死傷數，非精確死亡數，照原文保留。 / 本件與1903年姊妹原誘殺慘案為因果相連但不同事件；姊妹原事件因「多數遇害」無確數，未列入 A/B 合格總表。",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],
@@ -82,7 +82,7 @@
   "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
   "isPartOf": {
     "@type": "CreativeWork",
-    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "name": "台湾 · Taiwan · 日军侵占台湾时期（1895–1945）暴行档案",
     "url": "https://alvinxiao2.github.io/china-source/taiwan/"
   },
   "translationType": "structured"

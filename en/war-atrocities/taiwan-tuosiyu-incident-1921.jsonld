@@ -4,7 +4,7 @@
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:taiwan-tuosiyu-incident-1921",
   "name": "Tuosiyu Secret Mass Execution (1921)",
-  "description": "Japanese colonial atrocity record: From 24 May to 18 June 1921, Japanese military and police launched a punitive campaign against the Tuosiyu community, which had repeatedly attacked road-building crews during the Batongguan road project. On 16 June members of the community were ordered to report at Dafen police station; the source states that 23 people, including headman Dahu Biung, were detained. On the early morning of 18 June the military and police carried out a mass execution, and 23 people from the community were killed. Additional reported figures for the same event: 23 members of the community killed; 23 detainees secretly executed (托西佑社事件)",
+  "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): From 24 May to 18 June 1921, Japanese military and police launched a punitive campaign against the Tuosiyu community, which had repeatedly attacked road-building crews during the Batongguan road project. On 16 June members of the community were ordered to report at Dafen police station; the source states that 23 people, including headman Dahu Biung, were detained. On the early morning of 18 June the military and police carried out a mass execution, and 23 people from the community were killed. Additional reported figures for the same event: 23 members of the community killed; 23 detainees secretly executed (托西佑社事件)",
   "numberOfItems": 1,
   "itemListElement": [
     {
@@ -19,7 +19,7 @@
           "@type": "Place",
           "name": "Tuosiyu community, Dafen area, Yuli Branch Office, Hualien Port Prefecture (present-day Zhuoxi Township, Hualien County), Taiwan, China"
         },
-        "description": "Japanese colonial atrocity record: From 24 May to 18 June 1921, Japanese military and police launched a punitive campaign against the Tuosiyu community, which had repeatedly attacked road-building crews during the Batongguan road project. On 16 June members of the community were ordered to report at Dafen police station; the source states that 23 people, including headman Dahu Biung, were detained. On the early morning of 18 June the military and police carried out a mass execution, and 23 people from the community were killed. Additional reported figures for the same event: 23 members of the community killed; 23 detainees secretly executed (托西佑社事件)",
+        "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): From 24 May to 18 June 1921, Japanese military and police launched a punitive campaign against the Tuosiyu community, which had repeatedly attacked road-building crews during the Batongguan road project. On 16 June members of the community were ordered to report at Dafen police station; the source states that 23 people, including headman Dahu Biung, were detained. On the early morning of 18 June the military and police carried out a mass execution, and 23 people from the community were killed. Additional reported figures for the same event: 23 members of the community killed; 23 detainees secretly executed (托西佑社事件)",
         "casualtiesEn": "23 people killed；23 members of the community killed; 23 detainees secretly executed"
       }
     }
@@ -41,7 +41,7 @@
   "dateModified": "2026-12-24",
   "notes": [
     "This entry follows the source's account based on the Go-ran-shi-ko (1921); it does not adopt the Japanese claim of an escape attempt as a finding of fact, and uses the source's figure that 23 people were killed.",
-    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：本件為國立政治大學《臺灣原住民族事典》學術辭條全文直核，核验等级 B；原辭條無印刷頁碼，anchor 逐字取自原文。",
     "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 托西佑社事件：23 members of the community killed; 23 detainees secretly executed",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
@@ -103,7 +103,7 @@
   "translationType": "machine",
   "isPartOf": {
     "@type": "CreativeWork",
-    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "name": "台湾 · Taiwan · 日军侵占台湾时期（1895–1945）暴行档案",
     "url": "https://alvinxiao2.github.io/china-source/taiwan/"
   }
 }

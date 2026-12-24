@@ -4,13 +4,13 @@
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:taiwan-beipu-incident-1907",
   "name": "Beipu Incident (1907)",
-  "description": "Japanese colonial atrocity record: On the night of 14 November 1907, Zhao Mingzheng, head of the Ta'ai community of the Saisiyat, and Hakka leader Cai Qinglin led attacks on the outposts along the Egongji and Jialishan guard lines; on 15 November they attacked the Beipu branch office (Jinguangfu residence). After the incident, Japanese military and police carried out searches, and in December a temporary court and prison were opened at Beipu to try the case. The source states that more than 80 people were killed or tortured to death without trial, and that the number of Taiwanese deaths is difficult to determine, with 87 victims identified by name. Additional reported figures for the same event: >80 killed without trial or tortured to death; 9 official death sentences; 87 Taiwanese victims identified by name (北埔事件)",
+  "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): On the night of 14 November 1907, Zhao Mingzheng, head of the Ta'ai community of the Saisiyat, and Hakka leader Cai Qinglin led attacks on the outposts along the Egongji and Jialishan guard lines; on 15 November they attacked the Beipu branch office (Jinguangfu residence). After the incident, Japanese military and police carried out searches, and in December a temporary court and prison were opened at Beipu to try the case. The source states that more than 80 people were killed or tortured to death without trial, and that the number of Taiwanese deaths is difficult to determine, with 87 victims identified by name. Additional reported figures for the same event: >80 killed without trial or tortured to death; 9 official death sentences; 87 Taiwanese victims identified by name (北埔事件)",
   "numberOfItems": 1,
   "itemListElement": [
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "Taiwanese Deaths in the Beipu Incident under Japanese Colonial Rule",
+      "name": "Taiwanese Deaths in the Beipu Incident under Japanese Occupation of Taiwan (1895–1945)",
       "item": {
         "@type": "Event",
         "name": "Beipu Incident (1907)",
@@ -19,7 +19,7 @@
           "@type": "Place",
           "name": "Beipu Branch Office, Hsinchu Prefecture (present-day Beipu Township, Hsinchu County), Taiwan, China"
         },
-        "description": "Japanese colonial atrocity record: On the night of 14 November 1907, Zhao Mingzheng, head of the Ta'ai community of the Saisiyat, and Hakka leader Cai Qinglin led attacks on the outposts along the Egongji and Jialishan guard lines; on 15 November they attacked the Beipu branch office (Jinguangfu residence). After the incident, Japanese military and police carried out searches, and in December a temporary court and prison were opened at Beipu to try the case. The source states that more than 80 people were killed or tortured to death without trial, and that the number of Taiwanese deaths is difficult to determine, with 87 victims identified by name. Additional reported figures for the same event: >80 killed without trial or tortured to death; 9 official death sentences; 87 Taiwanese victims identified by name (北埔事件)",
+        "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): On the night of 14 November 1907, Zhao Mingzheng, head of the Ta'ai community of the Saisiyat, and Hakka leader Cai Qinglin led attacks on the outposts along the Egongji and Jialishan guard lines; on 15 November they attacked the Beipu branch office (Jinguangfu residence). After the incident, Japanese military and police carried out searches, and in December a temporary court and prison were opened at Beipu to try the case. The source states that more than 80 people were killed or tortured to death without trial, and that the number of Taiwanese deaths is difficult to determine, with 87 victims identified by name. Additional reported figures for the same event: >80 killed without trial or tortured to death; 9 official death sentences; 87 Taiwanese victims identified by name (北埔事件)",
         "casualtiesEn": "More than 80 killed or tortured to death without trial; 87 Taiwanese victims identified by name；>80 killed without trial or tortured to death; 9 official death sentences; 87 Taiwanese victims identified by name"
       }
     }
@@ -42,7 +42,7 @@
   "notes": [
     "This entry covers only the arrests, trials and executions of participants after the Beipu Incident.",
     "The source gives two different Taiwanese figures: more than 80 killed or tortured to death without trial, and 87 identified victims; they are reported as given and not merged.",
-    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：本件為國立政治大學《臺灣原住民族事典》學術辭條全文直核，核验等级 B；原辭條無印刷頁碼，anchor 逐字取自原文。 / 口徑照原文「殺傷」「餓死及戰死」等表述保留，不換算為純死亡數。",
     "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 北埔事件：>80 killed without trial or tortured to death; 9 official death sentences; 87 Taiwanese victims identified by name",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
@@ -87,7 +87,7 @@
     {
       "@type": "CreativeWork",
       "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-beipu-incident-1907.jsonld",
-      "name": "Taiwanese Deaths in the Beipu Incident under Japanese Colonial Rule"
+      "name": "Taiwanese Deaths in the Beipu Incident under Japanese Occupation of Taiwan (1895–1945)"
     }
   ],
   "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
@@ -101,7 +101,7 @@
   "translationType": "machine",
   "isPartOf": {
     "@type": "CreativeWork",
-    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "name": "台湾 · Taiwan · 日军侵占台湾时期（1895–1945）暴行档案",
     "url": "https://alvinxiao2.github.io/china-source/taiwan/"
   }
 }

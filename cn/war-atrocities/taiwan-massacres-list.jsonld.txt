@@ -43,7 +43,7 @@
   "notes": [
     "数字照源文串写：云林案称“无辜居民被杀害者达三万以上”，三期讨伐案称“被杀害者达2053人”，两者口径不同，未作合并或换算。",
     "本件覆盖范围为台湾地区，且仅限该文所列 2 案；源文为转载综述，属媒体类来源（sourceType=media），非官方档案。",
-    "本条目聚焦日军及日本殖民当局对台湾民众、义军、原住民与强征人员实施的暴行与迫害，不采录日方战损数字；论文与档案原句、卷期及页码见 evidence，照原文保留可核验。",
+    "本条目聚焦日军及日军占领当局对台湾民众、义军、原住民与强征人员实施的暴行与迫害，不采录日方战损数字；论文与档案原句、卷期及页码见 evidence，照原文保留可核验。",
     "同一事件不同口徑並列，不裁決、不平均、不混編：線上基線《侵華日軍暴行總錄（十一）——台灣》記「3萬以上、4300多戶」；劉枝萬推估「三萬餘眾」；劉宗智（高雄應用科技大學助理教授）2015年座談記「焚燬56個村莊4947處房屋，殺害約6000人」；高野孟矩意見書（國史館臺灣文獻館PDF，502受阻）記「殺害不知良匪的三百餘人」；國史館臺灣文獻館《臺灣總督府第一件高等官懲戒撤職紀錄》記4,947戶、「人數根本不知有多少」。",
     "本件 anchor 為《歷史月刊》電子報逐字轉錄，印刷卷期為第226期，電子報無逐頁分頁，故 page 欄如實標明。",
     "與線上既有 war-atrocities/taiwan-massacres-list 之「雲林大屠殺」為同一事件家族，本件僅補不同學術與檔案口徑，不覆蓋已核驗條目。",
@@ -89,7 +89,7 @@
     {
       "@type": "CreativeWork",
       "@id": "https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-massacres-list.jsonld",
-      "name": "日本殖民统治时期在台湾制造的屠杀名录（部分）"
+      "name": "日军侵占台湾时期（1895–1945）在台湾制造的屠杀名录（部分）"
     }
   ],
   "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
@@ -101,7 +101,7 @@
   "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
   "isPartOf": {
     "@type": "CreativeWork",
-    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "name": "台湾 · Taiwan · 日军侵占台湾时期（1895–1945）暴行档案",
     "url": "https://alvinxiao2.github.io/china-source/taiwan/"
   },
   "relatedSources": [

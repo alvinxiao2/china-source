@@ -4,7 +4,7 @@
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:taiwan-third-punitive-massacres-1898",
   "name": "Japanese Three-Stage Punitive Massacres (1898)",
-  "description": "Japanese colonial atrocity record: From 12 November to 27 December 1898, Japanese forces conducted the three-stage punitive campaign across Yunlin, the Tamsui River, Takao, Agongdian and the Kaohsiung-Pingtung area, carrying out indiscriminate sweeps against Taiwanese civilians.",
+  "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): From 12 November to 27 December 1898, Japanese forces conducted the three-stage punitive campaign across Yunlin, the Tamsui River, Takao, Agongdian and the Kaohsiung-Pingtung area, carrying out indiscriminate sweeps against Taiwanese civilians.",
   "numberOfItems": 1,
   "itemListElement": [
     {
@@ -41,7 +41,7 @@
   "notes": [
     "Figures follow the source: the Yunlin case says \"more than 30,000 civilians killed\" and the three-stage campaign says \"2,053 killed\"; the two are different in scope and are neither merged nor converted.",
     "Scope is Taiwan and only the 2 cases in this article. The source is a reposted survey (sourceType=media), not an official archive.",
-    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],
   "evidence": [
@@ -68,7 +68,7 @@
     {
       "@type": "CreativeWork",
       "@id": "https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-third-punitive-massacres-1898.jsonld",
-      "name": "Massacres in Taiwan under Japanese Colonial Rule (Partial List)"
+      "name": "Massacres in Taiwan under Japanese Occupation of Taiwan (1895–1945) (Partial List)"
     }
   ],
   "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
@@ -80,7 +80,7 @@
   "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
   "isPartOf": {
     "@type": "CreativeWork",
-    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "name": "台湾 · Taiwan · 日军侵占台湾时期（1895–1945）暴行档案",
     "url": "https://alvinxiao2.github.io/china-source/taiwan/"
   }
 }

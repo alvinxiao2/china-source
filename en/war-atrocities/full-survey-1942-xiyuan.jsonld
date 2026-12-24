@@ -39,7 +39,7 @@
   "retrievedAt": "2026-12-24",
   "dateModified": "2026-12-24",
   "notes": [
-    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：本件承接 W-6 名錄已逐字核驗之 B 級原文，核验等级 B；anchor 全部 grep -F 命中 w6src 原文。 / 並列口徑：金門日報《金門抗日史話》記1944年「殺害情報員及村民九人，逮捕一百多人，打死二十多人」；《金門奇人軼事》記「全村被抓走二百餘人……含斬首四人共計二十四人」；年份有1942／1944兩說，死亡數9／20多／24／25並列存疑，不裁決、不平均、不加總。",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],
@@ -91,7 +91,7 @@
   "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
   "isPartOf": {
     "@type": "CreativeWork",
-    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "name": "台湾 · Taiwan · 日军侵占台湾时期（1895–1945）暴行档案",
     "url": "https://alvinxiao2.github.io/china-source/taiwan/"
   },
   "translationType": "structured"

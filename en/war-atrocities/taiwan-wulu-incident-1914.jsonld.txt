@@ -4,7 +4,7 @@
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:taiwan-wulu-incident-1914",
   "name": "Wulu Entrapment Massacre (1914)",
-  "description": "Japanese colonial atrocity record: In January 1914, Inobe Yukiyoshi, head of the Taitung Prefecture police section, led a search force of Japanese policemen and Puyuma porters to the Wulu community in the upper Xinwulü River. Under the guise of peace talks and gifts, the force gathered Bunun residents for a meeting. The source states that while the Japanese officer was speaking, the porters suddenly attacked the people gathered in the house, killing 21 Bunun on the spot; the retreating force was then counterattacked by Wulu residents at the Xinwulü River. Additional reported figures for the same event: 21 Bunun killed on the spot (霧鹿事件)",
+  "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): In January 1914, Inobe Yukiyoshi, head of the Taitung Prefecture police section, led a search force of Japanese policemen and Puyuma porters to the Wulu community in the upper Xinwulü River. Under the guise of peace talks and gifts, the force gathered Bunun residents for a meeting. The source states that while the Japanese officer was speaking, the porters suddenly attacked the people gathered in the house, killing 21 Bunun on the spot; the retreating force was then counterattacked by Wulu residents at the Xinwulü River. Additional reported figures for the same event: 21 Bunun killed on the spot (霧鹿事件)",
   "numberOfItems": 1,
   "itemListElement": [
     {
@@ -19,7 +19,7 @@
           "@type": "Place",
           "name": "Wulu community, upper Xinwulü River, Taitung Prefecture (present-day Haiduan Township, Taitung County), Taiwan, China"
         },
-        "description": "Japanese colonial atrocity record: In January 1914, Inobe Yukiyoshi, head of the Taitung Prefecture police section, led a search force of Japanese policemen and Puyuma porters to the Wulu community in the upper Xinwulü River. Under the guise of peace talks and gifts, the force gathered Bunun residents for a meeting. The source states that while the Japanese officer was speaking, the porters suddenly attacked the people gathered in the house, killing 21 Bunun on the spot; the retreating force was then counterattacked by Wulu residents at the Xinwulü River. Additional reported figures for the same event: 21 Bunun killed on the spot (霧鹿事件)",
+        "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): In January 1914, Inobe Yukiyoshi, head of the Taitung Prefecture police section, led a search force of Japanese policemen and Puyuma porters to the Wulu community in the upper Xinwulü River. Under the guise of peace talks and gifts, the force gathered Bunun residents for a meeting. The source states that while the Japanese officer was speaking, the porters suddenly attacked the people gathered in the house, killing 21 Bunun on the spot; the retreating force was then counterattacked by Wulu residents at the Xinwulü River. Additional reported figures for the same event: 21 Bunun killed on the spot (霧鹿事件)",
         "casualtiesEn": "21 Bunun killed on the spot"
       }
     }
@@ -41,7 +41,7 @@
   "dateModified": "2026-12-24",
   "notes": [
     "This entry uses the figure of 21 from the source's citation of Senoo Nao's account; the source also says that almost all those present were killed, but no separate figure is added.",
-    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：本件為國立政治大學《臺灣原住民族事典》學術辭條全文直核，核验等级 B；原辭條無印刷頁碼，anchor 逐字取自原文。 / 口徑照原文「殺傷」「餓死及戰死」等表述保留，不換算為純死亡數。",
     "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 霧鹿事件：21 Bunun killed on the spot",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
@@ -87,7 +87,7 @@
   "translationType": "machine",
   "isPartOf": {
     "@type": "CreativeWork",
-    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "name": "台湾 · Taiwan · 日军侵占台湾时期（1895–1945）暴行档案",
     "url": "https://alvinxiao2.github.io/china-source/taiwan/"
   }
 }

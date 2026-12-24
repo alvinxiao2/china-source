@@ -4,7 +4,7 @@
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:taiwan-academic-ku-2022-wushe",
   "name": "Second Wushe Incident (1931)",
-  "description": "On 25 April 1931, with the tacit permission of the Japanese colonial authorities, a Toda (Truku) armed unit attacked the 'Protected Indigenous Shelter' at Wushe, carrying out a retaliatory massacre of surviving Seediq people from the six anti-Japanese communities. Ku Heng-chan (Institute of Taiwan History, Academia Sinica), Taiwan Historical Research 29(1), 2022, pp. 162 n.6, 167, records 216 people killed or who took their own lives and 101 heads taken; 298 survivors of the six communities were forcibly relocated to Chuanzhongdao (Nakahara) on 6 May. This was the second Wushe massacre, concealed behind the colonial policy of 'using indigenous people against indigenous people'. Additional reported figures for the same event: 211 people slaughtered (臺灣社會教科書中的霧社事件——從多元觀點分析)",
+  "description": "On 25 April 1931, with the tacit permission of the Japanese occupying forces, a Toda (Truku) armed unit attacked the 'Protected Indigenous Shelter' at Wushe, carrying out a retaliatory massacre of surviving Seediq people from the six anti-Japanese communities. Ku Heng-chan (Institute of Taiwan History, Academia Sinica), Taiwan Historical Research 29(1), 2022, pp. 162 n.6, 167, records 216 people killed or who took their own lives and 101 heads taken; 298 survivors of the six communities were forcibly relocated to Chuanzhongdao (Nakahara) on 6 May. This was the second Wushe massacre, concealed behind the occupation policy of 'using indigenous people against indigenous people'. Additional reported figures for the same event: 211 people slaughtered (臺灣社會教科書中的霧社事件——從多元觀點分析)",
   "numberOfItems": 1,
   "itemListElement": [
     {
@@ -17,9 +17,9 @@
         "startDate": "1931年4月25日",
         "location": {
           "@type": "Place",
-          "name": "日治臺灣臺中州能高郡霧社「保護蕃收容所」"
+          "name": "日军侵占台湾时期臺中州能高郡霧社「保護蕃收容所」"
         },
-        "description": "On 25 April 1931, with the tacit permission of the Japanese colonial authorities, a Toda (Truku) armed unit attacked the 'Protected Indigenous Shelter' at Wushe, carrying out a retaliatory massacre of surviving Seediq people from the six anti-Japanese communities. Ku Heng-chan (Institute of Taiwan History, Academia Sinica), Taiwan Historical Research 29(1), 2022, pp. 162 n.6, 167, records 216 people killed or who took their own lives and 101 heads taken; 298 survivors of the six communities were forcibly relocated to Chuanzhongdao (Nakahara) on 6 May. This was the second Wushe massacre, concealed behind the colonial policy of 'using indigenous people against indigenous people'. Additional reported figures for the same event: 211 people slaughtered (臺灣社會教科書中的霧社事件——從多元觀點分析)",
+        "description": "On 25 April 1931, with the tacit permission of the Japanese occupying forces, a Toda (Truku) armed unit attacked the 'Protected Indigenous Shelter' at Wushe, carrying out a retaliatory massacre of surviving Seediq people from the six anti-Japanese communities. Ku Heng-chan (Institute of Taiwan History, Academia Sinica), Taiwan Historical Research 29(1), 2022, pp. 162 n.6, 167, records 216 people killed or who took their own lives and 101 heads taken; 298 survivors of the six communities were forcibly relocated to Chuanzhongdao (Nakahara) on 6 May. This was the second Wushe massacre, concealed behind the occupation policy of 'using indigenous people against indigenous people'. Additional reported figures for the same event: 211 people slaughtered (臺灣社會教科書中的霧社事件——從多元觀點分析)",
         "casualtiesEn": "216 killed or died by suicide; 101 heads taken; 298 survivors forcibly relocated to Chuanzhongdao；211 people slaughtered"
       }
     }
@@ -43,7 +43,7 @@
   "retrievedAt": "2026-12-24",
   "dateModified": "2026-12-24",
   "notes": [
-    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：本件為同行評審學術論文，全文PDF公開可直核；頁162、167為印刷頁碼，與PDF第4、9頁對應。 / 同一事件不同學術口徑並列，不裁決、不平均、不混編：顧恒湛（2022，頁162註6、頁167）記「被殺死及自殺者共216人、首級101個」及餘生者298人；曾榮華、張雯秋（2011，頁13註4）記「殺戮了211人」；高瑩瑩（2022，《臺灣歷史研究》2022年第2期，頁32–42，官網全文不含分段頁碼）記「殺死……216人」、「僅剩下200多名倖存者」；汪小平（2026，《歷史研究》2026年第5期，頁4–21，官網全文不含分段頁碼）記「殺害……216人」、「僅剩200餘名倖存者」。 / 與線上既有 war-atrocities/taiwan-massacres-list（2條：雲林大屠殺、日軍三期討伐大屠殺）不重疊；與本地 W-6 名錄中的霧社事件屬同一事件家族，本件僅補充不同學術統計口徑，不覆蓋已核驗條目。",
     "原注释（中文，含各家学术口径与页码，逐字保留）：本件為同行評審學術論文，DOI與國家教育研究院全文PDF公開可直核；頁13為印刷頁碼，與PDF第13頁對應。 / 同一事件不同學術口徑並列，不裁決、不平均、不混編：曾榮華、張雯秋（2011，頁13註4）記「殺戮了211人」；顧恒湛（2022，頁162註6、頁167）記「被殺死及自殺者共216人、首級101個」，餘生者298人；高瑩瑩（2022，《臺灣歷史研究》2022年第2期，頁32–42）記「殺死……216人」；汪小平（2026，《歷史研究》2026年第5期，頁4–21）記「殺害……216人」。 / 該文頁19另引述王仲孚主編（2006：102）教科書「幾將參加事件的六社原住民屠殺殆盡」，屬該文轉引之教科書敘述，非作者自行统计，未作本件死难立条依据。 / 與線上既有2條不重疊；與本地 W-6 名錄中霧社事件屬同一事件家族，本件僅補充不同學術統計口徑。",
     "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 臺灣社會教科書中的霧社事件——從多元觀點分析：211 people slaughtered",
@@ -97,7 +97,7 @@
   "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
   "isPartOf": {
     "@type": "CreativeWork",
-    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "name": "台湾 · Taiwan · 日军侵占台湾时期（1895–1945）暴行档案",
     "url": "https://alvinxiao2.github.io/china-source/taiwan/"
   },
   "translationType": "structured",

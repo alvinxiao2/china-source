@@ -4,7 +4,7 @@
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:full-survey-1902-surrender-ceremony",
   "name": "Surrender-Ceremony Entrapment Massacres (1902)",
-  "description": "On 25 May 1902, Japanese colonial authorities used fake 'surrender ceremonies' to lure and massacre Taiwanese anti-Japanese fighters. On 14 May the Douliu magistrate conspired with military and gendarmerie officers; on 18 May branch chiefs were briefed on the plan; at 9:30 a.m. on 25 May six surrender ceremonies were held simultaneously, with machine-gun units pre-positioned and a 'disturbance' used as the pretext for open fire. Hsu Chieh-lin, citing Japanese Colonial Police History II, records 265 people killed simultaneously across the six venues, one of the notorious entrapment massacres of colonial rule.",
+  "description": "On 25 May 1902, Japanese occupying forces used fake 'surrender ceremonies' to lure and massacre Taiwanese anti-Japanese fighters. On 14 May the Douliu magistrate conspired with military and gendarmerie officers; on 18 May branch chiefs were briefed on the plan; at 9:30 a.m. on 25 May six surrender ceremonies were held simultaneously, with machine-gun units pre-positioned and a 'disturbance' used as the pretext for open fire. Hsu Chieh-lin, citing Japanese Colonial Police History II, records 265 people killed simultaneously across the six venues, one of the notorious entrapment massacres of Japanese occupation.",
   "numberOfItems": 1,
   "itemListElement": [
     {
@@ -19,7 +19,7 @@
           "@type": "Place",
           "name": "斗六、林圮埔、崁頭厝、西螺、他里霧、內林六處「歸順式場」"
         },
-        "description": "On 25 May 1902, Japanese colonial authorities used fake 'surrender ceremonies' to lure and massacre Taiwanese anti-Japanese fighters. On 14 May the Douliu magistrate conspired with military and gendarmerie officers; on 18 May branch chiefs were briefed on the plan; at 9:30 a.m. on 25 May six surrender ceremonies were held simultaneously, with machine-gun units pre-positioned and a 'disturbance' used as the pretext for open fire. Hsu Chieh-lin, citing Japanese Colonial Police History II, records 265 people killed simultaneously across the six venues, one of the notorious entrapment massacres of colonial rule.",
+        "description": "On 25 May 1902, Japanese occupying forces used fake 'surrender ceremonies' to lure and massacre Taiwanese anti-Japanese fighters. On 14 May the Douliu magistrate conspired with military and gendarmerie officers; on 18 May branch chiefs were briefed on the plan; at 9:30 a.m. on 25 May six surrender ceremonies were held simultaneously, with machine-gun units pre-positioned and a 'disturbance' used as the pretext for open fire. Hsu Chieh-lin, citing Japanese Colonial Police History II, records 265 people killed simultaneously across the six venues, one of the notorious entrapment massacres of Japanese occupation.",
         "casualtiesEn": "Douliu 60+, Lincgeipu 63, Kantoucu 38, Xiluo 30, Tarimu 24, Neilin 39; 265 killed simultaneously"
       }
     }
@@ -40,7 +40,7 @@
   "retrievedAt": "2026-12-24",
   "dateModified": "2026-12-24",
   "notes": [
-    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：同一事件不同口徑並列，不裁決、不平均、不混編：《警察沿革誌》Ⅱ口徑265名（分六式場）；鶴見祐輔《正傳・後藤新平》頁137口徑「150餘名」，且2005年版將「5月25日」日期削除；另有「266人」之說（未取得原頁，僅記背景）。 / 本件為學者專欄引原始檔案頁碼直核，核验等级 B（官方檔案匯編轉引）。",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],
@@ -82,7 +82,7 @@
   "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
   "isPartOf": {
     "@type": "CreativeWork",
-    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "name": "台湾 · Taiwan · 日军侵占台湾时期（1895–1945）暴行档案",
     "url": "https://alvinxiao2.github.io/china-source/taiwan/"
   },
   "translationType": "structured"
