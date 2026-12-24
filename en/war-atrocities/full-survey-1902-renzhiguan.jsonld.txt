@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:full-survey-1902-renzhiguan",
+  "name": "Renzhiguan Incident (1902)",
+  "description": "On 29 April 1902, a Japanese garrison unit from Puli forcibly entered the territories of the Seediq communities of Duogan, Xipo and Balan, imposing military coercion and provoking an armed clash during the colonial 'mountain pacification' expansion. The Japanese side recorded approximately twenty-plus Seediq killed or wounded.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "人止關事件",
+      "item": {
+        "@type": "Event",
+        "name": "Renzhiguan Incident (1902)",
+        "startDate": "1902年4月29日",
+        "location": {
+          "@type": "Place",
+          "name": "日治臺灣埔里社與霧社之間人止關附近（今南投縣仁愛鄉）"
+        },
+        "description": "On 29 April 1902, a Japanese garrison unit from Puli forcibly entered the territories of the Seediq communities of Duogan, Xipo and Balan, imposing military coercion and provoking an armed clash during the colonial 'mountain pacification' expansion. The Japanese side recorded approximately twenty-plus Seediq killed or wounded.",
+        "casualtiesEn": "Approximately 20+ Seediq killed or wounded (Japanese estimate, not an exact death count)"
+      }
+    }
+  ],
+  "source": "https://aborgpedia.alcd.center/detail?id=11862",
+  "datePublished": "未標注",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "https://aborgpedia.alcd.center/detail?id=11862",
+  "documentTitle": "人止關事件",
+  "documentTitleEn": "Renzhiguan Incident",
+  "documentIssuers": [
+    "鄭安睎（國立政治大學《臺灣原住民族事典》撰稿）",
+    "國立政治大學《臺灣原住民族事典》，教育部版權所有"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：「二十餘名」為日方估計原住民死傷數，非精確死亡數，照原文保留。 / 本件與1903年姊妹原誘殺慘案為因果相連但不同事件；姊妹原事件因「多數遇害」無確數，未列入 A/B 合格總表。",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
+  ],
+  "evidence": [
+    {
+      "anchor": "賽德克人方面的死傷人數，日方認為大約有二十餘名。",
+      "citation": "鄭安睎〈人止關事件〉，國立政治大學《臺灣原住民族事典》",
+      "page": "辭條正文（無印刷頁碼）"
+    },
+    {
+      "anchor": "其餘輕重傷之伍長、士兵計16名，全係「銃創」，行蹤不明者3名，衝突當日即在山區展開搜索，結果一無所獲，推測應已被賽德克人馘首。",
+      "citation": "鄭安睎〈人止關事件〉，國立政治大學《臺灣原住民族事典》",
+      "page": "辭條正文（無印刷頁碼）"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 人止關事件\nStructured by: 中国信源（https://alvinxiao2.github.io/china-source/）\nChecked: 2026-12-24\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://aborgpedia.alcd.center/detail?id=11862",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://aborgpedia.alcd.center/detail?id=11862",
+      "name": "人止關事件"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  },
+  "translationType": "structured"
+}

@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:full-survey-1913-miaoli",
+  "name": "Miaoli Incident / Luo Fuxing Case (1913-1914)",
+  "description": "In December 1912 Luo Fuxing returned to Taiwan to organize the Taiwan branch of the Tongmenghui; he was arrested in Tamsui on 19 December 1913 and executed by hanging on 3 March 1914 as 'ringleader of rebellion'. The colonial authorities arrested four to five thousand people: 1,211 indicted, 221 sentenced to death, and 258 sentenced to fixed terms of four and a half to fifteen years (National Central Library, Biographies of Historical Figures of Taiwan, pp. 804-805).",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "苗栗事件（羅福星案）",
+      "item": {
+        "@type": "Event",
+        "name": "Miaoli Incident / Luo Fuxing Case (1913-1914)",
+        "startDate": "1913年12月—1914年3月3日",
+        "location": {
+          "@type": "Place",
+          "name": "苗栗、臺北淡水及全島各地"
+        },
+        "description": "In December 1912 Luo Fuxing returned to Taiwan to organize the Taiwan branch of the Tongmenghui; he was arrested in Tamsui on 19 December 1913 and executed by hanging on 3 March 1914 as 'ringleader of rebellion'. The colonial authorities arrested four to five thousand people: 1,211 indicted, 221 sentenced to death, and 258 sentenced to fixed terms of four and a half to fifteen years (National Central Library, Biographies of Historical Figures of Taiwan, pp. 804-805).",
+        "casualtiesEn": "4,000-5,000 arrested; 1,211 indicted; 221 executed; 258 imprisoned for 4.5-15 years (NCL figures)"
+      }
+    }
+  ],
+  "source": "https://tm.ncl.edu.tw/article?u=016_002_0000300854",
+  "datePublished": "2003-12",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "https://tm.ncl.edu.tw/article?u=016_002_0000300854",
+  "documentTitle": "羅福星",
+  "documentTitleEn": "Luo Fuxing",
+  "documentIssuers": [
+    "張子文（國家圖書館《臺灣歷史人物小傳—明清暨日治時期》撰稿），2003年12月，頁804–805",
+    "《福建師範大學學報：哲社版》1994年第2期（中國社科院近代史研究所網站轉載〈港澳台与辛亥革命〉）",
+    "《辛亥革命資料類編》，中國社會科學出版社，1981年12月，第289頁"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：同一事件不同學術口徑並列，不裁決、不平均、不混編： / （1）張子文（國圖《臺灣歷史人物小傳》頁804–805）：被捕四五千人、起訴1,211人、死刑221人、有期徒刑258人； / （2）《福建師範大學學報：哲社版》1994年第2期：死刑221人、有期徒刑285人（與國圖258人有差異）； / （3）《辛亥革命資料類編》（1981，頁289）：「被处死，判刑的共计261人，保甲连坐的达万人以上」（未區分死刑與徒刑）。 / 「判處死刑」未換算為「實際處決」。",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
+  ],
+  "evidence": [
+    {
+      "anchor": "此案被捕者多達四五千人，其中1211人被起訴，羅福星等221人被處死刑，謝阿鼎等258人分別判處四年六個月至十五年不等之有期徒刑，量刑至為嚴峻，史稱「苗栗事件」。",
+      "citation": "張子文〈羅福星〉，國家圖書館《臺灣歷史人物小傳—明清暨日治時期》，2003年12月，頁804–805",
+      "page": "804–805"
+    },
+    {
+      "anchor": "頁碼:804-805",
+      "citation": "國家圖書館「臺灣記憶」〈羅福星〉書目欄",
+      "page": "804–805"
+    },
+    {
+      "anchor": "日本法庭面对罗福星坚强不屈的态度，毫无办法，最后残忍地判决：罗福星等221人死刑，谢阿鼎等285人分别为四年六个月至十五年不等的有期徒刑。",
+      "citation": "〈港澳台与辛亥革命〉，原載《福建師範大學學報：哲社版》1994年第2期",
+      "page": "《福建師範大學學報：哲社版》1994年第2期"
+    },
+    {
+      "anchor": "同盟会革命党成员被处死，判刑的共计261人，保甲连坐的达万人以上。",
+      "citation": "〈辛亥革命對台灣的影響〉，引《辛亥革命資料類編》（中國社會科學出版社，1981年12月），第289頁",
+      "page": "《辛亥革命資料類編》第289頁（轉引）"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 羅福星\nStructured by: 中国信源（https://alvinxiao2.github.io/china-source/）\nChecked: 2026-12-24\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://tm.ncl.edu.tw/article?u=016_002_0000300854",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tm.ncl.edu.tw/article?u=016_002_0000300854",
+      "name": "羅福星"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "http://jds.cssn.cn/xscg/xslw/201605/t20160506_5252675.shtml",
+      "name": "羅福星"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  },
+  "translationType": "structured"
+}

@@ -3,8 +3,8 @@
   "@type": "ItemList",
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:taiwan-tapani-incident-1915",
-  "name": "Tapani Incident (1915)",
-  "description": "In 1915, Yu Qingfang, Luo Jun and Jiang Ding led an armed anti-Japanese uprising in the mountains of Tainan and Kaohsiung. The source states that, according to Japanese-period household records, 1,789 people died in ten villages in Yujing, Zuozhen and Nanhua during this period, concentrated on 6-11 August; most were men over 16, and some villages saw retaliatory killing of whole settlements.",
+  "name": "Tapani / Xilai'an Incident (1915)",
+  "description": "Japanese colonial atrocity record: In 1915, Yu Qingfang, Luo Jun and Jiang Ding led an armed anti-Japanese uprising in the mountains of Tainan and Kaohsiung. The source states that, according to Japanese-period household records, 1,789 people died in ten villages in Yujing, Zuozhen and Nanhua during this period, concentrated on 6-11 August; most were men over 16, and some villages saw retaliatory killing of whole settlements. Additional reported figures for the same event: >1,000 combat deaths; 1,957 arrested; 1,482 indicted; 915 sentenced to death; 135 executed; dozens died in prison (Governmentality and Its Consequences in Colonial Taiwan: A Case Study of the Ta-pa-ni Incident of 1915); 2,494 deaths in 1915 (Yujing 692, Nanhua 1,242, Zuozhen 375, Nansi 185); 1,465 massacred (417, 709, 273, 66) (臺南縣噍吧哖事件之調查研究（經《南瀛探索》第八章第二節表8-2-4逐字轉引）); 1,789 deaths in ten villages (Jul-Dec 1915); 993 deaths on 6 Aug (740 men, 112 women, 141 minors); 1,957 arrested; 1,482 indicted; 915 death sentences; 135 executed; >200 died in prison (染血的山谷─日治時期的噍吧哖事件); Yu Qingfang case: 1,413 indicted, 866 death sentences, 7 deaths; Jiang Ding case: 51 indicted, 37 death sentences (sentences, not executions) (余清芳抗日革命案全檔 01:01（經《南瀛探索》第八章第二節表8-2-5逐字轉引）)",
   "numberOfItems": 1,
   "itemListElement": [
     {
@@ -13,14 +13,14 @@
       "name": "Tapani Incident (1915)",
       "item": {
         "@type": "Event",
-        "name": "Tapani Incident (1915)",
+        "name": "Tapani / Xilai'an Incident (1915)",
         "startDate": "1915年8月6日-11日",
         "location": {
           "@type": "Place",
           "name": "Ten villages in present-day Yujing, Nanhua and Zuozhen, Tainan, Taiwan, China"
         },
-        "description": "In 1915, Yu Qingfang, Luo Jun and Jiang Ding led an armed anti-Japanese uprising in the mountains of Tainan and Kaohsiung. The source states that, according to Japanese-period household records, 1,789 people died in ten villages in Yujing, Zuozhen and Nanhua during this period, concentrated on 6-11 August; most were men over 16, and some villages saw retaliatory killing of whole settlements.",
-        "casualtiesEn": "1,789 deaths in ten villages"
+        "description": "Japanese colonial atrocity record: In 1915, Yu Qingfang, Luo Jun and Jiang Ding led an armed anti-Japanese uprising in the mountains of Tainan and Kaohsiung. The source states that, according to Japanese-period household records, 1,789 people died in ten villages in Yujing, Zuozhen and Nanhua during this period, concentrated on 6-11 August; most were men over 16, and some villages saw retaliatory killing of whole settlements. Additional reported figures for the same event: >1,000 combat deaths; 1,957 arrested; 1,482 indicted; 915 sentenced to death; 135 executed; dozens died in prison (Governmentality and Its Consequences in Colonial Taiwan: A Case Study of the Ta-pa-ni Incident of 1915); 2,494 deaths in 1915 (Yujing 692, Nanhua 1,242, Zuozhen 375, Nansi 185); 1,465 massacred (417, 709, 273, 66) (臺南縣噍吧哖事件之調查研究（經《南瀛探索》第八章第二節表8-2-4逐字轉引）); 1,789 deaths in ten villages (Jul-Dec 1915); 993 deaths on 6 Aug (740 men, 112 women, 141 minors); 1,957 arrested; 1,482 indicted; 915 death sentences; 135 executed; >200 died in prison (染血的山谷─日治時期的噍吧哖事件); Yu Qingfang case: 1,413 indicted, 866 death sentences, 7 deaths; Jiang Ding case: 51 indicted, 37 death sentences (sentences, not executions) (余清芳抗日革命案全檔 01:01（經《南瀛探索》第八章第二節表8-2-5逐字轉引）)",
+        "casualtiesEn": "1,789 deaths in ten villages；>1,000 combat deaths; 1,957 arrested; 1,482 indicted; 915 sentenced to death; 135 executed; dozens died in prison；2,494 deaths in 1915 (Yujing 692, Nanhua 1,242, Zuozhen 375, Nansi 185); 1,465 massacred (417, 709, 273, 66)；1,789 deaths in ten villages (Jul-Dec 1915); 993 deaths on 6 Aug (740 men, 112 women, 141 minors); 1,957 arrested; 1,482 indicted; 915 death sentences; 135 executed; >200 died in prison；Yu Qingfang case: 1,413 indicted, 866 death sentences, 7 deaths; Jiang Ding case: 51 indicted, 37 death sentences (sentences, not executions)"
       }
     }
   ],
@@ -28,21 +28,67 @@
   "datePublished": "未标注",
   "sourceLanguage": "zh-Hant",
   "sourceType": "academic",
-  "dateChecked": "2026-12-22",
+  "dateChecked": "2026-12-24",
   "reviewByDate": "2027-06-20",
   "documentTitle": "噍吧哖事件",
   "documentTitleEn": "Tapani Incident",
   "documentIssuers": [
-    "National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples)"
+    "National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples)",
+    "Paul R. Katz（康豹，中央研究院近代史研究所）",
+    "The Journal of Asian Studies, Vol. 64, No. 2 (Association for Asian Studies / Cambridge University Press)",
+    "周宗賢（淡江大學歷史學系教授，委託研究主持人）",
+    "臺南縣政府（出版）",
+    "《南瀛探索》第八章第二節（轉引）",
+    "康豹（Paul R. Katz，中央研究院近代史研究所研究員）",
+    "《中央研究院近代史研究所週報》第1055期「知識天地」",
+    "林衡道（主編）",
+    "臺灣省文獻委員會（南投，1974）"
   ],
   "retrievedAt": "2026-12-22",
-  "dateModified": "2026-12-22",
+  "dateModified": "2026-12-24",
   "notes": [
-    "This entry uses the Japanese-period household-record figure cited by the National Chengchi University encyclopedia (1,789 deaths). Other sources give different estimates for the same event (e.g. an Academia Sinica research page gives 993 deaths in ten villages on 6 August 1915, and a Tainan City Government press release says more than 3,000 died); this entry does not merge or convert them."
+    "This entry uses the Japanese-period household-record figure cited by the National Chengchi University encyclopedia (1,789 deaths). Other sources give different estimates for the same event (e.g. an Academia Sinica research page gives 993 deaths in ten villages on 6 August 1915, and a Tainan City Government press release says more than 3,000 died); this entry does not merge or convert them.",
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：本件為同行評審學術論文。DOI/Cambridge Core 公開書目頁可直核卷期頁碼；頁389引文經作者上傳之全文索引文字逐字核對（Cambridge Core 預覽僅開放首頁 p.387，JSTOR 全文受限，故 anchor 以 p.389 印刷頁碼定位）。 / 同一事件不同學術口徑並列，不裁決、不平均、不混編：Katz（2005，p.389）記交戰死亡>1,000人、逮捕1,957人、起訴1,482人、判死915人、處決135人；Katz 同一論文另據10村戶籍資料記1915年7–12月死亡1,789人（含陣亡、屠殺、病逝等多元死因；比較涂順從「3,200名村民被屠殺」之說），該段引文之單頁頁碼尚未直核，故未列為本件 evidence anchor；康豹（2005，《中央研究院近代史研究所週報》第1055期，PDF第1–2頁）記10村1915年7–12月死亡1,789人、8月6日993人死亡；周宗賢（2000，《臺南縣噍吧哖事件之調查研究》，頁87、100，轉引自《南瀛探索》表8-2-4）記玉井等四鄉鎮當年死亡2,494人、遭屠殺1,465人；林衡道編（1974，《余清芳抗日革命案全檔》01:01，頁24、32）記余清芳案起訴1,413人、死刑866人，江定案起訴51人、死刑37人；臺南市政府《噍吧哖．一九一五》（蕭景文撰文）記903人被判死刑、132人處刑、771人改判無期、465人有期徒刑，口徑各不相同。 / 與線上既有2條不重疊；與本地 W-6 名錄中噍吧哖／西來庵事件屬同一事件家族，本件僅補充不同學術統計口徑。",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：本件屬學術調查研究報告之逐字轉引核验（B 級）：原書未取得公開全文，數字與頁碼均照《南瀛探索》表8-2-4原表逐字抄錄，未推算、未改寫；anchor 可在 _raw/naning_tables_excerpt.txt 以 grep -F 命中。 / 同一事件不同學術口徑並列，不裁決、不平均、不混編：周宗賢（2000，頁87、100）記四鄉鎮當年死亡2,494人、遭屠殺1,465人；Katz（2005，p.389）記交戰死亡>1,000人；Katz（2005，週報第1055期，PDF第2頁）記10村1915年7–12月死亡1,789人、8月6日993人死亡；涂順從《南瀛抗日誌》一說經中研院康豹研究資料整理記「3,200名村民被屠殺」；林衡道編（1974，頁24、32）記司法判決口徑1,413起訴／866死刑（余清芳案）與51起訴／37死刑（江定案）。 / 與線上既有2條不重疊；與本地 W-6 名錄中噍吧哖／西來庵事件屬同一事件家族，本件僅補充不同學術統計口徑。",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：本件須標明層級：作者為同行評審學術專書 When Valleys Turned Blood Red: The Ta-pa-ni Incident in Colonial Taiwan（University of Hawaii Press, 2005）與 JAS 論文（2005）之作者，本件為其面向所內週報的自述統計說明，非同行評審期刊論文；PDF第1–3頁可直核，故列為「補充」草案而非「合格同行評審論文」計數。 / 同一事件不同學術口徑並列，不裁決、不平均、不混編：康豹（2005，PDF第1–2頁）記10村7–12月死亡1,789人、8月6日993人死亡；Katz（2005，JAS 64(2)，p.389）記交戰死亡>1,000人、逮捕1,957人、判死915人、處決135人；周宗賢（2000，頁87、100）記玉井等四鄉鎮當年死亡2,494人、遭屠殺1,465人；涂順從「3,200名村民被屠殺」之說見 Katz JAS 2005 引用（該段單頁頁碼待核）；林衡道編（1974，頁24、32）記余清芳案起訴1,413人／死刑866人、江定案起訴51人／死刑37人。 / 1,789人為10村半年內全部死亡人數，原文明確指出死因包括陣亡、被屠殺、病逝等，不得直接等同「屠殺死亡數」。 / 與線上既有2條不重疊；與本地 W-6 名錄中噍吧哖／西來庵事件屬同一事件家族，本件僅補充不同學術統計口徑。",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：本件屬可核验原始檔案彙編之逐字轉引（B 級）：原書未取得公開全文，數字與頁碼均照《南瀛探索》表8-2-5原表逐字抄錄，且「判處死刑」不等同「實際處決」，未作換算；anchor 可在 _raw/naning_tables_excerpt.txt 以 grep -F 命中。 / 同一事件不同司法口徑並列，不裁決、不平均、不混編：林衡道編（1974，頁24、32）記余清芳案死刑866人、江定案死刑37人；Katz（2005，p.389）記915人被判死刑、135人實際被處決；康豹（2005，週報第1055期，PDF第1頁）記915人被判死刑、135人實際被處死、200多人死於監獄；臺南市政府《噍吧哖．一九一五》（蕭景文撰文）記903人被判死刑、132人處刑、771人改判無期徒刑、465人有期徒刑。 / 與線上既有2條不重疊；與本地 W-6 名錄中噍吧哖／西來庵事件屬同一事件家族，本件僅補充不同學術統計口徑。",
+    "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): Governmentality and Its Consequences in Colonial Taiwan: A Case Study of the Ta-pa-ni Incident of 1915：>1,000 combat deaths; 1,957 arrested; 1,482 indicted; 915 sentenced to death; 135 executed; dozens died in prison; 臺南縣噍吧哖事件之調查研究（經《南瀛探索》第八章第二節表8-2-4逐字轉引）：2,494 deaths in 1915 (Yujing 692, Nanhua 1,242, Zuozhen 375, Nansi 185); 1,465 massacred (417, 709, 273, 66); 染血的山谷─日治時期的噍吧哖事件：1,789 deaths in ten villages (Jul-Dec 1915); 993 deaths on 6 Aug (740 men, 112 women, 141 minors); 1,957 arrested; 1,482 indicted; 915 death sentences; 135 executed; >200 died in prison; 余清芳抗日革命案全檔 01:01（經《南瀛探索》第八章第二節表8-2-5逐字轉引）：Yu Qingfang case: 1,413 indicted, 866 death sentences, 7 deaths; Jiang Ding case: 51 indicted, 37 death sentences (sentences, not executions)",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],
   "evidence": [
     {
       "anchor": "依據日本時期戶口資料統計，玉井、左鎮、南化等十個村莊，在這期間死亡人數達1,789人，集中在8月6-11日，其中16歲以上男性死亡者占多數，部分村落有類似「屠莊」的報復行為。"
+    },
+    {
+      "anchor": "The Ta-pa-ni Incident was one of the largest acts of armed resistance to occur during Taiwan's colonial era, with the number of Taiwanese and Japanese killed during the fighting estimated to have exceeded 1,000 people. A further 1,957 Taiwanese were arrested after the uprising was suppressed, of whom 1,482 were put on trial and 915 sentenced to death. A total of 135 Taiwanese were executed before the Taisho¯ emperor issued a decree of clemency, while scores more died in prison.",
+      "citation": "Paul R. Katz, 'Governmentality and Its Consequences in Colonial Taiwan: A Case Study of the Ta-pa-ni Incident of 1915', The Journal of Asian Studies 64(2), May 2005, p. 389",
+      "page": "389"
+    },
+    {
+      "anchor": "【表8-2-4】大正4年（1915）玉井等四鄉鎮死亡人數與遭屠殺人數比較表 鄉名 玉井鄉 南化鄉 左鎮鄉 楠西鄉 總數 當年死亡人數 692 1,242 375 185 2,494 遭屠殺人數 417 709 273 66 1,465 資料來源：周宗賢，《臺南縣噍吧哖事件之調查研究》，臺南：臺南縣政府，2000，頁87、100。",
+      "citation": "周宗賢《臺南縣噍吧哖事件之調查研究》，臺南：臺南縣政府，2000，頁87、100；轉引自《南瀛探索》第八章第二節【表8-2-4】",
+      "page": "原書頁87、100（轉引表8-2-4）"
+    },
+    {
+      "anchor": "「噍吧哖事件」從余清芳等人開始策畫起事，到江定等人被審判處死，前後約兩年的時間裡，有 1,957 名台灣人被逮捕─其中遭到起訴的有 1,482 人，而被判處死刑者高達 915 人，但實際上被處死者僅有 135 人，200 多人則死於監獄之中。",
+      "citation": "康豹〈染血的山谷─日治時期的噍吧哖事件〉，《中央研究院近代史研究所週報》第1055期「知識天地」，2005，PDF第1頁",
+      "page": "PDF第1頁"
+    },
+    {
+      "anchor": "總計 1915 年 7 月至 12 月間，10 個村莊的死亡人數為 1,789 人，但是必須強調的是，這些村民的死因相當多元，包括陣亡、被屠殺、病逝等等。",
+      "citation": "康豹〈染血的山谷─日治時期的噍吧哖事件〉，《中央研究院近代史研究所週報》第1055期「知識天地」，2005，PDF第2頁",
+      "page": "PDF第2頁"
+    },
+    {
+      "anchor": "這一天上述 10 個村莊中共有 993 村民死亡，包括 740 名男性、112 名女性和 141名 16 歲以下的未成年人。",
+      "citation": "康豹〈染血的山谷─日治時期的噍吧哖事件〉，《中央研究院近代史研究所週報》第1055期「知識天地」，2005，PDF第2頁",
+      "page": "PDF第2頁"
+    },
+    {
+      "anchor": "【表8-2-5】日方對余清芳、江定等人的宣判結果 事件 起訴人數 死刑 徒刑15年 徒刑12年 徒刑9年 無罪 非屬本管轄區 死亡 余清芳案 1,413 866 18 63 371 86 1 7 江定案 51 37 12 – 2 – – – 資料來源：林衡道，《余清芳抗日革命案全檔》01：01，南投：臺灣省文獻委員會，1974，頁24、32。",
+      "citation": "林衡道《余清芳抗日革命案全檔》01：01，南投：臺灣省文獻委員會，1974，頁24、32；轉引自《南瀛探索》第八章第二節【表8-2-5】",
+      "page": "原書頁24、32（轉引表8-2-5）"
     }
   ],
   "publisher": {
@@ -75,5 +121,15 @@
   },
   "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
   "sourceEn": "https://aborgpedia.alcd.center/detail?id=11908",
-  "translationType": "machine"
+  "translationType": "machine",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  },
+  "relatedSources": [
+    "https://doi.org/10.1017/S0021911805000823",
+    "https://newsletter.sinica.edu.tw/reviews/file/file/4/453.pdf",
+    "https://zh.wikisource.org/zh/%E5%8D%97%E7%80%9B%E6%8E%A2%E7%B4%A2/%E7%AC%AC%E5%85%AB%E7%AB%A0/%E7%AC%AC%E4%BA%8C%E7%AF%80"
+  ]
 }

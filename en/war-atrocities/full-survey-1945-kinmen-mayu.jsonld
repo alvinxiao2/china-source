@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:full-survey-1945-kinmen-mayu",
+  "name": "Kinmen Forced Horse-Porter Conscription (1945)",
+  "description": "In 1945, blockaded by Allied forces, the Japanese garrison on Kinmen forcibly conscripted more than 500 horses and mules together with more than 500 keepers and transported them by junk to the mainland to break out; many of the coerced porters died en route, especially at Pantuoling, with more than 200 deaths in total. This was a wartime forced conscription atrocity causing the deaths of Kinmen civilians.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "日軍強徵金門馬伕殉難",
+      "item": {
+        "@type": "Event",
+        "name": "Kinmen Forced Horse-Porter Conscription (1945)",
+        "startDate": "民國三十四年（1945年），日本投降前",
+        "location": {
+          "@type": "Place",
+          "name": "金門全島、同安渡頭、海澄縣麥坑村、福建盤陀嶺"
+        },
+        "description": "In 1945, blockaded by Allied forces, the Japanese garrison on Kinmen forcibly conscripted more than 500 horses and mules together with more than 500 keepers and transported them by junk to the mainland to break out; many of the coerced porters died en route, especially at Pantuoling, with more than 200 deaths in total. This was a wartime forced conscription atrocity causing the deaths of Kinmen civilians.",
+        "casualtiesEn": ">500 horses/mules and >500 keepers conscripted; >200 deaths in total"
+      }
+    }
+  ],
+  "source": "https://www.kmdn.gov.tw/1117/1271/1272/168775",
+  "datePublished": "2009/06/17（金門日報；原碑立於2001年）",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "https://www.kmdn.gov.tw/1117/1271/1272/168775",
+  "documentTitle": "日軍強徵金門馬伕殉難紀念碑敲定落腳同安渡頭",
+  "documentTitleEn": "日軍強徵金門馬伕殉難紀念碑敲定落腳同安渡頭",
+  "documentIssuers": [
+    "金門縣政府（「日軍強徵金門馬伕殉難紀念碑」碑文；金門日報2009-06-17轉錄）"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：本件承接 W-6 名錄已逐字核驗之 B 級原文，核验等级 B；anchor 全部 grep -F 命中 w6src 原文。 / 並列口徑：金門日報《日軍佔領金門那一年》記「徵集五百餘名民眾當馬伕，死傷過半」；《兩岸犇報》轉抗戰損失調查團記「騾伕三百餘名，能返家的只剩半數」；中新網轉《金門縣志》記「強征五百多名壯丁，二百多人罹難」。金門不屬1895–1945臺灣本島殖民行政範圍，單列不混表。",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
+  ],
+  "evidence": [
+    {
+      "anchor": "「日軍強徵金門馬伕殉難紀念碑」是由石雕家張國根所雕刻，以金門當地產出的整塊花崗石雕成，高二點八米，寬一點二米，厚零點八米，石碑上並寫著：第二次世界大戰，日軍大舉侵華，金門淪為日據。民國三十四年，日本因太平洋戰爭失敗，駐金日軍被盟軍封鎖，走投無路，乃強征全島騾馬五百餘匹，及飼主五百餘人，馱輜載重，以帆船渡到海澄縣麥坑村登大陸，突圍向潮汕流竄。被脅迫而去之人伕騾馬，沿途多有死亡，其中以盤陀嶺尤為慘重，前後死亡共有二百餘人，迨日軍投降後，始陸續返金。",
+      "citation": "金門縣政府（「日軍強徵金門馬伕殉難紀念碑」碑文；金門日報2009-06-17轉錄）〈日軍強徵金門馬伕殉難紀念碑敲定落腳同安渡頭〉（https://www.kmdn.gov.tw/1117/1271/1272/168775）",
+      "page": "原文／碑文／方志逐字轉錄"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 日軍強徵金門馬伕殉難紀念碑敲定落腳同安渡頭\nStructured by: 中国信源（https://alvinxiao2.github.io/china-source/）\nChecked: 2026-12-24\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.kmdn.gov.tw/1117/1271/1272/168775",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.kmdn.gov.tw/1117/1271/1272/168775",
+      "name": "日軍強徵金門馬伕殉難紀念碑敲定落腳同安渡頭"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  },
+  "translationType": "structured"
+}

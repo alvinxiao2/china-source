@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:full-survey-1902-renzhiguan",
+  "name": "人止关事件",
+  "description": "1902年4月29日，日军埔里社守备队强行进入赛德克族多岸、西坡、巴兰三部落领域，以武力压迫并挑起冲突，对原住民实施镇压。日方记述赛德克人死伤约二十余名。此役系日本殖民当局「理蕃」武力扩张下对山地部落的侵害。",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "人止關事件",
+      "item": {
+        "@type": "Event",
+        "name": "人止关事件",
+        "startDate": "1902年4月29日",
+        "location": {
+          "@type": "Place",
+          "name": "日治臺灣埔里社與霧社之間人止關附近（今南投縣仁愛鄉）"
+        },
+        "description": "1902年4月29日，日军埔里社守备队强行进入赛德克族多岸、西坡、巴兰三部落领域，以武力压迫并挑起冲突，对原住民实施镇压。日方记述赛德克人死伤约二十余名。此役系日本殖民当局「理蕃」武力扩张下对山地部落的侵害。",
+        "casualties": "赛德克人死伤约二十余名（日方估计，非精确死亡数）"
+      }
+    }
+  ],
+  "source": "https://aborgpedia.alcd.center/detail?id=11862",
+  "datePublished": "未標注",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "https://aborgpedia.alcd.center/detail?id=11862",
+  "documentTitle": "人止關事件",
+  "documentTitleEn": "Renzhiguan Incident",
+  "documentIssuers": [
+    "鄭安睎（國立政治大學《臺灣原住民族事典》撰稿）",
+    "國立政治大學《臺灣原住民族事典》，教育部版權所有"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "「二十餘名」為日方估計原住民死傷數，非精確死亡數，照原文保留。",
+    "本件與1903年姊妹原誘殺慘案為因果相連但不同事件；姊妹原事件因「多數遇害」無確數，未列入 A/B 合格總表。",
+    "本条目聚焦日军及日本殖民当局对台湾民众、义军、原住民与强征人员实施的暴行与迫害，不采录日方战损数字；论文与档案原句、卷期及页码见 evidence，照原文保留可核验。",
+    "结构化整理而非官方发布；以论文与档案原文为准。所有数字口径照录原出处，不估算、不取平均、不混编。"
+  ],
+  "evidence": [
+    {
+      "anchor": "賽德克人方面的死傷人數，日方認為大約有二十餘名。",
+      "citation": "鄭安睎〈人止關事件〉，國立政治大學《臺灣原住民族事典》",
+      "page": "辭條正文（無印刷頁碼）"
+    },
+    {
+      "anchor": "其餘輕重傷之伍長、士兵計16名，全係「銃創」，行蹤不明者3名，衝突當日即在山區展開搜索，結果一無所獲，推測應已被賽德克人馘首。",
+      "citation": "鄭安睎〈人止關事件〉，國立政治大學《臺灣原住民族事典》",
+      "page": "辭條正文（無印刷頁碼）"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：人止關事件\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-12-24\n非官方整理，以原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://aborgpedia.alcd.center/detail?id=11862",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://aborgpedia.alcd.center/detail?id=11862",
+      "name": "人止關事件"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  }
+}

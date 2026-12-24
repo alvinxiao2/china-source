@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:full-survey-1904-mudan-police",
+  "name": "Mudan Police Station Extrajudicial Killings (1904)",
+  "description": "On 25 November 1904 Japanese police arrested Pa Pi and his two companions; on 26 November, while escorting the three from the Mudan police station toward Hengchun near Baoli Mountain, the Japanese policemen killed all three. This was an extrajudicial killing during police custody.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "恆春牡丹社警察官吏派出所事件",
+      "item": {
+        "@type": "Event",
+        "name": "Mudan Police Station Extrajudicial Killings (1904)",
+        "startDate": "1904年11月26日",
+        "location": {
+          "@type": "Place",
+          "name": "恆春牡丹社派出所押解途中的保力山附近（今屏東縣車城鄉一帶）"
+        },
+        "description": "On 25 November 1904 Japanese police arrested Pa Pi and his two companions; on 26 November, while escorting the three from the Mudan police station toward Hengchun near Baoli Mountain, the Japanese policemen killed all three. This was an extrajudicial killing during police custody.",
+        "casualtiesEn": "3 persons (Pa Pi and companions) killed by Japanese police"
+      }
+    }
+  ],
+  "source": "https://aborgpedia.alcd.center/detail?id=11842",
+  "datePublished": "未標注",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "https://aborgpedia.alcd.center/detail?id=11842",
+  "documentTitle": "恆春牡丹社警察官吏派出所事件",
+  "documentTitleEn": "恆春牡丹社警察官吏派出所事件 (Taiwan Indigenous Peoples Encyclopedia)",
+  "documentIssuers": [
+    "許勝發（國立政治大學《臺灣原住民族事典》撰稿）",
+    "國立政治大學《臺灣原住民族事典》，教育部版權所有"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：本件為國立政治大學《臺灣原住民族事典》學術辭條全文直核，核验等级 B；原辭條無印刷頁碼，anchor 逐字取自原文。 / 口徑照原文「殺傷」「餓死及戰死」等表述保留，不換算為純死亡數。",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
+  ],
+  "evidence": [
+    {
+      "anchor": "蚊蟀支廳長乃於1904年（明治37年）11月22日督導部屬前往搜索，於1904年（明治37年）11月25日追捕到巴魏父子等人，26日將三人自牡丹社派出所押解至恆春途中，在保力山附近3人突然攻擊押解之日警，企圖逃脫，日警遂殺害此3人。",
+      "citation": "許勝發〈恆春牡丹社警察官吏派出所事件〉，國立政治大學《臺灣原住民族事典》（https://aborgpedia.alcd.center/detail?id=11842）",
+      "page": "辭條正文（無印刷頁碼）"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 恆春牡丹社警察官吏派出所事件\nStructured by: 中国信源（https://alvinxiao2.github.io/china-source/）\nChecked: 2026-12-24\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://aborgpedia.alcd.center/detail?id=11842",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://aborgpedia.alcd.center/detail?id=11842",
+      "name": "恆春牡丹社警察官吏派出所事件"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  },
+  "translationType": "structured"
+}

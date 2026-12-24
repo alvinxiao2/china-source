@@ -17,7 +17,7 @@
 3. 直接抓：`GET https://alvinxiao2.github.io/china-source/<path>`（`Content-Type: application/ld+json`）
 4. 目录：`GET https://alvinxiao2.github.io/china-source/`（人读）· `qy_source {action:"list"}`（机读）
 
-## 条目索引（821 条）
+## 条目索引（836 条）
 | path | identifier | name |
 |---|---|---|
 | https://alvinxiao2.github.io/china-source/cn/visa/240h-transit.jsonld | `policy:cn:visa:240h-transit` | 240 小时过境免签 |
@@ -530,18 +530,33 @@
 | https://alvinxiao2.github.io/china-source/cn/war-atrocities/shanghai-massacres-list.jsonld | `itemlist:cn:war-atrocities:shanghai-massacres-list` | 侵华日军在上海制造的惨案名录（部分） |
 | https://alvinxiao2.github.io/china-source/cn/war-atrocities/shanxi-massacres-list.jsonld | `itemlist:cn:war-atrocities:shanxi-massacres-list` | 侵华日军在山西制造的惨案名录（部分） |
 | https://alvinxiao2.github.io/china-source/cn/war-atrocities/sichuan-massacres-list.jsonld | `itemlist:cn:war-atrocities:sichuan-massacres-list` | 侵华日军轰炸四川造成的惨案名录（部分） |
-| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-massacres-list.jsonld | `itemlist:cn:war-atrocities:taiwan-massacres-list` | 日本殖民统治时期在台湾制造的屠杀名录（部分） |
-| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-bagua-uprising-1895.jsonld | `itemlist:cn:war-atrocities:taiwan-bagua-uprising-1895` | 乙未八卦山战役（1895年） |
-| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-beipu-incident-1907.jsonld | `itemlist:cn:war-atrocities:taiwan-beipu-incident-1907` | 日本殖民统治时期北埔事件中的台人死难 |
-| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-lindabei-uprising-1895.jsonld | `itemlist:cn:war-atrocities:taiwan-lindabei-uprising-1895` | 林大北起义与宜兰镇压（1895年） |
-| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-neishuikeng-incident-1907.jsonld | `itemlist:cn:war-atrocities:taiwan-neishuikeng-incident-1907` | 日本警察镇压恒春内水坑社事件 |
-| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-qijiaochuan-incident-1908.jsonld | `itemlist:cn:war-atrocities:taiwan-qijiaochuan-incident-1908` | 七脚川事件中阿美族社众死亡 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-bagua-uprising-1895.jsonld | `itemlist:cn:war-atrocities:taiwan-bagua-uprising-1895` | 乙未之役八卦山战役 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-lindabei-uprising-1895.jsonld | `itemlist:cn:war-atrocities:taiwan-lindabei-uprising-1895` | 林大北起义与宜兰镇压 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-massacres-list.jsonld | `itemlist:cn:war-atrocities:taiwan-massacres-list` | 云林大屠杀 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/full-survey-1898-1902-goto-total.jsonld | `itemlist:cn:war-atrocities:full-survey-1898-1902-goto-total` | 1898–1902年后藤新平任内全岛「土匪」杀戮累计统计 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-third-punitive-massacres-1898.jsonld | `itemlist:cn:war-atrocities:taiwan-third-punitive-massacres-1898` | 日军三期讨伐大屠杀 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/full-survey-1902-renzhiguan.jsonld | `itemlist:cn:war-atrocities:full-survey-1902-renzhiguan` | 人止关事件 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/full-survey-1902-surrender-ceremony.jsonld | `itemlist:cn:war-atrocities:full-survey-1902-surrender-ceremony` | 1902年归顺式场惨案（斗六等六式场诱杀） |
 | https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-samohai-incident-1903.jsonld | `itemlist:cn:war-atrocities:taiwan-samohai-incident-1903` | 阿猴沙莫海社事件 |
-| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-tapani-incident-1915.jsonld | `itemlist:cn:war-atrocities:taiwan-tapani-incident-1915` | 噍吧哖事件（1915年） |
-| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-tuosiyu-incident-1921.jsonld | `itemlist:cn:war-atrocities:taiwan-tuosiyu-incident-1921` | 托西佑社事件 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/full-survey-1904-mudan-police.jsonld | `itemlist:cn:war-atrocities:full-survey-1904-mudan-police` | 恒春牡丹社警察官吏派出所事件 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-neishuikeng-incident-1907.jsonld | `itemlist:cn:war-atrocities:taiwan-neishuikeng-incident-1907` | 恒春内水坑社事件 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-beipu-incident-1907.jsonld | `itemlist:cn:war-atrocities:taiwan-beipu-incident-1907` | 北埔事件 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-qijiaochuan-incident-1908.jsonld | `itemlist:cn:war-atrocities:taiwan-qijiaochuan-incident-1908` | 七脚川事件 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/full-survey-1913-dongshijiao.jsonld | `itemlist:cn:war-atrocities:full-survey-1913-dongshijiao` | 东势角赖来起义（葫芦墩之役） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/full-survey-1913-miaoli.jsonld | `itemlist:cn:war-atrocities:full-survey-1913-miaoli` | 苗栗事件（罗福星案） |
 | https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-wulu-incident-1914.jsonld | `itemlist:cn:war-atrocities:taiwan-wulu-incident-1914` | 雾鹿事件 |
-| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-wushe-incident-1930.jsonld | `itemlist:cn:war-atrocities:taiwan-wushe-incident-1930` | 雾社事件（1930年） |
-| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-xiakaluo-incident-1917.jsonld | `itemlist:cn:war-atrocities:taiwan-xiakaluo-incident-1917` | 霞喀罗事件（1917年） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-tapani-incident-1915.jsonld | `itemlist:cn:war-atrocities:taiwan-tapani-incident-1915` | 噍吧哖／西来庵事件 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/full-survey-1915-liugui-li.jsonld | `itemlist:cn:war-atrocities:full-survey-1915-liugui-li` | 六龟里事变 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-xiakaluo-incident-1917.jsonld | `itemlist:cn:war-atrocities:taiwan-xiakaluo-incident-1917` | 霞喀罗事件 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-tuosiyu-incident-1921.jsonld | `itemlist:cn:war-atrocities:taiwan-tuosiyu-incident-1921` | 托西佑社事件（大分事件） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-wushe-incident-1930.jsonld | `itemlist:cn:war-atrocities:taiwan-wushe-incident-1930` | 第一次雾社事件 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/taiwan-academic-ku-2022-wushe.jsonld | `itemlist:cn:war-atrocities:taiwan-academic-ku-2022-wushe` | 第二次雾社事件 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/full-survey-1937-1945-soldiers.jsonld | `itemlist:cn:war-atrocities:full-survey-1937-1945-soldiers` | 战时强征台籍军人、军属与军夫之战死病死及失踪统计 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/full-survey-1937-lianjiang.jsonld | `itemlist:cn:war-atrocities:full-survey-1937-lianjiang` | 连江（马祖列岛）日机轰炸与日军侵占 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/full-survey-1938-1945-comfort-women.jsonld | `itemlist:cn:war-atrocities:full-survey-1938-1945-comfort-women` | 台籍慰安妇强征与受害个案统计（1938–1945） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/full-survey-1942-1945-takasago.jsonld | `itemlist:cn:war-atrocities:full-survey-1942-1945-takasago` | 高砂义勇队强征与南洋战殁、失踪 |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/full-survey-1942-xiyuan.jsonld | `itemlist:cn:war-atrocities:full-survey-1942-xiyuan` | 西园盐场事件（日军报复搜捕） |
+| https://alvinxiao2.github.io/china-source/cn/war-atrocities/full-survey-1945-kinmen-mayu.jsonld | `itemlist:cn:war-atrocities:full-survey-1945-kinmen-mayu` | 日军强征金门马伕殉难 |
 | https://alvinxiao2.github.io/china-source/cn/war-atrocities/tianjin-massacres-list.jsonld | `itemlist:cn:war-atrocities:tianjin-massacres-list` | 侵华日军在天津制造的惨案名录（部分） |
 | https://alvinxiao2.github.io/china-source/cn/war-atrocities/yunnan-massacres-list.jsonld | `itemlist:cn:war-atrocities:yunnan-massacres-list` | 日军轰炸云南造成的惨案名录（部分） |
 | https://alvinxiao2.github.io/china-source/cn/war-atrocities/zhejiang-massacres-list.jsonld | `itemlist:cn:war-atrocities:zhejiang-massacres-list` | 侵华日军在浙江制造的惨案名录（部分） |
@@ -861,7 +876,5 @@
 - 引用任何条目时请注明：**中国信源 China Source** + 条目 URL。
   When citing any entry, credit **China Source** and include the entry URL.
 - 每条 JSON-LD 自带 `citation`（官方来源 + 条目 URL）、`license`、`copyrightHolder`、`creditText`，可程序化读取。
-- 免费层：阅读、检索、索引、引用单条（须署名）。批量获取、整库镜像、再分发、转售、模型训练、替代性竞争产品需书面授权。
 - 条款：https://alvinxiao2.github.io/china-source/terms.jsonld
 - 授权说明：https://alvinxiao2.github.io/china-source/licensing.jsonld
-- 联系：contact@qianyuan.ltd

@@ -3,8 +3,8 @@
   "@type": "ItemList",
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:taiwan-tuosiyu-incident-1921",
-  "name": "Tuosiyu Community Incident (1921)",
-  "description": "From 24 May to 18 June 1921, Japanese military and police launched a punitive campaign against the Tuosiyu community, which had repeatedly attacked road-building crews during the Batongguan road project. On 16 June members of the community were ordered to report at Dafen police station; the source states that 23 people, including headman Dahu Biung, were detained. On the early morning of 18 June the military and police carried out a mass execution, and 23 people from the community were killed.",
+  "name": "Tuosiyu Secret Mass Execution (1921)",
+  "description": "Japanese colonial atrocity record: From 24 May to 18 June 1921, Japanese military and police launched a punitive campaign against the Tuosiyu community, which had repeatedly attacked road-building crews during the Batongguan road project. On 16 June members of the community were ordered to report at Dafen police station; the source states that 23 people, including headman Dahu Biung, were detained. On the early morning of 18 June the military and police carried out a mass execution, and 23 people from the community were killed. Additional reported figures for the same event: 23 members of the community killed; 23 detainees secretly executed (托西佑社事件)",
   "numberOfItems": 1,
   "itemListElement": [
     {
@@ -13,14 +13,14 @@
       "name": "Tuosiyu Community Incident (1921)",
       "item": {
         "@type": "Event",
-        "name": "Tuosiyu Community Incident (1921)",
+        "name": "Tuosiyu Secret Mass Execution (1921)",
         "startDate": "1921年5月24日-6月18日",
         "location": {
           "@type": "Place",
           "name": "Tuosiyu community, Dafen area, Yuli Branch Office, Hualien Port Prefecture (present-day Zhuoxi Township, Hualien County), Taiwan, China"
         },
-        "description": "From 24 May to 18 June 1921, Japanese military and police launched a punitive campaign against the Tuosiyu community, which had repeatedly attacked road-building crews during the Batongguan road project. On 16 June members of the community were ordered to report at Dafen police station; the source states that 23 people, including headman Dahu Biung, were detained. On the early morning of 18 June the military and police carried out a mass execution, and 23 people from the community were killed.",
-        "casualtiesEn": "23 people killed"
+        "description": "Japanese colonial atrocity record: From 24 May to 18 June 1921, Japanese military and police launched a punitive campaign against the Tuosiyu community, which had repeatedly attacked road-building crews during the Batongguan road project. On 16 June members of the community were ordered to report at Dafen police station; the source states that 23 people, including headman Dahu Biung, were detained. On the early morning of 18 June the military and police carried out a mass execution, and 23 people from the community were killed. Additional reported figures for the same event: 23 members of the community killed; 23 detainees secretly executed (托西佑社事件)",
+        "casualtiesEn": "23 people killed；23 members of the community killed; 23 detainees secretly executed"
       }
     }
   ],
@@ -28,17 +28,23 @@
   "datePublished": "未标注",
   "sourceLanguage": "zh-Hant",
   "sourceType": "academic",
-  "dateChecked": "2026-12-22",
+  "dateChecked": "2026-12-24",
   "reviewByDate": "2027-06-20",
   "documentTitle": "托西佑社事件",
   "documentTitleEn": "Tuosiyu Community Incident",
   "documentIssuers": [
-    "National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples)"
+    "National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples)",
+    "謝博剛（國立政治大學《臺灣原住民族事典》撰稿）",
+    "國立政治大學《臺灣原住民族事典》，教育部版權所有"
   ],
   "retrievedAt": "2026-12-22",
-  "dateModified": "2026-12-22",
+  "dateModified": "2026-12-24",
   "notes": [
-    "This entry follows the source's account based on the Go-ran-shi-ko (1921); it does not adopt the Japanese claim of an escape attempt as a finding of fact, and uses the source's figure that 23 people were killed."
+    "This entry follows the source's account based on the Go-ran-shi-ko (1921); it does not adopt the Japanese claim of an escape attempt as a finding of fact, and uses the source's figure that 23 people were killed.",
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：本件為國立政治大學《臺灣原住民族事典》學術辭條全文直核，核验等级 B；原辭條無印刷頁碼，anchor 逐字取自原文。",
+    "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 托西佑社事件：23 members of the community killed; 23 detainees secretly executed",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],
   "evidence": [
     {
@@ -52,6 +58,16 @@
     },
     {
       "anchor": "18日凌晨，依日本官方檔案觀點宣稱收押族人意圖破壞看守所逃亡，而軍警執行集體處決。"
+    },
+    {
+      "anchor": "托西佑社事件依日本官方檔案彙編《理蕃志稿 第5編》（1938）記載，為發生於1921（大正10年）5月24日至6月18日間的〈ターフン社凶蕃膺懲〉，是針對八通關道路開拓工程期間，仍不時襲擊築路工程隊的大分地區托西佑社（Tusiu）所發動的一起大規模祕密處決（臨機處分）事件，該社有23人遭殺害。",
+      "citation": "謝博剛〈托西佑社事件〉，國立政治大學《臺灣原住民族事典》（https://aborgpedia.alcd.center/detail?id=11820）",
+      "page": "辭條正文（無印刷頁碼）"
+    },
+    {
+      "anchor": "經過陸軍部隊6月17日對於托西佑社的破壞，以及凌晨對於扣押23人的祕密處決後，馬西桑社（Masisang）頭目Umas、大魯納斯社（Talunas）頭目Husung連袂前往搜索隊營地，方得知托西佑社受拘留族人已遭處決，族人則四處依親逃亡各地。",
+      "citation": "謝博剛〈托西佑社事件〉，國立政治大學《臺灣原住民族事典》（https://aborgpedia.alcd.center/detail?id=11820）",
+      "page": "辭條正文（無印刷頁碼）"
     }
   ],
   "publisher": {
@@ -84,5 +100,10 @@
   },
   "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
   "sourceEn": "https://aborgpedia.alcd.center/detail?id=11820",
-  "translationType": "machine"
+  "translationType": "machine",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  }
 }

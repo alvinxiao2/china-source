@@ -1,0 +1,108 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:full-survey-1913-miaoli",
+  "name": "苗栗事件（罗福星案）",
+  "description": "1912年12月罗福星返台组织同盟会台湾支部，1913年12月19日于淡水被捕，1914年3月3日以「叛乱首谋」遭日本殖民当局绞刑处死。此案日本当局大肆搜捕株连，被捕者多达四五千人，其中1,211人被起诉、221人被处死刑、258人分别判处四年六个月至十五年有期徒刑（国家图书馆《台湾历史人物小传》页804–805）。",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "苗栗事件（羅福星案）",
+      "item": {
+        "@type": "Event",
+        "name": "苗栗事件（罗福星案）",
+        "startDate": "1913年12月—1914年3月3日",
+        "location": {
+          "@type": "Place",
+          "name": "苗栗、臺北淡水及全島各地"
+        },
+        "description": "1912年12月罗福星返台组织同盟会台湾支部，1913年12月19日于淡水被捕，1914年3月3日以「叛乱首谋」遭日本殖民当局绞刑处死。此案日本当局大肆搜捕株连，被捕者多达四五千人，其中1,211人被起诉、221人被处死刑、258人分别判处四年六个月至十五年有期徒刑（国家图书馆《台湾历史人物小传》页804–805）。",
+        "casualties": "被捕者四五千人；1,211人被起诉；221人被处死刑；258人判处四年六个月至十五年有期徒刑（国图口径）"
+      }
+    }
+  ],
+  "source": "https://tm.ncl.edu.tw/article?u=016_002_0000300854",
+  "datePublished": "2003-12",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "https://tm.ncl.edu.tw/article?u=016_002_0000300854",
+  "documentTitle": "羅福星",
+  "documentTitleEn": "Luo Fuxing",
+  "documentIssuers": [
+    "張子文（國家圖書館《臺灣歷史人物小傳—明清暨日治時期》撰稿），2003年12月，頁804–805",
+    "《福建師範大學學報：哲社版》1994年第2期（中國社科院近代史研究所網站轉載〈港澳台与辛亥革命〉）",
+    "《辛亥革命資料類編》，中國社會科學出版社，1981年12月，第289頁"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "同一事件不同學術口徑並列，不裁決、不平均、不混編：",
+    "（1）張子文（國圖《臺灣歷史人物小傳》頁804–805）：被捕四五千人、起訴1,211人、死刑221人、有期徒刑258人；",
+    "（2）《福建師範大學學報：哲社版》1994年第2期：死刑221人、有期徒刑285人（與國圖258人有差異）；",
+    "（3）《辛亥革命資料類編》（1981，頁289）：「被处死，判刑的共计261人，保甲连坐的达万人以上」（未區分死刑與徒刑）。",
+    "「判處死刑」未換算為「實際處決」。",
+    "本条目聚焦日军及日本殖民当局对台湾民众、义军、原住民与强征人员实施的暴行与迫害，不采录日方战损数字；论文与档案原句、卷期及页码见 evidence，照原文保留可核验。",
+    "结构化整理而非官方发布；以论文与档案原文为准。所有数字口径照录原出处，不估算、不取平均、不混编。"
+  ],
+  "evidence": [
+    {
+      "anchor": "此案被捕者多達四五千人，其中1211人被起訴，羅福星等221人被處死刑，謝阿鼎等258人分別判處四年六個月至十五年不等之有期徒刑，量刑至為嚴峻，史稱「苗栗事件」。",
+      "citation": "張子文〈羅福星〉，國家圖書館《臺灣歷史人物小傳—明清暨日治時期》，2003年12月，頁804–805",
+      "page": "804–805"
+    },
+    {
+      "anchor": "頁碼:804-805",
+      "citation": "國家圖書館「臺灣記憶」〈羅福星〉書目欄",
+      "page": "804–805"
+    },
+    {
+      "anchor": "日本法庭面对罗福星坚强不屈的态度，毫无办法，最后残忍地判决：罗福星等221人死刑，谢阿鼎等285人分别为四年六个月至十五年不等的有期徒刑。",
+      "citation": "〈港澳台与辛亥革命〉，原載《福建師範大學學報：哲社版》1994年第2期",
+      "page": "《福建師範大學學報：哲社版》1994年第2期"
+    },
+    {
+      "anchor": "同盟会革命党成员被处死，判刑的共计261人，保甲连坐的达万人以上。",
+      "citation": "〈辛亥革命對台灣的影響〉，引《辛亥革命資料類編》（中國社會科學出版社，1981年12月），第289頁",
+      "page": "《辛亥革命資料類編》第289頁（轉引）"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：羅福星\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-12-24\n非官方整理，以原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://tm.ncl.edu.tw/article?u=016_002_0000300854",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://tm.ncl.edu.tw/article?u=016_002_0000300854",
+      "name": "羅福星"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "http://jds.cssn.cn/xscg/xslw/201605/t20160506_5252675.shtml",
+      "name": "羅福星"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  }
+}

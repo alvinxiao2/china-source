@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:full-survey-1898-1902-goto-total",
+  "name": "Island-Wide Suppression under Goto Shinpei (1898-1902)",
+  "description": "From 1898 to 1902, in the early period of Japanese colonial rule, the colonial authorities carried out continuous island-wide armed repression and mass killing of Taiwanese anti-Japanese fighters and civilians. Goto Shinpei admitted in Japanese Colonial Policy: A Glance that the 'number of bandits killed' over his five years in office was 11,950. This is an island-wide cumulative figure, not a single incident, and is recorded as given.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "1898–1902年後藤新平任內全島「土匪」殺戮累計統計",
+      "item": {
+        "@type": "Event",
+        "name": "Island-Wide Suppression under Goto Shinpei (1898-1902)",
+        "startDate": "1898年—1902年",
+        "location": {
+          "@type": "Place",
+          "name": "日治臺灣全島"
+        },
+        "description": "From 1898 to 1902, in the early period of Japanese colonial rule, the colonial authorities carried out continuous island-wide armed repression and mass killing of Taiwanese anti-Japanese fighters and civilians. Goto Shinpei admitted in Japanese Colonial Policy: A Glance that the 'number of bandits killed' over his five years in office was 11,950. This is an island-wide cumulative figure, not a single incident, and is recorded as given.",
+        "casualtiesEn": "'Number of bandits killed': 11,950 (island-wide cumulative, 1898-1902)"
+      }
+    }
+  ],
+  "source": "http://www.japanresearch.org.tw/Column/Column_Hsu_020.html",
+  "datePublished": "1921（後藤原著）",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "http://www.japanresearch.org.tw/Column/Column_Hsu_020.html",
+  "documentTitle": "兒玉、後藤如何騙殺抗日份子?",
+  "documentTitleEn": "How Kodama and Goto Tricked and Killed Anti-Japanese Activists",
+  "documentIssuers": [
+    "後藤新平（臺灣總督府民政長官，《日本殖民政策一斑》作者，東京：拓殖新報社，1921年，頁27–28）",
+    "許介鱗（國立臺灣大學政治學系教授）轉引"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：此條為五年期全島累計統計，不等同於單一屠殺事件，亦不得與各單案相加。 / 「土匪」為日本殖民當局用語，照原文保留，不代表本草案立場。",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
+  ],
+  "evidence": [
+    {
+      "anchor": "後藤新平自己說，從他就任的1898年到1902年的五年之間，「殺戮土匪數」是11950人 [12] 。",
+      "citation": "許介鱗〈兒玉、後藤如何騙殺抗日份子?〉，註[12]引後藤新平《日本殖民政策一斑》（東京：拓殖新報社，1921年），頁27–28",
+      "page": "《日本殖民政策一斑》頁27–28（轉引）"
+    },
+    {
+      "anchor": "後藤新平『日本殖民政策一斑』（東京：拓殖新報社，1921年），頁27-28。",
+      "citation": "許介鱗〈兒玉、後藤如何騙殺抗日份子?〉註[12]",
+      "page": "頁27–28"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 兒玉、後藤如何騙殺抗日份子?\nStructured by: 中国信源（https://alvinxiao2.github.io/china-source/）\nChecked: 2026-12-24\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "http://www.japanresearch.org.tw/Column/Column_Hsu_020.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://www.japanresearch.org.tw/Column/Column_Hsu_020.html",
+      "name": "兒玉、後藤如何騙殺抗日份子?"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  },
+  "translationType": "structured"
+}

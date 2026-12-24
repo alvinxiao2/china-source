@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:full-survey-1913-dongshijiao",
+  "name": "Dongshijiao Lai Lai Uprising (1913)",
+  "description": "On 1 December 1913 Lai Lai gathered several hundred comrades under the Five-Colored Flag of the Republic of China and rose at Huludun and Dongshijiao against Japanese colonial rule. Japanese authorities mobilized a large force to surround and destroy them: 578 were arrested and 20 executed. It formed part of the 1913-1914 Miaoli series of uprisings crushed by colonial forces.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "東勢角賴來起義（葫芦墩之役）",
+      "item": {
+        "@type": "Event",
+        "name": "Dongshijiao Lai Lai Uprising (1913)",
+        "startDate": "1913年12月1日",
+        "location": {
+          "@type": "Place",
+          "name": "臺中葫芦墩（今臺中市豐原區）及東勢角一帶"
+        },
+        "description": "On 1 December 1913 Lai Lai gathered several hundred comrades under the Five-Colored Flag of the Republic of China and rose at Huludun and Dongshijiao against Japanese colonial rule. Japanese authorities mobilized a large force to surround and destroy them: 578 were arrested and 20 executed. It formed part of the 1913-1914 Miaoli series of uprisings crushed by colonial forces.",
+        "casualtiesEn": "578 arrested; 20 executed"
+      }
+    }
+  ],
+  "source": "http://jds.cssn.cn/xscg/xslw/201605/t20160506_5251007.shtml",
+  "datePublished": "2001（論文集）",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "http://jds.cssn.cn/xscg/xslw/201605/t20160506_5251007.shtml",
+  "documentTitle": "辛亥革命對台灣的影響",
+  "documentTitleEn": "The Impact of the Xinhai Revolution on Taiwan",
+  "documentIssuers": [
+    "中國社會科學院近代史研究所網站轉載學術論文〈辛亥革命對台灣的影響〉",
+    "引《辛亥革命資料類編》，中國社會科學出版社，1981年12月，第289頁"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：「20人被處死」為判决/處刑口徑，照原文保留，不與苗栗事件主案221人判死口徑相加。 / 本件引自中國社科院近代史研究所公開學術論文轉引之資料匯編頁碼，核验等级 B。",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
+  ],
+  "evidence": [
+    {
+      "anchor": "12月1日，赖来召集革命同志数百人，树中华民国五色旗为标志，在葫芦墩（今丰原）起义。日本当局调来大军围歼，578人被捕，20人被处死。",
+      "citation": "〈辛亥革命對台灣的影響〉，引《辛亥革命資料類編》（中國社會科學出版社，1981年12月），第289頁",
+      "page": "《辛亥革命資料類編》第289頁（轉引）"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 辛亥革命對台灣的影響\nStructured by: 中国信源（https://alvinxiao2.github.io/china-source/）\nChecked: 2026-12-24\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "http://jds.cssn.cn/xscg/xslw/201605/t20160506_5251007.shtml",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://jds.cssn.cn/xscg/xslw/201605/t20160506_5251007.shtml",
+      "name": "辛亥革命對台灣的影響"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  },
+  "translationType": "structured"
+}

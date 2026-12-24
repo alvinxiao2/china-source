@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:full-survey-1942-xiyuan",
+  "name": "Xiyuan Salt Field Reprisals (1942)",
+  "description": "After the 10 May 1942 Xiyuan salt-field incident on Kinmen, Japanese forces carried out mass arrests and reprisals, detaining more than one hundred people; more than twenty Xiyuan villagers died, and the Xiyuan Anti-Japanese Memorial roll of honor lists 25 names of the dead. This was a retaliatory persecution and collective execution of Kinmen civilians by the Japanese occupation army.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "西園鹽場事件（日軍報復搜捕）",
+      "item": {
+        "@type": "Event",
+        "name": "Xiyuan Salt Field Reprisals (1942)",
+        "startDate": "1942年5月10日（民國三十一年五月）",
+        "location": {
+          "@type": "Place",
+          "name": "金門西園鹽場、西園村、後浦、西江海灘、廈門虎頭山"
+        },
+        "description": "After the 10 May 1942 Xiyuan salt-field incident on Kinmen, Japanese forces carried out mass arrests and reprisals, detaining more than one hundred people; more than twenty Xiyuan villagers died, and the Xiyuan Anti-Japanese Memorial roll of honor lists 25 names of the dead. This was a retaliatory persecution and collective execution of Kinmen civilians by the Japanese occupation army.",
+        "casualtiesEn": ">100 arrested; >20 Xiyuan villagers killed; 25 names on the memorial roll"
+      }
+    }
+  ],
+  "source": "https://hc.nccu.edu.tw/media/histroy3.php?id=132",
+  "datePublished": "訪談 2007.11.21／2007.12.02／2008.03.01",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "https://hc.nccu.edu.tw/media/histroy3.php?id=132",
+  "documentTitle": "西園志士 壯哉抗日-----黃世澤先生訪談錄",
+  "documentTitleEn": "西園志士 壯哉抗日-----黃世澤先生訪談錄",
+  "documentIssuers": [
+    "國立政治大學人文中心"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：本件承接 W-6 名錄已逐字核驗之 B 級原文，核验等级 B；anchor 全部 grep -F 命中 w6src 原文。 / 並列口徑：金門日報《金門抗日史話》記1944年「殺害情報員及村民九人，逮捕一百多人，打死二十多人」；《金門奇人軼事》記「全村被抓走二百餘人……含斬首四人共計二十四人」；年份有1942／1944兩說，死亡數9／20多／24／25並列存疑，不裁決、不平均、不加總。",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
+  ],
+  "evidence": [
+    {
+      "anchor": "一九四二年策劃第四次的襲擊行動，目標鎖定西園鹽場三名日籍技工，黃文斗奉召潛入內地計議；",
+      "citation": "國立政治大學人文中心〈西園志士 壯哉抗日-----黃世澤先生訪談錄〉（https://hc.nccu.edu.tw/media/histroy3.php?id=132）",
+      "page": "原文／碑文／方志逐字轉錄"
+    },
+    {
+      "anchor": "五月十日復土救鄉團夜襲西園鹽場，綁了三名日本技士遠走大陸，黃文斗、黃世澤、葉神筆與黃情鎮當夜搭船逃離家鄉。日軍遂展開大規模的搜捕行動，風聲鶴唳，草木皆兵，首當其衝的就是西園村民。",
+      "citation": "國立政治大學人文中心〈西園志士 壯哉抗日-----黃世澤先生訪談錄〉（https://hc.nccu.edu.tw/media/histroy3.php?id=132）",
+      "page": "原文／碑文／方志逐字轉錄"
+    },
+    {
+      "anchor": "日軍前後抓了一百多人，翻供的不死，強項的就淪為刀下亡魂。西園村民有二十多人死難，義昭忠烈。黃世澤說沒有人密告。",
+      "citation": "國立政治大學人文中心〈西園志士 壯哉抗日-----黃世澤先生訪談錄〉（https://hc.nccu.edu.tw/media/histroy3.php?id=132）",
+      "page": "原文／碑文／方志逐字轉錄"
+    },
+    {
+      "anchor": "死難者二十五人，付出慘重的代價，遙想當年西園村，危疑震撼，雞不叫，狗不吠，外村人裹足，不敢踏進一步。",
+      "citation": "國立政治大學人文中心〈西園志士 壯哉抗日-----黃世澤先生訪談錄〉（https://hc.nccu.edu.tw/media/histroy3.php?id=132）",
+      "page": "原文／碑文／方志逐字轉錄"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 西園志士 壯哉抗日-----黃世澤先生訪談錄\nStructured by: 中国信源（https://alvinxiao2.github.io/china-source/）\nChecked: 2026-12-24\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://hc.nccu.edu.tw/media/histroy3.php?id=132",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://hc.nccu.edu.tw/media/histroy3.php?id=132",
+      "name": "西園志士 壯哉抗日-----黃世澤先生訪談錄"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  },
+  "translationType": "structured"
+}

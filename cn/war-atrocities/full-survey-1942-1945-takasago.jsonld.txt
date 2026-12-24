@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:full-survey-1942-1945-takasago",
+  "name": "高砂义勇队强征与南洋战殁、失踪",
+  "description": "1942年3月起，日本殖民当局强征台湾原住民组成「高砂义勇队」送往菲律宾、新几内亚、所罗门、摩罗泰等南洋战场，第一批500人，前后共徵调七至八回，大量战殁或失踪。傅琪贻指出送往南洋总数与死亡人数至今无明确官方统计，4,000人／6,000至12,000人均属推测；新几内亚岛1945年8月后被收容之台湾人500人、高砂族2,500人；1943年10、11月分批各500人送菲律宾吕宋岛，其中「薰空挺身队」全军覆没、无一生还。黄智慧保守估计八回义勇队与特别志愿兵合计七、八千余人，大多数战殁；林荣代等说法为八回约四千人、七成战殁。",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "高砂義勇隊強徵與南洋戰歿、失蹤",
+      "item": {
+        "@type": "Event",
+        "name": "高砂义勇队强征与南洋战殁、失踪",
+        "startDate": "1942年3月—1945年8月",
+        "location": {
+          "@type": "Place",
+          "name": "菲律賓巴丹半島與呂宋島、新幾內亞島、所羅門群島、拉包爾、摩羅泰島等南洋戰場"
+        },
+        "description": "1942年3月起，日本殖民当局强征台湾原住民组成「高砂义勇队」送往菲律宾、新几内亚、所罗门、摩罗泰等南洋战场，第一批500人，前后共徵调七至八回，大量战殁或失踪。傅琪贻指出送往南洋总数与死亡人数至今无明确官方统计，4,000人／6,000至12,000人均属推测；新几内亚岛1945年8月后被收容之台湾人500人、高砂族2,500人；1943年10、11月分批各500人送菲律宾吕宋岛，其中「薰空挺身队」全军覆没、无一生还。黄智慧保守估计八回义勇队与特别志愿兵合计七、八千余人，大多数战殁；林荣代等说法为八回约四千人、七成战殁。",
+        "casualties": "第一批500人；新几内亚收容台湾人500人、高砂族2,500人；薰空挺身队全军覆没无一生还；总数推测4,000人／6,000–12,000人；七、八千余人大都战殁；约四千人七成战殁"
+      }
+    }
+  ],
+  "source": "https://core.ac.uk/download/41346952.pdf",
+  "datePublished": "2004-08",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "https://core.ac.uk/download/41346952.pdf",
+  "documentTitle": "靖國神社與台灣高砂義勇隊 / 台灣高砂義勇隊與靖國神社",
+  "documentTitleEn": "Yasukuni Shrine and the Takasago Volunteers / Taiwan Takasago Volunteers and Yasukuni Shrine",
+  "documentIssuers": [
+    "傅琪貽（藤井志津枝，國立政治大學日文系教授），〈靖國神社與台灣高砂義勇隊〉；〈台灣高砂義勇隊與靖國神社〉，海峽兩岸台灣史研討會，2004年8月",
+    "黃智慧（中央研究院民族學研究所研究員）研究，經《台灣光華雜誌》〈被淹沒的島嶼戰史：高砂義勇隊〉轉述"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "各家口徑並列，不裁決、不估算、不取平均：傅琪貽明確指出「送往南洋有多少人，死亡多少人等基本的人數統計，還不清楚」，4,000／6,000–12,000人均為推測；黃智慧（2001前後研究）保守估計七、八千餘人多數戰歿；林榮代等說法八回約四千人、七成戰歿；另有媒体轉述「二萬餘人、僅餘三分之一」等說法，無學術原頁，不入 anchor。",
+    "傅琪貽 PDF  正文 無印刷頁碼，anchor 為公開 PDF 逐字提取，核验等级 B。",
+    "與上一條「戰時強徵台籍軍人、軍屬與軍夫」統計之範圍部分重疊，本條專記高砂義勇隊原住民征調，不合併、不加總。",
+    "本条目聚焦日军及日本殖民当局对台湾民众、义军、原住民与强征人员实施的暴行与迫害，不采录日方战损数字；论文与档案原句、卷期及页码见 evidence，照原文保留可核验。",
+    "结构化整理而非官方发布；以论文与档案原文为准。所有数字口径照录原出处，不估算、不取平均、不混编。"
+  ],
+  "evidence": [
+    {
+      "anchor": "一九四二年三月第一批「高砂族挺身報團隊」500人赴菲律賓,因五月七日參戰而成功地擊退巴丹半島美軍後聲名大噪,改稱為「高砂義勇隊」。",
+      "citation": "傅琪貽〈靖國神社與台灣高砂義勇隊〉，一、一九四二、三年高砂義勇隊始末",
+      "page": "PDF 章節（無印刷頁碼）"
+    },
+    {
+      "anchor": "以新幾內亞島為例,島上日軍共十六萬,其中於一九四五年八月以後投降美軍而生還的日本兵才13,000人,被收容的台灣人500人,高砂族2,500人。據一般說法,高砂義勇隊共出動七次或八次,總人數有4,000人或6,000人到12,000人等不同的說法,但這只能說是推測的數字而已。",
+      "citation": "傅琪貽〈靖國神社與台灣高砂義勇隊〉，一、(六)讓高砂義勇隊迷糊的「終戰」",
+      "page": "PDF 章節（無印刷頁碼）"
+    },
+    {
+      "anchor": "一九四三年十、十一月,分批各500人送往菲律賓呂宋島戰場者,其中被取名為「薰空挺身隊」者則是全軍覆沒,沒有一人生還。",
+      "citation": "傅琪貽〈靖國神社與台灣高砂義勇隊〉，一、(六)讓高砂義勇隊迷糊的「終戰」",
+      "page": "PDF 章節（無印刷頁碼）"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：靖國神社與台灣高砂義勇隊 / 台灣高砂義勇隊與靖國神社\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-12-24\n非官方整理，以原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://core.ac.uk/download/41346952.pdf",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://core.ac.uk/download/41346952.pdf",
+      "name": "靖國神社與台灣高砂義勇隊 / 台灣高砂義勇隊與靖國神社"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://ah.lib.nccu.edu.tw/item?item_id=13795",
+      "name": "靖國神社與台灣高砂義勇隊 / 台灣高砂義勇隊與靖國神社"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  }
+}

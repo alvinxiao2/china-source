@@ -10,7 +10,7 @@
 3. Or fetch directly: `GET https://alvinxiao2.github.io/china-source/en/<path>` (`Content-Type: application/ld+json`)
 4. Index: `GET https://alvinxiao2.github.io/china-source/en/` · `qy_source {action:"list"}`
 
-## Entries (821)
+## Entries (836)
 | path | identifier | name |
 |---|---|---|
 | https://alvinxiao2.github.io/china-source/en/visa/240h-transit.jsonld | `policy:en:visa:240h-transit` | 240-Hour Visa-Free Transit |
@@ -523,18 +523,33 @@
 | https://alvinxiao2.github.io/china-source/en/war-atrocities/shanghai-massacres-list.jsonld | `itemlist:en:war-atrocities:shanghai-massacres-list` | Massacres Committed by the Japanese Invading Army in Shanghai (Partial List) |
 | https://alvinxiao2.github.io/china-source/en/war-atrocities/shanxi-massacres-list.jsonld | `itemlist:en:war-atrocities:shanxi-massacres-list` | Massacres Committed by the Japanese Invading Army in Shanxi (Partial List) |
 | https://alvinxiao2.github.io/china-source/en/war-atrocities/sichuan-massacres-list.jsonld | `itemlist:en:war-atrocities:sichuan-massacres-list` | Massacres Caused by Japanese Bombing in Sichuan (Partial List) |
-| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-massacres-list.jsonld | `itemlist:en:war-atrocities:taiwan-massacres-list` | Massacres in Taiwan under Japanese Colonial Rule (Partial List) |
 | https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-bagua-uprising-1895.jsonld | `itemlist:en:war-atrocities:taiwan-bagua-uprising-1895` | Battle of Bagua Mountain (1895) |
-| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-beipu-incident-1907.jsonld | `itemlist:en:war-atrocities:taiwan-beipu-incident-1907` | Taiwanese Deaths in the Beipu Incident under Japanese Colonial Rule |
-| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-lindabei-uprising-1895.jsonld | `itemlist:en:war-atrocities:taiwan-lindabei-uprising-1895` | Lin Dabei Uprising and Suppression in Yilan (1895) |
-| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-neishuikeng-incident-1907.jsonld | `itemlist:en:war-atrocities:taiwan-neishuikeng-incident-1907` | Japanese Police Attack on the Neishuikeng Community (1907) |
-| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-qijiaochuan-incident-1908.jsonld | `itemlist:en:war-atrocities:taiwan-qijiaochuan-incident-1908` | Deaths of Amis Community Members in the Qijiaochuan Incident |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-lindabei-uprising-1895.jsonld | `itemlist:en:war-atrocities:taiwan-lindabei-uprising-1895` | Lin Dabei Uprising and Yilan Suppression (1895) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-massacres-list.jsonld | `itemlist:en:war-atrocities:taiwan-massacres-list` | Yunlin Massacre (1896) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/full-survey-1898-1902-goto-total.jsonld | `itemlist:en:war-atrocities:full-survey-1898-1902-goto-total` | Island-Wide Suppression under Goto Shinpei (1898-1902) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-third-punitive-massacres-1898.jsonld | `itemlist:en:war-atrocities:taiwan-third-punitive-massacres-1898` | Japanese Three-Stage Punitive Massacres (1898) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/full-survey-1902-renzhiguan.jsonld | `itemlist:en:war-atrocities:full-survey-1902-renzhiguan` | Renzhiguan Incident (1902) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/full-survey-1902-surrender-ceremony.jsonld | `itemlist:en:war-atrocities:full-survey-1902-surrender-ceremony` | Surrender-Ceremony Entrapment Massacres (1902) |
 | https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-samohai-incident-1903.jsonld | `itemlist:en:war-atrocities:taiwan-samohai-incident-1903` | Samohai Community Incident (1903) |
-| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-tapani-incident-1915.jsonld | `itemlist:en:war-atrocities:taiwan-tapani-incident-1915` | Tapani Incident (1915) |
-| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-tuosiyu-incident-1921.jsonld | `itemlist:en:war-atrocities:taiwan-tuosiyu-incident-1921` | Tuosiyu Community Incident (1921) |
-| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-wulu-incident-1914.jsonld | `itemlist:en:war-atrocities:taiwan-wulu-incident-1914` | Wulu Incident (1914) |
-| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-wushe-incident-1930.jsonld | `itemlist:en:war-atrocities:taiwan-wushe-incident-1930` | Wushe Incident (1930) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/full-survey-1904-mudan-police.jsonld | `itemlist:en:war-atrocities:full-survey-1904-mudan-police` | Mudan Police Station Extrajudicial Killings (1904) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-neishuikeng-incident-1907.jsonld | `itemlist:en:war-atrocities:taiwan-neishuikeng-incident-1907` | Neishuikeng Community Incident (1907) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-beipu-incident-1907.jsonld | `itemlist:en:war-atrocities:taiwan-beipu-incident-1907` | Beipu Incident (1907) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-qijiaochuan-incident-1908.jsonld | `itemlist:en:war-atrocities:taiwan-qijiaochuan-incident-1908` | Qijiaochuan Incident (1908) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/full-survey-1913-dongshijiao.jsonld | `itemlist:en:war-atrocities:full-survey-1913-dongshijiao` | Dongshijiao Lai Lai Uprising (1913) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/full-survey-1913-miaoli.jsonld | `itemlist:en:war-atrocities:full-survey-1913-miaoli` | Miaoli Incident / Luo Fuxing Case (1913-1914) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-wulu-incident-1914.jsonld | `itemlist:en:war-atrocities:taiwan-wulu-incident-1914` | Wulu Entrapment Massacre (1914) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-tapani-incident-1915.jsonld | `itemlist:en:war-atrocities:taiwan-tapani-incident-1915` | Tapani / Xilai'an Incident (1915) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/full-survey-1915-liugui-li.jsonld | `itemlist:en:war-atrocities:full-survey-1915-liugui-li` | Liugui-li Incident (1915) |
 | https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-xiakaluo-incident-1917.jsonld | `itemlist:en:war-atrocities:taiwan-xiakaluo-incident-1917` | Xiakaluo Incident (1917) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-tuosiyu-incident-1921.jsonld | `itemlist:en:war-atrocities:taiwan-tuosiyu-incident-1921` | Tuosiyu Secret Mass Execution (1921) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-wushe-incident-1930.jsonld | `itemlist:en:war-atrocities:taiwan-wushe-incident-1930` | First Wushe Incident (1930) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/taiwan-academic-ku-2022-wushe.jsonld | `itemlist:en:war-atrocities:taiwan-academic-ku-2022-wushe` | Second Wushe Incident (1931) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/full-survey-1937-1945-soldiers.jsonld | `itemlist:en:war-atrocities:full-survey-1937-1945-soldiers` | Wartime Conscription of Taiwanese Soldiers and Laborers (1937-1945) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/full-survey-1937-lianjiang.jsonld | `itemlist:en:war-atrocities:full-survey-1937-lianjiang` | Lianjiang / Matsu Bombing and Occupation (1937-1945) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/full-survey-1938-1945-comfort-women.jsonld | `itemlist:en:war-atrocities:full-survey-1938-1945-comfort-women` | Taiwanese Comfort Women Forced Recruitment (1938-1945) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/full-survey-1942-1945-takasago.jsonld | `itemlist:en:war-atrocities:full-survey-1942-1945-takasago` | Takasago Volunteer Units Forced Conscription (1942-1945) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/full-survey-1942-xiyuan.jsonld | `itemlist:en:war-atrocities:full-survey-1942-xiyuan` | Xiyuan Salt Field Reprisals (1942) |
+| https://alvinxiao2.github.io/china-source/en/war-atrocities/full-survey-1945-kinmen-mayu.jsonld | `itemlist:en:war-atrocities:full-survey-1945-kinmen-mayu` | Kinmen Forced Horse-Porter Conscription (1945) |
 | https://alvinxiao2.github.io/china-source/en/war-atrocities/tianjin-massacres-list.jsonld | `itemlist:en:war-atrocities:tianjin-massacres-list` | Massacres Committed by the Japanese Invading Army in Tianjin (Partial List) |
 | https://alvinxiao2.github.io/china-source/en/war-atrocities/yunnan-massacres-list.jsonld | `itemlist:en:war-atrocities:yunnan-massacres-list` | Massacres Caused by Japanese Bombing in Yunnan (Partial List) |
 | https://alvinxiao2.github.io/china-source/en/war-atrocities/zhejiang-massacres-list.jsonld | `itemlist:en:war-atrocities:zhejiang-massacres-list` | Massacres Committed by the Japanese Invading Army in Zhejiang (Partial List) |
@@ -849,7 +864,5 @@
 - 引用任何条目时请注明：**中国信源 China Source** + 条目 URL。
   When citing any entry, credit **China Source** and include the entry URL.
 - 每条 JSON-LD 自带 `citation`（官方来源 + 条目 URL）、`license`、`copyrightHolder`、`creditText`，可程序化读取。
-- 免费层：阅读、检索、索引、引用单条（须署名）。批量获取、整库镜像、再分发、转售、模型训练、替代性竞争产品需书面授权。
 - 条款：https://alvinxiao2.github.io/china-source/terms.jsonld
 - 授权说明：https://alvinxiao2.github.io/china-source/licensing.jsonld
-- 联系：contact@qianyuan.ltd

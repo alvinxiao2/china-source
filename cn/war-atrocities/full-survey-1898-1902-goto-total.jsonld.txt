@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:full-survey-1898-1902-goto-total",
+  "name": "1898–1902年后藤新平任内全岛「土匪」杀戮累计统计",
+  "description": "1898年至1902年日本殖民统治初期，殖民当局在全岛持续武装镇压并大肆杀戮台湾抗日民众与平民。后藤新平在《日本殖民政策一斑》中自承五年间「杀戮土匪数」为11,950人。此为殖民当局民政长官任内全岛镇压累计统计，非单一事件，照原文收录并明确标注。",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "1898–1902年後藤新平任內全島「土匪」殺戮累計統計",
+      "item": {
+        "@type": "Event",
+        "name": "1898–1902年后藤新平任内全岛「土匪」杀戮累计统计",
+        "startDate": "1898年—1902年",
+        "location": {
+          "@type": "Place",
+          "name": "日治臺灣全島"
+        },
+        "description": "1898年至1902年日本殖民统治初期，殖民当局在全岛持续武装镇压并大肆杀戮台湾抗日民众与平民。后藤新平在《日本殖民政策一斑》中自承五年间「杀戮土匪数」为11,950人。此为殖民当局民政长官任内全岛镇压累计统计，非单一事件，照原文收录并明确标注。",
+        "casualties": "「杀戮土匪数」11,950人（1898年至1902年五年间全岛累计）"
+      }
+    }
+  ],
+  "source": "http://www.japanresearch.org.tw/Column/Column_Hsu_020.html",
+  "datePublished": "1921（後藤原著）",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "http://www.japanresearch.org.tw/Column/Column_Hsu_020.html",
+  "documentTitle": "兒玉、後藤如何騙殺抗日份子?",
+  "documentTitleEn": "How Kodama and Goto Tricked and Killed Anti-Japanese Activists",
+  "documentIssuers": [
+    "後藤新平（臺灣總督府民政長官，《日本殖民政策一斑》作者，東京：拓殖新報社，1921年，頁27–28）",
+    "許介鱗（國立臺灣大學政治學系教授）轉引"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "此條為五年期全島累計統計，不等同於單一屠殺事件，亦不得與各單案相加。",
+    "「土匪」為日本殖民當局用語，照原文保留，不代表本草案立場。",
+    "本条目聚焦日军及日本殖民当局对台湾民众、义军、原住民与强征人员实施的暴行与迫害，不采录日方战损数字；论文与档案原句、卷期及页码见 evidence，照原文保留可核验。",
+    "结构化整理而非官方发布；以论文与档案原文为准。所有数字口径照录原出处，不估算、不取平均、不混编。"
+  ],
+  "evidence": [
+    {
+      "anchor": "後藤新平自己說，從他就任的1898年到1902年的五年之間，「殺戮土匪數」是11950人 [12] 。",
+      "citation": "許介鱗〈兒玉、後藤如何騙殺抗日份子?〉，註[12]引後藤新平《日本殖民政策一斑》（東京：拓殖新報社，1921年），頁27–28",
+      "page": "《日本殖民政策一斑》頁27–28（轉引）"
+    },
+    {
+      "anchor": "後藤新平『日本殖民政策一斑』（東京：拓殖新報社，1921年），頁27-28。",
+      "citation": "許介鱗〈兒玉、後藤如何騙殺抗日份子?〉註[12]",
+      "page": "頁27–28"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：兒玉、後藤如何騙殺抗日份子?\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-12-24\n非官方整理，以原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "http://www.japanresearch.org.tw/Column/Column_Hsu_020.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://www.japanresearch.org.tw/Column/Column_Hsu_020.html",
+      "name": "兒玉、後藤如何騙殺抗日份子?"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  }
+}

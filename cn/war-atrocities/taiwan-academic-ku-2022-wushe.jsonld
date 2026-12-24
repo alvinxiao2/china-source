@@ -1,0 +1,111 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:taiwan-academic-ku-2022-wushe",
+  "name": "第二次雾社事件",
+  "description": "1931年4月25日，日本殖民当局默许并纵容 Toda（都达）壮丁队袭击雾社「保护蕃收容所」，对已被收容的赛德克族抗日六部落余生者实施报复性屠杀。中央研究院台湾史研究所顾恒湛《台湾史研究》29:1（2022，页162注6、167）记载：被杀死及自杀者共216人，被砍下的首级有101个；日警于5月6日将298名抗日六部落余生者强行迁往北港溪畔「川中岛」。这是日本殖民当局以「以蕃制蕃」手段掩盖的第二次雾社惨案。 同事件其他学术／档案统计口径：杀戮了211人（臺灣社會教科書中的霧社事件——從多元觀點分析）",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "第二次霧社事件（保護蕃收容所襲擊）",
+      "item": {
+        "@type": "Event",
+        "name": "第二次雾社事件",
+        "startDate": "1931年4月25日",
+        "location": {
+          "@type": "Place",
+          "name": "日治臺灣臺中州能高郡霧社「保護蕃收容所」"
+        },
+        "description": "1931年4月25日，日本殖民当局默许并纵容 Toda（都达）壮丁队袭击雾社「保护蕃收容所」，对已被收容的赛德克族抗日六部落余生者实施报复性屠杀。中央研究院台湾史研究所顾恒湛《台湾史研究》29:1（2022，页162注6、167）记载：被杀死及自杀者共216人，被砍下的首级有101个；日警于5月6日将298名抗日六部落余生者强行迁往北港溪畔「川中岛」。这是日本殖民当局以「以蕃制蕃」手段掩盖的第二次雾社惨案。 同事件其他学术／档案统计口径：杀戮了211人（臺灣社會教科書中的霧社事件——從多元觀點分析）",
+        "casualties": "被杀死及自杀者共216人，被砍下的首级101个；298名抗日六部落余生者被强制迁往川中岛；杀戮了211人"
+      }
+    }
+  ],
+  "source": "https://www.ith.sinica.edu.tw/quarterly_download.php?name=04%E9%A1%A7%E6%81%92%E6%BF%933%E6%A0%A1%E7%A8%BF0208.pdf&filename=164966476512.pdf",
+  "datePublished": "2022-03",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "https://www.ith.sinica.edu.tw/quarterly_download.php?name=04%E9%A1%A7%E6%81%92%E6%BF%933%E6%A0%A1%E7%A8%BF0208.pdf&filename=164966476512.pdf",
+  "documentTitle": "流轉記憶：霧社事件紀念碑的歷史閱讀",
+  "documentTitleEn": "The Flow of Memory: Historical Reading of Wushe Incident Monument",
+  "documentIssuers": [
+    "顧恒湛（中央研究院臺灣史研究所博士後研究）",
+    "《臺灣史研究》第29卷第1期（中央研究院臺灣史研究所）",
+    "曾榮華（國立臺中教育大學課程與教學研究所助理教授）",
+    "張雯秋（國立臺中教育大學課程與教學研究所碩士）",
+    "《教科書研究》第4卷第2期（國家教育研究院）"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "本件為同行評審學術論文，全文PDF公開可直核；頁162、167為印刷頁碼，與PDF第4、9頁對應。",
+    "同一事件不同學術口徑並列，不裁決、不平均、不混編：顧恒湛（2022，頁162註6、頁167）記「被殺死及自殺者共216人、首級101個」及餘生者298人；曾榮華、張雯秋（2011，頁13註4）記「殺戮了211人」；高瑩瑩（2022，《臺灣歷史研究》2022年第2期，頁32–42，官網全文不含分段頁碼）記「殺死……216人」、「僅剩下200多名倖存者」；汪小平（2026，《歷史研究》2026年第5期，頁4–21，官網全文不含分段頁碼）記「殺害……216人」、「僅剩200餘名倖存者」。",
+    "與線上既有 war-atrocities/taiwan-massacres-list（2條：雲林大屠殺、日軍三期討伐大屠殺）不重疊；與本地 W-6 名錄中的霧社事件屬同一事件家族，本件僅補充不同學術統計口徑，不覆蓋已核驗條目。",
+    "本条目聚焦日军及日本殖民当局对台湾民众、义军、原住民与强征人员实施的暴行与迫害，不采录日方战损数字；论文与档案原句、卷期及页码见 evidence，照原文保留可核验。",
+    "本件為同行評審學術論文，DOI與國家教育研究院全文PDF公開可直核；頁13為印刷頁碼，與PDF第13頁對應。",
+    "同一事件不同學術口徑並列，不裁決、不平均、不混編：曾榮華、張雯秋（2011，頁13註4）記「殺戮了211人」；顧恒湛（2022，頁162註6、頁167）記「被殺死及自殺者共216人、首級101個」，餘生者298人；高瑩瑩（2022，《臺灣歷史研究》2022年第2期，頁32–42）記「殺死……216人」；汪小平（2026，《歷史研究》2026年第5期，頁4–21）記「殺害……216人」。",
+    "該文頁19另引述王仲孚主編（2006：102）教科書「幾將參加事件的六社原住民屠殺殆盡」，屬該文轉引之教科書敘述，非作者自行统计，未作本件死难立条依据。",
+    "與線上既有2條不重疊；與本地 W-6 名錄中霧社事件屬同一事件家族，本件僅補充不同學術統計口徑。",
+    "本条合并同一事件的其他学术／档案统计口径（并列存录，不估算、不取平均、不混编）：臺灣社會教科書中的霧社事件——從多元觀點分析：杀戮了211人",
+    "结构化整理而非官方发布；以论文与档案原文为准。所有数字口径照录原出处，不估算、不取平均、不混编。"
+  ],
+  "evidence": [
+    {
+      "anchor": "1931 年 4 月 25 日，在日人默許下，Toda 壯丁組成襲擊隊，攻擊「保護蕃收容所」，被殺死及自殺者共 216 人，被砍下的首級有 101個，此「保護蕃」收容所襲擊事件被稱作第二次霧社事件。",
+      "citation": "顧恒湛〈流轉記憶：霧社事件紀念碑的歷史閱讀〉，《臺灣史研究》第29卷第1期，2022年3月，頁162註6",
+      "page": "162（註6）"
+    },
+    {
+      "anchor": "造成 216 名「保護蕃」遭到殺害。雖然日警立即在 5月 6 日將 298 名抗日六部落餘生者遷移至北港溪畔的「川中島」",
+      "citation": "顧恒湛〈流轉記憶：霧社事件紀念碑的歷史閱讀〉，《臺灣史研究》第29卷第1期，2022年3月，頁167",
+      "page": "167"
+    },
+    {
+      "anchor": "起義者遺留的原住民，被集中軟禁在川中島，並教唆塔屋查人夜襲，殺戮了211 人，演成了第二次霧社事件。",
+      "citation": "曾榮華、張雯秋〈臺灣社會教科書中的霧社事件——從多元觀點分析〉，《教科書研究》第4卷第2期，2011年12月，頁13註4",
+      "page": "13（註4）"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：流轉記憶：霧社事件紀念碑的歷史閱讀\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-12-24\n非官方整理，以原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.ith.sinica.edu.tw/quarterly_download.php?name=04%E9%A1%A7%E6%81%92%E6%BF%933%E6%A0%A1%E7%A8%BF0208.pdf&filename=164966476512.pdf",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.ith.sinica.edu.tw/quarterly_download.php?name=04%E9%A1%A7%E6%81%92%E6%BF%933%E6%A0%A1%E7%A8%BF0208.pdf&filename=164966476512.pdf",
+      "name": "顧恒湛〈流轉記憶：霧社事件紀念碑的歷史閱讀〉，《臺灣史研究》29:1（2022.3），頁159–207"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.ith.sinica.edu.tw/quarterly_history_look.php?l=c&id=681",
+      "name": "《臺灣史研究》第29卷第1期目次"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  },
+  "relatedSources": [
+    "https://doi.org/10.6481/JTR.201112.0001"
+  ]
+}

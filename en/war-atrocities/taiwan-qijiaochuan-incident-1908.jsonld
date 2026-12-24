@@ -3,8 +3,8 @@
   "@type": "ItemList",
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:taiwan-qijiaochuan-incident-1908",
-  "name": "Deaths of Amis Community Members in the Qijiaochuan Incident",
-  "description": "On 13 December 1908, guards from Qijiaochuan fled into the mountains and, joined by the Mugua and Badulan communities, attacked police outposts and stations. The Japanese authorities sent troops and police; neighboring Amis communities helped the Japanese attack Qijiaochuan, burning houses and seizing food. The campaign ended after the Qijiaochuan guard line was completed on 17 February 1909. The source states that 229 community members died from starvation or fighting during the conflicts.",
+  "name": "Qijiaochuan Incident (1908)",
+  "description": "Japanese colonial atrocity record: On 13 December 1908, guards from Qijiaochuan fled into the mountains and, joined by the Mugua and Badulan communities, attacked police outposts and stations. The Japanese authorities sent troops and police; neighboring Amis communities helped the Japanese attack Qijiaochuan, burning houses and seizing food. The campaign ended after the Qijiaochuan guard line was completed on 17 February 1909. The source states that 229 community members died from starvation or fighting during the conflicts. Additional reported figures for the same event: 229 community members died from starvation or fighting (七腳川事件)",
   "numberOfItems": 1,
   "itemListElement": [
     {
@@ -13,13 +13,13 @@
       "name": "Deaths of Amis Community Members in the Qijiaochuan Incident",
       "item": {
         "@type": "Event",
-        "name": "Deaths of Amis Community Members in the Qijiaochuan Incident",
+        "name": "Qijiaochuan Incident (1908)",
         "startDate": "1908年12月13日-1909年2月17日",
         "location": {
           "@type": "Place",
           "name": "Qijiaochuan community, Hualien Port Prefecture (present-day Ji'an Township, Hualien County), Taiwan, China"
         },
-        "description": "On 13 December 1908, guards from Qijiaochuan fled into the mountains and, joined by the Mugua and Badulan communities, attacked police outposts and stations. The Japanese authorities sent troops and police; neighboring Amis communities helped the Japanese attack Qijiaochuan, burning houses and seizing food. The campaign ended after the Qijiaochuan guard line was completed on 17 February 1909. The source states that 229 community members died from starvation or fighting during the conflicts.",
+        "description": "Japanese colonial atrocity record: On 13 December 1908, guards from Qijiaochuan fled into the mountains and, joined by the Mugua and Badulan communities, attacked police outposts and stations. The Japanese authorities sent troops and police; neighboring Amis communities helped the Japanese attack Qijiaochuan, burning houses and seizing food. The campaign ended after the Qijiaochuan guard line was completed on 17 February 1909. The source states that 229 community members died from starvation or fighting during the conflicts. Additional reported figures for the same event: 229 community members died from starvation or fighting (七腳川事件)",
         "casualtiesEn": "229 community members died from starvation or fighting"
       }
     }
@@ -28,17 +28,23 @@
   "datePublished": "未标注",
   "sourceLanguage": "zh-Hant",
   "sourceType": "academic",
-  "dateChecked": "2026-12-22",
+  "dateChecked": "2026-12-24",
   "reviewByDate": "2027-06-20",
   "documentTitle": "七腳川事件",
   "documentTitleEn": "Qijiaochuan Incident",
   "documentIssuers": [
-    "National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples)"
+    "National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples)",
+    "李宜憲（國立政治大學《臺灣原住民族事典》撰稿）",
+    "國立政治大學《臺灣原住民族事典》，教育部版權所有"
   ],
   "retrievedAt": "2026-12-22",
-  "dateModified": "2026-12-22",
+  "dateModified": "2026-12-24",
   "notes": [
-    "This entry records only the deaths among the Qijiaochuan community; Japanese mobilization and relocation details in the source are not expanded here."
+    "This entry records only the deaths among the Qijiaochuan community; Japanese mobilization and relocation details in the source are not expanded here.",
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：本件為國立政治大學《臺灣原住民族事典》學術辭條全文直核，核验等级 B；原辭條無印刷頁碼，anchor 逐字取自原文。 / 口徑照原文「殺傷」「餓死及戰死」等表述保留，不換算為純死亡數。",
+    "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 七腳川事件：229 community members died from starvation or fighting",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],
   "evidence": [
     {
@@ -46,6 +52,11 @@
     },
     {
       "anchor": "在本事件的多次衝突下，餓死及戰死之社眾共229人"
+    },
+    {
+      "anchor": "在本事件的多次衝突下，餓死及戰死之社眾共229人，而在山區持續抗日的社人，則因陷於苦境，而於2月19日至隘勇線，表示願意投降。",
+      "citation": "李宜憲〈七腳川事件〉，國立政治大學《臺灣原住民族事典》（https://aborgpedia.alcd.center/detail?id=10137）",
+      "page": "辭條正文（無印刷頁碼）"
     }
   ],
   "publisher": {
@@ -78,5 +89,10 @@
   },
   "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
   "sourceEn": "https://aborgpedia.alcd.center/detail?id=10137",
-  "translationType": "machine"
+  "translationType": "machine",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  }
 }

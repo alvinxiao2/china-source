@@ -1,0 +1,89 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:full-survey-1902-surrender-ceremony",
+  "name": "1902年归顺式场惨案（斗六等六式场诱杀）",
+  "description": "1902年5月25日，日本殖民当局以「归顺式」为名设局诱杀台湾抗日者：5月14日斗六厅长与西山守备队长、大田宪兵分队长密议，18日召集各支厅长「内训」本意，25日上午9时半六处式场同时举行归顺仪式，日方预埋机关枪队并以「骚动」为借口扫射。许介鳞依《台湾总督府警察沿革志》Ⅱ记六式场到場者共265名同时遭杀戮，制造了殖民史上臭名昭著的诱杀惨案。",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "1902年歸順式場慘案（斗六等六式場誘殺）",
+      "item": {
+        "@type": "Event",
+        "name": "1902年归顺式场惨案（斗六等六式场诱杀）",
+        "startDate": "1902年5月25日",
+        "location": {
+          "@type": "Place",
+          "name": "斗六、林圮埔、崁頭厝、西螺、他里霧、內林六處「歸順式場」"
+        },
+        "description": "1902年5月25日，日本殖民当局以「归顺式」为名设局诱杀台湾抗日者：5月14日斗六厅长与西山守备队长、大田宪兵分队长密议，18日召集各支厅长「内训」本意，25日上午9时半六处式场同时举行归顺仪式，日方预埋机关枪队并以「骚动」为借口扫射。许介鳞依《台湾总督府警察沿革志》Ⅱ记六式场到場者共265名同时遭杀戮，制造了殖民史上臭名昭著的诱杀惨案。",
+        "casualties": "斗六式场60多名、林圮埔式场63名、崁头厝式场38名、西螺式场30名、他里雾式场24名、内林式场39名，总共同时杀戮265名"
+      }
+    }
+  ],
+  "source": "http://www.japanresearch.org.tw/Column/Column_Hsu_020.html",
+  "datePublished": "未標注（引1986、2005年版書）",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "http://www.japanresearch.org.tw/Column/Column_Hsu_020.html",
+  "documentTitle": "兒玉、後藤如何騙殺抗日份子?",
+  "documentTitleEn": "How Kodama and Goto Tricked and Killed Anti-Japanese Activists",
+  "documentIssuers": [
+    "許介鱗（國立臺灣大學政治學系教授、臺灣日本綜合研究所學者專欄）",
+    "引《台灣總督府警察沿革誌》Ⅱ「領台以後治安狀況」（東京：綠蔭書房，1986年），頁169、457、458–461；鶴見祐輔《正傳・後藤新平》3台灣時代（東京：藤原書店，2005年），頁137"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "同一事件不同口徑並列，不裁決、不平均、不混編：《警察沿革誌》Ⅱ口徑265名（分六式場）；鶴見祐輔《正傳・後藤新平》頁137口徑「150餘名」，且2005年版將「5月25日」日期削除；另有「266人」之說（未取得原頁，僅記背景）。",
+    "本件為學者專欄引原始檔案頁碼直核，核验等级 B（官方檔案匯編轉引）。",
+    "本条目聚焦日军及日本殖民当局对台湾民众、义军、原住民与强征人员实施的暴行与迫害，不采录日方战损数字；论文与档案原句、卷期及页码见 evidence，照原文保留可核验。",
+    "结构化整理而非官方发布；以论文与档案原文为准。所有数字口径照录原出处，不估算、不取平均、不混编。"
+  ],
+  "evidence": [
+    {
+      "anchor": "5月25日，依獵殺者指定，在六個「式場」同時舉行「歸順式」，無知的「歸順者」到來：斗六式場60多名、林圮埔式場63名、崁頭厝式場38名、西螺式場30名、他里霧式場24名、內林式場39名，總共同時殺戮265名。",
+      "citation": "許介鱗〈兒玉、後藤如何騙殺抗日份子?〉，引《台灣總督府警察沿革誌》Ⅱ頁457–461",
+      "page": "《警察沿革誌》Ⅱ頁457–461（轉引）"
+    },
+    {
+      "anchor": "後藤的女婿鶴見祐輔，替岳父作傳記『後藤新平』而脫罪說，「雲林的匪首柯鐵的殘黨張大猶以下150餘名，5月25日在歸順式場妄動，因此一齊殺戮。 [16] 」",
+      "citation": "許介鱗〈兒玉、後藤如何騙殺抗日份子?〉，引鶴見祐輔《正傳・後藤新平》頁137",
+      "page": "《正傳・後藤新平》頁137（轉引）"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：兒玉、後藤如何騙殺抗日份子?\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-12-24\n非官方整理，以原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "http://www.japanresearch.org.tw/Column/Column_Hsu_020.html",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://www.japanresearch.org.tw/Column/Column_Hsu_020.html",
+      "name": "兒玉、後藤如何騙殺抗日份子?"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  }
+}

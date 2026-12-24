@@ -3,8 +3,8 @@
   "@type": "ItemList",
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:taiwan-wushe-incident-1930",
-  "name": "Wushe Incident (1930)",
-  "description": "On 27 October 1930, Mona Rudao led the six communities of Mahebo, Bo'alun, Siku, Hege, Taluowan and Luoluofu in an uprising, attacking police stations, the Wushe police office, post office, Japanese residences and shops in the Wushe area. The Japanese Governor-General mobilized troops and police, using friendly indigenous scouts as guides; Japanese forces shelled the area, bombed it from aircraft and released poison gas. The source states that more than nine hundred men, women and children of the six communities died, and only about two hundred survived.",
+  "name": "First Wushe Incident (1930)",
+  "description": "Japanese colonial atrocity record: On 27 October 1930, Mona Rudao led the six communities of Mahebo, Bo'alun, Siku, Hege, Taluowan and Luoluofu in an uprising, attacking police stations, the Wushe police office, post office, Japanese residences and shops in the Wushe area. The Japanese Governor-General mobilized troops and police, using friendly indigenous scouts as guides; Japanese forces shelled the area, bombed it from aircraft and released poison gas. The source states that more than nine hundred men, women and children of the six communities died, and only about two hundred survived. Additional reported figures for the same event: Kao: 514 survivors; Wang: 1,236 initially, 514 surviving; NCL: >900 dead, ~200 survivors; NMTH: 644 dead (332 men, 312 women) (再論霧社事件與台灣少數民族的抗日活動)",
   "numberOfItems": 1,
   "itemListElement": [
     {
@@ -13,14 +13,14 @@
       "name": "Wushe Incident (1930)",
       "item": {
         "@type": "Event",
-        "name": "Wushe Incident (1930)",
+        "name": "First Wushe Incident (1930)",
         "startDate": "1930年10月27日",
         "location": {
           "@type": "Place",
           "name": "Wushe, Nantou, Taichung Prefecture (present-day Ren'ai Township, Nantou County), Taiwan, China"
         },
-        "description": "On 27 October 1930, Mona Rudao led the six communities of Mahebo, Bo'alun, Siku, Hege, Taluowan and Luoluofu in an uprising, attacking police stations, the Wushe police office, post office, Japanese residences and shops in the Wushe area. The Japanese Governor-General mobilized troops and police, using friendly indigenous scouts as guides; Japanese forces shelled the area, bombed it from aircraft and released poison gas. The source states that more than nine hundred men, women and children of the six communities died, and only about two hundred survived.",
-        "casualtiesEn": "More than nine hundred killed across the six communities; about two hundred survived"
+        "description": "Japanese colonial atrocity record: On 27 October 1930, Mona Rudao led the six communities of Mahebo, Bo'alun, Siku, Hege, Taluowan and Luoluofu in an uprising, attacking police stations, the Wushe police office, post office, Japanese residences and shops in the Wushe area. The Japanese Governor-General mobilized troops and police, using friendly indigenous scouts as guides; Japanese forces shelled the area, bombed it from aircraft and released poison gas. The source states that more than nine hundred men, women and children of the six communities died, and only about two hundred survived. Additional reported figures for the same event: Kao: 514 survivors; Wang: 1,236 initially, 514 surviving; NCL: >900 dead, ~200 survivors; NMTH: 644 dead (332 men, 312 women) (再論霧社事件與台灣少數民族的抗日活動)",
+        "casualtiesEn": "More than nine hundred killed across the six communities; about two hundred survived；Kao: 514 survivors; Wang: 1,236 initially, 514 surviving; NCL: >900 dead, ~200 survivors; NMTH: 644 dead (332 men, 312 women)"
       }
     }
   ],
@@ -28,18 +28,25 @@
   "datePublished": "未标注",
   "sourceLanguage": "zh-Hant",
   "sourceType": "library",
-  "dateChecked": "2026-12-22",
+  "dateChecked": "2026-12-24",
   "reviewByDate": "2027-06-20",
   "documentTitle": "莫那魯道",
   "documentTitleEn": "Mona Rudao",
   "documentIssuers": [
-    "National Central Library (Taiwan Memory)"
+    "National Central Library (Taiwan Memory)",
+    "高瑩瑩（中國社會科學院近代史研究所），《台灣歷史研究》2022年第2期，頁32–42",
+    "汪小平（中國歷史研究院近代史研究所），《歷史研究》2026年第5期，頁4–21",
+    "國家圖書館「臺灣記憶」〈莫那魯道〉"
   ],
   "retrievedAt": "2026-12-22",
-  "dateModified": "2026-12-22",
+  "dateModified": "2026-12-24",
   "notes": [
     "This entry follows the National Central Library Taiwan Memory biography of Mona Rudao for the Wushe Incident; figures are reproduced as given without conversion.",
-    "The source's 134 deaths refer to Japanese killed in the initial attack, not Taiwanese victims, and are not counted as the victim toll here."
+    "This entry records only Taiwanese indigenous deaths and survivor figures; non-Taiwanese casualties in the initial attack are excluded.",
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：同一事件不同學術／檔案口徑並列，不裁決、不平均、不混編：高瑩瑩（2022，頁32–42）記「六社僅剩514人」；汪小平（2026，頁4–21）記「1236人……僅存514人」；國家圖書館〈莫那魯道〉記「死者共九百餘人、倖存者僅約兩百人」；國立臺灣歷史博物館〈霧社事件始末〉（W-6 線索核對，未另立 anchor）記「644人，男性332人、女性312人」。「514人」為收容後生存數，非死亡數，不得與644／九百餘直接相減或換算。 / 高瑩瑩、汪小平兩文為同行評審論文且官網全文可直核，但網頁版無印刷分段頁碼，故 page 欄標明全文頁範圍；此二篇虽属 A 级全文直核，單頁定位仍待核。 / 本件為第一次霧社事件，與首輪已產出之第二次霧社事件 2 條（顧恒湛 2022、曾榮華／張雯秋 2011）不重複。",
+    "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 再論霧社事件與台灣少數民族的抗日活動：Kao: 514 survivors; Wang: 1,236 initially, 514 surviving; NCL: >900 dead, ~200 survivors; NMTH: 644 dead (332 men, 312 women)",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],
   "evidence": [
     {
@@ -47,6 +54,16 @@
     },
     {
       "anchor": "是役也，霧社馬赫坡等六社男婦老幼死者共九百餘人，其倖存者僅約兩百人，事後被強制遷往川中島（今清流）。"
+    },
+    {
+      "anchor": "此次讨伐，台湾总督府共出动1306名警察，1303名军人和1563名人夫。经过40多天的围剿，莫那·鲁道等人被迫自杀，六社少数民族仅剩下514人，被收容在“保护番收容所”，第一次雾社事件宣告结束。",
+      "citation": "高瑩瑩〈再論霧社事件與台灣少數民族的抗日活動〉，《台灣歷史研究》2022年第2期，頁32–42",
+      "page": "頁32–42（官網全文無分段頁碼）"
+    },
+    {
+      "anchor": "事件之初，参与抗日的六部落民众共有1236人，遭日军40余日“扫荡”，莫那·鲁道等人被迫自尽，雾社六社仅存514人，被安置于所谓“保护蕃收容所”。",
+      "citation": "汪小平〈从殖民压迫到亲善幻象——日本殖民统治台湾时期的罪行与谎言〉，《歷史研究》2026年第5期，頁4–21",
+      "page": "頁4–21（官網全文無分段頁碼）"
     }
   ],
   "publisher": {
@@ -79,5 +96,13 @@
   },
   "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
   "sourceEn": "https://tm.ncl.edu.tw/article?u=016_002_0000294894&lang=chn",
-  "translationType": "machine"
+  "translationType": "machine",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  },
+  "relatedSources": [
+    "http://jds.cass.cn/xscg/xslw/202205/t20220528_5410163.shtml"
+  ]
 }

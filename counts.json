@@ -1,22 +1,36 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-24",
   "authority": "gates.py count",
   "note": "公开面所有条数一律引用本文件；禁止各处手写。改动本文件后必须重跑 gates.py count 对齐 llms.txt 与 index.html。",
   "entities": {
-    "cn": 821,
-    "en": 821,
-    "total": 1642
+    "cn": 836,
+    "en": 836,
+    "total": 1672
   },
   "trust_pages": 4,
-  "files_total": 1646,
-  "scan_scope": 1646,
-  "public_text_zh": "1642 个实体（中英文各 821 条），另有 4 个信任页，共 1646 个文件",
-  "public_text_en": "1642 entities (821 each in Chinese and English), plus 4 trust pages — 1646 files in total",
+  "files_total": 1676,
+  "scan_scope": 1676,
+  "public_text_zh": "1672 个实体（中英文各 836 条），另有 4 个信任页，共 1676 个文件",
+  "public_text_en": "1672 entities (836 each in Chinese and English), plus 4 trust pages — 1676 files in total",
   "reconciliation": {
-    "cn": "cn 821",
-    "en": "en 821",
-    "total": "1642",
-    "llms_entry_lines_target": 821,
-    "landing_page_target": 1642
+    "cn": "cn 836",
+    "en": "en 836",
+    "total": "1672",
+    "llms_entry_lines_target": 836,
+    "landing_page_target": 1672
+  },
+  "taiwan_section": {
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "index": "https://alvinxiao2.github.io/china-source/taiwan/",
+    "cn_profile": "https://alvinxiao2.github.io/china-source/cn/taiwan-profile/",
+    "en_profile": "https://alvinxiao2.github.io/china-source/en/taiwan-profile/",
+    "entities_cn": 27,
+    "entities_en": 27,
+    "entities_total": 54,
+    "distinct_events": 27,
+    "merged_from_entities_cn": 42,
+    "merged_from_entities_en": 42,
+    "rewritten_existing_cn": 12,
+    "rewritten_existing_en": 12
   }
 }

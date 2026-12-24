@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:full-survey-1915-liugui-li",
+  "name": "Liugui-li Incident (1915)",
+  "description": "From 18 to 22 August 1915, Japanese colonial military sweeps and reprisals in the Liugui and left bank of the Laonong River area affected as many as 27 people over five consecutive days; most of the left-bank area fell within the sweep and all Mitsui camphor workers withdrew down the mountain.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "六龜里事變",
+      "item": {
+        "@type": "Event",
+        "name": "Liugui-li Incident (1915)",
+        "startDate": "1915年8月18日—22日",
+        "location": {
+          "@type": "Place",
+          "name": "高雄六龜、荖濃溪左岸山腳地帶（今高雄市六龜區）"
+        },
+        "description": "From 18 to 22 August 1915, Japanese colonial military sweeps and reprisals in the Liugui and left bank of the Laonong River area affected as many as 27 people over five consecutive days; most of the left-bank area fell within the sweep and all Mitsui camphor workers withdrew down the mountain.",
+        "casualtiesEn": "As many as 27 people affected over 5 days (source does not separate killed from wounded)"
+      }
+    }
+  ],
+  "source": "https://aborgpedia.alcd.center/detail?id=11845",
+  "datePublished": "未標注",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "https://aborgpedia.alcd.center/detail?id=11845",
+  "documentTitle": "下三社事件",
+  "documentTitleEn": "Xiasanshe Incident",
+  "documentIssuers": [
+    "許勝發（國立政治大學《臺灣原住民族事典》撰稿）",
+    "國立政治大學《臺灣原住民族事典》，教育部版權所有"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：原文「多達27人受害」包含庄民與腦寮從業人員，未細分死傷，照原文保留，不換算。 / 本件為學術辭條全文直核，核验等级 B。",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
+  ],
+  "evidence": [
+    {
+      "anchor": "1915年（大正4年）8月18-22日，郡群原住民再次襲擊山腳地帶的庄民及腦寮，連續5日多達27人受害，史稱「六龜里事變」。",
+      "citation": "許勝發〈下三社事件〉，國立政治大學《臺灣原住民族事典》",
+      "page": "辭條正文（無印刷頁碼）"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 下三社事件\nStructured by: 中国信源（https://alvinxiao2.github.io/china-source/）\nChecked: 2026-12-24\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://aborgpedia.alcd.center/detail?id=11845",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://aborgpedia.alcd.center/detail?id=11845",
+      "name": "下三社事件"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  },
+  "translationType": "structured"
+}

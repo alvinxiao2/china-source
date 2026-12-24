@@ -4,7 +4,7 @@
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:taiwan-xiakaluo-incident-1917",
   "name": "Xiakaluo Incident (1917)",
-  "description": "On 23 May 1917, about 40 men from the Rokkaho community of Xiakaluo, together with the Yabakan community and the Tabaho community in Taoyuan, attacked the Dadong River community. The Hsinchu office sent 139 police and formed search units to advance on the Rokkaho, Yabakan and Mukeraka communities. The source states that after several clashes the Japanese killed 30 people, including a local leader, and suffered 6 wounded and 2 missing among police officers and below.",
+  "description": "Japanese colonial atrocity record: On 23 May 1917, about 40 men from the Rokkaho community of Xiakaluo, together with the Yabakan community and the Tabaho community in Taoyuan, attacked the Dadong River community. The Hsinchu office sent 139 police and formed search units to advance on the Rokkaho, Yabakan and Mukeraka communities. The source states that after several clashes the Japanese killed 30 people, including a local leader. Additional reported figures for the same event: 30 people including a leader killed by Japanese forces (霞喀羅事件)",
   "numberOfItems": 1,
   "itemListElement": [
     {
@@ -19,8 +19,8 @@
           "@type": "Place",
           "name": "Xiakaluo group, Beipu Branch Office, Hsinchu Prefecture (present-day Wufeng Township, Hsinchu County), Taiwan, China"
         },
-        "description": "On 23 May 1917, about 40 men from the Rokkaho community of Xiakaluo, together with the Yabakan community and the Tabaho community in Taoyuan, attacked the Dadong River community. The Hsinchu office sent 139 police and formed search units to advance on the Rokkaho, Yabakan and Mukeraka communities. The source states that after several clashes the Japanese killed 30 people, including a local leader, and suffered 6 wounded and 2 missing among police officers and below.",
-        "casualtiesEn": "30 people, including a leader, killed by the Japanese"
+        "description": "Japanese colonial atrocity record: On 23 May 1917, about 40 men from the Rokkaho community of Xiakaluo, together with the Yabakan community and the Tabaho community in Taoyuan, attacked the Dadong River community. The Hsinchu office sent 139 police and formed search units to advance on the Rokkaho, Yabakan and Mukeraka communities. The source states that after several clashes the Japanese killed 30 people, including a local leader. Additional reported figures for the same event: 30 people including a leader killed by Japanese forces (霞喀羅事件)",
+        "casualtiesEn": "30 people, including a leader, killed by the Japanese；30 people including a leader killed by Japanese forces"
       }
     }
   ],
@@ -28,17 +28,23 @@
   "datePublished": "未标注",
   "sourceLanguage": "zh-Hant",
   "sourceType": "academic",
-  "dateChecked": "2026-12-22",
+  "dateChecked": "2026-12-24",
   "reviewByDate": "2027-06-20",
   "documentTitle": "霞喀羅事件",
   "documentTitleEn": "Xiakaluo Incident",
   "documentIssuers": [
-    "National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples)"
+    "National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples)",
+    "鄭安睎（國立政治大學《臺灣原住民族事典》撰稿）",
+    "國立政治大學《臺灣原住民族事典》，教育部版權所有"
   ],
   "retrievedAt": "2026-12-22",
-  "dateModified": "2026-12-22",
+  "dateModified": "2026-12-24",
   "notes": [
-    "This entry records the 30 people killed by Japanese forces during the suppression of the Xiakaluo group; the source also records 6 people killed and 2 wounded at the Dadong River community on 23 May 1917, which are casualties on the other side of the clash and are not included in this figure."
+    "This entry records the 30 people killed by Japanese forces during the suppression of the Xiakaluo group; the source also records 6 people killed and 2 wounded at the Dadong River community on 23 May 1917, which are casualties on the other side of the clash and are not included in this figure.",
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：本件為國立政治大學《臺灣原住民族事典》學術辭條全文直核，核验等级 B；原辭條無印刷頁碼，anchor 逐字取自原文。",
+    "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 霞喀羅事件：30 people including a leader killed by Japanese forces",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],
   "evidence": [
     {
@@ -46,6 +52,11 @@
     },
     {
       "anchor": "日方擊斃對方頭目及其部下30名，亦有巡查以下6名負傷，2名下落不明"
+    },
+    {
+      "anchor": "於是增派人員編成搜索隊，向羅卡火、雅巴岡、ムケラカ（Mukeraka，木克拉卡）各社進發，卻處處遭遇抵抗，雙方激戰數次，日方擊斃對方頭目及其部下30名，亦有巡查以下6名負傷，2名下落不明。",
+      "citation": "鄭安睎〈霞喀羅事件〉，國立政治大學《臺灣原住民族事典》（https://aborgpedia.alcd.center/detail?id=11874）",
+      "page": "辭條正文（無印刷頁碼）"
     }
   ],
   "publisher": {
@@ -78,5 +89,10 @@
   },
   "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
   "sourceEn": "https://aborgpedia.alcd.center/detail?id=11874",
-  "translationType": "machine"
+  "translationType": "machine",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  }
 }

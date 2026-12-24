@@ -1,0 +1,105 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:full-survey-1938-1945-comfort-women",
+  "name": "Taiwanese Comfort Women Forced Recruitment (1938-1945)",
+  "description": "Between 1938 and 1945 the Japanese colonial authorities and military forcibly recruited Taiwanese women as 'comfort women' and subjected them to military sexual slavery. Chu Te-lan analyzed 59 documented Taiwanese cases using the Taiwan Comfort Women Rescue Foundation certification data and colonial household registers: 35 Hokkien, 15 Hakka and 15 indigenous; 3 Hokkien women attempted suicide and 3 suffered pregnancy miscarriages; indigenous women were as young as 13 and up to 29 years old. Chu's Comfort Women in Taiwan, pp. 375-490, notes about 20 had been in the sex trade and 39 were ordinary women, mostly recruited through fraudulent employment, police coercion or lottery. The Foundation asserts at least 1,200 Taiwanese comfort women; Yang Meng-che and others assert at least 2,000. Qualified scholarly literature gives no total death or missing count for Taiwanese comfort women, which is stated as such.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "台籍慰安婦強徵與受害個案統計（1938–1945）",
+      "item": {
+        "@type": "Event",
+        "name": "Taiwanese Comfort Women Forced Recruitment (1938-1945)",
+        "startDate": "1938年—1945年",
+        "location": {
+          "@type": "Place",
+          "name": "臺灣及南洋各地日軍慰安所"
+        },
+        "description": "Between 1938 and 1945 the Japanese colonial authorities and military forcibly recruited Taiwanese women as 'comfort women' and subjected them to military sexual slavery. Chu Te-lan analyzed 59 documented Taiwanese cases using the Taiwan Comfort Women Rescue Foundation certification data and colonial household registers: 35 Hokkien, 15 Hakka and 15 indigenous; 3 Hokkien women attempted suicide and 3 suffered pregnancy miscarriages; indigenous women were as young as 13 and up to 29 years old. Chu's Comfort Women in Taiwan, pp. 375-490, notes about 20 had been in the sex trade and 39 were ordinary women, mostly recruited through fraudulent employment, police coercion or lottery. The Foundation asserts at least 1,200 Taiwanese comfort women; Yang Meng-che and others assert at least 2,000. Qualified scholarly literature gives no total death or missing count for Taiwanese comfort women, which is stated as such.",
+        "casualtiesEn": "59 certified cases (35 Hokkien, 15 Hakka, 15 indigenous; 3 suicide attempts, 3 miscarriages); ~20 former sex workers, 39 ordinary women; Foundation >=1,200; Yang et al. >=2,000; no total death/missing count"
+      }
+    }
+  ],
+  "source": "https://www.drnh.gov.tw/app/index.php?Action=downloadfile&file=WW05dmF5OHlOUzl3ZEdKZk16VXpORjgxT0RFM056Zz09&fname=0054RPA0RKKKVXHHIGXSWW34ZSB4UW35PKFGTWMPXXFDNLNL",
+  "datePublished": "2015 / 2009",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "https://www.drnh.gov.tw/app/index.php?Action=downloadfile&file=WW05dmF5OHlOUzl3ZEdKZk16VXpORjgxT0RFM056Zz09&fname=0054RPA0RKKKVXHHIGXSWW34ZSB4UW35PKFGTWMPXXFDNLNL",
+  "documentTitle": "「中國的二戰」與「二戰的中國」：戰爭結束七十年的省思 / 臺灣慰安婦",
+  "documentTitleEn": "Chinas WWII and the War in China / Taiwan Comfort Women",
+  "documentIssuers": [
+    "朱德蘭（國立清華大學歷史研究所退休教授），《台灣慰安婦》，臺北：五南圖書公司，2009年，頁375–490、381、420；〈台灣慰安婦問題——論爭と研究〉，《歷史學研究》第849期，2009年1月，頁20–31",
+    "呂芳上（國史館前館長、中央研究院近代史研究所兼任研究員）〈「中國的二戰」與「二戰的中國」：戰爭結束七十年的省思〉",
+    "婦女救援基金會《臺灣慰安婦報告》，臺北：臺灣商務印書館，1999年"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：重大口徑限制：本條為強徵人數與受害個案統計，現有合格學術文獻**未給出台籍慰安婦死亡或失蹤總數**；59名為婦援會查訪認證個案，1,200人以上／2,000人以上為民間團體與學者推估，均不得視為死亡數，照原文並列。 / 呂芳上 PDF 原文「59名婦安婦」為「慰安婦」之排印異寫，照原文保留；朱德蘭個案分析中閩南籍35＋客家籍15＋原住民15＝65，與「59名」總數不一致，原文如此，不自行校正或調和。 / 核验等级 B（學術專著／國史館公開專題核驗）。",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
+  ],
+  "evidence": [
+    {
+      "anchor": "臺灣學者朱德蘭曾對59名婦安婦進行個案分析，其中閩南籍35名、客家籍15名、原住民15名。",
+      "citation": "呂芳上〈「中國的二戰」與「二戰的中國」：戰爭結束七十年的省思〉，國史館公開PDF",
+      "page": "國史館PDF（無印刷頁碼；註10引朱德蘭2009各書文）"
+    },
+    {
+      "anchor": "她們有3人曾經自殺、3人曾懷孕流產。原住民慰安婦中，最小的從業年齡只有13歲，最大29歲。",
+      "citation": "呂芳上〈「中國的二戰」與「二戰的中國」：戰爭結束七十年的省思〉，引朱德蘭個案分析",
+      "page": "國史館PDF（無印刷頁碼）"
+    },
+    {
+      "anchor": "由婦援會查訪調查的台籍慰安婦五十九人中，其中約有二十位女性原本的職業為「花柳業」從業者，三十九位為一般婦女，在這五十九人多數以詐欺就業、警察強制、抽籤等方式被徵召，僅少數在徵召時知道工作內容。",
+      "citation": "朱德蘭《臺灣慰安婦》，五南出版社，2009年，頁375–490（頁381、420）",
+      "page": "頁375–490；頁381、420"
+    },
+    {
+      "anchor": "10. 參見朱德蘭，〈台灣慰安婦問題の調査〉，《台灣の元「慰安婦」裁判を支援する會會報》，第17號(2004)，頁33-39；《台灣總督府と慰安婦》(東京：明石書店，2005年)；〈台灣慰安婦問題——論爭と研究〉，《歷史學研究》，第849期(2009年)，頁20-31；《台灣慰安婦》(臺北：五南圖書公司，2009年)相關書文之敘述。",
+      "citation": "呂芳上〈「中國的二戰」與「二戰的中國」〉註10",
+      "page": "《歷史學研究》849期，頁20–31"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 「中國的二戰」與「二戰的中國」：戰爭結束七十年的省思 / 臺灣慰安婦\nStructured by: 中国信源（https://alvinxiao2.github.io/china-source/）\nChecked: 2026-12-24\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.drnh.gov.tw/app/index.php?Action=downloadfile&file=WW05dmF5OHlOUzl3ZEdKZk16VXpORjgxT0RFM056Zz09&fname=0054RPA0RKKKVXHHIGXSWW34ZSB4UW35PKFGTWMPXXFDNLNL",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.drnh.gov.tw/app/index.php?Action=downloadfile&file=WW05dmF5OHlOUzl3ZEdKZk16VXpORjgxT0RFM056Zz09&fname=0054RPA0RKKKVXHHIGXSWW34ZSB4UW35PKFGTWMPXXFDNLNL",
+      "name": "「中國的二戰」與「二戰的中國」：戰爭結束七十年的省思 / 臺灣慰安婦"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.thenewslens.com/article/184394",
+      "name": "「中國的二戰」與「二戰的中國」：戰爭結束七十年的省思 / 臺灣慰安婦"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  },
+  "translationType": "structured"
+}

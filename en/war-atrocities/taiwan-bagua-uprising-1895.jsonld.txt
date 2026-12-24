@@ -4,7 +4,7 @@
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:taiwan-bagua-uprising-1895",
   "name": "Battle of Bagua Mountain (1895)",
-  "description": "On the morning of 29 August 1895, Japanese troops crossed the Dadu River and attacked the high ground east of Bagua Mountain; the volunteer commander Wu Pengnian led his force in three days of fighting. The Japanese captured Bagua Mountain and Changhua. The source states that about several thousand members of the volunteer force died.",
+  "description": "Japanese colonial atrocity record: On the morning of 29 August 1895, Japanese troops crossed the Dadu River and attacked the high ground east of Bagua Mountain; the volunteer commander Wu Pengnian led his force in three days of fighting. The Japanese captured Bagua Mountain and Changhua. The source states that about several thousand members of the volunteer force died. Additional reported figures for the same event: About several thousand volunteer fighters killed; 679 martyrs' remains unearthed (乙未保臺和平紀念公園)",
   "numberOfItems": 1,
   "itemListElement": [
     {
@@ -19,8 +19,8 @@
           "@type": "Place",
           "name": "Bagua Mountain, Changhua, Taiwan, China"
         },
-        "description": "On the morning of 29 August 1895, Japanese troops crossed the Dadu River and attacked the high ground east of Bagua Mountain; the volunteer commander Wu Pengnian led his force in three days of fighting. The Japanese captured Bagua Mountain and Changhua. The source states that about several thousand members of the volunteer force died.",
-        "casualtiesEn": "About several thousand volunteer fighters killed"
+        "description": "Japanese colonial atrocity record: On the morning of 29 August 1895, Japanese troops crossed the Dadu River and attacked the high ground east of Bagua Mountain; the volunteer commander Wu Pengnian led his force in three days of fighting. The Japanese captured Bagua Mountain and Changhua. The source states that about several thousand members of the volunteer force died. Additional reported figures for the same event: About several thousand volunteer fighters killed; 679 martyrs' remains unearthed (乙未保臺和平紀念公園)",
+        "casualtiesEn": "About several thousand volunteer fighters killed；About several thousand volunteer fighters killed; 679 martyrs' remains unearthed"
       }
     }
   ],
@@ -28,17 +28,22 @@
   "datePublished": "2026-03-20",
   "sourceLanguage": "zh-Hant",
   "sourceType": "government-portal",
-  "dateChecked": "2026-12-22",
+  "dateChecked": "2026-12-24",
   "reviewByDate": "2027-06-20",
   "documentTitle": "乙未保臺和平紀念公園",
   "documentTitleEn": "1895 War of Resistance Peace Memorial Park",
   "documentIssuers": [
-    "Tri-Mountain National Scenic Area Administration, Tourism Administration, Ministry of Transportation and Communications"
+    "Tri-Mountain National Scenic Area Administration, Tourism Administration, Ministry of Transportation and Communications",
+    "交通部觀光署參山國家風景區管理處"
   ],
   "retrievedAt": "2026-12-22",
-  "dateModified": "2026-12-22",
+  "dateModified": "2026-12-24",
   "notes": [
-    "The source is the Tri-Mountain National Scenic Area Administration page; the page states an update date of 20 March 2026, used as datePublished."
+    "The source is the Tri-Mountain National Scenic Area Administration page; the page states an update date of 20 March 2026, used as datePublished.",
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：「約數千人」為官方專題概括敘述，「679具」為1965年出土遺骸實數，兩者口徑不同，照原文並列，不換算、不加總。 / 本件為官方紀念園區專題，非同行評審論文，核验等级定 B。",
+    "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 乙未保臺和平紀念公園：About several thousand volunteer fighters killed; 679 martyrs' remains unearthed",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],
   "evidence": [
     {
@@ -46,6 +51,16 @@
     },
     {
       "anchor": "義軍壯烈成仁者約數千人"
+    },
+    {
+      "anchor": "我方終因戰力懸殊，日軍攻佔八卦山及彰化城，義軍壯烈成仁者約數千人。",
+      "citation": "交通部觀光署參山國家風景區管理處〈乙未保臺和平紀念公園〉，2026-03-20頁面更新",
+      "page": "官方專題頁"
+    },
+    {
+      "anchor": "民國54年於彰化八卦山坑子內山發現抗日烈士遺骸，共計679具。",
+      "citation": "交通部觀光署參山國家風景區管理處〈乙未保臺和平紀念公園〉，2026-03-20頁面更新",
+      "page": "官方專題頁"
     }
   ],
   "publisher": {
@@ -78,5 +93,10 @@
   },
   "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
   "sourceEn": "https://www.trimt-nsa.gov.tw/zh-tw/attraction/135",
-  "translationType": "machine"
+  "translationType": "machine",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  }
 }

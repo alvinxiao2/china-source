@@ -3,9 +3,9 @@
   "@type": "ItemList",
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:taiwan-massacres-list",
-  "name": "Massacres in Taiwan under Japanese Colonial Rule (Partial List)",
-  "description": "Massacres in Taiwan under Japanese colonial rule listed in the article \"Complete Record of Atrocities of the Japanese Invading Army (XI): Taiwan\" on the War of Resistance memorial website, recorded case by case under the article's subheadings: 2 items, each with date, place, death toll and the original account. The article is a reposted survey and its cases are illustrative, not a complete count of deaths in Taiwan under Japanese rule.",
-  "numberOfItems": 2,
+  "name": "Yunlin Massacre (1896)",
+  "description": "Japanese colonial atrocity record: Between 19 and 23 June 1896, Japanese military and police forces carried out indiscriminate killings and village burnings across 56 villages including Douliu in Yunlin. Additional reported figures for the same event: 56 villages, 4,947 households; Liu Chih-wan's estimate: >30,000 innocent Taiwanese massacred; Japanese records give no death count (日本人屠殺了多少無辜的台灣人？(三))",
+  "numberOfItems": 1,
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -13,30 +13,14 @@
       "name": "Yunlin Massacre",
       "item": {
         "@type": "Event",
-        "name": "Yunlin Massacre",
+        "name": "Yunlin Massacre (1896)",
         "startDate": "1896年6月19日-23日",
         "location": {
           "@type": "Place",
           "name": "Douliu town and more than 70 villages, Yunlin County, Taiwan"
         },
-        "description": "In June 1896 people in central-southern Taiwan rose against Japanese rule under Ke Tie, based at Dapingding southeast of Douliu in Yunlin. On 13 June Ke Tie's men raided a Japanese-run hotel in Douliu; the next day a Japanese detachment attacking Dapingding was ambushed. Returning to Douliu, the Japanese carried out a five-day massacre from 19 to 23 June in the town and more than 70 nearby villages, killing people and burning houses; more than thirty thousand civilians were killed and more than 4300 houses burned to ashes.",
-        "casualtiesEn": "无辜居民被杀害者达3万以上，4300多户房屋被烧成灰烬"
-      }
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Japanese Three-Stage Punitive Massacres",
-      "item": {
-        "@type": "Event",
-        "name": "Japanese Three-Stage Punitive Massacres",
-        "startDate": "1898年11月12日-12月27日",
-        "location": {
-          "@type": "Place",
-          "name": "Yunlin, Tamsui River and Kaohsiung areas, Taiwan"
-        },
-        "description": "From November to December 1898 Japanese Governor-General Kodama Gentaro mounted three punitive campaigns against anti-Japanese fighters: the first against Yunlin from 12 to 23 November, the second against the Tamsui River area from 27 November to 14 December, and the third against Kaohsiung from 20 to 27 December. According to Japanese figures 2053 Taiwanese were killed and countless wounded, 2783 households lost all their houses and 3030 more were partly burned; the massacre at Agongdian (Gangshan) in the third campaign was exposed by British and Spanish missionaries in the Hong Kong Daily Press.",
-        "casualtiesEn": "台湾人民被杀害者达2053人，伤者不计其数；房屋全毁2783户、半毁3030户"
+        "description": "Japanese colonial atrocity record: Between 19 and 23 June 1896, Japanese military and police forces carried out indiscriminate killings and village burnings across 56 villages including Douliu in Yunlin. Additional reported figures for the same event: 56 villages, 4,947 households; Liu Chih-wan's estimate: >30,000 innocent Taiwanese massacred; Japanese records give no death count (日本人屠殺了多少無辜的台灣人？(三))",
+        "casualtiesEn": "无辜居民被杀害者达3万以上，4300多户房屋被烧成灰烬；56 villages, 4,947 households; Liu Chih-wan's estimate: >30,000 innocent Taiwanese massacred; Japanese records give no death count"
       }
     }
   ],
@@ -44,27 +28,44 @@
   "datePublished": "2017-02-13",
   "sourceLanguage": "zh-Hans",
   "sourceType": "media",
-  "dateChecked": "2026-11-07",
+  "dateChecked": "2026-12-24",
   "reviewByDate": "2027-05-06",
   "sourceEn": "https://m.krzzjn.com/show-608-45383.html",
   "documentTitle": "侵华日军暴行总实录（十一）——台湾",
   "documentTitleEn": "Complete Record of Atrocities of the Japanese Invading Army (XI): Taiwan",
   "documentIssuers": [
-    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)"
+    "Memorial Website of the War of Resistance Against Japanese Aggression (Changsha Research Society of War of Resistance Culture)",
+    "尹章義（臺灣歷史學者）",
+    "《歷史月刊》第226期〈日本人屠殺了多少無辜的台灣人？(三)〉；引今村平藏《蠻煙瘴雨日記》與臺灣總督府檔案"
   ],
   "retrievedAt": "2026-11-07",
-  "dateModified": "2026-11-07",
+  "dateModified": "2026-12-24",
   "notes": [
-    "Entries follow the source's subheadings, 2 in total. Both occurred in 1896-1898, in the early period of Japanese colonial rule, outside the 1931-1945 war; their years are kept as the source gives them.",
     "Figures follow the source: the Yunlin case says \"more than 30,000 civilians killed\" and the three-stage campaign says \"2,053 killed\"; the two are different in scope and are neither merged nor converted.",
-    "Scope is Taiwan and only the 2 cases in this article. The source is a reposted survey (sourceType=media), not an official archive."
+    "Scope is Taiwan and only the 2 cases in this article. The source is a reposted survey (sourceType=media), not an official archive.",
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：同一事件不同口徑並列，不裁決、不平均、不混編：線上基線《侵華日軍暴行總錄（十一）——台灣》記「3萬以上、4300多戶」；劉枝萬推估「三萬餘眾」；劉宗智（高雄應用科技大學助理教授）2015年座談記「焚燬56個村莊4947處房屋，殺害約6000人」；高野孟矩意見書（國史館臺灣文獻館PDF，502受阻）記「殺害不知良匪的三百餘人」；國史館臺灣文獻館《臺灣總督府第一件高等官懲戒撤職紀錄》記4,947戶、「人數根本不知有多少」。 / 本件 anchor 為《歷史月刊》電子報逐字轉錄，印刷卷期為第226期，電子報無逐頁分頁，故 page 欄如實標明。 / 與線上既有 war-atrocities/taiwan-massacres-list 之「雲林大屠殺」為同一事件家族，本件僅補不同學術與檔案口徑，不覆蓋已核驗條目。",
+    "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 日本人屠殺了多少無辜的台灣人？(三)：56 villages, 4,947 households; Liu Chih-wan's estimate: >30,000 innocent Taiwanese massacred; Japanese records give no death count",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],
   "evidence": [
     {
       "anchor": "无辜居民被杀害者达三万以上，4300多户房屋被烧成灰烬"
     },
     {
-      "anchor": "台湾人民被杀害者达2053人，伤者不计其数"
+      "anchor": "今村又記：「調查管內之被焚房屋，實56村4947戶之驚人數目，可見當時慘殺焚屋，何等殘酷。」",
+      "citation": "尹章義〈日本人屠殺了多少無辜的台灣人?(三)〉，《歷史月刊》第226期，引今村平藏《蠻煙瘴雨日記》",
+      "page": "《歷史月刊》226期（電子報分篇，無獨立印刷頁碼）"
+    },
+    {
+      "anchor": "日人並未記載殺戮人數，近人劉枝萬推估，「無辜台民被屠者三萬餘眾」。",
+      "citation": "尹章義〈日本人屠殺了多少無辜的台灣人?(三)〉，《歷史月刊》第226期",
+      "page": "《歷史月刊》226期（電子報分篇，無獨立印刷頁碼）"
+    },
+    {
+      "anchor": "《警察沿革誌》以「大焚蕩」為題記錄此事件，對於第二次大焚蕩到底殺了多少人、燒了多少房子，並無計數。（頁432）",
+      "citation": "尹章義〈日本人屠殺了多少無辜的台灣人?(三)〉，《歷史月刊》第226期，引《警察沿革誌》頁432",
+      "page": "《警察沿革誌》頁432（轉引）"
     }
   ],
   "publisher": {
@@ -95,5 +96,13 @@
     "name": "中国信源",
     "url": "https://alvinxiao2.github.io/china-source/"
   },
-  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source"
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  },
+  "relatedSources": [
+    "http://paper.udn.com/udnpaper/PII0002/110640/web"
+  ]
 }

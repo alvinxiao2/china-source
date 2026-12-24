@@ -3,8 +3,8 @@
   "@type": "ItemList",
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:taiwan-neishuikeng-incident-1907",
-  "name": "Japanese Police Attack on the Neishuikeng Community (1907)",
-  "description": "In June 1907, Japanese police organized a force of 763 officials and policemen plus more than one hundred local indigenous recruits into four units and attacked the Paiwan community of Shuikeng in Fangliao, Hengchun. On 16-17 June they surrounded the community, burned houses and killed or wounded 11 residents; one Japanese policeman was killed and 9 were wounded.",
+  "name": "Neishuikeng Community Incident (1907)",
+  "description": "Japanese colonial atrocity record: In June 1907, Japanese police organized a force of 763 officials and policemen plus more than one hundred local indigenous recruits into four units and attacked the Paiwan community of Shuikeng in Fangliao, Hengchun. On 16-17 June they surrounded the community, burned houses and killed or wounded 11 residents; Additional reported figures for the same event: 11 community members killed or wounded; houses burned (恆春內水坑社事件)",
   "numberOfItems": 1,
   "itemListElement": [
     {
@@ -13,14 +13,14 @@
       "name": "Japanese Police Attack on the Neishuikeng Community (1907)",
       "item": {
         "@type": "Event",
-        "name": "Japanese Police Attack on the Neishuikeng Community (1907)",
+        "name": "Neishuikeng Community Incident (1907)",
         "startDate": "1907年6月16日-17日",
         "location": {
           "@type": "Place",
           "name": "Shuikeng community, Fangliao Branch Office, Hengchun Prefecture (present-day Pingtung County), Taiwan, China"
         },
-        "description": "In June 1907, Japanese police organized a force of 763 officials and policemen plus more than one hundred local indigenous recruits into four units and attacked the Paiwan community of Shuikeng in Fangliao, Hengchun. On 16-17 June they surrounded the community, burned houses and killed or wounded 11 residents; one Japanese policeman was killed and 9 were wounded.",
-        "casualtiesEn": "11 community members killed or wounded"
+        "description": "Japanese colonial atrocity record: In June 1907, Japanese police organized a force of 763 officials and policemen plus more than one hundred local indigenous recruits into four units and attacked the Paiwan community of Shuikeng in Fangliao, Hengchun. On 16-17 June they surrounded the community, burned houses and killed or wounded 11 residents; Additional reported figures for the same event: 11 community members killed or wounded; houses burned (恆春內水坑社事件)",
+        "casualtiesEn": "11 community members killed or wounded；11 community members killed or wounded; houses burned"
       }
     }
   ],
@@ -28,17 +28,23 @@
   "datePublished": "未标注",
   "sourceLanguage": "zh-Hant",
   "sourceType": "academic",
-  "dateChecked": "2026-12-22",
+  "dateChecked": "2026-12-24",
   "reviewByDate": "2027-06-20",
   "documentTitle": "恆春內水坑社事件",
   "documentTitleEn": "Hengchun Neishuikeng Community Incident",
   "documentIssuers": [
-    "National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples)"
+    "National Chengchi University (Encyclopedia of Taiwan Indigenous Peoples)",
+    "許勝發（國立政治大學《臺灣原住民族事典》撰稿）",
+    "國立政治大學《臺灣原住民族事典》，教育部版權所有"
   ],
   "retrievedAt": "2026-12-22",
-  "dateModified": "2026-12-22",
+  "dateModified": "2026-12-24",
   "notes": [
-    "This entry records the Japanese police attack on the Paiwan Shuikeng community and the forced relocation that followed; figures follow the source verbatim."
+    "This entry records the Japanese police attack on the Paiwan Shuikeng community and the forced relocation that followed; figures follow the source verbatim.",
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：本件為國立政治大學《臺灣原住民族事典》學術辭條全文直核，核验等级 B；原辭條無印刷頁碼，anchor 逐字取自原文。 / 口徑照原文「殺傷」「餓死及戰死」等表述保留，不換算為純死亡數。",
+    "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 恆春內水坑社事件：11 community members killed or wounded; houses burned",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],
   "evidence": [
     {
@@ -78,5 +84,10 @@
   },
   "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
   "sourceEn": "https://aborgpedia.alcd.center/detail?id=11843",
-  "translationType": "machine"
+  "translationType": "machine",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  }
 }

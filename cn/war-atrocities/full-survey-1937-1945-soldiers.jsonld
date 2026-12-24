@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:full-survey-1937-1945-soldiers",
+  "name": "战时强征台籍军人、军属与军夫之战死病死及失踪统计",
+  "description": "1937年至1945年日本殖民当局战时强征台湾人充任军人、军属与军夫，送往中国大陆、日本及南太平洋战场，造成大量战死、病死与失踪。日本厚生省统计征用台湾人共207,183人（军人80,433名、军属126,750人），确定战死至少30,306人，尚未计入失踪约15,000人；台北红十字会《旧日本军在籍台湾出身死殁者名簿》十四卷共列30,023名（陆军确定者15,575名、海军确定者8,666名、未能确认军种5,782名）。傅琪贻另记赴战80,433人、军属与军夫127,650人、合计208,083人，其中战死及病死30,304人，靖国神社自台籍三万战殁者中挑选27,800人合祀。此为日本战时强征政策下台湾民众的惨重生命损失。",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "戰時強徵台籍軍人、軍屬與軍夫之戰死病死及失蹤統計",
+      "item": {
+        "@type": "Event",
+        "name": "战时强征台籍军人、军属与军夫之战死病死及失踪统计",
+        "startDate": "1937年—1945年8月15日",
+        "location": {
+          "@type": "Place",
+          "name": "中國大陸、日本本土、南太平洋戰場及臺灣島內"
+        },
+        "description": "1937年至1945年日本殖民当局战时强征台湾人充任军人、军属与军夫，送往中国大陆、日本及南太平洋战场，造成大量战死、病死与失踪。日本厚生省统计征用台湾人共207,183人（军人80,433名、军属126,750人），确定战死至少30,306人，尚未计入失踪约15,000人；台北红十字会《旧日本军在籍台湾出身死殁者名簿》十四卷共列30,023名（陆军确定者15,575名、海军确定者8,666名、未能确认军种5,782名）。傅琪贻另记赴战80,433人、军属与军夫127,650人、合计208,083人，其中战死及病死30,304人，靖国神社自台籍三万战殁者中挑选27,800人合祀。此为日本战时强征政策下台湾民众的惨重生命损失。",
+        "casualties": "厚生省：征用207,183人，确定战死至少30,306人，失踪约15,000人；红十字会名簿30,023名；傅琪贻：208,083人，战死及病死30,304人，靖国神社合祀27,800人"
+      }
+    }
+  ],
+  "source": "https://www.mh.sinica.edu.tw/UcEvent00_Detail.aspx?eventID=1734&lang=enUS&tableName=Event",
+  "datePublished": "2021-10-21 / 2004",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "https://www.mh.sinica.edu.tw/UcEvent00_Detail.aspx?eventID=1734&lang=enUS&tableName=Event",
+  "documentTitle": "The life and death of Taiwanese former Japanese military servicemen / 靖國神社與台灣高砂義勇隊",
+  "documentTitleEn": "The Life and Death of Taiwanese Former Japanese Military Servicemen / Yasukuni Shrine and the Takasago Volunteers",
+  "documentIssuers": [
+    "Prof. Shiu Wen-tang（中央研究院近代史研究所副研究員），2021年10月21日學術演講〈The life and death of Taiwanese former Japanese military servicemen〉摘要，引日本厚生省、留守業務部1953年1月31日調查、臺北紅十字會名簿",
+    "傅琪貽（藤井志津枝，國立政治大學日文系教授）〈靖國神社與台灣高砂義勇隊〉"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "同一統計不同口徑並列，不裁決、不平均、不混編：",
+    "（1）日本厚生省（中研院近史所2021講座引）：總徵用207,183人（軍人80,433＋軍屬126,750），確定戰死至少30,306人，失蹤約15,000人未計；",
+    "（2）臺北紅十字會《舊日本軍在籍臺灣出身死歿者名簿》十四卷：30,023名；留守業務部1953-01-31調查：終戰時臺籍軍人62,252名、軍屬64,244名，共133,524人；",
+    "（3）傅琪貽（政大日文系教授）：合計208,083人，戰死及病死30,304人，靖國神社合祀27,800人；",
+    "（4）其他公開轉述口徑：207,083人／30,000餘人（中新網轉日本戰後統計）；「死亡與失蹤者五萬多人」（蘭陽博物館專文轉述）。",
+    "「確定戰死」「戰死及病死」「名簿列載」「合祀」性質各異，嚴禁取平均或相加。",
+    "本條為1937–1945年全期強徵動員統計，非單一日期事件；核验等级 B。",
+    "本条目聚焦日军及日本殖民当局对台湾民众、义军、原住民与强征人员实施的暴行与迫害，不采录日方战损数字；论文与档案原句、卷期及页码见 evidence，照原文保留可核验。",
+    "结构化整理而非官方发布；以论文与档案原文为准。所有数字口径照录原出处，不估算、不取平均、不混编。"
+  ],
+  "evidence": [
+    {
+      "anchor": "據日本厚生省統計資料，戰時徵用的台灣人共207,183人，其中軍人有80,433名(陸軍軍人65752名，海軍軍人14681名)、軍屬126,750人(陸軍軍屬67772名，海軍軍屬58978人)，其中有92,000多人在台留用，23,000人派往中國，1萬多人派往日本，6萬多人派往南太平洋，而確定戰死的軍人、軍屬至少計有30,306人，尚未計算失蹤之約15000人數。",
+      "citation": "中央研究院近代史研究所，Prof. Shiu Wen-tang 學術演講摘要，2021-10-21（引日本厚生省統計）",
+      "page": "演講摘要（無印刷頁碼）"
+    },
+    {
+      "anchor": "在台北的紅十字會之《舊日本軍在籍台灣出身死歿者名簿》十四卷中總共列載有30023名犧牲者，其中陸軍確定者15575名，海軍確定者8666名，另有5782名未能逐一確認軍種分類。",
+      "citation": "中央研究院近代史研究所，Prof. Shiu Wen-tang 學術演講摘要，2021-10-21（引臺北紅十字會名簿十四卷）",
+      "page": "演講摘要（無印刷頁碼）"
+    },
+    {
+      "anchor": "日本殖民地台灣人民被驅趕赴戰者計 80,433 人,軍屬與軍夫共計 127,650 人,合計 208,083 人,其中戰死及病死者 30,304 人。",
+      "citation": "傅琪貽〈靖國神社與台灣高砂義勇隊〉，一、(六)讓高砂義勇隊迷糊的「終戰」",
+      "page": "PDF 章節（無印刷頁碼）"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：The life and death of Taiwanese former Japanese military servicemen / 靖國神社與台灣高砂義勇隊\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-12-24\n非官方整理，以原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://www.mh.sinica.edu.tw/UcEvent00_Detail.aspx?eventID=1734&lang=enUS&tableName=Event",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://www.mh.sinica.edu.tw/UcEvent00_Detail.aspx?eventID=1734&lang=enUS&tableName=Event",
+      "name": "The life and death of Taiwanese former Japanese military servicemen / 靖國神社與台灣高砂義勇隊"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://core.ac.uk/download/41346952.pdf",
+      "name": "The life and death of Taiwanese former Japanese military servicemen / 靖國神社與台灣高砂義勇隊"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  }
+}

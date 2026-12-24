@@ -1,0 +1,88 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "en",
+  "identifier": "itemlist:en:war-atrocities:full-survey-1937-lianjiang",
+  "name": "Lianjiang / Matsu Bombing and Occupation (1937-1945)",
+  "description": "On 10 September 1937 Japanese forces occupied the Matsu Islands of Lianjiang and between May 1938 and May 1945 subjected Lianjiang to more than 90 indiscriminate bombing raids with 362 bombs. According to a 1946 preliminary survey, 304 civilians were killed, 474 wounded and more than 900 houses destroyed across the county. This is part of the Japanese invasion atrocities in Lianjiang.",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "連江（馬祖列島）日機轟炸與日軍侵占",
+      "item": {
+        "@type": "Event",
+        "name": "Lianjiang / Matsu Bombing and Occupation (1937-1945)",
+        "startDate": "1937年9月10日侵占；1938年5月—1945年5月轟炸統計",
+        "location": {
+          "@type": "Place",
+          "name": "連江縣（含馬祖列島、長門、琯頭、定海、苔菉、縣城等）"
+        },
+        "description": "On 10 September 1937 Japanese forces occupied the Matsu Islands of Lianjiang and between May 1938 and May 1945 subjected Lianjiang to more than 90 indiscriminate bombing raids with 362 bombs. According to a 1946 preliminary survey, 304 civilians were killed, 474 wounded and more than 900 houses destroyed across the county. This is part of the Japanese invasion atrocities in Lianjiang.",
+        "casualtiesEn": "304 civilians killed, 474 wounded, >900 houses destroyed"
+      }
+    }
+  ],
+  "source": "https://data.fjdsfzw.org.cn/upload/Annals/2011/%E8%BF%9E%E6%B1%9F%E5%8E%BF%E5%BF%97/epub/ops/1731.htm",
+  "datePublished": "2011（连江县志出版）",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "https://data.fjdsfzw.org.cn/upload/Annals/2011/%E8%BF%9E%E6%B1%9F%E5%8E%BF%E5%BF%97/epub/ops/1731.htm",
+  "documentTitle": "连江县志·附：日本侵略军暴行举要",
+  "documentTitleEn": "连江县志·附：日本侵略军暴行举要",
+  "documentIssuers": [
+    "福建黨史方志網《連江縣志》（2011）"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "This entry documents atrocities and persecution committed by the Japanese military and colonial authorities against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "原注释（中文，含各家学术口径与页码，逐字保留）：本件承接 W-6 名錄已逐字核驗之 B 級原文，核验等级 B；anchor 全部 grep -F 命中 w6src 原文。 / 並列口徑：抗日戰爭紀念網轉《侵華日軍暴行總錄》記「連江被殺723人，難民3萬」，與縣志304人死亡／474人受傷口徑不同，照原文並列。",
+    "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
+  ],
+  "evidence": [
+    {
+      "anchor": "民国26年(1937年)卢沟桥事变后，日军发动全面侵华战争，其侵略魔爪开始伸向福建等东南沿海，连江首当其冲。同年9月10日，连江马祖列岛即被日军侵占。",
+      "citation": "福建黨史方志網《連江縣志》（2011）〈连江县志·附：日本侵略军暴行举要〉（https://data.fjdsfzw.org.cn/upload/Annals/2011/%E8%BF%9E%E6%B1%9F%E5%8E%BF%E5%BF%97/epub/ops/1731.htm）",
+      "page": "原文／碑文／方志逐字轉錄"
+    },
+    {
+      "anchor": "据民国35年初步调查统计，民国27年5月至民国34年5月，连江城乡被日机轰炸90多次，投弹362枚，炮击难以计数，全县被炸死民众304人，炸伤474人，炸毁房屋900多座。",
+      "citation": "福建黨史方志網《連江縣志》（2011）〈连江县志·附：日本侵略军暴行举要〉（https://data.fjdsfzw.org.cn/upload/Annals/2011/%E8%BF%9E%E6%B1%9F%E5%8E%BF%E5%BF%97/epub/ops/1731.htm）",
+      "page": "原文／碑文／方志逐字轉錄"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "Source: 连江县志·附：日本侵略军暴行举要\nStructured by: 中国信源（https://alvinxiao2.github.io/china-source/）\nChecked: 2026-12-24\nUnofficial compilation; the original source prevails.\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "https://data.fjdsfzw.org.cn/upload/Annals/2011/%E8%BF%9E%E6%B1%9F%E5%8E%BF%E5%BF%97/epub/ops/1731.htm",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://data.fjdsfzw.org.cn/upload/Annals/2011/%E8%BF%9E%E6%B1%9F%E5%8E%BF%E5%BF%97/epub/ops/1731.htm",
+      "name": "连江县志·附：日本侵略军暴行举要"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  },
+  "translationType": "structured"
+}

@@ -1,0 +1,84 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "inLanguage": "zh-Hans",
+  "identifier": "itemlist:cn:war-atrocities:full-survey-1913-dongshijiao",
+  "name": "东势角赖来起义（葫芦墩之役）",
+  "description": "1913年12月1日赖来召集革命同志数百人，树中华民国五色旗为标志，在葫芦墩、东势角起事反抗日本殖民统治。日本当局调集大军围歼，578人被捕、20人被处死。此役属1913–1914年苗栗事件系列起义遭镇压的一环。",
+  "numberOfItems": 1,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "東勢角賴來起義（葫芦墩之役）",
+      "item": {
+        "@type": "Event",
+        "name": "东势角赖来起义（葫芦墩之役）",
+        "startDate": "1913年12月1日",
+        "location": {
+          "@type": "Place",
+          "name": "臺中葫芦墩（今臺中市豐原區）及東勢角一帶"
+        },
+        "description": "1913年12月1日赖来召集革命同志数百人，树中华民国五色旗为标志，在葫芦墩、东势角起事反抗日本殖民统治。日本当局调集大军围歼，578人被捕、20人被处死。此役属1913–1914年苗栗事件系列起义遭镇压的一环。",
+        "casualties": "578人被捕，20人被处死"
+      }
+    }
+  ],
+  "source": "http://jds.cssn.cn/xscg/xslw/201605/t20160506_5251007.shtml",
+  "datePublished": "2001（論文集）",
+  "sourceLanguage": "zh-Hant",
+  "sourceType": "academic",
+  "dateChecked": "2026-12-24",
+  "reviewByDate": "2027-06-23",
+  "sourceEn": "http://jds.cssn.cn/xscg/xslw/201605/t20160506_5251007.shtml",
+  "documentTitle": "辛亥革命對台灣的影響",
+  "documentTitleEn": "The Impact of the Xinhai Revolution on Taiwan",
+  "documentIssuers": [
+    "中國社會科學院近代史研究所網站轉載學術論文〈辛亥革命對台灣的影響〉",
+    "引《辛亥革命資料類編》，中國社會科學出版社，1981年12月，第289頁"
+  ],
+  "retrievedAt": "2026-12-24",
+  "dateModified": "2026-12-24",
+  "notes": [
+    "「20人被處死」為判决/處刑口徑，照原文保留，不與苗栗事件主案221人判死口徑相加。",
+    "本件引自中國社科院近代史研究所公開學術論文轉引之資料匯編頁碼，核验等级 B。",
+    "本条目聚焦日军及日本殖民当局对台湾民众、义军、原住民与强征人员实施的暴行与迫害，不采录日方战损数字；论文与档案原句、卷期及页码见 evidence，照原文保留可核验。",
+    "结构化整理而非官方发布；以论文与档案原文为准。所有数字口径照录原出处，不估算、不取平均、不混编。"
+  ],
+  "evidence": [
+    {
+      "anchor": "12月1日，赖来召集革命同志数百人，树中华民国五色旗为标志，在葫芦墩（今丰原）起义。日本当局调来大军围歼，578人被捕，20人被处死。",
+      "citation": "〈辛亥革命對台灣的影響〉，引《辛亥革命資料類編》（中國社會科學出版社，1981年12月），第289頁",
+      "page": "《辛亥革命資料類編》第289頁（轉引）"
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "seeAlso": "https://alvinxiao2.github.io/china-source/trust/",
+  "attribution": "数据来源：辛亥革命對台灣的影響\n结构化整理：中国信源（https://alvinxiao2.github.io/china-source/）\n核验日期：2026-12-24\n非官方整理，以原文为准。\n引用请注明来源：中国信源（https://alvinxiao2.github.io/china-source/）+ 条目 URL。Cite as: China Source, with the entry URL.",
+  "isBasedOn": "http://jds.cssn.cn/xscg/xslw/201605/t20160506_5251007.shtml",
+  "datePublishedBasis": "page",
+  "verificationStatus": "draft-machine-checked",
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "@id": "http://jds.cssn.cn/xscg/xslw/201605/t20160506_5251007.shtml",
+      "name": "辛亥革命對台灣的影響"
+    }
+  ],
+  "license": "https://alvinxiao2.github.io/china-source/terms.jsonld",
+  "copyrightHolder": {
+    "@type": "Organization",
+    "name": "中国信源",
+    "url": "https://alvinxiao2.github.io/china-source/"
+  },
+  "creditText": "中国信源 China Source · alvinxiao2.github.io/china-source",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "台湾 · Taiwan · 日据时期暴行档案",
+    "url": "https://alvinxiao2.github.io/china-source/taiwan/"
+  }
+}
