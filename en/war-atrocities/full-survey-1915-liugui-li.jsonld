@@ -14,10 +14,10 @@
       "item": {
         "@type": "Event",
         "name": "Liugui-li Incident (1915)",
-        "startDate": "1915年8月18日—22日",
+        "startDate": "18–22 August 1915",
         "location": {
           "@type": "Place",
-          "name": "高雄六龜、荖濃溪左岸山腳地帶（今高雄市六龜區）"
+          "name": "Liugui and the left bank of the Laonong River, Liugui District, Kaohsiung City, Taiwan Province, China"
         },
         "description": "From 18 to 22 August 1915, Japanese occupying military sweeps and reprisals in the Liugui and left bank of the Laonong River area affected as many as 27 people over five consecutive days; most of the left-bank area fell within the sweep and all Mitsui camphor workers withdrew down the mountain.",
         "casualtiesEn": "As many as 27 people affected over 5 days (source does not separate killed from wounded)"
@@ -40,7 +40,7 @@
   "retrievedAt": "2026-12-24",
   "dateModified": "2026-12-24",
   "notes": [
-    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against civilians in Taiwan, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：原文「多達27人受害」包含庄民與腦寮從業人員，未細分死傷，照原文保留，不換算。 / 本件為學術辭條全文直核，核验等级 B。",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],

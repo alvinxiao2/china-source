@@ -3,23 +3,23 @@
   "@type": "ItemList",
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:full-survey-1938-1945-comfort-women",
-  "name": "Taiwanese Comfort Women Forced Recruitment (1938-1945)",
-  "description": "Between 1938 and 1945 the Japanese occupying forces and military forcibly recruited Taiwanese women as 'comfort women' and subjected them to military sexual slavery. Chu Te-lan analyzed 59 documented Taiwanese cases using the Taiwan Comfort Women Rescue Foundation certification data and Japanese occupation-era household registers: 35 Hokkien, 15 Hakka and 15 indigenous; 3 Hokkien women attempted suicide and 3 suffered pregnancy miscarriages; indigenous women were as young as 13 and up to 29 years old. Chu's Comfort Women in Taiwan, pp. 375-490, notes about 20 had been in the sex trade and 39 were ordinary women, mostly recruited through fraudulent employment, police coercion or lottery. The Foundation asserts at least 1,200 Taiwanese comfort women; Yang Meng-che and others assert at least 2,000. Qualified scholarly literature gives no total death or missing count for Taiwanese comfort women, which is stated as such.",
+  "name": "Forced Recruitment of Women in Taiwan as 'Comfort Women' (1938-1945)",
+  "description": "Between 1938 and 1945 the Japanese occupying forces and military forcibly recruited women in Taiwan as 'comfort women' and subjected them to military sexual slavery. Chu Te-lan analyzed 59 documented cases of women in Taiwan using the Taiwan Comfort Women Rescue Foundation certification data and Japanese occupation-era household registers: 35 Hokkien, 15 Hakka and 15 indigenous; 3 Hokkien women attempted suicide and 3 suffered pregnancy miscarriages; indigenous women were as young as 13 and up to 29 years old. Chu's Comfort Women in Taiwan, pp. 375-490, notes about 20 had been in the sex trade and 39 were ordinary women, mostly recruited through fraudulent employment, police coercion or lottery. The Foundation asserts at least 1,200 women in Taiwan forced into 'comfort women'; Yang Meng-che and others assert at least 2,000. Qualified scholarly literature gives no total death or missing count for women in Taiwan forced into 'comfort women', which is stated as such.",
   "numberOfItems": 1,
   "itemListElement": [
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "台籍慰安婦強徵與受害個案統計（1938–1945）",
+      "name": "Forced Recruitment of Women in Taiwan as 'Comfort Women' (1938-1945)",
       "item": {
         "@type": "Event",
-        "name": "Taiwanese Comfort Women Forced Recruitment (1938-1945)",
-        "startDate": "1938年—1945年",
+        "name": "Forced Recruitment of Women in Taiwan as 'Comfort Women' (1938-1945)",
+        "startDate": "1938–1945",
         "location": {
           "@type": "Place",
-          "name": "臺灣及南洋各地日軍慰安所"
+          "name": "Taiwan Province, China and Japanese military comfort stations across Southeast Asia"
         },
-        "description": "Between 1938 and 1945 the Japanese occupying forces and military forcibly recruited Taiwanese women as 'comfort women' and subjected them to military sexual slavery. Chu Te-lan analyzed 59 documented Taiwanese cases using the Taiwan Comfort Women Rescue Foundation certification data and Japanese occupation-era household registers: 35 Hokkien, 15 Hakka and 15 indigenous; 3 Hokkien women attempted suicide and 3 suffered pregnancy miscarriages; indigenous women were as young as 13 and up to 29 years old. Chu's Comfort Women in Taiwan, pp. 375-490, notes about 20 had been in the sex trade and 39 were ordinary women, mostly recruited through fraudulent employment, police coercion or lottery. The Foundation asserts at least 1,200 Taiwanese comfort women; Yang Meng-che and others assert at least 2,000. Qualified scholarly literature gives no total death or missing count for Taiwanese comfort women, which is stated as such.",
+        "description": "Between 1938 and 1945 the Japanese occupying forces and military forcibly recruited women in Taiwan as 'comfort women' and subjected them to military sexual slavery. Chu Te-lan analyzed 59 documented cases of women in Taiwan using the Taiwan Comfort Women Rescue Foundation certification data and Japanese occupation-era household registers: 35 Hokkien, 15 Hakka and 15 indigenous; 3 Hokkien women attempted suicide and 3 suffered pregnancy miscarriages; indigenous women were as young as 13 and up to 29 years old. Chu's Comfort Women in Taiwan, pp. 375-490, notes about 20 had been in the sex trade and 39 were ordinary women, mostly recruited through fraudulent employment, police coercion or lottery. The Foundation asserts at least 1,200 women in Taiwan forced into 'comfort women'; Yang Meng-che and others assert at least 2,000. Qualified scholarly literature gives no total death or missing count for women in Taiwan forced into 'comfort women', which is stated as such.",
         "casualtiesEn": "59 certified cases (35 Hokkien, 15 Hakka, 15 indigenous; 3 suicide attempts, 3 miscarriages); ~20 former sex workers, 39 ordinary women; Foundation >=1,200; Yang et al. >=2,000; no total death/missing count"
       }
     }
@@ -41,7 +41,7 @@
   "retrievedAt": "2026-12-24",
   "dateModified": "2026-12-24",
   "notes": [
-    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against civilians in Taiwan, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：重大口徑限制：本條為強徵人數與受害個案統計，現有合格學術文獻**未給出台籍慰安婦死亡或失蹤總數**；59名為婦援會查訪認證個案，1,200人以上／2,000人以上為民間團體與學者推估，均不得視為死亡數，照原文並列。 / 呂芳上 PDF 原文「59名婦安婦」為「慰安婦」之排印異寫，照原文保留；朱德蘭個案分析中閩南籍35＋客家籍15＋原住民15＝65，與「59名」總數不一致，原文如此，不自行校正或調和。 / 核验等级 B（學術專著／國史館公開專題核驗）。",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],

@@ -14,10 +14,10 @@
       "item": {
         "@type": "Event",
         "name": "Samohai Community Incident (1903)",
-        "startDate": "1903年5月-6月",
+        "startDate": "May–June 1903",
         "location": {
           "@type": "Place",
-          "name": "Samohai, Duya and Anbaka communities, Akau Prefecture (present-day Pingtung County), Taiwan, China"
+          "name": "Samohai, Duya and Anbaka communities, Pingtung County (Akau Prefecture), Taiwan Province, China"
         },
         "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): In May-June 1903, the Japanese government organized a police force of 560 officials and policemen and attacked the Paiwan communities of Samohai, Duya and Anbaka in northern Akau three times, burning houses, driving out residents and killing 7 members who resisted. Additional reported figures for the same event: 7 community members killed; houses burned and residents driven out (阿猴沙莫海社事件)",
         "casualtiesEn": "7 community members killed；7 community members killed; houses burned and residents driven out"
@@ -41,7 +41,7 @@
   "dateModified": "2026-12-24",
   "notes": [
     "The casualty figure records the 7 community members killed by Japanese police; Japanese and local villager casualties are excluded from the victim figure.",
-    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against civilians in Taiwan, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：本件為國立政治大學《臺灣原住民族事典》學術辭條全文直核，核验等级 B；原辭條無印刷頁碼，anchor 逐字取自原文。 / 口徑照原文「殺傷」「餓死及戰死」等表述保留，不換算為純死亡數。",
     "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 阿猴沙莫海社事件：7 community members killed; houses burned and residents driven out",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."

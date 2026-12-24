@@ -14,10 +14,10 @@
       "item": {
         "@type": "Event",
         "name": "Lianjiang / Matsu Bombing and Occupation (1937-1945)",
-        "startDate": "1937年9月10日侵占；1938年5月—1945年5月轟炸統計",
+        "startDate": "10 September 1937 (invasion); bombing statistics May 1938 – May 1945",
         "location": {
           "@type": "Place",
-          "name": "連江縣（含馬祖列島、長門、琯頭、定海、苔菉、縣城等）"
+          "name": "Lianjiang County, Fujian Province, China (including the Matsu Islands, Changmen, Guantou, Dinghai, Tailu and the county seat)"
         },
         "description": "On 10 September 1937 Japanese forces occupied the Matsu Islands of Lianjiang and between May 1938 and May 1945 subjected Lianjiang to more than 90 indiscriminate bombing raids with 362 bombs. According to a 1946 preliminary survey, 304 civilians were killed, 474 wounded and more than 900 houses destroyed across the county. This is part of the Japanese invasion atrocities in Lianjiang.",
         "casualtiesEn": "304 civilians killed, 474 wounded, >900 houses destroyed"
@@ -39,7 +39,7 @@
   "retrievedAt": "2026-12-24",
   "dateModified": "2026-12-24",
   "notes": [
-    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against civilians in Taiwan, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：本件承接 W-6 名錄已逐字核驗之 B 級原文，核验等级 B；anchor 全部 grep -F 命中 w6src 原文。 / 並列口徑：抗日戰爭紀念網轉《侵華日軍暴行總錄》記「連江被殺723人，難民3萬」，與縣志304人死亡／474人受傷口徑不同，照原文並列。",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],

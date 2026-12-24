@@ -4,7 +4,7 @@
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:full-survey-1913-miaoli",
   "name": "Miaoli Incident / Luo Fuxing Case (1913-1914)",
-  "description": "In December 1912 Luo Fuxing returned to Taiwan to organize the Taiwan branch of the Tongmenghui; he was arrested in Tamsui on 19 December 1913 and executed by hanging on 3 March 1914 as 'ringleader of rebellion'. The occupying forces arrested four to five thousand people: 1,211 indicted, 221 sentenced to death, and 258 sentenced to fixed terms of four and a half to fifteen years (National Central Library, Biographies of Historical Figures of Taiwan, pp. 804-805).",
+  "description": "In December 1912 Luo Fuxing returned to Taiwan to organize the Taiwan branch of the Tongmenghui; he was arrested in Tamsui on 19 December 1913 and hanged by the occupying authorities on 3 March 1914 after being falsely branded a 'ringleader of rebellion'. The occupying forces arrested four to five thousand people: 1,211 indicted, 221 sentenced to death, and 258 sentenced to fixed terms of four and a half to fifteen years (library in Taiwan, Biographies of Historical Figures of Taiwan, pp. 804-805).",
   "numberOfItems": 1,
   "itemListElement": [
     {
@@ -14,12 +14,12 @@
       "item": {
         "@type": "Event",
         "name": "Miaoli Incident / Luo Fuxing Case (1913-1914)",
-        "startDate": "1913年12月—1914年3月3日",
+        "startDate": "December 1913 – 3 March 1914",
         "location": {
           "@type": "Place",
-          "name": "苗栗、臺北淡水及全島各地"
+          "name": "Miaoli, Tamsui, Taipei and island-wide, Taiwan Province, China"
         },
-        "description": "In December 1912 Luo Fuxing returned to Taiwan to organize the Taiwan branch of the Tongmenghui; he was arrested in Tamsui on 19 December 1913 and executed by hanging on 3 March 1914 as 'ringleader of rebellion'. The occupying forces arrested four to five thousand people: 1,211 indicted, 221 sentenced to death, and 258 sentenced to fixed terms of four and a half to fifteen years (National Central Library, Biographies of Historical Figures of Taiwan, pp. 804-805).",
+        "description": "In December 1912 Luo Fuxing returned to Taiwan to organize the Taiwan branch of the Tongmenghui; he was arrested in Tamsui on 19 December 1913 and hanged by the occupying authorities on 3 March 1914 after being falsely branded a 'ringleader of rebellion'. The occupying forces arrested four to five thousand people: 1,211 indicted, 221 sentenced to death, and 258 sentenced to fixed terms of four and a half to fifteen years (library in Taiwan, Biographies of Historical Figures of Taiwan, pp. 804-805).",
         "casualtiesEn": "4,000-5,000 arrested; 1,211 indicted; 221 executed; 258 imprisoned for 4.5-15 years (NCL figures)"
       }
     }
@@ -41,7 +41,7 @@
   "retrievedAt": "2026-12-24",
   "dateModified": "2026-12-24",
   "notes": [
-    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against civilians in Taiwan, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：同一事件不同學術口徑並列，不裁決、不平均、不混編： / （1）張子文（國圖《臺灣歷史人物小傳》頁804–805）：被捕四五千人、起訴1,211人、死刑221人、有期徒刑258人； / （2）《福建師範大學學報：哲社版》1994年第2期：死刑221人、有期徒刑285人（與國圖258人有差異）； / （3）《辛亥革命資料類編》（1981，頁289）：「被处死，判刑的共计261人，保甲连坐的达万人以上」（未區分死刑與徒刑）。 / 「判處死刑」未換算為「實際處決」。",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],

@@ -14,10 +14,10 @@
       "item": {
         "@type": "Event",
         "name": "Kinmen Forced Horse-Porter Conscription (1945)",
-        "startDate": "民國三十四年（1945年），日本投降前",
+        "startDate": "1945, before Japan's surrender",
         "location": {
           "@type": "Place",
-          "name": "金門全島、同安渡頭、海澄縣麥坑村、福建盤陀嶺"
+          "name": "Kinmen County, Fujian Province, China (all islands), Tong'an Ferry, Maikeng Village, Haicheng County, and Pantuoling, Fujian"
         },
         "description": "In 1945, blockaded by Allied forces, the Japanese garrison on Kinmen forcibly conscripted more than 500 horses and mules together with more than 500 keepers and transported them by junk to the mainland to break out; many of the coerced porters died en route, especially at Pantuoling, with more than 200 deaths in total. This was a wartime forced conscription atrocity causing the deaths of Kinmen civilians.",
         "casualtiesEn": ">500 horses/mules and >500 keepers conscripted; >200 deaths in total"
@@ -39,7 +39,7 @@
   "retrievedAt": "2026-12-24",
   "dateModified": "2026-12-24",
   "notes": [
-    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against civilians in Taiwan, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：本件承接 W-6 名錄已逐字核驗之 B 級原文，核验等级 B；anchor 全部 grep -F 命中 w6src 原文。 / 並列口徑：金門日報《日軍佔領金門那一年》記「徵集五百餘名民眾當馬伕，死傷過半」；《兩岸犇報》轉抗戰損失調查團記「騾伕三百餘名，能返家的只剩半數」；中新網轉《金門縣志》記「強征五百多名壯丁，二百多人罹難」。金門不屬1895–1945臺灣本島占领行政範圍，單列不混表。",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],

@@ -14,10 +14,10 @@
       "item": {
         "@type": "Event",
         "name": "Lin Dabei Uprising and Yilan Suppression (1895)",
-        "startDate": "1895年11月16日",
+        "startDate": "16 November 1895",
         "location": {
           "@type": "Place",
-          "name": "Shuangxi, Ruifang, Luodong, Touwei and Jiaoxi in Yilan, Taiwan, China"
+          "name": "Ding Shuangxi, Ruifang, Luodong, Touwei and Jiaoxi, Yilan County, Taiwan Province, China"
         },
         "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): On 16 November 1895, Lin Dabei and Lin Licheng rose in Yilan; they first attacked Shuangxi, took Ruifang, then Luodong, Touwei and Jiaoxi, and besieged Yilan. Japanese reinforcements landed at Su'ao and reached Jiaoxi; Lin Dabei was defeated, captured and killed. The source states that more than two hundred members of the volunteer force were killed, several hundred civilian households were implicated, and more than three thousand people were affected. Additional reported figures for the same event: >200 volunteer fighters killed; several hundred civilian households implicated; >3,000 people affected (林大北)",
         "casualtiesEn": "More than two hundred volunteer fighters killed; more than three thousand people affected；>200 volunteer fighters killed; several hundred civilian households implicated; >3,000 people affected"
@@ -40,8 +40,8 @@
   "retrievedAt": "2026-12-22",
   "dateModified": "2026-12-24",
   "notes": [
-    "This entry follows the National Central Library's Taiwan Memory biography of Lin Dabei; casualty and affected-population figures are reproduced as given, without conversion.",
-    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry follows the Taiwan Memory biography held by the library in Taiwan of Lin Dabei; casualty and affected-population figures are reproduced as given, without conversion.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against civilians in Taiwan, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：「遭難者達三千餘人」含株連平民，與「義軍戰死者二百餘人」為不同統計口徑，不合併、不加總。 / 並列差異：蘭陽博物館第159期記抗日軍約四百名；中國社科院／光明網轉述約1,500人；蔡正元貼文4,331人。以上均無合格原頁，不入本件 anchor，僅記衝突背景。",
     "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 林大北：>200 volunteer fighters killed; several hundred civilian households implicated; >3,000 people affected",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."

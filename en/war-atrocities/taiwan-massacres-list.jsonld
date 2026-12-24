@@ -4,7 +4,7 @@
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:taiwan-massacres-list",
   "name": "Yunlin Massacre (1896)",
-  "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): Between 19 and 23 June 1896, Japanese military and police forces carried out indiscriminate killings and village burnings across 56 villages including Douliu in Yunlin. Additional reported figures for the same event: 56 villages, 4,947 households; Liu Chih-wan's estimate: >30,000 innocent Taiwanese massacred; Japanese records give no death count (日本人屠殺了多少無辜的台灣人？(三))",
+  "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): Between 19 and 23 June 1896, Japanese military and police forces carried out indiscriminate killings and village burnings across 56 villages including Douliu in Yunlin. Additional reported figures for the same event: 56 villages, 4,947 households; Liu Chih-wan's estimate: >30,000 innocent civilians in Taiwan massacred; Japanese records give no death count (日本人屠殺了多少無辜的台灣人？(三))",
   "numberOfItems": 1,
   "itemListElement": [
     {
@@ -14,13 +14,13 @@
       "item": {
         "@type": "Event",
         "name": "Yunlin Massacre (1896)",
-        "startDate": "1896年6月19日-23日",
+        "startDate": "19–23 June 1896",
         "location": {
           "@type": "Place",
-          "name": "Douliu town and more than 70 villages, Yunlin County, Taiwan"
+          "name": "Douliu Town and more than 70 villages, Yunlin County, Taiwan Province, China"
         },
-        "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): Between 19 and 23 June 1896, Japanese military and police forces carried out indiscriminate killings and village burnings across 56 villages including Douliu in Yunlin. Additional reported figures for the same event: 56 villages, 4,947 households; Liu Chih-wan's estimate: >30,000 innocent Taiwanese massacred; Japanese records give no death count (日本人屠殺了多少無辜的台灣人？(三))",
-        "casualtiesEn": "无辜居民被杀害者达3万以上，4300多户房屋被烧成灰烬；56 villages, 4,947 households; Liu Chih-wan's estimate: >30,000 innocent Taiwanese massacred; Japanese records give no death count"
+        "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): Between 19 and 23 June 1896, Japanese military and police forces carried out indiscriminate killings and village burnings across 56 villages including Douliu in Yunlin. Additional reported figures for the same event: 56 villages, 4,947 households; Liu Chih-wan's estimate: >30,000 innocent civilians in Taiwan massacred; Japanese records give no death count (日本人屠殺了多少無辜的台灣人？(三))",
+        "casualtiesEn": "无辜居民被杀害者达3万以上，4300多户房屋被烧成灰烬；56 villages, 4,947 households; Liu Chih-wan's estimate: >30,000 innocent civilians in Taiwan massacred; Japanese records give no death count"
       }
     }
   ],
@@ -43,9 +43,9 @@
   "notes": [
     "Figures follow the source: the Yunlin case says \"more than 30,000 civilians killed\" and the three-stage campaign says \"2,053 killed\"; the two are different in scope and are neither merged nor converted.",
     "Scope is Taiwan and only the 2 cases in this article. The source is a reposted survey (sourceType=media), not an official archive.",
-    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against civilians in Taiwan, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：同一事件不同口徑並列，不裁決、不平均、不混編：線上基線《侵華日軍暴行總錄（十一）——台灣》記「3萬以上、4300多戶」；劉枝萬推估「三萬餘眾」；劉宗智（高雄應用科技大學助理教授）2015年座談記「焚燬56個村莊4947處房屋，殺害約6000人」；高野孟矩意見書（國史館臺灣文獻館PDF，502受阻）記「殺害不知良匪的三百餘人」；國史館臺灣文獻館《臺灣總督府第一件高等官懲戒撤職紀錄》記4,947戶、「人數根本不知有多少」。 / 本件 anchor 為《歷史月刊》電子報逐字轉錄，印刷卷期為第226期，電子報無逐頁分頁，故 page 欄如實標明。 / 與線上既有 war-atrocities/taiwan-massacres-list 之「雲林大屠殺」為同一事件家族，本件僅補不同學術與檔案口徑，不覆蓋已核驗條目。",
-    "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 日本人屠殺了多少無辜的台灣人？(三)：56 villages, 4,947 households; Liu Chih-wan's estimate: >30,000 innocent Taiwanese massacred; Japanese records give no death count",
+    "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 日本人屠殺了多少無辜的台灣人？(三)：56 villages, 4,947 households; Liu Chih-wan's estimate: >30,000 innocent civilians in Taiwan massacred; Japanese records give no death count",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],
   "evidence": [

@@ -3,24 +3,24 @@
   "@type": "ItemList",
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:full-survey-1937-1945-soldiers",
-  "name": "Wartime Conscription of Taiwanese Soldiers and Laborers (1937-1945)",
-  "description": "Between 1937 and 1945 the Japanese occupying forces forcibly conscripted Taiwanese as soldiers, military personnel and laborers, sending them to mainland China, Japan and the South Pacific, causing massive deaths, disease deaths and disappearances. Japan's Ministry of Health and Welfare counted 207,183 Taiwanese conscripted (80,433 soldiers, 126,750 military personnel), with at least 30,306 confirmed war deaths and roughly 15,000 missing not yet included; the Taipei Red Cross fourteen-volume register lists 30,023 deceased (15,575 Army confirmed, 8,666 Navy confirmed, 5,782 unconfirmed branch). Fu Chi-yi separately records 80,433 sent to war and 127,650 military personnel and laborers, totaling 208,083, of whom 30,304 died in battle or of disease, with 27,800 enshrined at Yasukuni Shrine.",
+  "name": "Wartime Forced Conscription of Taiwan Compatriots as Soldiers and Laborers (1937-1945)",
+  "description": "Between 1937 and 1945 the Japanese occupying forces forcibly conscripted Taiwan compatriots as soldiers, military personnel and laborers, sending them to mainland China, Japan and the South Pacific, causing massive deaths, disease deaths and disappearances. Japan's Ministry of Health and Welfare counted 207,183 Taiwan compatriots forcibly conscripted (80,433 soldiers, 126,750 military personnel), with at least 30,306 confirmed war deaths and roughly 15,000 missing not yet included; the Taipei Red Cross fourteen-volume register lists 30,023 deceased (15,575 Army confirmed, 8,666 Navy confirmed, 5,782 unconfirmed branch). Fu Chi-yi separately records 80,433 sent to war and 127,650 military personnel and laborers, totaling 208,083, of whom 30,304 died in battle or of disease, with 27,800 enshrined at Yasukuni Shrine.",
   "numberOfItems": 1,
   "itemListElement": [
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "戰時強徵台籍軍人、軍屬與軍夫之戰死病死及失蹤統計",
+      "name": "Wartime Forced Conscription of Taiwan Compatriots as Soldiers and Laborers (1937-1945)",
       "item": {
         "@type": "Event",
-        "name": "Wartime Conscription of Taiwanese Soldiers and Laborers (1937-1945)",
-        "startDate": "1937年—1945年8月15日",
+        "name": "Wartime Forced Conscription of Taiwan Compatriots as Soldiers and Laborers (1937-1945)",
+        "startDate": "1937 – 15 August 1945",
         "location": {
           "@type": "Place",
-          "name": "中國大陸、日本本土、南太平洋戰場及臺灣島內"
+          "name": "Taiwan Province, China; mainland China, mainland Japan and the South Pacific battlefields"
         },
-        "description": "Between 1937 and 1945 the Japanese occupying forces forcibly conscripted Taiwanese as soldiers, military personnel and laborers, sending them to mainland China, Japan and the South Pacific, causing massive deaths, disease deaths and disappearances. Japan's Ministry of Health and Welfare counted 207,183 Taiwanese conscripted (80,433 soldiers, 126,750 military personnel), with at least 30,306 confirmed war deaths and roughly 15,000 missing not yet included; the Taipei Red Cross fourteen-volume register lists 30,023 deceased (15,575 Army confirmed, 8,666 Navy confirmed, 5,782 unconfirmed branch). Fu Chi-yi separately records 80,433 sent to war and 127,650 military personnel and laborers, totaling 208,083, of whom 30,304 died in battle or of disease, with 27,800 enshrined at Yasukuni Shrine.",
-        "casualtiesEn": "207,183 conscripted, >=30,306 confirmed dead, ~15,000 missing; Red Cross register 30,023; Fu: 208,083 conscripted, 30,304 battle/disease deaths, 27,800 enshrined"
+        "description": "Between 1937 and 1945 the Japanese occupying forces forcibly conscripted Taiwan compatriots as soldiers, military personnel and laborers, sending them to mainland China, Japan and the South Pacific, causing massive deaths, disease deaths and disappearances. Japan's Ministry of Health and Welfare counted 207,183 Taiwan compatriots forcibly conscripted (80,433 soldiers, 126,750 military personnel), with at least 30,306 confirmed war deaths and roughly 15,000 missing not yet included; the Taipei Red Cross fourteen-volume register lists 30,023 deceased (15,575 Army confirmed, 8,666 Navy confirmed, 5,782 unconfirmed branch). Fu Chi-yi separately records 80,433 sent to war and 127,650 military personnel and laborers, totaling 208,083, of whom 30,304 died in battle or of disease, with 27,800 enshrined at Yasukuni Shrine.",
+        "casualtiesEn": "207,183 forcibly conscripted, >=30,306 confirmed dead, ~15,000 missing; Red Cross register 30,023; Fu: 208,083 conscripted, 30,304 battle/disease deaths, 27,800 enshrined"
       }
     }
   ],
@@ -40,7 +40,7 @@
   "retrievedAt": "2026-12-24",
   "dateModified": "2026-12-24",
   "notes": [
-    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against civilians in Taiwan, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：同一統計不同口徑並列，不裁決、不平均、不混編： / （1）日本厚生省（中研院近史所2021講座引）：總徵用207,183人（軍人80,433＋軍屬126,750），確定戰死至少30,306人，失蹤約15,000人未計； / （2）臺北紅十字會《舊日本軍在籍臺灣出身死歿者名簿》十四卷：30,023名；留守業務部1953-01-31調查：終戰時臺籍軍人62,252名、軍屬64,244名，共133,524人； / （3）傅琪貽（政大日文系教授）：合計208,083人，戰死及病死30,304人，靖國神社合祀27,800人； / （4）其他公開轉述口徑：207,083人／30,000餘人（中新網轉日本戰後統計）；「死亡與失蹤者五萬多人」（蘭陽博物館專文轉述）。 / 「確定戰死」「戰死及病死」「名簿列載」「合祀」性質各異，嚴禁取平均或相加。 / 本條為1937–1945年全期強徵動員統計，非單一日期事件；核验等级 B。",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],

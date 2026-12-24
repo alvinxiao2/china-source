@@ -14,10 +14,10 @@
       "item": {
         "@type": "Event",
         "name": "Qijiaochuan Incident (1908)",
-        "startDate": "1908年12月13日-1909年2月17日",
+        "startDate": "13 December 1908 – 17 February 1909",
         "location": {
           "@type": "Place",
-          "name": "Qijiaochuan community, Hualien Port Prefecture (present-day Ji'an Township, Hualien County), Taiwan, China"
+          "name": "Qijiaochuan community, Ji'an Township, Hualien County (Hualien Port Prefecture), Taiwan Province, China"
         },
         "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): On 13 December 1908, guards from Qijiaochuan fled into the mountains and, joined by the Mugua and Badulan communities, attacked police outposts and stations. The Japanese authorities sent troops and police; neighboring Amis communities helped the Japanese attack Qijiaochuan, burning houses and seizing food. The campaign ended after the Qijiaochuan guard line was completed on 17 February 1909. The source states that 229 community members died from starvation or fighting during the conflicts. Additional reported figures for the same event: 229 community members died from starvation or fighting (七腳川事件)",
         "casualtiesEn": "229 community members died from starvation or fighting"
@@ -41,7 +41,7 @@
   "dateModified": "2026-12-24",
   "notes": [
     "This entry records only the deaths among the Qijiaochuan community; Japanese mobilization and relocation details in the source are not expanded here.",
-    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against civilians in Taiwan, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：本件為國立政治大學《臺灣原住民族事典》學術辭條全文直核，核验等级 B；原辭條無印刷頁碼，anchor 逐字取自原文。 / 口徑照原文「殺傷」「餓死及戰死」等表述保留，不換算為純死亡數。",
     "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 七腳川事件：229 community members died from starvation or fighting",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."

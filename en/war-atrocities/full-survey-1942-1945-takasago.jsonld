@@ -4,23 +4,23 @@
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:full-survey-1942-1945-takasago",
   "name": "Takasago Volunteer Units Forced Conscription (1942-1945)",
-  "description": "From March 1942 the Japanese occupying forces forcibly conscripted Taiwanese indigenous people into the 'Takasago Volunteer Units' and sent them to the Philippines, New Guinea, the Solomons and Morotai. The first contingent numbered 500, with seven to eight successive call-ups and heavy battle deaths or disappearances. Fu Chi-yi states that no authoritative official total of those sent or killed exists; 4,000 and 6,000-12,000 are estimates. After August 1945 in New Guinea, 500 Taiwanese and 2,500 indigenous people were interned; in October-November 1943, 500 each were sent to Luzon, where the 'Kunku Shock Unit' was annihilated with no survivors. Huang Chih-hui conservatively estimated seven to eight thousand across the eight units and special volunteers, most of whom died in battle; Lin Jung-tai and others give about 4,000 across eight units with 70 percent killed.",
+  "description": "From March 1942 the Japanese occupying forces forcibly conscripted indigenous people in Taiwan into the 'Takasago Volunteer Units' and sent them to the Philippines, New Guinea, the Solomons and Morotai. The first contingent numbered 500, with seven to eight successive call-ups and heavy battle deaths or disappearances. Fu Chi-yi states that no authoritative official total of those sent or killed exists; 4,000 and 6,000-12,000 are estimates. After August 1945 in New Guinea, 500 civilians in Taiwan and 2,500 indigenous people were interned; in October-November 1943, 500 each were sent to Luzon, where the 'Kunku Shock Unit' was annihilated with no survivors. Huang Chih-hui conservatively estimated seven to eight thousand across the eight units and special volunteers, most of whom died in battle; Lin Jung-tai and others give about 4,000 across eight units with 70 percent killed.",
   "numberOfItems": 1,
   "itemListElement": [
     {
       "@type": "ListItem",
       "position": 1,
-      "name": "高砂義勇隊強徵與南洋戰歿、失蹤",
+      "name": "Takasago Volunteer Units Forced Conscription (1942-1945)",
       "item": {
         "@type": "Event",
         "name": "Takasago Volunteer Units Forced Conscription (1942-1945)",
-        "startDate": "1942年3月—1945年8月",
+        "startDate": "March 1942 – August 1945",
         "location": {
           "@type": "Place",
-          "name": "菲律賓巴丹半島與呂宋島、新幾內亞島、所羅門群島、拉包爾、摩羅泰島等南洋戰場"
+          "name": "Taiwan Province, China; the Philippines (Bataan and Luzon), New Guinea, Solomon Islands, Rabaul and Morotai, South Pacific battlefields"
         },
-        "description": "From March 1942 the Japanese occupying forces forcibly conscripted Taiwanese indigenous people into the 'Takasago Volunteer Units' and sent them to the Philippines, New Guinea, the Solomons and Morotai. The first contingent numbered 500, with seven to eight successive call-ups and heavy battle deaths or disappearances. Fu Chi-yi states that no authoritative official total of those sent or killed exists; 4,000 and 6,000-12,000 are estimates. After August 1945 in New Guinea, 500 Taiwanese and 2,500 indigenous people were interned; in October-November 1943, 500 each were sent to Luzon, where the 'Kunku Shock Unit' was annihilated with no survivors. Huang Chih-hui conservatively estimated seven to eight thousand across the eight units and special volunteers, most of whom died in battle; Lin Jung-tai and others give about 4,000 across eight units with 70 percent killed.",
-        "casualtiesEn": "First contingent 500; New Guinea internees 500 Taiwanese and 2,500 indigenous; Kunku Shock Unit annihilated; estimates 4,000 or 6,000-12,000; 7,000-8,000 mostly killed; ~4,000 with 70% killed"
+        "description": "From March 1942 the Japanese occupying forces forcibly conscripted indigenous people in Taiwan into the 'Takasago Volunteer Units' and sent them to the Philippines, New Guinea, the Solomons and Morotai. The first contingent numbered 500, with seven to eight successive call-ups and heavy battle deaths or disappearances. Fu Chi-yi states that no authoritative official total of those sent or killed exists; 4,000 and 6,000-12,000 are estimates. After August 1945 in New Guinea, 500 civilians in Taiwan and 2,500 indigenous people were interned; in October-November 1943, 500 each were sent to Luzon, where the 'Kunku Shock Unit' was annihilated with no survivors. Huang Chih-hui conservatively estimated seven to eight thousand across the eight units and special volunteers, most of whom died in battle; Lin Jung-tai and others give about 4,000 across eight units with 70 percent killed.",
+        "casualtiesEn": "First contingent 500; New Guinea internees 500 civilians in Taiwan and 2,500 indigenous; Kunku Shock Unit annihilated; estimates 4,000 or 6,000-12,000; 7,000-8,000 mostly killed; ~4,000 with 70% killed"
       }
     }
   ],
@@ -40,7 +40,7 @@
   "retrievedAt": "2026-12-24",
   "dateModified": "2026-12-24",
   "notes": [
-    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against civilians in Taiwan, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：各家口徑並列，不裁決、不估算、不取平均：傅琪貽明確指出「送往南洋有多少人，死亡多少人等基本的人數統計，還不清楚」，4,000／6,000–12,000人均為推測；黃智慧（2001前後研究）保守估計七、八千餘人多數戰歿；林榮代等說法八回約四千人、七成戰歿；另有媒体轉述「二萬餘人、僅餘三分之一」等說法，無學術原頁，不入 anchor。 / 傅琪貽 PDF  正文 無印刷頁碼，anchor 為公開 PDF 逐字提取，核验等级 B。 / 與上一條「戰時強徵台籍軍人、軍屬與軍夫」統計之範圍部分重疊，本條專記高砂義勇隊原住民征調，不合併、不加總。",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],

@@ -4,7 +4,7 @@
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:full-survey-1898-1902-goto-total",
   "name": "Island-Wide Suppression under Goto Shinpei (1898-1902)",
-  "description": "From 1898 to 1902, in the early period of Japanese occupation of Taiwan (1895–1945), the occupying forces carried out continuous island-wide armed repression and mass killing of Taiwanese anti-Japanese fighters and civilians. Goto Shinpei admitted in Japanese Colonial Policy: A Glance that the 'number of bandits killed' over his five years in office was 11,950. This is an island-wide cumulative figure, not a single incident, and is recorded as given.",
+  "description": "From 1898 to 1902, in the period of Japanese occupation of Taiwan (1895–1945), the occupying forces carried out continuous island-wide armed repression and mass killing of anti-Japanese fighters in Taiwan and civilians. Goto Shinpei admitted in Japanese Colonial Policy: A Glance that the number of those the occupying authorities slanderously called 'bandits' killed over his five years in office was 11,950. This is an island-wide cumulative figure, not a single incident, and is recorded as given.",
   "numberOfItems": 1,
   "itemListElement": [
     {
@@ -14,13 +14,13 @@
       "item": {
         "@type": "Event",
         "name": "Island-Wide Suppression under Goto Shinpei (1898-1902)",
-        "startDate": "1898年—1902年",
+        "startDate": "1898–1902",
         "location": {
           "@type": "Place",
-          "name": "日军侵占台湾时期全島"
+          "name": "Taiwan Province, China (island-wide)"
         },
-        "description": "From 1898 to 1902, in the early period of Japanese occupation of Taiwan (1895–1945), the occupying forces carried out continuous island-wide armed repression and mass killing of Taiwanese anti-Japanese fighters and civilians. Goto Shinpei admitted in Japanese Colonial Policy: A Glance that the 'number of bandits killed' over his five years in office was 11,950. This is an island-wide cumulative figure, not a single incident, and is recorded as given.",
-        "casualtiesEn": "'Number of bandits killed': 11,950 (island-wide cumulative, 1898-1902)"
+        "description": "From 1898 to 1902, in the period of Japanese occupation of Taiwan (1895–1945), the occupying forces carried out continuous island-wide armed repression and mass killing of anti-Japanese fighters in Taiwan and civilians. Goto Shinpei admitted in Japanese Colonial Policy: A Glance that the number of those the occupying authorities slanderously called 'bandits' killed over his five years in office was 11,950. This is an island-wide cumulative figure, not a single incident, and is recorded as given.",
+        "casualtiesEn": "'Bandits killed' (the occupying authorities' slur for anti-Japanese fighters): 11,950 (island-wide cumulative, 1898-1902)"
       }
     }
   ],
@@ -40,7 +40,7 @@
   "retrievedAt": "2026-12-24",
   "dateModified": "2026-12-24",
   "notes": [
-    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against civilians in Taiwan, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：此條為五年期全島累計統計，不等同於單一屠殺事件，亦不得與各單案相加。 / 「土匪」為日军占领当局用語，照原文保留，不代表本草案立場。",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],

@@ -3,24 +3,24 @@
   "@type": "ItemList",
   "inLanguage": "en",
   "identifier": "itemlist:en:war-atrocities:taiwan-third-punitive-massacres-1898",
-  "name": "Japanese Three-Stage Punitive Massacres (1898)",
-  "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): From 12 November to 27 December 1898, Japanese forces conducted the three-stage punitive campaign across Yunlin, the Tamsui River, Takao, Agongdian and the Kaohsiung-Pingtung area, carrying out indiscriminate sweeps against Taiwanese civilians.",
+  "name": "Japanese Three-Stage Armed Suppression Massacres (1898)",
+  "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): From 12 November to 27 December 1898, Japanese forces conducted the three stages of armed suppression across Yunlin, the Tamsui River, Takao, Agongdian and the Kaohsiung-Pingtung area, carrying out indiscriminate sweeps against civilians in Taiwan.",
   "numberOfItems": 1,
   "itemListElement": [
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Japanese Three-Stage Punitive Massacres",
+      "name": "Japanese Three-Stage Armed Suppression Massacres (1898)",
       "item": {
         "@type": "Event",
-        "name": "Japanese Three-Stage Punitive Massacres (1898)",
-        "startDate": "1898年11月12日-12月27日",
+        "name": "Japanese Three-Stage Armed Suppression Massacres (1898)",
+        "startDate": "12 November – 27 December 1898",
         "location": {
           "@type": "Place",
-          "name": "Yunlin, Tamsui River and Kaohsiung areas, Taiwan"
+          "name": "Yunlin, Tamsui River and Kaohsiung areas, Taiwan Province, China"
         },
-        "description": "From November to December 1898 Japanese Governor-General Kodama Gentaro mounted three punitive campaigns against anti-Japanese fighters: the first against Yunlin from 12 to 23 November, the second against the Tamsui River area from 27 November to 14 December, and the third against Kaohsiung from 20 to 27 December. According to Japanese figures 2053 Taiwanese were killed and countless wounded, 2783 households lost all their houses and 3030 more were partly burned; the massacre at Agongdian (Gangshan) in the third campaign was exposed by British and Spanish missionaries in the Hong Kong Daily Press.",
-        "casualtiesEn": "台湾人民被杀害者达2053人，伤者不计其数；房屋全毁2783户、半毁3030户"
+        "description": "From November to December 1898 Japanese Governor-General Kodama Gentaro mounted three armed suppression campaigns against anti-Japanese fighters: the first against Yunlin from 12 to 23 November, the second against the Tamsui River area from 27 November to 14 December, and the third against Kaohsiung from 20 to 27 December. According to Japanese figures 2053 civilians in Taiwan were killed and countless wounded, 2783 households lost all their houses and 3030 more were partly burned; the massacre at Agongdian (Gangshan) in the third campaign was exposed by British and Spanish missionaries in the Hong Kong Daily Press.",
+        "casualtiesEn": "2,053 civilians in Taiwan killed, countless wounded; 2,783 households completely burned, 3,030 partially burned"
       }
     }
   ],
@@ -41,7 +41,7 @@
   "notes": [
     "Figures follow the source: the Yunlin case says \"more than 30,000 civilians killed\" and the three-stage campaign says \"2,053 killed\"; the two are different in scope and are neither merged nor converted.",
     "Scope is Taiwan and only the 2 cases in this article. The source is a reposted survey (sourceType=media), not an official archive.",
-    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against civilians in Taiwan, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
   ],
   "evidence": [

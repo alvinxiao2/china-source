@@ -14,10 +14,10 @@
       "item": {
         "@type": "Event",
         "name": "Xiakaluo Incident (1917)",
-        "startDate": "1917年5月23日",
+        "startDate": "23 May 1917",
         "location": {
           "@type": "Place",
-          "name": "Xiakaluo group, Beipu Branch Office, Hsinchu Prefecture (present-day Wufeng Township, Hsinchu County), Taiwan, China"
+          "name": "Xiakaluo communities, Wufeng Township, Hsinchu County (Beipu Branch Office, Hsinchu Prefecture), Taiwan Province, China"
         },
         "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): On 23 May 1917, about 40 men from the Rokkaho community of Xiakaluo, together with the Yabakan community and the Tabaho community in Taoyuan, attacked the Dadong River community. The Hsinchu office sent 139 police and formed search units to advance on the Rokkaho, Yabakan and Mukeraka communities. The source states that after several clashes the Japanese killed 30 people, including a local leader. Additional reported figures for the same event: 30 people including a leader killed by Japanese forces (霞喀羅事件)",
         "casualtiesEn": "30 people, including a leader, killed by the Japanese；30 people including a leader killed by Japanese forces"
@@ -41,7 +41,7 @@
   "dateModified": "2026-12-24",
   "notes": [
     "This entry records the 30 people killed by Japanese forces during the suppression of the Xiakaluo group; the source also records 6 people killed and 2 wounded at the Dadong River community on 23 May 1917, which are casualties on the other side of the clash and are not included in this figure.",
-    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against civilians in Taiwan, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：本件為國立政治大學《臺灣原住民族事典》學術辭條全文直核，核验等级 B；原辭條無印刷頁碼，anchor 逐字取自原文。",
     "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 霞喀羅事件：30 people including a leader killed by Japanese forces",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."

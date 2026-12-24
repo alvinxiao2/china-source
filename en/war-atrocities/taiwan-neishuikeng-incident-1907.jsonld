@@ -14,10 +14,10 @@
       "item": {
         "@type": "Event",
         "name": "Neishuikeng Community Incident (1907)",
-        "startDate": "1907年6月16日-17日",
+        "startDate": "16–17 June 1907",
         "location": {
           "@type": "Place",
-          "name": "Shuikeng community, Fangliao Branch Office, Hengchun Prefecture (present-day Pingtung County), Taiwan, China"
+          "name": "Shuikeng community, Fangliao, Pingtung County (Fangliao Branch Office, Hengchun Prefecture), Taiwan Province, China"
         },
         "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): In June 1907, Japanese police organized a force of 763 officials and policemen plus more than one hundred local indigenous recruits into four units and attacked the Paiwan community of Shuikeng in Fangliao, Hengchun. On 16-17 June they surrounded the community, burned houses and killed or wounded 11 residents; Additional reported figures for the same event: 11 community members killed or wounded; houses burned (恆春內水坑社事件)",
         "casualtiesEn": "11 community members killed or wounded；11 community members killed or wounded; houses burned"
@@ -41,7 +41,7 @@
   "dateModified": "2026-12-24",
   "notes": [
     "This entry records the Japanese police attack on the Paiwan Shuikeng community and the forced relocation that followed; figures follow the source verbatim.",
-    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against civilians in Taiwan, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：本件為國立政治大學《臺灣原住民族事典》學術辭條全文直核，核验等级 B；原辭條無印刷頁碼，anchor 逐字取自原文。 / 口徑照原文「殺傷」「餓死及戰死」等表述保留，不換算為純死亡數。",
     "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 恆春內水坑社事件：11 community members killed or wounded; houses burned",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."

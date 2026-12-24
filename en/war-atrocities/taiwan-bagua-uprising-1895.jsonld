@@ -14,10 +14,10 @@
       "item": {
         "@type": "Event",
         "name": "Battle of Bagua Mountain (1895)",
-        "startDate": "1895年8月29日",
+        "startDate": "29 August 1895",
         "location": {
           "@type": "Place",
-          "name": "Bagua Mountain, Changhua, Taiwan, China"
+          "name": "Bagua Mountain, Changhua County, Taiwan Province, China"
         },
         "description": "Record of atrocities under the Japanese occupation of Taiwan (1895–1945): On the morning of 29 August 1895, Japanese troops crossed the Dadu River and attacked the high ground east of Bagua Mountain; the volunteer commander Wu Pengnian led his force in three days of fighting. The Japanese captured Bagua Mountain and Changhua. The source states that about several thousand members of the volunteer force died. Additional reported figures for the same event: About several thousand volunteer fighters killed; 679 martyrs' remains unearthed (乙未保臺和平紀念公園)",
         "casualtiesEn": "About several thousand volunteer fighters killed；About several thousand volunteer fighters killed; 679 martyrs' remains unearthed"
@@ -40,7 +40,7 @@
   "dateModified": "2026-12-24",
   "notes": [
     "The source is the Tri-Mountain National Scenic Area Administration page; the page states an update date of 20 March 2026, used as datePublished.",
-    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against Taiwanese civilians, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
+    "This entry documents atrocities and persecution committed by the Japanese military and occupying forces against civilians in Taiwan, volunteer defenders, indigenous communities and conscripted persons; Japanese-side casualty figures are excluded. Original scholarly and archival quotations, volumes, years and page numbers are preserved verbatim in evidence for verification.",
     "原注释（中文，含各家学术口径与页码，逐字保留）：「約數千人」為官方專題概括敘述，「679具」為1965年出土遺骸實數，兩者口徑不同，照原文並列，不換算、不加總。 / 本件為官方紀念園區專題，非同行評審論文，核验等级定 B。",
     "This entry merges additional scholarly/archival figures for the same event (reported side by side without estimation, averaging or mixing): 乙未保臺和平紀念公園：About several thousand volunteer fighters killed; 679 martyrs' remains unearthed",
     "Structured compilation, not an official publication; original scholarly and archival sources prevail. All figures are quoted as reported, without estimation, averaging or mixing."
